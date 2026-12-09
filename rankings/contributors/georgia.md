@@ -133,7 +133,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/gokadzev"><img src="https://avatars.githubusercontent.com/u/79704324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gokadzev"><b>Valeri Gokadze</b></a><br><sub>&#64;gokadzev · 477 followers</sub></td>
+<td><a href="https://github.com/gokadzev"><img src="https://avatars.githubusercontent.com/u/79704324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gokadzev"><b>Valeri Gokadze</b></a><br><sub>&#64;gokadzev · 478 followers</sub></td>
 <td align="right"><b>1,171</b></td>
 <td align="right">1,098</td>
 <td align="right">53</td>
@@ -241,7 +241,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/samgozman"><img src="https://avatars.githubusercontent.com/u/3392560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samgozman"><b>Sam Gozman</b></a><br><sub>&#64;samgozman · 229 followers</sub></td>
+<td><a href="https://github.com/samgozman"><img src="https://avatars.githubusercontent.com/u/3392560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samgozman"><b>Sam Gozman</b></a><br><sub>&#64;samgozman · 230 followers</sub></td>
 <td align="right"><b>350</b></td>
 <td align="right">292</td>
 <td align="right">46</td>
@@ -691,7 +691,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/gio-khokhonishvili"><img src="https://avatars.githubusercontent.com/u/69050199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gio-khokhonishvili"><b>Gio Khokhonishvili</b></a><br><sub>&#64;gio-khokhonishvili · 216 followers</sub></td>
+<td><a href="https://github.com/gio-khokhonishvili"><img src="https://avatars.githubusercontent.com/u/69050199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gio-khokhonishvili"><b>Gio Khokhonishvili</b></a><br><sub>&#64;gio-khokhonishvili · 215 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
@@ -957,7 +957,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 155 of 467 discovered developers (312 awaiting measurement).
+- **Measured:** 160 of 470 discovered developers (310 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 21 of 167 in round 1.

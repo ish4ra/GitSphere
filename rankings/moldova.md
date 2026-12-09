@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **73** | 06 Dec 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **74** | 06 Dec 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/uptrace"><b>uptrace/uptrace</b></a><br><sub>Open source APM: OpenTelemetry traces, metrics, and logs</sub></td>
-<td align="right"><b>4,320</b></td>
+<td align="right"><b>4,321</b></td>
 <td align="right">222</td>
 <td>Go</td>
 </tr>
@@ -459,7 +459,7 @@
 <td align="right">63</td>
 <td><img src="https://github.com/vhbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vhbit/lmdb-rs"><b>vhbit/lmdb-rs</b></a><br><sub>Rust bindings for LMDB</sub></td>
 <td align="right"><b>113</b></td>
-<td align="right">46</td>
+<td align="right">45</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -532,6 +532,13 @@
 <td align="right">12</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/xfreebird.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xfreebird/kcpassword"><b>xfreebird/kcpassword</b></a><br><sub>OS X autologin enabler utility</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">17</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -540,7 +547,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 92 stars; 73 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 88 stars; 74 attributed candidates are tracked.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

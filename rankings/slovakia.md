@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/SK.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/SK.json">JSON</a> |
 
 </div>
 
@@ -45,14 +45,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/JakubVojvoda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JakubVojvoda/design-patterns-cpp"><b>JakubVojvoda/design-patterns-cpp</b></a><br><sub>C++ Design Patterns</sub></td>
-<td align="right"><b>4,560</b></td>
+<td align="right"><b>4,559</b></td>
 <td align="right">963</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/totaljs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/totaljs/framework"><b>totaljs/framework</b></a><br><sub>Node.js framework</sub></td>
-<td align="right"><b>4,353</b></td>
+<td align="right"><b>4,350</b></td>
 <td align="right">436</td>
 <td>JavaScript</td>
 </tr>

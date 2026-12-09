@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/tmancey"><img src="https://avatars.githubusercontent.com/u/1188719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmancey"><b>Terry Mancey</b></a><br><sub>&#64;tmancey</sub></td>
-<td align="right"><b>37</b></td>
+<td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
@@ -2039,7 +2039,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 287 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 13 of 67 in round 1.
+- **Location discovery:** term 16 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **74** | 22 Nov 2026 | <a href="../../data/contributors/LI.json">JSON</a> |
+| 🟠 Stale | **75** | 22 Nov 2026 | <a href="../../data/contributors/LI.json">JSON</a> |
 
 </div>
 
@@ -601,6 +601,15 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/634-5789"><img src="https://avatars.githubusercontent.com/u/5720609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/634-5789"><b>Philipp</b></a><br><sub>&#64;634-5789 · 1 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/catbears"><img src="https://avatars.githubusercontent.com/u/71704592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/catbears"><b>catbears</b></a><br><sub>&#64;catbears · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -609,7 +618,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/AndreewAK"><img src="https://avatars.githubusercontent.com/u/165080715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndreewAK"><b>Andrew Krivonosov</b></a><br><sub>&#64;AndreewAK · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -618,7 +627,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/szero"><img src="https://avatars.githubusercontent.com/u/15748979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/szero"><b>szero</b></a><br><sub>&#64;szero · 16 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -627,7 +636,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/jukindle"><img src="https://avatars.githubusercontent.com/u/32697515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jukindle"><b>Julien Kindle</b></a><br><sub>&#64;jukindle · 9 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -636,7 +645,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/melvin-v-w"><img src="https://avatars.githubusercontent.com/u/8599198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melvin-v-w"><b>Melvin Weninger</b></a><br><sub>&#64;melvin-v-w · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -645,7 +654,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/tnaescher"><img src="https://avatars.githubusercontent.com/u/58919528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tnaescher"><b>T. Näscher</b></a><br><sub>&#64;tnaescher · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -654,7 +663,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/gralhagrazie"><img src="https://avatars.githubusercontent.com/u/152631671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gralhagrazie"><b>Graziela</b></a><br><sub>&#64;gralhagrazie · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -663,7 +672,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/salcherlukas"><img src="https://avatars.githubusercontent.com/u/63239146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salcherlukas"><b>salcherlukas</b></a><br><sub>&#64;salcherlukas · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -672,7 +681,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/alaure"><img src="https://avatars.githubusercontent.com/u/4420976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alaure"><b>Adrian Laurence</b></a><br><sub>&#64;alaure · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -681,7 +690,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/FurryMAO"><img src="https://avatars.githubusercontent.com/u/115504808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FurryMAO"><b>毛毛怪</b></a><br><sub>&#64;FurryMAO · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -696,10 +705,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 151 of 257 discovered developers (106 awaiting measurement).
+- **Measured:** 156 of 267 discovered developers (111 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 14 of 24 in round 1.
+- **Location discovery:** term 17 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

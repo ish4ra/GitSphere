@@ -326,7 +326,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/MeylandMan"><img src="https://avatars.githubusercontent.com/u/125752061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeylandMan"><b>M.Meyland</b></a><br><sub>&#64;MeylandMan</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><sub>Gabon</sub></td>
 </tr>
 <tr>

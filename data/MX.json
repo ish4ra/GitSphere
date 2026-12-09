@@ -5,7 +5,7 @@
 "country": {"code":"MX","name":"Mexico","slug":"mexico"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":395,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":113,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":153,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":395,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":106,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":153,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNjI2MDgzMzg=","name":"ds-cheatsheets","nameWithOwner":"FavioVazquez/ds-cheatsheets","url":"https://github.com/FavioVazquez/ds-cheatsheets","description":"List of Data Science Cheatsheets to rule the world","stars":16387,"forks":4015,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2018-12-20T17:02:46Z","pushedAt":"2024-07-18T03:39:29Z","archived":false,"owner":{"login":"FavioVazquez","name":"Favio Vázquez","type":"User","url":"https://github.com/FavioVazquez","location":"México","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-09"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzMDY0MzU1","name":"bats","nameWithOwner":"sstephenson/bats","url":"https://github.com/sstephenson/bats","description":"Bash Automated Testing System","stars":7093,"forks":504,"primaryLanguage":"Shell","license":{"spdxId":"MIT"},"createdAt":"2011-12-28T18:40:33Z","pushedAt":"2019-09-27T17:21:43Z","archived":true,"owner":{"login":"sstephenson","name":"Sam Stephenson","type":"User","url":"https://github.com/sstephenson","location":"Ciudad de México","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-09"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOGyg6PA","name":"onboarding-github-launchx","nameWithOwner":"LaunchX-InnovaccionVirtual/onboarding-github-launchx","url":"https://github.com/LaunchX-InnovaccionVirtual/onboarding-github-launchx","description":"Cómo ingresar a la organización de Launch X by Innovacción Virtual","stars":397,"forks":114,"primaryLanguage":null,"license":null,"createdAt":"2022-02-04T16:37:58Z","pushedAt":"2022-09-18T20:37:54Z","archived":false,"owner":{"login":"LaunchX-InnovaccionVirtual","name":"Launch X","type":"Organization","url":"https://github.com/LaunchX-InnovaccionVirtual","location":"Mexico","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-07"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxNDg3MTU4Mw==","name":"DHSmartScreenshot","nameWithOwner":"davidman/DHSmartScreenshot","url":"https://github.com/davidman/DHSmartScreenshot","description":"UITableView/UIScrollView Category to get really easy, smart and instant screenshot images like no other library out there for iOS 5+ devices.","stars":395,"forks":66,"primaryLanguage":"Objective-C","license":{"spdxId":"MIT"},"createdAt":"2013-12-02T18:57:17Z","pushedAt":"2017-02-14T06:44:40Z","archived":false,"owner":{"login":"davidman","name":"davidman","type":"User","url":"https://github.com/davidman","location":"Mexico City","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-07"}
 ],
-"contentHash": "ce46b672fc2ae713",
-"updatedAt": "2026-12-09T00:49:36.339Z",
+"contentHash": "a6fe5223ff39f48e",
+"updatedAt": "2026-12-09T11:55:56.258Z",
 "verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-09T00:49:36.339Z"
+"generatedAt": "2026-12-09T11:55:56.258Z"
 }

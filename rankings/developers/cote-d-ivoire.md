@@ -387,31 +387,31 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/itsketii"><img src="https://avatars.githubusercontent.com/u/260279161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsketii"><b>Kouadio Ketsia Marie-Aude Affoua</b></a><br><sub>&#64;itsketii</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">29</td>
+<td><sub>Grand-Bassam, Côte d&#39;Ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/moussaDoumbia9219"><img src="https://avatars.githubusercontent.com/u/16326130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moussaDoumbia9219"><b>Moussa Doumbia</b></a><br><sub>&#64;moussaDoumbia9219</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">87</td>
 <td><sub>Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/Centonni"><img src="https://avatars.githubusercontent.com/u/1955872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Centonni"><b>Komi Serge Innocent</b></a><br><sub>&#64;Centonni</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">43</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/alban-okoby"><img src="https://avatars.githubusercontent.com/u/77627170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alban-okoby"><b>CerveauPlus</b></a><br><sub>&#64;alban-okoby</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">101</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/itsketii"><img src="https://avatars.githubusercontent.com/u/260279161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsketii"><b>Kouadio Ketsia Marie-Aude Affoua</b></a><br><sub>&#64;itsketii</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">29</td>
-<td><sub>Grand-Bassam, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>

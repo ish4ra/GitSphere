@@ -5,7 +5,7 @@
 "country": {"code":"BO","name":"Bolivia","slug":"bolivia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":91,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":15,"candidates":20,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":125,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":91,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":10,"candidates":20,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":125,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOGr3TSA","name":"sol","nameWithOwner":"ospfranco/sol","url":"https://github.com/ospfranco/sol","description":"MacOS launcher & command palette","stars":3240,"forks":199,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2022-01-16T19:08:40Z","pushedAt":"2026-12-01T10:31:49Z","archived":false,"owner":{"login":"ospfranco","name":"Oscar Franco","type":"User","url":"https://github.com/ospfranco","location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyODYzMjgxODY=","name":"qobuz-dl","nameWithOwner":"vitiko98/qobuz-dl","url":"https://github.com/vitiko98/qobuz-dl","description":"A complete Lossless and Hi-Res music downloader for Qobuz","stars":2434,"forks":320,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-08-09T22:39:40Z","pushedAt":"2025-07-19T03:04:07Z","archived":false,"owner":{"login":"vitiko98","name":"Vitiko","type":"User","url":"https://github.com/vitiko98","location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"},
@@ -28,8 +28,8 @@
   {"rank":19,"id":"R_kgDOK9Ybqw","name":"cmp-dotenv","nameWithOwner":"SergioRibera/cmp-dotenv","url":"https://github.com/SergioRibera/cmp-dotenv","description":"cmp import and use all environment variables from .env.* and system","stars":93,"forks":1,"primaryLanguage":"Lua","license":{"spdxId":"GPL-2.0"},"createdAt":"2023-12-25T01:47:53Z","pushedAt":"2024-06-05T21:42:25Z","archived":false,"owner":{"login":"SergioRibera","name":"Sergio Alejandro Ribera Costa","type":"User","url":"https://github.com/SergioRibera","location":"Santa Cruz de la Sierra, Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-08"},
   {"rank":20,"id":"R_kgDORTb71w","name":"go-siat","nameWithOwner":"ron86i/go-siat","url":"https://github.com/ron86i/go-siat","description":"Go SDK for integration with the Integrated Tax Administration System (SIAT).","stars":91,"forks":29,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2026-02-18T21:59:44Z","pushedAt":"2026-11-17T16:44:00Z","archived":false,"owner":{"login":"ron86i","name":"Ronaldo Rua","type":"User","url":"https://github.com/ron86i","location":"Tarija, Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-09"}
 ],
-"contentHash": "567f6a204f40ee03",
-"updatedAt": "2026-12-09T00:49:36.339Z",
+"contentHash": "973861c29acb2a72",
+"updatedAt": "2026-12-09T11:55:56.258Z",
 "verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-09T00:49:36.339Z"
+"generatedAt": "2026-12-09T11:55:56.258Z"
 }

@@ -5,7 +5,7 @@
 "country": {"code":"MY","name":"Malaysia","slug":"malaysia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":268,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":104,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":155,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":268,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":84,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":155,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOPctHXQ","name":"LunaTV","nameWithOwner":"MoonTechLab/LunaTV","url":"https://github.com/MoonTechLab/LunaTV","description":"本项目采用 CC BY-NC-SA 协议，禁止任何商业化行为，任何衍生项目必须保留本项目地址并以相同协议开源","stars":11080,"forks":9335,"primaryLanguage":"TypeScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2025-08-12T13:59:33Z","pushedAt":"2026-09-10T07:57:24Z","archived":false,"owner":{"login":"MoonTechLab","name":"MoonTechLab","type":"Organization","url":"https://github.com/MoonTechLab","location":"Malaysia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-09"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTQ2Mjk3NTE=","name":"Stock-Prediction-Models","nameWithOwner":"huseinzol05/Stock-Prediction-Models","url":"https://github.com/huseinzol05/Stock-Prediction-Models","description":"Gathers machine learning and deep learning models for Stock forecasting including trading bots and simulations","stars":9523,"forks":3048,"primaryLanguage":"Jupyter Notebook","license":{"spdxId":"Apache-2.0"},"createdAt":"2017-12-18T10:49:59Z","pushedAt":"2023-04-16T22:03:47Z","archived":true,"owner":{"login":"huseinzol05","name":"HUSEIN ZOLKEPLI","type":"User","url":"https://github.com/huseinzol05","location":"Kedah, Malaysia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-09"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyNTAzMjk3NzQ=","name":"JSScanner","nameWithOwner":"dark-warlord14/JSScanner","url":"https://github.com/dark-warlord14/JSScanner","description":"You can read the writeup on this script here","stars":269,"forks":63,"primaryLanguage":"Shell","license":null,"createdAt":"2020-03-26T17:44:04Z","pushedAt":"2020-07-12T07:25:28Z","archived":false,"owner":{"login":"dark-warlord14","name":null,"type":"User","url":"https://github.com/dark-warlord14","location":"Malaysia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzOTc5MTM1MDc=","name":"Portfolio-Guide","nameWithOwner":"katiehuangx/Portfolio-Guide","url":"https://github.com/katiehuangx/Portfolio-Guide","description":"A guide and summary to my projects and case studies.","stars":268,"forks":100,"primaryLanguage":null,"license":null,"createdAt":"2021-08-19T11:05:00Z","pushedAt":"2024-04-03T03:24:49Z","archived":false,"owner":{"login":"katiehuangx","name":"Katie Huang","type":"User","url":"https://github.com/katiehuangx","location":"Malaysia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"}
 ],
-"contentHash": "42848fd3f9c9f4d6",
-"updatedAt": "2026-12-09T00:49:36.339Z",
+"contentHash": "209bcbba6e313539",
+"updatedAt": "2026-12-09T11:55:56.258Z",
 "verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-09T00:49:36.339Z"
+"generatedAt": "2026-12-09T11:55:56.258Z"
 }

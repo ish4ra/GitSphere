@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/RO.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/RO.json">JSON</a> |
 
 </div>
 
@@ -129,29 +129,29 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/danburzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danburzo/percollate"><b>danburzo/percollate</b></a><br><sub>A command-line tool to turn web pages into readable PDF, EPUB, HTML, or Markdown docs.</sub></td>
-<td align="right"><b>4,701</b></td>
+<td align="right"><b>4,703</b></td>
 <td align="right">175</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/vue-bits"><b>DavidHDev/vue-bits</b></a><br><sub>An open source collection of animated, interactive &amp; fully customizable Vue components for building stunning, memorable…</sub></td>
-<td align="right"><b>4,690</b></td>
-<td align="right">185</td>
+<td align="right"><b>4,702</b></td>
+<td align="right">186</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/wmariuss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wmariuss/awesome-devops"><b>wmariuss/awesome-devops</b></a><br><sub>A curated list of awesome DevOps platforms, tools, practices and resources</sub></td>
-<td align="right"><b>4,478</b></td>
-<td align="right">1,087</td>
+<td align="right"><b>4,484</b></td>
+<td align="right">1,094</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/alexandru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexandru/scala-best-practices"><b>alexandru/scala-best-practices</b></a><br><sub>A collection of Scala best practices</sub></td>
-<td align="right"><b>4,342</b></td>
-<td align="right">608</td>
+<td align="right"><b>4,343</b></td>
+<td align="right">607</td>
 <td>—</td>
 </tr>
 <tr>

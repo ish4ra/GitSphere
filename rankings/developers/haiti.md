@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/eddo4life"><img src="https://avatars.githubusercontent.com/u/92237004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddo4life"><b>Boaz E.C Theodoris</b></a><br><sub>&#64;eddo4life</sub></td>
-<td align="right"><b>24</b></td>
+<td align="right"><b>25</b></td>
 <td align="right">30</td>
 <td><sub>Delmas, Haiti</sub></td>
 </tr>
@@ -732,7 +732,7 @@
 <td align="right">102</td>
 <td><a href="https://github.com/estinvilclivince"><img src="https://avatars.githubusercontent.com/u/95936212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/estinvilclivince"><b>Clivince Estinvil</b></a><br><sub>&#64;estinvilclivince</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">30</td>
+<td align="right">33</td>
 <td><sub>Port-au-prince ,Haiti</sub></td>
 </tr>
 <tr>
@@ -2454,7 +2454,7 @@
 <td align="right">348</td>
 <td><a href="https://github.com/kendybichotte"><img src="https://avatars.githubusercontent.com/u/243031940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kendybichotte"><b>kendybichotte</b></a><br><sub>&#64;kendybichotte</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><sub>Jacmel, Haiti</sub></td>
 </tr>
 <tr>

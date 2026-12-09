@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/KR.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/KR.json">JSON</a> |
 
 </div>
 
@@ -303,24 +303,24 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><img src="https://github.com/jiwoochris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiwoochris/artex-global"><b>jiwoochris/artex-global</b></a><br><sub>Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to K…</sub></td>
+<td align="right"><b>6,173</b></td>
+<td align="right">4,480</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/taki0112.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/taki0112/UGATIT"><b>taki0112/UGATIT</b></a><br><sub>Official Tensorflow implementation of U-GAT-IT: Unsupervised Generative Attentional Networks with Adaptive Layer-Instan…</sub></td>
 <td align="right"><b>6,103</b></td>
 <td align="right">1,003</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/naver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naver/billboard.js"><b>naver/billboard.js</b></a><br><sub>📊 Re-usable, easy interface JavaScript chart library based on D3.js, with SVG and Canvas rendering support</sub></td>
 <td align="right"><b>6,032</b></td>
 <td align="right">363</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><img src="https://github.com/jiwoochris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiwoochris/artex-global"><b>jiwoochris/artex-global</b></a><br><sub>Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to K…</sub></td>
-<td align="right"><b>6,006</b></td>
-<td align="right">4,399</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/Bing-su.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bing-su/adetailer"><b>Bing-su/adetailer</b></a><br><sub>Auto detecting, masking and inpainting with detection model.</sub></td>
-<td align="right"><b>4,802</b></td>
+<td align="right"><b>4,804</b></td>
 <td align="right">397</td>
 <td>Python</td>
 </tr>
@@ -445,27 +445,27 @@
 <td align="right">61</td>
 <td><img src="https://github.com/Kyubyong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kyubyong/transformer"><b>Kyubyong/transformer</b></a><br><sub>A TensorFlow Implementation of the Transformer: Attention Is All You Need</sub></td>
 <td align="right"><b>4,476</b></td>
-<td align="right">1,303</td>
+<td align="right">1,304</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/brave-people.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brave-people/brave-tech-interview"><b>brave-people/brave-tech-interview</b></a><br><sub>🙋 핵심을 질문하다. 그리고 용감하게 대답하다. 국내 IT기업부터 실리콘밸리까지 &quot;현직자가 해설해주는 기술면접&quot;</sub></td>
-<td align="right"><b>4,474</b></td>
+<td align="right"><b>4,471</b></td>
 <td align="right">308</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/bryandlee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryandlee/animegan2-pytorch"><b>bryandlee/animegan2-pytorch</b></a><br><sub>PyTorch implementation of AnimeGANv2</sub></td>
-<td align="right"><b>4,452</b></td>
-<td align="right">636</td>
+<td align="right"><b>4,453</b></td>
+<td align="right">635</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/devxoul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devxoul/Then"><b>devxoul/Then</b></a><br><sub>✨ Super sweet syntactic sugar for Swift initializers</sub></td>
-<td align="right"><b>4,399</b></td>
+<td align="right"><b>4,400</b></td>
 <td align="right">297</td>
 <td>Swift</td>
 </tr>

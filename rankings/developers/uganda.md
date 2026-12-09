@@ -136,14 +136,14 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/chardso"><img src="https://avatars.githubusercontent.com/u/71114711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chardso"><b>&#64;chardso (CTO hardware org)</b></a><br><sub>&#64;chardso</sub></td>
-<td align="right"><b>232</b></td>
+<td align="right"><b>233</b></td>
 <td align="right">94</td>
 <td><sub>Adjumani uganda</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/kbjude"><img src="https://avatars.githubusercontent.com/u/16952288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kbjude"><b>kbjude</b></a><br><sub>&#64;kbjude</sub></td>
-<td align="right"><b>214</b></td>
+<td align="right"><b>213</b></td>
 <td align="right">97</td>
 <td><sub>Kampala</sub></td>
 </tr>

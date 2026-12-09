@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/PT.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/PT.json">JSON</a> |
 
 </div>
 
@@ -115,14 +115,14 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/nunomaduro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunomaduro/collision"><b>nunomaduro/collision</b></a><br><sub>💥 Collision is a beautiful error reporting tool for command-line applications</sub></td>
-<td align="right"><b>4,660</b></td>
-<td align="right">188</td>
+<td align="right"><b>4,661</b></td>
+<td align="right">190</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/ultimate-react-course"><b>jonasschmedtmann/ultimate-react-course</b></a><br><sub>Starter files, final projects, and FAQ for my Ultimate React course</sub></td>
-<td align="right"><b>4,531</b></td>
+<td align="right"><b>4,533</b></td>
 <td align="right">2,859</td>
 <td>JavaScript</td>
 </tr>

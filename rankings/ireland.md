@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/IE.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/IE.json">JSON</a> |
 
 </div>
 
@@ -164,14 +164,14 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/tmoroney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tmoroney/auto-subs"><b>tmoroney/auto-subs</b></a><br><sub>On-device subtitle generation that connects directly to DaVinci Resolve, Premiere, and After Effects.</sub></td>
-<td align="right"><b>4,658</b></td>
+<td align="right"><b>4,667</b></td>
 <td align="right">337</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/python-socketio"><b>miguelgrinberg/python-socketio</b></a><br><sub>Mirror of https://code.miguelgrinberg.com/miguelgrinberg/python-socketio</sub></td>
-<td align="right"><b>4,371</b></td>
+<td align="right"><b>4,370</b></td>
 <td align="right">625</td>
 <td>Python</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/CZ.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/CZ.json">JSON</a> |
 
 </div>
 
@@ -207,13 +207,13 @@
 <td align="right">27</td>
 <td><img src="https://github.com/dvorka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvorka/hstr"><b>dvorka/hstr</b></a><br><sub>Bash and Zsh shell history TUI suggest box - easily view, navigate, search and manage your command history.</sub></td>
 <td align="right"><b>4,471</b></td>
-<td align="right">239</td>
+<td align="right">240</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/vslavik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vslavik/diff-pdf"><b>vslavik/diff-pdf</b></a><br><sub>A simple tool for visually comparing two PDF files</sub></td>
-<td align="right"><b>4,366</b></td>
+<td align="right"><b>4,371</b></td>
 <td align="right">267</td>
 <td>C++</td>
 </tr>

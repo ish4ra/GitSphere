@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **88** | 06 Dec 2026 | <a href="../data/CR.json">JSON</a> |
+| 🟡 Provisional | **89** | 06 Dec 2026 | <a href="../data/CR.json">JSON</a> |
 
 </div>
 
@@ -394,17 +394,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/datwaft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/datwaft/nvim.conf"><b>datwaft/nvim.conf</b></a><br><sub>datwaft&#39;s neovim configuration</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">5</td>
-<td>Lua</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><img src="https://github.com/richin13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/richin13/asdf-neovim"><b>richin13/asdf-neovim</b></a><br><sub>Neovim plugin for asdf version manager (https://github.com/asdf-vm/asdf) and mise (https://mise.jdx.dev/)</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">19</td>
 <td>Shell</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/datwaft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/datwaft/nvim.conf"><b>datwaft/nvim.conf</b></a><br><sub>datwaft&#39;s neovim configuration</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">5</td>
+<td>Lua</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -637,6 +637,13 @@
 <td align="right">30</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/skylartaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skylartaylor/cros-updates"><b>skylartaylor/cros-updates</b></a><br><sub>A modern, fast, and accessible website for tracking Chrome OS version updates, recovery images, and device information.</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">14</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -645,7 +652,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 90 stars; 88 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 88 stars; 89 attributed candidates are tracked.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

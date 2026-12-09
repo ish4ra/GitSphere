@@ -108,8 +108,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/radzenhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/radzenhq/radzen-blazor"><b>radzenhq/radzen-blazor</b></a><br><sub>Radzen Blazor is the most sophisticated free UI component library for Blazor: 155+ native components including DataGrid…</sub></td>
-<td align="right"><b>4,395</b></td>
-<td align="right">967</td>
+<td align="right"><b>4,394</b></td>
+<td align="right">965</td>
 <td>C#</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/NL.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/NL.json">JSON</a> |
 
 </div>
 
@@ -668,49 +668,49 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/embedpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/embedpdf/embed-pdf-viewer"><b>embedpdf/embed-pdf-viewer</b></a><br><sub>A PDF viewer that seamlessly integrates with any JavaScript project</sub></td>
-<td align="right"><b>4,708</b></td>
-<td align="right">346</td>
+<td align="right"><b>4,717</b></td>
+<td align="right">349</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/tomlooman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomlooman/ActionRoguelike"><b>tomlooman/ActionRoguelike</b></a><br><sub>Project Orion - Co-op Action Roguelike in Unreal Engine C++</sub></td>
-<td align="right"><b>4,684</b></td>
-<td align="right">830</td>
-<td>C++</td>
+<td><img src="https://github.com/JetBrains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JetBrains/koog"><b>JetBrains/koog</b></a><br><sub>Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents acros…</sub></td>
+<td align="right"><b>4,691</b></td>
+<td align="right">524</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/JetBrains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JetBrains/koog"><b>JetBrains/koog</b></a><br><sub>Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents acros…</sub></td>
-<td align="right"><b>4,683</b></td>
-<td align="right">522</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/tomlooman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomlooman/ActionRoguelike"><b>tomlooman/ActionRoguelike</b></a><br><sub>Project Orion - Co-op Action Roguelike in Unreal Engine C++</sub></td>
+<td align="right"><b>4,686</b></td>
+<td align="right">831</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/pythonguis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pythonguis/pythonguis-examples"><b>pythonguis/pythonguis-examples</b></a><br><sub>Build desktop apps built with Python. Examples for PyQt6, PySide6, Flet, DearPyGUI, Kivy, NiceGUI, Streamlit, Tkinter,…</sub></td>
-<td align="right"><b>4,648</b></td>
+<td align="right"><b>4,653</b></td>
 <td align="right">1,126</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/francisrstokes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francisrstokes/super-expressive"><b>francisrstokes/super-expressive</b></a><br><sub>🦜 Super Expressive is a zero-dependency JavaScript library for building regular expressions in (almost) natural langua…</sub></td>
-<td align="right"><b>4,604</b></td>
+<td align="right"><b>4,603</b></td>
 <td align="right">136</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/trifectatechfoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trifectatechfoundation/sudo-rs"><b>trifectatechfoundation/sudo-rs</b></a><br><sub>A safety oriented and memory safe implementation of sudo and su</sub></td>
-<td align="right"><b>4,532</b></td>
-<td align="right">193</td>
+<td align="right"><b>4,533</b></td>
+<td align="right">195</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/JetBrains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JetBrains/fernflower"><b>JetBrains/fernflower</b></a><br><sub>Decompiler from Java bytecode to Java, used in IntelliJ IDEA.</sub></td>
-<td align="right"><b>4,462</b></td>
+<td align="right"><b>4,461</b></td>
 <td align="right">731</td>
 <td>Java</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4,425 stars; 150 attributed candidates are tracked.
-- 116 multi-repository owners are queued for expansion.
+- 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/react-native-template-obytes"><b>obytes/react-native-template-obytes</b></a><br><sub>📱 A template for your next React Native project: Expo, PNPM, TypeScript, TailwindCSS, Husky, EAS, GitHub Actions, Env…</sub></td>
-<td align="right"><b>4,388</b></td>
-<td align="right">686</td>
+<td align="right"><b>4,392</b></td>
+<td align="right">685</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -282,17 +282,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/UAC-Escaper"><b>NYAN-x-CAT/UAC-Escaper</b></a><br><sub>Escalation / Bypass Windows UAC</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">42</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/MoathOthman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoathOthman/MOLH"><b>MoathOthman/MOLH</b></a><br><sub>Localization helper for iOS apps mainly focusing on the LTR/RTL issue</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">37</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/UAC-Escaper"><b>NYAN-x-CAT/UAC-Escaper</b></a><br><sub>Escalation / Bypass Windows UAC</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">42</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">40</td>

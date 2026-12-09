@@ -149,31 +149,31 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/Shatlyk1011"><img src="https://avatars.githubusercontent.com/u/90685859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shatlyk1011"><b>Shatlyk</b></a><br><sub>&#64;Shatlyk1011</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">0</td>
+<td><sub>Turkmenabat</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/atageldi194229"><img src="https://avatars.githubusercontent.com/u/75357565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atageldi194229"><b>Atageldi</b></a><br><sub>&#64;atageldi194229</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">48</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
-<td><a href="https://github.com/Shatlyk1011"><img src="https://avatars.githubusercontent.com/u/90685859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shatlyk1011"><b>Shatlyk</b></a><br><sub>&#64;Shatlyk1011</sub></td>
+<td align="right">21</td>
+<td><a href="https://github.com/MerdanDev"><img src="https://avatars.githubusercontent.com/u/70772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MerdanDev"><b>Merdan Atamyradow</b></a><br><sub>&#64;MerdanDev</sub></td>
 <td align="right"><b>63</b></td>
-<td align="right">0</td>
-<td><sub>Turkmenabat</sub></td>
+<td align="right">22</td>
+<td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/ezzhood"><img src="https://avatars.githubusercontent.com/u/82883090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezzhood"><b>Eziz</b></a><br><sub>&#64;ezzhood</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">23</td>
 <td><sub>Ashgabat,Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/MerdanDev"><img src="https://avatars.githubusercontent.com/u/70772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MerdanDev"><b>Merdan Atamyradow</b></a><br><sub>&#64;MerdanDev</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">22</td>
-<td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -494,7 +494,7 @@
 <td align="right">68</td>
 <td><a href="https://github.com/msoltanov"><img src="https://avatars.githubusercontent.com/u/9082494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msoltanov"><b>Mekan</b></a><br><sub>&#64;msoltanov</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">23</td>
+<td align="right">25</td>
 <td><sub>Ashgabat Turkmenistan</sub></td>
 </tr>
 <tr>

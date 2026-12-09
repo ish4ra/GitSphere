@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Adblock4limbo"><b>limbopro/Adblock4limbo</b></a><br><sub>毒奶去网页广告计划用户脚本 For Quantumult X &amp; Surge &amp; Shadowrocket &amp; Loon &amp; Stash &amp; 油猴 ；1.导航 2.通过 JS/CSS 移除特定网站网页广告 —— 搜索引擎（Bing/Goo…</sub></td>
-<td align="right"><b>4,598</b></td>
+<td align="right"><b>4,602</b></td>
 <td align="right">239</td>
 <td>JavaScript</td>
 </tr>

@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/open-apps"><b>tortuvshin/open-apps</b></a><br><sub>A curated, self-refreshing directory of real open-source application codebases - built for developers who want to learn…</sub></td>
-<td align="right"><b>4,516</b></td>
-<td align="right">878</td>
+<td align="right"><b>4,519</b></td>
+<td align="right">880</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -121,7 +121,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 94 stars; 13 attributed candidates are tracked.
-- 26 multi-repository owners are queued for expansion.
+- 19 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

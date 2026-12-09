@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 05 Dec 2026 | <a href="../data/UG.json">JSON</a> |
+| 🟡 Provisional | **25** | 06 Dec 2026 | <a href="../data/UG.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/plotnine"><b>has2k1/plotnine</b></a><br><sub>A Grammar of Graphics for Python</sub></td>
 <td align="right"><b>4,787</b></td>
-<td align="right">273</td>
+<td align="right">275</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -182,6 +182,20 @@
 <td align="right">27</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/mtvbrianking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mtvbrianking/laravel-xml"><b>mtvbrianking/laravel-xml</b></a><br><sub>Laravel XML support; middleware, response, and utilities.</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">10</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/jokamjohn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jokamjohn/bucket_api"><b>jokamjohn/bucket&#95;api</b></a><br><sub>API for the bucket list</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">37</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -190,8 +204,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 91 stars; 23 attributed candidates are tracked.
-- 71 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 88 stars; 25 attributed candidates are tracked.
+- 69 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

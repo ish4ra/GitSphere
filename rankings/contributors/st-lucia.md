@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **62** | 22 Nov 2026 | <a href="../../data/contributors/LC.json">JSON</a> |
+| 🟠 Stale | **64** | 22 Nov 2026 | <a href="../../data/contributors/LC.json">JSON</a> |
 
 </div>
 
@@ -556,7 +556,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/crispinblasse"><img src="https://avatars.githubusercontent.com/u/35371253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crispinblasse"><b>Crispin Blasse</b></a><br><sub>&#64;crispinblasse · 0 followers</sub></td>
+<td><a href="https://github.com/9y5t25kh47-svg"><img src="https://avatars.githubusercontent.com/u/285024514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/9y5t25kh47-svg"><b>Shera</b></a><br><sub>&#64;9y5t25kh47-svg · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -565,7 +565,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/sakib1646"><img src="https://avatars.githubusercontent.com/u/87639417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sakib1646"><b>tanvir</b></a><br><sub>&#64;sakib1646 · 0 followers</sub></td>
+<td><a href="https://github.com/bertrandwilson8644-design"><img src="https://avatars.githubusercontent.com/u/254190057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bertrandwilson8644-design"><b>Bertrand jervais Wilson</b></a><br><sub>&#64;bertrandwilson8644-design · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -574,6 +574,24 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/crispinblasse"><img src="https://avatars.githubusercontent.com/u/35371253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crispinblasse"><b>Crispin Blasse</b></a><br><sub>&#64;crispinblasse · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><a href="https://github.com/sakib1646"><img src="https://avatars.githubusercontent.com/u/87639417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sakib1646"><b>tanvir</b></a><br><sub>&#64;sakib1646 · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/uqjohart"><img src="https://avatars.githubusercontent.com/u/85085437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uqjohart"><b>Joshua Hartmann</b></a><br><sub>&#64;uqjohart · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -588,10 +606,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 140 of 205 discovered developers (65 awaiting measurement).
+- **Measured:** 144 of 206 discovered developers (62 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 15 of 30 in round 1.
+- **Location discovery:** term 18 of 30 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

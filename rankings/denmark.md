@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/DK.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/DK.json">JSON</a> |
 
 </div>
 
@@ -185,8 +185,8 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/cavi-au.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cavi-au/Consent-O-Matic"><b>cavi-au/Consent-O-Matic</b></a><br><sub>Browser extension that automatically fills out cookie popups based on your preferences</sub></td>
-<td align="right"><b>4,356</b></td>
-<td align="right">227</td>
+<td align="right"><b>4,361</b></td>
+<td align="right">226</td>
 <td>JavaScript</td>
 </tr>
 <tr>

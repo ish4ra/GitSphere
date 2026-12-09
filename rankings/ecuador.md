@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **80** | 06 Dec 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **82** | 06 Dec 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -471,17 +471,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/kiosk-satellite-ground-control"><b>jxlarrea/kiosk-satellite-ground-control</b></a><br><sub>Ground Control is a companion service for Kiosk Satellite. It runs on a computer or server in your home and handles the…</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/TaurusOmar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TaurusOmar/reconbulk"><b>TaurusOmar/reconbulk</b></a><br><sub>Automated Subdomain Enumeration and Scanning Tool</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">19</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/kiosk-satellite-ground-control"><b>jxlarrea/kiosk-satellite-ground-control</b></a><br><sub>Ground Control is a companion service for Kiosk Satellite. It runs on a computer or server in your home and handles the…</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">1</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -581,6 +581,20 @@
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/Eddycrack864.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eddycrack864/UVR5-NO-UI"><b>Eddycrack864/UVR5-NO-UI</b></a><br><sub>Ultimate Vocal Remover CLI type for Google Colab</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">16</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/YartexBot-MD"><b>GataNina-Li/YartexBot-MD</b></a><br><sub>✨️YartexBot-MD, Bot hecho por fans para fans.</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">166</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -589,8 +603,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 92 stars; 80 attributed candidates are tracked.
-- 15 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 88 stars; 82 attributed candidates are tracked.
+- 6 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

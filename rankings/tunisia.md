@@ -647,7 +647,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/azizamari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azizamari/Ncodi"><b>azizamari/Ncodi</b></a><br><sub>Tunisian Programming Language, Ncodi - Code in your own words.</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">11</td>
 <td>C#</td>
 </tr>
@@ -669,7 +669,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/youssefbennour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youssefbennour/AspNetCore.Starter"><b>youssefbennour/AspNetCore.Starter</b></a><br><sub>A modular-monolith ASP.NET Core starter inspired by Evolutionary-architecture</sub></td>
 <td align="right"><b>116</b></td>
-<td align="right">13</td>
+<td align="right">15</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 111 stars; 127 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 111 stars; 132 attributed candidates are tracked.
 - 66 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

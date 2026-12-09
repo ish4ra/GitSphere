@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/HK.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/HK.json">JSON</a> |
 
 </div>
 
@@ -409,28 +409,28 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/hunkim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hunkim/DeepLearningZeroToAll"><b>hunkim/DeepLearningZeroToAll</b></a><br><sub>TensorFlow Basic Tutorial Labs</sub></td>
-<td align="right"><b>4,477</b></td>
-<td align="right">2,584</td>
+<td align="right"><b>4,476</b></td>
+<td align="right">2,585</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/konsheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/konsheng/Sensitive-lexicon"><b>konsheng/Sensitive-lexicon</b></a><br><sub>一个持续更新的中文敏感词库，帮助开发者和内容审核者快速识别并过滤不当文本，即将迎来重大更新</sub></td>
-<td align="right"><b>4,432</b></td>
+<td align="right"><b>4,443</b></td>
 <td align="right">453</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/VectorSpaceLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VectorSpaceLab/OmniGen"><b>VectorSpaceLab/OmniGen</b></a><br><sub>OmniGen: Unified Image Generation. https://arxiv.org/pdf/2409.11340</sub></td>
-<td align="right"><b>4,343</b></td>
+<td align="right"><b>4,342</b></td>
 <td align="right">363</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ngalongc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ngalongc/bug-bounty-reference"><b>ngalongc/bug-bounty-reference</b></a><br><sub>Inspired by https://github.com/djadmin/awesome-bug-bounty, a list of bug bounty write-up that is categorized by the bug…</sub></td>
-<td align="right"><b>4,316</b></td>
+<td align="right"><b>4,317</b></td>
 <td align="right">1,023</td>
 <td>—</td>
 </tr>

@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/spreadpaper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spreadpaper/SpreadPaper"><b>spreadpaper/SpreadPaper</b></a><br><sub>macOS utility to spread one high resolution wallpaper over multiple monitors</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">9</td>
 <td>Swift</td>
 </tr>

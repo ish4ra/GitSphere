@@ -367,15 +367,6 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/bartalclementsen"><img src="https://avatars.githubusercontent.com/u/7447591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bartalclementsen"><b>Bartal Clementsen</b></a><br><sub>&#64;bartalclementsen · 1 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/TheRealZekre"><img src="https://avatars.githubusercontent.com/u/84916547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheRealZekre"><b>Signar Rasmussen</b></a><br><sub>&#64;TheRealZekre · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
@@ -384,10 +375,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/shishpt"><img src="https://avatars.githubusercontent.com/u/8984291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shishpt"><b>Shishir Patel</b></a><br><sub>&#64;shishpt · 7 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/bartalclementsen"><img src="https://avatars.githubusercontent.com/u/7447591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bartalclementsen"><b>Bartal Clementsen</b></a><br><sub>&#64;bartalclementsen · 1 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

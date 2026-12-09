@@ -555,29 +555,29 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/JoasASantos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoasASantos/REA-Prompts"><b>JoasASantos/REA-Prompts</b></a><br><sub>REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out of it, and clone or break down any prog…</sub></td>
+<td align="right"><b>4,637</b></td>
+<td align="right">797</td>
+<td>Batchfile</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/okfn-brasil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okfn-brasil/serenata-de-amor"><b>okfn-brasil/serenata-de-amor</b></a><br><sub>🕵 Artificial Intelligence for social control of public administration &#124; &#42;&#42;This repository does not receive frequent up…</sub></td>
 <td align="right"><b>4,632</b></td>
 <td align="right">654</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
-<td><img src="https://github.com/JoasASantos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoasASantos/REA-Prompts"><b>JoasASantos/REA-Prompts</b></a><br><sub>REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out of it, and clone or break down any prog…</sub></td>
-<td align="right"><b>4,594</b></td>
-<td align="right">793</td>
-<td>Batchfile</td>
-</tr>
-<tr>
 <td align="right">79</td>
 <td><img src="https://github.com/he4rt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/he4rt/4noobs"><b>he4rt/4noobs</b></a><br><sub>Repositório listando 4noobs de todas as categorias e funcionalidades possíveis.</sub></td>
-<td align="right"><b>4,403</b></td>
+<td align="right"><b>4,404</b></td>
 <td align="right">243</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/frontendbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frontendbr/forum"><b>frontendbr/forum</b></a><br><sub>Portando discussões para o GitHub Discussions</sub></td>
-<td align="right"><b>4,228</b></td>
+<td align="right"><b>4,227</b></td>
 <td align="right">223</td>
 <td>—</td>
 </tr>

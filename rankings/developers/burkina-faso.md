@@ -459,7 +459,7 @@
 <td align="right">63</td>
 <td><a href="https://github.com/Zeh-Eox"><img src="https://avatars.githubusercontent.com/u/181515642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeh-Eox"><b>Arnold Jonas CONVOLBO</b></a><br><sub>&#64;Zeh-Eox</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">22</td>
+<td align="right">14</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
@@ -2846,7 +2846,7 @@
 <td align="right">404</td>
 <td><a href="https://github.com/Ebenezer-09"><img src="https://avatars.githubusercontent.com/u/212261998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ebenezer-09"><b>BAKOUAN Yipenè Jean de Dieu Eben-Ezer</b></a><br><sub>&#64;Ebenezer-09</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><sub>Ouagadougou,Burkina Faso</sub></td>
 </tr>
 <tr>

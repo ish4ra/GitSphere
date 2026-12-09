@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/EE.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/EE.json">JSON</a> |
 
 </div>
 
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/s4kibs4mi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s4kibs4mi/java-developer-roadmap"><b>s4kibs4mi/java-developer-roadmap</b></a><br><sub>Roadmap to becoming a Java developer in 2026</sub></td>
-<td align="right"><b>4,551</b></td>
+<td align="right"><b>4,552</b></td>
 <td align="right">561</td>
 <td>Java</td>
 </tr>

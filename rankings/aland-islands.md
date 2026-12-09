@@ -65,17 +65,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><img src="https://github.com/rahulwagh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahulwagh/ansible-examples"><b>rahulwagh/ansible-examples</b></a></td>
+<td align="right"><b>117</b></td>
+<td align="right">405</td>
+<td>Jinja</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><img src="https://github.com/Sequoia-Theme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sequoia-Theme/vs-code"><b>Sequoia-Theme/vs-code</b></a><br><sub>Modern, elegant and different theme.</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">6</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><img src="https://github.com/rahulwagh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahulwagh/ansible-examples"><b>rahulwagh/ansible-examples</b></a></td>
-<td align="right"><b>116</b></td>
-<td align="right">404</td>
-<td>Jinja</td>
 </tr>
 <tr>
 <td align="right">9</td>

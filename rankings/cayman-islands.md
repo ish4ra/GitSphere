@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 06 Dec 2026 | <a href="../data/KY.json">JSON</a> |
+| 🟡 Provisional | **30** | 06 Dec 2026 | <a href="../data/KY.json">JSON</a> |
 
 </div>
 
@@ -224,6 +224,13 @@
 <td align="right">59</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/berachain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berachain/guides"><b>berachain/guides</b></a><br><sub>A demonstration of different contracts, languages, and libraries that work with Berachain EVM.</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">88</td>
+<td>Solidity</td>
+</tr>
 </tbody>
 </table>
 
@@ -232,9 +239,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 92 stars; 29 attributed candidates are tracked.
-- 58 multi-repository owners are queued for expansion.
-- **Location discovery:** term 13 of 67 in round 1.
+- **Cutoff:** the last listed repository has 88 stars; 30 attributed candidates are tracked.
+- 52 multi-repository owners are queued for expansion.
+- **Location discovery:** term 16 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

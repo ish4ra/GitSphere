@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **55** | 06 Dec 2026 | <a href="../data/VE.json">JSON</a> |
+| 🟡 Provisional | **56** | 06 Dec 2026 | <a href="../data/VE.json">JSON</a> |
 
 </div>
 
@@ -347,7 +347,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/Ezzz-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ezzz-dev/Nostalrius"><b>Ezzz-dev/Nostalrius</b></a> <sub>archived</sub><br><sub>Nostalrius is a 7.7 Tibia Clone Project based on The Forgotten Server 1.2 and CipSoft files.</sub></td>
 <td align="right"><b>113</b></td>
-<td align="right">81</td>
+<td align="right">82</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -406,6 +406,13 @@
 <td align="right">6</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/andresjosehr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andresjosehr/andresjosehr-portfolio"><b>andresjosehr/andresjosehr-portfolio</b></a><br><sub>I have developed this theme as a personal proyect. I have taked the inspiration (and basically all the design) from the…</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">63</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -414,8 +421,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 91 stars; 55 attributed candidates are tracked.
-- 48 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 88 stars; 56 attributed candidates are tracked.
+- 36 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **76** | 22 Nov 2026 | <a href="../../data/contributors/DJ.json">JSON</a> |
+| 🟠 Stale | **77** | 22 Nov 2026 | <a href="../../data/contributors/DJ.json">JSON</a> |
 
 </div>
 
@@ -682,7 +682,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/bouhinho42"><img src="https://avatars.githubusercontent.com/u/121486423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bouhinho42"><b>BOUH HOUSSEIN KAIREH</b></a><br><sub>&#64;bouhinho42 · 0 followers</sub></td>
+<td><a href="https://github.com/abdoulghanimahamoud-creator"><img src="https://avatars.githubusercontent.com/u/261171650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoulghanimahamoud-creator"><b>Abdougani MA</b></a><br><sub>&#64;abdoulghanimahamoud-creator · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -691,7 +691,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/leesaiid"><img src="https://avatars.githubusercontent.com/u/39569498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leesaiid"><b>Abdourahman Said</b></a><br><sub>&#64;leesaiid · 0 followers</sub></td>
+<td><a href="https://github.com/bouhinho42"><img src="https://avatars.githubusercontent.com/u/121486423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bouhinho42"><b>BOUH HOUSSEIN KAIREH</b></a><br><sub>&#64;bouhinho42 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -700,6 +700,15 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/leesaiid"><img src="https://avatars.githubusercontent.com/u/39569498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leesaiid"><b>Abdourahman Said</b></a><br><sub>&#64;leesaiid · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/said-abdo"><img src="https://avatars.githubusercontent.com/u/9466348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/said-abdo"><b>Said Abdourahman</b></a><br><sub>&#64;said-abdo · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -714,7 +723,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 163 of 203 discovered developers (40 awaiting measurement).
+- **Measured:** 168 of 203 discovered developers (35 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 19 of 37 in round 1.

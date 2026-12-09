@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Fuzzworth"><img src="https://avatars.githubusercontent.com/u/6101893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fuzzworth"><b>Nyangasi Mhozya</b></a><br><sub>&#64;Fuzzworth</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>244</b></td>
 <td align="right">47</td>
 <td><sub>Botswana</sub></td>
 </tr>

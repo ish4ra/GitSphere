@@ -5,12 +5,12 @@
 "country": {"code":"GN","name":"Guinea","slug":"guinea"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":100,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":97,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":76,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":100,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":95,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":76,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzNTQwNDA0MDA=","name":"Taluxi-Open-Source","nameWithOwner":"sitatec/Taluxi-Open-Source","url":"https://github.com/sitatec/Taluxi-Open-Source","description":"Open source uber-like apps (passenger/driver) built with Flutter","stars":100,"forks":49,"primaryLanguage":"Dart","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-04-02T14:18:38Z","pushedAt":"2024-06-16T20:10:00Z","archived":false,"owner":{"login":"sitatec","name":"Sita Bérété","type":"User","url":"https://github.com/sitatec","location":"Conakry, Guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-07"}
 ],
-"contentHash": "fc42b3fa96528bf9",
-"updatedAt": "2026-12-09T00:49:36.339Z",
+"contentHash": "3192d8b4d7d7f3ca",
+"updatedAt": "2026-12-09T11:55:56.258Z",
 "verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-09T00:49:36.339Z"
+"generatedAt": "2026-12-09T11:55:56.258Z"
 }

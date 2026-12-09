@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 06 Dec 2026 | <a href="../data/KH.json">JSON</a> |
+| 🟡 Provisional | **38** | 06 Dec 2026 | <a href="../data/KH.json">JSON</a> |
 
 </div>
 
@@ -266,6 +266,27 @@
 <td align="right">25</td>
 <td>HTML</td>
 </tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/invisal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/invisal/god_crypto"><b>invisal/god&#95;crypto</b></a><br><sub>Pure Javascript/Typescript Crypto Implementation for Deno. AES, RSA, HMAC, and TOTP</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">14</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/COPPSARY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/COPPSARY/Motify"><b>COPPSARY/Motify</b></a><br><sub>An AI-powered tool that lets businesses, agencies, and marketing teams create animated ads, product videos, and explain…</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">11</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/java-swing-school-management-dashboard"><b>DJ-Raven/java-swing-school-management-dashboard</b></a></td>
+<td align="right"><b>88</b></td>
+<td align="right">30</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -274,7 +295,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 91 stars; 35 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 88 stars; 38 attributed candidates are tracked.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

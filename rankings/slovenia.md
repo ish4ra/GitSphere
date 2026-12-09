@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AndrewStetsenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrewStetsenko/tech-jobs-with-relocation"><b>AndrewStetsenko/tech-jobs-with-relocation</b></a><br><sub>All-in-one guide to getting a tech job abroad 🌎</sub></td>
-<td align="right"><b>4,609</b></td>
-<td align="right">477</td>
+<td align="right"><b>4,611</b></td>
+<td align="right">478</td>
 <td>—</td>
 </tr>
 <tr>

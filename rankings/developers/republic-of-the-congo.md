@@ -317,38 +317,38 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/robland"><img src="https://avatars.githubusercontent.com/u/30968655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robland"><b>Léon R.</b></a><br><sub>&#64;robland</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">14</td>
-<td><sub>Brazzaville, République du Congo</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/elikyalk"><img src="https://avatars.githubusercontent.com/u/51304595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elikyalk"><b>Elikya LEMENDE</b></a><br><sub>&#64;elikyalk</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td><sub>Congo DR</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/SedeoLeos"><img src="https://avatars.githubusercontent.com/u/88974755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SedeoLeos"><b>Slaega</b></a><br><sub>&#64;SedeoLeos</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">104</td>
 <td><sub>Brazzaville congo</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/EtienneSelem"><img src="https://avatars.githubusercontent.com/u/100324689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EtienneSelem"><b>EtienneSelem</b></a><br><sub>&#64;EtienneSelem</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">21</td>
 <td><sub>Congo DR</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/RICKOLLAS12"><img src="https://avatars.githubusercontent.com/u/192689209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RICKOLLAS12"><b>rick ollas</b></a><br><sub>&#64;RICKOLLAS12</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">20</td>
 <td><sub>Republic of the Congo</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/robland"><img src="https://avatars.githubusercontent.com/u/30968655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robland"><b>Léon R.</b></a><br><sub>&#64;robland</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">15</td>
+<td><sub>Brazzaville, République du Congo</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>

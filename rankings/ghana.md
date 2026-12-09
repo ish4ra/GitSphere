@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **50** | 06 Dec 2026 | <a href="../data/GH.json">JSON</a> |
+| 🟡 Provisional | **52** | 06 Dec 2026 | <a href="../data/GH.json">JSON</a> |
 
 </div>
 
@@ -366,10 +366,24 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/eyedol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyedol/tools"><b>eyedol/tools</b></a><br><sub>Little codes here and there to automate some of my boring daily routines and configurations</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">46</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/ernest19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ernest19/Geospatial_Developers"><b>ernest19/Geospatial&#95;Developers</b></a></td>
 <td align="right"><b>90</b></td>
 <td align="right">18</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/mangobase"><b>blackmann/mangobase</b></a><br><sub>Low-code Javascript backend framework 🥭</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">16</td>
+<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -379,8 +393,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 90 stars; 50 attributed candidates are tracked.
-- 1 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 88 stars; 52 attributed candidates are tracked.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

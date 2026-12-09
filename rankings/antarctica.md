@@ -654,22 +654,22 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/infinity-core"><b>pancakeswap/infinity-core</b></a></td>
-<td align="right"><b>115</b></td>
-<td align="right">120</td>
+<td align="right"><b>116</b></td>
+<td align="right">121</td>
 <td>Solidity</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/homebrew-tap"><b>ublue-os/homebrew-tap</b></a></td>
 <td align="right"><b>113</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bluefin-lts"><b>ublue-os/bluefin-lts</b></a><br><sub>Bluefin LTS, built on CentOS with bootc</sub></td>
 <td align="right"><b>112</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 104 stars; 114 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 104 stars; 116 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

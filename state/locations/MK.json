@@ -6,9 +6,9 @@
 "terms": {"count":142,"fingerprint":"142:4b57df91"},
 "termIndex": 1,
 "specIndex": 0,
-"active": {"term":"Macedonia","kind":"users","queue":[{"metric":[195313,390625],"created":null,"cursor":null,"page":1},{"metric":[0,195312],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-30T11:45:32.161Z","stats":{"splits":9,"leaves":8,"pages":8}},
+"active": {"term":"Macedonia","kind":"users","queue":[{"metric":[24415,48828],"created":null,"cursor":null,"page":1},{"metric":[0,24414],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-30T11:45:32.161Z","stats":{"splits":12,"leaves":11,"pages":11}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":36,"pages":27,"accounts":876},
+"stats": {"requests":42,"pages":30,"accounts":876},
 "updatedAt": "2026-11-30T11:45:32.161Z"
 }

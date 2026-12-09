@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/TW.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/TW.json">JSON</a> |
 
 </div>
 
@@ -220,14 +220,14 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/vinta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinta/pangu.js"><b>vinta/pangu.js</b></a><br><sub>Opinionated paranoid text spacing in JavaScript, with on-device AI semantic judgment</sub></td>
-<td align="right"><b>4,868</b></td>
-<td align="right">318</td>
+<td align="right"><b>4,875</b></td>
+<td align="right">320</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/tomchentw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomchentw/react-google-maps"><b>tomchentw/react-google-maps</b></a><br><sub>React.js Google Maps integration component</sub></td>
-<td align="right"><b>4,622</b></td>
+<td align="right"><b>4,621</b></td>
 <td align="right">917</td>
 <td>JavaScript</td>
 </tr>

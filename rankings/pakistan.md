@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/PK.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/PK.json">JSON</a> |
 
 </div>
 
@@ -185,57 +185,57 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/ShopifyAutoAuth"><b>AhmadHassan-BTed/ShopifyAutoAuth</b></a><br><sub>Enterprise-grade Shopify Admin API authentication adapter — OAuth 2.0 Client Credentials Grant with automatic token ref…</sub></td>
-<td align="right"><b>4,666</b></td>
+<td align="right"><b>4,656</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/FormFilla"><b>AhmadHassan-BTed/FormFilla</b></a><br><sub>About A local-first browser extension that fills job-application forms from local JSON profile data and files. Matches…</sub></td>
-<td align="right"><b>4,627</b></td>
+<td align="right"><b>4,621</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/ThreadRace"><b>AhmadHassan-BTed/ThreadRace</b></a><br><sub>Quantifying the pulse of parallelism: A C++ concurrency telemetry framework measuring the human-perceived efficiency of…</sub></td>
-<td align="right"><b>4,626</b></td>
+<td align="right"><b>4,616</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/CoDiver"><b>AhmadHassan-BTed/CoDiver</b></a><br><sub>An advanced, unified platform for code quality, architectural metrics, and Agile analytics. Features Python AST parsing…</sub></td>
-<td align="right"><b>4,624</b></td>
+<td align="right"><b>4,614</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/MotionShot"><b>AhmadHassan-BTed/MotionShot</b></a><br><sub>Camera app that freezes fast motion sequences into a single stroboscopic photo; powered by on-device computer vision, 2…</sub></td>
-<td align="right"><b>4,603</b></td>
+<td align="right"><b>4,595</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Noria"><b>AhmadHassan-BTed/Noria</b></a><br><sub>An agentic extractor for messaging platforms. Noria receives messages &amp; URLs via chat; scrapes web data to evaluate the…</sub></td>
-<td align="right"><b>4,602</b></td>
+<td align="right"><b>4,592</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/LichArch"><b>AhmadHassan-BTed/LichArch</b></a><br><sub>Hyper-optimized dark theme suite, native KWin gesture engine, and automated setup launcher for KDE Plasma 6 on Arch Lin…</sub></td>
-<td align="right"><b>4,578</b></td>
+<td align="right"><b>4,569</b></td>
 <td align="right">0</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/haris-musa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haris-musa/excel-mcp-server"><b>haris-musa/excel-mcp-server</b></a><br><sub>Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files with charts, PivotTables, slicers and form…</sub></td>
-<td align="right"><b>4,405</b></td>
-<td align="right">500</td>
+<td align="right"><b>4,415</b></td>
+<td align="right">503</td>
 <td>Python</td>
 </tr>
 <tr>

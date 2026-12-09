@@ -83,13 +83,13 @@
   {"rank":74,"id":"U_kgDODb8pBg","login":"kingblad","name":"King","url":"https://github.com/kingblad","avatarUrl":"https://avatars.githubusercontent.com/u/230631686?s=80&v=4","followers":0,"publicRepos":0,"location":"Guyane française","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
   {"rank":75,"id":"MDQ6VXNlcjc1MDc5MTA1","login":"mandre973","name":null,"url":"https://github.com/mandre973","avatarUrl":"https://avatars.githubusercontent.com/u/75079105?s=80&v=4","followers":0,"publicRepos":0,"location":"Cayenne (French Guiana)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-09"},
   {"rank":76,"id":"MDQ6VXNlcjkxMzg4ODg4","login":"Quichayucci-Cocotte","name":"Quichayucci Cocotte","url":"https://github.com/Quichayucci-Cocotte","avatarUrl":"https://avatars.githubusercontent.com/u/91388888?s=80&v=4","followers":0,"publicRepos":0,"location":"Kourou, Guyane française","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-09"},
-  {"rank":77,"id":"U_kgDOB3A0HQ","login":"sbreleur","name":"Stann","url":"https://github.com/sbreleur","avatarUrl":"https://avatars.githubusercontent.com/u/124793885?s=80&v=4","followers":0,"publicRepos":0,"location":"French Guiana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
-  {"rank":78,"id":"U_kgDODZ1JKA","login":"SkyLane973","name":"SkyLane","url":"https://github.com/SkyLane973","avatarUrl":"https://avatars.githubusercontent.com/u/228411688?s=80&v=4","followers":0,"publicRepos":0,"location":"Kourou, French Guiana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-01"},
-  {"rank":79,"id":"MDQ6VXNlcjI5ODM2MjA4","login":"t-launay","name":"Thierry Launay","url":"https://github.com/t-launay","avatarUrl":"https://avatars.githubusercontent.com/u/29836208?s=80&v=4","followers":0,"publicRepos":0,"location":"Cayenne, French Guiana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-01"},
-  {"rank":80,"id":"U_kgDODniKUg","login":"ygparker11-sys","name":"YG parker","url":"https://github.com/ygparker11-sys","avatarUrl":"https://avatars.githubusercontent.com/u/242780754?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint-Laurent-du-Maroni, Guyane française","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-01"}
+  {"rank":77,"id":"U_kgDOB3A0HQ","login":"sbreleur","name":"Stann","url":"https://github.com/sbreleur","avatarUrl":"https://avatars.githubusercontent.com/u/124793885?s=80&v=4","followers":0,"publicRepos":0,"location":"French Guiana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
+  {"rank":78,"id":"U_kgDODZ1JKA","login":"SkyLane973","name":"SkyLane","url":"https://github.com/SkyLane973","avatarUrl":"https://avatars.githubusercontent.com/u/228411688?s=80&v=4","followers":0,"publicRepos":0,"location":"Kourou, French Guiana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-09"},
+  {"rank":79,"id":"MDQ6VXNlcjI5ODM2MjA4","login":"t-launay","name":"Thierry Launay","url":"https://github.com/t-launay","avatarUrl":"https://avatars.githubusercontent.com/u/29836208?s=80&v=4","followers":0,"publicRepos":0,"location":"Cayenne, French Guiana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-09"},
+  {"rank":80,"id":"U_kgDODniKUg","login":"ygparker11-sys","name":"YG parker","url":"https://github.com/ygparker11-sys","avatarUrl":"https://avatars.githubusercontent.com/u/242780754?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint-Laurent-du-Maroni, Guyane française","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-09"}
 ],
-"contentHash": "cc42d064d07569e2",
-"updatedAt": "2026-12-09T00:49:36.339Z",
-"verifiedOn": "2026-12-01",
-"generatedAt": "2026-12-09T00:49:36.339Z"
+"contentHash": "7a9dc8598bde42fe",
+"updatedAt": "2026-12-09T11:55:56.258Z",
+"verifiedOn": "2026-12-02",
+"generatedAt": "2026-12-09T11:55:56.258Z"
 }

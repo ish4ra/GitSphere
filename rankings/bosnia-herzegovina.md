@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **76** | 06 Dec 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **79** | 06 Dec 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -507,7 +507,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/C-REMO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/C-REMO/Obscure-IP-Obfuscator"><b>C-REMO/Obscure-IP-Obfuscator</b></a><br><sub>Simple script you can use to convert and obscure any IP address of any host.</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>112</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
@@ -553,6 +553,27 @@
 <td align="right">38</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/SamirHodzic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamirHodzic/ngx-snake"><b>SamirHodzic/ngx-snake</b></a><br><sub>Snake arcade game implemented in Angular 7</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">72</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/ribice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ribice/golang-swaggerui-example"><b>ribice/golang-swaggerui-example</b></a><br><sub>SwaggerUI generation example for Golang</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">16</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/code-forge-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-forge-io/Remix-Forge"><b>code-forge-io/Remix-Forge</b></a><br><sub>VS Code extension that allows you to generate configurable Remix code</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">7</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -561,7 +582,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 91 stars; 76 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 89 stars; 79 attributed candidates are tracked.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

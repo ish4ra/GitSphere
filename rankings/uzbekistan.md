@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **68** | 06 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **72** | 06 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -436,24 +436,24 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/MIMAXUZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MIMAXUZ/uzbekistan-regions-data"><b>MIMAXUZ/uzbekistan-regions-data</b></a><br><sub>Full Database of regions Uzbekistan available in JSON, SQL &amp; CSV Format All Regions, Districts &amp; Quarters with Latin, C…</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">71</td>
-<td>—</td>
+<td><img src="https://github.com/khan-umirzakoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khan-umirzakoff/Mole-GUI"><b>khan-umirzakoff/Mole-GUI</b></a><br><sub>Free, open-source Mac cleaner: a native SwiftUI app for Mole. Clean caches, uninstall apps and their leftovers, map you…</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">8</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/FROWNINGdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FROWNINGdev/orm-lens"><b>FROWNINGdev/orm-lens</b></a><br><sub>ER diagrams, N+1 detection, schema drift &amp; migration-risk linting for Django and SQLAlchemy (Alembic) — VS Code, CLI an…</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">76</td>
+<td align="right"><b>117</b></td>
+<td align="right">77</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/khan-umirzakoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khan-umirzakoff/Mole-GUI"><b>khan-umirzakoff/Mole-GUI</b></a><br><sub>Free, open-source Mac cleaner: a native SwiftUI app for Mole. Clean caches, uninstall apps and their leftovers, map you…</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">6</td>
-<td>Swift</td>
+<td><img src="https://github.com/MIMAXUZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MIMAXUZ/uzbekistan-regions-data"><b>MIMAXUZ/uzbekistan-regions-data</b></a><br><sub>Full Database of regions Uzbekistan available in JSON, SQL &amp; CSV Format All Regions, Districts &amp; Quarters with Latin, C…</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">71</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -497,6 +497,34 @@
 <td align="right">21</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/shaxzodbek-uzb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shaxzodbek-uzb/pay-uz"><b>shaxzodbek-uzb/pay-uz</b></a><br><sub>Для национальных платежных систем в Узбекистане</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">42</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/Davronov-Alimardon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davronov-Alimardon/google-docs"><b>Davronov-Alimardon/google-docs</b></a><br><sub>A full-stack Google Docs clone with real-time collaboration, commenting, advanced text editing (Tiptap), and a template…</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">34</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/aliml92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliml92/anor"><b>aliml92/anor</b></a><br><sub>Ecommerce app written in go and htmx</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">8</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/mentor"><b>smixs/mentor</b></a><br><sub>mentor — a session-insights skill for AI coding agents. This skill reads your local Claude Code and OpenAI Codex histor…</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -505,8 +533,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 92 stars; 68 attributed candidates are tracked.
-- 48 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 88 stars; 72 attributed candidates are tracked.
+- 46 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

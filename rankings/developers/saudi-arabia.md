@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **551** | 01 Dec 2026 | <a href="../../data/developers/SA.json">JSON</a> |
+| 🟡 Provisional | **552** | 01 Dec 2026 | <a href="../../data/developers/SA.json">JSON</a> |
 
 </div>
 
@@ -296,22 +296,22 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/ketch"><img src="https://avatars.githubusercontent.com/u/697763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ketch"><b>David Ketcheson</b></a><br><sub>&#64;ketch</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">114</td>
+<td><sub>Thuwal, Saudi Arabia</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/4bdul4ziz"><img src="https://avatars.githubusercontent.com/u/66479632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4bdul4ziz"><b>Abdul Aziz A.B</b></a><br><sub>&#64;4bdul4ziz</sub></td>
 <td align="right"><b>239</b></td>
 <td align="right">30</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
-<td><a href="https://github.com/ketch"><img src="https://avatars.githubusercontent.com/u/697763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ketch"><b>David Ketcheson</b></a><br><sub>&#64;ketch</sub></td>
-<td align="right"><b>238</b></td>
-<td align="right">111</td>
-<td><sub>Thuwal, Saudi Arabia</sub></td>
-</tr>
-<tr>
 <td align="right">42</td>
 <td><a href="https://github.com/devmsh"><img src="https://avatars.githubusercontent.com/u/9499808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devmsh"><b>Mohammed S Shurrab</b></a><br><sub>&#64;devmsh</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>229</b></td>
 <td align="right">42</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <td align="right">43</td>
 <td><a href="https://github.com/ma7dev"><img src="https://avatars.githubusercontent.com/u/17136125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ma7dev"><b>Mazen — sa/acc</b></a><br><sub>&#64;ma7dev</sub></td>
 <td align="right"><b>228</b></td>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
@@ -828,17 +828,17 @@
 </tr>
 <tr>
 <td align="right">116</td>
+<td><a href="https://github.com/Barakat"><img src="https://avatars.githubusercontent.com/u/11032985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Barakat"><b>Barakat</b></a><br><sub>&#64;Barakat</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">4</td>
+<td><sub>Saudi Arabia</sub></td>
+</tr>
+<tr>
+<td align="right">117</td>
 <td><a href="https://github.com/abdullaheid"><img src="https://avatars.githubusercontent.com/u/961639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullaheid"><b>Abdullah Almehmadi</b></a><br><sub>&#64;abdullaheid</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">0</td>
 <td><sub>KSA</sub></td>
-</tr>
-<tr>
-<td align="right">117</td>
-<td><a href="https://github.com/Barakat"><img src="https://avatars.githubusercontent.com/u/11032985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Barakat"><b>Barakat</b></a><br><sub>&#64;Barakat</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">4</td>
-<td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">118</td>
@@ -3873,6 +3873,13 @@
 </tr>
 <tr>
 <td align="right">551</td>
+<td><a href="https://github.com/dralshehri"><img src="https://avatars.githubusercontent.com/u/542855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dralshehri"><b>Mohammed Alshehri</b></a><br><sub>&#64;dralshehri</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Jeddah</sub></td>
+</tr>
+<tr>
+<td align="right">552</td>
 <td><a href="https://github.com/zefr0x"><img src="https://avatars.githubusercontent.com/u/65136727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zefr0x"><b>zefr0x</b></a><br><sub>&#64;zefr0x</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -3886,7 +3893,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 551 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 552 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -697,7 +697,7 @@
 <td align="right">97</td>
 <td><a href="https://github.com/m1sylla"><img src="https://avatars.githubusercontent.com/u/23587095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m1sylla"><b>Mohamed SYLLA</b></a><br><sub>&#64;m1sylla</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><sub>Conakry</sub></td>
 </tr>
 <tr>

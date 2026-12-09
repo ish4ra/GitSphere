@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/mudjaycker"><img src="https://avatars.githubusercontent.com/u/85109753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mudjaycker"><b>MARYIMANA BUTOYI</b></a><br><sub>&#64;mudjaycker</sub></td>
-<td align="right"><b>36</b></td>
+<td align="right"><b>37</b></td>
 <td align="right">24</td>
 <td><sub>Bujumbura/BURUNDI</sub></td>
 </tr>
@@ -786,52 +786,52 @@
 </tr>
 <tr>
 <td align="right">110</td>
+<td><a href="https://github.com/Mutimanwa"><img src="https://avatars.githubusercontent.com/u/162204531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mutimanwa"><b>calvinDev</b></a><br><sub>&#64;Mutimanwa</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">24</td>
+<td><sub>burundi</sub></td>
+</tr>
+<tr>
+<td align="right">111</td>
 <td><a href="https://github.com/arthurb613"><img src="https://avatars.githubusercontent.com/u/79755980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurb613"><b>ArthurMwingwa</b></a><br><sub>&#64;arthurb613</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">9</td>
 <td><sub>Bujumbura</sub></td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><a href="https://github.com/Hafgun"><img src="https://avatars.githubusercontent.com/u/67040699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hafgun"><b>Alain Fleury</b></a><br><sub>&#64;Hafgun</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td><sub>Bujumbura</sub></td>
 </tr>
 <tr>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><a href="https://github.com/AndreaG202"><img src="https://avatars.githubusercontent.com/u/159543771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndreaG202"><b>AndreaG</b></a><br><sub>&#64;AndreaG202</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td><sub>Burundi (Certosa)</sub></td>
 </tr>
 <tr>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><a href="https://github.com/THEKREWZ"><img src="https://avatars.githubusercontent.com/u/89999485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/THEKREWZ"><b>K SQUAD BDI</b></a><br><sub>&#64;THEKREWZ</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">114</td>
+<td align="right">115</td>
 <td><a href="https://github.com/yvartpro"><img src="https://avatars.githubusercontent.com/u/176985172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvartpro"><b>Nshemezimana Yves</b></a><br><sub>&#64;yvartpro</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">88</td>
 <td><sub>Bujumbura,Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">115</td>
+<td align="right">116</td>
 <td><a href="https://github.com/miguelandy875"><img src="https://avatars.githubusercontent.com/u/102045298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miguelandy875"><b>Habyarimana Andy Miguel</b></a><br><sub>&#64;miguelandy875</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">33</td>
 <td><sub>Gitega, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">116</td>
-<td><a href="https://github.com/Mutimanwa"><img src="https://avatars.githubusercontent.com/u/162204531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mutimanwa"><b>calvinDev</b></a><br><sub>&#64;Mutimanwa</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">24</td>
-<td><sub>burundi</sub></td>
 </tr>
 <tr>
 <td align="right">117</td>

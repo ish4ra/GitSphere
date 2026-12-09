@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/IT.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/IT.json">JSON</a> |
 
 </div>
 
@@ -472,37 +472,37 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/Swordfish90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordfish90/Lemuroid"><b>Swordfish90/Lemuroid</b></a><br><sub>All in one emulator on Android!</sub></td>
-<td align="right"><b>4,588</b></td>
-<td align="right">448</td>
+<td align="right"><b>4,602</b></td>
+<td align="right">447</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/cyrus-and.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyrus-and/chrome-remote-interface"><b>cyrus-and/chrome-remote-interface</b></a><br><sub>Chrome Debugging Protocol interface for Node.js</sub></td>
-<td align="right"><b>4,557</b></td>
+<td align="right"><b>4,558</b></td>
 <td align="right">322</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/dbartolini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbartolini/data-oriented-design"><b>dbartolini/data-oriented-design</b></a><br><sub>A curated list of data oriented design resources.</sub></td>
-<td align="right"><b>4,517</b></td>
+<td align="right"><b>4,518</b></td>
 <td align="right">251</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/Lucksi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucksi/Mr.Holmes"><b>Lucksi/Mr.Holmes</b></a><br><sub>A Complete Osint Tool :mag:</sub></td>
+<td align="right"><b>4,486</b></td>
+<td align="right">673</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/sw33tLie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sw33tLie/macshot"><b>sw33tLie/macshot</b></a><br><sub>Feature-packed native macOS screenshot &amp; recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scrol…</sub></td>
 <td align="right"><b>4,486</b></td>
 <td align="right">318</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><img src="https://github.com/Lucksi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucksi/Mr.Holmes"><b>Lucksi/Mr.Holmes</b></a><br><sub>A Complete Osint Tool :mag:</sub></td>
-<td align="right"><b>4,473</b></td>
-<td align="right">671</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -514,14 +514,14 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/GiovanniPasq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GiovanniPasq/agentic-rag-for-dummies"><b>GiovanniPasq/agentic-rag-for-dummies</b></a><br><sub>A modular Agentic RAG built with LangGraph — learn Retrieval-Augmented Generation Agents in minutes.</sub></td>
-<td align="right"><b>4,417</b></td>
+<td align="right"><b>4,418</b></td>
 <td align="right">584</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/antirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antirez/linenoise"><b>antirez/linenoise</b></a><br><sub>A small self-contained alternative to readline and libedit</sub></td>
-<td align="right"><b>4,388</b></td>
+<td align="right"><b>4,389</b></td>
 <td align="right">742</td>
 <td>C</td>
 </tr>

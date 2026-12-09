@@ -8,7 +8,7 @@ Discover GitHub users ranked by public contribution activity.
 
 <sub><a href="../README.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/README.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
 
-**250** countries and territories · 🟢 12 published · 🟡 47 provisional · 🟠 191 stale
+**250** countries and territories · 🟢 13 published · 🟡 46 provisional · 🟠 191 stale
 
 <sub><a href="#a">A</a> <a href="#b">B</a> <a href="#c">C</a> <a href="#d">D</a> <a href="#e">E</a> <a href="#f">F</a> <a href="#g">G</a> <a href="#h">H</a> <a href="#i">I</a> <a href="#j">J</a> <a href="#k">K</a> <a href="#l">L</a> <a href="#m">M</a> <a href="#n">N</a> <a href="#o">O</a> <a href="#p">P</a> <a href="#q">Q</a> <a href="#r">R</a> <a href="#s">S</a> <a href="#t">T</a> <a href="#u">U</a> <a href="#v">V</a> <a href="#w">W</a> <a href="#y">Y</a> <a href="#z">Z</a></sub>
 
@@ -18,98 +18,98 @@ Discover GitHub users ranked by public contribution activity.
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇦🇫 [Afghanistan](./afghanistan.md) | 🟠 Stale | 118 | <sub>&#64;Nasratullah-Shafiq · 7.5k</sub> | 22 Nov 2026 |
+| 🇦🇫 [Afghanistan](./afghanistan.md) | 🟠 Stale | 123 | <sub>&#64;Nasratullah-Shafiq · 7.5k</sub> | 22 Nov 2026 |
 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟡 Provisional | 55 | <sub>&#64;TestingWithEdd · 7.3k</sub> | 04 Dec 2026 |
-| 🇦🇱 [Albania](./albania.md) | 🟠 Stale | 128 | <sub>&#64;fadion · 7.6k</sub> | 22 Nov 2026 |
-| 🇩🇿 [Algeria](./algeria.md) | 🟠 Stale | 139 | <sub>&#64;bkader · 11k</sub> | 22 Nov 2026 |
+| 🇦🇱 [Albania](./albania.md) | 🟠 Stale | 132 | <sub>&#64;fadion · 7.6k</sub> | 22 Nov 2026 |
+| 🇩🇿 [Algeria](./algeria.md) | 🟠 Stale | 140 | <sub>&#64;bkader · 11k</sub> | 22 Nov 2026 |
 | 🇦🇸 [American Samoa](./american-samoa.md) | 🟡 Provisional | 11 | <sub>&#64;angelasmilford · 358</sub> | 02 Dec 2026 |
-| 🇦🇩 [Andorra](./andorra.md) | 🟠 Stale | 113 | <sub>&#64;ericrisco · 60k</sub> | 22 Nov 2026 |
-| 🇦🇴 [Angola](./angola.md) | 🟠 Stale | 110 | <sub>&#64;Keybachira · 4.4k</sub> | 22 Nov 2026 |
+| 🇦🇩 [Andorra](./andorra.md) | 🟠 Stale | 118 | <sub>&#64;ericrisco · 60k</sub> | 22 Nov 2026 |
+| 🇦🇴 [Angola](./angola.md) | 🟠 Stale | 114 | <sub>&#64;Keybachira · 4.4k</sub> | 22 Nov 2026 |
 | 🇦🇮 [Anguilla](./anguilla.md) | 🟡 Provisional | 10 | <sub>&#64;shawnpjennings · 143</sub> | 02 Dec 2026 |
-| 🇦🇶 [Antarctica](./antarctica.md) | 🟠 Stale | 136 | <sub>&#64;ethicnology · 7.5k</sub> | 22 Nov 2026 |
+| 🇦🇶 [Antarctica](./antarctica.md) | 🟠 Stale | 140 | <sub>&#64;ethicnology · 7.5k</sub> | 22 Nov 2026 |
 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟡 Provisional | 24 | <sub>&#64;FaraPatton · 372</sub> | 02 Dec 2026 |
-| 🇦🇷 [Argentina](./argentina.md) | 🟠 Stale | 157 | <sub>&#64;ulises-jeremias · 22k</sub> | 22 Nov 2026 |
-| 🇦🇲 [Armenia](./armenia.md) | 🟠 Stale | 122 | <sub>&#64;dannote · 20k</sub> | 22 Nov 2026 |
+| 🇦🇷 [Argentina](./argentina.md) | 🟠 Stale | 161 | <sub>&#64;ulises-jeremias · 22k</sub> | 22 Nov 2026 |
+| 🇦🇲 [Armenia](./armenia.md) | 🟠 Stale | 126 | <sub>&#64;dannote · 20k</sub> | 22 Nov 2026 |
 | 🇦🇼 [Aruba](./aruba.md) | 🟠 Stale | 54 | <sub>&#64;Miernixmarnix · 681</sub> | 23 Nov 2026 |
-| 🇦🇺 [Australia](./australia.md) | 🟠 Stale | 168 | <sub>&#64;kim-em · 62k</sub> | 22 Nov 2026 |
-| 🇦🇹 [Austria](./austria.md) | 🟠 Stale | 168 | <sub>&#64;JKamsker · 16k</sub> | 22 Nov 2026 |
-| 🇦🇿 [Azerbaijan](./azerbaijan.md) | 🟠 Stale | 121 | <sub>&#64;martian56 · 10k</sub> | 22 Nov 2026 |
+| 🇦🇺 [Australia](./australia.md) | 🟠 Stale | 173 | <sub>&#64;kim-em · 62k</sub> | 22 Nov 2026 |
+| 🇦🇹 [Austria](./austria.md) | 🟠 Stale | 173 | <sub>&#64;JKamsker · 16k</sub> | 22 Nov 2026 |
+| 🇦🇿 [Azerbaijan](./azerbaijan.md) | 🟠 Stale | 125 | <sub>&#64;martian56 · 10k</sub> | 22 Nov 2026 |
 
 ### B
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇧🇸 [Bahamas](./bahamas.md) | 🟠 Stale | 68 | <sub>&#64;lorant-one · 1.4k</sub> | 22 Nov 2026 |
-| 🇧🇭 [Bahrain](./bahrain.md) | 🟠 Stale | 137 | <sub>&#64;emadprograms · 6.3k</sub> | 22 Nov 2026 |
-| 🇧🇩 [Bangladesh](./bangladesh.md) | 🟠 Stale | 159 | <sub>&#64;IAFahim · 9.2k</sub> | 22 Nov 2026 |
-| 🇧🇧 [Barbados](./barbados.md) | 🟠 Stale | 91 | <sub>&#64;ianhambleton · 643</sub> | 22 Nov 2026 |
-| 🇧🇾 [Belarus](./belarus.md) | 🟠 Stale | 77 | <sub>&#64;Bayselonarrend · 3.9k</sub> | 22 Nov 2026 |
-| 🇧🇪 [Belgium](./belgium.md) | 🟠 Stale | 159 | <sub>&#64;NielsRogge · 14k</sub> | 22 Nov 2026 |
-| 🇧🇿 [Belize](./belize.md) | 🟠 Stale | 85 | <sub>&#64;andreshungbz · 1.5k</sub> | 22 Nov 2026 |
-| 🇧🇯 [Benin](./benin.md) | 🟡 Provisional | 32 | <sub>&#64;Tednoob17 · 2.6k</sub> | 30 Nov 2026 |
-| 🇧🇲 [Bermuda](./bermuda.md) | 🟠 Stale | 72 | <sub>&#64;Vaibhav-S-Gowda · 1.7k</sub> | 22 Nov 2026 |
-| 🇧🇹 [Bhutan](./bhutan.md) | 🟠 Stale | 124 | <sub>&#64;guruwangchuk7 · 6.5k</sub> | 22 Nov 2026 |
-| 🇧🇴 [Bolivia](./bolivia.md) | 🟠 Stale | 109 | <sub>&#64;AndyIbanez · 25k</sub> | 22 Nov 2026 |
-| 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟠 Stale | 132 | <sub>&#64;pr0h0 · 4.4k</sub> | 22 Nov 2026 |
-| 🇧🇼 [Botswana](./botswana.md) | 🟠 Stale | 120 | <sub>&#64;mwmiller · 1.6k</sub> | 22 Nov 2026 |
+| 🇧🇸 [Bahamas](./bahamas.md) | 🟠 Stale | 70 | <sub>&#64;lorant-one · 1.4k</sub> | 22 Nov 2026 |
+| 🇧🇭 [Bahrain](./bahrain.md) | 🟠 Stale | 141 | <sub>&#64;emadprograms · 6.3k</sub> | 22 Nov 2026 |
+| 🇧🇩 [Bangladesh](./bangladesh.md) | 🟠 Stale | 163 | <sub>&#64;IAFahim · 9.2k</sub> | 22 Nov 2026 |
+| 🇧🇧 [Barbados](./barbados.md) | 🟠 Stale | 93 | <sub>&#64;ianhambleton · 643</sub> | 22 Nov 2026 |
+| 🇧🇾 [Belarus](./belarus.md) | 🟠 Stale | 81 | <sub>&#64;Bayselonarrend · 3.9k</sub> | 22 Nov 2026 |
+| 🇧🇪 [Belgium](./belgium.md) | 🟠 Stale | 164 | <sub>&#64;NielsRogge · 14k</sub> | 22 Nov 2026 |
+| 🇧🇿 [Belize](./belize.md) | 🟠 Stale | 87 | <sub>&#64;andreshungbz · 1.5k</sub> | 22 Nov 2026 |
+| 🇧🇯 [Benin](./benin.md) | 🟡 Provisional | 36 | <sub>&#64;Tednoob17 · 2.6k</sub> | 30 Nov 2026 |
+| 🇧🇲 [Bermuda](./bermuda.md) | 🟠 Stale | 73 | <sub>&#64;Vaibhav-S-Gowda · 1.7k</sub> | 22 Nov 2026 |
+| 🇧🇹 [Bhutan](./bhutan.md) | 🟠 Stale | 126 | <sub>&#64;guruwangchuk7 · 6.5k</sub> | 22 Nov 2026 |
+| 🇧🇴 [Bolivia](./bolivia.md) | 🟠 Stale | 113 | <sub>&#64;AndyIbanez · 25k</sub> | 22 Nov 2026 |
+| 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟠 Stale | 135 | <sub>&#64;pr0h0 · 4.4k</sub> | 22 Nov 2026 |
+| 🇧🇼 [Botswana](./botswana.md) | 🟠 Stale | 122 | <sub>&#64;mwmiller · 1.6k</sub> | 22 Nov 2026 |
 | 🇧🇻 [Bouvet Island](./bouvet-island.md) | 🟢 Published | 5 | <sub>&#64;hexahigh · 573</sub> | 02 Dec 2026 |
-| 🇧🇷 [Brazil](./brazil.md) | 🟠 Stale | 156 | <sub>&#64;jeffersongoncalves · 29k</sub> | 22 Nov 2026 |
+| 🇧🇷 [Brazil](./brazil.md) | 🟠 Stale | 160 | <sub>&#64;jeffersongoncalves · 29k</sub> | 22 Nov 2026 |
 | 🇮🇴 [British Indian Ocean Territory](./british-indian-ocean-territory.md) | 🟡 Provisional | 2 | <sub>&#64;LixvYang · 348</sub> | 06 Dec 2026 |
 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟡 Provisional | 19 | <sub>&#64;AI-Isaiah · 4.4k</sub> | 02 Dec 2026 |
-| 🇧🇳 [Brunei](./brunei.md) | 🟠 Stale | 77 | <sub>&#64;chriswalker-afk · 5.5k</sub> | 22 Nov 2026 |
-| 🇧🇬 [Bulgaria](./bulgaria.md) | 🟠 Stale | 149 | <sub>&#64;zah · 26k</sub> | 22 Nov 2026 |
-| 🇧🇫 [Burkina Faso](./burkina-faso.md) | 🟠 Stale | 145 | <sub>&#64;spwoodcock · 3.8k</sub> | 22 Nov 2026 |
-| 🇧🇮 [Burundi](./burundi.md) | 🟠 Stale | 126 | <sub>&#64;Advaxe · 3.2k</sub> | 22 Nov 2026 |
+| 🇧🇳 [Brunei](./brunei.md) | 🟠 Stale | 80 | <sub>&#64;chriswalker-afk · 5.5k</sub> | 22 Nov 2026 |
+| 🇧🇬 [Bulgaria](./bulgaria.md) | 🟠 Stale | 154 | <sub>&#64;zah · 26k</sub> | 22 Nov 2026 |
+| 🇧🇫 [Burkina Faso](./burkina-faso.md) | 🟠 Stale | 149 | <sub>&#64;spwoodcock · 3.8k</sub> | 22 Nov 2026 |
+| 🇧🇮 [Burundi](./burundi.md) | 🟠 Stale | 128 | <sub>&#64;Advaxe · 3.2k</sub> | 22 Nov 2026 |
 
 ### C
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇰🇭 [Cambodia](./cambodia.md) | 🟠 Stale | 128 | <sub>&#64;seyhachim · 3.3k</sub> | 22 Nov 2026 |
-| 🇨🇲 [Cameroon](./cameroon.md) | 🟠 Stale | 142 | <sub>&#64;iws3 · 10k</sub> | 22 Nov 2026 |
-| 🇨🇦 [Canada](./canada.md) | 🟠 Stale | 159 | <sub>&#64;Interested-Deving-1896 · 150k</sub> | 22 Nov 2026 |
-| 🇨🇻 [Cape Verde](./cape-verde.md) | 🟠 Stale | 119 | <sub>&#64;Gonzih · 3.3k</sub> | 22 Nov 2026 |
+| 🇰🇭 [Cambodia](./cambodia.md) | 🟠 Stale | 132 | <sub>&#64;seyhachim · 3.3k</sub> | 22 Nov 2026 |
+| 🇨🇲 [Cameroon](./cameroon.md) | 🟠 Stale | 146 | <sub>&#64;iws3 · 10k</sub> | 22 Nov 2026 |
+| 🇨🇦 [Canada](./canada.md) | 🟠 Stale | 164 | <sub>&#64;Interested-Deving-1896 · 150k</sub> | 22 Nov 2026 |
+| 🇨🇻 [Cape Verde](./cape-verde.md) | 🟠 Stale | 121 | <sub>&#64;Gonzih · 3.3k</sub> | 22 Nov 2026 |
 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟢 Published | 11 | <sub>&#64;debruijn · 237</sub> | 03 Dec 2026 |
 | 🇰🇾 [Cayman Islands](./cayman-islands.md) | 🟠 Stale | 73 | <sub>&#64;pjdurden · 1.9k</sub> | 22 Nov 2026 |
 | 🇨🇫 [Central African Republic](./central-african-republic.md) | 🟡 Provisional | 13 | <sub>&#64;xusenlin · 595</sub> | 02 Dec 2026 |
 | 🇹🇩 [Chad](./chad.md) | 🟠 Stale | 91 | <sub>&#64;adoumouangnamouemmanuel · 1.3k</sub> | 22 Nov 2026 |
-| 🇨🇱 [Chile](./chile.md) | 🟠 Stale | 150 | <sub>&#64;grisuno · 15k</sub> | 22 Nov 2026 |
-| 🇨🇳 [China](./china.md) | 🟠 Stale | 142 | <sub>&#64;felixonmars · 223k</sub> | 22 Nov 2026 |
+| 🇨🇱 [Chile](./chile.md) | 🟠 Stale | 154 | <sub>&#64;grisuno · 15k</sub> | 22 Nov 2026 |
+| 🇨🇳 [China](./china.md) | 🟠 Stale | 144 | <sub>&#64;felixonmars · 223k</sub> | 22 Nov 2026 |
 | 🇨🇽 [Christmas Island](./christmas-island.md) | 🟡 Provisional | 19 | <sub>&#64;BiteTheDDDDt · 718</sub> | 02 Dec 2026 |
 | 🇨🇨 [Cocos (Keeling) Islands](./cocos-keeling-islands.md) | 🟡 Provisional | 1 | <sub>&#64;rohwid · 5</sub> | 06 Dec 2026 |
-| 🇨🇴 [Colombia](./colombia.md) | 🟠 Stale | 146 | <sub>&#64;goanpeca · 4.9k</sub> | 22 Nov 2026 |
+| 🇨🇴 [Colombia](./colombia.md) | 🟠 Stale | 151 | <sub>&#64;goanpeca · 4.9k</sub> | 22 Nov 2026 |
 | 🇰🇲 [Comoros](./comoros.md) | 🟡 Provisional | 24 | <sub>&#64;fazad-colab · 433</sub> | 02 Dec 2026 |
 | 🇨🇰 [Cook Islands](./cook-islands.md) | 🟡 Provisional | 10 | <sub>&#64;cacamelio · 91</sub> | 02 Dec 2026 |
-| 🇨🇷 [Costa Rica](./costa-rica.md) | 🟠 Stale | 94 | <sub>&#64;skylartaylor · 10k</sub> | 22 Nov 2026 |
-| 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟠 Stale | 131 | <sub>&#64;adrielzimbril · 3.1k</sub> | 23 Nov 2026 |
-| 🇭🇷 [Croatia](./croatia.md) | 🟠 Stale | 136 | <sub>&#64;nibzard · 6.3k</sub> | 22 Nov 2026 |
-| 🇨🇺 [Cuba](./cuba.md) | 🟠 Stale | 150 | <sub>&#64;apiad · 12k</sub> | 22 Nov 2026 |
+| 🇨🇷 [Costa Rica](./costa-rica.md) | 🟠 Stale | 99 | <sub>&#64;skylartaylor · 10k</sub> | 22 Nov 2026 |
+| 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟠 Stale | 136 | <sub>&#64;adrielzimbril · 3.1k</sub> | 23 Nov 2026 |
+| 🇭🇷 [Croatia](./croatia.md) | 🟠 Stale | 141 | <sub>&#64;lovrozagar · 14k</sub> | 22 Nov 2026 |
+| 🇨🇺 [Cuba](./cuba.md) | 🟠 Stale | 155 | <sub>&#64;apiad · 12k</sub> | 22 Nov 2026 |
 | 🇨🇼 [Curaçao](./curacao.md) | 🟢 Published | 37 | <sub>&#64;BalusC · 4.2k</sub> | 02 Dec 2026 |
-| 🇨🇾 [Cyprus](./cyprus.md) | 🟠 Stale | 129 | <sub>&#64;chromealex · 13k</sub> | 22 Nov 2026 |
-| 🇨🇿 [Czechia](./czechia.md) | 🟠 Stale | 162 | <sub>&#64;korczis · 17k</sub> | 22 Nov 2026 |
+| 🇨🇾 [Cyprus](./cyprus.md) | 🟠 Stale | 133 | <sub>&#64;chromealex · 13k</sub> | 22 Nov 2026 |
+| 🇨🇿 [Czechia](./czechia.md) | 🟠 Stale | 167 | <sub>&#64;korczis · 17k</sub> | 22 Nov 2026 |
 
 ### D
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇩🇰 [Denmark](./denmark.md) | 🟠 Stale | 158 | <sub>&#64;LayZeeDK · 22k</sub> | 22 Nov 2026 |
-| 🇩🇯 [Djibouti](./djibouti.md) | 🟠 Stale | 76 | <sub>&#64;djama77 · 423</sub> | 22 Nov 2026 |
+| 🇩🇰 [Denmark](./denmark.md) | 🟠 Stale | 162 | <sub>&#64;LayZeeDK · 22k</sub> | 22 Nov 2026 |
+| 🇩🇯 [Djibouti](./djibouti.md) | 🟠 Stale | 77 | <sub>&#64;djama77 · 423</sub> | 22 Nov 2026 |
 | 🇩🇲 [Dominica](./dominica.md) | 🟢 Published | 38 | <sub>&#64;CodeAriCos28 · 865</sub> | 03 Dec 2026 |
-| 🇩🇴 [Dominican Republic](./dominican-republic.md) | 🟠 Stale | 121 | <sub>&#64;kaioken · 11k</sub> | 22 Nov 2026 |
-| 🇨🇩 [DR Congo](./dr-congo.md) | 🟠 Stale | 142 | <sub>&#64;fordimalanda · 2.4k</sub> | 22 Nov 2026 |
+| 🇩🇴 [Dominican Republic](./dominican-republic.md) | 🟠 Stale | 126 | <sub>&#64;kaioken · 11k</sub> | 22 Nov 2026 |
+| 🇨🇩 [DR Congo](./dr-congo.md) | 🟠 Stale | 146 | <sub>&#64;fordimalanda · 2.4k</sub> | 22 Nov 2026 |
 
 ### E
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇪🇨 [Ecuador](./ecuador.md) | 🟠 Stale | 82 | <sub>&#64;rowanseymour · 7.0k</sub> | 22 Nov 2026 |
-| 🇪🇬 [Egypt](./egypt.md) | 🟠 Stale | 149 | <sub>&#64;fadymondy · 8.9k</sub> | 22 Nov 2026 |
-| 🇸🇻 [El Salvador](./el-salvador.md) | 🟠 Stale | 116 | <sub>&#64;ThomasFarstrike · 4.5k</sub> | 22 Nov 2026 |
+| 🇪🇨 [Ecuador](./ecuador.md) | 🟠 Stale | 87 | <sub>&#64;rowanseymour · 7.0k</sub> | 22 Nov 2026 |
+| 🇪🇬 [Egypt](./egypt.md) | 🟠 Stale | 154 | <sub>&#64;fadymondy · 8.9k</sub> | 22 Nov 2026 |
+| 🇸🇻 [El Salvador](./el-salvador.md) | 🟠 Stale | 118 | <sub>&#64;ThomasFarstrike · 4.5k</sub> | 22 Nov 2026 |
 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟡 Provisional | 42 | <sub>&#64;lajay-faith · 184</sub> | 02 Dec 2026 |
 | 🇪🇷 [Eritrea](./eritrea.md) | 🟡 Provisional | 6 | <sub>&#64;rami-star · 79</sub> | 02 Dec 2026 |
-| 🇪🇪 [Estonia](./estonia.md) | 🟠 Stale | 133 | <sub>&#64;ersinkoc · 42k</sub> | 22 Nov 2026 |
-| 🇸🇿 [Eswatini](./eswatini.md) | 🟠 Stale | 87 | <sub>&#64;ELjayMedia · 3.2k</sub> | 22 Nov 2026 |
-| 🇪🇹 [Ethiopia](./ethiopia.md) | 🟠 Stale | 128 | <sub>&#64;yared2124 · 3.1k</sub> | 22 Nov 2026 |
+| 🇪🇪 [Estonia](./estonia.md) | 🟠 Stale | 137 | <sub>&#64;ersinkoc · 42k</sub> | 22 Nov 2026 |
+| 🇸🇿 [Eswatini](./eswatini.md) | 🟠 Stale | 90 | <sub>&#64;ELjayMedia · 3.2k</sub> | 22 Nov 2026 |
+| 🇪🇹 [Ethiopia](./ethiopia.md) | 🟠 Stale | 129 | <sub>&#64;yared2124 · 3.1k</sub> | 22 Nov 2026 |
 
 ### F
 
@@ -117,232 +117,232 @@ Discover GitHub users ranked by public contribution activity.
 | :-- | :-- | --: | :-- | :-- |
 | 🇫🇰 [Falkland Islands](./falkland-islands.md) | 🟢 Published | 4 | <sub>&#64;trrt54999 · 345</sub> | 06 Dec 2026 |
 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟡 Provisional | 56 | <sub>&#64;hermanwjacobsen · 2.2k</sub> | 25 Nov 2026 |
-| 🇫🇯 [Fiji](./fiji.md) | 🟠 Stale | 109 | <sub>&#64;Amdeo · 1.5k</sub> | 22 Nov 2026 |
-| 🇫🇮 [Finland](./finland.md) | 🟠 Stale | 155 | <sub>&#64;xet7 · 39k</sub> | 22 Nov 2026 |
-| 🇫🇷 [France](./france.md) | 🟠 Stale | 151 | <sub>&#64;benoittgt · 23k</sub> | 22 Nov 2026 |
+| 🇫🇯 [Fiji](./fiji.md) | 🟠 Stale | 111 | <sub>&#64;Amdeo · 1.5k</sub> | 22 Nov 2026 |
+| 🇫🇮 [Finland](./finland.md) | 🟠 Stale | 160 | <sub>&#64;xet7 · 39k</sub> | 22 Nov 2026 |
+| 🇫🇷 [France](./france.md) | 🟠 Stale | 156 | <sub>&#64;benoittgt · 23k</sub> | 22 Nov 2026 |
 | 🇬🇫 [French Guiana](./french-guiana.md) | 🟡 Provisional | 32 | <sub>&#64;R3n1er · 551</sub> | 02 Dec 2026 |
-| 🇵🇫 [French Polynesia](./french-polynesia.md) | 🟠 Stale | 51 | <sub>&#64;ferrucci-franco · 2.3k</sub> | 22 Nov 2026 |
+| 🇵🇫 [French Polynesia](./french-polynesia.md) | 🟠 Stale | 51 | <sub>&#64;ferrucci-franco · 2.3k</sub> | 23 Nov 2026 |
 | 🇹🇫 [French Southern Territories](./french-southern-territories.md) | 🟡 Provisional | 1 | <sub>&#64;Berlinlight · 1</sub> | 09 Dec 2026 |
 
 ### G
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇬🇦 [Gabon](./gabon.md) | 🟠 Stale | 99 | <sub>&#64;Ggboykxz · 4.6k</sub> | 22 Nov 2026 |
-| 🇬🇲 [Gambia](./gambia.md) | 🟠 Stale | 107 | <sub>&#64;silkysingz94-oss · 786</sub> | 22 Nov 2026 |
+| 🇬🇦 [Gabon](./gabon.md) | 🟠 Stale | 100 | <sub>&#64;Ggboykxz · 4.6k</sub> | 22 Nov 2026 |
+| 🇬🇲 [Gambia](./gambia.md) | 🟠 Stale | 110 | <sub>&#64;silkysingz94-oss · 786</sub> | 22 Nov 2026 |
 | 🇬🇪 [Georgia](./georgia.md) | 🟠 Stale | 103 | <sub>&#64;thedavidmeister · 22k</sub> | 22 Nov 2026 |
-| 🇩🇪 [Germany](./germany.md) | 🟠 Stale | 152 | <sub>&#64;cedricziel · 20k</sub> | 22 Nov 2026 |
-| 🇬🇭 [Ghana](./ghana.md) | 🟠 Stale | 138 | <sub>&#64;0x15BA88FF · 175k</sub> | 22 Nov 2026 |
-| 🇬🇮 [Gibraltar](./gibraltar.md) | 🟠 Stale | 63 | <sub>&#64;miohtama · 6.1k</sub> | 22 Nov 2026 |
-| 🇬🇷 [Greece](./greece.md) | 🟠 Stale | 143 | <sub>&#64;pablof7z · 23k</sub> | 22 Nov 2026 |
-| 🇬🇱 [Greenland](./greenland.md) | 🟠 Stale | 47 | <sub>&#64;sgoggins · 2.0k</sub> | 22 Nov 2026 |
+| 🇩🇪 [Germany](./germany.md) | 🟠 Stale | 157 | <sub>&#64;cedricziel · 20k</sub> | 22 Nov 2026 |
+| 🇬🇭 [Ghana](./ghana.md) | 🟠 Stale | 141 | <sub>&#64;0x15BA88FF · 175k</sub> | 22 Nov 2026 |
+| 🇬🇮 [Gibraltar](./gibraltar.md) | 🟠 Stale | 64 | <sub>&#64;miohtama · 6.1k</sub> | 22 Nov 2026 |
+| 🇬🇷 [Greece](./greece.md) | 🟠 Stale | 148 | <sub>&#64;pablof7z · 23k</sub> | 22 Nov 2026 |
+| 🇬🇱 [Greenland](./greenland.md) | 🟠 Stale | 48 | <sub>&#64;sgoggins · 2.0k</sub> | 22 Nov 2026 |
 | 🇬🇩 [Grenada](./grenada.md) | 🟡 Provisional | 34 | <sub>&#64;AhndreWalters · 461</sub> | 02 Dec 2026 |
-| 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟠 Stale | 65 | <sub>&#64;teetee971 · 9.3k</sub> | 22 Nov 2026 |
-| 🇬🇺 [Guam](./guam.md) | 🟠 Stale | 33 | <sub>&#64;leonshimizu · 19k</sub> | 23 Nov 2026 |
-| 🇬🇹 [Guatemala](./guatemala.md) | 🟠 Stale | 73 | <sub>&#64;oschrenk · 2.3k</sub> | 22 Nov 2026 |
-| 🇬🇬 [Guernsey](./guernsey.md) | 🟠 Stale | 50 | <sub>&#64;damieng · 2.9k</sub> | 22 Nov 2026 |
-| 🇬🇳 [Guinea](./guinea.md) | 🟠 Stale | 98 | <sub>&#64;sudomarc · 3.6k</sub> | 23 Nov 2026 |
+| 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟠 Stale | 67 | <sub>&#64;teetee971 · 9.3k</sub> | 22 Nov 2026 |
+| 🇬🇺 [Guam](./guam.md) | 🟠 Stale | 34 | <sub>&#64;leonshimizu · 19k</sub> | 23 Nov 2026 |
+| 🇬🇹 [Guatemala](./guatemala.md) | 🟠 Stale | 78 | <sub>&#64;oschrenk · 2.3k</sub> | 22 Nov 2026 |
+| 🇬🇬 [Guernsey](./guernsey.md) | 🟠 Stale | 50 | <sub>&#64;damieng · 2.9k</sub> | 23 Nov 2026 |
+| 🇬🇳 [Guinea](./guinea.md) | 🟠 Stale | 101 | <sub>&#64;sudomarc · 3.6k</sub> | 23 Nov 2026 |
 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟡 Provisional | 23 | <sub>&#64;atchutchi · 814</sub> | 02 Dec 2026 |
-| 🇬🇾 [Guyana](./guyana.md) | 🟠 Stale | 75 | <sub>&#64;ktappdev · 1.5k</sub> | 22 Nov 2026 |
+| 🇬🇾 [Guyana](./guyana.md) | 🟠 Stale | 78 | <sub>&#64;ktappdev · 1.5k</sub> | 22 Nov 2026 |
 
 ### H
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇭🇹 [Haiti](./haiti.md) | 🟠 Stale | 96 | <sub>&#64;uael · 2.8k</sub> | 22 Nov 2026 |
+| 🇭🇹 [Haiti](./haiti.md) | 🟠 Stale | 98 | <sub>&#64;uael · 2.8k</sub> | 22 Nov 2026 |
 | 🇭🇲 [Heard &amp; McDonald Islands](./heard-mcdonald-islands.md) | 🟢 Published | 8 | <sub>&#64;R-Pax · 436</sub> | 02 Dec 2026 |
-| 🇭🇳 [Honduras](./honduras.md) | 🟠 Stale | 108 | <sub>&#64;Siumauricio · 3.4k</sub> | 22 Nov 2026 |
-| 🇭🇰 [Hong Kong](./hong-kong.md) | 🟠 Stale | 141 | <sub>&#64;Anduin2017 · 20k</sub> | 22 Nov 2026 |
-| 🇭🇺 [Hungary](./hungary.md) | 🟠 Stale | 140 | <sub>&#64;zkochan · 12k</sub> | 22 Nov 2026 |
+| 🇭🇳 [Honduras](./honduras.md) | 🟠 Stale | 111 | <sub>&#64;Siumauricio · 3.4k</sub> | 22 Nov 2026 |
+| 🇭🇰 [Hong Kong](./hong-kong.md) | 🟠 Stale | 145 | <sub>&#64;Anduin2017 · 20k</sub> | 22 Nov 2026 |
+| 🇭🇺 [Hungary](./hungary.md) | 🟠 Stale | 144 | <sub>&#64;zkochan · 12k</sub> | 22 Nov 2026 |
 
 ### I
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇮🇸 [Iceland](./iceland.md) | 🟠 Stale | 118 | <sub>&#64;HaoZeke · 50k</sub> | 22 Nov 2026 |
-| 🇮🇳 [India](./india.md) | 🟠 Stale | 138 | <sub>&#64;alichherawalla · 21k</sub> | 22 Nov 2026 |
-| 🇮🇩 [Indonesia](./indonesia.md) | 🟠 Stale | 142 | <sub>&#64;hendisantika · 37k</sub> | 22 Nov 2026 |
-| 🇮🇷 [Iran](./iran.md) | 🟠 Stale | 138 | <sub>&#64;thecompez · 4.8k</sub> | 22 Nov 2026 |
-| 🇮🇶 [Iraq](./iraq.md) | 🟠 Stale | 97 | <sub>&#64;Islam-Raad-dev · 5.4k</sub> | 22 Nov 2026 |
-| 🇮🇪 [Ireland](./ireland.md) | 🟠 Stale | 145 | <sub>&#64;rjrodger · 40k</sub> | 22 Nov 2026 |
-| 🇮🇲 [Isle of Man](./isle-of-man.md) | 🟠 Stale | 89 | <sub>&#64;bengris32 · 6.6k</sub> | 22 Nov 2026 |
-| 🇮🇱 [Israel](./israel.md) | 🟠 Stale | 141 | <sub>&#64;veltzer · 26k</sub> | 22 Nov 2026 |
-| 🇮🇹 [Italy](./italy.md) | 🟠 Stale | 145 | <sub>&#64;LucaCappelletti94 · 22k</sub> | 22 Nov 2026 |
+| 🇮🇸 [Iceland](./iceland.md) | 🟠 Stale | 122 | <sub>&#64;HaoZeke · 50k</sub> | 22 Nov 2026 |
+| 🇮🇳 [India](./india.md) | 🟠 Stale | 143 | <sub>&#64;alichherawalla · 21k</sub> | 22 Nov 2026 |
+| 🇮🇩 [Indonesia](./indonesia.md) | 🟠 Stale | 147 | <sub>&#64;hendisantika · 37k</sub> | 22 Nov 2026 |
+| 🇮🇷 [Iran](./iran.md) | 🟠 Stale | 141 | <sub>&#64;thecompez · 4.8k</sub> | 22 Nov 2026 |
+| 🇮🇶 [Iraq](./iraq.md) | 🟠 Stale | 102 | <sub>&#64;Islam-Raad-dev · 5.4k</sub> | 22 Nov 2026 |
+| 🇮🇪 [Ireland](./ireland.md) | 🟠 Stale | 150 | <sub>&#64;rjrodger · 40k</sub> | 22 Nov 2026 |
+| 🇮🇲 [Isle of Man](./isle-of-man.md) | 🟠 Stale | 91 | <sub>&#64;bengris32 · 6.6k</sub> | 22 Nov 2026 |
+| 🇮🇱 [Israel](./israel.md) | 🟠 Stale | 146 | <sub>&#64;veltzer · 26k</sub> | 22 Nov 2026 |
+| 🇮🇹 [Italy](./italy.md) | 🟠 Stale | 150 | <sub>&#64;LucaCappelletti94 · 22k</sub> | 22 Nov 2026 |
 
 ### J
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇯🇲 [Jamaica](./jamaica.md) | 🟠 Stale | 112 | <sub>&#64;erskingardner · 13k</sub> | 22 Nov 2026 |
-| 🇯🇵 [Japan](./japan.md) | 🟠 Stale | 150 | <sub>&#64;tokuhirom · 41k</sub> | 22 Nov 2026 |
+| 🇯🇲 [Jamaica](./jamaica.md) | 🟠 Stale | 116 | <sub>&#64;erskingardner · 13k</sub> | 22 Nov 2026 |
+| 🇯🇵 [Japan](./japan.md) | 🟠 Stale | 155 | <sub>&#64;tokuhirom · 41k</sub> | 22 Nov 2026 |
 | 🇯🇪 [Jersey](./jersey.md) | 🟡 Provisional | 19 | <sub>&#64;rhoopr · 1.8k</sub> | 02 Dec 2026 |
-| 🇯🇴 [Jordan](./jordan.md) | 🟠 Stale | 84 | <sub>&#64;Natshah · 15k</sub> | 22 Nov 2026 |
+| 🇯🇴 [Jordan](./jordan.md) | 🟠 Stale | 88 | <sub>&#64;Natshah · 15k</sub> | 22 Nov 2026 |
 
 ### K
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇰🇿 [Kazakhstan](./kazakhstan.md) | 🟠 Stale | 82 | <sub>&#64;kmmbvnr · 5.4k</sub> | 22 Nov 2026 |
-| 🇰🇪 [Kenya](./kenya.md) | 🟠 Stale | 133 | <sub>&#64;mikeyhodl · 16k</sub> | 22 Nov 2026 |
+| 🇰🇿 [Kazakhstan](./kazakhstan.md) | 🟠 Stale | 87 | <sub>&#64;kmmbvnr · 5.4k</sub> | 22 Nov 2026 |
+| 🇰🇪 [Kenya](./kenya.md) | 🟠 Stale | 138 | <sub>&#64;mikeyhodl · 16k</sub> | 22 Nov 2026 |
 | 🇰🇮 [Kiribati](./kiribati.md) | 🟡 Provisional | 16 | <sub>&#64;Lambdius · 1.3k</sub> | 03 Dec 2026 |
-| 🇽🇰 [Kosovo](./kosovo.md) | 🟠 Stale | 114 | <sub>&#64;vigan-abd · 1.7k</sub> | 22 Nov 2026 |
-| 🇰🇼 [Kuwait](./kuwait.md) | 🟠 Stale | 98 | <sub>&#64;Synapsekw · 12k</sub> | 23 Nov 2026 |
-| 🇰🇬 [Kyrgyzstan](./kyrgyzstan.md) | 🟠 Stale | 102 | <sub>&#64;toksaitov · 15k</sub> | 22 Nov 2026 |
+| 🇽🇰 [Kosovo](./kosovo.md) | 🟠 Stale | 118 | <sub>&#64;vigan-abd · 1.7k</sub> | 22 Nov 2026 |
+| 🇰🇼 [Kuwait](./kuwait.md) | 🟠 Stale | 101 | <sub>&#64;Synapsekw · 12k</sub> | 23 Nov 2026 |
+| 🇰🇬 [Kyrgyzstan](./kyrgyzstan.md) | 🟠 Stale | 105 | <sub>&#64;toksaitov · 15k</sub> | 22 Nov 2026 |
 
 ### L
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇱🇦 [Laos](./laos.md) | 🟠 Stale | 110 | <sub>&#64;huevangxp · 3.4k</sub> | 22 Nov 2026 |
-| 🇱🇻 [Latvia](./latvia.md) | 🟠 Stale | 100 | <sub>&#64;mbrock · 6.7k</sub> | 22 Nov 2026 |
-| 🇱🇧 [Lebanon](./lebanon.md) | 🟠 Stale | 95 | <sub>&#64;KhaledSaeed18 · 5.6k</sub> | 22 Nov 2026 |
-| 🇱🇸 [Lesotho](./lesotho.md) | 🟠 Stale | 102 | <sub>&#64;PhiLouGii · 438</sub> | 22 Nov 2026 |
-| 🇱🇷 [Liberia](./liberia.md) | 🟠 Stale | 101 | <sub>&#64;Carlostala04 · 1.2k</sub> | 23 Nov 2026 |
-| 🇱🇾 [Libya](./libya.md) | 🟠 Stale | 117 | <sub>&#64;Abdlrrahman · 164k</sub> | 22 Nov 2026 |
-| 🇱🇮 [Liechtenstein](./liechtenstein.md) | 🟠 Stale | 74 | <sub>&#64;oscardvs · 2.2k</sub> | 22 Nov 2026 |
-| 🇱🇹 [Lithuania](./lithuania.md) | 🟠 Stale | 90 | <sub>&#64;kibertoad · 23k</sub> | 22 Nov 2026 |
-| 🇱🇺 [Luxembourg](./luxembourg.md) | 🟠 Stale | 104 | <sub>&#64;b-rodrigues · 7.3k</sub> | 22 Nov 2026 |
+| 🇱🇦 [Laos](./laos.md) | 🟠 Stale | 113 | <sub>&#64;huevangxp · 3.4k</sub> | 22 Nov 2026 |
+| 🇱🇻 [Latvia](./latvia.md) | 🟠 Stale | 105 | <sub>&#64;mbrock · 6.7k</sub> | 22 Nov 2026 |
+| 🇱🇧 [Lebanon](./lebanon.md) | 🟠 Stale | 99 | <sub>&#64;KhaledSaeed18 · 5.6k</sub> | 22 Nov 2026 |
+| 🇱🇸 [Lesotho](./lesotho.md) | 🟠 Stale | 103 | <sub>&#64;PhiLouGii · 438</sub> | 22 Nov 2026 |
+| 🇱🇷 [Liberia](./liberia.md) | 🟠 Stale | 104 | <sub>&#64;Carlostala04 · 1.2k</sub> | 23 Nov 2026 |
+| 🇱🇾 [Libya](./libya.md) | 🟠 Stale | 120 | <sub>&#64;Abdlrrahman · 164k</sub> | 22 Nov 2026 |
+| 🇱🇮 [Liechtenstein](./liechtenstein.md) | 🟠 Stale | 75 | <sub>&#64;oscardvs · 2.2k</sub> | 22 Nov 2026 |
+| 🇱🇹 [Lithuania](./lithuania.md) | 🟠 Stale | 95 | <sub>&#64;kibertoad · 23k</sub> | 22 Nov 2026 |
+| 🇱🇺 [Luxembourg](./luxembourg.md) | 🟠 Stale | 109 | <sub>&#64;b-rodrigues · 7.3k</sub> | 22 Nov 2026 |
 
 ### M
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇲🇴 [Macao](./macao.md) | 🟠 Stale | 123 | <sub>&#64;KRYPTON0078 · 18k</sub> | 22 Nov 2026 |
-| 🇲🇬 [Madagascar](./madagascar.md) | 🟠 Stale | 128 | <sub>&#64;tsirysndr · 8.2k</sub> | 22 Nov 2026 |
-| 🇲🇼 [Malawi](./malawi.md) | 🟠 Stale | 130 | <sub>&#64;mcleanka · 4.0k</sub> | 22 Nov 2026 |
-| 🇲🇾 [Malaysia](./malaysia.md) | 🟠 Stale | 135 | <sub>&#64;leoloso · 14k</sub> | 22 Nov 2026 |
-| 🇲🇻 [Maldives](./maldives.md) | 🟠 Stale | 119 | <sub>&#64;MohammedAliSharafuddin · 3.0k</sub> | 22 Nov 2026 |
-| 🇲🇱 [Mali](./mali.md) | 🟠 Stale | 120 | <sub>&#64;koneke55 · 5.9k</sub> | 22 Nov 2026 |
-| 🇲🇹 [Malta](./malta.md) | 🟠 Stale | 106 | <sub>&#64;jonathan-vella · 4.3k</sub> | 22 Nov 2026 |
+| 🇲🇴 [Macao](./macao.md) | 🟠 Stale | 127 | <sub>&#64;KRYPTON0078 · 18k</sub> | 22 Nov 2026 |
+| 🇲🇬 [Madagascar](./madagascar.md) | 🟠 Stale | 133 | <sub>&#64;tsirysndr · 8.2k</sub> | 22 Nov 2026 |
+| 🇲🇼 [Malawi](./malawi.md) | 🟠 Stale | 135 | <sub>&#64;mcleanka · 4.0k</sub> | 22 Nov 2026 |
+| 🇲🇾 [Malaysia](./malaysia.md) | 🟠 Stale | 139 | <sub>&#64;leoloso · 14k</sub> | 22 Nov 2026 |
+| 🇲🇻 [Maldives](./maldives.md) | 🟠 Stale | 122 | <sub>&#64;MohammedAliSharafuddin · 3.0k</sub> | 22 Nov 2026 |
+| 🇲🇱 [Mali](./mali.md) | 🟠 Stale | 122 | <sub>&#64;koneke55 · 5.9k</sub> | 22 Nov 2026 |
+| 🇲🇹 [Malta](./malta.md) | 🟠 Stale | 109 | <sub>&#64;jonathan-vella · 4.3k</sub> | 22 Nov 2026 |
 | 🇲🇭 [Marshall Islands](./marshall-islands.md) | 🟡 Provisional | 10 | <sub>&#64;baolood · 1.8k</sub> | 02 Dec 2026 |
-| 🇲🇶 [Martinique](./martinique.md) | 🟠 Stale | 71 | <sub>&#64;glefait · 5.1k</sub> | 22 Nov 2026 |
-| 🇲🇷 [Mauritania](./mauritania.md) | 🟠 Stale | 108 | <sub>&#64;mohameden19961 · 4.1k</sub> | 22 Nov 2026 |
-| 🇲🇺 [Mauritius](./mauritius.md) | 🟠 Stale | 120 | <sub>&#64;EdgarEldy · 11k</sub> | 22 Nov 2026 |
+| 🇲🇶 [Martinique](./martinique.md) | 🟠 Stale | 74 | <sub>&#64;glefait · 5.1k</sub> | 22 Nov 2026 |
+| 🇲🇷 [Mauritania](./mauritania.md) | 🟠 Stale | 112 | <sub>&#64;mohameden19961 · 4.1k</sub> | 22 Nov 2026 |
+| 🇲🇺 [Mauritius](./mauritius.md) | 🟠 Stale | 124 | <sub>&#64;EdgarEldy · 11k</sub> | 22 Nov 2026 |
 | 🇾🇹 [Mayotte](./mayotte.md) | 🟡 Provisional | 18 | <sub>&#64;beeraw · 632</sub> | 02 Dec 2026 |
-| 🇲🇽 [Mexico](./mexico.md) | 🟠 Stale | 134 | <sub>&#64;mnaoumov · 29k</sub> | 22 Nov 2026 |
+| 🇲🇽 [Mexico](./mexico.md) | 🟠 Stale | 139 | <sub>&#64;mnaoumov · 29k</sub> | 22 Nov 2026 |
 | 🇫🇲 [Micronesia](./micronesia.md) | 🟡 Provisional | 6 | <sub>&#64;MotherSphere · 7.2k</sub> | 02 Dec 2026 |
-| 🇲🇩 [Moldova](./moldova.md) | 🟠 Stale | 104 | <sub>&#64;texpert · 5.1k</sub> | 22 Nov 2026 |
-| 🇲🇨 [Monaco](./monaco.md) | 🟠 Stale | 79 | <sub>&#64;LovelessCodes · 2.5k</sub> | 22 Nov 2026 |
-| 🇲🇳 [Mongolia](./mongolia.md) | 🟠 Stale | 107 | <sub>&#64;tortuvshin · 3.1k</sub> | 22 Nov 2026 |
-| 🇲🇪 [Montenegro](./montenegro.md) | 🟠 Stale | 118 | <sub>&#64;LiGoldragon · 6.1k</sub> | 22 Nov 2026 |
+| 🇲🇩 [Moldova](./moldova.md) | 🟠 Stale | 107 | <sub>&#64;texpert · 5.1k</sub> | 22 Nov 2026 |
+| 🇲🇨 [Monaco](./monaco.md) | 🟠 Stale | 83 | <sub>&#64;LovelessCodes · 2.5k</sub> | 22 Nov 2026 |
+| 🇲🇳 [Mongolia](./mongolia.md) | 🟠 Stale | 111 | <sub>&#64;tortuvshin · 3.1k</sub> | 22 Nov 2026 |
+| 🇲🇪 [Montenegro](./montenegro.md) | 🟠 Stale | 122 | <sub>&#64;LiGoldragon · 6.1k</sub> | 22 Nov 2026 |
 | 🇲🇸 [Montserrat](./montserrat.md) | 🟢 Published | 4 | <sub>&#64;m3f157O · 31</sub> | 02 Dec 2026 |
-| 🇲🇦 [Morocco](./morocco.md) | 🟠 Stale | 127 | <sub>&#64;lfarssi · 13k</sub> | 22 Nov 2026 |
-| 🇲🇿 [Mozambique](./mozambique.md) | 🟠 Stale | 107 | <sub>&#64;DandelionSprout · 6.4k</sub> | 22 Nov 2026 |
-| 🇲🇲 [Myanmar (Burma)](./myanmar-burma.md) | 🟠 Stale | 94 | <sub>&#64;sannlynnhtun-coding · 2.2k</sub> | 22 Nov 2026 |
+| 🇲🇦 [Morocco](./morocco.md) | 🟠 Stale | 132 | <sub>&#64;lfarssi · 13k</sub> | 22 Nov 2026 |
+| 🇲🇿 [Mozambique](./mozambique.md) | 🟠 Stale | 108 | <sub>&#64;DandelionSprout · 6.4k</sub> | 22 Nov 2026 |
+| 🇲🇲 [Myanmar (Burma)](./myanmar-burma.md) | 🟠 Stale | 96 | <sub>&#64;sannlynnhtun-coding · 2.2k</sub> | 22 Nov 2026 |
 
 ### N
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇳🇦 [Namibia](./namibia.md) | 🟠 Stale | 109 | <sub>&#64;dikuwa · 9.1k</sub> | 22 Nov 2026 |
+| 🇳🇦 [Namibia](./namibia.md) | 🟠 Stale | 113 | <sub>&#64;dikuwa · 9.1k</sub> | 22 Nov 2026 |
 | 🇳🇷 [Nauru](./nauru.md) | 🟡 Provisional | 4 | <sub>&#64;ensonfun · 185</sub> | 03 Dec 2026 |
-| 🇳🇵 [Nepal](./nepal.md) | 🟠 Stale | 133 | <sub>&#64;Azathothas · 32k</sub> | 22 Nov 2026 |
-| 🇳🇱 [Netherlands](./netherlands.md) | 🟠 Stale | 141 | <sub>&#64;frenck · 17k</sub> | 22 Nov 2026 |
-| 🇳🇨 [New Caledonia](./new-caledonia.md) | 🟠 Stale | 79 | <sub>&#64;MelanieGault · 6.0k</sub> | 22 Nov 2026 |
-| 🇳🇿 [New Zealand](./new-zealand.md) | 🟠 Stale | 134 | <sub>&#64;passcod · 17k</sub> | 22 Nov 2026 |
-| 🇳🇮 [Nicaragua](./nicaragua.md) | 🟠 Stale | 114 | <sub>&#64;D4nitrix13 · 2.7k</sub> | 22 Nov 2026 |
-| 🇳🇪 [Niger](./niger.md) | 🟠 Stale | 96 | <sub>&#64;Yacine-ai-tech · 7.0k</sub> | 22 Nov 2026 |
-| 🇳🇬 [Nigeria](./nigeria.md) | 🟠 Stale | 135 | <sub>&#64;Wealthometer · 101k</sub> | 22 Nov 2026 |
+| 🇳🇵 [Nepal](./nepal.md) | 🟠 Stale | 135 | <sub>&#64;Azathothas · 32k</sub> | 22 Nov 2026 |
+| 🇳🇱 [Netherlands](./netherlands.md) | 🟠 Stale | 146 | <sub>&#64;frenck · 17k</sub> | 22 Nov 2026 |
+| 🇳🇨 [New Caledonia](./new-caledonia.md) | 🟠 Stale | 81 | <sub>&#64;MelanieGault · 6.0k</sub> | 22 Nov 2026 |
+| 🇳🇿 [New Zealand](./new-zealand.md) | 🟠 Stale | 137 | <sub>&#64;passcod · 17k</sub> | 22 Nov 2026 |
+| 🇳🇮 [Nicaragua](./nicaragua.md) | 🟠 Stale | 118 | <sub>&#64;D4nitrix13 · 2.7k</sub> | 22 Nov 2026 |
+| 🇳🇪 [Niger](./niger.md) | 🟠 Stale | 100 | <sub>&#64;Yacine-ai-tech · 7.0k</sub> | 22 Nov 2026 |
+| 🇳🇬 [Nigeria](./nigeria.md) | 🟠 Stale | 140 | <sub>&#64;Wealthometer · 101k</sub> | 22 Nov 2026 |
 | 🇳🇺 [Niue](./niue.md) | 🟡 Provisional | 1 | <sub>&#64;Kasp42 · 134</sub> | 07 Dec 2026 |
-| 🇳🇫 [Norfolk Island](./norfolk-island.md) | 🟡 Provisional | 2 | <sub>&#64;mark-ssd · 735</sub> | 06 Dec 2026 |
-| 🇰🇵 [North Korea](./north-korea.md) | 🟠 Stale | 75 | <sub>&#64;The-Red-Serpent · 1.5k</sub> | 22 Nov 2026 |
-| 🇲🇰 [North Macedonia](./north-macedonia.md) | 🟠 Stale | 110 | <sub>&#64;Delemangi · 5.8k</sub> | 22 Nov 2026 |
-| 🇲🇵 [Northern Mariana Islands](./northern-mariana-islands.md) | 🟡 Provisional | 4 | <sub>&#64;chris-yng · 162</sub> | 03 Dec 2026 |
-| 🇳🇴 [Norway](./norway.md) | 🟠 Stale | 140 | <sub>&#64;marcusramberg · 59k</sub> | 22 Nov 2026 |
+| 🇳🇫 [Norfolk Island](./norfolk-island.md) | 🟢 Published | 2 | <sub>&#64;mark-ssd · 735</sub> | 06 Dec 2026 |
+| 🇰🇵 [North Korea](./north-korea.md) | 🟠 Stale | 76 | <sub>&#64;The-Red-Serpent · 1.5k</sub> | 22 Nov 2026 |
+| 🇲🇰 [North Macedonia](./north-macedonia.md) | 🟠 Stale | 114 | <sub>&#64;Delemangi · 5.8k</sub> | 22 Nov 2026 |
+| 🇲🇵 [Northern Mariana Islands](./northern-mariana-islands.md) | 🟡 Provisional | 5 | <sub>&#64;chris-yng · 162</sub> | 03 Dec 2026 |
+| 🇳🇴 [Norway](./norway.md) | 🟠 Stale | 145 | <sub>&#64;marcusramberg · 59k</sub> | 22 Nov 2026 |
 
 ### O
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇴🇲 [Oman](./oman.md) | 🟠 Stale | 111 | <sub>&#64;Dippp10-ally · 190k</sub> | 22 Nov 2026 |
+| 🇴🇲 [Oman](./oman.md) | 🟠 Stale | 113 | <sub>&#64;Dippp10-ally · 190k</sub> | 22 Nov 2026 |
 
 ### P
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇵🇰 [Pakistan](./pakistan.md) | 🟠 Stale | 129 | <sub>&#64;SufiyanShahidDev · 141k</sub> | 22 Nov 2026 |
+| 🇵🇰 [Pakistan](./pakistan.md) | 🟠 Stale | 134 | <sub>&#64;SufiyanShahidDev · 141k</sub> | 22 Nov 2026 |
 | 🇵🇼 [Palau](./palau.md) | 🟡 Provisional | 4 | <sub>&#64;lustrecker-lang · 41</sub> | 02 Dec 2026 |
-| 🇵🇸 [Palestine](./palestine.md) | 🟠 Stale | 95 | <sub>&#64;hayasam · 832</sub> | 22 Nov 2026 |
-| 🇵🇦 [Panama](./panama.md) | 🟠 Stale | 101 | <sub>&#64;ramonfabrega · 21k</sub> | 23 Nov 2026 |
-| 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟠 Stale | 85 | <sub>&#64;Emmanue707 · 3.7k</sub> | 22 Nov 2026 |
-| 🇵🇾 [Paraguay](./paraguay.md) | 🟠 Stale | 104 | <sub>&#64;skyvanguard · 2.7k</sub> | 22 Nov 2026 |
-| 🇵🇪 [Peru](./peru.md) | 🟠 Stale | 121 | <sub>&#64;jhonsferg · 6.2k</sub> | 22 Nov 2026 |
-| 🇵🇭 [Philippines](./philippines.md) | 🟠 Stale | 136 | <sub>&#64;CyberSphinxxx · 15k</sub> | 22 Nov 2026 |
+| 🇵🇸 [Palestine](./palestine.md) | 🟠 Stale | 98 | <sub>&#64;hayasam · 832</sub> | 22 Nov 2026 |
+| 🇵🇦 [Panama](./panama.md) | 🟠 Stale | 103 | <sub>&#64;ramonfabrega · 21k</sub> | 23 Nov 2026 |
+| 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟠 Stale | 87 | <sub>&#64;Emmanue707 · 3.7k</sub> | 22 Nov 2026 |
+| 🇵🇾 [Paraguay](./paraguay.md) | 🟠 Stale | 107 | <sub>&#64;skyvanguard · 2.7k</sub> | 22 Nov 2026 |
+| 🇵🇪 [Peru](./peru.md) | 🟠 Stale | 123 | <sub>&#64;jhonsferg · 6.2k</sub> | 22 Nov 2026 |
+| 🇵🇭 [Philippines](./philippines.md) | 🟠 Stale | 141 | <sub>&#64;CyberSphinxxx · 15k</sub> | 22 Nov 2026 |
 | 🇵🇳 [Pitcairn Islands](./pitcairn-islands.md) | 🟡 Provisional | 2 | <sub>&#64;Hi30MC · 229</sub> | 06 Dec 2026 |
-| 🇵🇱 [Poland](./poland.md) | 🟠 Stale | 136 | <sub>&#64;mgorny · 38k</sub> | 22 Nov 2026 |
-| 🇵🇹 [Portugal](./portugal.md) | 🟠 Stale | 139 | <sub>&#64;pirapira · 88k</sub> | 22 Nov 2026 |
-| 🇵🇷 [Puerto Rico](./puerto-rico.md) | 🟠 Stale | 94 | <sub>&#64;sontek · 6.9k</sub> | 22 Nov 2026 |
+| 🇵🇱 [Poland](./poland.md) | 🟠 Stale | 140 | <sub>&#64;mgorny · 38k</sub> | 22 Nov 2026 |
+| 🇵🇹 [Portugal](./portugal.md) | 🟠 Stale | 144 | <sub>&#64;pirapira · 88k</sub> | 22 Nov 2026 |
+| 🇵🇷 [Puerto Rico](./puerto-rico.md) | 🟠 Stale | 99 | <sub>&#64;sontek · 6.9k</sub> | 22 Nov 2026 |
 
 ### Q
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇶🇦 [Qatar](./qatar.md) | 🟠 Stale | 116 | <sub>&#64;nirzaf · 8.0k</sub> | 22 Nov 2026 |
+| 🇶🇦 [Qatar](./qatar.md) | 🟠 Stale | 120 | <sub>&#64;nirzaf · 8.0k</sub> | 22 Nov 2026 |
 
 ### R
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟠 Stale | 111 | <sub>&#64;Osiris-Balonga · 2.1k</sub> | 22 Nov 2026 |
-| 🇷🇪 [Réunion](./reunion.md) | 🟠 Stale | 91 | <sub>&#64;PhilDL · 3.3k</sub> | 22 Nov 2026 |
-| 🇷🇴 [Romania](./romania.md) | 🟠 Stale | 134 | <sub>&#64;0-vortex · 19k</sub> | 22 Nov 2026 |
-| 🇷🇺 [Russia](./russia.md) | 🟠 Stale | 125 | <sub>&#64;vshulcz · 12k</sub> | 22 Nov 2026 |
-| 🇷🇼 [Rwanda](./rwanda.md) | 🟠 Stale | 108 | <sub>&#64;AlineHub-tech · 25k</sub> | 22 Nov 2026 |
+| 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟠 Stale | 113 | <sub>&#64;Osiris-Balonga · 2.1k</sub> | 22 Nov 2026 |
+| 🇷🇪 [Réunion](./reunion.md) | 🟠 Stale | 94 | <sub>&#64;PhilDL · 3.3k</sub> | 22 Nov 2026 |
+| 🇷🇴 [Romania](./romania.md) | 🟠 Stale | 139 | <sub>&#64;0-vortex · 19k</sub> | 22 Nov 2026 |
+| 🇷🇺 [Russia](./russia.md) | 🟠 Stale | 130 | <sub>&#64;vshulcz · 12k</sub> | 22 Nov 2026 |
+| 🇷🇼 [Rwanda](./rwanda.md) | 🟠 Stale | 109 | <sub>&#64;AlineHub-tech · 25k</sub> | 22 Nov 2026 |
 
 ### S
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
 | 🇼🇸 [Samoa](./samoa.md) | 🟡 Provisional | 18 | <sub>&#64;Hamobcdev · 1.2k</sub> | 02 Dec 2026 |
-| 🇸🇲 [San Marino](./san-marino.md) | 🟠 Stale | 58 | <sub>&#64;andreafabbri97 · 1.4k</sub> | 22 Nov 2026 |
+| 🇸🇲 [San Marino](./san-marino.md) | 🟠 Stale | 58 | <sub>&#64;andreafabbri97 · 1.4k</sub> | 23 Nov 2026 |
 | 🇸🇹 [São Tomé &amp; Príncipe](./sao-tome-principe.md) | 🟡 Provisional | 7 | <sub>&#64;EdmyPenhor · 43</sub> | 02 Dec 2026 |
-| 🇸🇦 [Saudi Arabia](./saudi-arabia.md) | 🟠 Stale | 116 | <sub>&#64;Saleh7 · 159k</sub> | 22 Nov 2026 |
-| 🇸🇳 [Senegal](./senegal.md) | 🟠 Stale | 122 | <sub>&#64;traorecheikh · 4.2k</sub> | 22 Nov 2026 |
-| 🇷🇸 [Serbia](./serbia.md) | 🟠 Stale | 130 | <sub>&#64;nklmilojevic · 7.6k</sub> | 22 Nov 2026 |
-| 🇸🇨 [Seychelles](./seychelles.md) | 🟠 Stale | 45 | <sub>&#64;chairmanoftheboardeg · 1.8k</sub> | 22 Nov 2026 |
-| 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟠 Stale | 112 | <sub>&#64;koromaalhajiabu · 5.3k</sub> | 22 Nov 2026 |
-| 🇸🇬 [Singapore](./singapore.md) | 🟠 Stale | 131 | <sub>&#64;justrach · 17k</sub> | 22 Nov 2026 |
+| 🇸🇦 [Saudi Arabia](./saudi-arabia.md) | 🟠 Stale | 120 | <sub>&#64;Saleh7 · 159k</sub> | 22 Nov 2026 |
+| 🇸🇳 [Senegal](./senegal.md) | 🟠 Stale | 126 | <sub>&#64;traorecheikh · 4.2k</sub> | 22 Nov 2026 |
+| 🇷🇸 [Serbia](./serbia.md) | 🟠 Stale | 133 | <sub>&#64;nklmilojevic · 7.6k</sub> | 22 Nov 2026 |
+| 🇸🇨 [Seychelles](./seychelles.md) | 🟠 Stale | 48 | <sub>&#64;chairmanoftheboardeg · 1.8k</sub> | 22 Nov 2026 |
+| 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟠 Stale | 117 | <sub>&#64;koromaalhajiabu · 5.3k</sub> | 22 Nov 2026 |
+| 🇸🇬 [Singapore](./singapore.md) | 🟠 Stale | 136 | <sub>&#64;justrach · 17k</sub> | 22 Nov 2026 |
 | 🇸🇽 [Sint Maarten](./sint-maarten.md) | 🟢 Published | 5 | <sub>&#64;ccnicholls99 · 130</sub> | 04 Dec 2026 |
-| 🇸🇰 [Slovakia](./slovakia.md) | 🟠 Stale | 111 | <sub>&#64;lalinsky · 4.1k</sub> | 22 Nov 2026 |
-| 🇸🇮 [Slovenia](./slovenia.md) | 🟠 Stale | 105 | <sub>&#64;garbas · 12k</sub> | 22 Nov 2026 |
+| 🇸🇰 [Slovakia](./slovakia.md) | 🟠 Stale | 116 | <sub>&#64;VlcekM · 6.6k</sub> | 22 Nov 2026 |
+| 🇸🇮 [Slovenia](./slovenia.md) | 🟠 Stale | 108 | <sub>&#64;garbas · 12k</sub> | 22 Nov 2026 |
 | 🇸🇧 [Solomon Islands](./solomon-islands.md) | 🟡 Provisional | 25 | <sub>&#64;lininn · 331</sub> | 03 Dec 2026 |
-| 🇸🇴 [Somalia](./somalia.md) | 🟠 Stale | 111 | <sub>&#64;yousumohamed · 5.3k</sub> | 22 Nov 2026 |
-| 🇿🇦 [South Africa](./south-africa.md) | 🟠 Stale | 125 | <sub>&#64;Uwami-Mgxekwa · 43k</sub> | 22 Nov 2026 |
+| 🇸🇴 [Somalia](./somalia.md) | 🟠 Stale | 114 | <sub>&#64;yousumohamed · 5.3k</sub> | 22 Nov 2026 |
+| 🇿🇦 [South Africa](./south-africa.md) | 🟠 Stale | 127 | <sub>&#64;Uwami-Mgxekwa · 43k</sub> | 22 Nov 2026 |
 | 🇬🇸 [South Georgia &amp; South Sandwich Islands](./south-georgia-south-sandwich-islands.md) | 🟡 Provisional | 3 | <sub>&#64;Voblit · 574</sub> | 06 Dec 2026 |
-| 🇰🇷 [South Korea](./south-korea.md) | 🟠 Stale | 136 | <sub>&#64;code-yeongyu · 74k</sub> | 22 Nov 2026 |
-| 🇸🇸 [South Sudan](./south-sudan.md) | 🟠 Stale | 85 | <sub>&#64;davelee001 · 5.8k</sub> | 22 Nov 2026 |
-| 🇪🇸 [Spain](./spain.md) | 🟠 Stale | 133 | <sub>&#64;noahgift · 51k</sub> | 22 Nov 2026 |
-| 🇱🇰 [Sri Lanka](./sri-lanka.md) | 🟠 Stale | 130 | <sub>&#64;nuuuwan · 134k</sub> | 22 Nov 2026 |
+| 🇰🇷 [South Korea](./south-korea.md) | 🟠 Stale | 140 | <sub>&#64;code-yeongyu · 74k</sub> | 22 Nov 2026 |
+| 🇸🇸 [South Sudan](./south-sudan.md) | 🟠 Stale | 86 | <sub>&#64;davelee001 · 5.8k</sub> | 22 Nov 2026 |
+| 🇪🇸 [Spain](./spain.md) | 🟠 Stale | 137 | <sub>&#64;noahgift · 51k</sub> | 22 Nov 2026 |
+| 🇱🇰 [Sri Lanka](./sri-lanka.md) | 🟠 Stale | 134 | <sub>&#64;nuuuwan · 134k</sub> | 22 Nov 2026 |
 | 🇧🇱 [St. Barthélemy](./st-barthelemy.md) | 🟢 Published | 7 | <sub>&#64;Moxxie-GIT · 26</sub> | 02 Dec 2026 |
 | 🇸🇭 [St. Helena](./st-helena.md) | 🟡 Provisional | 10 | <sub>&#64;fcoliveira-utfpr · 1.1k</sub> | 02 Dec 2026 |
 | 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟡 Provisional | 16 | <sub>&#64;Thutmose · 709</sub> | 03 Dec 2026 |
-| 🇱🇨 [St. Lucia](./st-lucia.md) | 🟠 Stale | 62 | <sub>&#64;MrFixITslu · 3.5k</sub> | 22 Nov 2026 |
+| 🇱🇨 [St. Lucia](./st-lucia.md) | 🟠 Stale | 64 | <sub>&#64;MrFixITslu · 3.5k</sub> | 22 Nov 2026 |
 | 🇲🇫 [St. Martin](./st-martin.md) | 🟢 Published | 5 | <sub>&#64;maham-kayani · 62</sub> | 04 Dec 2026 |
 | 🇵🇲 [St. Pierre &amp; Miquelon](./st-pierre-miquelon.md) | 🟡 Provisional | 5 | <sub>&#64;Biscuiterie975 · 35</sub> | 02 Dec 2026 |
 | 🇻🇨 [St. Vincent &amp; Grenadines](./st-vincent-grenadines.md) | 🟡 Provisional | 14 | <sub>&#64;2Remus · 298</sub> | 03 Dec 2026 |
-| 🇸🇩 [Sudan](./sudan.md) | 🟠 Stale | 98 | <sub>&#64;almhdy24 · 1.2k</sub> | 22 Nov 2026 |
-| 🇸🇷 [Suriname](./suriname.md) | 🟠 Stale | 70 | <sub>&#64;rafageist · 29k</sub> | 22 Nov 2026 |
+| 🇸🇩 [Sudan](./sudan.md) | 🟠 Stale | 101 | <sub>&#64;almhdy24 · 1.2k</sub> | 22 Nov 2026 |
+| 🇸🇷 [Suriname](./suriname.md) | 🟠 Stale | 71 | <sub>&#64;rafageist · 29k</sub> | 22 Nov 2026 |
 | 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟢 Published | 28 | <sub>&#64;PrinsFrank · 1.4k</sub> | 02 Dec 2026 |
-| 🇸🇪 [Sweden](./sweden.md) | 🟠 Stale | 136 | <sub>&#64;onmax · 19k</sub> | 22 Nov 2026 |
-| 🇨🇭 [Switzerland](./switzerland.md) | 🟠 Stale | 134 | <sub>&#64;fabaff · 20k</sub> | 22 Nov 2026 |
-| 🇸🇾 [Syria](./syria.md) | 🟠 Stale | 106 | <sub>&#64;firasuke · 1.3k</sub> | 22 Nov 2026 |
+| 🇸🇪 [Sweden](./sweden.md) | 🟠 Stale | 140 | <sub>&#64;onmax · 19k</sub> | 22 Nov 2026 |
+| 🇨🇭 [Switzerland](./switzerland.md) | 🟠 Stale | 138 | <sub>&#64;fabaff · 20k</sub> | 22 Nov 2026 |
+| 🇸🇾 [Syria](./syria.md) | 🟠 Stale | 108 | <sub>&#64;firasuke · 1.3k</sub> | 22 Nov 2026 |
 
 ### T
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇹🇼 [Taiwan](./taiwan.md) | 🟠 Stale | 130 | <sub>&#64;dennislee928 · 41k</sub> | 22 Nov 2026 |
-| 🇹🇯 [Tajikistan](./tajikistan.md) | 🟠 Stale | 107 | <sub>&#64;Khayom1 · 3.7k</sub> | 23 Nov 2026 |
-| 🇹🇿 [Tanzania](./tanzania.md) | 🟠 Stale | 95 | <sub>&#64;cleven12 · 13k</sub> | 22 Nov 2026 |
-| 🇹🇭 [Thailand](./thailand.md) | 🟠 Stale | 127 | <sub>&#64;nazt · 21k</sub> | 22 Nov 2026 |
-| 🇹🇱 [Timor-Leste](./timor-leste.md) | 🟠 Stale | 63 | <sub>&#64;Akokonunes · 2.3k</sub> | 22 Nov 2026 |
-| 🇹🇬 [Togo](./togo.md) | 🟠 Stale | 114 | <sub>&#64;MaximeKELI · 7.6k</sub> | 22 Nov 2026 |
+| 🇹🇼 [Taiwan](./taiwan.md) | 🟠 Stale | 134 | <sub>&#64;dennislee928 · 41k</sub> | 22 Nov 2026 |
+| 🇹🇯 [Tajikistan](./tajikistan.md) | 🟠 Stale | 111 | <sub>&#64;Khayom1 · 3.7k</sub> | 23 Nov 2026 |
+| 🇹🇿 [Tanzania](./tanzania.md) | 🟠 Stale | 97 | <sub>&#64;cleven12 · 13k</sub> | 22 Nov 2026 |
+| 🇹🇭 [Thailand](./thailand.md) | 🟠 Stale | 130 | <sub>&#64;nazt · 21k</sub> | 22 Nov 2026 |
+| 🇹🇱 [Timor-Leste](./timor-leste.md) | 🟠 Stale | 64 | <sub>&#64;Akokonunes · 2.3k</sub> | 22 Nov 2026 |
+| 🇹🇬 [Togo](./togo.md) | 🟠 Stale | 117 | <sub>&#64;MaximeKELI · 7.6k</sub> | 22 Nov 2026 |
 | 🇹🇰 [Tokelau](./tokelau.md) | 🟢 Published | 4 | <sub>&#64;awise-dorensbach · 2</sub> | 03 Dec 2026 |
 | 🇹🇴 [Tonga](./tonga.md) | 🟡 Provisional | 40 | <sub>&#64;gigadigito · 997</sub> | 28 Nov 2026 |
-| 🇹🇹 [Trinidad &amp; Tobago](./trinidad-tobago.md) | 🟠 Stale | 92 | <sub>&#64;jeiang · 12k</sub> | 23 Nov 2026 |
-| 🇹🇳 [Tunisia](./tunisia.md) | 🟠 Stale | 116 | <sub>&#64;haythemgalelem · 149k</sub> | 22 Nov 2026 |
-| 🇹🇷 [Türkiye](./turkiye.md) | 🟠 Stale | 122 | <sub>&#64;h4yfans · 15k</sub> | 22 Nov 2026 |
-| 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟠 Stale | 103 | <sub>&#64;Kemalstudio · 14k</sub> | 22 Nov 2026 |
+| 🇹🇹 [Trinidad &amp; Tobago](./trinidad-tobago.md) | 🟠 Stale | 93 | <sub>&#64;jeiang · 12k</sub> | 23 Nov 2026 |
+| 🇹🇳 [Tunisia](./tunisia.md) | 🟠 Stale | 118 | <sub>&#64;haythemgalelem · 149k</sub> | 22 Nov 2026 |
+| 🇹🇷 [Türkiye](./turkiye.md) | 🟠 Stale | 124 | <sub>&#64;h4yfans · 15k</sub> | 22 Nov 2026 |
+| 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟠 Stale | 106 | <sub>&#64;Kemalstudio · 14k</sub> | 22 Nov 2026 |
 | 🇹🇨 [Turks &amp; Caicos Islands](./turks-caicos-islands.md) | 🟡 Provisional | 10 | <sub>&#64;haktanpolatt · 84</sub> | 02 Dec 2026 |
 | 🇹🇻 [Tuvalu](./tuvalu.md) | 🟡 Provisional | 8 | <sub>&#64;xubeiyan · 92</sub> | 04 Dec 2026 |
 
@@ -353,21 +353,21 @@ Discover GitHub users ranked by public contribution activity.
 | 🇺🇲 [U.S. Outlying Islands](./u-s-outlying-islands.md) | 🟡 Provisional | 3 | <sub>&#64;realjarvis69 · 139</sub> | 07 Dec 2026 |
 | 🇻🇮 [U.S. Virgin Islands](./u-s-virgin-islands.md) | 🟡 Provisional | 14 | <sub>&#64;blakeg83 · 666</sub> | 02 Dec 2026 |
 | 🇺🇬 [Uganda](./uganda.md) | 🟠 Stale | 81 | <sub>&#64;PerezChris99 · 5.4k</sub> | 22 Nov 2026 |
-| 🇺🇦 [Ukraine](./ukraine.md) | 🟠 Stale | 122 | <sub>&#64;atherdon · 9.2k</sub> | 22 Nov 2026 |
-| 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟠 Stale | 122 | <sub>&#64;HavenDV · 39k</sub> | 23 Nov 2026 |
-| 🇬🇧 [United Kingdom](./united-kingdom.md) | 🟠 Stale | 127 | <sub>&#64;hyperpolymath · 83k</sub> | 22 Nov 2026 |
-| 🇺🇸 [United States](./united-states.md) | 🟠 Stale | 116 | <sub>&#64;Raynos · 45k</sub> | 22 Nov 2026 |
-| 🇺🇾 [Uruguay](./uruguay.md) | 🟠 Stale | 77 | <sub>&#64;daedalus · 6.8k</sub> | 22 Nov 2026 |
-| 🇺🇿 [Uzbekistan](./uzbekistan.md) | 🟠 Stale | 108 | <sub>&#64;CodesByUmar · 70k</sub> | 22 Nov 2026 |
+| 🇺🇦 [Ukraine](./ukraine.md) | 🟠 Stale | 126 | <sub>&#64;atherdon · 9.2k</sub> | 22 Nov 2026 |
+| 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟠 Stale | 126 | <sub>&#64;HavenDV · 39k</sub> | 23 Nov 2026 |
+| 🇬🇧 [United Kingdom](./united-kingdom.md) | 🟠 Stale | 131 | <sub>&#64;hyperpolymath · 83k</sub> | 22 Nov 2026 |
+| 🇺🇸 [United States](./united-states.md) | 🟠 Stale | 120 | <sub>&#64;Raynos · 45k</sub> | 22 Nov 2026 |
+| 🇺🇾 [Uruguay](./uruguay.md) | 🟠 Stale | 78 | <sub>&#64;daedalus · 6.8k</sub> | 22 Nov 2026 |
+| 🇺🇿 [Uzbekistan](./uzbekistan.md) | 🟠 Stale | 112 | <sub>&#64;CodesByUmar · 70k</sub> | 22 Nov 2026 |
 
 ### V
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
 | 🇻🇺 [Vanuatu](./vanuatu.md) | 🟡 Provisional | 20 | <sub>&#64;jah-ky · 483</sub> | 03 Dec 2026 |
-| 🇻🇦 [Vatican City](./vatican-city.md) | 🟡 Provisional | 41 | <sub>&#64;mateitheking · 646</sub> | 01 Dec 2026 |
-| 🇻🇪 [Venezuela](./venezuela.md) | 🟠 Stale | 71 | <sub>&#64;LuisAlejandro · 4.1k</sub> | 22 Nov 2026 |
-| 🇻🇳 [Vietnam](./vietnam.md) | 🟠 Stale | 122 | <sub>&#64;hoangsvit · 94k</sub> | 22 Nov 2026 |
+| 🇻🇦 [Vatican City](./vatican-city.md) | 🟡 Provisional | 41 | <sub>&#64;mateitheking · 646</sub> | 03 Dec 2026 |
+| 🇻🇪 [Venezuela](./venezuela.md) | 🟠 Stale | 72 | <sub>&#64;LuisAlejandro · 4.1k</sub> | 22 Nov 2026 |
+| 🇻🇳 [Vietnam](./vietnam.md) | 🟠 Stale | 126 | <sub>&#64;hoangsvit · 94k</sub> | 22 Nov 2026 |
 
 ### W
 
@@ -380,14 +380,14 @@ Discover GitHub users ranked by public contribution activity.
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇾🇪 [Yemen](./yemen.md) | 🟠 Stale | 108 | <sub>&#64;yswef · 1.4k</sub> | 22 Nov 2026 |
+| 🇾🇪 [Yemen](./yemen.md) | 🟠 Stale | 109 | <sub>&#64;yswef · 1.4k</sub> | 22 Nov 2026 |
 
 ### Z
 
 | Country | Status | Contributors | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇿🇲 [Zambia](./zambia.md) | 🟠 Stale | 113 | <sub>&#64;engineervix · 2.3k</sub> | 22 Nov 2026 |
-| 🇿🇼 [Zimbabwe](./zimbabwe.md) | 🟠 Stale | 94 | <sub>&#64;codewithkin · 9.8k</sub> | 22 Nov 2026 |
+| 🇿🇲 [Zambia](./zambia.md) | 🟠 Stale | 117 | <sub>&#64;engineervix · 2.3k</sub> | 22 Nov 2026 |
+| 🇿🇼 [Zimbabwe](./zimbabwe.md) | 🟠 Stale | 98 | <sub>&#64;codewithkin · 9.8k</sub> | 22 Nov 2026 |
 
 <details>
 <summary><b>Status definitions</b></summary>

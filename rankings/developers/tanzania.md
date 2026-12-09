@@ -136,15 +136,15 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/ms3c"><img src="https://avatars.githubusercontent.com/u/37941160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ms3c"><b>Mohamed Singano</b></a><br><sub>&#64;ms3c</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">79</td>
+<td align="right"><b>226</b></td>
+<td align="right">77</td>
 <td><sub>Dar es salaam</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/shadrackjm"><img src="https://avatars.githubusercontent.com/u/129520133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadrackjm"><b>Shadrack Mballah</b></a><br><sub>&#64;shadrackjm</sub></td>
-<td align="right"><b>218</b></td>
-<td align="right">71</td>
+<td align="right"><b>220</b></td>
+<td align="right">72</td>
 <td><sub>Dar es Salaam, Tanzania</sub></td>
 </tr>
 <tr>

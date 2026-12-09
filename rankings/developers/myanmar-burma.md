@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/sannlynnhtun-coding"><img src="https://avatars.githubusercontent.com/u/70505132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sannlynnhtun-coding"><b>Sann Lynn Htun</b></a><br><sub>&#64;sannlynnhtun-coding</sub></td>
-<td align="right"><b>1,082</b></td>
+<td align="right"><b>1,083</b></td>
 <td align="right">458</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/lwinmoepaing"><img src="https://avatars.githubusercontent.com/u/49163775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lwinmoepaing"><b>Lwin Moe Paing</b></a><br><sub>&#64;lwinmoepaing</sub></td>
-<td align="right"><b>689</b></td>
+<td align="right"><b>690</b></td>
 <td align="right">14</td>
 <td><sub>Yangon</sub></td>
 </tr>
@@ -178,8 +178,8 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/theaungmyatmoe"><img src="https://avatars.githubusercontent.com/u/65492233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theaungmyatmoe"><b>Aung Myat Moe</b></a><br><sub>&#64;theaungmyatmoe</sub></td>
-<td align="right"><b>236</b></td>
-<td align="right">341</td>
+<td align="right"><b>234</b></td>
+<td align="right">343</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/MinSiThu"><img src="https://avatars.githubusercontent.com/u/27894558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MinSiThu"><b>Min Si Thu</b></a><br><sub>&#64;MinSiThu</sub></td>
 <td align="right"><b>213</b></td>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><sub>Myanmar</sub></td>
 </tr>
 <tr>
@@ -667,44 +667,44 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/SNKyaw"><img src="https://avatars.githubusercontent.com/u/101933431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SNKyaw"><b>Kyaw Thu Ra Han</b></a><br><sub>&#64;SNKyaw</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td><sub>Burma</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/Noxety"><img src="https://avatars.githubusercontent.com/u/115130627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noxety"><b>Arkar Min</b></a><br><sub>&#64;Noxety</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">27</td>
 <td><sub>Burma</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/heinmyatlinn"><img src="https://avatars.githubusercontent.com/u/58084107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heinmyatlinn"><b>Hein Myat Linn</b></a><br><sub>&#64;heinmyatlinn</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">8</td>
 <td><sub>Htauk Kyant Taing Village, Aunglan Township, Ma…</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/sithumin2312"><img src="https://avatars.githubusercontent.com/u/136588739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sithumin2312"><b>Scofield19</b></a><br><sub>&#64;sithumin2312</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">6</td>
 <td><sub>Taunngyi,Shan State,Burma</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/BhoneMrattKyaw"><img src="https://avatars.githubusercontent.com/u/105974917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BhoneMrattKyaw"><b>Bhone Myat Kyaw</b></a><br><sub>&#64;BhoneMrattKyaw</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td><sub>Salin, Magway, Burma</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/koeshwin197"><img src="https://avatars.githubusercontent.com/u/57564126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koeshwin197"><b>koeshwin197</b></a><br><sub>&#64;koeshwin197</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
+<td><sub>Burma</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><a href="https://github.com/SNKyaw"><img src="https://avatars.githubusercontent.com/u/101933431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SNKyaw"><b>Kyaw Thu Ra Han</b></a><br><sub>&#64;SNKyaw</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
 <td><sub>Burma</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/NO.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/NO.json">JSON</a> |
 
 </div>
 
@@ -220,14 +220,14 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/mikke89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikke89/RmlUi"><b>mikke89/RmlUi</b></a><br><sub>RmlUi - The HTML/CSS User Interface library evolved</sub></td>
-<td align="right"><b>4,700</b></td>
-<td align="right">520</td>
+<td align="right"><b>4,711</b></td>
+<td align="right">522</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/haugene.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haugene/docker-transmission-openvpn"><b>haugene/docker-transmission-openvpn</b></a><br><sub>Docker container running Transmission torrent client with WebUI over an OpenVPN tunnel</sub></td>
-<td align="right"><b>4,582</b></td>
+<td align="right"><b>4,581</b></td>
 <td align="right">1,161</td>
 <td>Shell</td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/mpolden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mpolden/echoip"><b>mpolden/echoip</b></a><br><sub>A simple IP address lookup service.</sub></td>
-<td align="right"><b>4,366</b></td>
+<td align="right"><b>4,368</b></td>
 <td align="right">568</td>
 <td>Go</td>
 </tr>

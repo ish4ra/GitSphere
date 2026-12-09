@@ -5,7 +5,7 @@
 "country": {"code":"GD","name":"Grenada","slug":"grenada"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":92,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":60,"candidates":14,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":1,"terms":15,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":92,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":58,"candidates":14,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":1,"terms":15,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk0OTYxMDc5OA==","name":"TelegramBots","nameWithOwner":"rubenlagus/TelegramBots","url":"https://github.com/rubenlagus/TelegramBots","description":"Java library to create bots using Telegram Bots API","stars":5570,"forks":1368,"primaryLanguage":"Java","license":{"spdxId":"MIT"},"createdAt":"2016-01-14T00:13:07Z","pushedAt":"2026-12-06T01:03:13Z","archived":false,"owner":{"login":"rubenlagus","name":"Ruben Bermudez","type":"User","url":"https://github.com/rubenlagus","location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-09"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTYwNDMyMDY=","name":"ta","nameWithOwner":"bukosabino/ta","url":"https://github.com/bukosabino/ta","description":"Technical Analysis Library using Pandas and Numpy","stars":5277,"forks":1162,"primaryLanguage":"Jupyter Notebook","license":{"spdxId":"MIT"},"createdAt":"2018-01-02T18:08:48Z","pushedAt":"2026-03-18T13:04:55Z","archived":false,"owner":{"login":"bukosabino","name":"Darío López Padial","type":"User","url":"https://github.com/bukosabino","location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-09"},
@@ -22,8 +22,8 @@
   {"rank":13,"id":"R_kgDOL4OHpQ","name":"KAN-benchmarking","nameWithOwner":"Jerry-Master/KAN-benchmarking","url":"https://github.com/Jerry-Master/KAN-benchmarking","description":"Benchmark for efficiency in memory and time of different KAN implementations.","stars":142,"forks":5,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2024-05-07T09:36:21Z","pushedAt":"2024-08-26T14:58:17Z","archived":false,"owner":{"login":"Jerry-Master","name":"Jose","type":"User","url":"https://github.com/Jerry-Master","location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-07"},
   {"rank":14,"id":"R_kgDONppwkQ","name":"torchmil","nameWithOwner":"Franblueee/torchmil","url":"https://github.com/Franblueee/torchmil","description":"Deep Multiple Instance Learning library for Pytorch","stars":92,"forks":8,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-01-13T12:47:40Z","pushedAt":"2026-12-06T12:26:38Z","archived":false,"owner":{"login":"Franblueee","name":"Fran Castro","type":"User","url":"https://github.com/Franblueee","location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-09"}
 ],
-"contentHash": "0bf2c4d7208f9c6f",
-"updatedAt": "2026-12-09T00:49:36.339Z",
+"contentHash": "93c6af2cb57d6a5a",
+"updatedAt": "2026-12-09T11:55:56.258Z",
 "verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-09T00:49:36.339Z"
+"generatedAt": "2026-12-09T11:55:56.258Z"
 }

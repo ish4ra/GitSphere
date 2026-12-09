@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **50** | 22 Nov 2026 | <a href="../../data/contributors/GG.json">JSON</a> |
+| 🟠 Stale | **50** | 23 Nov 2026 | <a href="../../data/contributors/GG.json">JSON</a> |
 
 </div>
 
@@ -70,27 +70,27 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/RicLeP"><img src="https://avatars.githubusercontent.com/u/19726976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RicLeP"><b>Ric Le Poidevin</b></a><br><sub>&#64;RicLeP · 16 followers</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">62</td>
-<td align="right">34</td>
+<td><a href="https://github.com/AimeeJATDev"><img src="https://avatars.githubusercontent.com/u/114760316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AimeeJATDev"><b>Aimee Taylor</b></a><br><sub>&#64;AimeeJATDev · 0 followers</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">26</td>
+<td align="right">73</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/AimeeJATDev"><img src="https://avatars.githubusercontent.com/u/114760316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AimeeJATDev"><b>Aimee Taylor</b></a><br><sub>&#64;AimeeJATDev · 0 followers</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">19</td>
-<td align="right">73</td>
+<td><a href="https://github.com/RicLeP"><img src="https://avatars.githubusercontent.com/u/19726976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RicLeP"><b>Ric Le Poidevin</b></a><br><sub>&#64;RicLeP · 16 followers</sub></td>
+<td align="right"><b>98</b></td>
+<td align="right">62</td>
+<td align="right">33</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/DigeratiDesign"><img src="https://avatars.githubusercontent.com/u/127671144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DigeratiDesign"><b>Digerati</b></a><br><sub>&#64;DigeratiDesign · 0 followers</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">74</td>
+<td align="right"><b>69</b></td>
+<td align="right">66</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>

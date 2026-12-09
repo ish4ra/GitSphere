@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/RU.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/RU.json">JSON</a> |
 
 </div>
 
@@ -192,8 +192,8 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/NekR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NekR/offline-plugin"><b>NekR/offline-plugin</b></a><br><sub>Offline plugin (ServiceWorker, AppCache) for webpack (https://webpack.js.org/)</sub></td>
-<td align="right"><b>4,497</b></td>
-<td align="right">288</td>
+<td align="right"><b>4,498</b></td>
+<td align="right">286</td>
 <td>JavaScript</td>
 </tr>
 <tr>

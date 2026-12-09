@@ -1052,17 +1052,17 @@
 </tr>
 <tr>
 <td align="right">148</td>
+<td><a href="https://github.com/CJay-Chukwu"><img src="https://avatars.githubusercontent.com/u/142497808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CJay-Chukwu"><b>Chibueze Jude Chukwu</b></a><br><sub>&#64;CJay-Chukwu</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">11</td>
+<td><sub>Eswatini</sub></td>
+</tr>
+<tr>
+<td align="right">149</td>
 <td><a href="https://github.com/sdmsoftdev"><img src="https://avatars.githubusercontent.com/u/29567682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdmsoftdev"><b>Sanele Maziya</b></a><br><sub>&#64;sdmsoftdev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Kingdom of eSwatini</sub></td>
-</tr>
-<tr>
-<td align="right">149</td>
-<td><a href="https://github.com/CJay-Chukwu"><img src="https://avatars.githubusercontent.com/u/142497808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CJay-Chukwu"><b>Chibueze Jude Chukwu</b></a><br><sub>&#64;CJay-Chukwu</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">10</td>
-<td><sub>Eswatini</sub></td>
 </tr>
 <tr>
 <td align="right">150</td>

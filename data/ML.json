@@ -5,10 +5,10 @@
 "country": {"code":"ML","name":"Mali","slug":"mali"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":51,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":6,"terms":80,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":47,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":80,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "c61f4290693a6a5a",
-"updatedAt": "2026-12-08T02:38:46.782Z",
+"contentHash": "b6b28521d9e521b4",
+"updatedAt": "2026-12-09T11:55:56.258Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-08T02:38:46.782Z"
+"generatedAt": "2026-12-09T11:55:56.258Z"
 }

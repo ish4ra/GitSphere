@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/LV.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/LV.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/Adminator-admin-dashboard"><b>puikinsh/Adminator-admin-dashboard</b></a><br><sub>Adminator is easy to use and well design admin dashboard template with dark mode for web apps, websites, services and m…</sub></td>
-<td align="right"><b>4,702</b></td>
+<td align="right"><b>4,703</b></td>
 <td align="right">1,755</td>
 <td>HTML</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 253 stars; 150 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
+- 83 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

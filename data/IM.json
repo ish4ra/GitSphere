@@ -5,7 +5,7 @@
 "country": {"code":"IM","name":"Isle of Man","slug":"isle-of-man"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":106,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":65,"candidates":8,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":39,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":106,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":64,"candidates":8,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":39,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk0OTAwOTk1MA==","name":"HowToBeAProgrammer","nameWithOwner":"braydie/HowToBeAProgrammer","url":"https://github.com/braydie/HowToBeAProgrammer","description":"A guide on how to be a Programmer - originally published by Robert L Read","stars":16326,"forks":1349,"primaryLanguage":null,"license":null,"createdAt":"2016-01-04T16:47:54Z","pushedAt":"2025-09-28T17:08:19Z","archived":false,"owner":{"login":"braydie","name":"Braydie Grove","type":"User","url":"https://github.com/braydie","location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-09"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNzIxNzYx","name":"autosize","nameWithOwner":"jackmoore/autosize","url":"https://github.com/jackmoore/autosize","description":"Autosize is a small, stand-alone script to automatically adjust textarea height to fit text.","stars":5076,"forks":689,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2011-11-06T19:21:21Z","pushedAt":"2023-02-15T07:30:24Z","archived":true,"owner":{"login":"jackmoore","name":"Jack Moore","type":"User","url":"https://github.com/jackmoore","location":"Florida, man","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-09"},
@@ -16,8 +16,8 @@
   {"rank":7,"id":"MDEwOlJlcG9zaXRvcnkyNjYzNzIxOTY=","name":"expo-image-editor","nameWithOwner":"thomas-coldwell/expo-image-editor","url":"https://github.com/thomas-coldwell/expo-image-editor","description":"A super simple image cropping and rotation tool for Expo that runs on iOS, Android and Web!","stars":160,"forks":32,"primaryLanguage":"TypeScript","license":null,"createdAt":"2020-05-23T16:08:51Z","pushedAt":"2024-05-10T14:10:51Z","archived":true,"owner":{"login":"thomas-coldwell","name":"Thomas Coldwell","type":"User","url":"https://github.com/thomas-coldwell","location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"},
   {"rank":8,"id":"MDEwOlJlcG9zaXRvcnkxODcyMzEwNDM=","name":"XMT","nameWithOwner":"iDigitalFlame/XMT","url":"https://github.com/iDigitalFlame/XMT","description":"eXtensiable Malware Toolkit: Full Featured Golang C2 Framework with Awesome Features","stars":106,"forks":21,"primaryLanguage":"Go","license":{"spdxId":"GPL-3.0"},"createdAt":"2019-05-17T14:30:58Z","pushedAt":"2026-10-02T16:36:26Z","archived":false,"owner":{"login":"iDigitalFlame","name":"iDigitalFlame","type":"User","url":"https://github.com/iDigitalFlame","location":"Idk the Internet man.","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-07"}
 ],
-"contentHash": "adf31196984cea8d",
-"updatedAt": "2026-12-09T00:49:36.339Z",
+"contentHash": "71fb7719ae795d5a",
+"updatedAt": "2026-12-09T11:55:56.258Z",
 "verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-09T00:49:36.339Z"
+"generatedAt": "2026-12-09T11:55:56.258Z"
 }

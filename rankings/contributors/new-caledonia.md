@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **79** | 22 Nov 2026 | <a href="../../data/contributors/NC.json">JSON</a> |
+| 🟠 Stale | **81** | 22 Nov 2026 | <a href="../../data/contributors/NC.json">JSON</a> |
 
 </div>
 
@@ -673,6 +673,15 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/lours974"><img src="https://avatars.githubusercontent.com/u/2421963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lours974"><b>lours974</b></a><br><sub>&#64;lours974 · 1 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/nikhelnc"><img src="https://avatars.githubusercontent.com/u/21002872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikhelnc"><b>Nicolas HELLOUIN</b></a><br><sub>&#64;nikhelnc · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -681,7 +690,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/StefanSpeter"><img src="https://avatars.githubusercontent.com/u/32258096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StefanSpeter"><b>Stefan Speter</b></a><br><sub>&#64;StefanSpeter · 7 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -690,7 +699,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/ZoeThivet"><img src="https://avatars.githubusercontent.com/u/15658793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZoeThivet"><b>Zoé</b></a><br><sub>&#64;ZoeThivet · 8 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -699,7 +708,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/xd390"><img src="https://avatars.githubusercontent.com/u/61261298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xd390"><b>Anthony Ng pan</b></a><br><sub>&#64;xd390 · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -708,17 +717,8 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><a href="https://github.com/enumanc"><img src="https://avatars.githubusercontent.com/u/1041828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enumanc"><b>Numa NC</b></a><br><sub>&#64;enumanc · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
 <td align="right">78</td>
-<td><a href="https://github.com/LionelFONT"><img src="https://avatars.githubusercontent.com/u/140565916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LionelFONT"><b>FONT Lionel</b></a><br><sub>&#64;LionelFONT · 0 followers</sub></td>
+<td><a href="https://github.com/melvind94"><img src="https://avatars.githubusercontent.com/u/178064996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melvind94"><b>Melvin Deplanque</b></a><br><sub>&#64;melvind94 · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -727,6 +727,24 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/enumanc"><img src="https://avatars.githubusercontent.com/u/1041828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enumanc"><b>Numa NC</b></a><br><sub>&#64;enumanc · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/LionelFONT"><img src="https://avatars.githubusercontent.com/u/140565916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LionelFONT"><b>FONT Lionel</b></a><br><sub>&#64;LionelFONT · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/SylvainAGO"><img src="https://avatars.githubusercontent.com/u/6326493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SylvainAGO"><b>Sylvain Agostini</b></a><br><sub>&#64;SylvainAGO · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -741,10 +759,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 143 of 247 discovered developers (104 awaiting measurement).
+- **Measured:** 148 of 247 discovered developers (99 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 15 of 65 in round 1.
+- **Location discovery:** term 18 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

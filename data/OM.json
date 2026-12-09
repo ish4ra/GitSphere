@@ -5,7 +5,7 @@
 "country": {"code":"OM","name":"Oman","slug":"oman"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":92,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":3,"candidates":18,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":41,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":92,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":18,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":41,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOUpnk2g","name":"DiPlay","nameWithOwner":"shihabal3amri/DiPlay","url":"https://github.com/shihabal3amri/DiPlay","description":"Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.","stars":14577,"forks":1871,"primaryLanguage":"Kotlin","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-09-24T15:36:38Z","pushedAt":"2026-12-04T14:27:25Z","archived":false,"owner":{"login":"shihabal3amri","name":"Shihab","type":"User","url":"https://github.com/shihabal3amri","location":"Oman","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-09"},
   {"rank":2,"id":"R_kgDON64kbQ","name":"awesome-cursor-rules-mdc","nameWithOwner":"sanjeed5/awesome-cursor-rules-mdc","url":"https://github.com/sanjeed5/awesome-cursor-rules-mdc","description":"Curated list of awesome Cursor Rules .mdc files","stars":3588,"forks":456,"primaryLanguage":"Python","license":{"spdxId":"CC0-1.0"},"createdAt":"2025-02-17T11:23:04Z","pushedAt":"2026-11-23T09:49:55Z","archived":false,"owner":{"login":"sanjeed5","name":"Sanjeed","type":"User","url":"https://github.com/sanjeed5","location":"Bangalore / Oman","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"},
@@ -26,8 +26,8 @@
   {"rank":17,"id":"MDEwOlJlcG9zaXRvcnk2ODA5NzIwNA==","name":"sqlalchemy-media","nameWithOwner":"pylover/sqlalchemy-media","url":"https://github.com/pylover/sqlalchemy-media","description":"Another attachment extension for SqlAlchemy to manage assets which are associated with database models but you don't want to store them into the database","stars":95,"forks":25,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2016-09-13T10:06:57Z","pushedAt":"2023-05-25T07:09:53Z","archived":false,"owner":{"login":"pylover","name":"Vahid","type":"User","url":"https://github.com/pylover","location":"Muscat, Oman","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-08"},
   {"rank":18,"id":"R_kgDOHgHx1Q","name":"persian_ocr_project","nameWithOwner":"prp-e/persian_ocr_project","url":"https://github.com/prp-e/persian_ocr_project","description":"A FLOSS software for Persian Optical Character Recognition","stars":92,"forks":11,"primaryLanguage":"Jupyter Notebook","license":{"spdxId":"GPL-3.0"},"createdAt":"2022-06-14T16:46:37Z","pushedAt":"2024-06-19T14:44:06Z","archived":true,"owner":{"login":"prp-e","name":"Muhammadreza Haghiri","type":"User","url":"https://github.com/prp-e","location":"Muscat, Oman","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-09"}
 ],
-"contentHash": "ca1bec9d65f20518",
-"updatedAt": "2026-12-09T00:49:36.339Z",
+"contentHash": "5a46131e255c76f8",
+"updatedAt": "2026-12-09T11:55:56.258Z",
 "verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-09T00:49:36.339Z"
+"generatedAt": "2026-12-09T11:55:56.258Z"
 }

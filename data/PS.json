@@ -5,7 +5,7 @@
 "country": {"code":"PS","name":"Palestine","slug":"palestine"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":95,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":23,"candidates":19,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":141,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":95,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":20,"candidates":19,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":141,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxOTkzMzc0Njg=","name":"responsive-viewer","nameWithOwner":"skmail/responsive-viewer","url":"https://github.com/skmail/responsive-viewer","description":"Responsive Viewer - chrome extension to show multiple screens in one view.","stars":848,"forks":94,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2019-07-28T21:09:40Z","pushedAt":"2025-10-12T08:46:47Z","archived":false,"owner":{"login":"skmail","name":null,"type":"User","url":"https://github.com/skmail","location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-07"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyODk1NTYyMjY=","name":"headers-css","nameWithOwner":"shadeed/headers-css","url":"https://github.com/shadeed/headers-css","description":"The blueprint HTML and CSS for 17+ website headers","stars":518,"forks":80,"primaryLanguage":"HTML","license":null,"createdAt":"2020-08-22T19:47:35Z","pushedAt":"2020-11-01T10:01:01Z","archived":false,"owner":{"login":"shadeed","name":"Ahmad Shadeed","type":"User","url":"https://github.com/shadeed","location":"Tulkarm, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-09"},
@@ -27,8 +27,8 @@
   {"rank":18,"id":"MDEwOlJlcG9zaXRvcnkzNDI1MDQwMjQ=","name":"visual-filter","nameWithOwner":"obadakhalili/visual-filter","url":"https://github.com/obadakhalili/visual-filter","description":":male_detective: A headless unopinionated advanced visual filtering component for Vue 2 and 3","stars":99,"forks":17,"primaryLanguage":"Vue","license":null,"createdAt":"2021-02-26T07:59:56Z","pushedAt":"2022-10-16T05:23:36Z","archived":false,"owner":{"login":"obadakhalili","name":"Obada Khalili","type":"User","url":"https://github.com/obadakhalili","location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"},
   {"rank":19,"id":"R_kgDOH6yfsw","name":"Flutter-Food-App","nameWithOwner":"moayedharazeen/Flutter-Food-App","url":"https://github.com/moayedharazeen/Flutter-Food-App","description":"This is a food app using flutter. This app includes the category, filter food, mark as favorite, etc.","stars":95,"forks":18,"primaryLanguage":"Dart","license":null,"createdAt":"2022-09-01T07:16:21Z","pushedAt":"2022-09-01T10:02:06Z","archived":false,"owner":{"login":"moayedharazeen","name":"Moayed Harazeen","type":"User","url":"https://github.com/moayedharazeen","location":"Palestine_Gaza","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-08"}
 ],
-"contentHash": "4ba4a60e3ecd340b",
-"updatedAt": "2026-12-09T00:49:36.339Z",
+"contentHash": "a6279b4bb1738df4",
+"updatedAt": "2026-12-09T11:55:56.258Z",
 "verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-09T00:49:36.339Z"
+"generatedAt": "2026-12-09T11:55:56.258Z"
 }

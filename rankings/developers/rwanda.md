@@ -192,8 +192,8 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Timtech4u"><img src="https://avatars.githubusercontent.com/u/11256481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Timtech4u"><b>Timothy Olaleke</b></a><br><sub>&#64;Timtech4u</sub></td>
-<td align="right"><b>252</b></td>
-<td align="right">461</td>
+<td align="right"><b>251</b></td>
+<td align="right">164</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/IMENAKING"><img src="https://avatars.githubusercontent.com/u/197406005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IMENAKING"><b>IMENA KING</b></a><br><sub>&#64;IMENAKING</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>235</b></td>
 <td align="right">3</td>
 <td><sub>rwanda</sub></td>
 </tr>
@@ -226,17 +226,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/Mathias-Kabango3"><img src="https://avatars.githubusercontent.com/u/155973706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathias-Kabango3"><b>Mathias Kabango</b></a><br><sub>&#64;Mathias-Kabango3</sub></td>
+<td align="right"><b>213</b></td>
+<td align="right">57</td>
+<td><sub>Kigali</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/njosuedev"><img src="https://avatars.githubusercontent.com/u/149709646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njosuedev"><b>NIYOMWUNGERI Josue</b></a><br><sub>&#64;njosuedev</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">5</td>
 <td><sub>kigali,Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/Mathias-Kabango3"><img src="https://avatars.githubusercontent.com/u/155973706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathias-Kabango3"><b>Mathias Kabango</b></a><br><sub>&#64;Mathias-Kabango3</sub></td>
-<td align="right"><b>212</b></td>
-<td align="right">57</td>
-<td><sub>Kigali</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>

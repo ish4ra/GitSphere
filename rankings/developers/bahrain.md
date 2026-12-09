@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/walidshaari"><img src="https://avatars.githubusercontent.com/u/1757428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walidshaari"><b>Walid Shaari CNJ</b></a><br><sub>&#64;walidshaari</sub></td>
-<td align="right"><b>723</b></td>
+<td align="right"><b>722</b></td>
 <td align="right">171</td>
 <td><sub>Bahrain</sub></td>
 </tr>
@@ -585,7 +585,7 @@
 <td align="right">81</td>
 <td><a href="https://github.com/Amadan04"><img src="https://avatars.githubusercontent.com/u/209387384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amadan04"><b>Abdulla Madan</b></a><br><sub>&#64;Amadan04</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>

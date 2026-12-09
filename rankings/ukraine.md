@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/UA.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/UA.json">JSON</a> |
 
 </div>
 
@@ -234,43 +234,43 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/slvDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slvDev/esp32-ai"><b>slvDev/esp32-ai</b></a></td>
-<td align="right"><b>4,736</b></td>
-<td align="right">643</td>
+<td align="right"><b>4,741</b></td>
+<td align="right">642</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/APIs-guru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APIs-guru/graphql-apis"><b>APIs-guru/graphql-apis</b></a><br><sub>📜 A collective list of public GraphQL APIs</sub></td>
-<td align="right"><b>4,705</b></td>
-<td align="right">350</td>
+<td align="right"><b>4,708</b></td>
+<td align="right">351</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/tucnak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tucnak/telebot"><b>tucnak/telebot</b></a><br><sub>Telebot is a Telegram bot framework in Go.</sub></td>
-<td align="right"><b>4,657</b></td>
-<td align="right">526</td>
+<td align="right"><b>4,655</b></td>
+<td align="right">525</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/APIs-guru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APIs-guru/openapi-directory"><b>APIs-guru/openapi-directory</b></a><br><sub>🌐 Wikipedia for Web APIs. Directory of REST API definitions in OpenAPI 2.0/3.x format</sub></td>
-<td align="right"><b>4,626</b></td>
-<td align="right">776</td>
+<td align="right"><b>4,630</b></td>
+<td align="right">777</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/romandanylyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romandanylyk/PageIndicatorView"><b>romandanylyk/PageIndicatorView</b></a><br><sub>An page indicator for Android ViewPager</sub></td>
-<td align="right"><b>4,607</b></td>
+<td align="right"><b>4,605</b></td>
 <td align="right">563</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/brocoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brocoders/nestjs-boilerplate"><b>brocoders/nestjs-boilerplate</b></a><br><sub>NestJS boilerplate. Auth, TypeORM, Mongoose, Postgres, MongoDB, Mailing, I18N, Docker.</sub></td>
-<td align="right"><b>4,432</b></td>
-<td align="right">961</td>
+<td align="right"><b>4,434</b></td>
+<td align="right">962</td>
 <td>TypeScript</td>
 </tr>
 <tr>

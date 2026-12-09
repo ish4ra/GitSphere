@@ -79,10 +79,10 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/Sk1ttlezWasH3re"><img src="https://avatars.githubusercontent.com/u/220615358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sk1ttlezWasH3re"><b>♦ . skittles / miso !</b></a><br><sub>&#64;Sk1ttlezWasH3re</sub></td>
-<td align="right"><b>230</b></td>
+<td><a href="https://github.com/Sk1ttlezWasH3re"><img src="https://avatars.githubusercontent.com/u/220615358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sk1ttlezWasH3re"><b>ʚɞ . skittles / miso / tears 🐇</b></a><br><sub>&#64;Sk1ttlezWasH3re</sub></td>
+<td align="right"><b>232</b></td>
 <td align="right">1</td>
-<td><sub>ˏˋ°•&#42;⁀➷ &#91; Safe serv ; docks , mcyt or enneagram…</sub></td>
+<td><sub>ˏˋ°•&#42;⁀➷ &#91; Safe serv ; docks , DW or roblox area…</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -814,14 +814,14 @@
 </tr>
 <tr>
 <td align="right">114</td>
-<td><a href="https://github.com/budaaaa"><img src="https://avatars.githubusercontent.com/u/20214454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/budaaaa"><b>Kristi Buda</b></a><br><sub>&#64;budaaaa</sub></td>
+<td><a href="https://github.com/martgjepali"><img src="https://avatars.githubusercontent.com/u/84089442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martgjepali"><b>Mart Gjepali</b></a><br><sub>&#64;martgjepali</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
 <td align="right">115</td>
-<td><a href="https://github.com/martgjepali"><img src="https://avatars.githubusercontent.com/u/84089442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martgjepali"><b>Mart Gjepali</b></a><br><sub>&#64;martgjepali</sub></td>
+<td><a href="https://github.com/budaaaa"><img src="https://avatars.githubusercontent.com/u/20214454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/budaaaa"><b>Kristi Buda</b></a><br><sub>&#64;budaaaa</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">29</td>
 <td><sub>Tirana, Albania</sub></td>

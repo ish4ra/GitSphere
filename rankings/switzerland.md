@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/CH.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/CH.json">JSON</a> |
 
 </div>
 
@@ -402,35 +402,35 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/wjakob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wjakob/nanogui"><b>wjakob/nanogui</b></a><br><sub>Minimalistic GUI library for OpenGL</sub></td>
-<td align="right"><b>4,865</b></td>
-<td align="right">611</td>
+<td align="right"><b>4,864</b></td>
+<td align="right">610</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/cyberbotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyberbotics/webots"><b>cyberbotics/webots</b></a><br><sub>Webots Robot Simulator</sub></td>
-<td align="right"><b>4,791</b></td>
-<td align="right">2,104</td>
+<td align="right"><b>4,800</b></td>
+<td align="right">2,107</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/ergo-services.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ergo-services/ergo"><b>ergo-services/ergo</b></a><br><sub>An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang…</sub></td>
-<td align="right"><b>4,709</b></td>
+<td align="right"><b>4,715</b></td>
 <td align="right">199</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/riscv-collab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riscv-collab/riscv-gnu-toolchain"><b>riscv-collab/riscv-gnu-toolchain</b></a><br><sub>GNU toolchain for RISC-V, including GCC</sub></td>
-<td align="right"><b>4,678</b></td>
-<td align="right">1,427</td>
+<td align="right"><b>4,683</b></td>
+<td align="right">1,428</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/stonith404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stonith404/pingvin-share"><b>stonith404/pingvin-share</b></a> <sub>archived</sub><br><sub>A self-hosted file sharing platform that combines lightness and beauty, perfect for seamless and efficient file sharing.</sub></td>
-<td align="right"><b>4,637</b></td>
+<td align="right"><b>4,638</b></td>
 <td align="right">429</td>
 <td>TypeScript</td>
 </tr>
@@ -451,22 +451,22 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/hestiacp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hestiacp/hestiacp"><b>hestiacp/hestiacp</b></a><br><sub>Hestia Control Panel &#124; A lightweight and powerful control panel for the modern web.</sub></td>
-<td align="right"><b>4,610</b></td>
-<td align="right">973</td>
+<td align="right"><b>4,613</b></td>
+<td align="right">976</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/vegasbrianc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vegasbrianc/prometheus"><b>vegasbrianc/prometheus</b></a><br><sub>A docker-compose stack for Prometheus monitoring</sub></td>
-<td align="right"><b>4,552</b></td>
+<td align="right"><b>4,553</b></td>
 <td align="right">1,514</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/kubero-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kubero-dev/kubero"><b>kubero-dev/kubero</b></a><br><sub>A free and self-hosted PaaS alternative to Heroku / Netlify / Coolify / Vercel / Dokku / Portainer running on Kubernetes</sub></td>
-<td align="right"><b>4,486</b></td>
-<td align="right">215</td>
+<td align="right"><b>4,488</b></td>
+<td align="right">216</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -486,8 +486,8 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/IDSIA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IDSIA/sacred"><b>IDSIA/sacred</b></a><br><sub>Sacred is a tool to help you configure, organize, log and reproduce experiments developed at IDSIA.</sub></td>
-<td align="right"><b>4,381</b></td>
-<td align="right">410</td>
+<td align="right"><b>4,383</b></td>
+<td align="right">399</td>
 <td>Python</td>
 </tr>
 <tr>

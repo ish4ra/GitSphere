@@ -5,12 +5,12 @@
 "country": {"code":"LA","name":"Laos","slug":"laos"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1470,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":80,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":112,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1470,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":76,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":112,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMzcyODA4MDE=","name":"opensoldat","nameWithOwner":"opensoldat/opensoldat","url":"https://github.com/opensoldat/opensoldat","description":"OpenSoldat is a unique 2D (side-view) multiplayer action game","stars":1470,"forks":98,"primaryLanguage":"Pascal","license":{"spdxId":"MIT"},"createdAt":"2018-06-13T23:04:38Z","pushedAt":"2026-10-18T14:53:58Z","archived":false,"owner":{"login":"opensoldat","name":"opensoldat","type":"Organization","url":"https://github.com/opensoldat","location":"ctf_Laos","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-07"}
 ],
-"contentHash": "ec734b38c038d589",
-"updatedAt": "2026-12-08T02:38:46.782Z",
+"contentHash": "93100927b640c0d5",
+"updatedAt": "2026-12-09T11:55:56.258Z",
 "verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-08T02:38:46.782Z"
+"generatedAt": "2026-12-09T11:55:56.258Z"
 }

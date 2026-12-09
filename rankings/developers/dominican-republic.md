@@ -689,8 +689,8 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/JoelAlBenitez"><img src="https://avatars.githubusercontent.com/u/278460652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoelAlBenitez"><b>Joel Alberto B.V.</b></a><br><sub>&#64;JoelAlBenitez</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">23</td>
+<td align="right"><b>8</b></td>
+<td align="right">26</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>

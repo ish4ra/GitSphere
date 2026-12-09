@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **63** | 22 Nov 2026 | <a href="../../data/contributors/TL.json">JSON</a> |
+| 🟠 Stale | **64** | 22 Nov 2026 | <a href="../../data/contributors/TL.json">JSON</a> |
 
 </div>
 
@@ -457,6 +457,15 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/Lourenco-Freibel"><img src="https://avatars.githubusercontent.com/u/187877533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lourenco-Freibel"><b>Lourenco Freibel&#95;27</b></a><br><sub>&#64;Lourenco-Freibel · 0 followers</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/feliciofernandez24"><img src="https://avatars.githubusercontent.com/u/40064663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/feliciofernandez24"><b>Felicio</b></a><br><sub>&#64;feliciofernandez24 · 3 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
@@ -465,7 +474,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/romanfounfuturu-ship-it"><img src="https://avatars.githubusercontent.com/u/266336048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romanfounfuturu-ship-it"><b>Roman Foun</b></a><br><sub>&#64;romanfounfuturu-ship-it · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
@@ -474,7 +483,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/FDSL-Collab"><img src="https://avatars.githubusercontent.com/u/344384422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FDSL-Collab"><b>FDSL-Collab</b></a><br><sub>&#64;FDSL-Collab · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
@@ -483,7 +492,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/borulilitimornews"><img src="https://avatars.githubusercontent.com/u/57937867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borulilitimornews"><b>Gabriel de Jesus</b></a><br><sub>&#64;borulilitimornews · 1 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -492,7 +501,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/giobelo"><img src="https://avatars.githubusercontent.com/u/40188923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giobelo"><b>Gio</b></a><br><sub>&#64;giobelo · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -501,7 +510,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/canitimorense-cmyk"><img src="https://avatars.githubusercontent.com/u/278303828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/canitimorense-cmyk"><b>cani anjos</b></a><br><sub>&#64;canitimorense-cmyk · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -510,7 +519,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/bonstomdev"><img src="https://avatars.githubusercontent.com/u/235206508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonstomdev"><b>Bonstom</b></a><br><sub>&#64;bonstomdev · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -519,7 +528,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/adearanda"><img src="https://avatars.githubusercontent.com/u/52423178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adearanda"><b>Aderito Aranda</b></a><br><sub>&#64;adearanda · 3 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -528,7 +537,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/fitun338"><img src="https://avatars.githubusercontent.com/u/129242993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fitun338"><b>Fitun Sabbatany Pereira Aniceto</b></a><br><sub>&#64;fitun338 · 1 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -537,7 +546,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Gio030393"><img src="https://avatars.githubusercontent.com/u/211600474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gio030393"><b>Igildo Soares Brito</b></a><br><sub>&#64;Gio030393 · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -546,7 +555,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Kicebear"><img src="https://avatars.githubusercontent.com/u/114455559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kicebear"><b>Kicebear</b></a><br><sub>&#64;Kicebear · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -555,7 +564,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/inaciofquintao"><img src="https://avatars.githubusercontent.com/u/217684778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inaciofquintao"><b>Inacio Fernandes Quintao</b></a><br><sub>&#64;inaciofquintao · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -564,7 +573,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/engolaheu82-web"><img src="https://avatars.githubusercontent.com/u/274793559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engolaheu82-web"><b>Jhay</b></a><br><sub>&#64;engolaheu82-web · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -573,7 +582,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/ajito89"><img src="https://avatars.githubusercontent.com/u/107695837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajito89"><b>Ajito Nelson</b></a><br><sub>&#64;ajito89 · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -582,7 +591,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/celesamaral"><img src="https://avatars.githubusercontent.com/u/48397614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/celesamaral"><b>Celes Amaral</b></a><br><sub>&#64;celesamaral · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -597,7 +606,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 138 of 216 discovered developers (78 awaiting measurement).
+- **Measured:** 142 of 216 discovered developers (74 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 16 of 49 in round 1.

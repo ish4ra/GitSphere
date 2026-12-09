@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 06 Dec 2026 | <a href="../data/AO.json">JSON</a> |
+| 🟡 Provisional | **12** | 06 Dec 2026 | <a href="../data/AO.json">JSON</a> |
 
 </div>
 
@@ -91,6 +91,20 @@
 <td align="right">20</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/MarcioQuimbundo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarcioQuimbundo/flutter_carteira_virtual"><b>MarcioQuimbundo/flutter&#95;carteira&#95;virtual</b></a></td>
+<td align="right"><b>90</b></td>
+<td align="right">19</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/MarcioQuimbundo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarcioQuimbundo/go_restaurant_flutter_ui"><b>MarcioQuimbundo/go&#95;restaurant&#95;flutter&#95;ui</b></a></td>
+<td align="right"><b>88</b></td>
+<td align="right">25</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -99,8 +113,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 101 stars; 10 attributed candidates are tracked.
-- 50 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 88 stars; 12 attributed candidates are tracked.
+- 48 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

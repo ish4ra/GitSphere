@@ -5,7 +5,7 @@
 "country": {"code":"MC","name":"Monaco","slug":"monaco"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":97,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":85,"candidates":5,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":23,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":97,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":82,"candidates":5,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":16,"terms":23,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOKyifRQ","name":"fk-desktop","nameWithOwner":"flowkeeper-org/fk-desktop","url":"https://github.com/flowkeeper-org/fk-desktop","description":"Flowkeeper desktop application","stars":274,"forks":19,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2023-11-27T11:09:51Z","pushedAt":"2026-10-07T10:34:48Z","archived":false,"owner":{"login":"flowkeeper-org","name":"Flowkeeper","type":"Organization","url":"https://github.com/flowkeeper-org","location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk2NjEyNDc=","name":"archived-openrasta-legacy","nameWithOwner":"openrasta/archived-openrasta-legacy","url":"https://github.com/openrasta/archived-openrasta-legacy","description":"A historical repository no longer maintained","stars":185,"forks":48,"primaryLanguage":"C#","license":null,"createdAt":"2010-05-11T17:55:32Z","pushedAt":"2011-10-06T11:44:15Z","archived":false,"owner":{"login":"openrasta","name":"OpenRasta","type":"Organization","url":"https://github.com/openrasta","location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-07"},
@@ -13,8 +13,8 @@
   {"rank":4,"id":"R_kgDOKV3v-w","name":"anki-morphs","nameWithOwner":"mortii/anki-morphs","url":"https://github.com/mortii/anki-morphs","description":"A MorphMan fork rebuilt from the ground up with a focus on simplicity, performance, and a codebase with minimal technical debt.","stars":131,"forks":25,"primaryLanguage":"Python","license":{"spdxId":"AGPL-3.0"},"createdAt":"2023-09-20T07:15:05Z","pushedAt":"2026-10-23T10:40:57Z","archived":true,"owner":{"login":"mortii","name":null,"type":"User","url":"https://github.com/mortii","location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"},
   {"rank":5,"id":"MDEwOlJlcG9zaXRvcnk1MDk3NzQx","name":"node_rrd","nameWithOwner":"Orion98MC/node_rrd","url":"https://github.com/Orion98MC/node_rrd","description":"A node.js native binding for RRDtool (node rrd)","stars":97,"forks":24,"primaryLanguage":"JavaScript","license":null,"createdAt":"2012-07-18T15:07:38Z","pushedAt":"2020-06-29T07:02:14Z","archived":false,"owner":{"login":"Orion98MC","name":"Thierry Passeron","type":"User","url":"https://github.com/Orion98MC","location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"}
 ],
-"contentHash": "2978adc1f87f7956",
-"updatedAt": "2026-12-08T02:38:46.782Z",
+"contentHash": "e380fc0dbe8744c0",
+"updatedAt": "2026-12-09T11:55:56.258Z",
 "verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-08T02:38:46.782Z"
+"generatedAt": "2026-12-09T11:55:56.258Z"
 }

@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Helionux"><img src="https://avatars.githubusercontent.com/u/161780751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Helionux"><b>Deoule-Allah Madjitoloum Heliodore</b></a><br><sub>&#64;Helionux</sub></td>
-<td align="right"><b>217</b></td>
-<td align="right">61</td>
+<td align="right"><b>218</b></td>
+<td align="right">62</td>
 <td><sub>Tchad</sub></td>
 </tr>
 <tr>

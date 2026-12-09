@@ -5,7 +5,7 @@
 "country": {"code":"LT","name":"Lithuania","slug":"lithuania"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":287,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":135,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":287,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":84,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":135,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk5ODg4MzUwOA==","name":"vuestic-admin","nameWithOwner":"epicmaxco/vuestic-admin","url":"https://github.com/epicmaxco/vuestic-admin","description":"Vuestic Admin is an open-source, ready-to-use admin template suite designed for rapid development, easy maintenance, and high accessibility. Built on Vuestic U…","stars":10959,"forks":1778,"primaryLanguage":"Vue","license":{"spdxId":"MIT"},"createdAt":"2017-07-31T11:52:40Z","pushedAt":"2026-02-26T07:06:10Z","archived":false,"owner":{"login":"epicmaxco","name":"Epicmax","type":"Organization","url":"https://github.com/epicmaxco","location":"Lithuania","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-09"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNjYwNzk4NA==","name":"go-sqlmock","nameWithOwner":"DATA-DOG/go-sqlmock","url":"https://github.com/DATA-DOG/go-sqlmock","description":"Sql mock driver for golang to test database interactions","stars":6574,"forks":425,"primaryLanguage":"Go","license":{"spdxId":"NOASSERTION"},"createdAt":"2014-02-07T07:59:29Z","pushedAt":"2026-07-10T06:12:55Z","archived":false,"owner":{"login":"DATA-DOG","name":"DATA-DOG","type":"Organization","url":"https://github.com/DATA-DOG","location":"Kaunas","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-09"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk4NTgyNjI3","name":"check-manifest","nameWithOwner":"mgedmin/check-manifest","url":"https://github.com/mgedmin/check-manifest","description":"Tool to check the completeness of MANIFEST.in for Python packages","stars":293,"forks":49,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2013-03-05T15:27:20Z","pushedAt":"2026-10-18T11:25:56Z","archived":false,"owner":{"login":"mgedmin","name":"Marius Gedminas","type":"User","url":"https://github.com/mgedmin","location":"Lithuania","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-07"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk2MDAxMzQxNQ==","name":"emoji-keyboard","nameWithOwner":"OzymandiasTheGreat/emoji-keyboard","url":"https://github.com/OzymandiasTheGreat/emoji-keyboard","description":"Type emoji easily! Virtual keyboard-like emoji palette for Linux with [fewer] of features.","stars":287,"forks":29,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2016-05-30T13:46:26Z","pushedAt":"2024-07-21T14:42:08Z","archived":true,"owner":{"login":"OzymandiasTheGreat","name":"Tomas Ravinskas","type":"User","url":"https://github.com/OzymandiasTheGreat","location":"Lithuania","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"}
 ],
-"contentHash": "88024c8e4bd5dbc8",
-"updatedAt": "2026-12-09T00:49:36.339Z",
+"contentHash": "1600ccb1ed96e747",
+"updatedAt": "2026-12-09T11:55:56.258Z",
 "verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-09T00:49:36.339Z"
+"generatedAt": "2026-12-09T11:55:56.258Z"
 }

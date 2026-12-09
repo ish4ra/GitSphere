@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Maximekgn"><img src="https://avatars.githubusercontent.com/u/84654280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maximekgn"><b>KOGON Mawunygan Maxime</b></a><br><sub>&#64;Maximekgn</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>66</b></td>
 <td align="right">65</td>
 <td><sub>Togo</sub></td>
 </tr>
@@ -177,31 +177,31 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/MoDev228"><img src="https://avatars.githubusercontent.com/u/200148612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoDev228"><b>Mohamed BOUKARI</b></a><br><sub>&#64;MoDev228</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">66</td>
+<td><sub>TOGO,Lomé</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/Darrylwin"><img src="https://avatars.githubusercontent.com/u/152020049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darrylwin"><b>Darryl-win LOGOSSOU</b></a><br><sub>&#64;Darrylwin</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">27</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/Kossi-stack"><img src="https://avatars.githubusercontent.com/u/81444338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kossi-stack"><b>Kossi Fioklou</b></a><br><sub>&#64;Kossi-stack</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">85</td>
 <td><sub>Lome, Togo</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/ABP01"><img src="https://avatars.githubusercontent.com/u/90875123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABP01"><b>Armel Bogue</b></a><br><sub>&#64;ABP01</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">63</td>
 <td><sub>Lomé,Togo</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/MoDev228"><img src="https://avatars.githubusercontent.com/u/200148612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoDev228"><b>Mohamed BOUKARI</b></a><br><sub>&#64;MoDev228</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">63</td>
-<td><sub>TOGO,Lomé</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>

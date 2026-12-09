@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 06 Dec 2026 | <a href="../data/PA.json">JSON</a> |
+| 🟡 Provisional | **18** | 07 Dec 2026 | <a href="../data/PA.json">JSON</a> |
 
 </div>
 
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Digital-Naturalism-Laboratories.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Digital-Naturalism-Laboratories/Mothbox"><b>Digital-Naturalism-Laboratories/Mothbox</b></a><br><sub>Developing an open source,low cost automated system for Moth-Lighting photography</sub></td>
-<td align="right"><b>113</b></td>
+<td align="right"><b>114</b></td>
 <td align="right">30</td>
 <td>Perl</td>
 </tr>
@@ -140,6 +140,13 @@
 <td align="right">13</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/kurai021.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurai021/MDWriter"><b>kurai021/MDWriter</b></a><br><sub>A markdown desktop editor with steroids powered by the web</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">3</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -148,7 +155,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 92 stars; 17 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 88 stars; 18 attributed candidates are tracked.
 - **Location discovery:** term 0 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

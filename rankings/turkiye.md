@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/TR.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/TR.json">JSON</a> |
 
 </div>
 
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/R3nzTheCodeGOD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/R3nzTheCodeGOD/R3nzSkin"><b>R3nzTheCodeGOD/R3nzSkin</b></a> <sub>archived</sub><br><sub>Skin changer for League of Legends (LOL)</sub></td>
-<td align="right"><b>4,826</b></td>
+<td align="right"><b>4,823</b></td>
 <td align="right">899</td>
 <td>C++</td>
 </tr>
@@ -221,7 +221,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/seyhunak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seyhunak/twitter-bootstrap-rails"><b>seyhunak/twitter-bootstrap-rails</b></a><br><sub>Twitter Bootstrap for Rails 8</sub></td>
 <td align="right"><b>4,457</b></td>
-<td align="right">968</td>
+<td align="right">967</td>
 <td>Ruby</td>
 </tr>
 <tr>

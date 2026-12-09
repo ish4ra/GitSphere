@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/HR.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/HR.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/judge0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judge0/judge0"><b>judge0/judge0</b></a><br><sub>Robust, fast, scalable, and sandboxed open-source online code execution system for humans and AI.</sub></td>
-<td align="right"><b>4,527</b></td>
+<td align="right"><b>4,531</b></td>
 <td align="right">945</td>
 <td>HTML</td>
 </tr>

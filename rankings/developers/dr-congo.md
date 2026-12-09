@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/guillainbisimwa"><img src="https://avatars.githubusercontent.com/u/10418211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guillainbisimwa"><b>Guillain bisimwa</b></a><br><sub>&#64;guillainbisimwa</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">114</td>
 <td><sub>DRC</sub></td>
 </tr>
@@ -949,7 +949,7 @@
 <td align="right">133</td>
 <td><a href="https://github.com/DanielMwamba"><img src="https://avatars.githubusercontent.com/u/106288230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielMwamba"><b>Daniel Mwamba</b></a><br><sub>&#64;DanielMwamba</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><sub>Kinshasa DRC</sub></td>
 </tr>
 <tr>
@@ -2391,7 +2391,7 @@
 <td align="right">339</td>
 <td><a href="https://github.com/Maks-moses"><img src="https://avatars.githubusercontent.com/u/143704382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maks-moses"><b>Moise Makoso</b></a><br><sub>&#64;Maks-moses</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Congo DRC Kinshasa</sub></td>
 </tr>
 <tr>

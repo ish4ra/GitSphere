@@ -5,7 +5,7 @@
 "country": {"code":"LU","name":"Luxembourg","slug":"luxembourg"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":154,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":35,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":144,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":154,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":44,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":144,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOGYXa9Q","name":"awesome-oss-alternatives","nameWithOwner":"RunaCapital/awesome-oss-alternatives","url":"https://github.com/RunaCapital/awesome-oss-alternatives","description":"Awesome list of open-source startup alternatives to well-known SaaS products 🚀","stars":19936,"forks":1135,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2021-11-15T09:38:58Z","pushedAt":"2025-09-03T17:43:01Z","archived":false,"owner":{"login":"RunaCapital","name":"Runa Capital","type":"Organization","url":"https://github.com/RunaCapital","location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-09"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk3MDY3MTg3Ng==","name":"stack-on-a-budget","nameWithOwner":"255kb/stack-on-a-budget","url":"https://github.com/255kb/stack-on-a-budget","description":"A collection of services with great free tiers for developers on a budget. Sponsored by Mockoon, the best mock API tool. https://mockoon.com","stars":12502,"forks":635,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2016-10-12T06:55:09Z","pushedAt":"2026-12-08T18:36:29Z","archived":false,"owner":{"login":"255kb","name":"Guillaume","type":"User","url":"https://github.com/255kb","location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-09"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMTc4NTQxMg==","name":"PixlUI","nameWithOwner":"neopixl/PixlUI","url":"https://github.com/neopixl/PixlUI","description":"Custom visual components","stars":156,"forks":47,"primaryLanguage":"Java","license":{"spdxId":"NOASSERTION"},"createdAt":"2013-07-31T07:40:36Z","pushedAt":"2017-07-28T15:58:12Z","archived":false,"owner":{"login":"neopixl","name":"neopixl","type":"Organization","url":"https://github.com/neopixl","location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-09"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxNDE5ODkyMw==","name":"tutorials","nameWithOwner":"ULHPC/tutorials","url":"https://github.com/ULHPC/tutorials","description":"Tutorials for the usage of the Uni.lu HPC platform","stars":154,"forks":48,"primaryLanguage":"HTML","license":{"spdxId":"NOASSERTION"},"createdAt":"2013-11-07T08:58:38Z","pushedAt":"2025-11-05T13:49:12Z","archived":false,"owner":{"login":"ULHPC","name":"UL HPC Platform","type":"Organization","url":"https://github.com/ULHPC","location":"Luxembourg, Luxembourg","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-12-09"}
 ],
-"contentHash": "098ed8718968afdb",
-"updatedAt": "2026-12-09T00:49:36.339Z",
+"contentHash": "fddc094b3537c104",
+"updatedAt": "2026-12-09T11:55:56.258Z",
 "verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-09T00:49:36.339Z"
+"generatedAt": "2026-12-09T11:55:56.258Z"
 }

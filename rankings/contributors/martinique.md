@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **71** | 22 Nov 2026 | <a href="../../data/contributors/MQ.json">JSON</a> |
+| 🟠 Stale | **74** | 22 Nov 2026 | <a href="../../data/contributors/MQ.json">JSON</a> |
 
 </div>
 
@@ -601,6 +601,15 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/emmanuelmarville-a11y"><img src="https://avatars.githubusercontent.com/u/238039421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmanuelmarville-a11y"><b>password</b></a><br><sub>&#64;emmanuelmarville-a11y · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/jmorellon"><img src="https://avatars.githubusercontent.com/u/6500957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmorellon"><b>Ncomix</b></a><br><sub>&#64;jmorellon · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -609,7 +618,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/addoc81"><img src="https://avatars.githubusercontent.com/u/158786206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/addoc81"><b>Messaoudi Adel</b></a><br><sub>&#64;addoc81 · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -618,7 +627,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/saya972"><img src="https://avatars.githubusercontent.com/u/30759074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saya972"><b>SAYA972</b></a><br><sub>&#64;saya972 · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -627,7 +636,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/atomimpactdesign"><img src="https://avatars.githubusercontent.com/u/337479327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atomimpactdesign"><b>ATOM IMPACT</b></a><br><sub>&#64;atomimpactdesign · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -636,7 +645,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/BrunoGarin"><img src="https://avatars.githubusercontent.com/u/92479543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrunoGarin"><b>puck972</b></a><br><sub>&#64;BrunoGarin · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -645,7 +654,25 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
+<td><a href="https://github.com/contactlcpformation-spec"><img src="https://avatars.githubusercontent.com/u/306234950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/contactlcpformation-spec"><b>LCP FORMATION</b></a><br><sub>&#64;contactlcpformation-spec · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/dylanmunier1995-ship-it"><img src="https://avatars.githubusercontent.com/u/281269568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dylanmunier1995-ship-it"><b>Dylan Munier</b></a><br><sub>&#64;dylanmunier1995-ship-it · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/jbsselim972"><img src="https://avatars.githubusercontent.com/u/10562702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbsselim972"><b>Selim Jean-Baptiste-Simone</b></a><br><sub>&#64;jbsselim972 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -654,7 +681,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">74</td>
 <td><a href="https://github.com/jrouvel"><img src="https://avatars.githubusercontent.com/u/4440394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrouvel"><b>Jerome Rouvel</b></a><br><sub>&#64;jrouvel · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -669,10 +696,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 147 of 180 discovered developers (33 awaiting measurement).
+- **Measured:** 152 of 180 discovered developers (28 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 16 of 23 in round 1.
+- **Location discovery:** term 19 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 06 Dec 2026 | <a href="../data/KP.json">JSON</a> |
+| 🟡 Provisional | **14** | 06 Dec 2026 | <a href="../data/KP.json">JSON</a> |
 
 </div>
 
@@ -112,6 +112,13 @@
 <td align="right">3</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/lijiaxing1997.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lijiaxing1997/xinghe-AI"><b>lijiaxing1997/xinghe-AI</b></a><br><sub>打造有温度的AI助手，让人工智能更贴近生活</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">13</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -120,8 +127,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 90 stars; 13 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 88 stars; 14 attributed candidates are tracked.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

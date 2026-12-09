@@ -5,12 +5,12 @@
 "country": {"code":"BN","name":"Brunei","slug":"brunei"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":96,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":106,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":17,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":96,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":103,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":17,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOJC7m4Q","name":"drl-based-mapless-crowd-navigation-with-perceived-risk","nameWithOwner":"ailabspace/drl-based-mapless-crowd-navigation-with-perceived-risk","url":"https://github.com/ailabspace/drl-based-mapless-crowd-navigation-with-perceived-risk","description":"Deep Reinforcement Learning Based Crowd Navigation with Perceived Risk of the Moving Crowd for Mobile Robots","stars":96,"forks":8,"primaryLanguage":"Python","license":null,"createdAt":"2023-02-27T08:02:21Z","pushedAt":"2023-10-06T16:11:39Z","archived":false,"owner":{"login":"ailabspace","name":"AI Lab","type":"User","url":"https://github.com/ailabspace","location":"Robotic and Intelligent Systems Lab (ROBOLAB), School of Digital Science, Universiti Brunei Darussalam, Jalan Tungku Li…","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"}
 ],
-"contentHash": "5d0c5d2de2377de2",
-"updatedAt": "2026-12-08T02:38:46.782Z",
+"contentHash": "3d70e798b178950c",
+"updatedAt": "2026-12-09T11:55:56.258Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-08T02:38:46.782Z"
+"generatedAt": "2026-12-09T11:55:56.258Z"
 }

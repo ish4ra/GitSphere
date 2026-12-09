@@ -151,6 +151,24 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/cristiansotogarciaxatech"><img src="https://avatars.githubusercontent.com/u/292857994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristiansotogarciaxatech"><b>Cristian Soto Garcia</b></a><br><sub>&#64;cristiansotogarciaxatech · 0 followers</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">1</td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/XBrewyn"><img src="https://avatars.githubusercontent.com/u/42366713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XBrewyn"><b>Brewyn Frederick Espinal Mercado</b></a><br><sub>&#64;XBrewyn · 5 followers</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">13</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/arwenale"><img src="https://avatars.githubusercontent.com/u/115157900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arwenale"><b>Alexandra Ulacio</b></a><br><sub>&#64;arwenale · 0 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">16</td>
@@ -159,7 +177,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">18</td>
 <td><a href="https://github.com/lemonzests"><img src="https://avatars.githubusercontent.com/u/60851866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemonzests"><b>lemonzests</b></a><br><sub>&#64;lemonzests · 3 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">14</td>
@@ -168,7 +186,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">19</td>
 <td><a href="https://github.com/ludwigfun-gitit"><img src="https://avatars.githubusercontent.com/u/273267604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ludwigfun-gitit"><b>Ludwig Fun</b></a><br><sub>&#64;ludwigfun-gitit · 0 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">7</td>
@@ -177,27 +195,9 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
-<td><a href="https://github.com/cristiansotogarciaxatech"><img src="https://avatars.githubusercontent.com/u/292857994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristiansotogarciaxatech"><b>Cristian Soto Garcia</b></a><br><sub>&#64;cristiansotogarciaxatech · 0 followers</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">1</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">6</td>
-</tr>
-<tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/AUADigitalTech"><img src="https://avatars.githubusercontent.com/u/231566551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AUADigitalTech"><b>Halifatfinest</b></a><br><sub>&#64;AUADigitalTech · 0 followers</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/XBrewyn"><img src="https://avatars.githubusercontent.com/u/42366713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XBrewyn"><b>Brewyn Frederick Espinal Mercado</b></a><br><sub>&#64;XBrewyn · 5 followers</sub></td>
-<td align="right"><b>11</b></td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>

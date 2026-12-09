@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/jxlarrea"><img src="https://avatars.githubusercontent.com/u/309902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jxlarrea"><b>Xavier Larrea</b></a><br><sub>&#64;jxlarrea</sub></td>
-<td align="right"><b>188</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">32</td>
 <td><sub>Ecuador</sub></td>
 </tr>
@@ -492,17 +492,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/quemasandy"><img src="https://avatars.githubusercontent.com/u/13410510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quemasandy"><b>Andrés Muñoz</b></a><br><sub>&#64;quemasandy</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">94</td>
+<td><sub>Quito - Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/Eddycrack864"><img src="https://avatars.githubusercontent.com/u/89285504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eddycrack864"><b>Eddycrack 864</b></a><br><sub>&#64;Eddycrack864</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">27</td>
 <td><sub>Guayaquil, Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/quemasandy"><img src="https://avatars.githubusercontent.com/u/13410510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quemasandy"><b>Andrés Muñoz</b></a><br><sub>&#64;quemasandy</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">94</td>
-<td><sub>Quito - Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>

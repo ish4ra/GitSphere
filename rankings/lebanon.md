@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 06 Dec 2026 | <a href="../data/LB.json">JSON</a> |
+| 🟡 Provisional | **38** | 06 Dec 2026 | <a href="../data/LB.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/anasty17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anasty17/mirror-leech-telegram-bot"><b>anasty17/mirror-leech-telegram-bot</b></a><br><sub>Official Repository: Telegram bot which can download direct links, torrents, nzb, google drive, telegram document, any…</sub></td>
-<td align="right"><b>4,381</b></td>
-<td align="right">5,135</td>
+<td align="right"><b>4,385</b></td>
+<td align="right">5,136</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -273,6 +273,20 @@
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/shahednasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahednasser/medusa-marketplace"><b>shahednasser/medusa-marketplace</b></a><br><sub>Create a Marketplace with Medusa</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">14</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/V-i-x-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V-i-x-x/win11-kernel-execution-syscall-hijack"><b>V-i-x-x/win11-kernel-execution-syscall-hijack</b></a><br><sub>Executing Kernel Routines via Syscall Table Hijack (Kernel Code Execution)</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">11</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -281,8 +295,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 91 stars; 36 attributed candidates are tracked.
-- 77 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 88 stars; 38 attributed candidates are tracked.
+- 65 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

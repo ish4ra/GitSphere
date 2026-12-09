@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/imnotquasar"><img src="https://avatars.githubusercontent.com/u/91174081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imnotquasar"><b>ImNotQuasar</b></a><br><sub>&#64;imnotquasar</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">6</td>
 <td><sub>Andorra, Principality of Andorra</sub></td>
 </tr>
@@ -695,16 +695,16 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/nestorgt"><img src="https://avatars.githubusercontent.com/u/4219449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nestorgt"><b>Nestor Garcia</b></a><br><sub>&#64;nestorgt</sub></td>
+<td><a href="https://github.com/DiogoPires2003"><img src="https://avatars.githubusercontent.com/u/181859353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiogoPires2003"><b>Diogo Filipe Alves Pires</b></a><br><sub>&#64;DiogoPires2003</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/DiogoPires2003"><img src="https://avatars.githubusercontent.com/u/181859353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiogoPires2003"><b>Diogo Filipe Alves Pires</b></a><br><sub>&#64;DiogoPires2003</sub></td>
+<td><a href="https://github.com/nestorgt"><img src="https://avatars.githubusercontent.com/u/4219449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nestorgt"><b>Nestor Garcia</b></a><br><sub>&#64;nestorgt</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
@@ -802,7 +802,7 @@
 <td align="right">112</td>
 <td><a href="https://github.com/luminemotus"><img src="https://avatars.githubusercontent.com/u/12642429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luminemotus"><b>jose luis de las heras</b></a><br><sub>&#64;luminemotus</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><sub>andorra</sub></td>
 </tr>
 <tr>

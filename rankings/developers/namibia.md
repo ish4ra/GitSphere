@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/afroGeM7"><img src="https://avatars.githubusercontent.com/u/27677155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afroGeM7"><b>Gemma Usiku</b></a><br><sub>&#64;afroGeM7</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">35</td>
 <td><sub>Namibia</sub></td>
 </tr>

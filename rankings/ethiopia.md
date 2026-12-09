@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **39** | 06 Dec 2026 | <a href="../data/ET.json">JSON</a> |
+| 🟡 Provisional | **41** | 06 Dec 2026 | <a href="../data/ET.json">JSON</a> |
 
 </div>
 
@@ -233,17 +233,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><img src="https://github.com/daveragos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daveragos/telegrive"><b>daveragos/telegrive</b></a><br><sub>Your Telegram account as an unlimited drive, with automatic photo backup.</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">12</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><img src="https://github.com/dagmawibabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dagmawibabi/ScholarXIVWeb"><b>dagmawibabi/ScholarXIVWeb</b></a><br><sub>An open-source, self-hostable and AI powered research paper explorer that uses the arxiv api to do some incredible thin…</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">9</td>
 <td>Svelte</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><img src="https://github.com/daveragos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daveragos/telegrive"><b>daveragos/telegrive</b></a><br><sub>Your Telegram account as an unlimited drive, with automatic photo backup.</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">12</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -294,6 +294,20 @@
 <td align="right">4</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Onboarding"><b>devefy/Flutter-Onboarding</b></a></td>
+<td align="right"><b>89</b></td>
+<td align="right">37</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/octopod"><b>frectonz/octopod</b></a><br><sub>A UI for Docker Registries</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">0</td>
+<td>Elm</td>
+</tr>
 </tbody>
 </table>
 
@@ -302,8 +316,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 92 stars; 39 attributed candidates are tracked.
-- 1 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 89 stars; 41 attributed candidates are tracked.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

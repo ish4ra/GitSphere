@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/CY.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/CY.json">JSON</a> |
 
 </div>
 
@@ -81,7 +81,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardBrowserExtension"><b>AdguardTeam/AdguardBrowserExtension</b></a><br><sub>AdGuard browser extension</sub></td>
 <td align="right"><b>4,604</b></td>
-<td align="right">463</td>
+<td align="right">464</td>
 <td>TypeScript</td>
 </tr>
 <tr>

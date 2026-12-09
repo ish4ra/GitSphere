@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/PH.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/PH.json">JSON</a> |
 
 </div>
 
@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/audreyfeldroy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/audreyfeldroy/cookiecutter-pypackage"><b>audreyfeldroy/cookiecutter-pypackage</b></a><br><sub>Cookiecutter template for a Python package.</sub></td>
 <td align="right"><b>4,603</b></td>
-<td align="right">1,783</td>
+<td align="right">1,781</td>
 <td>Python</td>
 </tr>
 <tr>

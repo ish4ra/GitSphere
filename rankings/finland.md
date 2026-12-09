@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/FI.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/FI.json">JSON</a> |
 
 </div>
 
@@ -241,8 +241,8 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/kasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kasper/phoenix"><b>kasper/phoenix</b></a><br><sub>A lightweight macOS window and app manager scriptable with JavaScript</sub></td>
-<td align="right"><b>4,540</b></td>
-<td align="right">127</td>
+<td align="right"><b>4,539</b></td>
+<td align="right">128</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -255,8 +255,8 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/buttercup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/buttercup/buttercup-desktop"><b>buttercup/buttercup-desktop</b></a> <sub>archived</sub><br><sub>:key: Cross-Platform Passwords &amp; Secrets Vault</sub></td>
-<td align="right"><b>4,375</b></td>
-<td align="right">341</td>
+<td align="right"><b>4,374</b></td>
+<td align="right">340</td>
 <td>TypeScript</td>
 </tr>
 <tr>

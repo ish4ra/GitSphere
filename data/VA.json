@@ -5,12 +5,12 @@
 "country": {"code":"VA","name":"Vatican City","slug":"vatican-city"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":111,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":51,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":16,"terms":17,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":112,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":51,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":16,"terms":17,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk5ODM1Njk3NA==","name":"LiturgicalCalendarAPI","nameWithOwner":"Liturgical-Calendar/LiturgicalCalendarAPI","url":"https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI","description":"A PHP script / API endpoint that will generate the Roman Catholic liturgical calendar for any given year, calculating the mobile festivities and the precedence…","stars":111,"forks":36,"primaryLanguage":"PHP","license":{"spdxId":"Apache-2.0"},"createdAt":"2017-07-25T23:01:15Z","pushedAt":"2026-12-06T03:47:49Z","archived":false,"owner":{"login":"Liturgical-Calendar","name":"Catholic Liturgical Calendar","type":"Organization","url":"https://github.com/Liturgical-Calendar","location":"Vatican City","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"}
+  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk5ODM1Njk3NA==","name":"LiturgicalCalendarAPI","nameWithOwner":"Liturgical-Calendar/LiturgicalCalendarAPI","url":"https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI","description":"A PHP script / API endpoint that will generate the Roman Catholic liturgical calendar for any given year, calculating the mobile festivities and the precedence…","stars":112,"forks":36,"primaryLanguage":"PHP","license":{"spdxId":"Apache-2.0"},"createdAt":"2017-07-25T23:01:15Z","pushedAt":"2026-12-06T19:05:17Z","archived":false,"owner":{"login":"Liturgical-Calendar","name":"Catholic Liturgical Calendar","type":"Organization","url":"https://github.com/Liturgical-Calendar","location":"Vatican City","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-09"}
 ],
-"contentHash": "cd5c221f32178726",
-"updatedAt": "2026-12-07T12:11:36.172Z",
-"verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-07T12:11:36.172Z"
+"contentHash": "dba5da7f75122b25",
+"updatedAt": "2026-12-09T11:55:56.258Z",
+"verifiedOn": "2026-12-09",
+"generatedAt": "2026-12-09T11:55:56.258Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/ES.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/ES.json">JSON</a> |
 
 </div>
 
@@ -437,29 +437,29 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/mouredev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouredev/python-web"><b>mouredev/python-web</b></a><br><sub>Curso para aprender desarrollo frontend Web con Python puro desde cero. Elaborado durante las emisiones en directo desd…</sub></td>
-<td align="right"><b>4,814</b></td>
+<td align="right"><b>4,816</b></td>
 <td align="right">254</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/mouredev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouredev/hello-java"><b>mouredev/hello-java</b></a><br><sub>Curso para aprender el lenguaje de programación Java y Programación Orientada a Objetos (POO) desde cero y para princip…</sub></td>
-<td align="right"><b>4,806</b></td>
+<td align="right"><b>4,810</b></td>
 <td align="right">435</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/Almamu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Almamu/linux-wallpaperengine"><b>Almamu/linux-wallpaperengine</b></a><br><sub>Wallpaper Engine backgrounds for Linux!</sub></td>
-<td align="right"><b>4,770</b></td>
-<td align="right">251</td>
+<td align="right"><b>4,783</b></td>
+<td align="right">254</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/dkron-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dkron-io/dkron"><b>dkron-io/dkron</b></a><br><sub>Dkron - Distributed, fault tolerant job scheduling system https://dkron.io</sub></td>
-<td align="right"><b>4,744</b></td>
-<td align="right">419</td>
+<td align="right"><b>4,747</b></td>
+<td align="right">417</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -472,7 +472,7 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/joxeankoret.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joxeankoret/diaphora"><b>joxeankoret/diaphora</b></a><br><sub>Diaphora, the most advanced Free and Open Source program diffing tool.</sub></td>
-<td align="right"><b>4,485</b></td>
+<td align="right"><b>4,487</b></td>
 <td align="right">428</td>
 <td>Python</td>
 </tr>
@@ -486,8 +486,8 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/autobase-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autobase-tech/autobase"><b>autobase-tech/autobase</b></a><br><sub>Automated database platform for PostgreSQL® - Your own DBaaS.</sub></td>
-<td align="right"><b>4,454</b></td>
-<td align="right">615</td>
+<td align="right"><b>4,457</b></td>
+<td align="right">617</td>
 <td>Jinja</td>
 </tr>
 <tr>

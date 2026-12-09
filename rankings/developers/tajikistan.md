@@ -242,7 +242,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/Bohirjon"><img src="https://avatars.githubusercontent.com/u/17494227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bohirjon"><b>Bohirjon Akhmedov</b></a><br><sub>&#64;Bohirjon</sub></td>
 <td align="right"><b>34</b></td>
-<td align="right">34</td>
+<td align="right">36</td>
 <td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
@@ -1446,7 +1446,7 @@
 <td align="right">204</td>
 <td><a href="https://github.com/mansurkhoja"><img src="https://avatars.githubusercontent.com/u/68527235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mansurkhoja"><b>Mansurkhoja Temirkhojaev</b></a><br><sub>&#64;mansurkhoja</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
@@ -1887,7 +1887,7 @@
 <td align="right">267</td>
 <td><a href="https://github.com/developerv2000"><img src="https://avatars.githubusercontent.com/u/150593779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developerv2000"><b>Boburkhon Nuridinov</b></a><br><sub>&#64;developerv2000</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><sub>Tajikistan</sub></td>
 </tr>
 <tr>

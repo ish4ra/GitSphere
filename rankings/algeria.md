@@ -688,10 +688,10 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/msbelaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msbelaid/PlugBrain"><b>msbelaid/PlugBrain</b></a><br><sub>Break the doomscroll habit with a quick math challenge. The more you scroll, the harder it gets. Step away and it gets…</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">39</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/LotfiBoukhemerra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LotfiBoukhemerra/Battery-Health-Checker"><b>LotfiBoukhemerra/Battery-Health-Checker</b></a><br><sub>A Windows tool to check laptop battery health.</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">9</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -709,10 +709,10 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/LotfiBoukhemerra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LotfiBoukhemerra/Battery-Health-Checker"><b>LotfiBoukhemerra/Battery-Health-Checker</b></a><br><sub>A Windows tool to check laptop battery health.</sub></td>
+<td><img src="https://github.com/msbelaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msbelaid/PlugBrain"><b>msbelaid/PlugBrain</b></a><br><sub>Break the doomscroll habit with a quick math challenge. The more you scroll, the harder it gets. Step away and it gets…</sub></td>
 <td align="right"><b>114</b></td>
-<td align="right">9</td>
-<td>Dart</td>
+<td align="right">40</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 113 stars; 131 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 113 stars; 133 attributed candidates are tracked.
 - 75 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

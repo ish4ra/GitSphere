@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56</sub></td>
-<td align="right"><b>2,063</b></td>
+<td align="right"><b>2,067</b></td>
 <td align="right">131</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/MuradIsazade777"><img src="https://avatars.githubusercontent.com/u/202436042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuradIsazade777"><b>Murad</b></a><br><sub>&#64;MuradIsazade777</sub></td>
-<td align="right"><b>520</b></td>
+<td align="right"><b>522</b></td>
 <td align="right">38</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
@@ -178,14 +178,14 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/GulsenZalova"><img src="https://avatars.githubusercontent.com/u/95272056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GulsenZalova"><b>Gülşən Zalova</b></a><br><sub>&#64;GulsenZalova</sub></td>
-<td align="right"><b>239</b></td>
+<td align="right"><b>240</b></td>
 <td align="right">71</td>
 <td><sub>Baku,Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/ramintaghizada"><img src="https://avatars.githubusercontent.com/u/231239809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramintaghizada"><b>Ramin Taghizada</b></a><br><sub>&#64;ramintaghizada</sub></td>
-<td align="right"><b>234</b></td>
+<td align="right"><b>232</b></td>
 <td align="right">14</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/NurullaBackEnd"><img src="https://avatars.githubusercontent.com/u/182861170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NurullaBackEnd"><b>Nurulla</b></a><br><sub>&#64;NurullaBackEnd</sub></td>
-<td align="right"><b>213</b></td>
+<td align="right"><b>216</b></td>
 <td align="right">18</td>
 <td><sub>Baku</sub></td>
 </tr>
@@ -898,31 +898,31 @@
 </tr>
 <tr>
 <td align="right">126</td>
+<td><a href="https://github.com/sa3ina"><img src="https://avatars.githubusercontent.com/u/118393529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sa3ina"><b>Sabina</b></a><br><sub>&#64;sa3ina</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">50</td>
+<td><sub>Azerbaijan</sub></td>
+</tr>
+<tr>
+<td align="right">127</td>
 <td><a href="https://github.com/rafoabbas"><img src="https://avatars.githubusercontent.com/u/32704040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafoabbas"><b>Rauf Abbas</b></a><br><sub>&#64;rafoabbas</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">48</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
-<td align="right">127</td>
+<td align="right">128</td>
 <td><a href="https://github.com/Faridbabayev001"><img src="https://avatars.githubusercontent.com/u/20392117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Faridbabayev001"><b>Farid Babayev</b></a><br><sub>&#64;Faridbabayev001</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">44</td>
 <td><sub>Baku,Azerbaijan</sub></td>
 </tr>
 <tr>
-<td align="right">128</td>
+<td align="right">129</td>
 <td><a href="https://github.com/muzeffereli"><img src="https://avatars.githubusercontent.com/u/57995890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muzeffereli"><b>Müzəffər Əliyev</b></a><br><sub>&#64;muzeffereli</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">3</td>
 <td><sub>Baku,Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">129</td>
-<td><a href="https://github.com/sa3ina"><img src="https://avatars.githubusercontent.com/u/118393529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sa3ina"><b>Sabina</b></a><br><sub>&#64;sa3ina</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">50</td>
-<td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">130</td>

@@ -291,7 +291,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/AJamelot"><img src="https://avatars.githubusercontent.com/u/12240735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AJamelot"><b>ajamelot</b></a><br><sub>&#64;AJamelot</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>Polynésie Française</sub></td>
 </tr>
 <tr>
@@ -394,24 +394,24 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/kavehei-lang"><img src="https://avatars.githubusercontent.com/u/248089967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kavehei-lang"><b>Anastasia - HIKUTINI</b></a><br><sub>&#64;kavehei-lang</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">7</td>
+<td><sub>Polynésie Française</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/professeurburp"><img src="https://avatars.githubusercontent.com/u/31843548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/professeurburp"><b>Rémi Corbineau</b></a><br><sub>&#64;professeurburp</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Moorea, French Polynesia</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/arahm"><img src="https://avatars.githubusercontent.com/u/29459192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arahm"><b>Alexander D. Rahm</b></a><br><sub>&#64;arahm</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/kavehei-lang"><img src="https://avatars.githubusercontent.com/u/248089967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kavehei-lang"><b>Anastasia - HIKUTINI</b></a><br><sub>&#64;kavehei-lang</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Polynésie Française</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>

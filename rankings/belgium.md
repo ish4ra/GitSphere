@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/BE.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/BE.json">JSON</a> |
 
 </div>
 
@@ -200,28 +200,28 @@
 <td align="right">26</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-query-builder"><b>spatie/laravel-query-builder</b></a><br><sub>Easily build Eloquent queries from API requests</sub></td>
 <td align="right"><b>4,470</b></td>
-<td align="right">424</td>
+<td align="right">425</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/jarnedemeulemeester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jarnedemeulemeester/findroid"><b>jarnedemeulemeester/findroid</b></a><br><sub>Third-party native Jellyfin Android app</sub></td>
-<td align="right"><b>4,322</b></td>
-<td align="right">346</td>
+<td align="right"><b>4,326</b></td>
+<td align="right">347</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/phpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpro/grumphp"><b>phpro/grumphp</b></a><br><sub>A PHP code-quality tool</sub></td>
-<td align="right"><b>4,321</b></td>
+<td align="right"><b>4,320</b></td>
 <td align="right">448</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/flash.nvim"><b>folke/flash.nvim</b></a><br><sub>Navigate your code with search labels, enhanced character motions and Treesitter integration</sub></td>
-<td align="right"><b>4,291</b></td>
-<td align="right">101</td>
+<td align="right"><b>4,292</b></td>
+<td align="right">103</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -235,7 +235,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/todo-comments.nvim"><b>folke/todo-comments.nvim</b></a><br><sub>✅ Highlight, list and search todo comments in your projects</sub></td>
 <td align="right"><b>4,231</b></td>
-<td align="right">143</td>
+<td align="right">145</td>
 <td>Lua</td>
 </tr>
 <tr>

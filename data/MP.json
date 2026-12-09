@@ -5,10 +5,10 @@
 "country": {"code":"MP","name":"Northern Mariana Islands","slug":"northern-mariana-islands"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":13,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":26,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":13,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":26,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "e4c8f6859dfc64a3",
-"updatedAt": "2026-12-06T19:58:35.882Z",
+"contentHash": "13bc992f305cbb2b",
+"updatedAt": "2026-12-09T11:55:56.258Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-06T19:58:35.882Z"
+"generatedAt": "2026-12-09T11:55:56.258Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 06 Dec 2026 | <a href="../data/BM.json">JSON</a> |
+| 🟡 Provisional | **15** | 06 Dec 2026 | <a href="../data/BM.json">JSON</a> |
 
 </div>
 
@@ -119,6 +119,13 @@
 <td align="right">5</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/raggi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raggi/github_post_receive_server"><b>raggi/github&#95;post&#95;receive&#95;server</b></a> <sub>archived</sub><br><sub>A Post Receive HTTP Server template project for use with GitHub</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">31</td>
+<td>Ruby</td>
+</tr>
 </tbody>
 </table>
 
@@ -127,8 +134,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 103 stars; 14 attributed candidates are tracked.
-- 82 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 90 stars; 15 attributed candidates are tracked.
+- 80 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

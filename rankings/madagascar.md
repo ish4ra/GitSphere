@@ -95,7 +95,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/tunein-cli"><b>tsirysndr/tunein-cli</b></a><br><sub>Browse and listen to thousands of radio stations across the globe right from your terminal 🌎 📻 🎵✨</sub></td>
 <td align="right"><b>115</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td>PureScript</td>
 </tr>
 <tr>

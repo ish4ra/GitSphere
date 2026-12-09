@@ -156,37 +156,37 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/jlangdale"><img src="https://avatars.githubusercontent.com/u/654593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlangdale"><b>Jonathan Langdale</b></a><br><sub>&#64;jlangdale</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td><sub>Guam</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/Rcarganilla"><img src="https://avatars.githubusercontent.com/u/152051437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rcarganilla"><b>Rizalyn T. Carganilla</b></a><br><sub>&#64;Rcarganilla</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/xiaden"><img src="https://avatars.githubusercontent.com/u/3605480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaden"><b>Lucian Hardy</b></a><br><sub>&#64;xiaden</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">22</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/nshoemake"><img src="https://avatars.githubusercontent.com/u/90182862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nshoemake"><b>Nick Shoemake</b></a><br><sub>&#64;nshoemake</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">7</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/Bretia56"><img src="https://avatars.githubusercontent.com/u/13797767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bretia56"><b>Bretia</b></a><br><sub>&#64;Bretia56</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
+<td><sub>Guam</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/jlangdale"><img src="https://avatars.githubusercontent.com/u/654593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlangdale"><b>Jonathan Langdale</b></a><br><sub>&#64;jlangdale</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>

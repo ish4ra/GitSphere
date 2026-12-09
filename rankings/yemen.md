@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 06 Dec 2026 | <a href="../data/YE.json">JSON</a> |
+| 🟡 Provisional | **10** | 06 Dec 2026 | <a href="../data/YE.json">JSON</a> |
 
 </div>
 
@@ -84,6 +84,13 @@
 <td align="right">16</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/omaralalwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omaralalwi/laravel-startkit"><b>omaralalwi/laravel-startkit</b></a> <sub>archived</sub><br><sub>Laravel Admin Dashboard, Admin Template with Frontend Template, for scalable Laravel projects. It is to save your time…</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">33</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -92,7 +99,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 99 stars; 9 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 90 stars; 10 attributed candidates are tracked.
 - **Location discovery:** term 0 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

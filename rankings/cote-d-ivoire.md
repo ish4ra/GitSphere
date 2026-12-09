@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 06 Dec 2026 | <a href="../data/CI.json">JSON</a> |
+| 🟡 Provisional | **9** | 06 Dec 2026 | <a href="../data/CI.json">JSON</a> |
 
 </div>
 
@@ -70,6 +70,20 @@
 <td align="right">35</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">8</td>
+<td><img src="https://github.com/agazinakou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agazinakou/AngularPos"><b>agazinakou/AngularPos</b></a><br><sub>A real-time, simple web Point of Sale system written with Angular 12, Firebase (Cloud Firestore), Bootstrap 4 and Prime…</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">49</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/sidevesh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sidevesh/quark-carlo"><b>sidevesh/quark-carlo</b></a> <sub>archived</sub><br><sub>Convert any web app into native app, without electron, using carlo by GoogleChromeLabs</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -78,7 +92,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 129 stars; 7 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 89 stars; 9 attributed candidates are tracked.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

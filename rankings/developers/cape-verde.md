@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/starkness"><img src="https://avatars.githubusercontent.com/u/430550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starkness"><b>starkness</b></a><br><sub>&#64;starkness</sub></td>
-<td align="right"><b>250</b></td>
+<td align="right"><b>249</b></td>
 <td align="right">0</td>
 <td><sub>sf, ca</sub></td>
 </tr>
@@ -415,24 +415,24 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/TiagoDongo"><img src="https://avatars.githubusercontent.com/u/167580464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TiagoDongo"><b>Tiago</b></a><br><sub>&#64;TiagoDongo</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">19</td>
+<td><sub>Mindelo, Cabo Verde</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/thisisleobro"><img src="https://avatars.githubusercontent.com/u/25367871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thisisleobro"><b>Leo Carvalho</b></a><br><sub>&#64;thisisleobro</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">6</td>
 <td><sub>Cape Verde</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Steven-J-Alves"><img src="https://avatars.githubusercontent.com/u/38396164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Steven-J-Alves"><b>Steven Alves</b></a><br><sub>&#64;Steven-J-Alves</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">45</td>
 <td><sub>Cabo Verde - Mindelo</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/TiagoDongo"><img src="https://avatars.githubusercontent.com/u/167580464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TiagoDongo"><b>Tiago</b></a><br><sub>&#64;TiagoDongo</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">19</td>
-<td><sub>Mindelo, Cabo Verde</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
