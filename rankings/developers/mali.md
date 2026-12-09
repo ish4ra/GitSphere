@@ -655,7 +655,7 @@
 <td align="right">91</td>
 <td><a href="https://github.com/BinaryMaoGenius"><img src="https://avatars.githubusercontent.com/u/173261758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BinaryMaoGenius"><b>Emmanuel Elisé Koné</b></a><br><sub>&#64;BinaryMaoGenius</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><sub>Mali</sub></td>
 </tr>
 <tr>

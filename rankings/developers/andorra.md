@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **498** | 30 Nov 2026 | <a href="../../data/developers/AD.json">JSON</a> |
+| 🟡 Provisional | **498** | 01 Dec 2026 | <a href="../../data/developers/AD.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/AlexAltea"><img src="https://avatars.githubusercontent.com/u/5306886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexAltea"><b>Alexandro Sanchez Bach</b></a><br><sub>&#64;AlexAltea</sub></td>
-<td align="right"><b>953</b></td>
+<td align="right"><b>954</b></td>
 <td align="right">52</td>
 <td><sub>Les Escaldes, Andorra</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/niwinz"><img src="https://avatars.githubusercontent.com/u/843689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niwinz"><b>Andrey Antukh</b></a><br><sub>&#64;niwinz</sub></td>
-<td align="right"><b>891</b></td>
+<td align="right"><b>892</b></td>
 <td align="right">149</td>
 <td><sub>Andorra</sub></td>
 </tr>
@@ -227,8 +227,8 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/iuriaranda"><img src="https://avatars.githubusercontent.com/u/510809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iuriaranda"><b>iuri</b></a><br><sub>&#64;iuriaranda</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">17</td>
+<td align="right"><b>34</b></td>
+<td align="right">20</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>

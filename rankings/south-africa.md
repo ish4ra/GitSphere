@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/ZA.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/ZA.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/cobusgreyling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cobusgreyling/loop-engineering"><b>cobusgreyling/loop-engineering</b></a><br><sub>Practical patterns, starters &amp; CLI tools for loop engineering with AI coding agents. Design systems that prompt and orc…</sub></td>
-<td align="right"><b>11,876</b></td>
+<td align="right"><b>11,897</b></td>
 <td align="right">1,585</td>
 <td>TypeScript</td>
 </tr>
@@ -38,29 +38,29 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Paolujichang"><b>limbopro/Paolujichang</b></a><br><sub>科学上网🕸️之跑路机场名单收集（2020-2026），欢迎投稿。💡遇到问题&#91;72小时内&#93;建议先查看机场公告，尝试联系机场客服或提交工单排查；客观描述(遇到的问题)，保持友善，冷静，理智；购买任何机场，首选月付，随用随续，用得更安心；A…</sub></td>
-<td align="right"><b>8,196</b></td>
-<td align="right">109</td>
+<td align="right"><b>8,248</b></td>
+<td align="right">110</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/Notepad3"><b>rizonesoft/Notepad3</b></a><br><sub>Notepad like text editor based on the Scintilla source code. Notepad3 based on code from Notepad2 and MiniPath on code…</sub></td>
-<td align="right"><b>6,825</b></td>
-<td align="right">421</td>
+<td align="right"><b>6,829</b></td>
+<td align="right">423</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/mitchellkrogza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker"><b>mitchellkrogza/nginx-ultimate-bad-bot-blocker</b></a><br><sub>Nginx Block Bad Bots, Spam Referrer Blocker, Vulnerability Scanners, User-Agents, Malware, Adware, Ransomware, Maliciou…</sub></td>
-<td align="right"><b>4,850</b></td>
-<td align="right">529</td>
+<td align="right"><b>4,876</b></td>
+<td align="right">531</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/FilledStacks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FilledStacks/flutter-tutorials"><b>FilledStacks/flutter-tutorials</b></a><br><sub>The repo contains the source code for all the tutorials on the FilledStacks Youtube channel.</sub></td>
-<td align="right"><b>4,766</b></td>
-<td align="right">1,689</td>
+<td align="right"><b>4,764</b></td>
+<td align="right">1,688</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/olivernn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olivernn/davis.js"><b>olivernn/davis.js</b></a><br><sub>RESTful degradable JavaScript routing using pushState</sub></td>
-<td align="right"><b>528</b></td>
+<td align="right"><b>527</b></td>
 <td align="right">57</td>
 <td>JavaScript</td>
 </tr>
@@ -438,22 +438,22 @@
 <td align="right">60</td>
 <td><img src="https://github.com/ThaumRystra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThaumRystra/DiceCloud"><b>ThaumRystra/DiceCloud</b></a><br><sub>D&amp;D 5e digital character manager</sub></td>
 <td align="right"><b>522</b></td>
-<td align="right">136</td>
+<td align="right">137</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/eliasjudin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliasjudin/oai-skills"><b>eliasjudin/oai-skills</b></a> <sub>archived</sub><br><sub>The contents of /home/oai/skills in ChatGPT&#39;s code interpreter environment</sub></td>
+<td align="right"><b>522</b></td>
+<td align="right">108</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/FilledStacks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FilledStacks/responsive_builder"><b>FilledStacks/responsive&#95;builder</b></a><br><sub>A set of widgets to make responsive UI building in flutter more readable</sub></td>
 <td align="right"><b>522</b></td>
 <td align="right">93</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/eliasjudin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliasjudin/oai-skills"><b>eliasjudin/oai-skills</b></a> <sub>archived</sub><br><sub>The contents of /home/oai/skills in ChatGPT&#39;s code interpreter environment</sub></td>
-<td align="right"><b>521</b></td>
-<td align="right">108</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>

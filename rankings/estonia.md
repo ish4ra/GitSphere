@@ -24,64 +24,64 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Avalonia"><b>AvaloniaUI/Avalonia</b></a><br><sub>Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI</sub></td>
-<td align="right"><b>31,912</b></td>
-<td align="right">2,923</td>
+<td align="right"><b>31,920</b></td>
+<td align="right">2,931</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/nodemailer"><b>nodemailer/nodemailer</b></a><br><sub>✉️ Send e-mails with Node.JS – easy as cake!</sub></td>
-<td align="right"><b>17,720</b></td>
-<td align="right">1,457</td>
+<td align="right"><b>17,718</b></td>
+<td align="right">1,461</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/organicmaps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/organicmaps/organicmaps"><b>organicmaps/organicmaps</b></a><br><sub>🍃 Organic Maps is a free Android &amp; iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. I…</sub></td>
-<td align="right"><b>16,250</b></td>
-<td align="right">1,769</td>
+<td align="right"><b>16,270</b></td>
+<td align="right">1,773</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/phonebox"><b>ersinkoc/phonebox</b></a><br><sub>Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widge…</sub></td>
-<td align="right"><b>12,379</b></td>
-<td align="right">1,249</td>
+<td align="right"><b>14,262</b></td>
+<td align="right">1,407</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/bxcodec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bxcodec/go-clean-arch"><b>bxcodec/go-clean-arch</b></a><br><sub>Go (Golang) Clean Architecture based on Reading Uncle Bob&#39;s Clean Architecture</sub></td>
-<td align="right"><b>10,193</b></td>
+<td align="right"><b>10,192</b></td>
 <td align="right">1,314</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/joe-bell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joe-bell/cva"><b>joe-bell/cva</b></a><br><sub>Class Variance Authority</sub></td>
-<td align="right"><b>6,922</b></td>
-<td align="right">147</td>
+<td align="right"><b>6,923</b></td>
+<td align="right">146</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/iconify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconify/iconify"><b>iconify/iconify</b></a><br><sub>Universal icon framework. One syntax for FontAwesome, Material Design Icons, DashIcons, Feather Icons, EmojiOne, Noto E…</sub></td>
-<td align="right"><b>6,428</b></td>
+<td align="right"><b>6,435</b></td>
 <td align="right">213</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Wolg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wolg/awesome-swift"><b>Wolg/awesome-swift</b></a><br><sub>A curated list of awesome Swift frameworks, libraries and software.</sub></td>
-<td align="right"><b>5,911</b></td>
+<td align="right"><b>5,913</b></td>
 <td align="right">538</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/surveyjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/surveyjs/survey-library"><b>surveyjs/survey-library</b></a><br><sub>Open-source JavaScript form library for React, Angular, Vue, and plain JavaScript. Render dynamic JSON-driven forms, mu…</sub></td>
-<td align="right"><b>4,946</b></td>
-<td align="right">933</td>
+<td align="right"><b>4,947</b></td>
+<td align="right">935</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -611,24 +611,24 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/itsbalamurali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsbalamurali/gpui-mobile"><b>itsbalamurali/gpui-mobile</b></a><br><sub>Mobile platform support for GPUI — iOS (wgpu/Metal) and Android (wgpu/Vulkan)</sub></td>
+<td align="right"><b>593</b></td>
+<td align="right">68</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/imapflow"><b>postalsys/imapflow</b></a><br><sub>IMAP Client library for EmailEngine Email API (https://emailengine.app)</sub></td>
 <td align="right"><b>589</b></td>
 <td align="right">88</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/openscoring.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openscoring/openscoring"><b>openscoring/openscoring</b></a><br><sub>REST web service for the true real-time scoring (&lt;1 ms) of Scikit-Learn, R and Apache Spark models</sub></td>
 <td align="right"><b>587</b></td>
 <td align="right">174</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/itsbalamurali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsbalamurali/gpui-mobile"><b>itsbalamurali/gpui-mobile</b></a><br><sub>Mobile platform support for GPUI — iOS (wgpu/Metal) and Android (wgpu/Vulkan)</sub></td>
-<td align="right"><b>583</b></td>
-<td align="right">66</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">88</td>

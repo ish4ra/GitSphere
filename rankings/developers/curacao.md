@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **84** | 30 Nov 2026 | <a href="../../data/developers/CW.json">JSON</a> |
+| 🟢 Published | **84** | 01 Dec 2026 | <a href="../../data/developers/CW.json">JSON</a> |
 
 </div>
 
@@ -121,38 +121,38 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">23</td>
+<td><sub>Willemstad, Curaçao</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/theowlsden"><img src="https://avatars.githubusercontent.com/u/38991581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theowlsden"><b>Shaquil Maria</b></a><br><sub>&#64;theowlsden</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">8</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/RubenCUR"><img src="https://avatars.githubusercontent.com/u/15930554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RubenCUR"><b>RubenCUR</b></a><br><sub>&#64;RubenCUR</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">7</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/Nashmod"><img src="https://avatars.githubusercontent.com/u/12153793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nashmod"><b>Nashmod</b></a><br><sub>&#64;Nashmod</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">7</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/coinversus"><img src="https://avatars.githubusercontent.com/u/34513030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coinversus"><b>CoinVersus</b></a><br><sub>&#64;coinversus</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td><sub>Curaçao</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">23</td>
-<td><sub>Willemstad, Curaçao</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>

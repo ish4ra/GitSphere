@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 05 Dec 2026 | <a href="../data/MV.json">JSON</a> |
+| 🟡 Provisional | **9** | 06 Dec 2026 | <a href="../data/MV.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/seerr-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seerr-team/seerr"><b>seerr-team/seerr</b></a><br><sub>Open-source media request and discovery manager for Jellyfin, Plex, and Emby.</sub></td>
-<td align="right"><b>13,435</b></td>
-<td align="right">1,177</td>
+<td align="right"><b>13,470</b></td>
+<td align="right">1,181</td>
 <td>TypeScript</td>
 </tr>
 <tr>

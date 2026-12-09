@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **398** | 30 Nov 2026 | <a href="../../data/developers/TG.json">JSON</a> |
+| 🟡 Provisional | **398** | 01 Dec 2026 | <a href="../../data/developers/TG.json">JSON</a> |
 
 </div>
 
@@ -688,94 +688,94 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><a href="https://github.com/lepoly-create"><img src="https://avatars.githubusercontent.com/u/190213163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lepoly-create"><b>AMEGADJIN Komlan Josue</b></a><br><sub>&#64;lepoly-create</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">68</td>
+<td><sub>Lomé - Togo</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/MarcelAleza1"><img src="https://avatars.githubusercontent.com/u/44221683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcelAleza1"><b>Mazi Essoloani Aleza</b></a><br><sub>&#64;MarcelAleza1</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">59</td>
 <td><sub>Togo</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/kkepiphane"><img src="https://avatars.githubusercontent.com/u/84680736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kkepiphane"><b>KOUTSAVA Epiphane</b></a><br><sub>&#64;kkepiphane</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">53</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Godwin-creator"><img src="https://avatars.githubusercontent.com/u/191675803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Godwin-creator"><b>EDOH BEDI Komi Godwin</b></a><br><sub>&#64;Godwin-creator</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">43</td>
 <td><sub>Lomé TOGO</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/DibeRebecca"><img src="https://avatars.githubusercontent.com/u/56256658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DibeRebecca"><b>TABOUKOUNA Rebecca</b></a><br><sub>&#64;DibeRebecca</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">35</td>
 <td><sub>Togo , Africa</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/KodjoTouglo"><img src="https://avatars.githubusercontent.com/u/59979604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KodjoTouglo"><b>Kodjo Touglo</b></a><br><sub>&#64;KodjoTouglo</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">29</td>
 <td><sub>Togo</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><a href="https://github.com/Heritier205"><img src="https://avatars.githubusercontent.com/u/188741317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Heritier205"><b>ADAKANOU Koffi Héritier</b></a><br><sub>&#64;Heritier205</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">22</td>
 <td><sub>Lomé-Togo</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><a href="https://github.com/Kotokou"><img src="https://avatars.githubusercontent.com/u/110556601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kotokou"><b>Dav Kotokou</b></a><br><sub>&#64;Kotokou</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">21</td>
 <td><sub>Lomé, TOGO</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><a href="https://github.com/davilla1993"><img src="https://avatars.githubusercontent.com/u/45633118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davilla1993"><b>Gbossou Folly S. Carlo</b></a><br><sub>&#64;davilla1993</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">20</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><a href="https://github.com/70-DIDIER"><img src="https://avatars.githubusercontent.com/u/175624265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/70-DIDIER"><b>guinwogbegno koffi</b></a><br><sub>&#64;70-DIDIER</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">95</td>
 <td><sub>Lomé Togo</sub></td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">106</td>
 <td><a href="https://github.com/bryanskovich"><img src="https://avatars.githubusercontent.com/u/47853913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryanskovich"><b>Bryanskovich</b></a><br><sub>&#64;bryanskovich</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">91</td>
 <td><sub>Togo</sub></td>
 </tr>
 <tr>
-<td align="right">106</td>
+<td align="right">107</td>
 <td><a href="https://github.com/Samuellekpor"><img src="https://avatars.githubusercontent.com/u/29674658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samuellekpor"><b>Sammuel Kodzogan LEKPOR</b></a><br><sub>&#64;Samuellekpor</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">70</td>
 <td><sub>Lomé, TOGO</sub></td>
 </tr>
 <tr>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><a href="https://github.com/apelete21"><img src="https://avatars.githubusercontent.com/u/87383047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apelete21"><b>ADZOHONOU K. Apelete</b></a><br><sub>&#64;apelete21</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">68</td>
 <td><sub>Lomé-TOGO</sub></td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/lepoly-create"><img src="https://avatars.githubusercontent.com/u/190213163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lepoly-create"><b>AMEGADJIN Komlan Josue</b></a><br><sub>&#64;lepoly-create</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">68</td>
-<td><sub>Lomé - Togo</sub></td>
 </tr>
 <tr>
 <td align="right">109</td>
@@ -1173,7 +1173,7 @@
 <td align="right">165</td>
 <td><a href="https://github.com/Georginio-prod"><img src="https://avatars.githubusercontent.com/u/132018437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Georginio-prod"><b>Georginio</b></a><br><sub>&#64;Georginio-prod</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><sub>lomé-TOGO</sub></td>
 </tr>
 <tr>

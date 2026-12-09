@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **28** | 01 Dec 2026 | <a href="../../data/contributors/SJ.json">JSON</a> |
+| 🟢 Published | **28** | 02 Dec 2026 | <a href="../../data/contributors/SJ.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>01 Dec 2025</b> to <b>01 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,20 +26,20 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/PrinsFrank"><img src="https://avatars.githubusercontent.com/u/25006490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrinsFrank"><b>PrinsFrank</b></a><br><sub>&#64;PrinsFrank · 108 followers</sub></td>
-<td align="right"><b>1,283</b></td>
-<td align="right">776</td>
-<td align="right">408</td>
+<td align="right"><b>1,370</b></td>
+<td align="right">824</td>
+<td align="right">446</td>
 <td align="right">47</td>
-<td align="right">32</td>
+<td align="right">33</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/10d9e"><img src="https://avatars.githubusercontent.com/u/1556714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/10d9e"><b>lodge</b></a><br><sub>&#64;10d9e · 107 followers</sub></td>
-<td align="right"><b>823</b></td>
-<td align="right">496</td>
-<td align="right">305</td>
+<td align="right"><b>797</b></td>
+<td align="right">469</td>
+<td align="right">303</td>
 <td align="right">5</td>
-<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">3</td>

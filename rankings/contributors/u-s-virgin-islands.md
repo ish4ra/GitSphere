@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 01 Dec 2026 | <a href="../../data/contributors/VI.json">JSON</a> |
+| 🟡 Provisional | **14** | 02 Dec 2026 | <a href="../../data/contributors/VI.json">JSON</a> |
 
 </div>
 

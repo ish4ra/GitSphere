@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/Scrapling"><b>D4Vinci/Scrapling</b></a><br><sub>🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don&#39;t be shy,…</sub></td>
-<td align="right"><b>108,163</b></td>
-<td align="right">11,395</td>
+<td align="right"><b>108,552</b></td>
+<td align="right">11,432</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/aboul3la.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aboul3la/Sublist3r"><b>aboul3la/Sublist3r</b></a><br><sub>Fast subdomains enumeration tool for penetration testers</sub></td>
-<td align="right"><b>11,108</b></td>
+<td align="right"><b>11,106</b></td>
 <td align="right">2,207</td>
 <td>Python</td>
 </tr>
@@ -52,15 +52,15 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/moudey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moudey/Shell"><b>moudey/Shell</b></a><br><sub>Powerful context menu manager for Windows File Explorer</sub></td>
-<td align="right"><b>7,003</b></td>
-<td align="right">283</td>
+<td align="right"><b>7,020</b></td>
+<td align="right">282</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AhmadIbrahiim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadIbrahiim/Website-downloader"><b>AhmadIbrahiim/Website-downloader</b></a><br><sub>💡 Download the complete source code of any website (including all assets). &#91; Javascripts, Stylesheets, Images &#93; using…</sub></td>
-<td align="right"><b>6,665</b></td>
-<td align="right">1,482</td>
+<td align="right"><b>6,672</b></td>
+<td align="right">1,481</td>
 <td>HTML</td>
 </tr>
 <tr>

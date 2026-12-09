@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **373** | 30 Nov 2026 | <a href="../../data/developers/SS.json">JSON</a> |
+| 🟡 Provisional | **373** | 01 Dec 2026 | <a href="../../data/developers/SS.json">JSON</a> |
 
 </div>
 
@@ -289,24 +289,24 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/SCAD24"><img src="https://avatars.githubusercontent.com/u/126255490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SCAD24"><b>Simon Chao</b></a><br><sub>&#64;SCAD24</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">11</td>
-<td><sub>South Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/nelsonbaleadhan"><img src="https://avatars.githubusercontent.com/u/80853692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nelsonbaleadhan"><b>nelsonbaleadhan</b></a><br><sub>&#64;nelsonbaleadhan</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td><sub>South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/magienol"><img src="https://avatars.githubusercontent.com/u/31886366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/magienol"><b>James Poijo</b></a><br><sub>&#64;magienol</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">20</td>
 <td><sub>Juba, South Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/SCAD24"><img src="https://avatars.githubusercontent.com/u/126255490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SCAD24"><b>Simon Chao</b></a><br><sub>&#64;SCAD24</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">11</td>
+<td><sub>South Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>

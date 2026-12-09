@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/rayenghanmi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rayenghanmi/RyTuneX"><b>rayenghanmi/RyTuneX</b></a><br><sub>RyTuneX is an advanced system tuning engine built with WinUI 3 and .NET, designed to debloat, optimize, and maximize pe…</sub></td>
-<td align="right"><b>5,673</b></td>
+<td align="right"><b>5,674</b></td>
 <td align="right">187</td>
 <td>C#</td>
 </tr>
@@ -165,7 +165,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/x3omdax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x3omdax/PenBox"><b>x3omdax/PenBox</b></a><br><sub>PenBox - A Penetration Testing Framework - The Tool With All The Tools , The Hacker&#39;s Repo</sub></td>
 <td align="right"><b>537</b></td>
-<td align="right">199</td>
+<td align="right">198</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/ispy"><b>Cyb0r9/ispy</b></a><br><sub>ispy V1.0 - Eternalblue(ms17-010)/Bluekeep(CVE-2019-0708) Scanner and exploit ( Metasploit automation )</sub></td>
-<td align="right"><b>244</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/Safemood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Safemood/discountify"><b>Safemood/discountify</b></a><br><sub>Laravel package for dynamic discounts with custom conditions.</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">20</td>
 <td>PHP</td>
 </tr>
@@ -508,7 +508,7 @@
 <td align="right">70</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/how"><b>Ademking/how</b></a><br><sub>Terminal assistant generating accurate shell commands</sub></td>
 <td align="right"><b>153</b></td>
-<td align="right">25</td>
+<td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -633,8 +633,8 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/aliammari1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliammari1/awesome-ai-tools"><b>aliammari1/awesome-ai-tools</b></a><br><sub>Curated collection of 500+ AI tools designed to enhance productivity and creativity, featuring live demos and APIs for…</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">261</td>
+<td align="right"><b>121</b></td>
+<td align="right">269</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 111 stars; 119 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 111 stars; 127 attributed candidates are tracked.
 - 66 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

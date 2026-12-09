@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 05 Dec 2026 | <a href="../data/IQ.json">JSON</a> |
+| 🟡 Provisional | **36** | 06 Dec 2026 | <a href="../data/IQ.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/OpenCursor"><b>PawanOsman/OpenCursor</b></a><br><sub>Open-source Cursor-like AI coding agent for VS Code - agentic chat, multi-provider LLMs (OpenAI, Ollama, llama.cpp), se…</sub></td>
-<td align="right"><b>6,050</b></td>
-<td align="right">1,031</td>
+<td align="right"><b>6,047</b></td>
+<td align="right">1,032</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/sa4hnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sa4hnd/YouDash"><b>sa4hnd/YouDash</b></a><br><sub>YouDash brings native YouTube to Apple CarPlay with YouMod ad blocking, responsive layouts, and an on-screen keyboard.…</sub></td>
-<td align="right"><b>655</b></td>
-<td align="right">69</td>
+<td align="right"><b>681</b></td>
+<td align="right">74</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -282,7 +282,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 94 stars; 36 attributed candidates are tracked.
-- 51 multi-repository owners are queued for expansion.
+- 28 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

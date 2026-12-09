@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **350** | 30 Nov 2026 | <a href="../../data/developers/BN.json">JSON</a> |
+| 🟡 Provisional | **350** | 01 Dec 2026 | <a href="../../data/developers/BN.json">JSON</a> |
 
 </div>
 
@@ -884,17 +884,17 @@
 </tr>
 <tr>
 <td align="right">124</td>
+<td><a href="https://github.com/waznahHMS"><img src="https://avatars.githubusercontent.com/u/202608717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waznahHMS"><b>Key</b></a><br><sub>&#64;waznahHMS</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">9</td>
+<td><sub>Brunei Darussalam</sub></td>
+</tr>
+<tr>
+<td align="right">125</td>
 <td><a href="https://github.com/arifdev67"><img src="https://avatars.githubusercontent.com/u/229695475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arifdev67"><b>Arif Salleh</b></a><br><sub>&#64;arifdev67</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Brunei</sub></td>
-</tr>
-<tr>
-<td align="right">125</td>
-<td><a href="https://github.com/waznahHMS"><img src="https://avatars.githubusercontent.com/u/202608717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waznahHMS"><b>Key</b></a><br><sub>&#64;waznahHMS</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">8</td>
-<td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
 <td align="right">126</td>

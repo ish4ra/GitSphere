@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **116** | 30 Nov 2026 | <a href="../../data/developers/TO.json">JSON</a> |
+| 🟡 Provisional | **116** | 01 Dec 2026 | <a href="../../data/developers/TO.json">JSON</a> |
 
 </div>
 
@@ -359,66 +359,66 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/Guii28"><img src="https://avatars.githubusercontent.com/u/223334731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Guii28"><b>Gui28</b></a><br><sub>&#64;Guii28</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>EUA</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/altjgr"><img src="https://avatars.githubusercontent.com/u/217142673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/altjgr"><b>Gal</b></a><br><sub>&#64;altjgr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>EUA</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/andarilhorj"><img src="https://avatars.githubusercontent.com/u/134420704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andarilhorj"><b>Quality Assurance</b></a><br><sub>&#64;andarilhorj</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>EUA</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/byte315"><img src="https://avatars.githubusercontent.com/u/334482680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/byte315"><b>Cyber</b></a><br><sub>&#64;byte315</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Tonga</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/Eddy-ESKOR"><img src="https://avatars.githubusercontent.com/u/197424137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eddy-ESKOR"><b>Peep</b></a><br><sub>&#64;Eddy-ESKOR</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>EUA</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/FHTmp"><img src="https://avatars.githubusercontent.com/u/84937679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FHTmp"><b>FinauHoi Taumoepeau</b></a><br><sub>&#64;FHTmp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Tonga</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/FishCrusader"><img src="https://avatars.githubusercontent.com/u/154277775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FishCrusader"><b>FishCrusader</b></a><br><sub>&#64;FishCrusader</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Tonga</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/flynewerswhitefox"><img src="https://avatars.githubusercontent.com/u/181555109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flynewerswhitefox"><b>flynewerswhitefox</b></a><br><sub>&#64;flynewerswhitefox</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Tonga (TO)</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/FortuneDev1"><img src="https://avatars.githubusercontent.com/u/114457630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FortuneDev1"><b>FortuneDev</b></a><br><sub>&#64;FortuneDev1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Mpumalanga Tonga</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/Guii28"><img src="https://avatars.githubusercontent.com/u/223334731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Guii28"><b>Gui28</b></a><br><sub>&#64;Guii28</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>EUA</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>

@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/alainm23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alainm23/planify"><b>alainm23/planify</b></a><br><sub>Task manager with Todoist, Nextcloud &amp; CalDAV support designed for GNOME</sub></td>
-<td align="right"><b>5,836</b></td>
-<td align="right">354</td>
+<td align="right"><b>5,842</b></td>
+<td align="right">355</td>
 <td>Vala</td>
 </tr>
 <tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/Aura"><b>CristianOlivera1/Aura</b></a><br><sub>Ambient UI gradients built with layered CSS blend modes. Backgrounds that feel like light.</sub></td>
-<td align="right"><b>558</b></td>
+<td align="right"><b>559</b></td>
 <td align="right">36</td>
 <td>TypeScript</td>
 </tr>
@@ -207,7 +207,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-hono"><b>sergiodxa/remix-hono</b></a><br><sub>Hono middlewares for Remix</sub></td>
 <td align="right"><b>552</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -416,8 +416,8 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/mriscoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mriscoc/Special_Configurations"><b>mriscoc/Special&#95;Configurations</b></a><br><sub>In this repository there are the configuration files and releases for the Professional firmware with several features e…</sub></td>
-<td align="right"><b>244</b></td>
-<td align="right">101</td>
+<td align="right"><b>245</b></td>
+<td align="right">100</td>
 <td>C</td>
 </tr>
 <tr>

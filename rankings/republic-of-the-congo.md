@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 05 Dec 2026 | <a href="../data/CG.json">JSON</a> |
+| 🟡 Provisional | **2** | 08 Dec 2026 | <a href="../data/CG.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG"><b>chronoss09/GoldHen-Cheats-PKG</b></a><br><sub>Your cheats kingdom to use with the GoldHen Hen on PS4 Jailbreak !!!</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>155</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **345** | 30 Nov 2026 | <a href="../../data/developers/CG.json">JSON</a> |
+| 🟡 Provisional | **345** | 01 Dec 2026 | <a href="../../data/developers/CG.json">JSON</a> |
 
 </div>
 
@@ -333,7 +333,7 @@
 <td align="right">45</td>
 <td><a href="https://github.com/SedeoLeos"><img src="https://avatars.githubusercontent.com/u/88974755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SedeoLeos"><b>Slaega</b></a><br><sub>&#64;SedeoLeos</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><sub>Brazzaville congo</sub></td>
 </tr>
 <tr>

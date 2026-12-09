@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **407** | 30 Nov 2026 | <a href="../../data/developers/MW.json">JSON</a> |
+| 🟡 Provisional | **407** | 01 Dec 2026 | <a href="../../data/developers/MW.json">JSON</a> |
 
 </div>
 
@@ -66,14 +66,14 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Cardkess"><img src="https://avatars.githubusercontent.com/u/45852972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cardkess"><b>Blessings Chidambe</b></a><br><sub>&#64;Cardkess</sub></td>
-<td align="right"><b>294</b></td>
+<td align="right"><b>293</b></td>
 <td align="right">6</td>
 <td><sub>Blantyre, MALAWI</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Fraganya"><img src="https://avatars.githubusercontent.com/u/10554509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fraganya"><b>Francis Ganya</b></a><br><sub>&#64;Fraganya</sub></td>
-<td align="right"><b>259</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">49</td>
 <td><sub>Blantyre, Malawi</sub></td>
 </tr>
@@ -338,17 +338,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/lauryn06"><img src="https://avatars.githubusercontent.com/u/189385906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauryn06"><b>lauryn Mwase</b></a><br><sub>&#64;lauryn06</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">35</td>
+<td><sub>Mzuzu Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/mwala-joel"><img src="https://avatars.githubusercontent.com/u/107686531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwala-joel"><b>Joel Mwala</b></a><br><sub>&#64;mwala-joel</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">8</td>
 <td><sub>Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/lauryn06"><img src="https://avatars.githubusercontent.com/u/189385906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauryn06"><b>lauryn Mwase</b></a><br><sub>&#64;lauryn06</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">34</td>
-<td><sub>Mzuzu Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -921,7 +921,7 @@
 <td align="right">129</td>
 <td><a href="https://github.com/BlessingsMinga"><img src="https://avatars.githubusercontent.com/u/113256890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlessingsMinga"><b>Blessings Minga</b></a><br><sub>&#64;BlessingsMinga</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
@@ -1143,24 +1143,24 @@
 </tr>
 <tr>
 <td align="right">161</td>
+<td><a href="https://github.com/isaac-ibrahim-bit"><img src="https://avatars.githubusercontent.com/u/146384537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isaac-ibrahim-bit"><b>Ibrahim isaac</b></a><br><sub>&#64;isaac-ibrahim-bit</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">22</td>
+<td><sub>Lilongwe malawi</sub></td>
+</tr>
+<tr>
+<td align="right">162</td>
 <td><a href="https://github.com/nadielO"><img src="https://avatars.githubusercontent.com/u/79730146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadielO"><b>Dan Dee Onions</b></a><br><sub>&#64;nadielO</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">21</td>
 <td><sub>Malawi, Blantyre</sub></td>
 </tr>
 <tr>
-<td align="right">162</td>
+<td align="right">163</td>
 <td><a href="https://github.com/Chizaso"><img src="https://avatars.githubusercontent.com/u/58022860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chizaso"><b>John Chizaso Nkhata</b></a><br><sub>&#64;Chizaso</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">20</td>
 <td><sub>Kasungu, Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">163</td>
-<td><a href="https://github.com/naja-canis"><img src="https://avatars.githubusercontent.com/u/146384537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naja-canis"><b>Naja Canis</b></a><br><sub>&#64;naja-canis</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">19</td>
-<td><sub>Lilongwe malawi</sub></td>
 </tr>
 <tr>
 <td align="right">164</td>

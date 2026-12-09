@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/SA.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/SA.json">JSON</a> |
 
 </div>
 
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/cc1a2b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cc1a2b/JShunter"><b>cc1a2b/JShunter</b></a><br><sub>jshunter is a command-line tool designed for analyzing JavaScript files and extracting endpoints. This tool specializes…</sub></td>
-<td align="right"><b>552</b></td>
+<td align="right"><b>553</b></td>
 <td align="right">61</td>
 <td>Go</td>
 </tr>
@@ -451,7 +451,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/zaidalyafeai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zaidalyafeai/AttentioNN"><b>zaidalyafeai/AttentioNN</b></a><br><sub>All about attention in neural networks. Soft attention, attention maps, local and global attention and multi-head atten…</sub></td>
-<td align="right"><b>234</b></td>
+<td align="right"><b>233</b></td>
 <td align="right">32</td>
 <td>Jupyter Notebook</td>
 </tr>

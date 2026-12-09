@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 01 Dec 2026 | <a href="../../data/developers/PN.json">JSON</a> |
+| 🟡 Provisional | **16** | 02 Dec 2026 | <a href="../../data/developers/PN.json">JSON</a> |
 
 </div>
 

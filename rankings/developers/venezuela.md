@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **432** | 30 Nov 2026 | <a href="../../data/developers/VE.json">JSON</a> |
+| 🟡 Provisional | **432** | 01 Dec 2026 | <a href="../../data/developers/VE.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/danestves"><img src="https://avatars.githubusercontent.com/u/31737273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danestves"><b>Daniel Esteves</b></a><br><sub>&#64;danestves</sub></td>
-<td align="right"><b>263</b></td>
+<td align="right"><b>264</b></td>
 <td align="right">63</td>
 <td><sub>Venezuela</sub></td>
 </tr>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/martinberlin"><img src="https://avatars.githubusercontent.com/u/2692928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinberlin"><b>Martin Fasani</b></a><br><sub>&#64;martinberlin</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>172</b></td>
 <td align="right">85</td>
 <td><sub>Berlin &#124; Barcelona</sub></td>
 </tr>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/headshot2017"><img src="https://avatars.githubusercontent.com/u/36455681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/headshot2017"><b>Headshotnoby</b></a><br><sub>&#64;headshot2017</sub></td>
-<td align="right"><b>70</b></td>
+<td align="right"><b>71</b></td>
 <td align="right">0</td>
 <td><sub>Venezuela</sub></td>
 </tr>

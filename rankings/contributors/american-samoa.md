@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 01 Dec 2026 | <a href="../../data/contributors/AS.json">JSON</a> |
+| 🟡 Provisional | **11** | 02 Dec 2026 | <a href="../../data/contributors/AS.json">JSON</a> |
 
 </div>
 
@@ -62,8 +62,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/EptLov8936"><img src="https://avatars.githubusercontent.com/u/201343368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EptLov8936"><b>Lov Ept</b></a><br><sub>&#64;EptLov8936 · 0 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
+<td align="right"><b>5</b></td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

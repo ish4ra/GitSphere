@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/KE.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/KE.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/maxwellito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxwellito/vivus"><b>maxwellito/vivus</b></a><br><sub>JavaScript library to make drawing animation on SVG</sub></td>
-<td align="right"><b>15,505</b></td>
+<td align="right"><b>15,507</b></td>
 <td align="right">1,125</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/dan1471.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dan1471/FREE-openai-api-keys"><b>dan1471/FREE-openai-api-keys</b></a><br><sub>collection for free openai keys to use in your projects</sub></td>
-<td align="right"><b>5,955</b></td>
-<td align="right">602</td>
+<td align="right"><b>5,963</b></td>
+<td align="right">604</td>
 <td>—</td>
 </tr>
 <tr>
@@ -185,8 +185,8 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/fbiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fbiego/esp32-c3-mini"><b>fbiego/esp32-c3-mini</b></a><br><sub>LVGL UI for ESP32 C3 mini 240&#42;240 board (ESP32-2424S012)</sub></td>
-<td align="right"><b>560</b></td>
-<td align="right">150</td>
+<td align="right"><b>561</b></td>
+<td align="right">151</td>
 <td>C</td>
 </tr>
 <tr>
@@ -199,8 +199,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/etemesi254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etemesi254/zune-image"><b>etemesi254/zune-image</b></a><br><sub>A fast and memory efficient image library in Rust</sub></td>
-<td align="right"><b>513</b></td>
-<td align="right">102</td>
+<td align="right"><b>514</b></td>
+<td align="right">103</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -480,7 +480,7 @@
 <td align="right">66</td>
 <td><img src="https://github.com/xhclintohn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhclintohn/Toxic-MD"><b>xhclintohn/Toxic-MD</b></a><br><sub>Simple, Fast Lightweight Baileys Powerd WhatsApp bot multidevice</sub></td>
 <td align="right"><b>244</b></td>
-<td align="right">1,716</td>
+<td align="right">1,720</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -501,7 +501,7 @@
 <td align="right">69</td>
 <td><img src="https://github.com/V1V1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V1V1/DecryptTeamViewer"><b>V1V1/DecryptTeamViewer</b></a><br><sub>Enumerate and decrypt TeamViewer credentials from Windows registry</sub></td>
 <td align="right"><b>239</b></td>
-<td align="right">55</td>
+<td align="right">54</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -514,8 +514,8 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/chr0n1k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chr0n1k/AH2021Workshop"><b>chr0n1k/AH2021Workshop</b></a><br><sub>Malware development for red teaming workshop</sub></td>
-<td align="right"><b>234</b></td>
-<td align="right">42</td>
+<td align="right"><b>233</b></td>
+<td align="right">41</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 182 stars; 150 attributed candidates are tracked.
-- 98 multi-repository owners are queued for expansion.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

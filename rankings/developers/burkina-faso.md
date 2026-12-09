@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **712** | 30 Nov 2026 | <a href="../../data/developers/BF.json">JSON</a> |
+| 🟡 Provisional | **712** | 01 Dec 2026 | <a href="../../data/developers/BF.json">JSON</a> |
 
 </div>
 
@@ -156,17 +156,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/sokevinjonas"><img src="https://avatars.githubusercontent.com/u/142751744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sokevinjonas"><b>SO Kevin Jonas Gningnabe</b></a><br><sub>&#64;sokevinjonas</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">97</td>
+<td><sub>BURKINA FASO</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/ArielShadrac"><img src="https://avatars.githubusercontent.com/u/155587622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArielShadrac"><b>Ouedraogo Fildouindé Ariel Shadrac</b></a><br><sub>&#64;ArielShadrac</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">78</td>
 <td><sub>Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/sokevinjonas"><img src="https://avatars.githubusercontent.com/u/142751744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sokevinjonas"><b>SO Kevin Jonas Gningnabe</b></a><br><sub>&#64;sokevinjonas</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">97</td>
-<td><sub>BURKINA FASO</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>

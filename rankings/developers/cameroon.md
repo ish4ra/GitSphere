@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **462** | 30 Nov 2026 | <a href="../../data/developers/CM.json">JSON</a> |
+| 🟡 Provisional | **462** | 01 Dec 2026 | <a href="../../data/developers/CM.json">JSON</a> |
 
 </div>
 
@@ -31,14 +31,14 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/ln-dev7"><img src="https://avatars.githubusercontent.com/u/62269693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ln-dev7"><b>LN</b></a><br><sub>&#64;ln-dev7</sub></td>
-<td align="right"><b>1,257</b></td>
+<td align="right"><b>1,260</b></td>
 <td align="right">280</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/elliottminns"><img src="https://avatars.githubusercontent.com/u/3148319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elliottminns"><b>Elliott Minns</b></a><br><sub>&#64;elliottminns</sub></td>
-<td align="right"><b>1,189</b></td>
+<td align="right"><b>1,190</b></td>
 <td align="right">134</td>
 <td><sub>About</sub></td>
 </tr>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/kenrique100"><img src="https://avatars.githubusercontent.com/u/72971484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenrique100"><b>Kenrique &#95;Ngwa</b></a><br><sub>&#64;kenrique100</sub></td>
-<td align="right"><b>288</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">108</td>
 <td><sub>Cameroon</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/Level237"><img src="https://avatars.githubusercontent.com/u/84333489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Level237"><b>Balep Martin</b></a><br><sub>&#64;Level237</sub></td>
 <td align="right"><b>257</b></td>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><sub>Douala-Cameroun</sub></td>
 </tr>
 <tr>

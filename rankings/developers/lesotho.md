@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **551** | 30 Nov 2026 | <a href="../../data/developers/LS.json">JSON</a> |
+| 🟡 Provisional | **551** | 01 Dec 2026 | <a href="../../data/developers/LS.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/KamoheloKoali"><img src="https://avatars.githubusercontent.com/u/152155388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamoheloKoali"><b>Kamohelo Koali</b></a><br><sub>&#64;KamoheloKoali</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">43</td>
 <td><sub>Lesotho</sub></td>
 </tr>

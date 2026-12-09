@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **42** | 02 Dec 2026 | <a href="../../data/developers/BJ.json">JSON</a> |
+| 🟡 Provisional | **43** | 02 Dec 2026 | <a href="../../data/developers/BJ.json">JSON</a> |
 
 </div>
 
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/GeneralTradingSarl"><img src="https://avatars.githubusercontent.com/u/217506897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeneralTradingSarl"><b>LADJOHOUNLOU Ismael</b></a><br><sub>&#64;GeneralTradingSarl</sub></td>
-<td align="right"><b>87</b></td>
+<td align="right"><b>88</b></td>
 <td align="right">26</td>
 <td><sub>Benin</sub></td>
 </tr>
@@ -303,13 +303,20 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/5uru"><img src="https://avatars.githubusercontent.com/u/92617234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5uru"><b>Jonathan Suru</b></a><br><sub>&#64;5uru</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">0</td>
+<td><sub>Cotonou , Benin</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/kamhix"><img src="https://avatars.githubusercontent.com/u/8557426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamhix"><b>Hakim Ouake</b></a><br><sub>&#64;kamhix</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">9</td>
 <td><sub>Cotonou, Benin</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/Eliel-Emmanuel"><img src="https://avatars.githubusercontent.com/u/85111124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eliel-Emmanuel"><b>apovo-eliel</b></a><br><sub>&#64;Eliel-Emmanuel</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
@@ -323,7 +330,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 42 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 43 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

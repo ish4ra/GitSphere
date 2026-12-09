@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 05 Dec 2026 | <a href="../data/CM.json">JSON</a> |
+| 🟡 Provisional | **36** | 06 Dec 2026 | <a href="../data/CM.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/circle"><b>ln-dev7/circle</b></a><br><sub>UI - Project management interface inspired by Linear. Built with Next.js and shadcn/ui, this application allows trackin…</sub></td>
-<td align="right"><b>4,784</b></td>
-<td align="right">506</td>
+<td align="right"><b>4,799</b></td>
+<td align="right">507</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/elliottminns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elliottminns/dotfiles"><b>elliottminns/dotfiles</b></a></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">11</td>
 <td>Nix</td>
 </tr>
@@ -282,7 +282,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 94 stars; 36 attributed candidates are tracked.
-- 2 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

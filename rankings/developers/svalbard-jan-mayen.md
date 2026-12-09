@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **61** | 01 Dec 2026 | <a href="../../data/developers/SJ.json">JSON</a> |
+| 🟢 Published | **61** | 02 Dec 2026 | <a href="../../data/developers/SJ.json">JSON</a> |
 
 </div>
 
@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><a href="https://github.com/10d9e"><img src="https://avatars.githubusercontent.com/u/1556714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/10d9e"><b>lodge</b></a><br><sub>&#64;10d9e</sub></td>
 <td align="right"><b>107</b></td>
-<td align="right">116</td>
+<td align="right">117</td>
 <td><sub>Svalbard</sub></td>
 </tr>
 <tr>

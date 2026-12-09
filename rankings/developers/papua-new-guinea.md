@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **549** | 30 Nov 2026 | <a href="../../data/developers/PG.json">JSON</a> |
+| 🟡 Provisional | **549** | 01 Dec 2026 | <a href="../../data/developers/PG.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/BruinGrowly"><img src="https://avatars.githubusercontent.com/u/217932072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BruinGrowly"><b>Wellington Taureka</b></a><br><sub>&#64;BruinGrowly</sub></td>
-<td align="right"><b>246</b></td>
-<td align="right">10</td>
+<td align="right"><b>249</b></td>
+<td align="right">11</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>

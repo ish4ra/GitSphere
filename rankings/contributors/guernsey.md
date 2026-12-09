@@ -18,7 +18,7 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>24 Nov 2025</b> to <b>24 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,11 +26,11 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/damieng"><img src="https://avatars.githubusercontent.com/u/118951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damieng"><b>Damien Guard</b></a><br><sub>&#64;damieng · 779 followers</sub></td>
-<td align="right"><b>2,640</b></td>
-<td align="right">2,362</td>
-<td align="right">173</td>
-<td align="right">95</td>
-<td align="right">5</td>
+<td align="right"><b>2,936</b></td>
+<td align="right">2,588</td>
+<td align="right">221</td>
+<td align="right">115</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">2</td>
@@ -44,20 +44,20 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/mh0lt"><img src="https://avatars.githubusercontent.com/u/135143369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mh0lt"><b>Mark Holt</b></a><br><sub>&#64;mh0lt · 7 followers</sub></td>
-<td align="right"><b>666</b></td>
-<td align="right">197</td>
-<td align="right">235</td>
-<td align="right">138</td>
-<td align="right">95</td>
+<td align="right"><b>685</b></td>
+<td align="right">201</td>
+<td align="right">251</td>
+<td align="right">136</td>
+<td align="right">96</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/tris203"><img src="https://avatars.githubusercontent.com/u/18444302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tris203"><b>Tristan Knight</b></a><br><sub>&#64;tris203 · 45 followers</sub></td>
-<td align="right"><b>538</b></td>
-<td align="right">258</td>
-<td align="right">194</td>
-<td align="right">26</td>
-<td align="right">46</td>
+<td align="right"><b>535</b></td>
+<td align="right">253</td>
+<td align="right">197</td>
+<td align="right">23</td>
+<td align="right">47</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -480,7 +480,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 148 of 149 discovered developers (1 awaiting measurement).
+- **Measured:** 149 of 149 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 15 of 24 in round 1.

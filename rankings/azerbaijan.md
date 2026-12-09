@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 05 Dec 2026 | <a href="../data/AZ.json">JSON</a> |
+| 🟡 Provisional | **40** | 06 Dec 2026 | <a href="../data/AZ.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/al1abb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/al1abb/invoify"><b>al1abb/invoify</b></a><br><sub>An invoice generator app built using Next.js, Typescript, and Shadcn</sub></td>
 <td align="right"><b>6,410</b></td>
-<td align="right">757</td>
+<td align="right">758</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/r14dd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r14dd/patent"><b>r14dd/patent</b></a><br><sub>A prior-art search for your code ideas — has this dev tool already been shipped?</sub></td>
-<td align="right"><b>571</b></td>
+<td align="right"><b>570</b></td>
 <td align="right">24</td>
 <td>Rust</td>
 </tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/aghayeffemin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aghayeffemin/aspnetcore.ntier"><b>aghayeffemin/aspnetcore.ntier</b></a><br><sub>.NET Core N-Tier architecture Web Api sample project.</sub></td>
-<td align="right"><b>157</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">35</td>
 <td>C#</td>
 </tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Nijat-Hamid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nijat-Hamid/Debloatfy-Android_App_Debloater"><b>Nijat-Hamid/Debloatfy-Android&#95;App&#95;Debloater</b></a><br><sub>A minimalist macOS app built with SwiftUI for file transfers and app management between macOS and Android devices via A…</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>125</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
@@ -227,8 +227,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/mearashadowfax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mearashadowfax/OpenStove"><b>mearashadowfax/OpenStove</b></a><br><sub>A free, community-driven platform for sharing and discovering recipes. No ads, just good food!</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">24</td>
+<td align="right"><b>122</b></td>
+<td align="right">25</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -287,6 +287,20 @@
 <td align="right">47</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/kamranbekirovyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamranbekirovyz/logarte"><b>kamranbekirovyz/logarte</b></a><br><sub>🪵 In-app debug console and logger for Flutter</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">39</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/TuralSuleymani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TuralSuleymani/CTeleportAssignment"><b>TuralSuleymani/CTeleportAssignment</b></a><br><sub>This repository features the project that helped me secure a relocation opportunity to the Netherlands with CTeleport!…</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">4</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -295,7 +309,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 96 stars; 38 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 90 stars; 40 attributed candidates are tracked.
 - 7 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

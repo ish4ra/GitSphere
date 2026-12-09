@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **434** | 30 Nov 2026 | <a href="../../data/developers/CV.json">JSON</a> |
+| 🟡 Provisional | **434** | 01 Dec 2026 | <a href="../../data/developers/CV.json">JSON</a> |
 
 </div>
 
@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/Pavankunchala"><img src="https://avatars.githubusercontent.com/u/39479635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pavankunchala"><b>Pavan Kunchala</b></a><br><sub>&#64;Pavankunchala</sub></td>
 <td align="right"><b>291</b></td>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><sub>SF, CA</sub></td>
 </tr>
 <tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/starkness"><img src="https://avatars.githubusercontent.com/u/430550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starkness"><b>starkness</b></a><br><sub>&#64;starkness</sub></td>
-<td align="right"><b>249</b></td>
+<td align="right"><b>250</b></td>
 <td align="right">0</td>
 <td><sub>sf, ca</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <td align="right">37</td>
 <td><a href="https://github.com/LiedsonDelgado"><img src="https://avatars.githubusercontent.com/u/165567213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LiedsonDelgado"><b>Liedson Delgado</b></a><br><sub>&#64;LiedsonDelgado</sub></td>
 <td align="right"><b>26</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><sub>Mindelo, Cabo Verde</sub></td>
 </tr>
 <tr>
@@ -387,17 +387,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/vandinelsonrocha"><img src="https://avatars.githubusercontent.com/u/105507810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vandinelsonrocha"><b>Vandinelson Rocha</b></a><br><sub>&#64;vandinelsonrocha</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">20</td>
-<td><sub>Cabo Verde - São Vicente</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/Jerry-523"><img src="https://avatars.githubusercontent.com/u/92488227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jerry-523"><b>Péricles Borges</b></a><br><sub>&#64;Jerry-523</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">80</td>
 <td><sub>Mindelo, Cabo Verde</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/vandinelsonrocha"><img src="https://avatars.githubusercontent.com/u/105507810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vandinelsonrocha"><b>Vandinelson Rocha</b></a><br><sub>&#64;vandinelsonrocha</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">20</td>
+<td><sub>Cabo Verde - São Vicente</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>

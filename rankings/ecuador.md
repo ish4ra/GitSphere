@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **78** | 05 Dec 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **80** | 06 Dec 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/eythaann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eythaann/Seelen-UI"><b>eythaann/Seelen-UI</b></a><br><sub>The Fully Customizable Desktop Environment for Windows 10/11.</sub></td>
-<td align="right"><b>18,815</b></td>
-<td align="right">705</td>
+<td align="right"><b>18,868</b></td>
+<td align="right">708</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -129,21 +129,21 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/SETSMS"><b>Darkmux/SETSMS</b></a><br><sub>Es una herramienta de automatización de spam de mensajes de texto a un número telefónico de manera gratuita y anónima.…</sub></td>
-<td align="right"><b>544</b></td>
+<td align="right"><b>545</b></td>
 <td align="right">71</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/DevCoreXOfficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevCoreXOfficial/core-termux"><b>DevCoreXOfficial/core-termux</b></a><br><sub>Turn Termux into a complete development workstation with AI coding agents, a modern code editor, databases, automation,…</sub></td>
-<td align="right"><b>537</b></td>
-<td align="right">74</td>
+<td align="right"><b>540</b></td>
+<td align="right">73</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/r1vs3c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r1vs3c/auto-bspwm"><b>r1vs3c/auto-bspwm</b></a><br><sub>Bash script that automates the setup of a professional hacking environment for Kali Linux using the tiled window manage…</sub></td>
-<td align="right"><b>530</b></td>
+<td align="right"><b>532</b></td>
 <td align="right">78</td>
 <td>Shell</td>
 </tr>
@@ -567,6 +567,20 @@
 <td align="right">18</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/portal-root-kiosk-satellite"><b>jxlarrea/portal-root-kiosk-satellite</b></a><br><sub>Root and provisioning for Meta Portal devices for optimal use with Kiosk Satellite.</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">18</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/ha-bt-proximity"><b>jxlarrea/ha-bt-proximity</b></a><br><sub>Distributed Bluetooth Room Presence Sensor for Home Assistant</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">4</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -575,8 +589,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 98 stars; 78 attributed candidates are tracked.
-- 19 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 92 stars; 80 attributed candidates are tracked.
+- 15 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

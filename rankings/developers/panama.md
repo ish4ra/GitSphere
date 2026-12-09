@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **406** | 30 Nov 2026 | <a href="../../data/developers/PA.json">JSON</a> |
+| 🟡 Provisional | **406** | 01 Dec 2026 | <a href="../../data/developers/PA.json">JSON</a> |
 
 </div>
 
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Kenth06"><img src="https://avatars.githubusercontent.com/u/83135116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenth06"><b>Kenneth Rios</b></a><br><sub>&#64;Kenth06</sub></td>
-<td align="right"><b>62</b></td>
+<td align="right"><b>63</b></td>
 <td align="right">32</td>
 <td><sub>Panama</sub></td>
 </tr>
@@ -1019,7 +1019,7 @@
 <td align="right">143</td>
 <td><a href="https://github.com/jse-avl"><img src="https://avatars.githubusercontent.com/u/178241068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jse-avl"><b>Jose Avila</b></a><br><sub>&#64;jse-avl</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><sub>Panama city, Panama</sub></td>
 </tr>
 <tr>

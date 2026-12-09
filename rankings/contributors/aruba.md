@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **54** | 22 Nov 2026 | <a href="../../data/contributors/AW.json">JSON</a> |
+| 🟠 Stale | **54** | 23 Nov 2026 | <a href="../../data/contributors/AW.json">JSON</a> |
 
 </div>
 
@@ -115,21 +115,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/hfsyung"><img src="https://avatars.githubusercontent.com/u/25619002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hfsyung"><b>hfsyung</b></a><br><sub>&#64;hfsyung · 3 followers</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/flacle"><img src="https://avatars.githubusercontent.com/u/4205424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flacle"><b>Francis Laclé</b></a><br><sub>&#64;flacle · 8 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">36</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/hfsyung"><img src="https://avatars.githubusercontent.com/u/25619002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hfsyung"><b>hfsyung</b></a><br><sub>&#64;hfsyung · 3 followers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">13</td>

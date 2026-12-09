@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/LT.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/LT.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/epicmaxco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epicmaxco/vuestic-admin"><b>epicmaxco/vuestic-admin</b></a><br><sub>Vuestic Admin is an open-source, ready-to-use admin template suite designed for rapid development, easy maintenance, an…</sub></td>
-<td align="right"><b>10,956</b></td>
+<td align="right"><b>10,959</b></td>
 <td align="right">1,778</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/DATA-DOG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DATA-DOG/go-sqlmock"><b>DATA-DOG/go-sqlmock</b></a><br><sub>Sql mock driver for golang to test database interactions</sub></td>
-<td align="right"><b>6,575</b></td>
+<td align="right"><b>6,574</b></td>
 <td align="right">425</td>
 <td>Go</td>
 </tr>
@@ -340,13 +340,13 @@
 <td align="right">46</td>
 <td><img src="https://github.com/UgnisSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UgnisSoftware/react-spreadsheet-import"><b>UgnisSoftware/react-spreadsheet-import</b></a><br><sub>Import flow for Excel (.xlsx) and CSV file with automated column matching and validation.</sub></td>
 <td align="right"><b>561</b></td>
-<td align="right">157</td>
+<td align="right">156</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/remrc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/remrc/Self-Balancing-Cube"><b>remrc/Self-Balancing-Cube</b></a></td>
-<td align="right"><b>560</b></td>
+<td align="right"><b>561</b></td>
 <td align="right">100</td>
 <td>C++</td>
 </tr>
@@ -368,7 +368,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/ArtiomTr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArtiomTr/jest-coverage-report-action"><b>ArtiomTr/jest-coverage-report-action</b></a><br><sub>Track your code coverage in every pull request.</sub></td>
 <td align="right"><b>543</b></td>
-<td align="right">148</td>
+<td align="right">147</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 30 Nov 2026 | <a href="../../data/developers/NA.json">JSON</a> |
+| 🟡 Provisional | **401** | 01 Dec 2026 | <a href="../../data/developers/NA.json">JSON</a> |
 
 </div>
 
@@ -394,51 +394,51 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/sakaria26"><img src="https://avatars.githubusercontent.com/u/83029306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sakaria26"><b>Sakaria Nghivafe</b></a><br><sub>&#64;sakaria26</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">11</td>
+<td><sub>Windhoek, Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/Ashivudhi"><img src="https://avatars.githubusercontent.com/u/35877509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ashivudhi"><b>Erro Remaider Ashivudhi</b></a><br><sub>&#64;Ashivudhi</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">66</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Sylver11"><img src="https://avatars.githubusercontent.com/u/47780005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sylver11"><b>Justus Voigt</b></a><br><sub>&#64;Sylver11</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">40</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/ishe96"><img src="https://avatars.githubusercontent.com/u/49202967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ishe96"><b>Isheanesu Madamombe</b></a><br><sub>&#64;ishe96</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">27</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/asenmwa"><img src="https://avatars.githubusercontent.com/u/20928020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asenmwa"><b>Asen Mwandemele</b></a><br><sub>&#64;asenmwa</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">17</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/shikwambipolly"><img src="https://avatars.githubusercontent.com/u/55202628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shikwambipolly"><b>Stanley Shikwambi</b></a><br><sub>&#64;shikwambipolly</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">15</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/nanocell"><img src="https://avatars.githubusercontent.com/u/519853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nanocell"><b>Van Aarde Krynauw</b></a><br><sub>&#64;nanocell</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">13</td>
-<td><sub>Windhoek, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/sakaria26"><img src="https://avatars.githubusercontent.com/u/83029306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sakaria26"><b>Sakaria Nghivafe</b></a><br><sub>&#64;sakaria26</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">11</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>

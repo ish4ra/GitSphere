@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/AM.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/AM.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/nopSolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nopSolutions/nopCommerce"><b>nopSolutions/nopCommerce</b></a><br><sub>ASP.NET Core eCommerce software. nopCommerce is a free and open-source shopping cart.</sub></td>
-<td align="right"><b>10,189</b></td>
-<td align="right">6,053</td>
+<td align="right"><b>10,192</b></td>
+<td align="right">6,055</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/suren-atoyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suren-atoyan/monaco-react"><b>suren-atoyan/monaco-react</b></a><br><sub>Monaco Editor for React - use the monaco-editor in any React application without needing to use webpack (or rollup/parc…</sub></td>
-<td align="right"><b>4,766</b></td>
-<td align="right">336</td>
+<td align="right"><b>4,767</b></td>
+<td align="right">323</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -276,28 +276,28 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/ivbeg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivbeg/awesome-forensicstools"><b>ivbeg/awesome-forensicstools</b></a><br><sub>Awesome list of digital forensic tools</sub></td>
-<td align="right"><b>566</b></td>
-<td align="right">92</td>
+<td align="right"><b>567</b></td>
+<td align="right">93</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/alexeyco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexeyco/simpletable"><b>alexeyco/simpletable</b></a><br><sub>Simple tables in terminal with Go</sub></td>
-<td align="right"><b>554</b></td>
+<td align="right"><b>555</b></td>
 <td align="right">32</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/maloyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maloyan/manim-web"><b>maloyan/manim-web</b></a><br><sub>Mathematical animations for the web — Manim in TypeScript</sub></td>
-<td align="right"><b>532</b></td>
+<td align="right"><b>533</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/Forichok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Forichok/TelegramOnlineSpy"><b>Forichok/TelegramOnlineSpy</b></a><br><sub>Simple telegram online spy logger bot</sub></td>
-<td align="right"><b>531</b></td>
+<td align="right"><b>532</b></td>
 <td align="right">99</td>
 <td>Python</td>
 </tr>
@@ -305,7 +305,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/AlexGoOn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexGoOn/the-most-vulnerable-dotnet-app"><b>AlexGoOn/the-most-vulnerable-dotnet-app</b></a><br><sub>This educational repository showcases the most common vulnerabilities found in .NET applications</sub></td>
 <td align="right"><b>531</b></td>
-<td align="right">78</td>
+<td align="right">80</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -653,17 +653,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/infoculture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infoculture/awesome-datajournalism"><b>infoculture/awesome-datajournalism</b></a><br><sub>Awesome list for data journalists and future data journalists</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">41</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/bhovhannes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhovhannes/svg-url-loader"><b>bhovhannes/svg-url-loader</b></a><br><sub>A webpack loader which loads SVG file as utf-8 encoded DataUrl string.</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">33</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/infoculture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infoculture/awesome-datajournalism"><b>infoculture/awesome-datajournalism</b></a><br><sub>Awesome list for data journalists and future data journalists</sub></td>
-<td align="right"><b>241</b></td>
-<td align="right">41</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">93</td>

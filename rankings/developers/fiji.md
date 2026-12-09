@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **400** | 30 Nov 2026 | <a href="../../data/developers/FJ.json">JSON</a> |
+| 🟡 Provisional | **400** | 01 Dec 2026 | <a href="../../data/developers/FJ.json">JSON</a> |
 
 </div>
 
@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/Iapa"><img src="https://avatars.githubusercontent.com/u/15715584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iapa"><b>Ava Niu</b></a><br><sub>&#64;Iapa</sub></td>
 <td align="right"><b>39</b></td>
-<td align="right">132</td>
+<td align="right">131</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>

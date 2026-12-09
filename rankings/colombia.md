@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/CO.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/CO.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/nodesource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodesource/distributions"><b>nodesource/distributions</b></a><br><sub>NodeSource Node.js Binary Distributions</sub></td>
-<td align="right"><b>13,859</b></td>
+<td align="right"><b>13,861</b></td>
 <td align="right">3,088</td>
 <td>Shell</td>
 </tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/johmsalas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johmsalas/text-case.nvim"><b>johmsalas/text-case.nvim</b></a><br><sub>An all in one plugin for converting text case in Neovim</sub></td>
-<td align="right"><b>568</b></td>
+<td align="right"><b>567</b></td>
 <td align="right">28</td>
 <td>Lua</td>
 </tr>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/prevalentWare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prevalentWare/opencode-goal-plugin"><b>prevalentWare/opencode-goal-plugin</b></a><br><sub>OpenCode goal plugin for Codex-style goal mode, /goal slash commands, persistent objectives, and AI coding agent focus.</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>534</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
@@ -291,7 +291,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/bancolombia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bancolombia/scaffold-clean-architecture"><b>bancolombia/scaffold-clean-architecture</b></a><br><sub>Gradle plugin to create a clean application in Java that already works, It follows our best practices!</sub></td>
 <td align="right"><b>532</b></td>
-<td align="right">197</td>
+<td align="right">198</td>
 <td>Java</td>
 </tr>
 <tr>

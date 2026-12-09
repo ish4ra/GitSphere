@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **365** | 30 Nov 2026 | <a href="../../data/developers/MR.json">JSON</a> |
+| 🟡 Provisional | **365** | 01 Dec 2026 | <a href="../../data/developers/MR.json">JSON</a> |
 
 </div>
 
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Kader198"><img src="https://avatars.githubusercontent.com/u/67896413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kader198"><b>Abdel Kader Maguiraga</b></a><br><sub>&#64;Kader198</sub></td>
-<td align="right"><b>30</b></td>
+<td align="right"><b>31</b></td>
 <td align="right">22</td>
 <td><sub>MAURITANIA</sub></td>
 </tr>
@@ -466,7 +466,7 @@
 <td align="right">64</td>
 <td><a href="https://github.com/Shoutshi03"><img src="https://avatars.githubusercontent.com/u/179297057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shoutshi03"><b>Elbou Sidina</b></a><br><sub>&#64;Shoutshi03</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>

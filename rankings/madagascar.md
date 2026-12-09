@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 05 Dec 2026 | <a href="../data/MG.json">JSON</a> |
+| 🟡 Provisional | **15** | 06 Dec 2026 | <a href="../data/MG.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/music-player"><b>tsirysndr/music-player</b></a><br><sub>An extensible music server written in Rust , single binary, zero dependency 🚀🎵✨</sub></td>
-<td align="right"><b>534</b></td>
+<td align="right"><b>535</b></td>
 <td align="right">35</td>
 <td>Rust</td>
 </tr>

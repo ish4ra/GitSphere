@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 05 Dec 2026 | <a href="../data/GI.json">JSON</a> |
+| 🟡 Provisional | **32** | 06 Dec 2026 | <a href="../data/GI.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/android-app"><b>ivpn/android-app</b></a><br><sub>Official IVPN Android app</sub></td>
-<td align="right"><b>514</b></td>
+<td align="right"><b>516</b></td>
 <td align="right">80</td>
 <td>C</td>
 </tr>
@@ -224,6 +224,27 @@
 <td align="right">82</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/mock-contract"><b>gnosis/mock-contract</b></a><br><sub>Simple Solidity contract to mock dependent contracts in truffle tests.</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">23</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/prediction-market-agent"><b>gnosis/prediction-market-agent</b></a></td>
+<td align="right"><b>91</b></td>
+<td align="right">27</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/dex-research"><b>gnosis/dex-research</b></a><br><sub>Collection of research papers written within Gnosis</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">25</td>
+<td>TeX</td>
+</tr>
 </tbody>
 </table>
 
@@ -232,9 +253,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 94 stars; 29 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 91 stars; 32 attributed candidates are tracked.
 - 101 multi-repository owners are queued for expansion.
-- **Location discovery:** term 14 of 14 in round 1.
+- **Location discovery:** round completed 09 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/MA.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/MA.json">JSON</a> |
 
 </div>
 
@@ -24,21 +24,21 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/NawfalMotii79.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NawfalMotii79/PLFM_RADAR"><b>NawfalMotii79/PLFM&#95;RADAR</b></a><br><sub>Open-source, low-cost 10.5 GHz PLFM phased array RADAR system</sub></td>
-<td align="right"><b>27,599</b></td>
-<td align="right">6,172</td>
+<td align="right"><b>27,620</b></td>
+<td align="right">6,173</td>
 <td>PLSQL</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/benweet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benweet/stackedit"><b>benweet/stackedit</b></a><br><sub>In-browser Markdown editor</sub></td>
-<td align="right"><b>23,109</b></td>
-<td align="right">2,812</td>
+<td align="right"><b>23,115</b></td>
+<td align="right">2,815</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Abdenasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdenasser/neohtop"><b>Abdenasser/neohtop</b></a><br><sub>💪🏻 Blazing-fast system monitoring for your desktop (built with Rust, Tauri &amp; Svelte)</sub></td>
-<td align="right"><b>9,604</b></td>
+<td align="right"><b>9,614</b></td>
 <td align="right">323</td>
 <td>Svelte</td>
 </tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/elhizazi1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhizazi1/ShizuCoreFetch"><b>elhizazi1/ShizuCoreFetch</b></a><br><sub>An advanced centralized platform for fetching and managing applications requiring core permissions.</sub></td>
-<td align="right"><b>580</b></td>
+<td align="right"><b>584</b></td>
 <td align="right">11</td>
 <td>Kotlin</td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/itisnajim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itisnajim/SocketIOUnity"><b>itisnajim/SocketIOUnity</b></a><br><sub>A Wrapper for socket.io-client-csharp to work with Unity.</sub></td>
-<td align="right"><b>510</b></td>
+<td align="right"><b>511</b></td>
 <td align="right">86</td>
 <td>C#</td>
 </tr>
@@ -562,17 +562,17 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/said-ohamouddou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/said-ohamouddou/LIDARLearn"><b>said-ohamouddou/LIDARLearn</b></a><br><sub>LIDARLearn: A Unified Deep Learning Library for 3D Point Cloud Classification, Segmentation, and Self-Supervised Repres…</sub></td>
+<td align="right"><b>265</b></td>
+<td align="right">30</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/souhaildev0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/souhaildev0/modifio"><b>souhaildev0/modifio</b></a><br><sub>Convert unlimited files locally on your browser using wasm and ffmpeg</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">108</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/said-ohamouddou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/said-ohamouddou/LIDARLearn"><b>said-ohamouddou/LIDARLearn</b></a><br><sub>LIDARLearn: A Unified Deep Learning Library for 3D Point Cloud Classification, Segmentation, and Self-Supervised Repres…</sub></td>
-<td align="right"><b>263</b></td>
-<td align="right">30</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -613,7 +613,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/Forstman1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Forstman1/inception-42"><b>Forstman1/inception-42</b></a><br><sub>🖥️ Docker images with services such as MariaDB, Nginx, WordPress, Redis, FTP-server, Adminer and cadvisor in virtual…</sub></td>
 <td align="right"><b>244</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td>CSS</td>
 </tr>
 <tr>

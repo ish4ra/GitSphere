@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **483** | 30 Nov 2026 | <a href="../../data/developers/SD.json">JSON</a> |
+| 🟡 Provisional | **483** | 01 Dec 2026 | <a href="../../data/developers/SD.json">JSON</a> |
 
 </div>
 
@@ -1528,31 +1528,31 @@
 </tr>
 <tr>
 <td align="right">216</td>
+<td><a href="https://github.com/249f"><img src="https://avatars.githubusercontent.com/u/251352978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/249f"><b>ALi Abdellatif</b></a><br><sub>&#64;249f</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">14</td>
+<td><sub>Omdurman Khartoum - Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">217</td>
 <td><a href="https://github.com/Amro883"><img src="https://avatars.githubusercontent.com/u/151829168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amro883"><b>Amro Altayeb</b></a><br><sub>&#64;Amro883</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">14</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">217</td>
+<td align="right">218</td>
 <td><a href="https://github.com/assadabdo"><img src="https://avatars.githubusercontent.com/u/192583456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assadabdo"><b>Ass&#64;d</b></a><br><sub>&#64;assadabdo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">14</td>
 <td><sub>sudan</sub></td>
 </tr>
 <tr>
-<td align="right">218</td>
+<td align="right">219</td>
 <td><a href="https://github.com/aziz-cpu"><img src="https://avatars.githubusercontent.com/u/70357815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aziz-cpu"><b>MarioX</b></a><br><sub>&#64;aziz-cpu</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">14</td>
 <td><sub>sudan</sub></td>
-</tr>
-<tr>
-<td align="right">219</td>
-<td><a href="https://github.com/249f"><img src="https://avatars.githubusercontent.com/u/251352978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/249f"><b>ALi Abdellatif</b></a><br><sub>&#64;249f</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">13</td>
-<td><sub>Omdurman Khartoum - Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">220</td>

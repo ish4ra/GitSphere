@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **398** | 30 Nov 2026 | <a href="../../data/developers/TJ.json">JSON</a> |
+| 🟡 Provisional | **398** | 01 Dec 2026 | <a href="../../data/developers/TJ.json">JSON</a> |
 
 </div>
 
@@ -1439,7 +1439,7 @@
 <td align="right">203</td>
 <td><a href="https://github.com/AxM133"><img src="https://avatars.githubusercontent.com/u/101902403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AxM133"><b>Azim Khasanov</b></a><br><sub>&#64;AxM133</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><sub>Tajikistan, Dushanbe</sub></td>
 </tr>
 <tr>

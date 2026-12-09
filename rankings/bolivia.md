@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 05 Dec 2026 | <a href="../data/BO.json">JSON</a> |
+| 🟡 Provisional | **20** | 06 Dec 2026 | <a href="../data/BO.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/alphaonex86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alphaonex86/Ultracopier"><b>alphaonex86/Ultracopier</b></a><br><sub>Ultracopier acts as a replacement for files copy dialogs. Features: play/pause, speed limitation, on-error resume, erro…</sub></td>
-<td align="right"><b>520</b></td>
+<td align="right"><b>525</b></td>
 <td align="right">96</td>
 <td>C++</td>
 </tr>
@@ -154,6 +154,13 @@
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/ron86i.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ron86i/go-siat"><b>ron86i/go-siat</b></a><br><sub>Go SDK for integration with the Integrated Tax Administration System (SIAT).</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">29</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -162,7 +169,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 93 stars; 19 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 91 stars; 20 attributed candidates are tracked.
 - 15 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

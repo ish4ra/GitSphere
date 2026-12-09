@@ -31,15 +31,15 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/pageman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pageman/sutskever-30-implementations"><b>pageman/sutskever-30-implementations</b></a><br><sub>Sutskever 30 implementations inspired by https://papercode.vercel.app/ &#124; For Agents, use https://github.com/pageman/Sut…</sub></td>
-<td align="right"><b>5,226</b></td>
-<td align="right">668</td>
+<td align="right"><b>5,223</b></td>
+<td align="right">667</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/yajra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yajra/laravel-datatables"><b>yajra/laravel-datatables</b></a><br><sub>jQuery DataTables API for Laravel</sub></td>
-<td align="right"><b>4,862</b></td>
-<td align="right">845</td>
+<td align="right"><b>4,861</b></td>
+<td align="right">844</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -479,7 +479,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/ndycode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndycode/codex-multi-auth"><b>ndycode/codex-multi-auth</b></a><br><sub>Codex CLI multi-account OAuth manager with account switching, health checks, runtime rotation, diagnostics, and recover…</sub></td>
-<td align="right"><b>575</b></td>
+<td align="right"><b>577</b></td>
 <td align="right">76</td>
 <td>TypeScript</td>
 </tr>
@@ -500,7 +500,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/mattenarle10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattenarle10/markamd"><b>mattenarle10/markamd</b></a><br><sub>local-first markdown editor with live preview, reading mode, diagrams, themes, and context bundles.</sub></td>
-<td align="right"><b>514</b></td>
+<td align="right"><b>515</b></td>
 <td align="right">38</td>
 <td>TypeScript</td>
 </tr>

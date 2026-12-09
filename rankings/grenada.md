@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 05 Dec 2026 | <a href="../data/GD.json">JSON</a> |
+| 🟡 Provisional | **14** | 06 Dec 2026 | <a href="../data/GD.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/rubenlagus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubenlagus/TelegramBots"><b>rubenlagus/TelegramBots</b></a><br><sub>Java library to create bots using Telegram Bots API</sub></td>
-<td align="right"><b>5,566</b></td>
-<td align="right">1,367</td>
+<td align="right"><b>5,570</b></td>
+<td align="right">1,368</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/bukosabino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bukosabino/ta"><b>bukosabino/ta</b></a><br><sub>Technical Analysis Library using Pandas and Numpy</sub></td>
-<td align="right"><b>5,275</b></td>
-<td align="right">1,161</td>
+<td align="right"><b>5,277</b></td>
+<td align="right">1,162</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/rubenlagus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubenlagus/TelegramBotsExample"><b>rubenlagus/TelegramBotsExample</b></a><br><sub>A simple to use library to create Telegram Bots in Java</sub></td>
-<td align="right"><b>516</b></td>
+<td align="right"><b>518</b></td>
 <td align="right">224</td>
 <td>Java</td>
 </tr>
@@ -112,6 +112,13 @@
 <td align="right">5</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/Franblueee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Franblueee/torchmil"><b>Franblueee/torchmil</b></a><br><sub>Deep Multiple Instance Learning library for Pytorch</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">8</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -120,7 +127,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 142 stars; 13 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 92 stars; 14 attributed candidates are tracked.
 - 60 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 15 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

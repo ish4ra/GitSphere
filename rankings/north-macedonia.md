@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 05 Dec 2026 | <a href="../data/MK.json">JSON</a> |
+| 🟡 Provisional | **33** | 06 Dec 2026 | <a href="../data/MK.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/usekaneo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usekaneo/kaneo"><b>usekaneo/kaneo</b></a><br><sub>⚡ Project management that doesn&#39;t become the project. Boards, Gantt charts, and GitHub integration. Self-host it or use…</sub></td>
-<td align="right"><b>9,981</b></td>
-<td align="right">1,009</td>
+<td align="right"><b>10,010</b></td>
+<td align="right">1,020</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -123,7 +123,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/vvangelovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vvangelovski/django-audit-log"><b>vvangelovski/django-audit-log</b></a><br><sub>Audit log for your Django models</sub></td>
 <td align="right"><b>234</b></td>
-<td align="right">91</td>
+<td align="right">90</td>
 <td>Python</td>
 </tr>
 <tr>

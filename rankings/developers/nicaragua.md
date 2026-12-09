@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 30 Nov 2026 | <a href="../../data/developers/NI.json">JSON</a> |
+| 🟡 Provisional | **410** | 01 Dec 2026 | <a href="../../data/developers/NI.json">JSON</a> |
 
 </div>
 
@@ -555,16 +555,16 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/Bymatt10"><img src="https://avatars.githubusercontent.com/u/47090567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bymatt10"><b>Matthew Reyes</b></a><br><sub>&#64;Bymatt10</sub></td>
+<td><a href="https://github.com/xKendoVul"><img src="https://avatars.githubusercontent.com/u/125937483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xKendoVul"><b>Hadyi Dávila</b></a><br><sub>&#64;xKendoVul</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/xKendoVul"><img src="https://avatars.githubusercontent.com/u/125937483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xKendoVul"><b>Hadyi Dávila</b></a><br><sub>&#64;xKendoVul</sub></td>
+<td><a href="https://github.com/Bymatt10"><img src="https://avatars.githubusercontent.com/u/47090567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bymatt10"><b>Matthew Reyes</b></a><br><sub>&#64;Bymatt10</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>

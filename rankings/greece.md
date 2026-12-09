@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/GR.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/GR.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-code"><b>Chalarangelo/30-seconds-of-code</b></a><br><sub>Coding articles to level up your development skills</sub></td>
-<td align="right"><b>129,676</b></td>
+<td align="right"><b>129,709</b></td>
 <td align="right">12,506</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/kataras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kataras/iris"><b>kataras/iris</b></a><br><sub>The fastest HTTP/2 Go Web Framework. New, modern and easy to learn. Fast development with Code you control. Unbeatable…</sub></td>
-<td align="right"><b>25,545</b></td>
+<td align="right"><b>25,546</b></td>
 <td align="right">2,427</td>
 <td>Go</td>
 </tr>
@@ -45,56 +45,56 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/k4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4m4/terminals-are-sexy"><b>k4m4/terminals-are-sexy</b></a><br><sub>💥 A curated list of Terminal frameworks, plugins &amp; resources for CLI lovers.</sub></td>
-<td align="right"><b>13,165</b></td>
-<td align="right">659</td>
+<td align="right"><b>13,162</b></td>
+<td align="right">661</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/lipis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lipis/flag-icons"><b>lipis/flag-icons</b></a><br><sub>:flags: A curated collection of all country flags in SVG — plus the CSS for easier integration</sub></td>
-<td align="right"><b>12,578</b></td>
-<td align="right">1,952</td>
+<td align="right"><b>12,584</b></td>
+<td align="right">1,950</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-interviews"><b>Chalarangelo/30-seconds-of-interviews</b></a> <sub>archived</sub><br><sub>A curated collection of common interview questions to help you prepare for your next interview.</sub></td>
-<td align="right"><b>12,116</b></td>
-<td align="right">964</td>
+<td align="right"><b>12,117</b></td>
+<td align="right">963</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/k4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4m4/movies-for-hackers"><b>k4m4/movies-for-hackers</b></a><br><sub>🎬 A curated list of movies every hacker &amp; cyberpunk must watch.</sub></td>
-<td align="right"><b>12,036</b></td>
+<td align="right"><b>12,038</b></td>
 <td align="right">928</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Orama-Interactive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orama-Interactive/Pixelorama"><b>Orama-Interactive/Pixelorama</b></a><br><sub>Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to…</sub></td>
-<td align="right"><b>11,310</b></td>
-<td align="right">625</td>
+<td align="right"><b>11,339</b></td>
+<td align="right">628</td>
 <td>GDScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-python"><b>Chalarangelo/30-seconds-of-python</b></a> <sub>archived</sub><br><sub>Short Python code snippets for all your development needs</sub></td>
-<td align="right"><b>8,808</b></td>
+<td align="right"><b>8,810</b></td>
 <td align="right">1,238</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/tinyauthapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinyauthapp/tinyauth"><b>tinyauthapp/tinyauth</b></a><br><sub>The tiniest OpenID Certified™ authorization and authentication server you have ever seen.</sub></td>
-<td align="right"><b>8,568</b></td>
-<td align="right">304</td>
+<td align="right"><b>8,583</b></td>
+<td align="right">306</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/dspinellis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dspinellis/unix-history-repo"><b>dspinellis/unix-history-repo</b></a><br><sub>Continuous Unix commit history from 1970 until today</sub></td>
-<td align="right"><b>7,329</b></td>
+<td align="right"><b>7,331</b></td>
 <td align="right">506</td>
 <td>Assembly</td>
 </tr>
@@ -122,22 +122,22 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-react"><b>Chalarangelo/30-seconds-of-react</b></a> <sub>archived</sub><br><sub>Short React code snippets for all your development needs</sub></td>
-<td align="right"><b>5,058</b></td>
+<td align="right"><b>5,057</b></td>
 <td align="right">471</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/pablof7z.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pablof7z/chardin.js"><b>pablof7z/chardin.js</b></a><br><sub>Simple overlay instructions for your apps.</sub></td>
-<td align="right"><b>4,950</b></td>
+<td align="right"><b>4,949</b></td>
 <td align="right">483</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/sgoudelis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgoudelis/ground-station"><b>sgoudelis/ground-station</b></a><br><sub>Browser-based ground station suite for celestial body, mission and satellite tracking, SDR reception, hardware control,…</sub></td>
-<td align="right"><b>4,920</b></td>
-<td align="right">856</td>
+<td align="right"><b>4,919</b></td>
+<td align="right">858</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 695 stars; 150 attributed candidates are tracked.
-- 123 multi-repository owners are queued for expansion.
+- 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

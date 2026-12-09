@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/AR.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/AR.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/aseprite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aseprite/aseprite"><b>aseprite/aseprite</b></a><br><sub>Animated sprite editor &amp; pixel art tool (Windows, macOS, Linux)</sub></td>
-<td align="right"><b>41,358</b></td>
-<td align="right">9,639</td>
+<td align="right"><b>41,437</b></td>
+<td align="right">9,669</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/maurosoria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maurosoria/dirsearch"><b>maurosoria/dirsearch</b></a><br><sub>Web path scanner</sub></td>
-<td align="right"><b>15,147</b></td>
-<td align="right">2,467</td>
+<td align="right"><b>15,155</b></td>
+<td align="right">2,468</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/guarinogabriel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guarinogabriel/Mac-CLI"><b>guarinogabriel/Mac-CLI</b></a><br><sub> macOS command line tool for developers – The ultimate tool to manage your Mac. It provides a huge set of command line…</sub></td>
-<td align="right"><b>9,140</b></td>
+<td align="right"><b>9,138</b></td>
 <td align="right">327</td>
 <td>Shell</td>
 </tr>
@@ -66,56 +66,56 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/software-papers"><b>facundoolano/software-papers</b></a><br><sub>📚 A curated list of papers for Software Engineers</sub></td>
-<td align="right"><b>6,638</b></td>
+<td align="right"><b>6,642</b></td>
 <td align="right">340</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/devlooped.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlooped/moq"><b>devlooped/moq</b></a><br><sub>The most popular and friendly mocking framework for .NET</sub></td>
-<td align="right"><b>6,408</b></td>
-<td align="right">829</td>
+<td align="right"><b>6,407</b></td>
+<td align="right">828</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/norman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/norman/friendly_id"><b>norman/friendly&#95;id</b></a><br><sub>FriendlyId is the “Swiss Army bulldozer” of slugging and permalink plugins for ActiveRecord. It allows you to create pr…</sub></td>
-<td align="right"><b>6,217</b></td>
+<td align="right"><b>6,216</b></td>
 <td align="right">590</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/gerardog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerardog/gsudo"><b>gerardog/gsudo</b></a><br><sub>Sudo for Windows</sub></td>
-<td align="right"><b>6,090</b></td>
+<td align="right"><b>6,093</b></td>
 <td align="right">166</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/sammwyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sammwyy/MikuMikuBeam"><b>sammwyy/MikuMikuBeam</b></a><br><sub>An open-source network stresser tool but it&#39;s Hatsune Miku</sub></td>
-<td align="right"><b>5,878</b></td>
-<td align="right">534</td>
+<td align="right"><b>5,883</b></td>
+<td align="right">533</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/andmarti1424.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andmarti1424/sc-im"><b>andmarti1424/sc-im</b></a><br><sub>sc-im - Spreadsheet Calculator Improvised -- An ncurses spreadsheet program for terminal</sub></td>
-<td align="right"><b>5,727</b></td>
-<td align="right">236</td>
+<td align="right"><b>5,729</b></td>
+<td align="right">237</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/benjamine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benjamine/jsondiffpatch"><b>benjamine/jsondiffpatch</b></a><br><sub>Diff &amp; patch JavaScript objects</sub></td>
 <td align="right"><b>5,356</b></td>
-<td align="right">501</td>
+<td align="right">502</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/andresriancho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andresriancho/w3af"><b>andresriancho/w3af</b></a><br><sub>w3af: web application attack and audit framework, the open source web vulnerability scanner.</sub></td>
-<td align="right"><b>4,915</b></td>
+<td align="right"><b>4,913</b></td>
 <td align="right">1,241</td>
 <td>Python</td>
 </tr>

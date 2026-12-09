@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **75** | 22 Nov 2026 | <a href="../../data/contributors/BN.json">JSON</a> |
+| 🟠 Stale | **77** | 22 Nov 2026 | <a href="../../data/contributors/BN.json">JSON</a> |
 
 </div>
 
@@ -637,6 +637,24 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/Terrabxion"><img src="https://avatars.githubusercontent.com/u/16039661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Terrabxion"><b>Terrabxion</b></a><br><sub>&#64;Terrabxion · 1 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/veradinochan"><img src="https://avatars.githubusercontent.com/u/134112687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veradinochan"><b>Veradino Chan</b></a><br><sub>&#64;veradinochan · 1 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/abizarleman"><img src="https://avatars.githubusercontent.com/u/56353860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abizarleman"><b>Abizar Leman</b></a><br><sub>&#64;abizarleman · 26 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -645,7 +663,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><a href="https://github.com/Muizzuddin75"><img src="https://avatars.githubusercontent.com/u/221637445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muizzuddin75"><b>Muizzuddin&#95;RR</b></a><br><sub>&#64;Muizzuddin75 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -654,7 +672,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
 <td><a href="https://github.com/bk7312"><img src="https://avatars.githubusercontent.com/u/14029543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bk7312"><b>Boon Kai</b></a><br><sub>&#64;bk7312 · 10 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -663,7 +681,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Syakiran407"><img src="https://avatars.githubusercontent.com/u/30727727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Syakiran407"><b>Mahmud Syakiran</b></a><br><sub>&#64;Syakiran407 · 9 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -672,7 +690,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><a href="https://github.com/buzzputt"><img src="https://avatars.githubusercontent.com/u/13554906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buzzputt"><b>Wetcher</b></a><br><sub>&#64;buzzputt · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -681,7 +699,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><a href="https://github.com/najib-r"><img src="https://avatars.githubusercontent.com/u/88882757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/najib-r"><b>najib-r</b></a><br><sub>&#64;najib-r · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -690,7 +708,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><a href="https://github.com/hamizahz"><img src="https://avatars.githubusercontent.com/u/221887839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamizahz"><b>NoorhamizahZulkeflee</b></a><br><sub>&#64;hamizahz · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -705,7 +723,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 161 of 350 discovered developers (189 awaiting measurement).
+- **Measured:** 166 of 350 discovered developers (184 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 17 of 47 in round 1.

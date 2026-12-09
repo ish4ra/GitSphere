@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **44** | 05 Dec 2026 | <a href="../data/ME.json">JSON</a> |
+| 🟡 Provisional | **45** | 06 Dec 2026 | <a href="../data/ME.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/Const-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Const-me/Whisper"><b>Const-me/Whisper</b></a><br><sub>High-performance GPGPU inference of OpenAI&#39;s Whisper automatic speech recognition (ASR) model</sub></td>
-<td align="right"><b>10,722</b></td>
+<td align="right"><b>10,724</b></td>
 <td align="right">984</td>
 <td>C++</td>
 </tr>
@@ -329,6 +329,13 @@
 <td align="right">36</td>
 <td>MQL5</td>
 </tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/blake2b"><b>dchest/blake2b</b></a><br><sub>Go implementation of BLAKE2 (b) cryptographic hash function (optimized for 64-bit platforms).</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">16</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -337,7 +344,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 100 stars; 44 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 93 stars; 45 attributed candidates are tracked.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

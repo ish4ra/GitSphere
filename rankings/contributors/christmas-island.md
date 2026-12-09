@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 01 Dec 2026 | <a href="../../data/contributors/CX.json">JSON</a> |
+| 🟡 Provisional | **19** | 02 Dec 2026 | <a href="../../data/contributors/CX.json">JSON</a> |
 
 </div>
 
@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/dee-dee-catorce"><img src="https://avatars.githubusercontent.com/u/228148310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dee-dee-catorce"><b>dee-dee-catorce</b></a><br><sub>&#64;dee-dee-catorce · 54 followers</sub></td>
+<td><a href="https://github.com/dee-dee-catorce"><img src="https://avatars.githubusercontent.com/u/228148310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dee-dee-catorce"><b>dee-dee-catorce</b></a><br><sub>&#64;dee-dee-catorce · 55 followers</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">194</td>
 <td align="right">0</td>

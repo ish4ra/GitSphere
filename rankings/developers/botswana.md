@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 30 Nov 2026 | <a href="../../data/developers/BW.json">JSON</a> |
+| 🟡 Provisional | **399** | 01 Dec 2026 | <a href="../../data/developers/BW.json">JSON</a> |
 
 </div>
 
@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/Laomoalosi"><img src="https://avatars.githubusercontent.com/u/36770604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Laomoalosi"><b>Laone Moalosi</b></a><br><sub>&#64;Laomoalosi</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
 <tr>
@@ -501,7 +501,7 @@
 <td align="right">69</td>
 <td><a href="https://github.com/lesley-cyborg"><img src="https://avatars.githubusercontent.com/u/122064840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lesley-cyborg"><b>Kagiso Lesley Setilo</b></a><br><sub>&#64;lesley-cyborg</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">28</td>
+<td align="right">30</td>
 <td><sub>Francistown, Botswana</sub></td>
 </tr>
 <tr>

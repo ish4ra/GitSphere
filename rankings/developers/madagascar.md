@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **407** | 30 Nov 2026 | <a href="../../data/developers/MG.json">JSON</a> |
+| 🟡 Provisional | **407** | 01 Dec 2026 | <a href="../../data/developers/MG.json">JSON</a> |
 
 </div>
 
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/NickSteven"><img src="https://avatars.githubusercontent.com/u/50581342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NickSteven"><b>ra-nick</b></a><br><sub>&#64;NickSteven</sub></td>
-<td align="right"><b>73</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">35</td>
 <td><sub>Madagascar</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **11** | 01 Dec 2026 | <a href="../../data/contributors/BQ.json">JSON</a> |
+| 🟢 Published | **11** | 03 Dec 2026 | <a href="../../data/contributors/BQ.json">JSON</a> |
 
 </div>
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **616** | 30 Nov 2026 | <a href="../../data/developers/TM.json">JSON</a> |
+| 🟡 Provisional | **616** | 01 Dec 2026 | <a href="../../data/developers/TM.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kemalstudio"><b>Kemal Atayev</b></a><br><sub>&#64;Kemalstudio</sub></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>244</b></td>
 <td align="right">27</td>
 <td><sub>Turkmenistan / Ashgabat</sub></td>
 </tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/ArthurAtamuradov"><img src="https://avatars.githubusercontent.com/u/59565277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArthurAtamuradov"><b>Artur Atamuradov</b></a><br><sub>&#64;ArthurAtamuradov</sub></td>
-<td align="right"><b>72</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">25</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
@@ -1080,80 +1080,80 @@
 </tr>
 <tr>
 <td align="right">152</td>
+<td><a href="https://github.com/AnonimTM1"><img src="https://avatars.githubusercontent.com/u/96441754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnonimTM1"><b>Merdan Caryyew</b></a><br><sub>&#64;AnonimTM1</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">13</td>
+<td><sub>Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">153</td>
 <td><a href="https://github.com/yaziyevtoyjan"><img src="https://avatars.githubusercontent.com/u/134504281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaziyevtoyjan"><b>Toyjan Yaziyev</b></a><br><sub>&#64;yaziyevtoyjan</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">12</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">153</td>
+<td align="right">154</td>
 <td><a href="https://github.com/rovshen99"><img src="https://avatars.githubusercontent.com/u/80780914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rovshen99"><b>rovshen99</b></a><br><sub>&#64;rovshen99</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">9</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">154</td>
+<td align="right">155</td>
 <td><a href="https://github.com/alibeg-begow"><img src="https://avatars.githubusercontent.com/u/248536736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alibeg-begow"><b>Alibeg Begow</b></a><br><sub>&#64;alibeg-begow</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">155</td>
+<td align="right">156</td>
 <td><a href="https://github.com/CodeAssasinKing"><img src="https://avatars.githubusercontent.com/u/176563874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeAssasinKing"><b>ChinGiz</b></a><br><sub>&#64;CodeAssasinKing</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">156</td>
+<td align="right">157</td>
 <td><a href="https://github.com/myrat1334"><img src="https://avatars.githubusercontent.com/u/80361419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/myrat1334"><b>Myrat</b></a><br><sub>&#64;myrat1334</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">157</td>
+<td align="right">158</td>
 <td><a href="https://github.com/mekanio20"><img src="https://avatars.githubusercontent.com/u/145034680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mekanio20"><b>Mekan Baýlyýew</b></a><br><sub>&#64;mekanio20</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">37</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">158</td>
+<td align="right">159</td>
 <td><a href="https://github.com/yusup-rd"><img src="https://avatars.githubusercontent.com/u/71926209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusup-rd"><b>Yusup</b></a><br><sub>&#64;yusup-rd</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">31</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">159</td>
+<td align="right">160</td>
 <td><a href="https://github.com/Mekan-developer"><img src="https://avatars.githubusercontent.com/u/120546057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mekan-developer"><b>Mekan Agamyradov</b></a><br><sub>&#64;Mekan-developer</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">28</td>
 <td><sub>Turkmenistan, Ashgabat</sub></td>
 </tr>
 <tr>
-<td align="right">160</td>
+<td align="right">161</td>
 <td><a href="https://github.com/KuliyevMerdan"><img src="https://avatars.githubusercontent.com/u/132736054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KuliyevMerdan"><b>Merdan Kuliyev</b></a><br><sub>&#64;KuliyevMerdan</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">24</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">161</td>
+<td align="right">162</td>
 <td><a href="https://github.com/yazkhanov93"><img src="https://avatars.githubusercontent.com/u/61887727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yazkhanov93"><b>Allaberdi Yazkhanov</b></a><br><sub>&#64;yazkhanov93</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">15</td>
 <td><sub>Mary, Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">162</td>
-<td><a href="https://github.com/AnonimTM1"><img src="https://avatars.githubusercontent.com/u/96441754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnonimTM1"><b>Merdan Caryyew</b></a><br><sub>&#64;AnonimTM1</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">13</td>
-<td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">163</td>
@@ -1906,17 +1906,17 @@
 </tr>
 <tr>
 <td align="right">270</td>
+<td><a href="https://github.com/click-artist"><img src="https://avatars.githubusercontent.com/u/126856779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/click-artist"><b>Redemptionist</b></a><br><sub>&#64;click-artist</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">26</td>
+<td><sub>Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">271</td>
 <td><a href="https://github.com/ilyasseisov"><img src="https://avatars.githubusercontent.com/u/70940669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilyasseisov"><b>Ilyas Seisov</b></a><br><sub>&#64;ilyasseisov</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">26</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">271</td>
-<td><a href="https://github.com/click-artist"><img src="https://avatars.githubusercontent.com/u/126856779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/click-artist"><b>Redemptionist</b></a><br><sub>&#64;click-artist</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">25</td>
-<td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">272</td>

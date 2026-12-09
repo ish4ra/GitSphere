@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 05 Dec 2026 | <a href="../data/QA.json">JSON</a> |
+| 🟡 Provisional | **35** | 06 Dec 2026 | <a href="../data/QA.json">JSON</a> |
 
 </div>
 

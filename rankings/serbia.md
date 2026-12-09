@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/RS.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/RS.json">JSON</a> |
 
 </div>
 
@@ -24,28 +24,28 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/DevOps-Roadmap"><b>milanm/DevOps-Roadmap</b></a><br><sub>DevOps Roadmap for 2026. with learning resources</sub></td>
-<td align="right"><b>21,078</b></td>
-<td align="right">3,578</td>
+<td align="right"><b>21,091</b></td>
+<td align="right">3,581</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/morhetz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morhetz/gruvbox"><b>morhetz/gruvbox</b></a><br><sub>Retro groove color scheme for Vim</sub></td>
-<td align="right"><b>15,855</b></td>
-<td align="right">1,121</td>
+<td align="right"><b>15,859</b></td>
+<td align="right">1,122</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/semaphoreui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semaphoreui/semaphore"><b>semaphoreui/semaphore</b></a><br><sub>Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.</sub></td>
-<td align="right"><b>14,519</b></td>
-<td align="right">1,364</td>
+<td align="right"><b>14,530</b></td>
+<td align="right">1,363</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/umpirsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umpirsky/country-list"><b>umpirsky/country-list</b></a><br><sub>:globe&#95;with&#95;meridians: List of all countries with names and ISO 3166-1 codes in all languages and data formats.</sub></td>
-<td align="right"><b>5,252</b></td>
+<td align="right"><b>5,253</b></td>
 <td align="right">1,512</td>
 <td>HTML</td>
 </tr>
@@ -590,45 +590,45 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/vpn-how-to"><b>ClusterM/vpn-how-to</b></a><br><sub>Максимально простые инструкции по созданию своего персонального VPN сервера</sub></td>
-<td align="right"><b>555</b></td>
-<td align="right">59</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><img src="https://github.com/umpirsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umpirsky/language-list"><b>umpirsky/language-list</b></a><br><sub>List of all languages with names and ISO 639-1 codes in all languages and all data formats.</sub></td>
 <td align="right"><b>554</b></td>
 <td align="right">218</td>
 <td>HTML</td>
 </tr>
 <tr>
+<td align="right">83</td>
+<td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/vpn-how-to"><b>ClusterM/vpn-how-to</b></a><br><sub>Максимально простые инструкции по созданию своего персонального VPN сервера</sub></td>
+<td align="right"><b>554</b></td>
+<td align="right">59</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">84</td>
 <td><img src="https://github.com/wiresock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wiresock/ndisapi"><b>wiresock/ndisapi</b></a><br><sub>C/C++ and .NET interfaces to Windows Packet Filter (WinpkFilter). Inspect, filter, modify, and inject network packets f…</sub></td>
-<td align="right"><b>552</b></td>
+<td align="right"><b>551</b></td>
 <td align="right">103</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/WildChlamydia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WildChlamydia/MiVOLO"><b>WildChlamydia/MiVOLO</b></a><br><sub>MiVOLO age &amp; gender transformer neural network</sub></td>
-<td align="right"><b>547</b></td>
+<td align="right"><b>548</b></td>
 <td align="right">99</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/proffesor-for-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proffesor-for-testing/agentic-qe"><b>proffesor-for-testing/agentic-qe</b></a><br><sub>Agentic QE Fleet is an open-source AI-powered QA/QE platform designed for use with Coding Agents (works best with Claud…</sub></td>
+<td align="right"><b>544</b></td>
+<td align="right">107</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/kristijanhusak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kristijanhusak/vim-hybrid-material"><b>kristijanhusak/vim-hybrid-material</b></a><br><sub>Material color scheme for Vim based on w0ng/vim-hybrid color scheme</sub></td>
 <td align="right"><b>543</b></td>
 <td align="right">45</td>
 <td>Vim Script</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/proffesor-for-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proffesor-for-testing/agentic-qe"><b>proffesor-for-testing/agentic-qe</b></a><br><sub>Agentic QE Fleet is an open-source AI-powered QA/QE platform designed for use with Coding Agents (works best with Claud…</sub></td>
-<td align="right"><b>540</b></td>
-<td align="right">107</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -669,7 +669,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/mr-fatalyst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-fatalyst/fastopenapi"><b>mr-fatalyst/fastopenapi</b></a><br><sub>FastOpenAPI is a library for generating and integrating OpenAPI schemas using Pydantic v2 and various frameworks (AioHt…</sub></td>
 <td align="right"><b>508</b></td>
-<td align="right">23</td>
+<td align="right">22</td>
 <td>Python</td>
 </tr>
 <tr>

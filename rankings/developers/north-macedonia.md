@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **948** | 30 Nov 2026 | <a href="../../data/developers/MK.json">JSON</a> |
+| 🟡 Provisional | **948** | 01 Dec 2026 | <a href="../../data/developers/MK.json">JSON</a> |
 
 </div>
 
@@ -65,17 +65,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/callibra"><img src="https://avatars.githubusercontent.com/u/16694600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/callibra"><b>Ivan Gjorcev</b></a><br><sub>&#64;callibra</sub></td>
-<td align="right"><b>294</b></td>
-<td align="right">7</td>
-<td><sub>Sveti Nikole, Macedonia 🌎 🗺️</sub></td>
+<td><a href="https://github.com/BojanaVasilevska"><img src="https://avatars.githubusercontent.com/u/38317008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BojanaVasilevska"><b>Bojana</b></a><br><sub>&#64;BojanaVasilevska</sub></td>
+<td align="right"><b>293</b></td>
+<td align="right">29</td>
+<td><sub>Macedonia</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/BojanaVasilevska"><img src="https://avatars.githubusercontent.com/u/38317008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BojanaVasilevska"><b>Bojana</b></a><br><sub>&#64;BojanaVasilevska</sub></td>
-<td align="right"><b>280</b></td>
-<td align="right">29</td>
-<td><sub>Macedonia</sub></td>
+<td><a href="https://github.com/callibra"><img src="https://avatars.githubusercontent.com/u/16694600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/callibra"><b>Ivan Gjorcev</b></a><br><sub>&#64;callibra</sub></td>
+<td align="right"><b>293</b></td>
+<td align="right">7</td>
+<td><sub>Sveti Nikole, Macedonia 🌎 🗺️</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -653,38 +653,38 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/Bazzomir"><img src="https://avatars.githubusercontent.com/u/72424465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bazzomir"><b>Bazzomir</b></a><br><sub>&#64;Bazzomir</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">17</td>
-<td><sub>Bitola, Macedonia</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><a href="https://github.com/ErmalMC"><img src="https://avatars.githubusercontent.com/u/59308440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErmalMC"><b>Ermal Baki</b></a><br><sub>&#64;ErmalMC</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">12</td>
 <td><sub>North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/ilasaz"><img src="https://avatars.githubusercontent.com/u/33245668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilasaz"><b>Iljasa Z.</b></a><br><sub>&#64;ilasaz</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">89</td>
 <td><sub>North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/KostaLaz"><img src="https://avatars.githubusercontent.com/u/44593214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KostaLaz"><b>Kosta Lazarevski</b></a><br><sub>&#64;KostaLaz</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">44</td>
 <td><sub>Bitola, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/MilanTodorovikj"><img src="https://avatars.githubusercontent.com/u/85808655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MilanTodorovikj"><b>Milan Todorovikj</b></a><br><sub>&#64;MilanTodorovikj</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">20</td>
 <td><sub>Kumanovo, North Macedonia</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/Bazzomir"><img src="https://avatars.githubusercontent.com/u/72424465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bazzomir"><b>Bazzomir</b></a><br><sub>&#64;Bazzomir</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">17</td>
+<td><sub>Bitola, Macedonia</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>

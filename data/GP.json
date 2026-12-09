@@ -5,13 +5,13 @@
 "country": {"code":"GP","name":"Guadeloupe","slug":"guadeloupe"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":533,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":118,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":25,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":533,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":118,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":17,"terms":25,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk3OTY3NjI2MQ==","name":"snowden-archive","nameWithOwner":"iamcryptoki/snowden-archive","url":"https://github.com/iamcryptoki/snowden-archive","description":"💥 A collection of all documents leaked by former NSA contractor and whistleblower Edward Snowden.","stars":1447,"forks":204,"primaryLanguage":null,"license":null,"createdAt":"2017-01-21T22:15:48Z","pushedAt":"2020-01-14T12:59:22Z","archived":false,"owner":{"login":"iamcryptoki","name":"Gael Gentil","type":"User","url":"https://github.com/iamcryptoki","location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-07"},
-  {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMjE3MzYz","name":"twmn","nameWithOwner":"sboli/twmn","url":"https://github.com/sboli/twmn","description":"A notification system for tiling window managers","stars":533,"forks":46,"primaryLanguage":"C++","license":{"spdxId":"LGPL-3.0"},"createdAt":"2011-08-16T18:17:09Z","pushedAt":"2025-10-23T11:07:05Z","archived":false,"owner":{"login":"sboli","name":"Bolivar Stephen","type":"User","url":"https://github.com/sboli","location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-05"}
+  {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMjE3MzYz","name":"twmn","nameWithOwner":"sboli/twmn","url":"https://github.com/sboli/twmn","description":"A notification system for tiling window managers","stars":533,"forks":46,"primaryLanguage":"C++","license":{"spdxId":"LGPL-3.0"},"createdAt":"2011-08-16T18:17:09Z","pushedAt":"2025-10-23T11:07:05Z","archived":false,"owner":{"login":"sboli","name":"Bolivar Stephen","type":"User","url":"https://github.com/sboli","location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-09"}
 ],
-"contentHash": "4636f088b05a35f6",
-"updatedAt": "2026-12-07T12:11:36.172Z",
-"verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-07T12:11:36.172Z"
+"contentHash": "74885886fd5f37cb",
+"updatedAt": "2026-12-09T00:49:36.339Z",
+"verifiedOn": "2026-12-07",
+"generatedAt": "2026-12-09T00:49:36.339Z"
 }

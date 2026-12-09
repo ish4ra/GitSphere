@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/IS.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/IS.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/asgeirtj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asgeirtj/system_prompts_leaks"><b>asgeirtj/system&#95;prompts&#95;leaks</b></a><br><sub>Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full,…</sub></td>
-<td align="right"><b>74,162</b></td>
-<td align="right">12,204</td>
+<td align="right"><b>74,295</b></td>
+<td align="right">12,212</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/sveinbjornt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sveinbjornt/Sloth"><b>sveinbjornt/Sloth</b></a><br><sub>Mac app that shows all open files, directories, sockets, pipes and devices in use by all running processes. Nice GUI fo…</sub></td>
-<td align="right"><b>9,009</b></td>
+<td align="right"><b>9,017</b></td>
 <td align="right">177</td>
 <td>Objective-C</td>
 </tr>
@@ -242,7 +242,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/ueno-llc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ueno-llc/react-native-starter"><b>ueno-llc/react-native-starter</b></a> <sub>archived</sub><br><sub>Professional react-native starter kit with everything you&#39;ll ever need to deploy rock solid apps</sub></td>
 <td align="right"><b>569</b></td>
-<td align="right">90</td>
+<td align="right">91</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -563,7 +563,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/Ruvikm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruvikm/Wangdao-Data-Structures"><b>Ruvikm/Wangdao-Data-Structures</b></a><br><sub>2021王道数据结构课后大题代码全部实现</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>234</b></td>
 <td align="right">35</td>
 <td>C++</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 189 stars; 150 attributed candidates are tracked.
-- 37 multi-repository owners are queued for expansion.
+- 34 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

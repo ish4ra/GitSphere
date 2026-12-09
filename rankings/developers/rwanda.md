@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **431** | 30 Nov 2026 | <a href="../../data/developers/RW.json">JSON</a> |
+| 🟡 Provisional | **431** | 01 Dec 2026 | <a href="../../data/developers/RW.json">JSON</a> |
 
 </div>
 
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/Manzi-Elvis"><img src="https://avatars.githubusercontent.com/u/141098290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manzi-Elvis"><b>Elvis Manzi Rurangirwa</b></a><br><sub>&#64;Manzi-Elvis</sub></td>
-<td align="right"><b>293</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">100</td>
 <td><sub>Rwanda</sub></td>
 </tr>
@@ -185,8 +185,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/ABDUSALIMSUBAHIELBASHI"><img src="https://avatars.githubusercontent.com/u/217039418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABDUSALIMSUBAHIELBASHI"><b>Abdu Salim &#91; Mr push &#93;</b></a><br><sub>&#64;ABDUSALIMSUBAHIELBASHI</sub></td>
-<td align="right"><b>262</b></td>
-<td align="right">72</td>
+<td align="right"><b>260</b></td>
+<td align="right">73</td>
 <td><sub>Rwanda 🇷🇼 Kigali</sub></td>
 </tr>
 <tr>
@@ -199,14 +199,14 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/12ELICHA34"><img src="https://avatars.githubusercontent.com/u/196159169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/12ELICHA34"><b>Ishema Elicha promesse</b></a><br><sub>&#64;12ELICHA34</sub></td>
-<td align="right"><b>249</b></td>
+<td align="right"><b>248</b></td>
 <td align="right">2</td>
 <td><sub>kicukiro</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/IMENAKING"><img src="https://avatars.githubusercontent.com/u/197406005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IMENAKING"><b>IMENA KING</b></a><br><sub>&#64;IMENAKING</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">3</td>
 <td><sub>rwanda</sub></td>
 </tr>

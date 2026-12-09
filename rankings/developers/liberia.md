@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **828** | 30 Nov 2026 | <a href="../../data/developers/LR.json">JSON</a> |
+| 🟡 Provisional | **828** | 01 Dec 2026 | <a href="../../data/developers/LR.json">JSON</a> |
 
 </div>
 
@@ -107,24 +107,24 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/weahotis"><img src="https://avatars.githubusercontent.com/u/49108808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weahotis"><b>Otis Weah</b></a><br><sub>&#64;weahotis</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">24</td>
+<td><sub>Monrovia Liberia</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/tksiakor"><img src="https://avatars.githubusercontent.com/u/736978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tksiakor"><b>Kpetermeni Siakor</b></a><br><sub>&#64;tksiakor</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">19</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/boakaidorborkamara"><img src="https://avatars.githubusercontent.com/u/52508120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boakaidorborkamara"><b>Boakai Dorbor Kamara</b></a><br><sub>&#64;boakaidorborkamara</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">122</td>
 <td><sub>West Africa, Liberia</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/weahotis"><img src="https://avatars.githubusercontent.com/u/49108808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weahotis"><b>Otis Weah</b></a><br><sub>&#64;weahotis</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">24</td>
-<td><sub>Monrovia Liberia</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>

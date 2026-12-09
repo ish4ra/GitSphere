@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 30 Nov 2026 | <a href="../../data/developers/LB.json">JSON</a> |
+| 🟡 Provisional | **410** | 01 Dec 2026 | <a href="../../data/developers/LB.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/FouadRaheb"><img src="https://avatars.githubusercontent.com/u/6962327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FouadRaheb"><b>Fouad Raheb</b></a><br><sub>&#64;FouadRaheb</sub></td>
-<td align="right"><b>1,585</b></td>
+<td align="right"><b>1,587</b></td>
 <td align="right">10</td>
 <td><sub>Lebanon</sub></td>
 </tr>

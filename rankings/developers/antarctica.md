@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **395** | 30 Nov 2026 | <a href="../../data/developers/AQ.json">JSON</a> |
+| 🟡 Provisional | **395** | 01 Dec 2026 | <a href="../../data/developers/AQ.json">JSON</a> |
 
 </div>
 
@@ -753,7 +753,7 @@
 <td align="right">105</td>
 <td><a href="https://github.com/krwg"><img src="https://avatars.githubusercontent.com/u/176070311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krwg"><b>アイダ ミール</b></a><br><sub>&#64;krwg</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">34</td>
+<td align="right">38</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>

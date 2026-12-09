@@ -5,7 +5,7 @@
 "country": {"code":"KN","name":"St. Kitts & Nevis","slug":"st-kitts-nevis"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":50,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":50,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":47,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjY0Njc0MDg=","login":"haydenjames","name":"Hayden James","url":"https://github.com/haydenjames","avatarUrl":"https://avatars.githubusercontent.com/u/6467408?s=80&v=4","followers":65,"publicRepos":20,"location":"Saint Kitts","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-07"},
   {"rank":2,"id":"MDQ6VXNlcjIxMDEyMzky","login":"Allisterh","name":"Allister Hodge","url":"https://github.com/Allisterh","avatarUrl":"https://avatars.githubusercontent.com/u/21012392?s=80&v=4","followers":64,"publicRepos":4392,"location":"St Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-07"},
@@ -23,8 +23,8 @@
   {"rank":14,"id":"U_kgDOEEvPdA","login":"tbxcorp","name":"TBX_admin","url":"https://github.com/tbxcorp","avatarUrl":"https://avatars.githubusercontent.com/u/273403764?s=80&v=4","followers":1,"publicRepos":0,"location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06"},
   {"rank":15,"id":"MDQ6VXNlcjIwMjA4MjMx","login":"Dore133","name":"Rovin Dore","url":"https://github.com/Dore133","avatarUrl":"https://avatars.githubusercontent.com/u/20208231?s=80&v=4","followers":0,"publicRepos":7,"location":"St. Kitts & Nevis","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08"},
   {"rank":16,"id":"MDQ6VXNlcjQ3NzQ1NTIy","login":"nnaajones","name":"Neilal Isaac","url":"https://github.com/nnaajones","avatarUrl":"https://avatars.githubusercontent.com/u/47745522?s=80&v=4","followers":0,"publicRepos":6,"location":"St. Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08"},
-  {"rank":17,"id":"U_kgDOEdeSHA","login":"bankcoincapital","name":"BankCoin Admin","url":"https://github.com/bankcoincapital","avatarUrl":"https://avatars.githubusercontent.com/u/299340316?s=80&v=4","followers":0,"publicRepos":5,"location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-01"},
-  {"rank":18,"id":"U_kgDOCusU0Q","login":"boesequeenie","name":null,"url":"https://github.com/boesequeenie","avatarUrl":"https://avatars.githubusercontent.com/u/183178449?s=80&v=4","followers":0,"publicRepos":5,"location":"St. Kitts & Nevis (KN)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-01"},
+  {"rank":17,"id":"U_kgDOEdeSHA","login":"bankcoincapital","name":"BankCoin Admin","url":"https://github.com/bankcoincapital","avatarUrl":"https://avatars.githubusercontent.com/u/299340316?s=80&v=4","followers":0,"publicRepos":5,"location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
+  {"rank":18,"id":"U_kgDOCusU0Q","login":"boesequeenie","name":null,"url":"https://github.com/boesequeenie","avatarUrl":"https://avatars.githubusercontent.com/u/183178449?s=80&v=4","followers":0,"publicRepos":5,"location":"St. Kitts & Nevis (KN)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-09"},
   {"rank":19,"id":"U_kgDOCDbP0w","login":"Daesha777","name":"Mayte Daesha","url":"https://github.com/Daesha777","avatarUrl":"https://avatars.githubusercontent.com/u/137809875?s=80&v=4","followers":0,"publicRepos":5,"location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-02"},
   {"rank":20,"id":"U_kgDOCuJNLg","login":"dimonvordamiones","name":null,"url":"https://github.com/dimonvordamiones","avatarUrl":"https://avatars.githubusercontent.com/u/182603054?s=80&v=4","followers":0,"publicRepos":5,"location":"St. Kitts & Nevis (KN)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-02"},
   {"rank":21,"id":"U_kgDOCt9QvA","login":"notryhardfirsglad","name":null,"url":"https://github.com/notryhardfirsglad","avatarUrl":"https://avatars.githubusercontent.com/u/182407356?s=80&v=4","followers":0,"publicRepos":5,"location":"St. Kitts & Nevis (KN)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-03"},
@@ -58,8 +58,8 @@
   {"rank":49,"id":"U_kgDOFA5uew","login":"michaelcantrell23","name":null,"url":"https://github.com/michaelcantrell23","avatarUrl":"https://avatars.githubusercontent.com/u/336490107?s=80&v=4","followers":0,"publicRepos":0,"location":"Windsor University School of Medicine - St. Kitts Medical School, St. Kitts, 1621 Brighton’s Estate, Cayon, St. Kitts &…","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-06"},
   {"rank":50,"id":"MDQ6VXNlcjc2NTY2OTM4","login":"neil-prog","name":"Dr Ricardo Neil","url":"https://github.com/neil-prog","avatarUrl":"https://avatars.githubusercontent.com/u/76566938?s=80&v=4","followers":0,"publicRepos":0,"location":"St Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-07"}
 ],
-"contentHash": "b6754aa4544b069c",
-"updatedAt": "2026-12-08T13:52:07.613Z",
-"verifiedOn": "2026-12-01",
-"generatedAt": "2026-12-08T13:52:07.613Z"
+"contentHash": "3664f33f27be582e",
+"updatedAt": "2026-12-09T00:49:36.339Z",
+"verifiedOn": "2026-12-02",
+"generatedAt": "2026-12-09T00:49:36.339Z"
 }

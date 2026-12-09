@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/DZ.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/DZ.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/Manisso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manisso/fsociety"><b>Manisso/fsociety</b></a><br><sub>fsociety Hacking Tools Pack – A Penetration Testing Framework</sub></td>
-<td align="right"><b>12,472</b></td>
-<td align="right">2,101</td>
+<td align="right"><b>12,480</b></td>
+<td align="right">2,102</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/01walid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/01walid/awesome-arabic"><b>01walid/awesome-arabic</b></a><br><sub>A curated list of awesome projects and dev/design resources for supporting Arabic computational needs.</sub></td>
 <td align="right"><b>565</b></td>
-<td align="right">145</td>
+<td align="right">149</td>
 <td>—</td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/aimen08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aimen08/noty"><b>aimen08/noty</b></a><br><sub>Sticky notes that live at the edge of your screen. Native macOS, SwiftUI + AppKit, local-only with encrypted note bodie…</sub></td>
 <td align="right"><b>532</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/Hamza5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hamza5/file-brain"><b>Hamza5/file-brain</b></a><br><sub>Smart local file search app that understands your files</sub></td>
-<td align="right"><b>239</b></td>
+<td align="right"><b>240</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 113 stars; 128 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 113 stars; 131 attributed candidates are tracked.
 - 75 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

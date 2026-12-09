@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/MX.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/MX.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/FavioVazquez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FavioVazquez/ds-cheatsheets"><b>FavioVazquez/ds-cheatsheets</b></a><br><sub>List of Data Science Cheatsheets to rule the world</sub></td>
-<td align="right"><b>16,389</b></td>
-<td align="right">4,016</td>
+<td align="right"><b>16,387</b></td>
+<td align="right">4,015</td>
 <td>—</td>
 </tr>
 <tr>
@@ -39,20 +39,20 @@
 <td align="right">3</td>
 <td><img src="https://github.com/JuanCrg90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JuanCrg90/Clean-Code-Notes"><b>JuanCrg90/Clean-Code-Notes</b></a><br><sub>My notes of Clean Code book</sub></td>
 <td align="right"><b>6,133</b></td>
-<td align="right">833</td>
+<td align="right">834</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Live-Charts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Live-Charts/Live-Charts"><b>Live-Charts/Live-Charts</b></a> <sub>archived</sub><br><sub>Simple, flexible, interactive &amp; powerful charts, maps and gauges for .Net</sub></td>
-<td align="right"><b>5,535</b></td>
-<td align="right">1,323</td>
+<td align="right"><b>5,536</b></td>
+<td align="right">1,324</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Live-Charts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Live-Charts/LiveCharts2"><b>Live-Charts/LiveCharts2</b></a><br><sub>Beautiful, interactive charts, maps, and gauges. One API for every .NET UI framework.</sub></td>
-<td align="right"><b>5,511</b></td>
+<td align="right"><b>5,514</b></td>
 <td align="right">716</td>
 <td>C#</td>
 </tr>
@@ -528,7 +528,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/estebanpdl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/estebanpdl/osintgpt"><b>estebanpdl/osintgpt</b></a><br><sub>An open-source intelligence (OSINT) analysis tool leveraging GPT-powered embeddings and vector search engines for effic…</sub></td>
-<td align="right"><b>540</b></td>
+<td align="right"><b>542</b></td>
 <td align="right">83</td>
 <td>Python</td>
 </tr>
@@ -542,30 +542,30 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/nanochess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nanochess/Invaders"><b>nanochess/Invaders</b></a><br><sub>Invaders game in 512 bytes (boot sector)</sub></td>
-<td align="right"><b>525</b></td>
+<td align="right"><b>526</b></td>
 <td align="right">33</td>
 <td>Assembly</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/jokenox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jokenox/Goopt"><b>jokenox/Goopt</b></a><br><sub>🔍 Search Engine for a Procedural Simulation of the Web with GPT-3.</sub></td>
-<td align="right"><b>520</b></td>
-<td align="right">37</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><img src="https://github.com/QROkes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QROkes/webinoly"><b>QROkes/webinoly</b></a><br><sub>Production NGINX made simple: secure defaults, terminal‑first, performance‑obsessed. The production standard for modern…</sub></td>
 <td align="right"><b>519</b></td>
 <td align="right">94</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><img src="https://github.com/richzertuche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/richzertuche/ZSeatSelector"><b>richzertuche/ZSeatSelector</b></a><br><sub>Create a Seat Map Layout</sub></td>
 <td align="right"><b>519</b></td>
 <td align="right">72</td>
 <td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/jokenox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jokenox/Goopt"><b>jokenox/Goopt</b></a><br><sub>🔍 Search Engine for a Procedural Simulation of the Web with GPT-3.</sub></td>
+<td align="right"><b>519</b></td>
+<td align="right">37</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">79</td>

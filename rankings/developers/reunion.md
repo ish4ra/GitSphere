@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **434** | 30 Nov 2026 | <a href="../../data/developers/RE.json">JSON</a> |
+| 🟡 Provisional | **434** | 01 Dec 2026 | <a href="../../data/developers/RE.json">JSON</a> |
 
 </div>
 

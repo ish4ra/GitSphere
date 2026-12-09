@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **385** | 30 Nov 2026 | <a href="../../data/developers/MC.json">JSON</a> |
+| 🟡 Provisional | **385** | 01 Dec 2026 | <a href="../../data/developers/MC.json">JSON</a> |
 
 </div>
 
@@ -310,86 +310,86 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/matteodevenuto"><img src="https://avatars.githubusercontent.com/u/64714586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matteodevenuto"><b>Matteo De Venuto</b></a><br><sub>&#64;matteodevenuto</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">12</td>
+<td><sub>Monaco</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/oilman-awesome"><img src="https://avatars.githubusercontent.com/u/152114055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oilman-awesome"><b>Olivia</b></a><br><sub>&#64;oilman-awesome</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">11</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/rodriguezarthur"><img src="https://avatars.githubusercontent.com/u/110430299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodriguezarthur"><b>Arthur Rodriguez</b></a><br><sub>&#64;rodriguezarthur</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/intool"><img src="https://avatars.githubusercontent.com/u/827662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/intool"><b>intool</b></a><br><sub>&#64;intool</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/russonelli"><img src="https://avatars.githubusercontent.com/u/179365890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/russonelli"><b>★</b></a><br><sub>&#64;russonelli</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/digitalonyx"><img src="https://avatars.githubusercontent.com/u/56935261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digitalonyx"><b>DigitalOnyx</b></a><br><sub>&#64;digitalonyx</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/5TXdYWK"><img src="https://avatars.githubusercontent.com/u/82390521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5TXdYWK"><b>A Literal Pastry</b></a><br><sub>&#64;5TXdYWK</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/francky06l"><img src="https://avatars.githubusercontent.com/u/393525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francky06l"><b>francky06l</b></a><br><sub>&#64;francky06l</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/JamesVertisan"><img src="https://avatars.githubusercontent.com/u/12373304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamesVertisan"><b>James Vertisan</b></a><br><sub>&#64;JamesVertisan</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/beosiris"><img src="https://avatars.githubusercontent.com/u/1056334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beosiris"><b>Ben</b></a><br><sub>&#64;beosiris</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/jbonhomm"><img src="https://avatars.githubusercontent.com/u/80946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbonhomm"><b>BONHOMME</b></a><br><sub>&#64;jbonhomm</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/davidovg"><img src="https://avatars.githubusercontent.com/u/63375774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidovg"><b>Boyan Davidov</b></a><br><sub>&#64;davidovg</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">17</td>
-<td><sub>Monaco</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/matteodevenuto"><img src="https://avatars.githubusercontent.com/u/64714586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matteodevenuto"><b>Matteo De Venuto</b></a><br><sub>&#64;matteodevenuto</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">9</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>

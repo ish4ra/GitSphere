@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **40** | 05 Dec 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **42** | 06 Dec 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/ecs"><b>spiritLHLS/ecs</b></a><br><sub>VPS 融合怪服务器测评脚本 —— 更推荐使用无环境依赖的 Go 版本：https://github.com/oneclickvirt/ecs VPS Fusion Monster Server Test Script — we now…</sub></td>
 <td align="right"><b>7,377</b></td>
-<td align="right">560</td>
+<td align="right">559</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -81,7 +81,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/one-click-installation-script"><b>spiritLHLS/one-click-installation-script</b></a><br><sub>一键修复与安装脚本(各种linux系统修复与服务器环境安装脚本) One-click repair and installation scripts (various linux system repair and server envi…</sub></td>
 <td align="right"><b>559</b></td>
-<td align="right">73</td>
+<td align="right">72</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -301,6 +301,20 @@
 <td align="right">0</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/zzz3bbb3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zzz3bbb3/YOLOX-deepstream"><b>zzz3bbb3/YOLOX-deepstream</b></a><br><sub>deploy yolox algorithm use deepstream</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">28</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/IROS2025-Paper-List"><b>DoongLi/IROS2025-Paper-List</b></a><br><sub>IROS 2025 Paper List</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">4</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -309,7 +323,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 94 stars; 40 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 90 stars; 42 attributed candidates are tracked.
 - **Location discovery:** term 1 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

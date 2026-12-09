@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 05 Dec 2026 | <a href="../data/XK.json">JSON</a> |
+| 🟡 Provisional | **18** | 06 Dec 2026 | <a href="../data/XK.json">JSON</a> |
 
 </div>
 
@@ -53,7 +53,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/godd0t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godd0t/django-docker-quickstart"><b>godd0t/django-docker-quickstart</b></a><br><sub>Your all-in-one Django-Docker starter kit. Pre-configured services including PostgreSQL, Redis, Celery, with Nginx and…</sub></td>
 <td align="right"><b>247</b></td>
-<td align="right">36</td>
+<td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -140,6 +140,13 @@
 <td align="right">21</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/amar8eka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amar8eka/hetzner-laravel"><b>amar8eka/hetzner-laravel</b></a><br><sub>Hetzner Laravel ⚡ — Elegant, type-safe Laravel SDK to manage your Hetzner Cloud: servers, DNS, networks, load balancers…</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">5</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -148,7 +155,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 100 stars; 17 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 91 stars; 18 attributed candidates are tracked.
 - **Location discovery:** term 0 of 54 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

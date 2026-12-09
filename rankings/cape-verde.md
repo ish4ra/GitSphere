@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 05 Dec 2026 | <a href="../data/CV.json">JSON</a> |
+| 🟡 Provisional | **24** | 06 Dec 2026 | <a href="../data/CV.json">JSON</a> |
 
 </div>
 

@@ -290,21 +290,21 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/yofabr"><img src="https://avatars.githubusercontent.com/u/169093816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yofabr"><b>Yoftahe Abraham</b></a><br><sub>&#64;yofabr</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">53</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/yeab14"><img src="https://avatars.githubusercontent.com/u/155532389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeab14"><b>Yeabsira Dereje</b></a><br><sub>&#64;yeab14</sub></td>
-<td align="right"><b>255</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">35</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/ethiopique"><img src="https://avatars.githubusercontent.com/u/115791260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ethiopique"><b>techdude</b></a><br><sub>&#64;ethiopique</sub></td>
-<td align="right"><b>254</b></td>
+<td align="right"><b>253</b></td>
 <td align="right">13</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
@@ -947,24 +947,24 @@
 </tr>
 <tr>
 <td align="right">133</td>
+<td><a href="https://github.com/DagneMan123"><img src="https://avatars.githubusercontent.com/u/205430307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DagneMan123"><b>dagne aydenfu</b></a><br><sub>&#64;DagneMan123</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">27</td>
+<td><sub>Ethiopia</sub></td>
+</tr>
+<tr>
+<td align="right">134</td>
 <td><a href="https://github.com/nahomWM"><img src="https://avatars.githubusercontent.com/u/216862887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nahomWM"><b>nahom weldemedhin</b></a><br><sub>&#64;nahomWM</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">18</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
-<td align="right">134</td>
+<td align="right">135</td>
 <td><a href="https://github.com/Eze-Din"><img src="https://avatars.githubusercontent.com/u/70455313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eze-Din"><b>Eze Din</b></a><br><sub>&#64;Eze-Din</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">33</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">135</td>
-<td><a href="https://github.com/DagneMan123"><img src="https://avatars.githubusercontent.com/u/205430307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DagneMan123"><b>dagne aydenfu</b></a><br><sub>&#64;DagneMan123</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">27</td>
-<td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">136</td>

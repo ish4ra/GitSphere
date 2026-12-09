@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 05 Dec 2026 | <a href="../data/AL.json">JSON</a> |
+| 🟡 Provisional | **33** | 06 Dec 2026 | <a href="../data/AL.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/deniscerri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniscerri/ytdlnis"><b>deniscerri/ytdlnis</b></a><br><sub>Full-featured audio/video downloader for Android using yt-dlp</sub></td>
-<td align="right"><b>11,447</b></td>
-<td align="right">557</td>
+<td align="right"><b>11,494</b></td>
+<td align="right">567</td>
 <td>Kotlin</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **452** | 30 Nov 2026 | <a href="../../data/developers/EC.json">JSON</a> |
+| 🟡 Provisional | **452** | 01 Dec 2026 | <a href="../../data/developers/EC.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Darkmux"><img src="https://avatars.githubusercontent.com/u/61121158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darkmux"><b>Darkmux</b></a><br><sub>&#64;Darkmux</sub></td>
-<td align="right"><b>1,545</b></td>
+<td align="right"><b>1,546</b></td>
 <td align="right">48</td>
 <td><sub>Ecuador</sub></td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/jxlarrea"><img src="https://avatars.githubusercontent.com/u/309902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jxlarrea"><b>Xavier Larrea</b></a><br><sub>&#64;jxlarrea</sub></td>
-<td align="right"><b>187</b></td>
+<td align="right"><b>188</b></td>
 <td align="right">32</td>
 <td><sub>Ecuador</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 30 Nov 2026 | <a href="../../data/developers/XK.json">JSON</a> |
+| 🟡 Provisional | **402** | 01 Dec 2026 | <a href="../../data/developers/XK.json">JSON</a> |
 
 </div>
 
@@ -653,378 +653,378 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/jetonr"><img src="https://avatars.githubusercontent.com/u/2385217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jetonr"><b>Jeton R.</b></a><br><sub>&#64;jetonr</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">14</td>
+<td><sub>Prishtina, Kosovo</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/tnt-freskim-veliu"><img src="https://avatars.githubusercontent.com/u/74197546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tnt-freskim-veliu"><b>Freskim Veliu</b></a><br><sub>&#64;tnt-freskim-veliu</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">8</td>
 <td><sub>Pristina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/mentorkadriu"><img src="https://avatars.githubusercontent.com/u/7710840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mentorkadriu"><b>Mentor Kadriu</b></a><br><sub>&#64;mentorkadriu</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">69</td>
 <td><sub>Prishtine, Republic of Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/dhurataK"><img src="https://avatars.githubusercontent.com/u/16906679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhurataK"><b>Dhurata Kamberi</b></a><br><sub>&#64;dhurataK</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">42</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/amiraliuks"><img src="https://avatars.githubusercontent.com/u/82006623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amiraliuks"><b>Amir Aliu</b></a><br><sub>&#64;amiraliuks</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">32</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/klajdi-g"><img src="https://avatars.githubusercontent.com/u/115544942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klajdi-g"><b>KlajdixGashi</b></a><br><sub>&#64;klajdi-g</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">27</td>
 <td><sub>Prishtinë,Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Leka74"><img src="https://avatars.githubusercontent.com/u/791494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leka74"><b>Lekë Dobruna</b></a><br><sub>&#64;Leka74</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">27</td>
 <td><sub>Pristina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/341"><img src="https://avatars.githubusercontent.com/u/227199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/341"><b>Eroll Maxhuni</b></a><br><sub>&#64;341</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">25</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Enesjashari"><img src="https://avatars.githubusercontent.com/u/93095569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Enesjashari"><b>Enes</b></a><br><sub>&#64;Enesjashari</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">23</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/huseink"><img src="https://avatars.githubusercontent.com/u/39205453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseink"><b>Husein Kantarci</b></a><br><sub>&#64;huseink</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">17</td>
 <td><sub>Prizren / Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/arionitmisini"><img src="https://avatars.githubusercontent.com/u/32595104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arionitmisini"><b>Arionit Misini</b></a><br><sub>&#64;arionitmisini</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">16</td>
 <td><sub>Kosovo, Gjilan</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><a href="https://github.com/endritvitija"><img src="https://avatars.githubusercontent.com/u/20324575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/endritvitija"><b>Endrit Vitija</b></a><br><sub>&#64;endritvitija</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">14</td>
 <td><sub>Prishtinë, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><a href="https://github.com/gdavud"><img src="https://avatars.githubusercontent.com/u/82092605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdavud"><b>davud</b></a><br><sub>&#64;gdavud</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">13</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><a href="https://github.com/AlbertiDev"><img src="https://avatars.githubusercontent.com/u/22911003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlbertiDev"><b>Albert Bytyçi</b></a><br><sub>&#64;AlbertiDev</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">6</td>
 <td><sub>Pristina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><a href="https://github.com/Jertt"><img src="https://avatars.githubusercontent.com/u/99461163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jertt"><b>Jeart Thaqi</b></a><br><sub>&#64;Jertt</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">4</td>
 <td><sub>Pristina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">106</td>
 <td><a href="https://github.com/OsmanBytyqi"><img src="https://avatars.githubusercontent.com/u/75097365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OsmanBytyqi"><b>OsmanBytyqi</b></a><br><sub>&#64;OsmanBytyqi</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">33</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">106</td>
+<td align="right">107</td>
 <td><a href="https://github.com/samushi"><img src="https://avatars.githubusercontent.com/u/3842345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samushi"><b>Sami Maxhuni</b></a><br><sub>&#64;samushi</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">30</td>
 <td><sub>Mitrovice, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><a href="https://github.com/EnisHalimi"><img src="https://avatars.githubusercontent.com/u/18490051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EnisHalimi"><b>Enis Halimi</b></a><br><sub>&#64;EnisHalimi</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">19</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">108</td>
+<td align="right">109</td>
 <td><a href="https://github.com/siboraberishaa"><img src="https://avatars.githubusercontent.com/u/137489294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siboraberishaa"><b>Sibora Berisha</b></a><br><sub>&#64;siboraberishaa</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">18</td>
 <td><sub>Prizren, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">109</td>
+<td align="right">110</td>
 <td><a href="https://github.com/lindritkrasniqi"><img src="https://avatars.githubusercontent.com/u/51048091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lindritkrasniqi"><b>Lindrit Krasniqi</b></a><br><sub>&#64;lindritkrasniqi</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">17</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">110</td>
+<td align="right">111</td>
 <td><a href="https://github.com/shuajbmemaa"><img src="https://avatars.githubusercontent.com/u/118927891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shuajbmemaa"><b>Shuajb Mema</b></a><br><sub>&#64;shuajbmemaa</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">12</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><a href="https://github.com/DrinVitia"><img src="https://avatars.githubusercontent.com/u/117443499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrinVitia"><b>Drin Vitia</b></a><br><sub>&#64;DrinVitia</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">6</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><a href="https://github.com/gentrithalili1"><img src="https://avatars.githubusercontent.com/u/21342752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gentrithalili1"><b>Gentrit Halili</b></a><br><sub>&#64;gentrithalili1</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">6</td>
 <td><sub>Pristina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><a href="https://github.com/argtonzekaj"><img src="https://avatars.githubusercontent.com/u/67820485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/argtonzekaj"><b>Argton Zekaj</b></a><br><sub>&#64;argtonzekaj</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">4</td>
 <td><sub>Pristina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">114</td>
+<td align="right">115</td>
 <td><a href="https://github.com/rijadbivolaku"><img src="https://avatars.githubusercontent.com/u/35422994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rijadbivolaku"><b>Rijad Bivolaku</b></a><br><sub>&#64;rijadbivolaku</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">4</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">115</td>
+<td align="right">116</td>
 <td><a href="https://github.com/shpetimselaci"><img src="https://avatars.githubusercontent.com/u/23242179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shpetimselaci"><b>Shpetim Selaci</b></a><br><sub>&#64;shpetimselaci</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">37</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">116</td>
+<td align="right">117</td>
 <td><a href="https://github.com/zymrytekabashi"><img src="https://avatars.githubusercontent.com/u/25884164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zymrytekabashi"><b>Zuma</b></a><br><sub>&#64;zymrytekabashi</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">26</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">117</td>
+<td align="right">118</td>
 <td><a href="https://github.com/EltonPajaziti"><img src="https://avatars.githubusercontent.com/u/121615151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EltonPajaziti"><b>EltonPajaziti</b></a><br><sub>&#64;EltonPajaziti</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">18</td>
 <td><sub>Mitrovica, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">118</td>
+<td align="right">119</td>
 <td><a href="https://github.com/bonin1"><img src="https://avatars.githubusercontent.com/u/74800501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonin1"><b>Bonin Ferizi</b></a><br><sub>&#64;bonin1</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">12</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">119</td>
+<td align="right">120</td>
 <td><a href="https://github.com/fisnik97"><img src="https://avatars.githubusercontent.com/u/81527593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fisnik97"><b>Fisnik</b></a><br><sub>&#64;fisnik97</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">9</td>
 <td><sub>Prishtine, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">120</td>
+<td align="right">121</td>
 <td><a href="https://github.com/shubi06"><img src="https://avatars.githubusercontent.com/u/96589930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shubi06"><b>Shuajb Bunjaku</b></a><br><sub>&#64;shubi06</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">9</td>
 <td><sub>Gjilan, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">122</td>
 <td><a href="https://github.com/erzaosmani"><img src="https://avatars.githubusercontent.com/u/94173748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erzaosmani"><b>Erza Osmani</b></a><br><sub>&#64;erzaosmani</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">5</td>
 <td><sub>Pristina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><a href="https://github.com/ErvinBehxheti"><img src="https://avatars.githubusercontent.com/u/94991585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErvinBehxheti"><b>Ervin Behxheti</b></a><br><sub>&#64;ErvinBehxheti</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">62</td>
 <td><sub>Mitrovice, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">123</td>
+<td align="right">124</td>
 <td><a href="https://github.com/fiskryeziu"><img src="https://avatars.githubusercontent.com/u/64495368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fiskryeziu"><b>fiskryeziu</b></a><br><sub>&#64;fiskryeziu</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">35</td>
 <td><sub>Prizren, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">124</td>
+<td align="right">125</td>
 <td><a href="https://github.com/besartakurtaj"><img src="https://avatars.githubusercontent.com/u/93934264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/besartakurtaj"><b>Besarta Kurtaj</b></a><br><sub>&#64;besartakurtaj</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">24</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">125</td>
+<td align="right">126</td>
 <td><a href="https://github.com/lendk"><img src="https://avatars.githubusercontent.com/u/10442173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lendk"><b>Lend</b></a><br><sub>&#64;lendk</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">24</td>
 <td><sub>Kosovo Prishtina</sub></td>
 </tr>
 <tr>
-<td align="right">126</td>
+<td align="right">127</td>
 <td><a href="https://github.com/innovationslabkosovo"><img src="https://avatars.githubusercontent.com/u/533066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innovationslabkosovo"><b>Innovations Lab Kosovo</b></a><br><sub>&#64;innovationslabkosovo</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">11</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">127</td>
+<td align="right">128</td>
 <td><a href="https://github.com/artinrexhepii"><img src="https://avatars.githubusercontent.com/u/66282654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artinrexhepii"><b>Artin Rexhepi</b></a><br><sub>&#64;artinrexhepii</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">13</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">128</td>
+<td align="right">129</td>
 <td><a href="https://github.com/ArditBeqiraj"><img src="https://avatars.githubusercontent.com/u/185199828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArditBeqiraj"><b>Ardit Beqiraj</b></a><br><sub>&#64;ArditBeqiraj</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">10</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><a href="https://github.com/Artan-Hysenaj"><img src="https://avatars.githubusercontent.com/u/73657387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Artan-Hysenaj"><b>Artan Hysenaj</b></a><br><sub>&#64;Artan-Hysenaj</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">10</td>
 <td><sub>Peja, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">130</td>
+<td align="right">131</td>
 <td><a href="https://github.com/fdomgjoni99"><img src="https://avatars.githubusercontent.com/u/89722818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fdomgjoni99"><b>Florian Domgjoni</b></a><br><sub>&#64;fdomgjoni99</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">10</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">131</td>
+<td align="right">132</td>
 <td><a href="https://github.com/AGegaj"><img src="https://avatars.githubusercontent.com/u/27575027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AGegaj"><b>Avdirrahman Gegaj</b></a><br><sub>&#64;AGegaj</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">132</td>
+<td align="right">133</td>
 <td><a href="https://github.com/dionmulaj"><img src="https://avatars.githubusercontent.com/u/97414583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dionmulaj"><b>Dion Mulaj</b></a><br><sub>&#64;dionmulaj</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">133</td>
+<td align="right">134</td>
 <td><a href="https://github.com/matrixleo"><img src="https://avatars.githubusercontent.com/u/73724759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matrixleo"><b>Leon Berisha</b></a><br><sub>&#64;matrixleo</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">134</td>
+<td align="right">135</td>
 <td><a href="https://github.com/ndriqa"><img src="https://avatars.githubusercontent.com/u/32796182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndriqa"><b>Ndriçim Rrahmani</b></a><br><sub>&#64;ndriqa</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
 <td><sub>Gjilan, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">135</td>
+<td align="right">136</td>
 <td><a href="https://github.com/ADerguti"><img src="https://avatars.githubusercontent.com/u/108687620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ADerguti"><b>Arbon Derguti</b></a><br><sub>&#64;ADerguti</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">136</td>
+<td align="right">137</td>
 <td><a href="https://github.com/Gennttii"><img src="https://avatars.githubusercontent.com/u/3110966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gennttii"><b>Genti</b></a><br><sub>&#64;Gennttii</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">41</td>
 <td><sub>Republic of Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">137</td>
+<td align="right">138</td>
 <td><a href="https://github.com/L3on06"><img src="https://avatars.githubusercontent.com/u/96975503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/L3on06"><b>L3on06</b></a><br><sub>&#64;L3on06</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">36</td>
 <td><sub>Kosovo, Gjilan</sub></td>
 </tr>
 <tr>
-<td align="right">138</td>
+<td align="right">139</td>
 <td><a href="https://github.com/majlindavdylaj"><img src="https://avatars.githubusercontent.com/u/50632559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majlindavdylaj"><b>Majlind Avdylaj</b></a><br><sub>&#64;majlindavdylaj</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">29</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">139</td>
+<td align="right">140</td>
 <td><a href="https://github.com/Jettonn"><img src="https://avatars.githubusercontent.com/u/47090497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jettonn"><b>Jeton Korenica</b></a><br><sub>&#64;Jettonn</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">22</td>
 <td><sub>Mitrovica, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">140</td>
+<td align="right">141</td>
 <td><a href="https://github.com/engjellhas"><img src="https://avatars.githubusercontent.com/u/57192274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engjellhas"><b>Engjëll</b></a><br><sub>&#64;engjellhas</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">21</td>
 <td><sub>Prishtine, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">141</td>
+<td align="right">142</td>
 <td><a href="https://github.com/artshllk"><img src="https://avatars.githubusercontent.com/u/77685827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artshllk"><b>artshllaku</b></a><br><sub>&#64;artshllk</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">15</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">142</td>
+<td align="right">143</td>
 <td><a href="https://github.com/Fatonxhema"><img src="https://avatars.githubusercontent.com/u/59585767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fatonxhema"><b>Faton Xhema</b></a><br><sub>&#64;Fatonxhema</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">14</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">143</td>
-<td><a href="https://github.com/gegedobruna"><img src="https://avatars.githubusercontent.com/u/153127699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gegedobruna"><b>Gegë Dobruna</b></a><br><sub>&#64;gegedobruna</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">14</td>
-<td><sub>Prishtina, Kosovo</sub></td>
-</tr>
-<tr>
 <td align="right">144</td>
-<td><a href="https://github.com/jetonr"><img src="https://avatars.githubusercontent.com/u/2385217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jetonr"><b>Jeton R.</b></a><br><sub>&#64;jetonr</sub></td>
+<td><a href="https://github.com/gegedobruna"><img src="https://avatars.githubusercontent.com/u/153127699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gegedobruna"><b>Gegë Dobruna</b></a><br><sub>&#64;gegedobruna</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">14</td>
 <td><sub>Prishtina, Kosovo</sub></td>
@@ -1157,80 +1157,80 @@
 </tr>
 <tr>
 <td align="right">163</td>
+<td><a href="https://github.com/hylianfin"><img src="https://avatars.githubusercontent.com/u/167717853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hylianfin"><b>R.paco</b></a><br><sub>&#64;hylianfin</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">27</td>
+<td><sub>Kosovo</sub></td>
+</tr>
+<tr>
+<td align="right">164</td>
 <td><a href="https://github.com/drinorberisha"><img src="https://avatars.githubusercontent.com/u/72041569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drinorberisha"><b>Drinor Berisha</b></a><br><sub>&#64;drinorberisha</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">22</td>
 <td><sub>Pristina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">164</td>
+<td align="right">165</td>
 <td><a href="https://github.com/arbershabani97"><img src="https://avatars.githubusercontent.com/u/20203898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arbershabani97"><b>Arbër Shabani</b></a><br><sub>&#64;arbershabani97</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">15</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">165</td>
+<td align="right">166</td>
 <td><a href="https://github.com/eriDev1"><img src="https://avatars.githubusercontent.com/u/99198496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eriDev1"><b>Erind Avdiu</b></a><br><sub>&#64;eriDev1</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">10</td>
 <td><sub>Ferizaj, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">166</td>
+<td align="right">167</td>
 <td><a href="https://github.com/ARushiti"><img src="https://avatars.githubusercontent.com/u/58309158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ARushiti"><b>ARushiti</b></a><br><sub>&#64;ARushiti</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">9</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">167</td>
+<td align="right">168</td>
 <td><a href="https://github.com/Guri-Sokoli"><img src="https://avatars.githubusercontent.com/u/47700849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Guri-Sokoli"><b>Guri Sokoli</b></a><br><sub>&#64;Guri-Sokoli</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">9</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">168</td>
+<td align="right">169</td>
 <td><a href="https://github.com/KushtrimShabani"><img src="https://avatars.githubusercontent.com/u/63112533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KushtrimShabani"><b>Kushtrim Shabani</b></a><br><sub>&#64;KushtrimShabani</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">9</td>
 <td><sub>Prishtine , Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">169</td>
+<td align="right">170</td>
 <td><a href="https://github.com/AltinaSaraci"><img src="https://avatars.githubusercontent.com/u/159806683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AltinaSaraci"><b>Altina</b></a><br><sub>&#64;AltinaSaraci</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">170</td>
+<td align="right">171</td>
 <td><a href="https://github.com/agonix"><img src="https://avatars.githubusercontent.com/u/7068470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agonix"><b>agonix</b></a><br><sub>&#64;agonix</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">171</td>
+<td align="right">172</td>
 <td><a href="https://github.com/diion-berisha"><img src="https://avatars.githubusercontent.com/u/90193172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diion-berisha"><b>Dion Berisha</b></a><br><sub>&#64;diion-berisha</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">172</td>
+<td align="right">173</td>
 <td><a href="https://github.com/berksunduri"><img src="https://avatars.githubusercontent.com/u/55763685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berksunduri"><b>Berk Sunduri</b></a><br><sub>&#64;berksunduri</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">50</td>
 <td><sub>Prizren/Kosovo</sub></td>
-</tr>
-<tr>
-<td align="right">173</td>
-<td><a href="https://github.com/hylianfin"><img src="https://avatars.githubusercontent.com/u/167717853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hylianfin"><b>R.paco</b></a><br><sub>&#64;hylianfin</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">26</td>
-<td><sub>Kosovo</sub></td>
 </tr>
 <tr>
 <td align="right">174</td>
@@ -1276,24 +1276,24 @@
 </tr>
 <tr>
 <td align="right">180</td>
+<td><a href="https://github.com/EdisonAlushaj"><img src="https://avatars.githubusercontent.com/u/96665518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdisonAlushaj"><b>Edison Alushaj</b></a><br><sub>&#64;EdisonAlushaj</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">15</td>
+<td><sub>Istok, Kosovo</sub></td>
+</tr>
+<tr>
+<td align="right">181</td>
 <td><a href="https://github.com/gentiang"><img src="https://avatars.githubusercontent.com/u/74708192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gentiang"><b>Gentian Gashi</b></a><br><sub>&#64;gentiang</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">15</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">181</td>
+<td align="right">182</td>
 <td><a href="https://github.com/ArlindXh"><img src="https://avatars.githubusercontent.com/u/19508764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArlindXh"><b>Arlind</b></a><br><sub>&#64;ArlindXh</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">14</td>
 <td><sub>Kosovo</sub></td>
-</tr>
-<tr>
-<td align="right">182</td>
-<td><a href="https://github.com/EdisonAlushaj"><img src="https://avatars.githubusercontent.com/u/96665518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdisonAlushaj"><b>Edison Alushaj</b></a><br><sub>&#64;EdisonAlushaj</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">14</td>
-<td><sub>Istok, Kosovo</sub></td>
 </tr>
 <tr>
 <td align="right">183</td>

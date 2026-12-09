@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 01 Dec 2026 | <a href="../../data/contributors/YT.json">JSON</a> |
+| 🟡 Provisional | **18** | 02 Dec 2026 | <a href="../../data/contributors/YT.json">JSON</a> |
 
 </div>
 
@@ -89,8 +89,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/bacardeveloper"><img src="https://avatars.githubusercontent.com/u/63006659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bacardeveloper"><b>niwradCodera</b></a><br><sub>&#64;bacardeveloper · 8 followers</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">15</td>
+<td align="right"><b>20</b></td>
+<td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

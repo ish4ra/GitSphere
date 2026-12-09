@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **45** | 05 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
+| 🟡 Provisional | **47** | 06 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
 
 </div>
 
@@ -151,7 +151,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/MMGIS"><b>NASA-AMMOS/MMGIS</b></a><br><sub>Multi-Mission Geographic Information System - A Web-based Mapping and Spatial Data Infrastructure for Earth, Lunar and…</sub></td>
 <td align="right"><b>242</b></td>
-<td align="right">86</td>
+<td align="right">87</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -336,6 +336,20 @@
 <td align="right">30</td>
 <td>HTML</td>
 </tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/lykmapipo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lykmapipo/mongoose-gridfs"><b>lykmapipo/mongoose-gridfs</b></a><br><sub>mongoose gridfs on top of new gridfs api</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">41</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/nasa-gibs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nasa-gibs/mrf"><b>nasa-gibs/mrf</b></a><br><sub>GDAL-compatible file format driver designed for fast access to imagery</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">23</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -344,7 +358,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 94 stars; 45 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 91 stars; 47 attributed candidates are tracked.
 - 77 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

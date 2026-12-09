@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **412** | 30 Nov 2026 | <a href="../../data/developers/SN.json">JSON</a> |
+| 🟡 Provisional | **412** | 01 Dec 2026 | <a href="../../data/developers/SN.json">JSON</a> |
 
 </div>
 
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/iib0011"><img src="https://avatars.githubusercontent.com/u/58892076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iib0011"><b>Ibrahima G. Coulibaly</b></a><br><sub>&#64;iib0011</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">60</td>
 <td><sub>Senegal</sub></td>
 </tr>
@@ -366,17 +366,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/mmbaye"><img src="https://avatars.githubusercontent.com/u/10470281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmbaye"><b>Modou Mbaye</b></a><br><sub>&#64;mmbaye</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">73</td>
+<td><sub>Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/abdouaziz"><img src="https://avatars.githubusercontent.com/u/39220574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdouaziz"><b>Abdou Aziz Diop</b></a><br><sub>&#64;abdouaziz</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">71</td>
 <td><sub>Dakar - Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/mmbaye"><img src="https://avatars.githubusercontent.com/u/10470281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmbaye"><b>Modou Mbaye</b></a><br><sub>&#64;mmbaye</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">72</td>
-<td><sub>Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -394,17 +394,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/mouhamedsylla"><img src="https://avatars.githubusercontent.com/u/84444144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouhamedsylla"><b>Mouhamed Sylla</b></a><br><sub>&#64;mouhamedsylla</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">72</td>
+<td><sub>Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/bayethiernodiop"><img src="https://avatars.githubusercontent.com/u/11850258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayethiernodiop"><b>Thierno Ibrahima DIOP</b></a><br><sub>&#64;bayethiernodiop</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">67</td>
 <td><sub>Dakar, Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/mouhamedsylla"><img src="https://avatars.githubusercontent.com/u/84444144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouhamedsylla"><b>Mouhamed Sylla</b></a><br><sub>&#64;mouhamedsylla</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">72</td>
-<td><sub>Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -1159,7 +1159,7 @@
 <td align="right">163</td>
 <td><a href="https://github.com/BounAbdallah"><img src="https://avatars.githubusercontent.com/u/99214329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BounAbdallah"><b>Bouna Bin Abdallah Dramé</b></a><br><sub>&#64;BounAbdallah</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">74</td>
+<td align="right">77</td>
 <td><sub>Dakar, SENEGAL</sub></td>
 </tr>
 <tr>

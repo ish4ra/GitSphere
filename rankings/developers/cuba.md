@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 30 Nov 2026 | <a href="../../data/developers/CU.json">JSON</a> |
+| 🟡 Provisional | **399** | 01 Dec 2026 | <a href="../../data/developers/CU.json">JSON</a> |
 
 </div>
 
@@ -597,31 +597,31 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/dvalba"><img src="https://avatars.githubusercontent.com/u/101652936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvalba"><b>David Alba</b></a><br><sub>&#64;dvalba</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">23</td>
-<td><sub>Havana, Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/melisapo"><img src="https://avatars.githubusercontent.com/u/129457523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melisapo"><b>melisapo ᯓ★</b></a><br><sub>&#64;melisapo</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">15</td>
 <td><sub>Matanzas, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/JavierMarrero"><img src="https://avatars.githubusercontent.com/u/53576341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JavierMarrero"><b>Javier Marrero</b></a><br><sub>&#64;JavierMarrero</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">8</td>
 <td><sub>Havana, Cuba.</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/JalexCode"><img src="https://avatars.githubusercontent.com/u/78095527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JalexCode"><b>Javier Alejandro</b></a><br><sub>&#64;JalexCode</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">53</td>
 <td><sub>Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/dvalba"><img src="https://avatars.githubusercontent.com/u/101652936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvalba"><b>David Alba</b></a><br><sub>&#64;dvalba</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">23</td>
+<td><sub>Havana, Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>

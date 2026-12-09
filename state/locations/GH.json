@@ -6,9 +6,9 @@
 "terms": {"count":107,"fingerprint":"107:ddf42995"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Ghana","kind":"users","queue":[{"metric":[0,381],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T02:57:18.458Z","stats":{"splits":18,"leaves":18,"pages":18}},
+"active": {"term":"Ghana","kind":"users","queue":[{"metric":[0,95],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T02:57:18.458Z","stats":{"splits":20,"leaves":20,"pages":22}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":36,"pages":18,"accounts":11},
+"stats": {"requests":42,"pages":22,"accounts":157},
 "updatedAt": "2026-11-23T02:57:18.458Z"
 }

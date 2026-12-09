@@ -7,11 +7,11 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
 "coverage": {"basis":"partial","cutoffStars":100,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":101,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":104,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNTAzMjQxNTk=","name":"scc","nameWithOwner":"Ziyadsk/scc","url":"https://github.com/Ziyadsk/scc","description":"An Offline cheat sheet and a quick reference command line tool for HTML, CSS and JS .","stars":123,"forks":14,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2018-09-25T20:18:29Z","pushedAt":"2020-05-02T07:39:50Z","archived":false,"owner":{"login":"Ziyadsk","name":"Ziyad","type":"User","url":"https://github.com/Ziyadsk","location":"Nouakchott, Mauritania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
+  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNTAzMjQxNTk=","name":"scc","nameWithOwner":"Ziyadsk/scc","url":"https://github.com/Ziyadsk/scc","description":"An Offline cheat sheet and a quick reference command line tool for HTML, CSS and JS .","stars":123,"forks":14,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2018-09-25T20:18:29Z","pushedAt":"2020-05-02T07:39:50Z","archived":false,"owner":{"login":"Ziyadsk","name":"Ziyad","type":"User","url":"https://github.com/Ziyadsk","location":"Nouakchott, Mauritania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-09"},
   {"rank":2,"id":"R_kgDOQxSGMw","name":"laravel-deadlock","nameWithOwner":"medmahmoudhdaya/laravel-deadlock","url":"https://github.com/medmahmoudhdaya/laravel-deadlock","description":"Make temporary Laravel workarounds expire and fail CI when ignored.","stars":100,"forks":2,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2025-12-30T17:33:53Z","pushedAt":"2026-11-14T19:39:31Z","archived":false,"owner":{"login":"medmahmoudhdaya","name":"med mahmoud hdaya","type":"User","url":"https://github.com/medmahmoudhdaya","location":"nouakchott mauritania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-07"}
 ],
-"contentHash": "cfacfbcaf13b1e2a",
-"updatedAt": "2026-12-07T12:11:36.172Z",
-"verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-07T12:11:36.172Z"
+"contentHash": "8df4e29e430eb701",
+"updatedAt": "2026-12-09T00:49:36.339Z",
+"verifiedOn": "2026-12-07",
+"generatedAt": "2026-12-09T00:49:36.339Z"
 }

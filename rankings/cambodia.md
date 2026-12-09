@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 05 Dec 2026 | <a href="../data/KH.json">JSON</a> |
+| 🟡 Provisional | **35** | 06 Dec 2026 | <a href="../data/KH.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/lim-anggun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lim-anggun/FgSegNet"><b>lim-anggun/FgSegNet</b></a><br><sub>FgSegNet: Foreground Segmentation Network, Foreground Segmentation Using Convolutional Neural Networks for Multiscale F…</sub></td>
 <td align="right"><b>249</b></td>
-<td align="right">73</td>
+<td align="right">72</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -252,6 +252,20 @@
 <td align="right">25</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/hourmeng12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hourmeng12/invoice-generator"><b>hourmeng12/invoice-generator</b></a><br><sub>A Web Application generates Invoices as PDFs to your device using html-to-image and jsPDF.</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">29</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/aramvisser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aramvisser/bulma-steps"><b>aramvisser/bulma-steps</b></a> <sub>archived</sub><br><sub>Steps component for bulma.io</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">25</td>
+<td>HTML</td>
+</tr>
 </tbody>
 </table>
 
@@ -260,7 +274,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 93 stars; 33 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 91 stars; 35 attributed candidates are tracked.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

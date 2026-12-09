@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 05 Dec 2026 | <a href="../data/PA.json">JSON</a> |
+| 🟡 Provisional | **17** | 06 Dec 2026 | <a href="../data/PA.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/vAPI-Network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vAPI-Network/vapi-network"><b>vAPI-Network/vapi-network</b></a><br><sub>Buyer-controlled client for x402 API payments in USDC on Base.</sub></td>
-<td align="right"><b>6,225</b></td>
-<td align="right">216</td>
+<td align="right"><b>6,309</b></td>
+<td align="right">232</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -133,6 +133,13 @@
 <td align="right">48</td>
 <td>CMake</td>
 </tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/muniter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muniter/halinuxcompanion"><b>muniter/halinuxcompanion</b></a><br><sub>HomeAssistant Linux Companion</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -141,7 +148,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 96 stars; 16 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 92 stars; 17 attributed candidates are tracked.
 - **Location discovery:** term 0 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

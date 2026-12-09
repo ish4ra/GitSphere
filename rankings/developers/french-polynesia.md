@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **144** | 30 Nov 2026 | <a href="../../data/developers/PF.json">JSON</a> |
+| 🟡 Provisional | **144** | 01 Dec 2026 | <a href="../../data/developers/PF.json">JSON</a> |
 
 </div>
 
@@ -53,7 +53,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/aneopsy"><img src="https://avatars.githubusercontent.com/u/1937813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aneopsy"><b>AneoPsy</b></a><br><sub>&#64;aneopsy</sub></td>
 <td align="right"><b>27</b></td>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><sub>Bora-bora</sub></td>
 </tr>
 <tr>

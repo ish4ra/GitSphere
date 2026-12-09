@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 05 Dec 2026 | <a href="../data/MQ.json">JSON</a> |
+| 🟡 Provisional | **1** | 09 Dec 2026 | <a href="../data/MQ.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/blazux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazux/qwen3.8-Flash-DGX"><b>blazux/qwen3.8-Flash-DGX</b></a><br><sub>recipe for running Qwen3.8-Flash-Next on a single DGX Spark</sub></td>
-<td align="right"><b>560</b></td>
+<td align="right"><b>563</b></td>
 <td align="right">77</td>
 <td>Python</td>
 </tr>
@@ -36,7 +36,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 560 stars; 1 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 563 stars; 1 attributed candidates are tracked.
 - 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 16 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -3,6 +3,6 @@
 "country": {"code":"MQ","name":"Martinique","slug":"martinique"},
 "count": 1,
 "repositories": [
-  {"id":"R_kgDOUFiidg","name":"blazux/qwen3.8-Flash-DGX","stars":560,"forks":77,"language":"Python","license":"NOASSERTION","description":"recipe for running Qwen3.8-Flash-Next on a single DGX Spark","archived":false,"createdAt":"2026-08-27T02:29:15Z","pushedAt":"2026-11-29T23:32:20Z","owner":{"id":"MDQ6VXNlcjE2NjM0NTkw","login":"blazux","type":"User","name":"Vincent B.","location":"Martinique"},"attribution":{"code":"MQ","confidence":"high","evidence":"explicit-country"},"seenAt":"2026-12-05T19:43:15.225Z","verifiedAt":"2026-12-05T19:43:15.225Z","cycle":1,"revalidatedAt":"2026-12-05T19:43:15.225Z"}
+  {"id":"R_kgDOUFiidg","name":"blazux/qwen3.8-Flash-DGX","stars":563,"forks":77,"language":"Python","license":"NOASSERTION","description":"recipe for running Qwen3.8-Flash-Next on a single DGX Spark","archived":false,"createdAt":"2026-08-27T02:29:15Z","pushedAt":"2026-11-29T23:32:20Z","owner":{"id":"MDQ6VXNlcjE2NjM0NTkw","login":"blazux","type":"User","name":"Vincent B.","location":"Martinique"},"attribution":{"code":"MQ","confidence":"high","evidence":"explicit-country"},"seenAt":"2026-12-09T00:37:54.945Z","verifiedAt":"2026-12-09T00:37:54.945Z","cycle":1,"revalidatedAt":"2026-12-09T00:37:54.945Z"}
 ]
 }

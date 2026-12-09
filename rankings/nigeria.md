@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/NG.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/NG.json">JSON</a> |
 
 </div>
 
@@ -24,35 +24,35 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/colima"><b>abiosoft/colima</b></a><br><sub>Container runtimes on macOS (and Linux) with minimal setup</sub></td>
-<td align="right"><b>31,951</b></td>
-<td align="right">648</td>
+<td align="right"><b>31,985</b></td>
+<td align="right">653</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/libracoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libracoder/kiri"><b>libracoder/kiri</b></a><br><sub>Small, fast containers on macOS, Windows and Linux, plus free public links to share what you&#39;re running.</sub></td>
-<td align="right"><b>16,198</b></td>
-<td align="right">795</td>
+<td align="right"><b>16,791</b></td>
+<td align="right">828</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/tennc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tennc/webshell"><b>tennc/webshell</b></a><br><sub>This is a webshell open source project</sub></td>
-<td align="right"><b>10,815</b></td>
+<td align="right"><b>10,816</b></td>
 <td align="right">5,530</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/appcypher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appcypher/awesome-mcp-servers"><b>appcypher/awesome-mcp-servers</b></a> <sub>archived</sub><br><sub>Awesome MCP Servers - A curated list of Model Context Protocol servers</sub></td>
-<td align="right"><b>5,853</b></td>
-<td align="right">3,056</td>
+<td align="right"><b>5,855</b></td>
+<td align="right">3,125</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/cgzirim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cgzirim/seek-tune"><b>cgzirim/seek-tune</b></a><br><sub>An implementation of Shazam&#39;s song recognition algorithm.</sub></td>
-<td align="right"><b>5,606</b></td>
+<td align="right"><b>5,605</b></td>
 <td align="right">606</td>
 <td>Go</td>
 </tr>
@@ -277,7 +277,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/amirsanni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amirsanni/Mini-Inventory-and-Sales-Management-System"><b>amirsanni/Mini-Inventory-and-Sales-Management-System</b></a><br><sub>An Inventory and Sales Management System written in PHP (codeIgniter) with support for MySQL and Sqlite3 databases</sub></td>
 <td align="right"><b>563</b></td>
-<td align="right">279</td>
+<td align="right">278</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Youngestdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Youngestdev/fastapi-mongo"><b>Youngestdev/fastapi-mongo</b></a><br><sub>Template for building FastAPI applications with MongoDB.</sub></td>
-<td align="right"><b>544</b></td>
+<td align="right"><b>543</b></td>
 <td align="right">98</td>
 <td>Python</td>
 </tr>
@@ -556,7 +556,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/dharmelolar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dharmelolar/technical-writing-resources"><b>dharmelolar/technical-writing-resources</b></a><br><sub>A compilation of technical writing resources</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">59</td>
 <td>—</td>
 </tr>

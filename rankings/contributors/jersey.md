@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 01 Dec 2026 | <a href="../../data/contributors/JE.json">JSON</a> |
+| 🟡 Provisional | **19** | 02 Dec 2026 | <a href="../../data/contributors/JE.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>01 Dec 2025</b> to <b>01 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,11 +26,11 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/rhoopr"><img src="https://avatars.githubusercontent.com/u/239364548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhoopr"><b>Rob Hooper</b></a><br><sub>&#64;rhoopr · 3 followers</sub></td>
-<td align="right"><b>1,650</b></td>
-<td align="right">510</td>
-<td align="right">688</td>
-<td align="right">95</td>
-<td align="right">332</td>
+<td align="right"><b>1,770</b></td>
+<td align="right">564</td>
+<td align="right">741</td>
+<td align="right">96</td>
+<td align="right">349</td>
 </tr>
 <tr>
 <td align="right">2</td>

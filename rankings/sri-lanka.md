@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/LK.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/LK.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralinojs"><b>neutralinojs/neutralinojs</b></a><br><sub>Portable and lightweight cross-platform desktop application development framework</sub></td>
-<td align="right"><b>8,705</b></td>
-<td align="right">561</td>
+<td align="right"><b>8,710</b></td>
+<td align="right">562</td>
 <td>C</td>
 </tr>
 <tr>
@@ -297,8 +297,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/All-Url-Uploader"><b>kalanakt/All-Url-Uploader</b></a><br><sub>A simple telegram Bot, Upload Media File&#124; video To telegram using the direct download link. (youtube, Mediafire, google…</sub></td>
-<td align="right"><b>538</b></td>
-<td align="right">1,093</td>
+<td align="right"><b>539</b></td>
+<td align="right">1,094</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **275** | 30 Nov 2026 | <a href="../../data/developers/BM.json">JSON</a> |
+| 🟡 Provisional | **275** | 01 Dec 2026 | <a href="../../data/developers/BM.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/raggi"><img src="https://avatars.githubusercontent.com/u/348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raggi"><b>James Tucker</b></a><br><sub>&#64;raggi</sub></td>
-<td align="right"><b>911</b></td>
+<td align="right"><b>912</b></td>
 <td align="right">206</td>
 <td><sub>California or Bermuda</sub></td>
 </tr>
@@ -947,31 +947,31 @@
 </tr>
 <tr>
 <td align="right">133</td>
-<td><a href="https://github.com/Polymath2603"><img src="https://avatars.githubusercontent.com/u/165208820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Polymath2603"><b>Full-Stack Scientist</b></a><br><sub>&#64;Polymath2603</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>Bermuda Triangle</sub></td>
-</tr>
-<tr>
-<td align="right">134</td>
 <td><a href="https://github.com/BertyBermuda"><img src="https://avatars.githubusercontent.com/u/133349848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BertyBermuda"><b>Berty</b></a><br><sub>&#64;BertyBermuda</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">135</td>
+<td align="right">134</td>
 <td><a href="https://github.com/cameronmoulder"><img src="https://avatars.githubusercontent.com/u/19811202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cameronmoulder"><b>Cameron L Moulder</b></a><br><sub>&#64;cameronmoulder</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">136</td>
+<td align="right">135</td>
 <td><a href="https://github.com/jdsmooth2j"><img src="https://avatars.githubusercontent.com/u/50536629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdsmooth2j"><b>Jariel Miral Dawa</b></a><br><sub>&#64;jdsmooth2j</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Bermuda</sub></td>
+</tr>
+<tr>
+<td align="right">136</td>
+<td><a href="https://github.com/Polymath2603"><img src="https://avatars.githubusercontent.com/u/165208820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Polymath2603"><b>Full-Stack Scientist</b></a><br><sub>&#64;Polymath2603</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">7</td>
+<td><sub>Bermuda Triangle</sub></td>
 </tr>
 <tr>
 <td align="right">137</td>

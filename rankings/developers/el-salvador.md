@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **460** | 30 Nov 2026 | <a href="../../data/developers/SV.json">JSON</a> |
+| 🟡 Provisional | **460** | 01 Dec 2026 | <a href="../../data/developers/SV.json">JSON</a> |
 
 </div>
 
@@ -828,31 +828,31 @@
 </tr>
 <tr>
 <td align="right">116</td>
-<td><a href="https://github.com/ricardo1604"><img src="https://avatars.githubusercontent.com/u/11464352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricardo1604"><b>Ricard0 Sosa</b></a><br><sub>&#64;ricardo1604</sub></td>
+<td><a href="https://github.com/ever012"><img src="https://avatars.githubusercontent.com/u/74311209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ever012"><b>Ever Enrique Castellon Mazariego</b></a><br><sub>&#64;ever012</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">23</td>
 <td><sub>San Salvador, El Salvador</sub></td>
 </tr>
 <tr>
 <td align="right">117</td>
+<td><a href="https://github.com/ricardo1604"><img src="https://avatars.githubusercontent.com/u/11464352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricardo1604"><b>Ricard0 Sosa</b></a><br><sub>&#64;ricardo1604</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">23</td>
+<td><sub>San Salvador, El Salvador</sub></td>
+</tr>
+<tr>
+<td align="right">118</td>
 <td><a href="https://github.com/ale02code"><img src="https://avatars.githubusercontent.com/u/114704469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ale02code"><b>Christopher Chacon</b></a><br><sub>&#64;ale02code</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">22</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">118</td>
+<td align="right">119</td>
 <td><a href="https://github.com/blen7777"><img src="https://avatars.githubusercontent.com/u/22939570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blen7777"><b>Ruben Lopez</b></a><br><sub>&#64;blen7777</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">22</td>
 <td><sub>El Salvador</sub></td>
-</tr>
-<tr>
-<td align="right">119</td>
-<td><a href="https://github.com/ever012"><img src="https://avatars.githubusercontent.com/u/74311209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ever012"><b>Ever Enrique Castellon Mazariego</b></a><br><sub>&#64;ever012</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">22</td>
-<td><sub>San Salvador, El Salvador</sub></td>
 </tr>
 <tr>
 <td align="right">120</td>

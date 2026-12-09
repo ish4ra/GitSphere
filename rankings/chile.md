@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/CL.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/CL.json">JSON</a> |
 
 </div>
 
@@ -318,21 +318,21 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/maria-rcks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maria-rcks/t1code"><b>maria-rcks/t1code</b></a><br><sub>T3Code, but in your terminal</sub></td>
-<td align="right"><b>560</b></td>
+<td align="right"><b>563</b></td>
 <td align="right">48</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/iiroak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iiroak/Kindle-Filler-Disk"><b>iiroak/Kindle-Filler-Disk</b></a></td>
-<td align="right"><b>552</b></td>
+<td align="right"><b>555</b></td>
 <td align="right">39</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/richonguzman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/richonguzman/LoRa_APRS_iGate"><b>richonguzman/LoRa&#95;APRS&#95;iGate</b></a><br><sub>LoRa APRS iGATE for ESP32 Based Board with Rx + Tx capabilities</sub></td>
-<td align="right"><b>541</b></td>
+<td align="right"><b>543</b></td>
 <td align="right">164</td>
 <td>C++</td>
 </tr>

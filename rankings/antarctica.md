@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/AQ.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/AQ.json">JSON</a> |
 
 </div>
 
@@ -24,36 +24,36 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Marlin"><b>MarlinFirmware/Marlin</b></a><br><sub>Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers. Marlin supports all commo…</sub></td>
-<td align="right"><b>17,698</b></td>
-<td align="right">19,727</td>
+<td align="right"><b>17,707</b></td>
+<td align="right">19,726</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/single_file_libs"><b>r-lyeh/single&#95;file&#95;libs</b></a><br><sub>List of single-file C/C++ libraries, with emphasis on clause-less licenses.</sub></td>
-<td align="right"><b>10,045</b></td>
+<td align="right"><b>10,046</b></td>
 <td align="right">647</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite"><b>ublue-os/bazzite</b></a><br><sub>Bazzite makes gaming and everyday use smoother and simpler across desktop PCs, handhelds, tablets, and home theater PCs.</sub></td>
-<td align="right"><b>9,444</b></td>
-<td align="right">1,180</td>
+<td align="right"><b>9,460</b></td>
+<td align="right">1,185</td>
 <td>Just</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/rustformers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustformers/llm"><b>rustformers/llm</b></a> <sub>archived</sub><br><sub>&#91;Unmaintained, see README&#93; An ecosystem of Rust libraries for working with large language models</sub></td>
-<td align="right"><b>6,140</b></td>
+<td align="right"><b>6,138</b></td>
 <td align="right">379</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/FxEmbed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxEmbed/FxEmbed"><b>FxEmbed/FxEmbed</b></a><br><sub>Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and ot…</sub></td>
-<td align="right"><b>6,056</b></td>
-<td align="right">309</td>
+<td align="right"><b>6,086</b></td>
+<td align="right">310</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -171,29 +171,29 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/TerraFirmaGreg-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern"><b>TerraFirmaGreg-Team/Modpack-Modern</b></a><br><sub>An innovative modpack that contains GregTech and TerraFirmaCraft on 1.20.x.</sub></td>
-<td align="right"><b>570</b></td>
+<td align="right"><b>571</b></td>
 <td align="right">266</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/pygame-web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pygame-web/pygbag"><b>pygame-web/pygbag</b></a><br><sub>python and pygame wasm for everyone ( packager + test server + simulator )</sub></td>
-<td align="right"><b>528</b></td>
-<td align="right">59</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/v1"><b>r-lyeh/v1</b></a><br><sub>💎 3D game framework in C, v1.</sub></td>
-<td align="right"><b>528</b></td>
+<td align="right"><b>529</b></td>
 <td align="right">38</td>
 <td>C</td>
 </tr>
 <tr>
+<td align="right">24</td>
+<td><img src="https://github.com/pygame-web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pygame-web/pygbag"><b>pygame-web/pygbag</b></a><br><sub>python and pygame wasm for everyone ( packager + test server + simulator )</sub></td>
+<td align="right"><b>527</b></td>
+<td align="right">59</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">25</td>
 <td><img src="https://github.com/VMsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VMsec/ihoneyBakFileScan_Modify"><b>VMsec/ihoneyBakFileScan&#95;Modify</b></a><br><sub>批量网站备份文件扫描器，增加文件规则，优化内存占用</sub></td>
-<td align="right"><b>527</b></td>
-<td align="right">70</td>
+<td align="right"><b>525</b></td>
+<td align="right">69</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/pancake-swap-periphery"><b>pancakeswap/pancake-swap-periphery</b></a></td>
 <td align="right"><b>240</b></td>
-<td align="right">454</td>
+<td align="right">453</td>
 <td>Solidity</td>
 </tr>
 <tr>
@@ -500,7 +500,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/flate"><b>home-operations/flate</b></a><br><sub>Inflate, validate, and diff Flux resources ⇄</sub></td>
-<td align="right"><b>155</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">25</td>
 <td>Go</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 104 stars; 112 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 104 stars; 114 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

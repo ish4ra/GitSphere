@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 05 Dec 2026 | <a href="../data/AO.json">JSON</a> |
+| 🟡 Provisional | **10** | 06 Dec 2026 | <a href="../data/AO.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/kurogai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurogai/100-mitre-attack-projects"><b>kurogai/100-mitre-attack-projects</b></a><br><sub>Projects for security students and professionals</sub></td>
-<td align="right"><b>249</b></td>
+<td align="right"><b>250</b></td>
 <td align="right">36</td>
 <td>—</td>
 </tr>

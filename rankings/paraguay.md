@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 05 Dec 2026 | <a href="../data/PY.json">JSON</a> |
+| 🟡 Provisional | **34** | 06 Dec 2026 | <a href="../data/PY.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/PavelDoGreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PavelDoGreat/WebGL-Fluid-Simulation"><b>PavelDoGreat/WebGL-Fluid-Simulation</b></a><br><sub>Play with fluids in your browser (works even on mobile)</sub></td>
-<td align="right"><b>16,995</b></td>
-<td align="right">1,944</td>
+<td align="right"><b>17,006</b></td>
+<td align="right">1,942</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -121,17 +121,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><img src="https://github.com/Karlheinzniebuhr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karlheinzniebuhr/LiquidityMapperFast"><b>Karlheinzniebuhr/LiquidityMapperFast</b></a><br><sub>Free, open-source live liquidity heatmap, order book and footprint for Bitcoin and ~150 coins across 11 spot and perpet…</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">87</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><img src="https://github.com/mathiasgrimm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathiasgrimm/laravel-dot-env-gen"><b>mathiasgrimm/laravel-dot-env-gen</b></a> <sub>archived</sub><br><sub>generates a .env.gen file based on the existing project source code. Analises for not used .env variables and variables…</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">9</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><img src="https://github.com/Karlheinzniebuhr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karlheinzniebuhr/LiquidityMapperFast"><b>Karlheinzniebuhr/LiquidityMapperFast</b></a><br><sub>Free, open-source live liquidity heatmap, order book and footprint for Bitcoin and ~150 coins across 11 spot and perpet…</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">80</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>

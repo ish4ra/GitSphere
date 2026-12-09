@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **5** | 01 Dec 2026 | <a href="../../data/contributors/SX.json">JSON</a> |
+| 🟢 Published | **5** | 04 Dec 2026 | <a href="../../data/contributors/SX.json">JSON</a> |
 
 </div>
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 01 Dec 2026 | <a href="../../data/developers/FM.json">JSON</a> |
+| 🟡 Provisional | **27** | 02 Dec 2026 | <a href="../../data/developers/FM.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/MotherSphere"><img src="https://avatars.githubusercontent.com/u/235695427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MotherSphere"><b>MotherSphere</b></a><br><sub>&#64;MotherSphere</sub></td>
-<td align="right"><b>59</b></td>
+<td align="right"><b>58</b></td>
 <td align="right">74</td>
 <td><sub>Colony</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **45** | 01 Dec 2026 | <a href="../../data/developers/WS.json">JSON</a> |
+| 🟡 Provisional | **45** | 02 Dec 2026 | <a href="../../data/developers/WS.json">JSON</a> |
 
 </div>
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **64** | 05 Dec 2026 | <a href="../data/PR.json">JSON</a> |
+| 🟡 Provisional | **64** | 06 Dec 2026 | <a href="../data/PR.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/kryo"><b>EsotericSoftware/kryo</b></a><br><sub>Java binary serialization and cloning: fast, efficient, automatic</sub></td>
-<td align="right"><b>6,553</b></td>
+<td align="right"><b>6,552</b></td>
 <td align="right">848</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/spine-runtimes"><b>EsotericSoftware/spine-runtimes</b></a><br><sub>2D skeletal animation runtimes for Spine.</sub></td>
-<td align="right"><b>5,390</b></td>
+<td align="right"><b>5,395</b></td>
 <td align="right">3,158</td>
 <td>C++</td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/yamlbeans"><b>EsotericSoftware/yamlbeans</b></a><br><sub>Java object graphs, to and from YAML automatically</sub></td>
-<td align="right"><b>567</b></td>
+<td align="right"><b>568</b></td>
 <td align="right">144</td>
 <td>Java</td>
 </tr>
@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/Metasploit-Plugins"><b>darkoperator/Metasploit-Plugins</b></a><br><sub>Plugins for Metasploit Framework</sub></td>
 <td align="right"><b>513</b></td>
-<td align="right">120</td>
+<td align="right">121</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -242,7 +242,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/powershell_scripts"><b>darkoperator/powershell&#95;scripts</b></a><br><sub>Powershell Scripts</sub></td>
 <td align="right"><b>244</b></td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td>PowerShell</td>
 </tr>
 <tr>

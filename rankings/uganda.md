@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | 05 Dec 2026 | <a href="../data/UG.json">JSON</a> |
+| 🟡 Provisional | **23** | 05 Dec 2026 | <a href="../data/UG.json">JSON</a> |
 
 </div>
 
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Appsource-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Appsource-Technologies/Appsource-School-Management-System"><b>Appsource-Technologies/Appsource-School-Management-System</b></a><br><sub>The Ultimate school management software. For the free Schoolskipper School system go to: https://schoolskipper.org</sub></td>
-<td align="right"><b>157</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">108</td>
 <td>PHP</td>
 </tr>
@@ -175,6 +175,13 @@
 <td align="right">25</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/gnuplot_kernel"><b>has2k1/gnuplot&#95;kernel</b></a><br><sub>A Jupyter/IPython kernel for gnuplot</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">27</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -183,7 +190,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 100 stars; 22 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 91 stars; 23 attributed candidates are tracked.
 - 71 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

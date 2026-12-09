@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 05 Dec 2026 | <a href="../data/KY.json">JSON</a> |
+| 🟡 Provisional | **29** | 06 Dec 2026 | <a href="../data/KY.json">JSON</a> |
 
 </div>
 
@@ -217,6 +217,13 @@
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/ridgesai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ridgesai/ridges"><b>ridgesai/ridges</b></a><br><sub>Building Software Agents On Bittensor</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">59</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -225,7 +232,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 94 stars; 28 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 92 stars; 29 attributed candidates are tracked.
 - 58 multi-repository owners are queued for expansion.
 - **Location discovery:** term 13 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

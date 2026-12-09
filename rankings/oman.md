@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 05 Dec 2026 | <a href="../data/OM.json">JSON</a> |
+| 🟡 Provisional | **18** | 06 Dec 2026 | <a href="../data/OM.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/shihabal3amri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shihabal3amri/DiPlay"><b>shihabal3amri/DiPlay</b></a><br><sub>Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.</sub></td>
-<td align="right"><b>14,493</b></td>
-<td align="right">1,870</td>
+<td align="right"><b>14,577</b></td>
+<td align="right">1,871</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -101,8 +101,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Zerx0r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zerx0r/dvenom"><b>Zerx0r/dvenom</b></a> <sub>archived</sub><br><sub>🐍 Double Venom (DVenom) is a tool that provides an encryption wrapper and loader for your shellcode.</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">21</td>
+<td align="right"><b>157</b></td>
+<td align="right">20</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -140,6 +140,13 @@
 <td align="right">25</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/persian_ocr_project"><b>prp-e/persian&#95;ocr&#95;project</b></a> <sub>archived</sub><br><sub>A FLOSS software for Persian Optical Character Recognition</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">11</td>
+<td>Jupyter Notebook</td>
+</tr>
 </tbody>
 </table>
 
@@ -148,7 +155,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 95 stars; 17 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 92 stars; 18 attributed candidates are tracked.
 - 3 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 41 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **45** | 05 Dec 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **46** | 06 Dec 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Lime-Crypter"><b>NYAN-x-CAT/Lime-Crypter</b></a><br><sub>Simple obfuscation tool</sub></td>
-<td align="right"><b>557</b></td>
+<td align="right"><b>558</b></td>
 <td align="right">196</td>
 <td>C#</td>
 </tr>
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Lime-Downloader"><b>NYAN-x-CAT/Lime-Downloader</b></a><br><sub>Simple Malware Downloader</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>125</b></td>
 <td align="right">69</td>
 <td>C#</td>
 </tr>
@@ -336,6 +336,13 @@
 <td align="right">36</td>
 <td>C</td>
 </tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/RevengeRAT-Stub-CSsharp"><b>NYAN-x-CAT/RevengeRAT-Stub-CSsharp</b></a><br><sub>Revenge-RAT C# Stub - Fixed</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">38</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -344,7 +351,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 97 stars; 45 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 92 stars; 46 attributed candidates are tracked.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

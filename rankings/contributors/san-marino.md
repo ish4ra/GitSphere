@@ -97,21 +97,21 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/Llandy3d"><img src="https://avatars.githubusercontent.com/u/16627175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Llandy3d"><b>Llandy Riveron Del Risco</b></a><br><sub>&#64;Llandy3d · 18 followers</sub></td>
+<td><a href="https://github.com/pigorg"><img src="https://avatars.githubusercontent.com/u/15121381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pigorg"><b>alessandro gnola</b></a><br><sub>&#64;pigorg · 1 followers</sub></td>
 <td align="right"><b>91</b></td>
-<td align="right">21</td>
-<td align="right">22</td>
-<td align="right">38</td>
-<td align="right">6</td>
+<td align="right">85</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/pigorg"><img src="https://avatars.githubusercontent.com/u/15121381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pigorg"><b>alessandro gnola</b></a><br><sub>&#64;pigorg · 1 followers</sub></td>
+<td><a href="https://github.com/Llandy3d"><img src="https://avatars.githubusercontent.com/u/16627175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Llandy3d"><b>Llandy Riveron Del Risco</b></a><br><sub>&#64;Llandy3d · 18 followers</sub></td>
 <td align="right"><b>89</b></td>
-<td align="right">83</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td align="right">21</td>
+<td align="right">22</td>
+<td align="right">37</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">11</td>

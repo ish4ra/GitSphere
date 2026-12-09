@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **80** | 22 Nov 2026 | <a href="../../data/contributors/UG.json">JSON</a> |
+| 🟠 Stale | **81** | 22 Nov 2026 | <a href="../../data/contributors/UG.json">JSON</a> |
 
 </div>
 
@@ -709,7 +709,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/Azombi52"><img src="https://avatars.githubusercontent.com/u/140889696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azombi52"><b>Azombi Isaac</b></a><br><sub>&#64;Azombi52 · 0 followers</sub></td>
+<td><a href="https://github.com/adakucharles"><img src="https://avatars.githubusercontent.com/u/25862611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adakucharles"><b>Adaku Charles</b></a><br><sub>&#64;adakucharles · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -718,7 +718,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/bellede"><img src="https://avatars.githubusercontent.com/u/47897613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bellede"><b>Jun Ito</b></a><br><sub>&#64;bellede · 0 followers</sub></td>
+<td><a href="https://github.com/Azombi52"><img src="https://avatars.githubusercontent.com/u/140889696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azombi52"><b>Azombi Isaac</b></a><br><sub>&#64;Azombi52 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -727,7 +727,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/Xchricent1"><img src="https://avatars.githubusercontent.com/u/181675969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xchricent1"><b>bwambale chricent</b></a><br><sub>&#64;Xchricent1 · 0 followers</sub></td>
+<td><a href="https://github.com/bellede"><img src="https://avatars.githubusercontent.com/u/47897613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bellede"><b>Jun Ito</b></a><br><sub>&#64;bellede · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -736,6 +736,15 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/Xchricent1"><img src="https://avatars.githubusercontent.com/u/181675969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xchricent1"><b>bwambale chricent</b></a><br><sub>&#64;Xchricent1 · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/drakub"><img src="https://avatars.githubusercontent.com/u/19745222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drakub"><b>Job Draku</b></a><br><sub>&#64;drakub · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -750,7 +759,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 130 of 425 discovered developers (295 awaiting measurement).
+- **Measured:** 134 of 425 discovered developers (291 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 169 in round 1.

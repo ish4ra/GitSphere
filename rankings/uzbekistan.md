@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **67** | 05 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **68** | 06 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/keylase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keylase/nvidia-patch"><b>keylase/nvidia-patch</b></a><br><sub>This patch removes restriction on maximum number of simultaneous NVENC video encoding sessions imposed by Nvidia to con…</sub></td>
-<td align="right"><b>4,922</b></td>
-<td align="right">392</td>
+<td align="right"><b>4,930</b></td>
+<td align="right">393</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -94,15 +94,15 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Davronov-Alimardon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davronov-Alimardon/canva-clone"><b>Davronov-Alimardon/canva-clone</b></a><br><sub>A production-ready graphic design SaaS platform with an intuitive drag-and-drop editor, AI-powered features, and comple…</sub></td>
-<td align="right"><b>547</b></td>
+<td align="right"><b>546</b></td>
 <td align="right">269</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/agent-second-brain"><b>smixs/agent-second-brain</b></a><br><sub>An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 2…</sub></td>
-<td align="right"><b>517</b></td>
-<td align="right">238</td>
+<td align="right"><b>520</b></td>
+<td align="right">239</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -247,17 +247,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/mukhriddin-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mukhriddin-dev/mukhriddin-dev"><b>mukhriddin-dev/mukhriddin-dev</b></a></td>
-<td align="right"><b>203</b></td>
-<td align="right">2</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><img src="https://github.com/BernieTv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BernieTv/ElevenLabs-Clone"><b>BernieTv/ElevenLabs-Clone</b></a><br><sub>A self-hosted ElevenLabs clone for text-to-speech, voice conversion, and AI audio generation with Docker, FastAPI, and…</sub></td>
 <td align="right"><b>200</b></td>
 <td align="right">72</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/mukhriddin-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mukhriddin-dev/mukhriddin-dev"><b>mukhriddin-dev/mukhriddin-dev</b></a></td>
+<td align="right"><b>199</b></td>
+<td align="right">2</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/awesome-claude-output-styles"><b>smixs/awesome-claude-output-styles</b></a><br><sub>Make Claude talk like a human: 17 installable output styles for Claude Code, built on credited methodologies</sub></td>
-<td align="right"><b>155</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
@@ -490,6 +490,13 @@
 <td align="right">5</td>
 <td>Kotlin</td>
 </tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/gotlium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gotlium/antigate"><b>gotlium/antigate</b></a><br><sub>Wrapper for online service which provides real-time captcha-to-text decodings. http://anti-captcha.com/</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">21</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -498,7 +505,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 96 stars; 67 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 92 stars; 68 attributed candidates are tracked.
 - 48 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

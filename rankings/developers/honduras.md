@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **400** | 30 Nov 2026 | <a href="../../data/developers/HN.json">JSON</a> |
+| 🟡 Provisional | **400** | 01 Dec 2026 | <a href="../../data/developers/HN.json">JSON</a> |
 
 </div>
 
@@ -59,15 +59,15 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/obetancourthunicah"><img src="https://avatars.githubusercontent.com/u/10153724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obetancourthunicah"><b>Orlando J Betancourth Alvarenga</b></a><br><sub>&#64;obetancourthunicah</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">187</td>
 <td><sub>Tegucigalpa Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/salvatoretrimarchi"><img src="https://avatars.githubusercontent.com/u/7822884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salvatoretrimarchi"><b>Salvatore Josue Trimarchi Pinto</b></a><br><sub>&#64;salvatoretrimarchi</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">232</td>
+<td align="right"><b>182</b></td>
+<td align="right">235</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
@@ -87,14 +87,14 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/FranciscoJGuz"><img src="https://avatars.githubusercontent.com/u/15372650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FranciscoJGuz"><b>Francisco Javier Guzmán Lagos</b></a><br><sub>&#64;FranciscoJGuz</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">12</td>
 <td><sub>Tegucigalpa, Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/carlosdarioio"><img src="https://avatars.githubusercontent.com/u/28796493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosdarioio"><b>Carlos Dario Flores</b></a><br><sub>&#64;carlosdarioio</sub></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">114</td>
 <td><sub>San Pedro Sula, Honduras</sub></td>
 </tr>
@@ -198,17 +198,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/ajomuch92"><img src="https://avatars.githubusercontent.com/u/32050436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajomuch92"><b>Aarón J. Montes</b></a><br><sub>&#64;ajomuch92</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">158</td>
+<td><sub>Comayagua, Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/ab22"><img src="https://avatars.githubusercontent.com/u/1020597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ab22"><b>Abelardo Mendoza</b></a><br><sub>&#64;ab22</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">37</td>
 <td><sub>Puerto Cortés, Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/ajomuch92"><img src="https://avatars.githubusercontent.com/u/32050436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajomuch92"><b>Aarón J. Montes</b></a><br><sub>&#64;ajomuch92</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">158</td>
-<td><sub>Comayagua, Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>

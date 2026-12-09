@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 05 Dec 2026 | <a href="../data/TG.json">JSON</a> |
+| 🟡 Provisional | **3** | 07 Dec 2026 | <a href="../data/TG.json">JSON</a> |
 
 </div>
 
@@ -35,6 +35,13 @@
 <td align="right">10</td>
 <td>GDScript</td>
 </tr>
+<tr>
+<td align="right">3</td>
+<td><img src="https://github.com/AllDotPy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AllDotPy/FletX"><b>AllDotPy/FletX</b></a><br><sub>The open-source GetX-inspired Python Framework for Building Reactive, Cross-Platform Apps with Flet.</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">34</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -43,7 +50,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 186 stars; 2 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 92 stars; 3 attributed candidates are tracked.
 - **Location discovery:** term 0 of 37 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

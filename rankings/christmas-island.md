@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 05 Dec 2026 | <a href="../data/CX.json">JSON</a> |
+| 🟡 Provisional | **5** | 06 Dec 2026 | <a href="../data/CX.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/dee-dee-catorce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dee-dee-catorce/desksaw"><b>dee-dee-catorce/desksaw</b></a><br><sub>An interactable desktop pet based on the Expie from Casualties Unknown, a neat little game by Orsoniks/Moffee.</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">34</td>
 <td>GDScript</td>
 </tr>

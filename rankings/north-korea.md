@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 05 Dec 2026 | <a href="../data/KP.json">JSON</a> |
+| 🟡 Provisional | **13** | 06 Dec 2026 | <a href="../data/KP.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/EwingYangs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EwingYangs/awesome-open-gpt"><b>EwingYangs/awesome-open-gpt</b></a><br><sub>Collection of Open Source Projects Related to GPT，GPT相关开源项目合集🚀、精选🔥🔥</sub></td>
-<td align="right"><b>6,077</b></td>
+<td align="right"><b>6,076</b></td>
 <td align="right">542</td>
 <td>Python</td>
 </tr>
@@ -59,14 +59,14 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/VisionVerse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisionVerse/Awesome-RGBT"><b>VisionVerse/Awesome-RGBT</b></a><br><sub>RGB-T Fusion, RGB-T SOD, RGB-T Vehicle Detection, RGB-T Crowd Counting, RGB-T Pedestrian Detection, RGB-T Semantic Segm…</sub></td>
-<td align="right"><b>244</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/VisionVerse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisionVerse/RemoteSensing-Restoration-Survey"><b>VisionVerse/RemoteSensing-Restoration-Survey</b></a><br><sub>&#91;ISPRS 2026&#93; Remote Sensing Image Dehazing: A Systematic Review of Progress, Challenges, and Prospects</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
@@ -105,6 +105,13 @@
 <td align="right">11</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/AmbitiousJun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmbitiousJun/gemby"><b>AmbitiousJun/gemby</b></a><br><sub>一个基于 MPV / Media3 / VLC 播放内核的简约 Emby AndroidTV 客户端</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">3</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -113,9 +120,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 93 stars; 12 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 90 stars; 13 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
-- **Location discovery:** term 12 of 130 in round 1.
+- **Location discovery:** term 15 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

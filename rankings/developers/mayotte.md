@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **65** | 30 Nov 2026 | <a href="../../data/developers/YT.json">JSON</a> |
+| 🟡 Provisional | **65** | 02 Dec 2026 | <a href="../../data/developers/YT.json">JSON</a> |
 
 </div>
 
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><a href="https://github.com/bacardeveloper"><img src="https://avatars.githubusercontent.com/u/63006659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bacardeveloper"><b>niwradCodera</b></a><br><sub>&#64;bacardeveloper</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>

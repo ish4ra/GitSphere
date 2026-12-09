@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/databasus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/databasus/databasus"><b>databasus/databasus</b></a><br><sub>PostgreSQL backup tool with Point-In-Time-Recovery and restore verification</sub></td>
-<td align="right"><b>9,384</b></td>
-<td align="right">626</td>
+<td align="right"><b>9,398</b></td>
+<td align="right">627</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/rlidwka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rlidwka/sinopia"><b>rlidwka/sinopia</b></a><br><sub>Private npm repository server</sub></td>
-<td align="right"><b>5,466</b></td>
+<td align="right"><b>5,465</b></td>
 <td align="right">627</td>
 <td>JavaScript</td>
 </tr>
@@ -534,17 +534,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/omarchy-spaces"><b>tornikegomareli/omarchy-spaces</b></a><br><sub>See what runs on every workspace. An Omarchy bar widget that shows the apps open on each workspace.</sub></td>
-<td align="right"><b>258</b></td>
-<td align="right">42</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><img src="https://github.com/JubaKitiashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JubaKitiashvili/expo-pretext"><b>JubaKitiashvili/expo-pretext</b></a><br><sub>Predict React Native text heights before rendering. Native TextKit/TextPaint measurement + ~0.0002ms JS layout. FlashLi…</sub></td>
 <td align="right"><b>258</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/omarchy-spaces"><b>tornikegomareli/omarchy-spaces</b></a><br><sub>See what runs on every workspace. An Omarchy bar widget that shows the apps open on each workspace.</sub></td>
+<td align="right"><b>257</b></td>
+<td align="right">43</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -569,17 +569,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/Heyosseus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Heyosseus/sloppy"><b>Heyosseus/sloppy</b></a><br><sub>Static analysis for the debt AI agents leave in PHP: 34 rules, Claude Code hooks, git-diff review, a Rector and Pint fi…</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">4</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/andreyvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreyvit/ScrollingMadness"><b>andreyvit/ScrollingMadness</b></a> <sub>archived</sub><br><sub>A catalog of UIScrollView samples (iPhone)</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">23</td>
 <td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/Heyosseus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Heyosseus/sloppy"><b>Heyosseus/sloppy</b></a><br><sub>Static analysis for the debt AI agents leave in PHP: 34 rules, Claude Code hooks, git-diff review, a Rector and Pint fi…</sub></td>
-<td align="right"><b>241</b></td>
-<td align="right">4</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">81</td>

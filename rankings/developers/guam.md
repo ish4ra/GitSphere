@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **180** | 30 Nov 2026 | <a href="../../data/developers/GU.json">JSON</a> |
+| 🟡 Provisional | **180** | 01 Dec 2026 | <a href="../../data/developers/GU.json">JSON</a> |
 
 </div>
 
@@ -65,17 +65,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/KelliBre"><img src="https://avatars.githubusercontent.com/u/69826404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KelliBre"><b>Kelli Brecunier</b></a><br><sub>&#64;KelliBre</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">124</td>
+<td><sub>Yo&#39; ña, Guam</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/Disav0wed"><img src="https://avatars.githubusercontent.com/u/19501376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Disav0wed"><b>Ibrahim R Serpici</b></a><br><sub>&#64;Disav0wed</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">19</td>
 <td><sub>Guam</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/KelliBre"><img src="https://avatars.githubusercontent.com/u/69826404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KelliBre"><b>Kelli Brecunier</b></a><br><sub>&#64;KelliBre</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">124</td>
-<td><sub>Yo&#39; ña, Guam</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -1290,7 +1290,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 180 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 16 of 34 in round 1.
+- **Location discovery:** term 19 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

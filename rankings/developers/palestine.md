@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **416** | 30 Nov 2026 | <a href="../../data/developers/PS.json">JSON</a> |
+| 🟡 Provisional | **416** | 01 Dec 2026 | <a href="../../data/developers/PS.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/shadeed"><img src="https://avatars.githubusercontent.com/u/8038659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadeed"><b>Ahmad Shadeed</b></a><br><sub>&#64;shadeed</sub></td>
-<td align="right"><b>1,861</b></td>
+<td align="right"><b>1,863</b></td>
 <td align="right">24</td>
 <td><sub>Tulkarm, Palestine</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/izadoesdev"><img src="https://avatars.githubusercontent.com/u/59828082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izadoesdev"><b>iza</b></a><br><sub>&#64;izadoesdev</sub></td>
 <td align="right"><b>272</b></td>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>

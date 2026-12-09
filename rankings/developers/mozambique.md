@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 30 Nov 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
+| 🟡 Provisional | **402** | 01 Dec 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
 
 </div>
 
@@ -317,17 +317,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/themisterpaps"><img src="https://avatars.githubusercontent.com/u/50568515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themisterpaps"><b>Mister Paps</b></a><br><sub>&#64;themisterpaps</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">26</td>
+<td><sub>Maputo, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/MelvinNunes"><img src="https://avatars.githubusercontent.com/u/100516506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MelvinNunes"><b>Melvin Nunes</b></a><br><sub>&#64;MelvinNunes</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">12</td>
 <td><sub>Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/themisterpaps"><img src="https://avatars.githubusercontent.com/u/50568515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themisterpaps"><b>Mister Paps</b></a><br><sub>&#64;themisterpaps</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">26</td>
-<td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>

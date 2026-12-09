@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/sherlock-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sherlock-project/sherlock"><b>sherlock-project/sherlock</b></a><br><sub>Hunt down social media accounts by username across social networks</sub></td>
-<td align="right"><b>121,290</b></td>
-<td align="right">13,754</td>
+<td align="right"><b>122,028</b></td>
+<td align="right">13,823</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/mifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mifi/lossless-cut"><b>mifi/lossless-cut</b></a><br><sub>The swiss army knife of lossless video/audio editing</sub></td>
-<td align="right"><b>46,761</b></td>
-<td align="right">2,409</td>
+<td align="right"><b>46,861</b></td>
+<td align="right">2,419</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/asmvik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmvik/yabai"><b>asmvik/yabai</b></a><br><sub>A tiling window manager for macOS based on binary space partitioning</sub></td>
-<td align="right"><b>29,889</b></td>
-<td align="right">839</td>
+<td align="right"><b>29,891</b></td>
+<td align="right">845</td>
 <td>C</td>
 </tr>
 <tr>
@@ -52,28 +52,28 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/AndyMik90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndyMik90/Aperant"><b>AndyMik90/Aperant</b></a><br><sub>Autonomous multi-session AI coding</sub></td>
-<td align="right"><b>14,627</b></td>
-<td align="right">1,876</td>
+<td align="right"><b>14,628</b></td>
+<td align="right">1,873</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Unleash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unleash/unleash"><b>Unleash/unleash</b></a><br><sub>Open-source feature management platform</sub></td>
-<td align="right"><b>14,361</b></td>
-<td align="right">932</td>
+<td align="right"><b>14,373</b></td>
+<td align="right">935</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/gnab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnab/remark"><b>gnab/remark</b></a><br><sub>A simple, in-browser, markdown-driven slideshow tool.</sub></td>
-<td align="right"><b>12,997</b></td>
+<td align="right"><b>12,998</b></td>
 <td align="right">867</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/highcharts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/highcharts/highcharts"><b>highcharts/highcharts</b></a><br><sub>Highcharts JS, the JavaScript charting framework</sub></td>
-<td align="right"><b>12,507</b></td>
+<td align="right"><b>12,505</b></td>
 <td align="right">3,874</td>
 <td>TypeScript</td>
 </tr>
@@ -81,7 +81,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/kmaasrud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmaasrud/awesome-obsidian"><b>kmaasrud/awesome-obsidian</b></a><br><sub>🕶️ Awesome stuff for Obsidian</sub></td>
 <td align="right"><b>9,582</b></td>
-<td align="right">422</td>
+<td align="right">428</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -93,22 +93,22 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/bensadeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bensadeh/tailspin"><b>bensadeh/tailspin</b></a><br><sub>🌀 A log file highlighter</sub></td>
+<td align="right"><b>8,188</b></td>
+<td align="right">152</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/asmvik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmvik/skhd"><b>asmvik/skhd</b></a><br><sub>Simple hotkey daemon for macOS</sub></td>
 <td align="right"><b>8,172</b></td>
 <td align="right">240</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">12</td>
-<td><img src="https://github.com/bensadeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bensadeh/tailspin"><b>bensadeh/tailspin</b></a><br><sub>🌀 A log file highlighter</sub></td>
-<td align="right"><b>8,156</b></td>
-<td align="right">148</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ChrisRM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChrisRM/material-theme-jetbrains"><b>ChrisRM/material-theme-jetbrains</b></a><br><sub>JetBrains theme of Material Theme</sub></td>
-<td align="right"><b>7,717</b></td>
+<td align="right"><b>7,716</b></td>
 <td align="right">435</td>
 <td>Java</td>
 </tr>
@@ -116,28 +116,28 @@
 <td align="right">14</td>
 <td><img src="https://github.com/erikgrinaker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erikgrinaker/toydb"><b>erikgrinaker/toydb</b></a><br><sub>Distributed SQL database in Rust, written as an educational project</sub></td>
 <td align="right"><b>7,314</b></td>
-<td align="right">621</td>
+<td align="right">620</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/os-js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/os-js/OS.js"><b>os-js/OS.js</b></a><br><sub>OS.js - JavaScript Web Desktop Platform</sub></td>
-<td align="right"><b>7,085</b></td>
+<td align="right"><b>7,083</b></td>
 <td align="right">870</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/raphw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raphw/byte-buddy"><b>raphw/byte-buddy</b></a><br><sub>Runtime code generation for the Java virtual machine.</sub></td>
-<td align="right"><b>6,903</b></td>
-<td align="right">854</td>
+<td align="right"><b>6,904</b></td>
+<td align="right">853</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/karlstav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karlstav/cava"><b>karlstav/cava</b></a><br><sub>Cross-platform Audio Visualizer</sub></td>
-<td align="right"><b>6,576</b></td>
-<td align="right">301</td>
+<td align="right"><b>6,588</b></td>
+<td align="right">302</td>
 <td>C</td>
 </tr>
 <tr>
@@ -151,13 +151,13 @@
 <td align="right">19</td>
 <td><img src="https://github.com/auduno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/auduno/clmtrackr"><b>auduno/clmtrackr</b></a><br><sub>Javascript library for precise tracking of facial features via Constrained Local Models</sub></td>
 <td align="right"><b>6,496</b></td>
-<td align="right">1,127</td>
+<td align="right">1,125</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/lervag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lervag/vimtex"><b>lervag/vimtex</b></a><br><sub>VimTeX: A modern Vim and neovim filetype plugin for LaTeX files.</sub></td>
-<td align="right"><b>6,415</b></td>
+<td align="right"><b>6,418</b></td>
 <td align="right">422</td>
 <td>TeX</td>
 </tr>
@@ -171,14 +171,14 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/mifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mifi/editly"><b>mifi/editly</b></a><br><sub>Slick, declarative command line video editing &amp; API</sub></td>
-<td align="right"><b>5,673</b></td>
+<td align="right"><b>5,676</b></td>
 <td align="right">400</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/onmyway133.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onmyway133/awesome-ios-animation"><b>onmyway133/awesome-ios-animation</b></a><br><sub>:umbrella: A collection of iOS animation repos</sub></td>
-<td align="right"><b>5,450</b></td>
+<td align="right"><b>5,452</b></td>
 <td align="right">558</td>
 <td>—</td>
 </tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Maxteabag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maxteabag/sqlit"><b>Maxteabag/sqlit</b></a><br><sub>A user friendly TUI for SQL databases. Written in python. Supports SQL server, Mysql, PostreSQL, SQLite, Turso and more.</sub></td>
-<td align="right"><b>5,020</b></td>
+<td align="right"><b>5,026</b></td>
 <td align="right">187</td>
 <td>Python</td>
 </tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/atlemo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atlemo/SubtlePatterns"><b>atlemo/SubtlePatterns</b></a><br><sub>All the patterns</sub></td>
-<td align="right"><b>4,806</b></td>
+<td align="right"><b>4,808</b></td>
 <td align="right">427</td>
 <td>HTML</td>
 </tr>

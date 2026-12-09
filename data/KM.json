@@ -5,10 +5,10 @@
 "country": {"code":"KM","name":"Comoros","slug":"comoros"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":43,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":88,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":43,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":88,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "0fbe66bdb51d8a5e",
-"updatedAt": "2026-12-06T11:01:01.050Z",
+"contentHash": "bcb8484d148259aa",
+"updatedAt": "2026-12-09T00:49:36.339Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-06T11:01:01.050Z"
+"generatedAt": "2026-12-09T00:49:36.339Z"
 }

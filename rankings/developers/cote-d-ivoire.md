@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **407** | 30 Nov 2026 | <a href="../../data/developers/CI.json">JSON</a> |
+| 🟡 Provisional | **407** | 01 Dec 2026 | <a href="../../data/developers/CI.json">JSON</a> |
 
 </div>
 
@@ -725,7 +725,7 @@
 <td align="right">101</td>
 <td><a href="https://github.com/lambirou"><img src="https://avatars.githubusercontent.com/u/1428556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lambirou"><b>Roland Edi</b></a><br><sub>&#64;lambirou</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">64</td>
+<td align="right">68</td>
 <td><sub>Abidjan, Côte d&#39;ivoire</sub></td>
 </tr>
 <tr>
@@ -1145,7 +1145,7 @@
 <td align="right">161</td>
 <td><a href="https://github.com/DanielShofela"><img src="https://avatars.githubusercontent.com/u/156681860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielShofela"><b>Student</b></a><br><sub>&#64;DanielShofela</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><sub>abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>

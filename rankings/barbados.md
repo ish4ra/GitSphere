@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 05 Dec 2026 | <a href="../data/BB.json">JSON</a> |
+| 🟡 Provisional | **6** | 06 Dec 2026 | <a href="../data/BB.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/kaku2015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaku2015/WeatherAlarmClock"><b>kaku2015/WeatherAlarmClock</b></a><br><sub>Alarm clock with weather forecast 一款具有天气提醒功能的闹钟</sub></td>
-<td align="right"><b>547</b></td>
+<td align="right"><b>548</b></td>
 <td align="right">181</td>
 <td>Java</td>
 </tr>

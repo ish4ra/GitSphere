@@ -5,10 +5,10 @@
 "country": {"code":"GW","name":"Guinea-Bissau","slug":"guinea-bissau"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":33,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":49,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":33,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":49,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "16b64d5ac8b73454",
-"updatedAt": "2026-12-06T11:01:01.050Z",
+"contentHash": "794bcc829b11cda5",
+"updatedAt": "2026-12-09T00:49:36.339Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-06T11:01:01.050Z"
+"generatedAt": "2026-12-09T00:49:36.339Z"
 }

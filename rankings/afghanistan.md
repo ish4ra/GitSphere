@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **39** | 05 Dec 2026 | <a href="../data/AF.json">JSON</a> |
+| 🟡 Provisional | **39** | 06 Dec 2026 | <a href="../data/AF.json">JSON</a> |
 
 </div>
 
@@ -249,7 +249,7 @@
 <td align="right">33</td>
 <td><img src="https://github.com/AntiCope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntiCope/meteor-crash-addon"><b>AntiCope/meteor-crash-addon</b></a><br><sub>Add-on that includes various server crashing methods</sub></td>
 <td align="right"><b>121</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td>Java</td>
 </tr>
 <tr>

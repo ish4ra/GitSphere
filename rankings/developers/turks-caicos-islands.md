@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 01 Dec 2026 | <a href="../../data/developers/TC.json">JSON</a> |
+| 🟡 Provisional | **34** | 02 Dec 2026 | <a href="../../data/developers/TC.json">JSON</a> |
 
 </div>
 
@@ -116,7 +116,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/techpreneur02"><img src="https://avatars.githubusercontent.com/u/273843697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techpreneur02"><b>Sherwin Cruz</b></a><br><sub>&#64;techpreneur02</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><sub>Turks and Caicos Islands</sub></td>
 </tr>
 <tr>

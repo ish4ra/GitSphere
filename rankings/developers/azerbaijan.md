@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **491** | 30 Nov 2026 | <a href="../../data/developers/AZ.json">JSON</a> |
+| 🟡 Provisional | **491** | 01 Dec 2026 | <a href="../../data/developers/AZ.json">JSON</a> |
 
 </div>
 
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/zeynallow"><img src="https://avatars.githubusercontent.com/u/7191627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeynallow"><b>Zeynal</b></a><br><sub>&#64;zeynallow</sub></td>
-<td align="right"><b>260</b></td>
+<td align="right"><b>259</b></td>
 <td align="right">23</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
@@ -837,7 +837,7 @@
 <td align="right">117</td>
 <td><a href="https://github.com/aminhesenov"><img src="https://avatars.githubusercontent.com/u/44285676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aminhesenov"><b>Amin Hasanov</b></a><br><sub>&#64;aminhesenov</sub></td>
 <td align="right"><b>71</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
@@ -1024,24 +1024,24 @@
 </tr>
 <tr>
 <td align="right">144</td>
-<td><a href="https://github.com/Sadiq153993"><img src="https://avatars.githubusercontent.com/u/244832351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sadiq153993"><b>Sadiq</b></a><br><sub>&#64;Sadiq153993</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">10</td>
-<td><sub>Baku, Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">145</td>
 <td><a href="https://github.com/javidanhasanov"><img src="https://avatars.githubusercontent.com/u/225348892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javidanhasanov"><b>Javidan</b></a><br><sub>&#64;javidanhasanov</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
 <tr>
-<td align="right">146</td>
+<td align="right">145</td>
 <td><a href="https://github.com/layer8labs8"><img src="https://avatars.githubusercontent.com/u/273144576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/layer8labs8"><b>RUSLAN</b></a><br><sub>&#64;layer8labs8</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Azerbaijan</sub></td>
+</tr>
+<tr>
+<td align="right">146</td>
+<td><a href="https://github.com/sadiq-webdev"><img src="https://avatars.githubusercontent.com/u/244832351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadiq-webdev"><b>Sadiq</b></a><br><sub>&#64;sadiq-webdev</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">6</td>
+<td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">147</td>

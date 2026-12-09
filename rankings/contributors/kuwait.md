@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **97** | 23 Nov 2026 | <a href="../../data/contributors/KW.json">JSON</a> |
+| 🟠 Stale | **98** | 23 Nov 2026 | <a href="../../data/contributors/KW.json">JSON</a> |
 
 </div>
 
@@ -880,6 +880,15 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><a href="https://github.com/m2kio"><img src="https://avatars.githubusercontent.com/u/41122273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m2kio"><b>Mohammad Alfailakawi</b></a><br><sub>&#64;m2kio · 2 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/sanngeet"><img src="https://avatars.githubusercontent.com/u/53693188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanngeet"><b>sangeet bargotra</b></a><br><sub>&#64;sanngeet · 4 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -888,7 +897,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/qaissdashti"><img src="https://avatars.githubusercontent.com/u/49815118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qaissdashti"><b>Qaiss Dashti</b></a><br><sub>&#64;qaissdashti · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -903,7 +912,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 148 of 402 discovered developers (254 awaiting measurement).
+- **Measured:** 152 of 402 discovered developers (250 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 32 in round 1.

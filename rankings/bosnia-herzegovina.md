@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **75** | 05 Dec 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **76** | 06 Dec 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/adnanh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanh/webhook"><b>adnanh/webhook</b></a><br><sub>webhook is a lightweight incoming webhook server to run shell commands</sub></td>
-<td align="right"><b>12,249</b></td>
+<td align="right"><b>12,255</b></td>
 <td align="right">887</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/inputsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inputsh/awesome-linux"><b>inputsh/awesome-linux</b></a> <sub>archived</sub><br><sub>:penguin: A list of awesome projects and resources that make Linux even more awesome. :penguin:</sub></td>
-<td align="right"><b>5,223</b></td>
-<td align="right">426</td>
+<td align="right"><b>5,226</b></td>
+<td align="right">425</td>
 <td>—</td>
 </tr>
 <tr>
@@ -546,6 +546,13 @@
 <td align="right">3</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/BenjaminMahmic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenjaminMahmic/airplane_ticket_app"><b>BenjaminMahmic/airplane&#95;ticket&#95;app</b></a><br><sub>Airplane ticket app with animated drawer</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">38</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -554,7 +561,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 94 stars; 75 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 91 stars; 76 attributed candidates are tracked.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

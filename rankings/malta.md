@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **77** | 05 Dec 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **80** | 06 Dec 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/free-for-dev"><b>ripienaar/free-for-dev</b></a><br><sub>A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev</sub></td>
-<td align="right"><b>144,865</b></td>
-<td align="right">15,692</td>
+<td align="right"><b>145,149</b></td>
+<td align="right">15,740</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -199,8 +199,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/mccxiv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mccxiv/torrent-web"><b>mccxiv/torrent-web</b></a><br><sub>Stream and download torrents directly over http with a web UI</sub></td>
-<td align="right"><b>247</b></td>
-<td align="right">264</td>
+<td align="right"><b>246</b></td>
+<td align="right">263</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -458,7 +458,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/crabnebula-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crabnebula-dev/drag-rs"><b>crabnebula-dev/drag-rs</b></a><br><sub>Draggable for GUI apps</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">35</td>
 <td>Rust</td>
 </tr>
@@ -560,6 +560,27 @@
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/ChintanTrivedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChintanTrivedi/DeepGamingAI_FPS"><b>ChintanTrivedi/DeepGamingAI&#95;FPS</b></a><br><sub>An FPS game controller that uses webcam and deep learning to play games</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">18</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/CarlBugeja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CarlBugeja/PCB-Hot-Plate"><b>CarlBugeja/PCB-Hot-Plate</b></a><br><sub>Reflowing PCBs with PCBs!</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">17</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/TimidRobot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimidRobot/cmc"><b>TimidRobot/cmc</b></a><br><sub>ControlMaster Controller - Eases management of SSH ControlMaster connections</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">16</td>
+<td>Shell</td>
+</tr>
 </tbody>
 </table>
 
@@ -568,7 +589,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 94 stars; 77 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 91 stars; 80 attributed candidates are tracked.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

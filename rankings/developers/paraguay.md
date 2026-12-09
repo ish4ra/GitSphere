@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **413** | 30 Nov 2026 | <a href="../../data/developers/PY.json">JSON</a> |
+| 🟡 Provisional | **413** | 01 Dec 2026 | <a href="../../data/developers/PY.json">JSON</a> |
 
 </div>
 
@@ -416,7 +416,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/rorogarcete"><img src="https://avatars.githubusercontent.com/u/3853837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rorogarcete"><b>Rodrigo Garcete</b></a><br><sub>&#64;rorogarcete</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>63</b></td>
 <td align="right">31</td>
 <td><sub>Ciudad del Este - Paraguay</sub></td>
 </tr>
@@ -1250,7 +1250,7 @@
 <td align="right">176</td>
 <td><a href="https://github.com/AlexArce2000"><img src="https://avatars.githubusercontent.com/u/102830420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexArce2000"><b>Alexis Arce</b></a><br><sub>&#64;AlexArce2000</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>

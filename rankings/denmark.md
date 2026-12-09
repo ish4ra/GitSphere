@@ -24,71 +24,71 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/ml-agents"><b>Unity-Technologies/ml-agents</b></a><br><sub>The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simulations to s…</sub></td>
-<td align="right"><b>19,934</b></td>
-<td align="right">4,522</td>
+<td align="right"><b>19,952</b></td>
+<td align="right">4,525</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/SubtitleEdit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SubtitleEdit/subtitleedit"><b>SubtitleEdit/subtitleedit</b></a><br><sub>the subtitle editor :)</sub></td>
-<td align="right"><b>15,232</b></td>
-<td align="right">1,419</td>
+<td align="right"><b>15,259</b></td>
+<td align="right">1,426</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/UnityCsReference"><b>Unity-Technologies/UnityCsReference</b></a><br><sub>Unity C# reference source code.</sub></td>
-<td align="right"><b>13,092</b></td>
-<td align="right">2,543</td>
+<td align="right"><b>13,096</b></td>
+<td align="right">2,542</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/hadolint.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadolint/hadolint"><b>hadolint/hadolint</b></a><br><sub>Dockerfile linter, validate inline bash, written in Haskell</sub></td>
-<td align="right"><b>12,564</b></td>
+<td align="right"><b>12,569</b></td>
 <td align="right">519</td>
 <td>Haskell</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/porsager.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/porsager/postgres"><b>porsager/postgres</b></a><br><sub>Postgres.js - The Fastest full featured PostgreSQL client</sub></td>
-<td align="right"><b>8,769</b></td>
-<td align="right">415</td>
+<td align="right"><b>8,773</b></td>
+<td align="right">416</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/EntityComponentSystemSamples"><b>Unity-Technologies/EntityComponentSystemSamples</b></a></td>
-<td align="right"><b>8,227</b></td>
-<td align="right">1,717</td>
+<td align="right"><b>8,231</b></td>
+<td align="right">1,714</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">7</td>
+<td><img src="https://github.com/ilyamiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilyamiro/serpantinum"><b>ilyamiro/serpantinum</b></a><br><sub>A shell for wayland compositors</sub></td>
+<td align="right"><b>7,962</b></td>
+<td align="right">396</td>
+<td>QML</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><img src="https://github.com/larsenwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/larsenwork/monoid"><b>larsenwork/monoid</b></a><br><sub>Customisable coding font with alternates, ligatures and contextual positioning. Crazy crisp at 12px/9pt. http://larsenw…</sub></td>
-<td align="right"><b>7,953</b></td>
+<td align="right"><b>7,954</b></td>
 <td align="right">166</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">8</td>
-<td><img src="https://github.com/ilyamiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilyamiro/serpantinum"><b>ilyamiro/serpantinum</b></a><br><sub>A shell for wayland compositors</sub></td>
-<td align="right"><b>7,934</b></td>
-<td align="right">391</td>
-<td>QML</td>
-</tr>
-<tr>
 <td align="right">9</td>
 <td><img src="https://github.com/andreasbm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreasbm/web-skills"><b>andreasbm/web-skills</b></a><br><sub>A visual overview of useful skills to learn as a web developer</sub></td>
-<td align="right"><b>7,683</b></td>
+<td align="right"><b>7,686</b></td>
 <td align="right">731</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/webhooksite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webhooksite/webhook.site"><b>webhooksite/webhook.site</b></a><br><sub>⚓️ Easily test HTTP webhooks with this handy tool that displays requests instantly.</sub></td>
-<td align="right"><b>6,821</b></td>
-<td align="right">542</td>
+<td align="right"><b>6,825</b></td>
+<td align="right">541</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -109,14 +109,14 @@
 <td align="right">13</td>
 <td><img src="https://github.com/michenriksen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michenriksen/aquatone"><b>michenriksen/aquatone</b></a> <sub>archived</sub><br><sub>A Tool for Domain Flyovers</sub></td>
 <td align="right"><b>5,959</b></td>
-<td align="right">899</td>
+<td align="right">900</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/klauspost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klauspost/compress"><b>klauspost/compress</b></a><br><sub>Optimized Go Compression Packages</sub></td>
-<td align="right"><b>5,745</b></td>
-<td align="right">454</td>
+<td align="right"><b>5,746</b></td>
+<td align="right">455</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -129,21 +129,21 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/umbraco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umbraco/Umbraco-CMS"><b>umbraco/Umbraco-CMS</b></a><br><sub>Umbraco is a free and open source .NET content management system helping you deliver delightful digital experiences.</sub></td>
-<td align="right"><b>5,293</b></td>
-<td align="right">2,958</td>
+<td align="right"><b>5,308</b></td>
+<td align="right">2,970</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Baekalfen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Baekalfen/PyBoy"><b>Baekalfen/PyBoy</b></a><br><sub>Game Boy emulator written in Python</sub></td>
-<td align="right"><b>5,244</b></td>
+<td align="right"><b>5,246</b></td>
 <td align="right">547</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/FPSSample"><b>Unity-Technologies/FPSSample</b></a><br><sub>A first person multiplayer shooter example project in Unity</sub></td>
-<td align="right"><b>5,137</b></td>
+<td align="right"><b>5,138</b></td>
 <td align="right">1,865</td>
 <td>C#</td>
 </tr>
@@ -151,21 +151,21 @@
 <td align="right">19</td>
 <td><img src="https://github.com/SebLague.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SebLague/Digital-Logic-Sim"><b>SebLague/Digital-Logic-Sim</b></a></td>
 <td align="right"><b>4,761</b></td>
-<td align="right">586</td>
+<td align="right">585</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/23/resumable.js"><b>23/resumable.js</b></a><br><sub>A JavaScript library for providing multiple simultaneous, stable, fault-tolerant and resumable/restartable uploads via…</sub></td>
 <td align="right"><b>4,724</b></td>
-<td align="right">600</td>
+<td align="right">599</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/code-charity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-charity/youtube"><b>code-charity/youtube</b></a><br><sub>YouTube (Video) Browser-Extension. &#91;Top1 FOSS.&#93; Enrich your experience &amp; choice! 🧰Smart features📌set &amp; forget📌100s o…</sub></td>
-<td align="right"><b>4,706</b></td>
-<td align="right">1,046</td>
+<td align="right"><b>4,711</b></td>
+<td align="right">1,054</td>
 <td>JavaScript</td>
 </tr>
 <tr>

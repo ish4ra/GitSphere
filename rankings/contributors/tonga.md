@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **40** | 22 Nov 2026 | <a href="../../data/contributors/TO.json">JSON</a> |
+| 🟡 Provisional | **40** | 28 Nov 2026 | <a href="../../data/contributors/TO.json">JSON</a> |
 
 </div>
 
@@ -142,7 +142,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/byte315"><img src="https://avatars.githubusercontent.com/u/334482680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/byte315"><b>Cyber</b></a><br><sub>&#64;byte315 · 0 followers</sub></td>
+<td><a href="https://github.com/brobertson89"><img src="https://avatars.githubusercontent.com/u/334205752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brobertson89"><b>Bradley Robertson</b></a><br><sub>&#64;brobertson89 · 1 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td align="right">0</td>
@@ -151,6 +151,15 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/byte315"><img src="https://avatars.githubusercontent.com/u/334482680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/byte315"><b>Cyber</b></a><br><sub>&#64;byte315 · 0 followers</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/zayronnn"><img src="https://avatars.githubusercontent.com/u/45888349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zayronnn"><b>Zayron</b></a><br><sub>&#64;zayronnn · 1 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
@@ -159,7 +168,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/ronova-nexus"><img src="https://avatars.githubusercontent.com/u/299859925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronova-nexus"><b>Ronova</b></a><br><sub>&#64;ronova-nexus · 1 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
@@ -168,16 +177,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/ccrryysstt44ll"><img src="https://avatars.githubusercontent.com/u/139738681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccrryysstt44ll"><b>CRYST4L</b></a><br><sub>&#64;ccrryysstt44ll · 0 followers</sub></td>
-<td align="right"><b>6</b></td>
+<td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/brunobragabraga47-dot"><img src="https://avatars.githubusercontent.com/u/255024163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brunobragabraga47-dot"><b>Bruno Santos Braga Cavalcanti</b></a><br><sub>&#64;brunobragabraga47-dot · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -186,7 +195,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/james151br"><img src="https://avatars.githubusercontent.com/u/36056662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/james151br"><b>James</b></a><br><sub>&#64;james151br · 1 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -195,19 +204,10 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/DevSilva-BR"><img src="https://avatars.githubusercontent.com/u/78374534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevSilva-BR"><b>J3m(ツ)on</b></a><br><sub>&#64;DevSilva-BR · 4 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/brobertson89"><img src="https://avatars.githubusercontent.com/u/334205752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brobertson89"><b>Bradley Robertson</b></a><br><sub>&#64;brobertson89 · 1 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -389,7 +389,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 116 of 116 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

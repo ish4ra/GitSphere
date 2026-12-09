@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **825** | 30 Nov 2026 | <a href="../../data/developers/TT.json">JSON</a> |
+| 🟡 Provisional | **825** | 01 Dec 2026 | <a href="../../data/developers/TT.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/trinib"><img src="https://avatars.githubusercontent.com/u/18756975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trinib"><b>☣┌͜∩͜┐͜(͜◣͜&#95;͜◢͜)͜┌͜∩͜┐☣</b></a><br><sub>&#64;trinib</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>353</b></td>
 <td align="right">37</td>
 <td><sub>❤Trinidad &amp; Tobago❤</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/regalstreak"><img src="https://avatars.githubusercontent.com/u/7759208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/regalstreak"><b>Neil Agarwal</b></a><br><sub>&#64;regalstreak</sub></td>
 <td align="right"><b>260</b></td>
-<td align="right">144</td>
+<td align="right">145</td>
 <td><sub>Nomad (currently, SFO)</sub></td>
 </tr>
 <tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/wyntonfranklin"><img src="https://avatars.githubusercontent.com/u/30404746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wyntonfranklin"><b>Wynton Franklin</b></a><br><sub>&#64;wyntonfranklin</sub></td>
-<td align="right"><b>28</b></td>
+<td align="right"><b>27</b></td>
 <td align="right">39</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
@@ -478,37 +478,37 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/A-Hazzard"><img src="https://avatars.githubusercontent.com/u/62683196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-Hazzard"><b>Aaron Hazzard</b></a><br><sub>&#64;A-Hazzard</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">39</td>
-<td><sub>Trinidad and Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/cjwd"><img src="https://avatars.githubusercontent.com/u/2500771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cjwd"><b>Chinara James</b></a><br><sub>&#64;cjwd</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">32</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/dwayneheadley8"><img src="https://avatars.githubusercontent.com/u/179047713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dwayneheadley8"><b>dwayne headley</b></a><br><sub>&#64;dwayneheadley8</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">16</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/jasn-armstrng"><img src="https://avatars.githubusercontent.com/u/44088579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasn-armstrng"><b>Jason Armstrong</b></a><br><sub>&#64;jasn-armstrng</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">8</td>
 <td><sub>San Fernando, Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/Brandonbr1"><img src="https://avatars.githubusercontent.com/u/74426342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brandonbr1"><b>Java sauce</b></a><br><sub>&#64;Brandonbr1</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">173</td>
+<td><sub>Trinidad and Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/A-Hazzard"><img src="https://avatars.githubusercontent.com/u/62683196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-Hazzard"><b>Aaron Hazzard</b></a><br><sub>&#64;A-Hazzard</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">40</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>

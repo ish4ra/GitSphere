@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 05 Dec 2026 | <a href="../data/TT.json">JSON</a> |
+| 🟡 Provisional | **35** | 06 Dec 2026 | <a href="../data/TT.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/echo"><b>labstack/echo</b></a><br><sub>High performance, minimalist Go web framework</sub></td>
-<td align="right"><b>32,910</b></td>
-<td align="right">2,878</td>
+<td align="right"><b>32,958</b></td>
+<td align="right">2,811</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/toniblyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toniblyx/my-arsenal-of-aws-security-tools"><b>toniblyx/my-arsenal-of-aws-security-tools</b></a><br><sub>List of open source tools for AWS security: defensive, offensive, auditing, DFIR, etc.</sub></td>
 <td align="right"><b>9,543</b></td>
-<td align="right">1,586</td>
+<td align="right">1,588</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -254,6 +254,13 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/dwayne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwayne/haskell-programming"><b>dwayne/haskell-programming</b></a><br><sub>My notes and solutions to exercises for the book &quot;Haskell Programming from first principles&quot;.</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">27</td>
+<td>Haskell</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/creativenull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creativenull/diagnosticls-configs-nvim"><b>creativenull/diagnosticls-configs-nvim</b></a><br><sub>An unofficial collection of linters and formatters configured for diagnostic-languageserver for neovim.</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">7</td>
@@ -267,7 +274,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 93 stars; 34 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 93 stars; 35 attributed candidates are tracked.
 - 21 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

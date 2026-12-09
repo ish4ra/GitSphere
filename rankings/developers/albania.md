@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **422** | 30 Nov 2026 | <a href="../../data/developers/AL.json">JSON</a> |
+| 🟡 Provisional | **422** | 01 Dec 2026 | <a href="../../data/developers/AL.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/deniscerri"><img src="https://avatars.githubusercontent.com/u/64997243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deniscerri"><b>Denis Çerri</b></a><br><sub>&#64;deniscerri</sub></td>
-<td align="right"><b>746</b></td>
+<td align="right"><b>747</b></td>
 <td align="right">28</td>
 <td><sub>Albania</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <td align="right">50</td>
 <td><a href="https://github.com/ilirhushi"><img src="https://avatars.githubusercontent.com/u/10850562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilirhushi"><b>Ilir Hushi</b></a><br><sub>&#64;ilirhushi</sub></td>
 <td align="right"><b>45</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
@@ -394,17 +394,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/kostandinang"><img src="https://avatars.githubusercontent.com/u/3462436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kostandinang"><b>Kostandin Angjellari</b></a><br><sub>&#64;kostandinang</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">32</td>
+<td><sub>Tirana, Albania</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/jajosheni"><img src="https://avatars.githubusercontent.com/u/23244572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jajosheni"><b>Sheni Hamitaj</b></a><br><sub>&#64;jajosheni</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">33</td>
 <td><sub>Albania</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/kostandinang"><img src="https://avatars.githubusercontent.com/u/3462436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kostandinang"><b>Kostandin Angjellari</b></a><br><sub>&#64;kostandinang</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">32</td>
-<td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>

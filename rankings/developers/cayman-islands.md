@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **287** | 30 Nov 2026 | <a href="../../data/developers/KY.json">JSON</a> |
+| 🟡 Provisional | **287** | 01 Dec 2026 | <a href="../../data/developers/KY.json">JSON</a> |
 
 </div>
 
@@ -548,45 +548,45 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/slowjamz66"><img src="https://avatars.githubusercontent.com/u/53754791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slowjamz66"><b>Francis pp</b></a><br><sub>&#64;slowjamz66</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">12</td>
-<td><sub>George Town, 23 Lime Tree Bay Ave, Cayman Islan…</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/liguidong"><img src="https://avatars.githubusercontent.com/u/17565771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liguidong"><b>liguidong</b></a><br><sub>&#64;liguidong</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>46271 ,Sheryll Walks ,New Laurencebury ,Marylan…</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/aramir"><img src="https://avatars.githubusercontent.com/u/2984000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aramir"><b>Anton Parygin</b></a><br><sub>&#64;aramir</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>George Town, Cayman Islands</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/Ch0nDa"><img src="https://avatars.githubusercontent.com/u/17607623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ch0nDa"><b>Ch0n</b></a><br><sub>&#64;Ch0nDa</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/A-queous"><img src="https://avatars.githubusercontent.com/u/96030514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-queous"><b>Brandon Sanchez</b></a><br><sub>&#64;A-queous</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Grand Cayman, Cayman Islands</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/opiria-pdata"><img src="https://avatars.githubusercontent.com/u/37617070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/opiria-pdata"><b>Opiria &amp; PDATA</b></a><br><sub>&#64;opiria-pdata</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Cayman Islands</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/slowjamz66"><img src="https://avatars.githubusercontent.com/u/53754791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slowjamz66"><b>Francis pp</b></a><br><sub>&#64;slowjamz66</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">4</td>
+<td><sub>George Town, 23 Lime Tree Bay Ave, Cayman Islan…</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>

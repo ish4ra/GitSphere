@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 30 Nov 2026 | <a href="../../data/developers/LY.json">JSON</a> |
+| 🟡 Provisional | **399** | 01 Dec 2026 | <a href="../../data/developers/LY.json">JSON</a> |
 
 </div>
 
@@ -548,38 +548,38 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/Hashem-Buzer"><img src="https://avatars.githubusercontent.com/u/39719490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hashem-Buzer"><b>Hashem Buzer</b></a><br><sub>&#64;Hashem-Buzer</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">36</td>
+<td><sub>Benghazi, Libya</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/ARnoon-Media"><img src="https://avatars.githubusercontent.com/u/92743006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ARnoon-Media"><b>AR-Media</b></a><br><sub>&#64;ARnoon-Media</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">15</td>
 <td><sub>LIBYA</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/ahmedalrifai"><img src="https://avatars.githubusercontent.com/u/16868240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedalrifai"><b>Ahmed Alrifai</b></a><br><sub>&#64;ahmedalrifai</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">7</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/HamoBoker"><img src="https://avatars.githubusercontent.com/u/36134966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HamoBoker"><b>Abdelrahman A Boker</b></a><br><sub>&#64;HamoBoker</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">3</td>
 <td><sub>Benghazi, Libya</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/mohmedkasim"><img src="https://avatars.githubusercontent.com/u/56302970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohmedkasim"><b>Mohamed Kasim</b></a><br><sub>&#64;mohmedkasim</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">48</td>
 <td><sub>Libya, Benghazi</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/Hashem-Buzer"><img src="https://avatars.githubusercontent.com/u/39719490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hashem-Buzer"><b>Hashem Buzer</b></a><br><sub>&#64;Hashem-Buzer</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">36</td>
-<td><sub>Benghazi, Libya</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>

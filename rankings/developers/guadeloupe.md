@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **269** | 30 Nov 2026 | <a href="../../data/developers/GP.json">JSON</a> |
+| 🟡 Provisional | **270** | 01 Dec 2026 | <a href="../../data/developers/GP.json">JSON</a> |
 
 </div>
 
@@ -116,7 +116,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/RomainLAU"><img src="https://avatars.githubusercontent.com/u/91966189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RomainLAU"><b>Romain LAURENT</b></a><br><sub>&#64;RomainLAU</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><sub>Baie-Mahault, Guadeloupe</sub></td>
 </tr>
 <tr>
@@ -690,7 +690,7 @@
 <td align="right">96</td>
 <td><a href="https://github.com/Sylv1Vip"><img src="https://avatars.githubusercontent.com/u/198288305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sylv1Vip"><b>Sylv1Vip</b></a><br><sub>&#64;Sylv1Vip</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
@@ -1052,168 +1052,168 @@
 </tr>
 <tr>
 <td align="right">148</td>
-<td><a href="https://github.com/ParLeCiel"><img src="https://avatars.githubusercontent.com/u/75574578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ParLeCiel"><b>Bordeciel Creative</b></a><br><sub>&#64;ParLeCiel</sub></td>
+<td><a href="https://github.com/Loubloop"><img src="https://avatars.githubusercontent.com/u/251060476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Loubloop"><b>xX&#95;CHAPARRO&#95;Xx</b></a><br><sub>&#64;Loubloop</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
 <td align="right">149</td>
-<td><a href="https://github.com/sebastienlenoir"><img src="https://avatars.githubusercontent.com/u/133161974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastienlenoir"><b>Sebastien LENOIR</b></a><br><sub>&#64;sebastienlenoir</sub></td>
+<td><a href="https://github.com/ParLeCiel"><img src="https://avatars.githubusercontent.com/u/75574578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ParLeCiel"><b>Bordeciel Creative</b></a><br><sub>&#64;ParLeCiel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
 <td align="right">150</td>
-<td><a href="https://github.com/ShadowTechStudio"><img src="https://avatars.githubusercontent.com/u/209270668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShadowTechStudio"><b>Shadow Tech Studio</b></a><br><sub>&#64;ShadowTechStudio</sub></td>
+<td><a href="https://github.com/sebastienlenoir"><img src="https://avatars.githubusercontent.com/u/133161974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastienlenoir"><b>Sebastien LENOIR</b></a><br><sub>&#64;sebastienlenoir</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
 <td align="right">151</td>
-<td><a href="https://github.com/tanya-jivvca"><img src="https://avatars.githubusercontent.com/u/32018645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tanya-jivvca"><b>Tanya Jivvca</b></a><br><sub>&#64;tanya-jivvca</sub></td>
+<td><a href="https://github.com/ShadowTechStudio"><img src="https://avatars.githubusercontent.com/u/209270668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShadowTechStudio"><b>Shadow Tech Studio</b></a><br><sub>&#64;ShadowTechStudio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
 <td align="right">152</td>
-<td><a href="https://github.com/TearsOfCloud"><img src="https://avatars.githubusercontent.com/u/126831276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TearsOfCloud"><b>Nobody</b></a><br><sub>&#64;TearsOfCloud</sub></td>
+<td><a href="https://github.com/tanya-jivvca"><img src="https://avatars.githubusercontent.com/u/32018645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tanya-jivvca"><b>Tanya Jivvca</b></a><br><sub>&#64;tanya-jivvca</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
 <td align="right">153</td>
-<td><a href="https://github.com/xavier-n"><img src="https://avatars.githubusercontent.com/u/13034093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xavier-n"><b>Xavier NICOLZA</b></a><br><sub>&#64;xavier-n</sub></td>
+<td><a href="https://github.com/TearsOfCloud"><img src="https://avatars.githubusercontent.com/u/126831276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TearsOfCloud"><b>Nobody</b></a><br><sub>&#64;TearsOfCloud</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
 <td align="right">154</td>
-<td><a href="https://github.com/yeyeneln"><img src="https://avatars.githubusercontent.com/u/20417861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeyeneln"><b>kawuk</b></a><br><sub>&#64;yeyeneln</sub></td>
+<td><a href="https://github.com/xavier-n"><img src="https://avatars.githubusercontent.com/u/13034093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xavier-n"><b>Xavier NICOLZA</b></a><br><sub>&#64;xavier-n</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
 <td align="right">155</td>
+<td><a href="https://github.com/yeyeneln"><img src="https://avatars.githubusercontent.com/u/20417861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeyeneln"><b>kawuk</b></a><br><sub>&#64;yeyeneln</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Guadeloupe</sub></td>
+</tr>
+<tr>
+<td align="right">156</td>
 <td><a href="https://github.com/Baptistever"><img src="https://avatars.githubusercontent.com/u/102806979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baptistever"><b>Baptiste Doyat</b></a><br><sub>&#64;Baptistever</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Saint-Claude, Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">156</td>
+<td align="right">157</td>
 <td><a href="https://github.com/Bitin"><img src="https://avatars.githubusercontent.com/u/6757430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bitin"><b>Bitin</b></a><br><sub>&#64;Bitin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>La Désirade</sub></td>
 </tr>
 <tr>
-<td align="right">157</td>
+<td align="right">158</td>
 <td><a href="https://github.com/CarribbeanFriend"><img src="https://avatars.githubusercontent.com/u/54831000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarribbeanFriend"><b>CarribbeanFriend</b></a><br><sub>&#64;CarribbeanFriend</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">158</td>
+<td align="right">159</td>
 <td><a href="https://github.com/cybermoses1"><img src="https://avatars.githubusercontent.com/u/6453507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cybermoses1"><b>moses-jeanclaude</b></a><br><sub>&#64;cybermoses1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">159</td>
+<td align="right">160</td>
 <td><a href="https://github.com/deanvoy"><img src="https://avatars.githubusercontent.com/u/10459186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deanvoy"><b>Hudson Joseph</b></a><br><sub>&#64;deanvoy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">160</td>
+<td align="right">161</td>
 <td><a href="https://github.com/desenvolvimentoceepru-cloud"><img src="https://avatars.githubusercontent.com/u/267099362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/desenvolvimentoceepru-cloud"><b>DevOPS CETI Frei José Apicella</b></a><br><sub>&#64;desenvolvimentoceepru-cloud</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guadalupe</sub></td>
 </tr>
 <tr>
-<td align="right">161</td>
+<td align="right">162</td>
 <td><a href="https://github.com/fractalyss"><img src="https://avatars.githubusercontent.com/u/8590066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fractalyss"><b>Thierry Charlès</b></a><br><sub>&#64;fractalyss</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">162</td>
+<td align="right">163</td>
 <td><a href="https://github.com/frenchieman971"><img src="https://avatars.githubusercontent.com/u/69396137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frenchieman971"><b>Frenchieman</b></a><br><sub>&#64;frenchieman971</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">163</td>
+<td align="right">164</td>
 <td><a href="https://github.com/g6k"><img src="https://avatars.githubusercontent.com/u/6667350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/g6k"><b>Jessica Ambron</b></a><br><sub>&#64;g6k</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Le Gosier</sub></td>
 </tr>
 <tr>
-<td align="right">164</td>
+<td align="right">165</td>
 <td><a href="https://github.com/GPMailbox"><img src="https://avatars.githubusercontent.com/u/142798305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GPMailbox"><b>GPMailbox</b></a><br><sub>&#64;GPMailbox</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">165</td>
+<td align="right">166</td>
 <td><a href="https://github.com/janlwi971"><img src="https://avatars.githubusercontent.com/u/5232121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janlwi971"><b>Jean-Louis JERSIER</b></a><br><sub>&#64;janlwi971</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">166</td>
+<td align="right">167</td>
 <td><a href="https://github.com/keryannfagotin2312-dot"><img src="https://avatars.githubusercontent.com/u/227215716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keryannfagotin2312-dot"><b>FAGOTIN Keryann</b></a><br><sub>&#64;keryannfagotin2312-dot</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">167</td>
+<td align="right">168</td>
 <td><a href="https://github.com/khalil-noviris"><img src="https://avatars.githubusercontent.com/u/1181750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalil-noviris"><b>Khalil TABBAL</b></a><br><sub>&#64;khalil-noviris</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">168</td>
+<td align="right">169</td>
 <td><a href="https://github.com/lilipn971"><img src="https://avatars.githubusercontent.com/u/109808433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lilipn971"><b>LIDICE ANTOINE</b></a><br><sub>&#64;lilipn971</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">169</td>
+<td align="right">170</td>
 <td><a href="https://github.com/LisaD-971"><img src="https://avatars.githubusercontent.com/u/70855767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LisaD-971"><b>Danquin</b></a><br><sub>&#64;LisaD-971</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">170</td>
-<td><a href="https://github.com/loicpe9"><img src="https://avatars.githubusercontent.com/u/68351186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loicpe9"><b>Loic PIERRE-ELIES</b></a><br><sub>&#64;loicpe9</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Guadeloupe</sub></td>
-</tr>
-<tr>
 <td align="right">171</td>
-<td><a href="https://github.com/Loubloop"><img src="https://avatars.githubusercontent.com/u/251060476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Loubloop"><b>xX&#95;CHAPARRO&#95;Xx</b></a><br><sub>&#64;Loubloop</sub></td>
+<td><a href="https://github.com/loicpe9"><img src="https://avatars.githubusercontent.com/u/68351186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loicpe9"><b>Loic PIERRE-ELIES</b></a><br><sub>&#64;loicpe9</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guadeloupe</sub></td>
@@ -1500,405 +1500,412 @@
 </tr>
 <tr>
 <td align="right">212</td>
+<td><a href="https://github.com/Euphtalinda"><img src="https://avatars.githubusercontent.com/u/71194587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Euphtalinda"><b>Euphtalinda</b></a><br><sub>&#64;Euphtalinda</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Le moule</sub></td>
+</tr>
+<tr>
+<td align="right">213</td>
 <td><a href="https://github.com/fasdrubal971"><img src="https://avatars.githubusercontent.com/u/221752529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fasdrubal971"><b>FREDERIC ASDRUBAL</b></a><br><sub>&#64;fasdrubal971</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">213</td>
+<td align="right">214</td>
 <td><a href="https://github.com/francys-sm"><img src="https://avatars.githubusercontent.com/u/171400304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francys-sm"><b>Francys Eliana Saavedra Mendoza</b></a><br><sub>&#64;francys-sm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadalupe</sub></td>
 </tr>
 <tr>
-<td align="right">214</td>
+<td align="right">215</td>
 <td><a href="https://github.com/GIDM-Support"><img src="https://avatars.githubusercontent.com/u/104222792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GIDM-Support"><b>GIDM Support</b></a><br><sub>&#64;GIDM-Support</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">215</td>
+<td align="right">216</td>
 <td><a href="https://github.com/GMEY11"><img src="https://avatars.githubusercontent.com/u/341218596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GMEY11"><b>GMEY11</b></a><br><sub>&#64;GMEY11</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>GUADELOUPE</sub></td>
 </tr>
 <tr>
-<td align="right">216</td>
+<td align="right">217</td>
 <td><a href="https://github.com/Gottvergessen"><img src="https://avatars.githubusercontent.com/u/172378272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gottvergessen"><b>Elie Fryszman</b></a><br><sub>&#64;Gottvergessen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">217</td>
+<td align="right">218</td>
 <td><a href="https://github.com/Guadeloupe-islands"><img src="https://avatars.githubusercontent.com/u/33801613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Guadeloupe-islands"><b>GUADELOUPE ISLANDS</b></a><br><sub>&#64;Guadeloupe-islands</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>GUADELOUPE</sub></td>
 </tr>
 <tr>
-<td align="right">218</td>
+<td align="right">219</td>
 <td><a href="https://github.com/guillaum-h"><img src="https://avatars.githubusercontent.com/u/219374335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guillaum-h"><b>Guillaume HERNAULT</b></a><br><sub>&#64;guillaum-h</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">219</td>
+<td align="right">220</td>
 <td><a href="https://github.com/gwadantilles"><img src="https://avatars.githubusercontent.com/u/223926676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gwadantilles"><b>Steve SAHA</b></a><br><sub>&#64;gwadantilles</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">220</td>
+<td align="right">221</td>
 <td><a href="https://github.com/Hovyla"><img src="https://avatars.githubusercontent.com/u/131417319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hovyla"><b>Hovyla</b></a><br><sub>&#64;Hovyla</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">221</td>
+<td align="right">222</td>
 <td><a href="https://github.com/in-ti"><img src="https://avatars.githubusercontent.com/u/77814112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/in-ti"><b>in-ti</b></a><br><sub>&#64;in-ti</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadalupe</sub></td>
 </tr>
 <tr>
-<td align="right">222</td>
+<td align="right">223</td>
 <td><a href="https://github.com/innovsupply"><img src="https://avatars.githubusercontent.com/u/46769296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innovsupply"><b>innovsupply</b></a><br><sub>&#64;innovsupply</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">223</td>
+<td align="right">224</td>
 <td><a href="https://github.com/inrae-asset"><img src="https://avatars.githubusercontent.com/u/139264012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inrae-asset"><b>inrae-asset</b></a><br><sub>&#64;inrae-asset</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">224</td>
+<td align="right">225</td>
 <td><a href="https://github.com/isabelledpr"><img src="https://avatars.githubusercontent.com/u/64737849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isabelledpr"><b>Isabelle</b></a><br><sub>&#64;isabelledpr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">225</td>
+<td align="right">226</td>
 <td><a href="https://github.com/J2RConsulting"><img src="https://avatars.githubusercontent.com/u/64644202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/J2RConsulting"><b>REMY Juliano</b></a><br><sub>&#64;J2RConsulting</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>GUADELOUPE</sub></td>
 </tr>
 <tr>
-<td align="right">226</td>
+<td align="right">227</td>
 <td><a href="https://github.com/jcmartinez971"><img src="https://avatars.githubusercontent.com/u/277554912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcmartinez971"><b>Jean-Christophe Martinez</b></a><br><sub>&#64;jcmartinez971</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">227</td>
+<td align="right">228</td>
 <td><a href="https://github.com/Jesuda"><img src="https://avatars.githubusercontent.com/u/14275881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jesuda"><b>Jesus Davila</b></a><br><sub>&#64;Jesuda</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadalupe</sub></td>
 </tr>
 <tr>
-<td align="right">228</td>
+<td align="right">229</td>
 <td><a href="https://github.com/juliettema"><img src="https://avatars.githubusercontent.com/u/11504054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliettema"><b>juliettema</b></a><br><sub>&#64;juliettema</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">229</td>
+<td align="right">230</td>
 <td><a href="https://github.com/jymail"><img src="https://avatars.githubusercontent.com/u/29826705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jymail"><b>Jacques-Yves MAILLARD</b></a><br><sub>&#64;jymail</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe (FWI)</sub></td>
 </tr>
 <tr>
-<td align="right">230</td>
+<td align="right">231</td>
 <td><a href="https://github.com/KeryMiage"><img src="https://avatars.githubusercontent.com/u/43968899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KeryMiage"><b>Kéry Kancel</b></a><br><sub>&#64;KeryMiage</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">231</td>
+<td align="right">232</td>
 <td><a href="https://github.com/kevin-tabar"><img src="https://avatars.githubusercontent.com/u/80013283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevin-tabar"><b>kevin-tabar</b></a><br><sub>&#64;kevin-tabar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">232</td>
+<td align="right">233</td>
 <td><a href="https://github.com/knicolas971sd"><img src="https://avatars.githubusercontent.com/u/72044956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knicolas971sd"><b>Keith NICOLAS</b></a><br><sub>&#64;knicolas971sd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe, FWI</sub></td>
 </tr>
 <tr>
-<td align="right">233</td>
+<td align="right">234</td>
 <td><a href="https://github.com/kotesit"><img src="https://avatars.githubusercontent.com/u/64807111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kotesit"><b>Valerie</b></a><br><sub>&#64;kotesit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">234</td>
+<td align="right">235</td>
 <td><a href="https://github.com/Kriptonik971"><img src="https://avatars.githubusercontent.com/u/70244656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kriptonik971"><b>Kriptonik</b></a><br><sub>&#64;Kriptonik971</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">235</td>
+<td align="right">236</td>
 <td><a href="https://github.com/lbaptiste971"><img src="https://avatars.githubusercontent.com/u/261090615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lbaptiste971"><b>Laurence BAPTISTE</b></a><br><sub>&#64;lbaptiste971</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">236</td>
+<td align="right">237</td>
 <td><a href="https://github.com/LilianLmB"><img src="https://avatars.githubusercontent.com/u/69077469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LilianLmB"><b>Lilian LAMBOURDIERE</b></a><br><sub>&#64;LilianLmB</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">237</td>
+<td align="right">238</td>
 <td><a href="https://github.com/lisaotely"><img src="https://avatars.githubusercontent.com/u/13475059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lisaotely"><b>RentaCars Guadeloupe</b></a><br><sub>&#64;lisaotely</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">238</td>
+<td align="right">239</td>
 <td><a href="https://github.com/LLongueville"><img src="https://avatars.githubusercontent.com/u/11089647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LLongueville"><b>LLongueville</b></a><br><sub>&#64;LLongueville</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">239</td>
+<td align="right">240</td>
 <td><a href="https://github.com/Llunnarium"><img src="https://avatars.githubusercontent.com/u/146182938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Llunnarium"><b>Llunn</b></a><br><sub>&#64;Llunnarium</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">240</td>
+<td align="right">241</td>
 <td><a href="https://github.com/louiseravier"><img src="https://avatars.githubusercontent.com/u/15987052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louiseravier"><b>Louise Ravier</b></a><br><sub>&#64;louiseravier</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">241</td>
+<td align="right">242</td>
 <td><a href="https://github.com/Lucie971"><img src="https://avatars.githubusercontent.com/u/18644807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lucie971"><b>Me Bernard</b></a><br><sub>&#64;Lucie971</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Pointe-à-Pitre</sub></td>
 </tr>
 <tr>
-<td align="right">242</td>
+<td align="right">243</td>
 <td><a href="https://github.com/Mano971"><img src="https://avatars.githubusercontent.com/u/20752322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mano971"><b>Mano Deshaies</b></a><br><sub>&#64;Mano971</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Deshaies, Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">243</td>
+<td align="right">244</td>
 <td><a href="https://github.com/ManuelEtsol"><img src="https://avatars.githubusercontent.com/u/143546155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManuelEtsol"><b>Manuel Debar-Monclair</b></a><br><sub>&#64;ManuelEtsol</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">244</td>
+<td align="right">245</td>
 <td><a href="https://github.com/MarcDell"><img src="https://avatars.githubusercontent.com/u/26486860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcDell"><b>Marc Dell</b></a><br><sub>&#64;MarcDell</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">245</td>
+<td align="right">246</td>
 <td><a href="https://github.com/Mariebrossarty"><img src="https://avatars.githubusercontent.com/u/11998218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mariebrossarty"><b>Marie Brossarty</b></a><br><sub>&#64;Mariebrossarty</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">246</td>
+<td align="right">247</td>
 <td><a href="https://github.com/Mathxs-dev"><img src="https://avatars.githubusercontent.com/u/168486769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathxs-dev"><b>Mathxs.dev</b></a><br><sub>&#64;Mathxs-dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">247</td>
+<td align="right">248</td>
 <td><a href="https://github.com/maxia-peuply"><img src="https://avatars.githubusercontent.com/u/264787702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxia-peuply"><b>Crakau</b></a><br><sub>&#64;maxia-peuply</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">248</td>
+<td align="right">249</td>
 <td><a href="https://github.com/MERISTEMJURIS"><img src="https://avatars.githubusercontent.com/u/199997103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MERISTEMJURIS"><b>MERISTEMJURIS</b></a><br><sub>&#64;MERISTEMJURIS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">249</td>
+<td align="right">250</td>
 <td><a href="https://github.com/MitcheBZHPACA"><img src="https://avatars.githubusercontent.com/u/269984736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MitcheBZHPACA"><b>michel taix</b></a><br><sub>&#64;MitcheBZHPACA</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">250</td>
+<td align="right">251</td>
 <td><a href="https://github.com/moisemartine3cx-jpg"><img src="https://avatars.githubusercontent.com/u/232930323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moisemartine3cx-jpg"><b>MARTINE</b></a><br><sub>&#64;moisemartine3cx-jpg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>GUADELOUPE</sub></td>
 </tr>
 <tr>
-<td align="right">251</td>
+<td align="right">252</td>
 <td><a href="https://github.com/nadialomson"><img src="https://avatars.githubusercontent.com/u/15141457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadialomson"><b>Nadia Lomson</b></a><br><sub>&#64;nadialomson</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">252</td>
+<td align="right">253</td>
 <td><a href="https://github.com/needlo-app"><img src="https://avatars.githubusercontent.com/u/351076590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/needlo-app"><b>NeedlŌ</b></a><br><sub>&#64;needlo-app</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">253</td>
+<td align="right">254</td>
 <td><a href="https://github.com/NicolasMilon"><img src="https://avatars.githubusercontent.com/u/16598398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NicolasMilon"><b>Nicolas Milon</b></a><br><sub>&#64;NicolasMilon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Deshaies, Guadeloupe, France</sub></td>
 </tr>
 <tr>
-<td align="right">254</td>
+<td align="right">255</td>
 <td><a href="https://github.com/PamMolly"><img src="https://avatars.githubusercontent.com/u/82053656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PamMolly"><b>Pam Molly</b></a><br><sub>&#64;PamMolly</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">255</td>
+<td align="right">256</td>
 <td><a href="https://github.com/ppreter"><img src="https://avatars.githubusercontent.com/u/40304694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ppreter"><b>ppreter</b></a><br><sub>&#64;ppreter</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">256</td>
+<td align="right">257</td>
 <td><a href="https://github.com/robertbarvaut"><img src="https://avatars.githubusercontent.com/u/13127901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertbarvaut"><b>robert barvaut</b></a><br><sub>&#64;robertbarvaut</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">257</td>
+<td align="right">258</td>
 <td><a href="https://github.com/RockinGwad"><img src="https://avatars.githubusercontent.com/u/63507486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RockinGwad"><b>RockinGwad</b></a><br><sub>&#64;RockinGwad</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">258</td>
+<td align="right">259</td>
 <td><a href="https://github.com/Sarahberger"><img src="https://avatars.githubusercontent.com/u/13371433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sarahberger"><b>Sarah Berger</b></a><br><sub>&#64;Sarahberger</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">259</td>
+<td align="right">260</td>
 <td><a href="https://github.com/sergey909"><img src="https://avatars.githubusercontent.com/u/59732496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergey909"><b>sergey909</b></a><br><sub>&#64;sergey909</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">260</td>
+<td align="right">261</td>
 <td><a href="https://github.com/Shen97128"><img src="https://avatars.githubusercontent.com/u/33910256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shen97128"><b>Shen</b></a><br><sub>&#64;Shen97128</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">261</td>
+<td align="right">262</td>
 <td><a href="https://github.com/Simon-etu"><img src="https://avatars.githubusercontent.com/u/284266714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Simon-etu"><b>Simon Baumann</b></a><br><sub>&#64;Simon-etu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">262</td>
+<td align="right">263</td>
 <td><a href="https://github.com/Sledge1848"><img src="https://avatars.githubusercontent.com/u/34034095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sledge1848"><b>Gael Gastin</b></a><br><sub>&#64;Sledge1848</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">263</td>
+<td align="right">264</td>
 <td><a href="https://github.com/SoleneGuillaume"><img src="https://avatars.githubusercontent.com/u/10835522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoleneGuillaume"><b>Solène</b></a><br><sub>&#64;SoleneGuillaume</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">264</td>
+<td align="right">265</td>
 <td><a href="https://github.com/Stephane-Cormier"><img src="https://avatars.githubusercontent.com/u/98978177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stephane-Cormier"><b>Stephane-Cormier</b></a><br><sub>&#64;Stephane-Cormier</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">265</td>
+<td align="right">266</td>
 <td><a href="https://github.com/StephaneBeauport"><img src="https://avatars.githubusercontent.com/u/15157142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StephaneBeauport"><b>Stéphane Beauport</b></a><br><sub>&#64;StephaneBeauport</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">266</td>
+<td align="right">267</td>
 <td><a href="https://github.com/tbelhaj"><img src="https://avatars.githubusercontent.com/u/32959111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tbelhaj"><b>tbelhaj</b></a><br><sub>&#64;tbelhaj</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">267</td>
+<td align="right">268</td>
 <td><a href="https://github.com/wildlec"><img src="https://avatars.githubusercontent.com/u/119945870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wildlec"><b>Jessy</b></a><br><sub>&#64;wildlec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">268</td>
+<td align="right">269</td>
 <td><a href="https://github.com/Wilel0"><img src="https://avatars.githubusercontent.com/u/117420751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wilel0"><b>Wilfrid DUNTER</b></a><br><sub>&#64;Wilel0</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">269</td>
+<td align="right">270</td>
 <td><a href="https://github.com/zandoligwada"><img src="https://avatars.githubusercontent.com/u/64328894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zandoligwada"><b>zandoligwada</b></a><br><sub>&#64;zandoligwada</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -1912,8 +1919,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 269 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 14 of 25 in round 1.
+- Organizations are excluded. 270 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 17 of 25 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

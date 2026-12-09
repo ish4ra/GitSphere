@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **447** | 30 Nov 2026 | <a href="../../data/developers/DO.json">JSON</a> |
+| 🟡 Provisional | **447** | 01 Dec 2026 | <a href="../../data/developers/DO.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/alanhamlett"><img src="https://avatars.githubusercontent.com/u/522344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alanhamlett"><b>Alan Hamlett</b></a><br><sub>&#64;alanhamlett</sub></td>
-<td align="right"><b>5,136</b></td>
+<td align="right"><b>5,137</b></td>
 <td align="right">123</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
@@ -675,7 +675,7 @@
 <tr>
 <td align="right">94</td>
 <td><a href="https://github.com/Gr3gorywolf"><img src="https://avatars.githubusercontent.com/u/26353631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gr3gorywolf"><b>Gregory Cabral De Los Santos</b></a><br><sub>&#64;Gr3gorywolf</sub></td>
-<td align="right"><b>33</b></td>
+<td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
@@ -1948,14 +1948,14 @@
 </tr>
 <tr>
 <td align="right">276</td>
-<td><a href="https://github.com/kgonzalezv"><img src="https://avatars.githubusercontent.com/u/40213025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kgonzalezv"><b>katiuska Gonzalez</b></a><br><sub>&#64;kgonzalezv</sub></td>
+<td><a href="https://github.com/Luisx028112000"><img src="https://avatars.githubusercontent.com/u/168976065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Luisx028112000"><b>Luis Ernesto Vargas</b></a><br><sub>&#64;Luisx028112000</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
 <td align="right">277</td>
-<td><a href="https://github.com/Luisx028112000"><img src="https://avatars.githubusercontent.com/u/168976065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Luisx028112000"><b>Luis Ernesto Vargas</b></a><br><sub>&#64;Luisx028112000</sub></td>
+<td><a href="https://github.com/kgonzalezv"><img src="https://avatars.githubusercontent.com/u/40213025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kgonzalezv"><b>katiuska Gonzalez</b></a><br><sub>&#64;kgonzalezv</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">29</td>
 <td><sub>Dominican Republic</sub></td>

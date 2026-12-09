@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **98** | 30 Nov 2026 | <a href="../../data/developers/VA.json">JSON</a> |
+| 🟡 Provisional | **98** | 01 Dec 2026 | <a href="../../data/developers/VA.json">JSON</a> |
 
 </div>
 
@@ -135,52 +135,52 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/shapihelps-meta"><img src="https://avatars.githubusercontent.com/u/250450243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shapihelps-meta"><b>Shapi</b></a><br><sub>&#64;shapihelps-meta</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td><sub>Vatican</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/fisgix"><img src="https://avatars.githubusercontent.com/u/111667497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fisgix"><b>fisgix</b></a><br><sub>&#64;fisgix</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Vatican City</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/arturoregueira"><img src="https://avatars.githubusercontent.com/u/153575836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arturoregueira"><b>Arturo Regueira</b></a><br><sub>&#64;arturoregueira</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>the vatican</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/meereuk"><img src="https://avatars.githubusercontent.com/u/86495699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meereuk"><b>KKUL</b></a><br><sub>&#64;meereuk</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Vatican City</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/madladprankstr"><img src="https://avatars.githubusercontent.com/u/93329775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madladprankstr"><b>madrian lardprunk</b></a><br><sub>&#64;madladprankstr</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>the vatican City</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/B00Mjack"><img src="https://avatars.githubusercontent.com/u/66393289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/B00Mjack"><b>B00Mjack</b></a><br><sub>&#64;B00Mjack</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Vatican City Città del Vaticano 00120 Vatican C…</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/BigFatHat"><img src="https://avatars.githubusercontent.com/u/119966105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BigFatHat"><b>Ryan Zhou</b></a><br><sub>&#64;BigFatHat</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Vatican City State (Holy See)</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/shapihelps-meta"><img src="https://avatars.githubusercontent.com/u/250450243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shapihelps-meta"><b>Shapi</b></a><br><sub>&#64;shapihelps-meta</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td><sub>Vatican</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>

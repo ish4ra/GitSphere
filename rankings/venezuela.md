@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **53** | 05 Dec 2026 | <a href="../data/VE.json">JSON</a> |
+| 🟡 Provisional | **55** | 06 Dec 2026 | <a href="../data/VE.json">JSON</a> |
 
 </div>
 
@@ -392,6 +392,20 @@
 <td align="right">78</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/gforcada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gforcada/haproxy_log_analysis"><b>gforcada/haproxy&#95;log&#95;analysis</b></a><br><sub>HAProxy log analyzer</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">35</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/newmanls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newmanls/lightnovel.sh"><b>newmanls/lightnovel.sh</b></a><br><sub>A terminal-based lightnovel reader written in Bash.</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">6</td>
+<td>Shell</td>
+</tr>
 </tbody>
 </table>
 
@@ -400,7 +414,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 95 stars; 53 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 91 stars; 55 attributed candidates are tracked.
 - 48 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 05 Dec 2026 | <a href="../data/PS.json">JSON</a> |
+| 🟡 Provisional | **19** | 06 Dec 2026 | <a href="../data/PS.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/shadeed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadeed/headers-css"><b>shadeed/headers-css</b></a><br><sub>The blueprint HTML and CSS for 17+ website headers</sub></td>
-<td align="right"><b>517</b></td>
+<td align="right"><b>518</b></td>
 <td align="right">80</td>
 <td>HTML</td>
 </tr>

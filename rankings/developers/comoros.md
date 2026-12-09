@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **52** | 01 Dec 2026 | <a href="../../data/developers/KM.json">JSON</a> |
+| 🟡 Provisional | **52** | 02 Dec 2026 | <a href="../../data/developers/KM.json">JSON</a> |
 
 </div>
 
@@ -142,45 +142,45 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/fazad-colab"><img src="https://avatars.githubusercontent.com/u/295232665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fazad-colab"><b>Fazad Nassur</b></a><br><sub>&#64;fazad-colab</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Miringoni Moheli Comores</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/saroumaia"><img src="https://avatars.githubusercontent.com/u/182505729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saroumaia"><b>Asmahani Saroumaia</b></a><br><sub>&#64;saroumaia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Comores</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/abdallahsoulaimana"><img src="https://avatars.githubusercontent.com/u/67747492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdallahsoulaimana"><b>Abdallah Soulaimana</b></a><br><sub>&#64;abdallahsoulaimana</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Comores</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/daroussilab88"><img src="https://avatars.githubusercontent.com/u/69198083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daroussilab88"><b>SOIDRI DAROUSSI</b></a><br><sub>&#64;daroussilab88</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>COMOROS</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/deadmorosemarksman"><img src="https://avatars.githubusercontent.com/u/183310365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deadmorosemarksman"><b>deadmorosemarksman</b></a><br><sub>&#64;deadmorosemarksman</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Comoren (KM)</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/epkaz-ecole-priveekaz"><img src="https://avatars.githubusercontent.com/u/271564065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/epkaz-ecole-priveekaz"><b>https://epkaz.github.io/Epkaz</b></a><br><sub>&#64;epkaz-ecole-priveekaz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Comoros</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/fazad-colab"><img src="https://avatars.githubusercontent.com/u/295232665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fazad-colab"><b>Fazad Nassur</b></a><br><sub>&#64;fazad-colab</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Miringoni Moheli Comores</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -394,7 +394,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 52 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 18 of 88 in round 1.
+- **Location discovery:** term 21 of 88 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

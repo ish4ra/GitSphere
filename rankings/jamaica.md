@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **45** | 05 Dec 2026 | <a href="../data/JM.json">JSON</a> |
+| 🟡 Provisional | **47** | 06 Dec 2026 | <a href="../data/JM.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/HotCakeX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HotCakeX/Harden-Windows-Security"><b>HotCakeX/Harden-Windows-Security</b></a><br><sub>Harden Windows Safely, Securely using Official Supported Microsoft methods and proper explanation &#124; Always up-to-date a…</sub></td>
-<td align="right"><b>4,877</b></td>
-<td align="right">348</td>
+<td align="right"><b>4,884</b></td>
+<td align="right">347</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/CodeYourFuture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeYourFuture/immersive-go-course"><b>CodeYourFuture/immersive-go-course</b></a><br><sub>An immersive, introductory course to backend software engineering using go.</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">106</td>
 <td>Go</td>
 </tr>
@@ -331,10 +331,24 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/stefanocudini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanocudini/leaflet-layerJSON"><b>stefanocudini/leaflet-layerJSON</b></a><br><sub>Build dynamic JSON Layer via Ajax/JSONP with caching</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">22</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/cajaun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cajaun/laminar"><b>cajaun/laminar</b></a><br><sub>Animates changing text and numbers in React Native while preserving the identity of characters that stay on screen</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/lab11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lab11/nrf5x-base"><b>lab11/nrf5x-base</b></a><br><sub>Starting point and shared code for Nordic nRF5x BLE platforms.</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">33</td>
+<td>C</td>
 </tr>
 </tbody>
 </table>
@@ -344,7 +358,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 93 stars; 45 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 91 stars; 47 attributed candidates are tracked.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

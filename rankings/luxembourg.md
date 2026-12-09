@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/LU.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/LU.json">JSON</a> |
 
 </div>
 
@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/RunaCapital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RunaCapital/awesome-oss-alternatives"><b>RunaCapital/awesome-oss-alternatives</b></a><br><sub>Awesome list of open-source startup alternatives to well-known SaaS products 🚀</sub></td>
-<td align="right"><b>19,924</b></td>
-<td align="right">1,132</td>
+<td align="right"><b>19,936</b></td>
+<td align="right">1,135</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/255kb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/255kb/stack-on-a-budget"><b>255kb/stack-on-a-budget</b></a><br><sub>A collection of services with great free tiers for developers on a budget. Sponsored by Mockoon, the best mock API tool…</sub></td>
-<td align="right"><b>12,499</b></td>
-<td align="right">632</td>
+<td align="right"><b>12,502</b></td>
+<td align="right">635</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/jesse-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesse-ai/jesse"><b>jesse-ai/jesse</b></a><br><sub>An advanced trading bot written in Python</sub></td>
-<td align="right"><b>8,876</b></td>
-<td align="right">1,299</td>
+<td align="right"><b>8,888</b></td>
+<td align="right">1,300</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -52,14 +52,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/andreafabrizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreafabrizi/Dropbox-Uploader"><b>andreafabrizi/Dropbox-Uploader</b></a><br><sub>Dropbox Uploader is a BASH script which can be used to upload, download, list or delete files from Dropbox, an online f…</sub></td>
-<td align="right"><b>6,600</b></td>
-<td align="right">1,044</td>
+<td align="right"><b>6,599</b></td>
+<td align="right">1,043</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Vedenin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vedenin/useful-java-links"><b>Vedenin/useful-java-links</b></a><br><sub>A list of useful Java frameworks, libraries, software and hello worlds examples</sub></td>
-<td align="right"><b>6,215</b></td>
+<td align="right"><b>6,214</b></td>
 <td align="right">1,195</td>
 <td>Java</td>
 </tr>
@@ -458,7 +458,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/GOVCERT-LU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GOVCERT-LU/eml_parser"><b>GOVCERT-LU/eml&#95;parser</b></a><br><sub>python eml parser module</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>248</b></td>
 <td align="right">62</td>
 <td>Python</td>
 </tr>
@@ -466,7 +466,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/gillesheinesch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gillesheinesch/LenoxBot"><b>gillesheinesch/LenoxBot</b></a> <sub>archived</sub><br><sub>🖥️ LenoxBot is a Discord bot that offers many cool new features to your Discord server!</sub></td>
 <td align="right"><b>240</b></td>
-<td align="right">145</td>
+<td align="right">144</td>
 <td>JavaScript</td>
 </tr>
 <tr>

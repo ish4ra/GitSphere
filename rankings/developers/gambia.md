@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **422** | 30 Nov 2026 | <a href="../../data/developers/GM.json">JSON</a> |
+| 🟡 Provisional | **422** | 01 Dec 2026 | <a href="../../data/developers/GM.json">JSON</a> |
 
 </div>
 
@@ -520,136 +520,136 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/delightverse"><img src="https://avatars.githubusercontent.com/u/200130697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delightverse"><b>Ubah Delight Godson Okechukwu</b></a><br><sub>&#64;delightverse</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">18</td>
+<td><sub>The Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/Aru-khalusa"><img src="https://avatars.githubusercontent.com/u/47134156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aru-khalusa"><b>Arfang Bah</b></a><br><sub>&#64;Aru-khalusa</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">13</td>
 <td><sub>Sukuta Nemasu, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Agent957"><img src="https://avatars.githubusercontent.com/u/62333395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Agent957"><b>Muhammed</b></a><br><sub>&#64;Agent957</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">11</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/ndenneh-2025"><img src="https://avatars.githubusercontent.com/u/236367997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndenneh-2025"><b>Ndenneh Chubu</b></a><br><sub>&#64;ndenneh-2025</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">10</td>
 <td><sub>The Gambia, Kairaba Avenue, Serekunda</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/yusjeng21"><img src="https://avatars.githubusercontent.com/u/170952851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusjeng21"><b>Yusupha Jeng</b></a><br><sub>&#64;yusjeng21</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">10</td>
 <td><sub>Banjul, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/ModouLaminJoof"><img src="https://avatars.githubusercontent.com/u/207341285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ModouLaminJoof"><b>Modou Lamin Joof</b></a><br><sub>&#64;ModouLaminJoof</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
 <td><sub>Amdallai, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/agilowe"><img src="https://avatars.githubusercontent.com/u/50588994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agilowe"><b>Agi Rohey</b></a><br><sub>&#64;agilowe</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">5</td>
 <td><sub>Mall of the Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Gambia-Cyber-Alliance"><img src="https://avatars.githubusercontent.com/u/160060591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gambia-Cyber-Alliance"><b>The Gambia Cyber Security Alliance</b></a><br><sub>&#64;Gambia-Cyber-Alliance</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td><sub>Gambia, Banjul, Brusubi Phase 1</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/saidybarry"><img src="https://avatars.githubusercontent.com/u/64207087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saidybarry"><b>Saidy Barry</b></a><br><sub>&#64;saidybarry</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td><sub>7 - 8 Madiba Mall, Kaira Avenue, Brufut, The Ga…</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/cheboy14"><img src="https://avatars.githubusercontent.com/u/93978877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cheboy14"><b>Cherno Omar Senghore</b></a><br><sub>&#64;cheboy14</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Banjul, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/musaflux"><img src="https://avatars.githubusercontent.com/u/310469053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musaflux"><b>Musa</b></a><br><sub>&#64;musaflux</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/demebrima"><img src="https://avatars.githubusercontent.com/u/13323115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demebrima"><b>Ebrima S. Dem</b></a><br><sub>&#64;demebrima</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>Banjul Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/browniez"><img src="https://avatars.githubusercontent.com/u/19984303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/browniez"><b>Ousman Conteh</b></a><br><sub>&#64;browniez</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/integifysms"><img src="https://avatars.githubusercontent.com/u/278173603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/integifysms"><b>Integify Sms</b></a><br><sub>&#64;integifysms</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/almamarie"><img src="https://avatars.githubusercontent.com/u/32139122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almamarie"><b>Louis Marie Atoluko Ayariga</b></a><br><sub>&#64;almamarie</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">109</td>
 <td><sub>Banjul, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/Konteh"><img src="https://avatars.githubusercontent.com/u/60412669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Konteh"><b>konteh.gm</b></a><br><sub>&#64;Konteh</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">78</td>
 <td><sub>Kairaba Avenue, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/mfdiop"><img src="https://avatars.githubusercontent.com/u/79643457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfdiop"><b>Mouhamadou Fadel DIOP</b></a><br><sub>&#64;mfdiop</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">34</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/solomon344"><img src="https://avatars.githubusercontent.com/u/98554795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solomon344"><b>Solomon Williams</b></a><br><sub>&#64;solomon344</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">33</td>
 <td><sub>Serekunda, The Gambia, West Africa.</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/fattyomar240"><img src="https://avatars.githubusercontent.com/u/277460808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fattyomar240"><b>Omar Fatty</b></a><br><sub>&#64;fattyomar240</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">21</td>
 <td><sub>The Gambia 🇬🇲</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/delightverse"><img src="https://avatars.githubusercontent.com/u/200130697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delightverse"><b>Ubah Delight Godson Okechukwu</b></a><br><sub>&#64;delightverse</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">15</td>
-<td><sub>The Gambia</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1507,101 +1507,101 @@
 </tr>
 <tr>
 <td align="right">213</td>
+<td><a href="https://github.com/kassabah"><img src="https://avatars.githubusercontent.com/u/196122375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kassabah"><b>KASSA BAH</b></a><br><sub>&#64;kassabah</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">6</td>
+<td><sub>THE GAMBIA &#64;KERR SERIGN</sub></td>
+</tr>
+<tr>
+<td align="right">214</td>
 <td><a href="https://github.com/Modou-Lamin-Jagne"><img src="https://avatars.githubusercontent.com/u/141940409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Modou-Lamin-Jagne"><b>Modou Lamin Jagne</b></a><br><sub>&#64;Modou-Lamin-Jagne</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">214</td>
+<td align="right">215</td>
 <td><a href="https://github.com/mouglobalenterprise-maker"><img src="https://avatars.githubusercontent.com/u/230437860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouglobalenterprise-maker"><b>SALAWAUDEEN OLANREWAJU</b></a><br><sub>&#64;mouglobalenterprise-maker</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>GAMBIA</sub></td>
 </tr>
 <tr>
-<td align="right">215</td>
+<td align="right">216</td>
 <td><a href="https://github.com/muhammedECham"><img src="https://avatars.githubusercontent.com/u/242219960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhammedECham"><b>Muhammed E. cham</b></a><br><sub>&#64;muhammedECham</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">216</td>
+<td align="right">217</td>
 <td><a href="https://github.com/njielam555"><img src="https://avatars.githubusercontent.com/u/206679715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njielam555"><b>njie lamin</b></a><br><sub>&#64;njielam555</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Gambia (farato)</sub></td>
 </tr>
 <tr>
-<td align="right">217</td>
+<td align="right">218</td>
 <td><a href="https://github.com/ob22423253-web"><img src="https://avatars.githubusercontent.com/u/234181197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ob22423253-web"><b>Ousman Bah</b></a><br><sub>&#64;ob22423253-web</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Kuloro, Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">218</td>
+<td align="right">219</td>
 <td><a href="https://github.com/OpondoK"><img src="https://avatars.githubusercontent.com/u/10833514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OpondoK"><b>Kevin Opondo</b></a><br><sub>&#64;OpondoK</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">219</td>
+<td align="right">220</td>
 <td><a href="https://github.com/stisla2021"><img src="https://avatars.githubusercontent.com/u/227844066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stisla2021"><b>Ismaila Jallow</b></a><br><sub>&#64;stisla2021</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">220</td>
+<td align="right">221</td>
 <td><a href="https://github.com/bubacarrfatty"><img src="https://avatars.githubusercontent.com/u/83401864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bubacarrfatty"><b>Bubacarr Fatty</b></a><br><sub>&#64;bubacarrfatty</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Banjul, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">221</td>
+<td align="right">222</td>
 <td><a href="https://github.com/ChocolateFrost"><img src="https://avatars.githubusercontent.com/u/154736438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChocolateFrost"><b>ChocolateFrost</b></a><br><sub>&#64;ChocolateFrost</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">222</td>
+<td align="right">223</td>
 <td><a href="https://github.com/elonmuskjr"><img src="https://avatars.githubusercontent.com/u/101580908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elonmuskjr"><b>Alieu Jah</b></a><br><sub>&#64;elonmuskjr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">223</td>
+<td align="right">224</td>
 <td><a href="https://github.com/FSamba1"><img src="https://avatars.githubusercontent.com/u/167006586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FSamba1"><b>Fatou Samba</b></a><br><sub>&#64;FSamba1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Banjul</sub></td>
 </tr>
 <tr>
-<td align="right">224</td>
+<td align="right">225</td>
 <td><a href="https://github.com/Ibraheem-Solo"><img src="https://avatars.githubusercontent.com/u/87211777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ibraheem-Solo"><b>Ibraheem Solo</b></a><br><sub>&#64;Ibraheem-Solo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">225</td>
+<td align="right">226</td>
 <td><a href="https://github.com/Juxtdiamond"><img src="https://avatars.githubusercontent.com/u/142593504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juxtdiamond"><b>olayinka olajuwon</b></a><br><sub>&#64;Juxtdiamond</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>gambia</sub></td>
-</tr>
-<tr>
-<td align="right">226</td>
-<td><a href="https://github.com/kassabah"><img src="https://avatars.githubusercontent.com/u/196122375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kassabah"><b>KASSA BAH</b></a><br><sub>&#64;kassabah</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>THE GAMBIA &#64;KERR SERIGN</sub></td>
 </tr>
 <tr>
 <td align="right">227</td>
@@ -1710,661 +1710,661 @@
 </tr>
 <tr>
 <td align="right">242</td>
+<td><a href="https://github.com/mutarrj493-byte"><img src="https://avatars.githubusercontent.com/u/334332595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mutarrj493-byte"><b>Mutarr jallow</b></a><br><sub>&#64;mutarrj493-byte</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>The Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">243</td>
 <td><a href="https://github.com/ndeyawa"><img src="https://avatars.githubusercontent.com/u/29798917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndeyawa"><b>Ndey Awa Hydara</b></a><br><sub>&#64;ndeyawa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">243</td>
+<td align="right">244</td>
 <td><a href="https://github.com/Ojudee"><img src="https://avatars.githubusercontent.com/u/284322121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ojudee"><b>Omar Darboe</b></a><br><sub>&#64;Ojudee</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Banjul</sub></td>
 </tr>
 <tr>
-<td align="right">244</td>
+<td align="right">245</td>
 <td><a href="https://github.com/omboge"><img src="https://avatars.githubusercontent.com/u/30175087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omboge"><b>Ousman Mboge</b></a><br><sub>&#64;omboge</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Banjul, The Gambia West Africa</sub></td>
 </tr>
 <tr>
-<td align="right">245</td>
+<td align="right">246</td>
 <td><a href="https://github.com/AallmAX"><img src="https://avatars.githubusercontent.com/u/130570809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AallmAX"><b>Alieu Jallow</b></a><br><sub>&#64;AallmAX</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>The Gambia, Bakau</sub></td>
 </tr>
 <tr>
-<td align="right">246</td>
+<td align="right">247</td>
 <td><a href="https://github.com/ab10gaye96-debug"><img src="https://avatars.githubusercontent.com/u/230930803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ab10gaye96-debug"><b>Abdoulie Gaye</b></a><br><sub>&#64;ab10gaye96-debug</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">247</td>
+<td align="right">248</td>
 <td><a href="https://github.com/abjallow"><img src="https://avatars.githubusercontent.com/u/17803156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abjallow"><b>Abubacarr Jallow</b></a><br><sub>&#64;abjallow</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">248</td>
+<td align="right">249</td>
 <td><a href="https://github.com/Andreas-tour"><img src="https://avatars.githubusercontent.com/u/224330564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andreas-tour"><b>Beck Tours</b></a><br><sub>&#64;Andreas-tour</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Banjul , Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">249</td>
+<td align="right">250</td>
 <td><a href="https://github.com/bernardoalfaro"><img src="https://avatars.githubusercontent.com/u/23632712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bernardoalfaro"><b>omar sarr</b></a><br><sub>&#64;bernardoalfaro</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">250</td>
+<td align="right">251</td>
 <td><a href="https://github.com/bromkocouckocou"><img src="https://avatars.githubusercontent.com/u/183187168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bromkocouckocou"><b>bromkocouckocou</b></a><br><sub>&#64;bromkocouckocou</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Gambia (GM)</sub></td>
 </tr>
 <tr>
-<td align="right">251</td>
+<td align="right">252</td>
 <td><a href="https://github.com/colleysulayman914-sketch"><img src="https://avatars.githubusercontent.com/u/263002341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colleysulayman914-sketch"><b>Sully</b></a><br><sub>&#64;colleysulayman914-sketch</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">252</td>
+<td align="right">253</td>
 <td><a href="https://github.com/dembandow9-wq"><img src="https://avatars.githubusercontent.com/u/315342292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dembandow9-wq"><b>Demba</b></a><br><sub>&#64;dembandow9-wq</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">253</td>
+<td align="right">254</td>
 <td><a href="https://github.com/DihibruSlaiv"><img src="https://avatars.githubusercontent.com/u/54082161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DihibruSlaiv"><b>Moses Carayol</b></a><br><sub>&#64;DihibruSlaiv</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">254</td>
+<td align="right">255</td>
 <td><a href="https://github.com/Ebrima253"><img src="https://avatars.githubusercontent.com/u/219446476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ebrima253"><b>Ebrima gai</b></a><br><sub>&#64;Ebrima253</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">255</td>
+<td align="right">256</td>
 <td><a href="https://github.com/Ebrima62"><img src="https://avatars.githubusercontent.com/u/211513489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ebrima62"><b>Ebrima62</b></a><br><sub>&#64;Ebrima62</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">256</td>
+<td align="right">257</td>
 <td><a href="https://github.com/fabuka"><img src="https://avatars.githubusercontent.com/u/23508200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabuka"><b>Fabuka Njaay</b></a><br><sub>&#64;fabuka</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">257</td>
+<td align="right">258</td>
 <td><a href="https://github.com/mediscogalax-cell"><img src="https://avatars.githubusercontent.com/u/253131812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mediscogalax-cell"><b>mohamed conteh</b></a><br><sub>&#64;mediscogalax-cell</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>gambia</sub></td>
 </tr>
 <tr>
-<td align="right">258</td>
+<td align="right">259</td>
 <td><a href="https://github.com/Msillah"><img src="https://avatars.githubusercontent.com/u/34775828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Msillah"><b>Modou Sillah</b></a><br><sub>&#64;Msillah</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>North Kombo, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">259</td>
+<td align="right">260</td>
 <td><a href="https://github.com/obaldeh1"><img src="https://avatars.githubusercontent.com/u/138195831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obaldeh1"><b>Omar Baldeh</b></a><br><sub>&#64;obaldeh1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Banjul</sub></td>
 </tr>
 <tr>
-<td align="right">260</td>
+<td align="right">261</td>
 <td><a href="https://github.com/olasu"><img src="https://avatars.githubusercontent.com/u/26226952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olasu"><b>Big Sheikh</b></a><br><sub>&#64;olasu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">261</td>
+<td align="right">262</td>
 <td><a href="https://github.com/OLIVE107"><img src="https://avatars.githubusercontent.com/u/317442909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OLIVE107"><b>Olive</b></a><br><sub>&#64;OLIVE107</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Banjul The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">262</td>
+<td align="right">263</td>
 <td><a href="https://github.com/ousainoubah73"><img src="https://avatars.githubusercontent.com/u/193347623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ousainoubah73"><b>Alhusainou Mi Bah</b></a><br><sub>&#64;ousainoubah73</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">263</td>
+<td align="right">264</td>
 <td><a href="https://github.com/Pierre-Sarr"><img src="https://avatars.githubusercontent.com/u/79212521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pierre-Sarr"><b>Pierre-Sarr</b></a><br><sub>&#64;Pierre-Sarr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">264</td>
+<td align="right">265</td>
 <td><a href="https://github.com/Rohey-Jatta"><img src="https://avatars.githubusercontent.com/u/139296236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rohey-Jatta"><b>Rho</b></a><br><sub>&#64;Rohey-Jatta</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">265</td>
+<td align="right">266</td>
 <td><a href="https://github.com/Sam-Suso"><img src="https://avatars.githubusercontent.com/u/104901861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sam-Suso"><b>Sambou Suso</b></a><br><sub>&#64;Sam-Suso</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">266</td>
+<td align="right">267</td>
 <td><a href="https://github.com/spytechgambia-blip"><img src="https://avatars.githubusercontent.com/u/239776627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spytechgambia-blip"><b>DK</b></a><br><sub>&#64;spytechgambia-blip</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Banjul, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">267</td>
+<td align="right">268</td>
 <td><a href="https://github.com/1987i"><img src="https://avatars.githubusercontent.com/u/215717961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1987i"><b>Michael Yeigita Samba</b></a><br><sub>&#64;1987i</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Latrikunda German, Serrekunda, The Gambia.</sub></td>
 </tr>
 <tr>
-<td align="right">268</td>
+<td align="right">269</td>
 <td><a href="https://github.com/abdouliee"><img src="https://avatars.githubusercontent.com/u/54473473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdouliee"><b>abdoulie jarju</b></a><br><sub>&#64;abdouliee</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Banjul</sub></td>
 </tr>
 <tr>
-<td align="right">269</td>
+<td align="right">270</td>
 <td><a href="https://github.com/AbdouSamad"><img src="https://avatars.githubusercontent.com/u/22580974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdouSamad"><b>Abdou Samad Hydara</b></a><br><sub>&#64;AbdouSamad</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Darsilamdth, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">270</td>
+<td align="right">271</td>
 <td><a href="https://github.com/Amadou1700"><img src="https://avatars.githubusercontent.com/u/216701720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amadou1700"><b>Jallow Amadou Tijan</b></a><br><sub>&#64;Amadou1700</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">271</td>
+<td align="right">272</td>
 <td><a href="https://github.com/amiecamara"><img src="https://avatars.githubusercontent.com/u/268393447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amiecamara"><b>Amie Camara</b></a><br><sub>&#64;amiecamara</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">272</td>
+<td align="right">273</td>
 <td><a href="https://github.com/barryzoo"><img src="https://avatars.githubusercontent.com/u/38593525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barryzoo"><b>barryzoo</b></a><br><sub>&#64;barryzoo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>banjul</sub></td>
 </tr>
 <tr>
-<td align="right">273</td>
+<td align="right">274</td>
 <td><a href="https://github.com/Bdarmmeh"><img src="https://avatars.githubusercontent.com/u/193283989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bdarmmeh"><b>dodou drammeh</b></a><br><sub>&#64;Bdarmmeh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Bijilo</sub></td>
 </tr>
 <tr>
-<td align="right">274</td>
+<td align="right">275</td>
 <td><a href="https://github.com/bubajammeh676"><img src="https://avatars.githubusercontent.com/u/103904099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bubajammeh676"><b>bubajammeh</b></a><br><sub>&#64;bubajammeh676</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>gambia</sub></td>
 </tr>
 <tr>
-<td align="right">275</td>
+<td align="right">276</td>
 <td><a href="https://github.com/Dawdajoof"><img src="https://avatars.githubusercontent.com/u/32219231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dawdajoof"><b>Dawda Joof</b></a><br><sub>&#64;Dawdajoof</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Banjul The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">276</td>
+<td align="right">277</td>
 <td><a href="https://github.com/EdunexaTechnologies"><img src="https://avatars.githubusercontent.com/u/322719454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdunexaTechnologies"><b>EduNexa Technologies</b></a><br><sub>&#64;EdunexaTechnologies</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">277</td>
+<td align="right">278</td>
 <td><a href="https://github.com/Fathermusa"><img src="https://avatars.githubusercontent.com/u/111295392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fathermusa"><b>Musa</b></a><br><sub>&#64;Fathermusa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">278</td>
+<td align="right">279</td>
 <td><a href="https://github.com/FatoumataSanyang"><img src="https://avatars.githubusercontent.com/u/347549232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FatoumataSanyang"><b>Fatoumata Sanyang</b></a><br><sub>&#64;FatoumataSanyang</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">279</td>
+<td align="right">280</td>
 <td><a href="https://github.com/hitmanagt47"><img src="https://avatars.githubusercontent.com/u/165939774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hitmanagt47"><b>TechPonder Labs</b></a><br><sub>&#64;hitmanagt47</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">280</td>
+<td align="right">281</td>
 <td><a href="https://github.com/hydara"><img src="https://avatars.githubusercontent.com/u/25061973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hydara"><b>Seedia Hydara</b></a><br><sub>&#64;hydara</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Banjul, the Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">281</td>
+<td align="right">282</td>
 <td><a href="https://github.com/ibnfaruq"><img src="https://avatars.githubusercontent.com/u/52971726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibnfaruq"><b>Muhammad</b></a><br><sub>&#64;ibnfaruq</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">282</td>
+<td align="right">283</td>
 <td><a href="https://github.com/jallow1134"><img src="https://avatars.githubusercontent.com/u/279057012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jallow1134"><b>Ismaila Jallow</b></a><br><sub>&#64;jallow1134</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">283</td>
+<td align="right">284</td>
 <td><a href="https://github.com/Jattaboy"><img src="https://avatars.githubusercontent.com/u/6484412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jattaboy"><b>Lamin Jatta</b></a><br><sub>&#64;Jattaboy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">284</td>
+<td align="right">285</td>
 <td><a href="https://github.com/jmystic"><img src="https://avatars.githubusercontent.com/u/64677975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmystic"><b>Jamal Miknas</b></a><br><sub>&#64;jmystic</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">285</td>
+<td align="right">286</td>
 <td><a href="https://github.com/JokkolabsInternGroup"><img src="https://avatars.githubusercontent.com/u/109678956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JokkolabsInternGroup"><b>Jokkolabs profile</b></a><br><sub>&#64;JokkolabsInternGroup</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Banjul, Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">286</td>
+<td align="right">287</td>
 <td><a href="https://github.com/khaliljunior10"><img src="https://avatars.githubusercontent.com/u/219373514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaliljunior10"><b>Khalil junior</b></a><br><sub>&#64;khaliljunior10</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">287</td>
+<td align="right">288</td>
 <td><a href="https://github.com/KUN-web"><img src="https://avatars.githubusercontent.com/u/64649909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KUN-web"><b>MR. MADI</b></a><br><sub>&#64;KUN-web</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">288</td>
+<td align="right">289</td>
 <td><a href="https://github.com/laminbajinka"><img src="https://avatars.githubusercontent.com/u/201245929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laminbajinka"><b>dev jinkas</b></a><br><sub>&#64;laminbajinka</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">289</td>
+<td align="right">290</td>
 <td><a href="https://github.com/laminsuwareh"><img src="https://avatars.githubusercontent.com/u/68950237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laminsuwareh"><b>Lamin Suwareh</b></a><br><sub>&#64;laminsuwareh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>7 - 8 Madiba Mall, Kaira Avenue, Brufut, The Ga…</sub></td>
 </tr>
 <tr>
-<td align="right">290</td>
+<td align="right">291</td>
 <td><a href="https://github.com/lilpreety"><img src="https://avatars.githubusercontent.com/u/17323111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lilpreety"><b>Fatou Senghore</b></a><br><sub>&#64;lilpreety</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Banjul, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">291</td>
+<td align="right">292</td>
 <td><a href="https://github.com/LRMConsortium"><img src="https://avatars.githubusercontent.com/u/302314156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LRMConsortium"><b>Mustafa Ibn Abdullah</b></a><br><sub>&#64;LRMConsortium</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">292</td>
+<td align="right">293</td>
 <td><a href="https://github.com/MamadouJ"><img src="https://avatars.githubusercontent.com/u/61018824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MamadouJ"><b>Mamadou Jallow</b></a><br><sub>&#64;MamadouJ</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">293</td>
+<td align="right">294</td>
 <td><a href="https://github.com/Mambinta"><img src="https://avatars.githubusercontent.com/u/29986989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mambinta"><b>Mam Binta Njie</b></a><br><sub>&#64;Mambinta</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">294</td>
+<td align="right">295</td>
 <td><a href="https://github.com/mdibba"><img src="https://avatars.githubusercontent.com/u/120729680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdibba"><b>Mustapha Dibbasey</b></a><br><sub>&#64;mdibba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">295</td>
+<td align="right">296</td>
 <td><a href="https://github.com/mohammedkh95"><img src="https://avatars.githubusercontent.com/u/155081906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammedkh95"><b>Mohammed Khanafer</b></a><br><sub>&#64;mohammedkh95</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">296</td>
+<td align="right">297</td>
 <td><a href="https://github.com/mrcStatistics"><img src="https://avatars.githubusercontent.com/u/32680871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrcStatistics"><b>Karim</b></a><br><sub>&#64;mrcStatistics</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">297</td>
+<td align="right">298</td>
 <td><a href="https://github.com/muhammedlahai28260-code"><img src="https://avatars.githubusercontent.com/u/268786064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhammedlahai28260-code"><b>Muhammed Lahai</b></a><br><sub>&#64;muhammedlahai28260-code</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Brikama, Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">298</td>
+<td align="right">299</td>
 <td><a href="https://github.com/OmarJarju"><img src="https://avatars.githubusercontent.com/u/140680217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarJarju"><b>Omar Jarju</b></a><br><sub>&#64;OmarJarju</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">299</td>
+<td align="right">300</td>
 <td><a href="https://github.com/Richlian"><img src="https://avatars.githubusercontent.com/u/14140995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Richlian"><b>Richlian Claye</b></a><br><sub>&#64;Richlian</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>gambia</sub></td>
 </tr>
 <tr>
-<td align="right">300</td>
+<td align="right">301</td>
 <td><a href="https://github.com/SoraBioDataSci"><img src="https://avatars.githubusercontent.com/u/148014532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoraBioDataSci"><b>Kuta Suso</b></a><br><sub>&#64;SoraBioDataSci</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">301</td>
+<td align="right">302</td>
 <td><a href="https://github.com/sowekalilou3-alt"><img src="https://avatars.githubusercontent.com/u/240070376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sowekalilou3-alt"><b>Kalilu</b></a><br><sub>&#64;sowekalilou3-alt</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">302</td>
+<td align="right">303</td>
 <td><a href="https://github.com/abdouceesay"><img src="https://avatars.githubusercontent.com/u/22250552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdouceesay"><b>abdouceesay</b></a><br><sub>&#64;abdouceesay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">303</td>
+<td align="right">304</td>
 <td><a href="https://github.com/abdousambou"><img src="https://avatars.githubusercontent.com/u/107209930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdousambou"><b>Abdou Sambou</b></a><br><sub>&#64;abdousambou</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Banjul, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">304</td>
+<td align="right">305</td>
 <td><a href="https://github.com/Advantagemedia1"><img src="https://avatars.githubusercontent.com/u/300857227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Advantagemedia1"><b>Gladstone Walters</b></a><br><sub>&#64;Advantagemedia1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">305</td>
+<td align="right">306</td>
 <td><a href="https://github.com/africsincorp"><img src="https://avatars.githubusercontent.com/u/143083719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/africsincorp"><b>Africs</b></a><br><sub>&#64;africsincorp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">306</td>
+<td align="right">307</td>
 <td><a href="https://github.com/ag21816044-bit"><img src="https://avatars.githubusercontent.com/u/229633633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ag21816044-bit"><b>Abdoulie Gaye</b></a><br><sub>&#64;ag21816044-bit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">307</td>
+<td align="right">308</td>
 <td><a href="https://github.com/AmonooJoshua"><img src="https://avatars.githubusercontent.com/u/93643878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmonooJoshua"><b>Joshua Amonoo</b></a><br><sub>&#64;AmonooJoshua</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>The Gambia 🇬🇲</sub></td>
 </tr>
 <tr>
-<td align="right">308</td>
+<td align="right">309</td>
 <td><a href="https://github.com/andrangovandamus"><img src="https://avatars.githubusercontent.com/u/182719851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrangovandamus"><b>andrangovandamus</b></a><br><sub>&#64;andrangovandamus</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Gambia (GM)</sub></td>
 </tr>
 <tr>
-<td align="right">309</td>
+<td align="right">310</td>
 <td><a href="https://github.com/Arfang"><img src="https://avatars.githubusercontent.com/u/18563453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arfang"><b>Arfang</b></a><br><sub>&#64;Arfang</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Banjul The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">310</td>
+<td align="right">311</td>
 <td><a href="https://github.com/assanfaal"><img src="https://avatars.githubusercontent.com/u/231469380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assanfaal"><b>Assan Faal</b></a><br><sub>&#64;assanfaal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">311</td>
+<td align="right">312</td>
 <td><a href="https://github.com/badembo"><img src="https://avatars.githubusercontent.com/u/11159663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badembo"><b>Bubacarr Kah</b></a><br><sub>&#64;badembo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Banjul , The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">312</td>
+<td align="right">313</td>
 <td><a href="https://github.com/batista-default"><img src="https://avatars.githubusercontent.com/u/198374031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/batista-default"><b>Baboucarr Nyass</b></a><br><sub>&#64;batista-default</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">313</td>
+<td align="right">314</td>
 <td><a href="https://github.com/braincodetechnology2532"><img src="https://avatars.githubusercontent.com/u/190045439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/braincodetechnology2532"><b>Brain code technology</b></a><br><sub>&#64;braincodetechnology2532</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>THE GAMBIA</sub></td>
 </tr>
 <tr>
-<td align="right">314</td>
+<td align="right">315</td>
 <td><a href="https://github.com/Brainymass"><img src="https://avatars.githubusercontent.com/u/146675867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brainymass"><b>Brainymass Solutions</b></a><br><sub>&#64;Brainymass</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">315</td>
+<td align="right">316</td>
 <td><a href="https://github.com/daffehebrahima-afk"><img src="https://avatars.githubusercontent.com/u/264092179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daffehebrahima-afk"><b>muhammed L.Daffeh</b></a><br><sub>&#64;daffehebrahima-afk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">316</td>
+<td align="right">317</td>
 <td><a href="https://github.com/ebsson"><img src="https://avatars.githubusercontent.com/u/29259729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebsson"><b>ebrima</b></a><br><sub>&#64;ebsson</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">317</td>
+<td align="right">318</td>
 <td><a href="https://github.com/edwinarmitage"><img src="https://avatars.githubusercontent.com/u/112472640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwinarmitage"><b>Edwin Armitage</b></a><br><sub>&#64;edwinarmitage</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">318</td>
+<td align="right">319</td>
 <td><a href="https://github.com/Genius-EAT"><img src="https://avatars.githubusercontent.com/u/159774701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Genius-EAT"><b>Ebrima A Touray</b></a><br><sub>&#64;Genius-EAT</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">319</td>
+<td align="right">320</td>
 <td><a href="https://github.com/GibrilDarboe"><img src="https://avatars.githubusercontent.com/u/43892758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GibrilDarboe"><b>Gibril Darboe</b></a><br><sub>&#64;GibrilDarboe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">320</td>
+<td align="right">321</td>
 <td><a href="https://github.com/GMT2-ctr"><img src="https://avatars.githubusercontent.com/u/211858110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GMT2-ctr"><b>Muhammed Camara</b></a><br><sub>&#64;GMT2-ctr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">321</td>
+<td align="right">322</td>
 <td><a href="https://github.com/iconsolveltd"><img src="https://avatars.githubusercontent.com/u/68824814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iconsolveltd"><b>Iconsolve Consulting</b></a><br><sub>&#64;iconsolveltd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Banjul</sub></td>
 </tr>
 <tr>
-<td align="right">322</td>
+<td align="right">323</td>
 <td><a href="https://github.com/jallowm25"><img src="https://avatars.githubusercontent.com/u/223285419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jallowm25"><b>Musa&#95;Jallow</b></a><br><sub>&#64;jallowm25</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">323</td>
+<td align="right">324</td>
 <td><a href="https://github.com/jengmuhammed93-boop"><img src="https://avatars.githubusercontent.com/u/236869170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jengmuhammed93-boop"><b>LAZY-MESTEROO</b></a><br><sub>&#64;jengmuhammed93-boop</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>The Gambia ,Kombo , Banjulinding</sub></td>
 </tr>
 <tr>
-<td align="right">324</td>
+<td align="right">325</td>
 <td><a href="https://github.com/kalilousowe32-art"><img src="https://avatars.githubusercontent.com/u/228048640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalilousowe32-art"><b>Kalilu</b></a><br><sub>&#64;kalilousowe32-art</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">325</td>
+<td align="right">326</td>
 <td><a href="https://github.com/KINGZGAMBIA"><img src="https://avatars.githubusercontent.com/u/220109154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KINGZGAMBIA"><b>KEMO DIBBA</b></a><br><sub>&#64;KINGZGAMBIA</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>GAMBIA</sub></td>
 </tr>
 <tr>
-<td align="right">326</td>
+<td align="right">327</td>
 <td><a href="https://github.com/kndure"><img src="https://avatars.githubusercontent.com/u/182643472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kndure"><b>Kebba Ndure</b></a><br><sub>&#64;kndure</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">327</td>
+<td align="right">328</td>
 <td><a href="https://github.com/MamadouAlphaJallow"><img src="https://avatars.githubusercontent.com/u/201744406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MamadouAlphaJallow"><b>Mamadou Alpha Jallow</b></a><br><sub>&#64;MamadouAlphaJallow</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sere Kunda, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">328</td>
+<td align="right">329</td>
 <td><a href="https://github.com/Mame860"><img src="https://avatars.githubusercontent.com/u/106782108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mame860"><b>Mame860</b></a><br><sub>&#64;Mame860</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">329</td>
+<td align="right">330</td>
 <td><a href="https://github.com/MamoudWray"><img src="https://avatars.githubusercontent.com/u/48826510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MamoudWray"><b>MamoudWray</b></a><br><sub>&#64;MamoudWray</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Banjul, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">330</td>
+<td align="right">331</td>
 <td><a href="https://github.com/mandtglobal"><img src="https://avatars.githubusercontent.com/u/165728402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandtglobal"><b>M&amp;T Global Construction Group</b></a><br><sub>&#64;mandtglobal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Bijilo, The Gambia, West Africa</sub></td>
 </tr>
 <tr>
-<td align="right">331</td>
+<td align="right">332</td>
 <td><a href="https://github.com/modoulamin23"><img src="https://avatars.githubusercontent.com/u/83877569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/modoulamin23"><b>Modou Lamin Jagne</b></a><br><sub>&#64;modoulamin23</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">332</td>
+<td align="right">333</td>
 <td><a href="https://github.com/Mr-Bas"><img src="https://avatars.githubusercontent.com/u/77197284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-Bas"><b>M. Ceesay</b></a><br><sub>&#64;Mr-Bas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">333</td>
+<td align="right">334</td>
 <td><a href="https://github.com/MunaBj"><img src="https://avatars.githubusercontent.com/u/219042268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MunaBj"><b>Maimuna B</b></a><br><sub>&#64;MunaBj</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Banjul</sub></td>
 </tr>
 <tr>
-<td align="right">334</td>
+<td align="right">335</td>
 <td><a href="https://github.com/musandow23-lang"><img src="https://avatars.githubusercontent.com/u/232712734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musandow23-lang"><b>Musa ndow</b></a><br><sub>&#64;musandow23-lang</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Gambia</sub></td>
-</tr>
-<tr>
-<td align="right">335</td>
-<td><a href="https://github.com/mutarrj493-byte"><img src="https://avatars.githubusercontent.com/u/334332595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mutarrj493-byte"><b>Mutarr jallow</b></a><br><sub>&#64;mutarrj493-byte</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>The Gambia</sub></td>
 </tr>
 <tr>
 <td align="right">336</td>
@@ -2984,7 +2984,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 422 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 13 of 108 in round 1.
+- **Location discovery:** term 16 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

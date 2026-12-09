@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 05 Dec 2026 | <a href="../data/HT.json">JSON</a> |
+| 🟡 Provisional | **4** | 06 Dec 2026 | <a href="../data/HT.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/drgullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drgullin/icheck"><b>drgullin/icheck</b></a><br><sub>Highly customizable checkboxes and radio buttons (jQuery &amp; Zepto)</sub></td>
 <td align="right"><b>7,272</b></td>
-<td align="right">1,571</td>
+<td align="right">1,570</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/creaturefeaturelarry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creaturefeaturelarry/casualties-together"><b>creaturefeaturelarry/casualties-together</b></a><br><sub>Online Multiplayer Co-op mod for game &quot;Casualties: Unknown&quot;</sub></td>
-<td align="right"><b>558</b></td>
-<td align="right">43</td>
+<td align="right"><b>565</b></td>
+<td align="right">46</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -59,7 +59,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 108 stars; 4 attributed candidates are tracked.
 - 62 multi-repository owners are queued for expansion.
-- **Location discovery:** term 10 of 92 in round 1.
+- **Location discovery:** term 13 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

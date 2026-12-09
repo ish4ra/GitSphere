@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 01 Dec 2026 | <a href="../../data/contributors/VG.json">JSON</a> |
+| 🟡 Provisional | **19** | 02 Dec 2026 | <a href="../../data/contributors/VG.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>01 Dec 2025</b> to <b>01 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,9 +26,9 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/AI-Isaiah"><img src="https://avatars.githubusercontent.com/u/117355363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AI-Isaiah"><b>AI-Isaiah</b></a><br><sub>&#64;AI-Isaiah · 4 followers</sub></td>
-<td align="right"><b>4,337</b></td>
-<td align="right">2,975</td>
-<td align="right">1,314</td>
+<td align="right"><b>4,391</b></td>
+<td align="right">3,004</td>
+<td align="right">1,339</td>
 <td align="right">0</td>
 <td align="right">43</td>
 </tr>

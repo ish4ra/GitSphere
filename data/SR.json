@@ -7,12 +7,12 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
 "coverage": {"basis":"partial","cutoffStars":94,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":3,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":33,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"R_kgDOTWrd4w","name":"pulsar","nameWithOwner":"giannisanni/pulsar","url":"https://github.com/giannisanni/pulsar","description":"SSD-streaming inference engine for giant MoE models (Rust + CUDA). GLM 5.2 743B at 2 tok/s and Hy3 295B at 7 tok/s on two consumer 16GB GPUs. Zero-config multi…","stars":241,"forks":32,"primaryLanguage":"Rust","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-07-13T04:08:14Z","pushedAt":"2026-09-01T17:59:13Z","archived":false,"owner":{"login":"giannisanni","name":"Gianni Sanrochman","type":"User","url":"https://github.com/giannisanni","location":"Paramaribo, Suriname","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-05"},
+  {"rank":1,"id":"R_kgDOTWrd4w","name":"pulsar","nameWithOwner":"giannisanni/pulsar","url":"https://github.com/giannisanni/pulsar","description":"SSD-streaming inference engine for giant MoE models (Rust + CUDA). GLM 5.2 743B at 2 tok/s and Hy3 295B at 7 tok/s on two consumer 16GB GPUs. Zero-config multi…","stars":243,"forks":32,"primaryLanguage":"Rust","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-07-13T04:08:14Z","pushedAt":"2026-09-01T17:59:13Z","archived":false,"owner":{"login":"giannisanni","name":"Gianni Sanrochman","type":"User","url":"https://github.com/giannisanni","location":"Paramaribo, Suriname","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-09"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMzI2NjUzMzU=","name":"QuantumGate","nameWithOwner":"kareldonk/QuantumGate","url":"https://github.com/kareldonk/QuantumGate","description":"QuantumGate is a peer-to-peer (P2P) communications protocol, library and API written in C++.","stars":117,"forks":22,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2018-05-08T21:08:14Z","pushedAt":"2022-09-10T20:22:49Z","archived":false,"owner":{"login":"kareldonk","name":"Karel Donk","type":"User","url":"https://github.com/kareldonk","location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-06"},
   {"rank":3,"id":"MDEwOlJlcG9zaXRvcnkxNTAxNDYyMDg=","name":"translatte","nameWithOwner":"extensionsapp/translatte","url":"https://github.com/extensionsapp/translatte","description":"A free and unlimited translate for NodeJS.","stars":94,"forks":13,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2018-09-24T18:04:21Z","pushedAt":"2021-06-20T21:57:58Z","archived":false,"owner":{"login":"extensionsapp","name":"Surinam","type":"User","url":"https://github.com/extensionsapp","location":"Paramaribo, Suriname","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-08"}
 ],
-"contentHash": "8285fd7946bb6241",
-"updatedAt": "2026-12-08T13:52:07.613Z",
-"verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-08T13:52:07.613Z"
+"contentHash": "e819938b9b348737",
+"updatedAt": "2026-12-09T00:49:36.339Z",
+"verifiedOn": "2026-12-06",
+"generatedAt": "2026-12-09T00:49:36.339Z"
 }

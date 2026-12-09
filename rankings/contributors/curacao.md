@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **37** | 01 Dec 2026 | <a href="../../data/contributors/CW.json">JSON</a> |
+| 🟢 Published | **37** | 02 Dec 2026 | <a href="../../data/contributors/CW.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>01 Dec 2025</b> to <b>01 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,27 +26,27 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/BalusC"><img src="https://avatars.githubusercontent.com/u/173372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BalusC"><b>Bauke Scholtz</b></a><br><sub>&#64;BalusC · 448 followers</sub></td>
-<td align="right"><b>4,090</b></td>
-<td align="right">3,206</td>
-<td align="right">610</td>
+<td align="right"><b>4,194</b></td>
+<td align="right">3,296</td>
+<td align="right">618</td>
 <td align="right">38</td>
-<td align="right">221</td>
+<td align="right">227</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/kloostermanw"><img src="https://avatars.githubusercontent.com/u/50216197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kloostermanw"><b>Wiebe</b></a><br><sub>&#64;kloostermanw · 2 followers</sub></td>
-<td align="right"><b>785</b></td>
-<td align="right">607</td>
-<td align="right">86</td>
+<td align="right"><b>960</b></td>
+<td align="right">754</td>
+<td align="right">114</td>
 <td align="right">1</td>
 <td align="right">79</td>
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10 · 3 followers</sub></td>
-<td align="right"><b>719</b></td>
-<td align="right">618</td>
-<td align="right">77</td>
+<td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10 · 5 followers</sub></td>
+<td align="right"><b>721</b></td>
+<td align="right">619</td>
+<td align="right">78</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>

@@ -3,6 +3,6 @@
 "country": {"code":"FM","name":"Micronesia","slug":"micronesia"},
 "count": 1,
 "repositories": [
-  {"id":"R_kgDOVhzdWw","name":"MotherSphere/NIKKE-Launcher-Check","stars":119,"forks":4,"language":"Rust","license":"GPL-3.0","description":"Read-only check for traces of the November 2026 NIKKE PC launcher compromise. Windows, Linux (Proton, Steam Deck) and macOS.","archived":false,"createdAt":"2026-11-03T19:19:24Z","pushedAt":"2026-11-09T18:00:56Z","owner":{"id":"U_kgDODgxtQw","login":"MotherSphere","type":"User","name":"MotherSphere","location":"Colony"},"attribution":{"code":"FM","confidence":"medium","evidence":"recognized-place"},"seenAt":"2026-12-05T19:26:35.204Z","verifiedAt":"2026-12-05T19:26:35.204Z","cycle":1}
+  {"id":"R_kgDOVhzdWw","name":"MotherSphere/NIKKE-Launcher-Check","stars":119,"forks":4,"language":"Rust","license":"GPL-3.0","description":"Read-only check for traces of the November 2026 NIKKE PC launcher compromise. Windows, Linux (Proton, Steam Deck) and macOS.","archived":false,"createdAt":"2026-11-03T19:19:24Z","pushedAt":"2026-11-09T18:00:56Z","owner":{"id":"U_kgDODgxtQw","login":"MotherSphere","type":"User","name":"MotherSphere","location":"Colony"},"attribution":{"code":"FM","confidence":"medium","evidence":"recognized-place"},"seenAt":"2026-12-09T00:37:38.589Z","verifiedAt":"2026-12-09T00:37:38.589Z","cycle":1,"revalidatedAt":"2026-12-09T00:37:38.589Z"}
 ]
 }

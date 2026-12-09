@@ -24,21 +24,21 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/boykopovar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boykopovar/AnyPS5"><b>boykopovar/AnyPS5</b></a><br><sub>Tool for automatic PS5 executables porting to Linux and Windows</sub></td>
-<td align="right"><b>63,757</b></td>
-<td align="right">6,231</td>
+<td align="right"><b>63,834</b></td>
+<td align="right">6,229</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/asaskevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asaskevich/govalidator"><b>asaskevich/govalidator</b></a><br><sub>&#91;Go&#93; Package of validators and sanitizers for strings, numerics, slices and structs</sub></td>
 <td align="right"><b>6,198</b></td>
-<td align="right">577</td>
+<td align="right">578</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/dillidon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dillidon/alerts-and-pickers"><b>dillidon/alerts-and-pickers</b></a><br><sub>Advanced usage of UIAlertController and pickers based on it: Telegram, Contacts, Location, PhotoLibrary, Country, Phone…</sub></td>
-<td align="right"><b>5,755</b></td>
+<td align="right"><b>5,756</b></td>
 <td align="right">695</td>
 <td>Swift</td>
 </tr>
@@ -241,8 +241,8 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/SEVA77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEVA77/circuitjs1"><b>SEVA77/circuitjs1</b></a><br><sub>Standalone (offline) version of the Circuit Simulator with small modifications based on modified NW.js.</sub></td>
-<td align="right"><b>528</b></td>
-<td align="right">77</td>
+<td align="right"><b>529</b></td>
+<td align="right">78</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -415,23 +415,23 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/djgreeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djgreeb/CDJ-1000mk3_new_life_project"><b>djgreeb/CDJ-1000mk3&#95;new&#95;life&#95;project</b></a><br><sub>CDJ-1000mk3 mod, which allows SD-card playback</sub></td>
+<td align="right"><b>248</b></td>
+<td align="right">40</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/NexiusTailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NexiusTailer/Nex-AC"><b>NexiusTailer/Nex-AC</b></a><br><sub>Anticheat system</sub></td>
 <td align="right"><b>247</b></td>
 <td align="right">165</td>
 <td>Pawn</td>
 </tr>
 <tr>
-<td align="right">58</td>
-<td><img src="https://github.com/djgreeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djgreeb/CDJ-1000mk3_new_life_project"><b>djgreeb/CDJ-1000mk3&#95;new&#95;life&#95;project</b></a><br><sub>CDJ-1000mk3 mod, which allows SD-card playback</sub></td>
-<td align="right"><b>247</b></td>
-<td align="right">40</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">59</td>
 <td><img src="https://github.com/nillerusr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nillerusr/srceng-android"><b>nillerusr/srceng-android</b></a><br><sub>Android launcher for source engine</sub></td>
 <td align="right"><b>244</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td>Java</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **5** | 01 Dec 2026 | <a href="../../data/contributors/MF.json">JSON</a> |
+| 🟢 Published | **5** | 04 Dec 2026 | <a href="../../data/contributors/MF.json">JSON</a> |
 
 </div>
 
@@ -44,9 +44,9 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/bluepnwage"><img src="https://avatars.githubusercontent.com/u/91766912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bluepnwage"><b>Agis Carty</b></a><br><sub>&#64;bluepnwage · 4 followers</sub></td>
-<td align="right"><b>10</b></td>
+<td align="right"><b>9</b></td>
 <td align="right">8</td>
-<td align="right">2</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 05 Dec 2026 | <a href="../data/IR.json">JSON</a> |
+| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/IR.json">JSON</a> |
 
 </div>
 
@@ -24,29 +24,29 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/amir1376.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amir1376/ab-download-manager"><b>amir1376/ab-download-manager</b></a><br><sub>A Download Manager that speeds up your downloads</sub></td>
-<td align="right"><b>19,730</b></td>
-<td align="right">1,049</td>
+<td align="right"><b>19,784</b></td>
+<td align="right">1,055</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/MatrixTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatrixTM/MHDDoS"><b>MatrixTM/MHDDoS</b></a><br><sub>Best DDoS Attack Script Python3, (Cyber / DDos) Attack With 60 Methods</sub></td>
-<td align="right"><b>17,119</b></td>
-<td align="right">3,665</td>
+<td align="right"><b>17,135</b></td>
+<td align="right">3,662</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/rzashakeri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rzashakeri/beautify-github-profile"><b>rzashakeri/beautify-github-profile</b></a><br><sub>This repository will assist you in creating a more beautiful and appealing github profile, and you will have access to…</sub></td>
-<td align="right"><b>12,646</b></td>
+<td align="right"><b>12,645</b></td>
 <td align="right">689</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ultrasecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultrasecurity/Storm-Breaker"><b>ultrasecurity/Storm-Breaker</b></a><br><sub>Full-featured Social Engineering Framework with Page Cloning, MITM Proxy, Credential Capture, Session Extraction, and R…</sub></td>
-<td align="right"><b>6,524</b></td>
-<td align="right">2,067</td>
+<td align="right"><b>6,562</b></td>
+<td align="right">2,080</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/AminMGMT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AminMGMT/BackPack"><b>AminMGMT/BackPack</b></a><br><sub>BackPack is a high-performance tunnel engine for connecting Iran ⇄ abroad (kharej) servers</sub></td>
-<td align="right"><b>573</b></td>
+<td align="right"><b>577</b></td>
 <td align="right">125</td>
 <td>Go</td>
 </tr>
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/massoudss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/massoudss/waveformSeekBar"><b>massoudss/waveformSeekBar</b></a><br><sub>Android Waveform SeekBar library</sub></td>
-<td align="right"><b>563</b></td>
+<td align="right"><b>564</b></td>
 <td align="right">98</td>
 <td>Kotlin</td>
 </tr>
@@ -374,14 +374,14 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/tconfig"><b>ircfspace/tconfig</b></a><br><sub>Free V2RAY Proxy List</sub></td>
-<td align="right"><b>533</b></td>
+<td align="right"><b>535</b></td>
 <td align="right">153</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/AhmadRafiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadRafiee/DevOps_Certification"><b>AhmadRafiee/DevOps&#95;Certification</b></a><br><sub>A comprehensive repository for mastering DevOps skills and tools. Explore topics like Docker, Kubernetes, Ansible, Terr…</sub></td>
-<td align="right"><b>526</b></td>
+<td align="right"><b>527</b></td>
 <td align="right">137</td>
 <td>Shell</td>
 </tr>
@@ -394,23 +394,23 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/ThisIsDara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThisIsDara/mhr-cfw-go"><b>ThisIsDara/mhr-cfw-go</b></a><br><sub>A local proxy that runs on your machine and forwards traffic through Google.</sub></td>
-<td align="right"><b>512</b></td>
-<td align="right">51</td>
-<td>Go</td>
+<td><img src="https://github.com/majidh1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majidh1/iranianNationalCode"><b>majidh1/iranianNationalCode</b></a><br><sub>NationalCode - CodeMelli Generator &amp; Validator</sub></td>
+<td align="right"><b>514</b></td>
+<td align="right">13</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/majidh1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majidh1/iranianNationalCode"><b>majidh1/iranianNationalCode</b></a><br><sub>NationalCode - CodeMelli Generator &amp; Validator</sub></td>
+<td><img src="https://github.com/ThisIsDara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThisIsDara/mhr-cfw-go"><b>ThisIsDara/mhr-cfw-go</b></a><br><sub>A local proxy that runs on your machine and forwards traffic through Google.</sub></td>
 <td align="right"><b>511</b></td>
-<td align="right">13</td>
-<td>JavaScript</td>
+<td align="right">51</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/vfarid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarid/cf-ip-scanner"><b>vfarid/cf-ip-scanner</b></a><br><sub>Cloudflare IP Scanner</sub></td>
 <td align="right"><b>510</b></td>
-<td align="right">234</td>
+<td align="right">233</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 351 stars; 150 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

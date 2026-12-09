@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **435** | 30 Nov 2026 | <a href="../../data/developers/AF.json">JSON</a> |
+| 🟡 Provisional | **435** | 01 Dec 2026 | <a href="../../data/developers/AF.json">JSON</a> |
 
 </div>
 
@@ -583,31 +583,31 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/Komail-Ahmadi25"><img src="https://avatars.githubusercontent.com/u/216630952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Komail-Ahmadi25"><b>Komail</b></a><br><sub>&#64;Komail-Ahmadi25</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">35</td>
+<td><sub>Ghazni Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/banosarwari8928"><img src="https://avatars.githubusercontent.com/u/244779870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/banosarwari8928"><b>Mahjabin Sarwari</b></a><br><sub>&#64;banosarwari8928</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">29</td>
 <td><sub>Jaghori,Ghazni,Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/PoriyaSultani"><img src="https://avatars.githubusercontent.com/u/354604027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PoriyaSultani"><b>PoriyaSultani</b></a><br><sub>&#64;PoriyaSultani</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">3</td>
 <td><sub>Herat, Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/mahdinoori2000"><img src="https://avatars.githubusercontent.com/u/126486418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahdinoori2000"><b>Mahdi Noori</b></a><br><sub>&#64;mahdinoori2000</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">59</td>
 <td><sub>Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/Komail-Ahmadi25"><img src="https://avatars.githubusercontent.com/u/216630952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Komail-Ahmadi25"><b>Komail</b></a><br><sub>&#64;Komail-Ahmadi25</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">35</td>
-<td><sub>Ghazni Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
