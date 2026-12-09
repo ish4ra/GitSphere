@@ -1,7 +1,7 @@
 {
 "schemaVersion": 2,
 "country": {"code":"NL","iso3":"NLD","population":18080943,"name":"Netherlands","slug":"netherlands"},
-"counts": {"countryNames":22,"admins":12,"places":2254,"placesWithPopulation":2089,"cscStates":12,"cscCities":1644,"geonamesPlaces":2098,"geonamesAlternateNames":5265,"geonamesSupplementPlaces":0},
+"counts": {"countryNames":22,"admins":12,"places":2254,"placesWithPopulation":2089,"cscStates":12,"cscCities":1644,"geonamesPlaces":2098,"geonamesAlternateNames":5267,"geonamesSupplementPlaces":0},
 "names": ["Holanda","Holandia","Holland","Hollanda","Izelvroioù","Nederland","Netherlands","Niederlande","Nizozemska","Paesi Bassi","Países Baixos","Países Bajos","Pays-Bas","The Netherlands","Нидерланды","Нідерланди","پادشاهی هلند","هولندا","नीदरलैंड","네덜란드","オランダ","荷兰"],
 "admins": [
 ["DR","province","Drenthe"],
@@ -148,7 +148,7 @@
 [28073,1,"PPL","Dronten","doronten","Дронтен","ドロンテン"],
 [27930,11,"PPL","Terneuzen","Neuzen","Terneuze","Ternezen","Тернезен"],
 [27900,6,"PPL","Geldrop","Gel'drop","Гельдроп"],
-[27740,8,"PPL","Rijssen","Riessen"],
+[27740,8,"PPL","Rijssen","Riesn","Riessen"],
 [26826,3,"PPL","Culemborg","Culembourg","Kuilenburg","Kulemborg","Kulemborx","kwlmbwrkh","qu lun bo he","Кулемборг","Կուլեմբորխ","كولمبورخ","屈伦博赫"],
 [26575,8,"PPL","Dalfsen","Dal'fsen","Дальфсен"],
 [26383,3,"PPL","Zaltbommel","zarutobomeru","zha er te bo mo er","ザルトボメル","扎爾特博默爾"],
@@ -792,7 +792,7 @@
 [3650,5,"PPL","Melick","Melik"],
 [3645,5,"PPL","Linne"],
 [3645,6,"PPLX","Wilhelminadorp"],
-[3635,2,"PPL","Feanwâlden","Feanwalden","fynfaldn","فينفالدن"],
+[3635,2,"PPL","Feanwâlden","Feanwalden","fynfaldn","Veenwouden","فينفالدن"],
 [3635,9,"PPL","Schipluiden","Skhipljojden","Схиплёйден"],
 [3626,6,"PPL","Overloon","Loon"],
 [3625,6,"PPL","Helvoirt","Helvoort"],

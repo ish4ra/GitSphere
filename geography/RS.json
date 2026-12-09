@@ -1,7 +1,7 @@
 {
 "schemaVersion": 2,
 "country": {"code":"RS","iso3":"SRB","population":6567783,"name":"Serbia","slug":"serbia"},
-"counts": {"countryNames":16,"admins":33,"places":5401,"placesWithPopulation":702,"cscStates":32,"cscCities":379,"geonamesPlaces":492,"geonamesAlternateNames":4588,"geonamesSupplementPlaces":4534},
+"counts": {"countryNames":16,"admins":33,"places":5401,"placesWithPopulation":702,"cscStates":32,"cscCities":379,"geonamesPlaces":492,"geonamesAlternateNames":4589,"geonamesSupplementPlaces":4534},
 "names": ["Serbia","Serbie","Serbien","Sérvia","Servië","Sirbistan","Srbija","Сербия","Сербія","Србија","صربستان","صربيا","सर्बिया","세르비아","セルビア","塞尔维亚"],
 "admins": [
 ["","city","Belgrade","Београд"],
@@ -95,6 +95,7 @@
 [14205,29,"PPL","Sremska Kamenica","Kamanc","Kamancz","Kamenica","Kamenicz","Kamenitz","Kamonc","si lei mu si ka ka mei ni cha","Srems'ka Kamenicja","Sremska-Kamenica","Srijemska Kamenica","srmska kamnytsa","srymska kamynyka","Сремска Каменица","Сремска-Каменица","Сремська Камениця","سرمسکا کامنیتسا","سريمسكا كامينيكا","スレムスカ・カメニツァ","斯雷姆斯卡卡梅尼察"],
 [13917,29,"PPLA3","Petrovaradin","bi de luo wa la ding","Petervarad","Pétervárad","Petervaradin","Peterwardein","peteulobaladin","petorovuaradin","Petrovaradín","Петроварадин","პეტროვარადინის მუნიციპალიტეტი","페트로바라딘","ペトロヴァラディン","彼得罗瓦拉丁"],
 [12575,4,"PPLA3","Surčin","Gradska opshtina Surchin","Opstina Surcin","Opština Surčin","su er qin","Surchin","Surcin","Surĉin","Surcsin","suruchin","Szurcsin","Szurcsin varosi koezseg","Szurcsin városi község","Градска општина Сурчин","Сурчин","სურჩინის მუნიციპალიტეტი","スルチン","蘇爾欽"],
+[11859,4,"PPL","Ugrinovci","awgrynwchy","Угриновци","اوگرینوچی"],
 [11067,29,"PPL","Kać","Kac","Katj","Katy","Káty","Schanzdorf"],
 [11000,4,"PPL","Ripanj","Ripan'","rypang","Рипань","ריפאן","ریپانگ"],
 [10675,29,"PPLA3","Bela Crkva","bei la ci er ke wa","Bela curkva","Bela-Crkva","Biserica Alba","Biserica Albă","blh zrqwwh","byla chrkwa","byla tsrkfa","Feheregyhaz","Fehéregyház","Fehertemplom","Fehértemplom","Fejeregyhaz","Fejéregyház","Ungarisch Weisskirchen","Weisskirchen","Weißkirchen","Бела Црква","Бела църква","Бела-Црква","בלה צרקווה","بيلا تسركفا","بیلا چرکوا","貝拉茨爾克瓦"],
@@ -196,7 +197,6 @@
 [3332,29,"PPL","Banatsko Veliko Selo","Charleville","Karolyliget","Károlyliget","Saint-Hubert","Sank Hubert","Sarlevil","Šarlevil","Sarlevit","Šarlevit","Soltur","Sveti Hubert","Szent-Huberth","Szentborbala","Szentborbála","Szenthubert","Veliko Selo"],
 [3300,4,"PPL","Lugavčina","Lugavchina","Lugavcina","lwgawchyna","Лугавчина","لوگاوچینا"],
 [3281,29,"PPL","Srpski Itebej","Felsoittebe","Felsőittebe","Itebej","Itebo","Itebő","Ittebe","Racz-Ittebe","Rácz-Ittebe","Serbisch Itebe","Serbisch-Ittebe","Szerbittabe","Szerbittabé","Szerbittebe"],
-[3278,4,"PPL","Ugrinovci","awgrynwchy","اوگرینوچی"],
 [3212,4,"PPL","Lipolist","Липолист"],
 [3210,29,"PPL","Novi Slankamen","Neu-Slankamen","Slankamen","Slankamen Novi","Slankament","Ujzalankemen","Újzalánkemén"],
 [3207,29,"PPL","Kulpin","Koelpeny","Kolpeny","Kölpény","Kulpín","Kuplin","kwlpyn","Кулпин","کولپین"],

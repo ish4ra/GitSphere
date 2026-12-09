@@ -1,7 +1,7 @@
 {
 "schemaVersion": 2,
 "country": {"code":"ET","iso3":"ETH","population":111652998,"name":"Ethiopia","slug":"ethiopia"},
-"counts": {"countryNames":18,"admins":18,"places":5382,"placesWithPopulation":252,"cscStates":13,"cscCities":144,"geonamesPlaces":257,"geonamesAlternateNames":1681,"geonamesSupplementPlaces":5020},
+"counts": {"countryNames":18,"admins":18,"places":5382,"placesWithPopulation":251,"cscStates":13,"cscCities":144,"geonamesPlaces":256,"geonamesAlternateNames":1681,"geonamesSupplementPlaces":5021},
 "names": ["Äthiopien","Ethiopia","Ethiopië","Éthiopie","Etiopia","Etiopía","Etiópia","Etiopija","Etiyopya","Ефіопія","Эфиопия","أثيوبيا","اتیوپی","ኢትዮጵያ","इथियोपिया","에티오피아","エチオピア","埃塞俄比亚"],
 "admins": [
 ["AA","administration","Addis Ababa","አዲስ አበባ"],
@@ -272,7 +272,6 @@
 [3363,13,"PPL","Lobuni","Omorate","Оморате"],
 [3357,12,"PPL","Dewelē","Daouenle","Daouénle","Dawanle","Dawanlē","Dewele","Douanle","Douanlé","Duanle"],
 [1087,13,"PPL","Turmi","trmy","tu er mi","Турми","ترمی","图尔米","圖爾米"],
-[795,12,"PPLA2","Gashamo Hawd Somali Ethiopia"],
 [500,17,"PPL","Shaguby"],
 [50,17,"PPL","Arepok"],
 [50,17,"PPL","Awdah"],
@@ -5156,6 +5155,7 @@
 [0,2,"PPL","Tsanaua","Tsanana"],
 [0,2,"PPL","Tsekhay Guya","Ts'ehay Guya","Ts’ehāy Guya"],
 [0,-1,"PPL","Tsorona-Zalambessa","swrwna-zalambsa","صورونا-زالامبسا"],
+[0,12,"PPL","Tukayel","Gashamo Hawd Somali Ethiopia","Gashamo Hawd Somali Ethiopia'","Gashamo Hawd Somali Ethiopia’","Hawd Zone"],
 [0,10,"PPL","Tulabi","Tulebi"],
 [0,12,"PPL","Tulli","Guglu"],
 [0,10,"PPL","Tulu","Siba"],

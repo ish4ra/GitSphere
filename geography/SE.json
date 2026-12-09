@@ -1,7 +1,7 @@
 {
 "schemaVersion": 2,
 "country": {"code":"SE","iso3":"SWE","population":10596652,"name":"Sweden","slug":"sweden"},
-"counts": {"countryNames":20,"admins":32,"places":1703,"placesWithPopulation":1298,"cscStates":21,"cscCities":800,"geonamesPlaces":1326,"geonamesAlternateNames":6083,"geonamesSupplementPlaces":0},
+"counts": {"countryNames":20,"admins":32,"places":1704,"placesWithPopulation":1299,"cscStates":21,"cscCities":800,"geonamesPlaces":1327,"geonamesAlternateNames":6083,"geonamesSupplementPlaces":0},
 "names": ["İsveç","Schweden","Suecia","Suécia","Suède","Sveden","Švedska","Sverige","Svezia","Sweden","Szwecja","Zweden","Швеция","Швеція","السويد","سوئد","स्वीडन","스웨덴","スウェーデン","瑞典"],
 "admins": [
 ["K","county","Blekinge"],
@@ -196,6 +196,7 @@
 [10151,20,"PPLA2","Kungsängen","Kungsaengen","Kungsengen","kwngsngn","Кунгсенген","کونگسنگن"],
 [10129,26,"PPL","Torslanda"],
 [10115,20,"PPL","Vårby","Varby"],
+[10000,2,"PPL","Sätra","Saetra"],
 [9844,17,"PPL","Bjärred","B'erred","Bjaerred","Bjarred","byaareddo","byryd","Бьерред","بیرئد","ビャアレッド"],
 [9840,17,"PPL","Åhus","Ahus","ao hu si","awhws","Okhus","Охус","اوهوس","奧胡斯"],
 [9723,21,"PPL","Sävja","Saevja"],

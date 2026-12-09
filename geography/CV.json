@@ -1,7 +1,7 @@
 {
 "schemaVersion": 2,
 "country": {"code":"CV","iso3":"CPV","population":491233,"name":"Cape Verde","slug":"cape-verde"},
-"counts": {"countryNames":16,"admins":24,"places":2729,"placesWithPopulation":873,"cscStates":24,"cscCities":28,"geonamesPlaces":228,"geonamesAlternateNames":608,"geonamesSupplementPlaces":2501},
+"counts": {"countryNames":16,"admins":24,"places":2729,"placesWithPopulation":873,"cscStates":24,"cscCities":28,"geonamesPlaces":228,"geonamesAlternateNames":606,"geonamesSupplementPlaces":2501},
 "names": ["Cabo Verde","Cap Vert","Cape Verde","Capo Verde","Kaapverdië","Kab Glas","Kap Verde","Republika Zielonego Przylądka","Zelenortska Republika","Кабо-Верде","الرأس الأخضر","کیپ ورد","ग्केप वर्ड","카보베르데","カーボベルデ","佛得角"],
 "admins": [
 ["B","geographical region","Barlavento Islands"],
@@ -39,7 +39,7 @@
 [11138,6,"PPLA","Porto Novo","alto de peixim","bwrtw nwfw","Carvoeiros","porato novo","porto nobho","porto novo","Porto-Novo","porutonobo","pwrtw nww","pwrٹw nwww","Vila do Porto Novo","Vila do Pôrto Novo","Порто-Ново","بورتو نوفو","پورتو نوو","پورٹو نووو","ፖrito novo","ፖርቶ ኖቮ","पोर्टो नोवो","পোর্টো নোভো","ਪੋਰਟੋ ਨੋਵੋ","ポルトノボ"],
 [10936,1,"PPLA","Sal Rei","sal ry","Sal-Rej","Sal-Rel","sala re'i","sarurei","saል reyi","Vila de Sal Rei","Сал-Рей","سال ري","سال ری","ሳል ሬይ","साल रेई","সাল রেই","ਸਾਲ ਰੇਈ","サルレイ"],
 [10843,7,"PPLX","Achada Santo Antonio"],
-[10097,16,"PPLA","São Filipe","Luz","sa'o philipe","Saint Philip","San-Filipi","sanfiripe","Sao Felipe","São Felipe","Sao Filipe","saw fylyby","saw fylyph","saw fylypے","sawo ፊliphe","sheng fei li pu xian","Vila de Sao Filippe","Vila de São Filippe","Сан-Филипи","ساؤ فیلیپے","ساو فيليبي","ساو فیلیپه","ሳዎ ፊሊጴ","साओ फिलिपे","সাও ফিলিপে","ਸਾਓ ਫਿਲਿਪੇ","サンフィリペ","聖菲利普縣"],
+[10097,16,"PPLA","São Filipe","Luz","sa'o philipe","Saint Philip","San-Filipi","sanfiripe","Sao Filipe","saw fylyby","saw fylyph","saw fylypے","sawo ፊliphe","sheng fei li pu xian","Vila de Sao Filippe","Vila de São Filippe","Сан-Филипи","ساؤ فیلیپے","ساو فيليبي","ساو فیلیپه","ሳዎ ፊሊጴ","साओ फिलिपे","সাও ফিলিপে","ਸਾਓ ਫਿਲਿਪੇ","サンフィリペ","聖菲利普縣"],
 [10038,14,"PPLA","Pedra Badejo","bydra badyjw","pdra badyjw","pedara badejo","pedorabadejo","pedra badejo","Pedra-Badezhu","pyڈra badyjw","Педра-Бадежу","بيدرا باديجو","پدرا بادیجو","پیڈرا بادیجو","ፔdira badejo","ፔድራ ባደጆ","पेड्रा बादेजो","পেড্রা বাদেজো","ਪੇਡਰਾ ਬਾਦੇਜੋ","ペドラバデージョ"],
 [9488,14,"PPL","Santa Cruz"],
 [8656,7,"PPLX","Ponta de Água","Ponta d'Agua","Ponta de Agua"],

@@ -1,7 +1,7 @@
 {
 "schemaVersion": 2,
 "country": {"code":"CO","iso3":"COL","population":53057212,"name":"Colombia","slug":"colombia"},
-"counts": {"countryNames":16,"admins":34,"places":1210,"placesWithPopulation":1062,"cscStates":33,"cscCities":1122,"geonamesPlaces":1180,"geonamesAlternateNames":3510,"geonamesSupplementPlaces":0},
+"counts": {"countryNames":16,"admins":34,"places":1210,"placesWithPopulation":1062,"cscStates":33,"cscCities":1122,"geonamesPlaces":1180,"geonamesAlternateNames":3506,"geonamesSupplementPlaces":0},
 "names": ["Colombia","Colômbia","Colombie","Kolombia","Kolombiya","Kolumbia","Kolumbien","Kolumbija","Колумбия","Колумбія","كولومبيا","کلمبیا","कोलंबिया","콜롬비아","コロンビア","哥伦比亚"],
 "admins": [
 ["AMA","department","Amazonas","Amazonas Department"],
@@ -63,7 +63,7 @@
 [321717,20,"PPLA","Villavicencio","bhillabhisenasi'o","bi ya wei sen xi ao","biryabisenshio","biyabisensio","Cantarrana","Caserio Villavicencio","fyllafysynsyw","Vijavisensio","Vil'javisensio","vilavisenasi'o","vilavisenisiyo","viliavisensio","Viljavisensijas","Viljavisensio","Villavicêncio","villavisensiyo","wlawyknsyw","wylawysnsyw","wylawysynsyw","Вильявисенсио","Вилявисенсио","Віявісенсіо","ვილიავისენსიო","فيللافيسينسيو","ولاویکنسیو","ویلاویسنسیو","ویلاویسینسیو","ቪላቪሴንሲዮ","विल्लाविसेन्सियो","ভিল্লাভিসেনসিও","ਵਿਲਾਵਿਸੇਨਸੀਓ","비야비센시오","ビリャビセンシオ","比亚维森西奥"],
 [318059,10,"PPLA","Popayán","bo pa yang","bwbayan","papayana","Popajan","Popajanas","popayan","Popayan","popayana","pwpayan","Попайáн","Попаян","بوبايان","پوپايان","پوپایان","ፖፓyani","ፖፓያን","पोपायान","পপায়ান","ਪੋਪਾਯਾਨ","포파얀","ポパヤン","波帕扬"],
 [312519,31,"PPLA2","Palmira","Палмира"],
-[304314,24,"PPLA","Armenia","aramini'a","Armênia","Armenie","Arménie","Armenien","Armenija","armeniya","Armeniya","Arminia","armnstan","armynya","arumenia","Ermenistan","Ermənistan","ʿerimeniya","Армения","آرمینیا","أرمينيا","ارمنستان","አርሜኒያ","आर्मेनिया","আর্মেনিয়া","ਆਰਮੀਨੀਆ","アルメニア"],
+[304314,24,"PPLA","Armenia","aramini'a","Armenija","armeniya","Armeniya","Arminia","armnstan","armynya","arumenia","Ermenistan","Ermənistan","ʿerimeniya","Армения","آرمینیا","أرمينيا","ارمنستان","አርሜኒያ","आर्मेनिया","আর্মেনিয়া","ਆਰਮੀਨੀਆ","アルメニア"],
 [281853,1,"PPLA2","Itagui","atagwy","aytagwyy","Itagoui","Itaguei","Itagüí","yi ta gui","Ιταγουί","Итагуи","اتاگوی","ایتاگویی","伊塔圭"],
 [277773,29,"PPLA","Sincelejo","Cincelejo","shinsereho","sinaselejo","siniselejo","Sinselechas","sinselekho","Sinselekho","sinselleho","snsylkhw","snsylyjw","snsylyw","synslkhw","synsylykhw","xin sai lai huo","Синселехо","სინსელეხო","سنسیلخو","سنسیلیجو","سنسیلیو","سينسيليخو","سینسلخو","ሲንሴሌጆ","सिनसेलेजो","সিনসেলেজো","ਸਿਨਸੇਲੇਜੋ","신셀레호","シンセレホ","辛塞萊霍"],
 [267591,28,"PPLA2","Floridablanca","Florida","Floridablanka","Флоридабланка"],

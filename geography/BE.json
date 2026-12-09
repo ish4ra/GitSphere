@@ -1,7 +1,7 @@
 {
 "schemaVersion": 2,
 "country": {"code":"BE","iso3":"BEL","population":11825551,"name":"Belgium","slug":"belgium"},
-"counts": {"countryNames":17,"admins":13,"places":2234,"placesWithPopulation":2217,"cscStates":13,"cscCities":549,"geonamesPlaces":2257,"geonamesAlternateNames":7200,"geonamesSupplementPlaces":0},
+"counts": {"countryNames":17,"admins":13,"places":2233,"placesWithPopulation":2217,"cscStates":13,"cscCities":549,"geonamesPlaces":2256,"geonamesAlternateNames":7200,"geonamesSupplementPlaces":0},
 "names": ["Belçika","Belgia","Bélgica","België","Belgien","Belgija","Belgio","Belgique","Belgium","Бельгия","Бельгія","بلجيكا","بلژیک","बेल्जियम","벨기에","ベルギー","比利时"],
 "admins": [
 ["VAN","province","Antwerp","Antwerpen"],
@@ -2251,7 +2251,6 @@
 [0,3,"","Provincie Vlaams-Brabant"],
 [0,3,"","Provincie West-Vlaanderen"],
 [0,10,"","Roeulx"],
-[0,10,"PPLA3","Saint-Yvon","Saint Ivon"],
 [0,3,"PPLA4","Scherpenheuvel-Zichem","Montaigu-Zichem","shrpnwlzyshm","si he er peng he gang er-qi ke mu","Sjerpenheuvel-Zichem","Skherpenkh'ovel-Zikhem","Схерпенхьовел-Зихем","شرپنولزیشم","斯赫尔彭赫纲尔－齐克姆"]
 ]
 }

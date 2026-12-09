@@ -1,7 +1,7 @@
 {
 "schemaVersion": 2,
 "country": {"code":"YE","iso3":"YEM","population":32684503,"name":"Yemen","slug":"yemen"},
-"counts": {"countryNames":14,"admins":28,"places":5816,"placesWithPopulation":5335,"cscStates":22,"cscCities":339,"geonamesPlaces":316,"geonamesAlternateNames":2427,"geonamesSupplementPlaces":5268},
+"counts": {"countryNames":14,"admins":28,"places":5816,"placesWithPopulation":5335,"cscStates":22,"cscCities":339,"geonamesPlaces":317,"geonamesAlternateNames":2427,"geonamesSupplementPlaces":5267},
 "names": ["Iémen","Iêmen","Jemen","Yemen","Yémen","Ємен","Йемен","اليمن","اليَمَن","یمن","यमन","예멘","イエメン","也门"],
 "admins": [
 ["AB","governorate","Abyan","Abyan Governorate","أبين"],
@@ -87,6 +87,7 @@
 [645,18,"PPLA2","Suḩayl Shibām","shyl shbam","Suhayl Shibam","سحيل شبام"],
 [587,18,"PPLX","Ath Thawrah","althwrt","الثورة"],
 [548,18,"PPLX","Bāḩashawān","Ba Hashawan","Bā Ḩashawān","Bahashawan","Bahishwan","Bāḩishwān","bahshwan","باحشوان"],
+[519,1,"PPL","Al-Shabatayn"],
 [450,8,"PPL","Ad Danifah الدنفة","Ad Danifah","Ad Danifah aldnft"],
 [419,18,"PPLX","Aş Şadāqah","alsdaqt","As Sadaqah","الصداقة"],
 [289,7,"PPLX","Ḩārat Sab‘ah wa ‘Ishrūn Nūfimbir","Harat Sab'ah wa 'Ishrun Nufimbir","Harat Sab`ah wa `Ishrun Nufimbir","hart 27 nwfmbr","حارة ۲۷ نوفمبر"],
@@ -5332,7 +5333,6 @@
 [4,22,"PPL","Riḩūb","rhwb","Rihub","رحوب"],
 [4,22,"PPL","Sadrah","sdrt","سدرة"],
 [4,22,"PPL","Şafwān","Safwan","sfwan","صفوان"],
-[4,6,"PPL","Sahlah","shlt","سهلة"],
 [4,22,"PPL","Salām","Salam","slam","سلام"],
 [4,19,"PPL","Saqām","Saqam","sqam","سقام"],
 [4,6,"PPL","Sawādah","Sawadah","swadt","سوادة"],

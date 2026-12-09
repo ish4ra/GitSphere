@@ -1,7 +1,7 @@
 {
 "schemaVersion": 2,
 "country": {"code":"JP","iso3":"JPN","population":123300000,"name":"Japan","slug":"japan"},
-"counts": {"countryNames":14,"admins":47,"places":3032,"placesWithPopulation":2119,"cscStates":47,"cscCities":1655,"geonamesPlaces":2190,"geonamesAlternateNames":16371,"geonamesSupplementPlaces":0},
+"counts": {"countryNames":14,"admins":47,"places":3032,"placesWithPopulation":2119,"cscStates":47,"cscCities":1655,"geonamesPlaces":2190,"geonamesAlternateNames":16372,"geonamesSupplementPlaces":0},
 "names": ["Giappone","Japan","Japão","Japon","Japón","Japonia","Japonya","Япония","Японія","اليابان","ژاپن","जापान","일본","日本"],
 "admins": [
 ["","prefecture","Aichi","愛知"],
@@ -137,7 +137,7 @@
 [317625,31,"PPLA","Naha","na ba","na ba shi","Nafa","naha","naha si","Naha-shi","nahashi","Nahashi","Nakha","Nawa","nhh","Наха","נהה","나하 시","なはし","ナハシ","那覇市","那霸市"],
 [308681,0,"PPLA2","Kasugai","chun ri jing","chun ri jing shi","gaseugai si","Kasugai-chhi","Kasugai-chhī","Kasugaj","kaswgay","kaswgay aychy","kaswgayy aychy","kaswghay","khasu ngi","Касугаи","Касугай","Касуґай","Касугај","Касүгаи","كاسوغاي","کاسوگائی، ایچی","کاسوگای","کاسوگای، آیچی","کسوگا‌‍‌ئ","คะซุไง","가스가이 시","春日井","春日井市"],
 [307672,1,"PPLA","Akita","akita","akita si","Akita-shi","akyta","qiu tian","qiu tian shi","Акита","آکیتا","أكيتا","अकिता","아키타 시","秋田市"],
-[305424,22,"PPLA2","Yokkaichi","Jokaichi","Jokaici","Jokkaichi","Jokkaiti","si ri","si ri shi shi","yk ki chi","Yokkaiti","Yokkaiti-chhi","Yokkaiti-chhī","Yokkaitsi","yoskaichi si","ywkaychy myh","ywkaytshy","ywkychy myy","Ёкаіці","Ёккаичи","Йокаичи","Йоккаити","Йоккаичи","Йоккаїті","Јокаичи","يوكايتشي","یوکای‌ایچی، میه","یوکایچی، میه","یوکیچی، مئی","ยกไกชิ","욧카이치 시","四日市市"],
+[305424,22,"PPLA2","Yokkaichi","Jokaichi","Jokaici","Jokkaichi","Jokkaiti","si ri","si ri shi shi","yk ki chi","Yokkaiti","Yokkaiti-chhi","Yokkaiti-chhī","Yokkaitsi","yoskaichi si","ywkay‌aychy","ywkaychy","ywkaytshy","ywkychy","Ёкаіці","Ёккаичи","Йокаичи","Йоккаити","Йоккаичи","Йоккаїті","Јокаичи","يوكايتشي","یوکای‌ایچی","یوکایچی","یوکیچی","ยกไกชิ","욧카이치 시","四日市市"],
 [303601,12,"PPLA2","Akashi","akashy","akashy hywgw","Akasi","Akaşi","akasi si","Akasi-chhi","Akasi-chhī","Akasis","Akašis","Akasyi","ming shi","ming shi shi","xa ka chi","Акаси","Акаши","Акаші","آکاشی","آکاشی، هیوگو","أكاشي","อะกะชิ","아카시 시","明石市"],
 [303579,6,"PPLA2","Kurume","gulume si","jiu liu mi","jiu liu mi shi","khuru mea","Kurume-chhi","Kurume-chhī","kwrwmh fwkwywka","kwrwmy","kwrwmy fwkwka","Куруме","كورومي","کورومه، فوکوئوکا","کورومی، فوکوکا","คุรุเมะ","구루메 시","久留米","久留米市"],
 [301599,40,"PPLX","Toshima","li dao","toshima","Toshima City","Тошима","としま","トシマ"],

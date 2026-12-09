@@ -1,7 +1,7 @@
 {
 "schemaVersion": 2,
 "country": {"code":"GH","iso3":"GHA","population":33742380,"name":"Ghana","slug":"ghana"},
-"counts": {"countryNames":9,"admins":16,"places":5700,"placesWithPopulation":118,"cscStates":16,"cscCities":121,"geonamesPlaces":122,"geonamesAlternateNames":605,"geonamesSupplementPlaces":5519},
+"counts": {"countryNames":9,"admins":16,"places":5700,"placesWithPopulation":119,"cscStates":16,"cscCities":121,"geonamesPlaces":123,"geonamesAlternateNames":608,"geonamesSupplementPlaces":5518},
 "names": ["Gana","Ghana","Гана","غانا","غنا","घाना","가나","ガーナ","加纳"],
 "admins": [
 ["AF","region","Ahafo"],
@@ -135,6 +135,7 @@
 [8790,14,"PPL","Aboso","aboso","Abosso","abwsw","Абосо","ابوسو","アボソ"],
 [8652,8,"PPLA2","Kpandae","Kpandai"],
 [7000,14,"PPL","Dixcove","di ke si duo fu","Dikskov","dyqsqwb","Nfuma","Диксков","דיקסקוב","迪克斯多夫"],
+[5000,13,"PPL","Hikpo / Xikpo","Huipo","Xikpo"],
 [5000,3,"PPL","Kokoago"],
 [4500,10,"PPL","Larabanga","la la ban jia","Laabana","Laabaŋa","larabanga","larabangas mecheti","Laribanga","rarabanga","ლარაბანგას მეჩეთი","لارابانگا","ララバンガ","拉拉班加"],
 [2000,11,"PPL","Zonno"],
@@ -2861,7 +2862,6 @@
 [0,14,"PPL","Huananaoba","Huananuoba"],
 [0,5,"PPL","Huhunya","Huhuny"],
 [0,13,"PPL","Huime","Hoeme","Ve Hoeme","Wusuta No. 2"],
-[0,13,"PPL","Huipo","Hikpo"],
 [0,15,"PPL","Huitimbo","Huntinbo"],
 [0,14,"PPL","Humakromua","Humakromna"],
 [0,15,"PPL","Humjibre","Humgyibre"],

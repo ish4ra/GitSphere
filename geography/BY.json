@@ -1,7 +1,7 @@
 {
 "schemaVersion": 2,
 "country": {"code":"BY","iso3":"BLR","population":9109280,"name":"Belarus","slug":"belarus"},
-"counts": {"countryNames":18,"admins":8,"places":5857,"placesWithPopulation":413,"cscStates":7,"cscCities":329,"geonamesPlaces":317,"geonamesAlternateNames":3091,"geonamesSupplementPlaces":5341},
+"counts": {"countryNames":18,"admins":8,"places":5857,"placesWithPopulation":413,"cscStates":7,"cscCities":329,"geonamesPlaces":317,"geonamesAlternateNames":3093,"geonamesSupplementPlaces":5341},
 "names": ["Belarus","Białoruś","Bielorrusia","Bielorrússia","Bielorussia","Biélorussie","Bjelorusija","Weißrussland","Wit-Rusland","Беларусь","Белару́сь","Білорусь","بلاروس","بيلاروسيا","बेलोरूस","벨라루스","ベラルーシ","白俄罗斯"],
 "admins": [
 ["BR","oblast","Brest","Брэст"],
@@ -144,7 +144,7 @@
 [6193,2,"PPLA2","Zel’va","Zehl'va","Zel'va","Zelva","Zeĺva","Zelwa","zʻlwwʼ","Зельва","Зэльва","זעלווא"],
 [6100,6,"PPLA2","Krasnapollye","Krasnapolle","Krasnopol'e","Krasnopol'ye","Krasnopol’ye","Krasnopole","Krasnorol'e","Краснаполле","Краснополье","Красноролье"],
 [6100,5,"PPL","Radaškovičy","Radashkovichy","Radaskovicy","Radoshkoviche","Radoshkovichi","Radoshkovichy","Radoszkowice","Radoszkowicze","Rodoszkowice","Радашковічы","Радошковичи"],
-[6028,4,"PPLA2","Loyev","Loeu","Loev","Lojew","Loyew","Лоев","Лоеў"],
+[6028,4,"PPLA2","Loyev","Loeu","Loev","Lojeu","Lojeŭ","Lojew","Loyew","Лоев","Лоеў"],
 [6000,5,"PPL","Starobin","Starobino","Старобин","Старобін"],
 [5945,7,"PPLA2","Sharkovshchina","Sarkauscyna","Šarkaŭščyna","Sharkaushchyna","Sharkawshchyna","Sharkovshchizna","Sharkovshchyzna","Sharkovshhina","Sharkowshchyna","Szarkowszczyna","Szarkowszczyzna","Шаркаўшчына","Шарковщина"],
 [5851,2,"PPLA2","Svislach","Brakovo","si wei si luo qi","Sovkhoz Svisloch'","Sovkhoz Svisloch’","Svislac","Svislač","Svisłač","Svislaca","Svislača","Svislatch","Svislatj","Svislats","Svislatš","Svisloch","Svisloch'","Svisloch’","Svislocius","Svisločius","Swislocz","Świsłocz","swwyslwz","Szviszlacs","Браково","Свислач","Свислоч","Свислочь","Свіслач","Свіслоч"],

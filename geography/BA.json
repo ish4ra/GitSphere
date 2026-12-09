@@ -1,7 +1,7 @@
 {
 "schemaVersion": 2,
 "country": {"code":"BA","iso3":"BIH","population":3422000,"name":"Bosnia & Herzegovina","slug":"bosnia-herzegovina"},
-"counts": {"countryNames":22,"admins":5,"places":5111,"placesWithPopulation":399,"cscStates":3,"cscCities":232,"geonamesPlaces":322,"geonamesAlternateNames":2504,"geonamesSupplementPlaces":4565},
+"counts": {"countryNames":22,"admins":5,"places":5111,"placesWithPopulation":400,"cscStates":3,"cscCities":232,"geonamesPlaces":322,"geonamesAlternateNames":2503,"geonamesSupplementPlaces":4565},
 "names": ["Bosna Hersek","Bosna i Hercegovina","Bosnia","Bosnia & Herzegovina","Bosnia and Herzegovina","Bósnia e Herzegovina","Bosnia ed Erzegovina","Bośnia i Hercegowina","Bosnia y Herzegovina","Bosnia-ha-Herzegovina","Bosnia-Herzegovina","Bosnië en Herzegovina","Bosnie-Herzégovine","Bosnien und Herzegowina","Босния и Герцеговина","Боснія і Герцеговина","البوسنة والهرسك","بوسنی و هرزگوین","बोस्निया और हर्जेगोविना","보스니아 헤르체고비나","ボスニア・ヘルツェゴビナ","波斯尼亚和黑塞哥维那"],
 "admins": [
 ["BRC","district","Brcko","Brčko"],
@@ -207,7 +207,7 @@
 [3650,1,"PPLL","Peći","Peci"],
 [3614,4,"PPLA2","Lopare","lopare","loፓre","luo pa lei","lwbara","lwparh","lwparے","ropare","Лопаре","لوبارا","لوپاره","لوپارے","ሎፓሬ","लोपारे","লোপারে","ਲੋਪਾਰੇ","ロパレ","洛帕雷"],
 [3613,1,"PPLA2","Orašje","awrashjے","awrashyh","orasaje","Orash'e","orashuie","Orashye","orasje","Orasje","ʿorashije","Орашье","أوراشيه","اوراشجے","اوراشیه","ኦራሽጄ","ओराश्जे","ওরাশজে","ਓਰਾਸ਼ਜੇ","オラシュイェ"],
-[3599,4,"PPLA2","Šamac","Bosanski Samac","Bosanski Šamac","Samac","Samač","samaca","samachi","samaika","samaka","samaki","samtsh","Shamac","smach","Самац","Шамац","سامتش","سماچ","ሳማክ","समैक","সামাক","ਸਮਾਚ","サマチ"],
+[3599,4,"PPLA2","Šamac","Bosanski Samac","Bosanski Šamac","Samac","samaca","samachi","samaika","samaka","samaki","samtsh","Shamac","smach","Самац","Шамац","سامتش","سماچ","ሳማክ","समैक","সামাক","ਸਮਾਚ","サマチ"],
 [3590,4,"PPLA2","Stanari","astanary","satanari","sitanari","stanari","stanary","sutanari","sٹnary","Станари","استاناری","ستاناري","سٹناري","سٹناری","ስታናሪ","स्तानारी","স্তানারি","ਸਤਾਨਾਰੀ","スタナリ"],
 [3582,4,"PPL","Dobrljin","Dobrlin","Добрлин","Добрљин"],
 [3559,1,"PPL","Liješnica","Lijesnica"],
@@ -349,6 +349,7 @@
 [167,4,"PPL","Gornja Krćina","Gorna Krchina","Gornja Krcina","Gornja Krčina","Krcina","Krčina","Krcine","Krčine","Горња Крчина"],
 [154,4,"PPLL","Osojci"],
 [136,4,"PPL","Donja Krćina","Dona Krchina","Dona Krcina","Donja Krcina","Donja Krčina","Доња Крћина","Доња Крчина"],
+[133,4,"PPL","Žepa","Zepa"],
 [123,4,"PPLL","Lužani Novi","Luzani Novi","Mulabegovi-Luzane","Mulabegovi-Lužane"],
 [103,1,"PPL","Lihovici"],
 [97,4,"PPL","Varjače","Varjace"],
@@ -5050,7 +5051,6 @@
 [0,1,"PPL","Zenepići","Zenepici"],
 [0,2,"","Zenica"],
 [0,1,"PPL","Zenik"],
-[0,4,"PPL","Žepa","Zepa"],
 [0,2,"","Žepče"],
 [0,4,"PPL","Žeravac","Zeravac","Zeravats","Zheravac","Zheravac'","Ζέραβατς","Жеравац","Жераваць"],
 [0,4,"PPL","Žeravića","Zeravica"],

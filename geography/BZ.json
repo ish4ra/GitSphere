@@ -1,7 +1,7 @@
 {
 "schemaVersion": 2,
 "country": {"code":"BZ","iso3":"BLZ","population":417634,"name":"Belize","slug":"belize"},
-"counts": {"countryNames":10,"admins":6,"places":515,"placesWithPopulation":218,"cscStates":6,"cscCities":13,"geonamesPlaces":138,"geonamesAlternateNames":399,"geonamesSupplementPlaces":376},
+"counts": {"countryNames":10,"admins":6,"places":515,"placesWithPopulation":219,"cscStates":6,"cscCities":13,"geonamesPlaces":139,"geonamesAlternateNames":399,"geonamesSupplementPlaces":375},
 "names": ["Belice","Belize","Белиз","Беліз","بليز","بلیز","बेलीज़","벨리즈","ベリーズ","伯利兹"],
 "admins": [
 ["BZ","district","Belize","Belize District"],
@@ -138,6 +138,7 @@
 [613,1,"PPL","Callac Creek","Calla Creek","Callar Creek"],
 [608,2,"PPL","San Pedro"],
 [600,1,"PPL","Duck Run 2","Duck Run II"],
+[600,2,"PPL","Swasey Branch Barquedier"],
 [599,5,"PPL","San Pablo"],
 [593,2,"PPL","San Fernando","Copper Bank","Kupper Bank","Куппер Банк"],
 [586,3,"PPL","Douglas"],
@@ -497,7 +498,6 @@
 [0,1,"PPL","South View Point"],
 [0,3,"PPL","Spring Camp"],
 [0,4,"PPL","Stann Creek District"],
-[0,2,"PPL","Swasey Branch Barquedier"],
 [0,3,"PPL","Tacistal","Tacital","Tasital"],
 [0,2,"PPL","Tacistal"],
 [0,5,"PPL","Teakettle Camp"],

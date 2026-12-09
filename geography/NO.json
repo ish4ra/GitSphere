@@ -1,7 +1,7 @@
 {
 "schemaVersion": 2,
 "country": {"code":"NO","iso3":"NOR","population":5606944,"name":"Norway","slug":"norway"},
-"counts": {"countryNames":18,"admins":17,"places":898,"placesWithPopulation":522,"cscStates":17,"cscCities":666,"geonamesPlaces":633,"geonamesAlternateNames":2859,"geonamesSupplementPlaces":0},
+"counts": {"countryNames":18,"admins":17,"places":899,"placesWithPopulation":523,"cscStates":17,"cscCities":666,"geonamesPlaces":634,"geonamesAlternateNames":2865,"geonamesSupplementPlaces":0},
 "names": ["Noorwegen","Norge","Noruega","Norveç","Norvège","Norvegia","Norveška","Norway","Norwegen","Norwegia","Норвегия","Норвегія","النرويج","نروژ","नॉर्वे","노르웨이","ノルウェー","挪威"],
 "admins": [
 ["","county","Agder"],
@@ -293,6 +293,7 @@
 [1670,14,"PPLA2","Straumen","Strommen","Strömmen"],
 [1662,7,"PPL","Gravdal"],
 [1640,16,"PPL","Knappskog"],
+[1636,3,"PPL","Hesseng","Hessenki","Khesseng","Хессенг"],
 [1634,16,"PPL","Øystese","Oystese","Oysteso","Öystesö"],
 [1624,7,"PPLA2","Ørnes","e er nei si","E er nei si","Ornes","厄尔内斯"],
 [1610,16,"PPLA2","Frekhaug"],
@@ -386,7 +387,7 @@
 [926,1,"PPL","Lørenfallet","Loren","Løren","Lorenfallet"],
 [918,16,"PPL","Vaksdal"],
 [914,14,"PPLA2","Berkåk","Berkaak","Berkak"],
-[906,3,"PPLA2","Berlevåg","Bearalvahki","Bearalváhki","Berlevaag","Berlevag","Berlevog","Берлевог"],
+[906,3,"PPLA2","Berlevåg","Bearalvahki","Bearalváhki","Berlevaag","Berlevag","Berlevog","Päärlyvooki","Paeaerlyvooki","Берлевог"],
 [906,1,"PPL","Løken","Loken","Loken i Holand","Løken i Høland"],
 [901,12,"PPL","Kil"],
 [900,16,"PPL","Indra Haga"],

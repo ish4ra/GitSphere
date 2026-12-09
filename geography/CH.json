@@ -1,7 +1,7 @@
 {
 "schemaVersion": 2,
 "country": {"code":"CH","iso3":"CHE","population":9082848,"name":"Switzerland","slug":"switzerland"},
-"counts": {"countryNames":19,"admins":30,"places":2206,"placesWithPopulation":1835,"cscStates":26,"cscCities":1507,"geonamesPlaces":1901,"geonamesAlternateNames":7911,"geonamesSupplementPlaces":0},
+"counts": {"countryNames":19,"admins":30,"places":2206,"placesWithPopulation":1835,"cscStates":26,"cscCities":1507,"geonamesPlaces":1901,"geonamesAlternateNames":7910,"geonamesSupplementPlaces":0},
 "names": ["İsviçre","Schweiz","Suíça","Suis","Suisse","Suiza","Švicarska","Svizzera","Switzerland","Szwajcaria","Zwitserland","Швейцария","Швейцарія","سوئیس","سويسرا","स्विट्ज़रलैंड","스위스","スイス","瑞士"],
 "admins": [
 ["AG","canton","Aargau"],
@@ -1461,7 +1461,7 @@
 [908,5,"PPL","Augst","ao ge si te","Augst BL","Baselaugst","Аугст","奧格斯特"],
 [908,23,"PPL","Herdern","he de en","Herdern TG","Kherdern","Хердерн","赫德恩"],
 [902,29,"PPLX","Urdorf / Baumgarten","Baumgarten"],
-[902,29,"PPLX","Wallisellen / Hof","Hof"],
+[902,29,"PPLX","Wallisellen / Hof"],
 [901,29,"PPLX","Hausen / Heisch","Heisch"],
 [900,27,"PPL","Bercher","bei er xie er","贝尔谢尔"],
 [900,14,"PPL","Greppen","ge lei peng","Греппен","格雷彭"],

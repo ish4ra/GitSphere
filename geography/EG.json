@@ -1,7 +1,7 @@
 {
 "schemaVersion": 2,
 "country": {"code":"EG","iso3":"EGY","population":107271260,"name":"Egypt","slug":"egypt"},
-"counts": {"countryNames":18,"admins":29,"places":5877,"placesWithPopulation":262,"cscStates":27,"cscCities":163,"geonamesPlaces":261,"geonamesAlternateNames":2929,"geonamesSupplementPlaces":5561},
+"counts": {"countryNames":18,"admins":29,"places":5877,"placesWithPopulation":263,"cscStates":27,"cscCities":163,"geonamesPlaces":262,"geonamesAlternateNames":2945,"geonamesSupplementPlaces":5561},
 "names": ["Ägypten","Egipat","Egipt","Egipto","Egito","Egitto","Egypt","Egypte","Égypte","Mısır","Египет","Єгипет","مصر‎","مصر","मिस्र","이집트","エジプト","埃及"],
 "admins": [
 ["ALX","governorate","Alexandria","الإسكندرية"],
@@ -53,6 +53,7 @@
 [429465,12,"PPLA","Ismailia","Al Ismā‘īlīya","Al Ismā‘īlīyah","Al Isma`iliya","Al Isma`iliyah","Al-Isma'iliyah","Al-Ismā’īlīyah","asmaʿylyh","El Ismalia","iseumaillia","isma'iliya","ismailia","Ismailía","Ismaília","Ismaïlia","Ismailieh","Ismailija","Ismáílíja","Ismailiya","Ismailîya","Ismailiyah","Ismailiye","İsmailiye","Ismalia","Ismayilia","Ismoiliya","isumairia","Iszmailija","Iszmáilija","xis me xi li xa","yi si mei li ya","Ισμαηλία","Исмаилија","Исмаилия","Ісмаілія","Ісмаїлія","ისმაილია","Իսմայիլիա","איסמעיליה","اسماعيليه","اسماعیلیه","اسماعیلیہ","الإسماعيلية","مدينة الإسماعيلية","इस्माइलिया","อิสเมอิลีอา","이스마일리아","イスマイリア","伊斯梅利亚"],
 [422407,14,"PPLA","Luxor","Al Uqsur","al-ukcur","alaqsr","aqsr","El Aqsur","El Kusur","El Qusur","El Uqsor","El-Aksur","El-Uksur","lak sxr","lakasara","laksara","le shu","lksr","Louksor","Louxor","Loxor","Loxòr","Lucsar","lugsoleu","Luksor","Luksor shaary","luksora","Luksora","Luksoras","luksori","Luksoro","Luqsor","Lúxor","Luxor- alaqsr","Luxor- الأقصر","lwqswr","rukusoru","Λούξορ","Луксор","Луксор шаары","ლუქსორი","Լուքսոր","לוקסור","اقصر","الأقصر","الاقصر","لکسر","लक्सर","लुक्सोर","ਲਕਸਰ","அல்-உக்சுர்","ลักซอร์","룩소르","ルクソール"],
 [409311,1,"PPL","Kom Ombo","Kawm Ombo","Kawm Umbu","Kawm Umbū","Kôm Ombo","kom-ombo","Kum Ombu","Omboi","Ombos","Ком-Омбо","コム・オンボ"],
+[387000,6,"PPLX","Heliopolis","Eliopoli","Geliopol'","Heliópolis","Heliòpolis","Héliopolis","Heliopolo","herioporisu","Misr al Jadidah","Mişr al Jadīdah","Misr el-Gedida","Miṣr el-Gedîda","msraljdydt","Гелиополь","مصر الجديدة","ヘリオポリス"],
 [379774,1,"PPLA","Aswan","a si wang","aseuwan","Assouan","Assuan","Assuao","Assuão","Asszuan","Asszuán","Asuan","Asuán","Asuanas","asuani","Asuano","asuwan","Asvan","asvana","aswan","Aswán","Aswân","Aswān","Es-Suan","Eswan","Syena","Syene","Syeue","Ασσουάν","Асуан","ასუანი","אסואן","أسوان","اسوان","आस्वान","아스완","アスワン","阿斯旺"],
 [368650,11,"PPL","6th of October City","6 October City","Gorod im. 6 Oktjabrja","Madinat Sittah Uktubar","Madīnat Sittah Uktūbar","October 6","Город им. 6 Октября"],
 [339612,6,"PPLX","Ḩadā’iq al Qubbah","Garden City","Hada'iq al Qubbah","hdayq alqbt","Khadaik Al Kubbakh","Qubba Garden City","Qubba Gardens","Qubbah Gardens","Хадаик Ал Куббах","حدائق القبة"],
@@ -3892,7 +3893,6 @@
 [0,21,"PPLX","Ḩayy ash Sharq","East District","Hayy ash Sharq","hy alshrq","حي الشرق"],
 [0,21,"PPLX","Ḩayy az Zuhūr","Az-Zuhur Area","Az-Zuhūr Area","Az-Zuhur District","Az-Zuhūr District","Hayy az Zuhur","hy alzhwr","Mintaqat az Zuhur","Minţaqat az Zuhūr"],
 [0,10,"PPLX","Ḩayy Sayjir","Hayy Sayjir","hy syjr","Kafr Sayjar","Kafr Seigar","kfr syjr","حي سيجر","كفر سيجر"],
-[0,6,"PPLX","Heliopolis","Eliopoli","Geliopol'","Heliópolis","Heliòpolis","Héliopolis","Heliopolo","Misr al Jadidah"],
 [0,6,"","Helwan"],
 [0,23,"PPL","Ḩijāzah","Higaza","Higâza","Hijazah","hjazt","حجازة"],
 [0,23,"PPL","Ḩijāzah Baḩrī","Hijazah Bahari","Hijāzah Baharī","Hijazah Bahri","hjazt bhry","حجازة بحري"],
