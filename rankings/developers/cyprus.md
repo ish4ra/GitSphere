@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **551** | 01 Dec 2026 | <a href="../../data/developers/CY.json">JSON</a> |
+| 🟡 Provisional | **551** | 02 Dec 2026 | <a href="../../data/developers/CY.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/blackhatethicalhacking"><img src="https://avatars.githubusercontent.com/u/13942386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blackhatethicalhacking"><b>Black Hat Ethical Hacking</b></a><br><sub>&#64;blackhatethicalhacking</sub></td>
-<td align="right"><b>2,182</b></td>
+<td align="right"><b>2,184</b></td>
 <td align="right">366</td>
 <td><sub>Cyprus</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/AnukarOP"><img src="https://avatars.githubusercontent.com/u/124155412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnukarOP"><b>Anukar</b></a><br><sub>&#64;AnukarOP</sub></td>
 <td align="right"><b>215</b></td>
-<td align="right">0</td>
+<td align="right">26</td>
 <td><sub>Terra</sub></td>
 </tr>
 <tr>
@@ -254,24 +254,24 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/alexanderskulikov"><img src="https://avatars.githubusercontent.com/u/990953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderskulikov"><b>Alexander S. Kulikov</b></a><br><sub>&#64;alexanderskulikov</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">9</td>
+<td><sub>Limassol, Cyprus</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/Agorise"><img src="https://avatars.githubusercontent.com/u/31280836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Agorise"><b>The rise of Agorism</b></a><br><sub>&#64;Agorise</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">7</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/vsix8625"><img src="https://avatars.githubusercontent.com/u/193472312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vsix8625"><b>vsix8625</b></a><br><sub>&#64;vsix8625</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">10</td>
 <td><sub>Cyprus</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/alexanderskulikov"><img src="https://avatars.githubusercontent.com/u/990953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderskulikov"><b>Alexander S. Kulikov</b></a><br><sub>&#64;alexanderskulikov</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">9</td>
-<td><sub>Limassol, Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -1243,14 +1243,14 @@
 <td align="right">175</td>
 <td><a href="https://github.com/androsovm"><img src="https://avatars.githubusercontent.com/u/1327212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/androsovm"><b>Michil Androsov</b></a><br><sub>&#64;androsovm</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">0</td>
+<td align="right">9</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">176</td>
 <td><a href="https://github.com/gregmos"><img src="https://avatars.githubusercontent.com/u/25394670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gregmos"><b>Grigorii Moskalev</b></a><br><sub>&#64;gregmos</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">0</td>
+<td align="right">7</td>
 <td><sub>Limassol</sub></td>
 </tr>
 <tr>

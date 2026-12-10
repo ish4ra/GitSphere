@@ -70,7 +70,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/Almamu"><img src="https://avatars.githubusercontent.com/u/751307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Almamu"><b>Alexis Maiquez</b></a><br><sub>&#64;Almamu · 128 followers</sub></td>
+<td><a href="https://github.com/Almamu"><img src="https://avatars.githubusercontent.com/u/751307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Almamu"><b>Alexis Maiquez</b></a><br><sub>&#64;Almamu · 129 followers</sub></td>
 <td align="right"><b>13,121</b></td>
 <td align="right">6,760</td>
 <td align="right">3,771</td>
@@ -304,7 +304,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/leplatrem"><img src="https://avatars.githubusercontent.com/u/546692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leplatrem"><b>Mathieu Leplatre</b></a><br><sub>&#64;leplatrem · 220 followers</sub></td>
+<td><a href="https://github.com/leplatrem"><img src="https://avatars.githubusercontent.com/u/546692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leplatrem"><b>Mathieu Leplatre</b></a><br><sub>&#64;leplatrem · 221 followers</sub></td>
 <td align="right"><b>2,098</b></td>
 <td align="right">823</td>
 <td align="right">408</td>
@@ -529,7 +529,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/sejas"><img src="https://avatars.githubusercontent.com/u/779993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sejas"><b>Antonio Sejas</b></a><br><sub>&#64;sejas · 207 followers</sub></td>
+<td><a href="https://github.com/sejas"><img src="https://avatars.githubusercontent.com/u/779993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sejas"><b>Antonio Sejas</b></a><br><sub>&#64;sejas · 206 followers</sub></td>
 <td align="right"><b>1,020</b></td>
 <td align="right">391</td>
 <td align="right">278</td>
@@ -727,7 +727,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/leifermendez"><img src="https://avatars.githubusercontent.com/u/15802366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leifermendez"><b>Leifer Mendez</b></a><br><sub>&#64;leifermendez · 2,817 followers</sub></td>
+<td><a href="https://github.com/leifermendez"><img src="https://avatars.githubusercontent.com/u/15802366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leifermendez"><b>Leifer Mendez</b></a><br><sub>&#64;leifermendez · 2,818 followers</sub></td>
 <td align="right"><b>466</b></td>
 <td align="right">389</td>
 <td align="right">60</td>
@@ -844,7 +844,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/ManzDev"><img src="https://avatars.githubusercontent.com/u/1507150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManzDev"><b>Manz</b></a><br><sub>&#64;ManzDev · 2,424 followers</sub></td>
+<td><a href="https://github.com/ManzDev"><img src="https://avatars.githubusercontent.com/u/1507150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManzDev"><b>Manz</b></a><br><sub>&#64;ManzDev · 2,425 followers</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">196</td>
 <td align="right">1</td>
@@ -1263,7 +1263,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 145 of 1,314 discovered developers (1,169 awaiting measurement).
+- **Measured:** 146 of 1,314 discovered developers (1,168 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 125 in round 1.

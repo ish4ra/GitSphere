@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **884** | 01 Dec 2026 | <a href="../../data/developers/MV.json">JSON</a> |
+| 🟡 Provisional | **884** | 02 Dec 2026 | <a href="../../data/developers/MV.json">JSON</a> |
 
 </div>
 
@@ -879,7 +879,7 @@
 <td align="right">123</td>
 <td><a href="https://github.com/crockalet"><img src="https://avatars.githubusercontent.com/u/60240500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crockalet"><b>crockalet</b></a><br><sub>&#64;crockalet</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -1334,7 +1334,7 @@
 <td align="right">188</td>
 <td><a href="https://github.com/MoshRadix"><img src="https://avatars.githubusercontent.com/u/145243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoshRadix"><b>Mohamed Shamil</b></a><br><sub>&#64;MoshRadix</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>

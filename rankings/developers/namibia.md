@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 01 Dec 2026 | <a href="../../data/developers/NA.json">JSON</a> |
+| 🟡 Provisional | **401** | 02 Dec 2026 | <a href="../../data/developers/NA.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/longsizhuo"><img src="https://avatars.githubusercontent.com/u/114939201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/longsizhuo"><b>Siz Long</b></a><br><sub>&#64;longsizhuo</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>137</b></td>
 <td align="right">51</td>
 <td><sub>Aus</sub></td>
 </tr>

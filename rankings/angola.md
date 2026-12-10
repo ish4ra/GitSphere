@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 06 Dec 2026 | <a href="../data/AO.json">JSON</a> |
+| 🟡 Provisional | **13** | 07 Dec 2026 | <a href="../data/AO.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/kurogai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurogai/100-redteam-projects"><b>kurogai/100-redteam-projects</b></a><br><sub>Projects for security students</sub></td>
-<td align="right"><b>2,939</b></td>
-<td align="right">415</td>
+<td align="right"><b>2,944</b></td>
+<td align="right">417</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -105,6 +105,13 @@
 <td align="right">25</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/ortizdavid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ortizdavid/backend-project-structure"><b>ortizdavid/backend-project-structure</b></a></td>
+<td align="right"><b>87</b></td>
+<td align="right">21</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -113,7 +120,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 88 stars; 12 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 87 stars; 13 attributed candidates are tracked.
 - 48 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

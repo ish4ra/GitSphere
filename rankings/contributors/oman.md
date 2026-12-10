@@ -160,7 +160,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/pylover"><img src="https://avatars.githubusercontent.com/u/1302253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pylover"><b>Vahid</b></a><br><sub>&#64;pylover · 426 followers</sub></td>
+<td><a href="https://github.com/pylover"><img src="https://avatars.githubusercontent.com/u/1302253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pylover"><b>Vahid</b></a><br><sub>&#64;pylover · 428 followers</sub></td>
 <td align="right"><b>593</b></td>
 <td align="right">579</td>
 <td align="right">1</td>
@@ -178,7 +178,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/sanjeed5"><img src="https://avatars.githubusercontent.com/u/40694326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanjeed5"><b>Sanjeed</b></a><br><sub>&#64;sanjeed5 · 134 followers</sub></td>
+<td><a href="https://github.com/sanjeed5"><img src="https://avatars.githubusercontent.com/u/40694326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanjeed5"><b>Sanjeed</b></a><br><sub>&#64;sanjeed5 · 135 followers</sub></td>
 <td align="right"><b>526</b></td>
 <td align="right">358</td>
 <td align="right">96</td>
@@ -304,7 +304,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/truthofmatthew"><img src="https://avatars.githubusercontent.com/u/3770570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truthofmatthew"><b>Matthew Truth</b></a><br><sub>&#64;truthofmatthew · 148 followers</sub></td>
+<td><a href="https://github.com/truthofmatthew"><img src="https://avatars.githubusercontent.com/u/3770570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truthofmatthew"><b>Matthew Truth</b></a><br><sub>&#64;truthofmatthew · 149 followers</sub></td>
 <td align="right"><b>258</b></td>
 <td align="right">210</td>
 <td align="right">28</td>
@@ -1047,10 +1047,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 148 of 400 discovered developers (252 awaiting measurement).
+- **Measured:** 149 of 401 discovered developers (252 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 0 of 41 in round 1.
+- **Location discovery:** term 0 of 46 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

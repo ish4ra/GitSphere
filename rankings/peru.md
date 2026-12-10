@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -46,27 +46,27 @@
 <td align="right">4</td>
 <td><img src="https://github.com/rafaelmardojai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelmardojai/firefox-gnome-theme"><b>rafaelmardojai/firefox-gnome-theme</b></a><br><sub>A GNOME👣 theme for Firefox🔥</sub></td>
 <td align="right"><b>3,929</b></td>
-<td align="right">177</td>
+<td align="right">178</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/mriscoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mriscoc/Ender3V2S1"><b>mriscoc/Ender3V2S1</b></a><br><sub>This is optimized firmware for Ender3 V2/S1 3D printers.</sub></td>
-<td align="right"><b>3,206</b></td>
-<td align="right">446</td>
+<td align="right"><b>3,207</b></td>
+<td align="right">445</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/openvid"><b>CristianOlivera1/openvid</b></a><br><sub>Create professional demos and 3D mockups in seconds, directly in your browser</sub></td>
-<td align="right"><b>3,069</b></td>
+<td align="right"><b>3,075</b></td>
 <td align="right">434</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/devaige.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devaige/WheelPicker"><b>devaige/WheelPicker</b></a><br><sub>Simple and fantastic wheel view in realistic effect for android.</sub></td>
-<td align="right"><b>2,639</b></td>
+<td align="right"><b>2,638</b></td>
 <td align="right">545</td>
 <td>Kotlin</td>
 </tr>
@@ -80,35 +80,35 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/rafaelmardojai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelmardojai/blanket"><b>rafaelmardojai/blanket</b></a><br><sub>Listen to different sounds</sub></td>
-<td align="right"><b>2,257</b></td>
+<td align="right"><b>2,260</b></td>
 <td align="right">138</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/SearchPhone"><b>HackUnderway/SearchPhone</b></a><br><sub>Phone number OSINT toolkit with multi-API search (Google, GitHub, Numverify, Reddit, DuckDuckGo), Hudson Rock infosteal…</sub></td>
-<td align="right"><b>2,212</b></td>
-<td align="right">293</td>
+<td align="right"><b>2,215</b></td>
+<td align="right">292</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-auth"><b>sergiodxa/remix-auth</b></a><br><sub>Simple Authentication for Remix</sub></td>
 <td align="right"><b>2,199</b></td>
-<td align="right">111</td>
+<td align="right">112</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/joelibaceta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joelibaceta/video-to-ascii"><b>joelibaceta/video-to-ascii</b></a><br><sub>It is a simple python package to play videos in the terminal using characters as pixels</sub></td>
 <td align="right"><b>1,875</b></td>
-<td align="right">151</td>
+<td align="right">152</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/devaige.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devaige/DatePicker"><b>devaige/DatePicker</b></a><br><sub>Useful and powerful date picker for android</sub></td>
-<td align="right"><b>1,849</b></td>
+<td align="right"><b>1,848</b></td>
 <td align="right">413</td>
 <td>Java</td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/desdelinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desdelinux/awesome-odoo"><b>desdelinux/awesome-odoo</b></a><br><sub>A curated list of awesome Odoo resources</sub></td>
-<td align="right"><b>436</b></td>
+<td align="right"><b>437</b></td>
 <td align="right">122</td>
 <td>—</td>
 </tr>
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/openhero"><b>CristianOlivera1/openhero</b></a><br><sub>The free, open collection of cinematic video hero sections Browse, preview, copy &amp; download production-ready background…</sub></td>
-<td align="right"><b>428</b></td>
+<td align="right"><b>430</b></td>
 <td align="right">39</td>
 <td>TypeScript</td>
 </tr>
@@ -485,17 +485,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/bitmakerla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitmakerla/estela"><b>bitmakerla/estela</b></a><br><sub>estela, an elastic web scraping cluster 🕸</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">17</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><img src="https://github.com/heygonzalocaira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heygonzalocaira/Machine-Learning-Deep-Learning-Resources"><b>heygonzalocaira/Machine-Learning-Deep-Learning-Resources</b></a><br><sub>Completely free access list of resources to learn machine learning and deep learning👨🏻💻🚀</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">56</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/bitmakerla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitmakerla/estela"><b>bitmakerla/estela</b></a><br><sub>estela, an elastic web scraping cluster 🕸</sub></td>
+<td align="right"><b>204</b></td>
+<td align="right">17</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -662,7 +662,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/jpsca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpsca/sqla-wrapper"><b>jpsca/sqla-wrapper</b></a> <sub>archived</sub><br><sub>A friendly wrapper for modern SQLAlchemy and Alembic</sub></td>
 <td align="right"><b>148</b></td>
-<td align="right">30</td>
+<td align="right">32</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 139 stars; 150 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- 87 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

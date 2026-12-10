@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **30** | 06 Dec 2026 | <a href="../data/AD.json">JSON</a> |
+| 🟡 Provisional | **34** | 07 Dec 2026 | <a href="../data/AD.json">JSON</a> |
 
 </div>
 
@@ -231,6 +231,34 @@
 <td align="right">8</td>
 <td>Lua</td>
 </tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot-source-code"><b>Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot-source-code</b></a><br><sub>Resources related to the &quot;Hands-on Elixir &amp; OTP: Cryptocurrency trading bot&quot; book</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">27</td>
+<td>Elixir</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/keystone.js"><b>AlexAltea/keystone.js</b></a><br><sub>Keystone assembler framework for JavaScript</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">10</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/rsc-brain"><b>ericrisco/rsc-brain</b></a></td>
+<td align="right"><b>85</b></td>
+<td align="right">18</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/credence"><b>Cinderella-Man/credence</b></a><br><sub>Credence is a semantic linter for Elixir</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">4</td>
+<td>Elixir</td>
+</tr>
 </tbody>
 </table>
 
@@ -239,8 +267,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 92 stars; 30 attributed candidates are tracked.
-- 17 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 85 stars; 34 attributed candidates are tracked.
+- 15 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

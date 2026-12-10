@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 06 Dec 2026 | <a href="../data/CI.json">JSON</a> |
+| 🟡 Provisional | **9** | 07 Dec 2026 | <a href="../data/CI.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/finlandhl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finlandhl/kali-ios"><b>finlandhl/kali-ios</b></a><br><sub>Kali-ios brings the power and versatility of Kali Linux right at your fingertips. It allows users to access Kali in tex…</sub></td>
-<td align="right"><b>488</b></td>
-<td align="right">88</td>
+<td align="right"><b>490</b></td>
+<td align="right">90</td>
 <td>—</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/MY.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/MY.json">JSON</a> |
 
 </div>
 
@@ -45,49 +45,49 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/keenthemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keenthemes/reui"><b>keenthemes/reui</b></a><br><sub>Design-forward shadcn kit for interfaces that stand out. 1000+ free patterns!</sub></td>
-<td align="right"><b>4,430</b></td>
-<td align="right">190</td>
+<td align="right"><b>4,475</b></td>
+<td align="right">191</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/subbarayudu-j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/subbarayudu-j/TheAlgorithms-Python"><b>subbarayudu-j/TheAlgorithms-Python</b></a><br><sub>TheAlgorithms/Python</sub></td>
-<td align="right"><b>3,625</b></td>
+<td align="right"><b>3,628</b></td>
 <td align="right">652</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/pluk-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pluk-inc/markdown-preview"><b>pluk-inc/markdown-preview</b></a><br><sub>A simple Markdown viewer for reading .md files</sub></td>
-<td align="right"><b>3,017</b></td>
+<td align="right"><b>3,064</b></td>
 <td align="right">156</td>
 <td>Odin</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/kitloong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kitloong/laravel-migrations-generator"><b>kitloong/laravel-migrations-generator</b></a><br><sub>Laravel Migrations Generator: Automatically generate your migrations from an existing database schema.</sub></td>
-<td align="right"><b>2,868</b></td>
+<td align="right"><b>2,867</b></td>
 <td align="right">288</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/fathulfahmy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fathulfahmy/aio-usb-drive"><b>fathulfahmy/aio-usb-drive</b></a><br><sub>Curated collection of useful to have programs on a multiboot USB drive</sub></td>
-<td align="right"><b>2,818</b></td>
-<td align="right">171</td>
+<td align="right"><b>2,817</b></td>
+<td align="right">172</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene"><b>MoonTechLab/Selene</b></a><br><sub>一个以 MoonTV v100 版本 / Helios 为后端的客户端，支持 iOS、Android、MacOS 和 Windows，并针对各端体验优化</sub></td>
-<td align="right"><b>2,673</b></td>
-<td align="right">426</td>
+<td align="right"><b>2,684</b></td>
+<td align="right">428</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/AnLinux-App"><b>EXALAB/AnLinux-App</b></a><br><sub>AnLinux allow you to run Linux on Android without root access.</sub></td>
-<td align="right"><b>2,374</b></td>
+<td align="right"><b>2,377</b></td>
 <td align="right">353</td>
 <td>Java</td>
 </tr>
@@ -102,13 +102,13 @@
 <td align="right">12</td>
 <td><img src="https://github.com/slapperwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slapperwan/gh4a"><b>slapperwan/gh4a</b></a><br><sub>Github client for Android</sub></td>
 <td align="right"><b>2,012</b></td>
-<td align="right">251</td>
+<td align="right">252</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/shadany7824.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadany7824/playgta5"><b>shadany7824/playgta5</b></a><br><sub>A source code for playgta5.com.</sub></td>
-<td align="right"><b>1,846</b></td>
+<td align="right"><b>1,850</b></td>
 <td align="right">868</td>
 <td>JavaScript</td>
 </tr>
@@ -123,7 +123,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/salimi-my.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salimi-my/shadcn-ui-sidebar"><b>salimi-my/shadcn-ui-sidebar</b></a><br><sub>A stunning, functional and responsive retractable sidebar for Next.js built on top of shadcn/ui.</sub></td>
 <td align="right"><b>1,797</b></td>
-<td align="right">208</td>
+<td align="right">209</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -373,23 +373,23 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><img src="https://github.com/WizisCool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WizisCool/oh-my-cpa"><b>WizisCool/oh-my-cpa</b></a><br><sub>Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request analytics, pricing, an…</sub></td>
+<td align="right"><b>545</b></td>
+<td align="right">59</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><img src="https://github.com/Cat-zaizai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cat-zaizai/ZaiZaiCat-Checkin"><b>Cat-zaizai/ZaiZaiCat-Checkin</b></a><br><sub>每日签到脚本(多账号),青龙脚本,签到脚本,签到列表: 🚚 顺丰速运 &#124; 恩山论坛 &#124; 看雪论坛 &#124; 上海杨浦 &#124; 华润通 &#124; 鸿星尔克 &#124; WPS签到 &#124; 什么值得买</sub></td>
 <td align="right"><b>535</b></td>
 <td align="right">84</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/aree6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aree6/LiftShift"><b>aree6/LiftShift</b></a><br><sub>Your Hevy, Strong and Lyfta logs, visualized.</sub></td>
 <td align="right"><b>534</b></td>
 <td align="right">78</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/WizisCool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WizisCool/oh-my-cpa"><b>WizisCool/oh-my-cpa</b></a><br><sub>Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request analytics, pricing, an…</sub></td>
-<td align="right"><b>531</b></td>
-<td align="right">58</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/paulschwarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulschwarz/spring-dotenv"><b>paulschwarz/spring-dotenv</b></a><br><sub>Provides a Dotenv property source for Spring and Spring Boot</sub></td>
-<td align="right"><b>494</b></td>
+<td align="right"><b>495</b></td>
 <td align="right">26</td>
 <td>Java</td>
 </tr>
@@ -443,29 +443,29 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/faizwashere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faizwashere/ScanDot"><b>faizwashere/ScanDot</b></a><br><sub>Experimental Android 3D scanning and point-cloud viewer</sub></td>
-<td align="right"><b>490</b></td>
-<td align="right">6</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><img src="https://github.com/CITF-Malaysia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CITF-Malaysia/citf-public"><b>CITF-Malaysia/citf-public</b></a><br><sub>Official data on Malaysia&#39;s National Covid-19 Immunisation Programme (PICK). Powered by MySejahtera.</sub></td>
 <td align="right"><b>489</b></td>
 <td align="right">185</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><img src="https://github.com/zulfajuniadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zulfajuniadi/unity-ecs-navmesh"><b>zulfajuniadi/unity-ecs-navmesh</b></a><br><sub>A demo implementation of Unity Entity Component System with NavMesh</sub></td>
 <td align="right"><b>486</b></td>
 <td align="right">79</td>
 <td>C#</td>
 </tr>
 <tr>
+<td align="right">63</td>
+<td><img src="https://github.com/faizwashere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faizwashere/ScanDot"><b>faizwashere/ScanDot</b></a><br><sub>Experimental Android 3D scanning and point-cloud viewer</sub></td>
+<td align="right"><b>486</b></td>
+<td align="right">6</td>
+<td>Kotlin</td>
+</tr>
+<tr>
 <td align="right">64</td>
 <td><img src="https://github.com/orchestral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orchestral/parser"><b>orchestral/parser</b></a><br><sub>&#91;Package&#93; XML Document Parser for Laravel and PHP</sub></td>
-<td align="right"><b>459</b></td>
+<td align="right"><b>458</b></td>
 <td align="right">52</td>
 <td>PHP</td>
 </tr>
@@ -473,7 +473,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/limkokhole.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limkokhole/pinterest-downloader"><b>limkokhole/pinterest-downloader</b></a><br><sub>Download all images/videos from Pinterest user/board/section.</sub></td>
 <td align="right"><b>457</b></td>
-<td align="right">63</td>
+<td align="right">62</td>
 <td>Python</td>
 </tr>
 <tr>

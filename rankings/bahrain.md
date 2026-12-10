@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 06 Dec 2026 | <a href="../data/BH.json">JSON</a> |
+| 🟡 Provisional | **12** | 07 Dec 2026 | <a href="../data/BH.json">JSON</a> |
 
 </div>
 
@@ -32,13 +32,13 @@
 <td align="right">2</td>
 <td><img src="https://github.com/venomous0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/venomous0x/WhatsAPI"><b>venomous0x/WhatsAPI</b></a><br><sub>Interface to WhatsApp Messenger</sub></td>
 <td align="right"><b>2,617</b></td>
-<td align="right">2,078</td>
+<td align="right">2,077</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/walidshaari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walidshaari/Certified-Kubernetes-Security-Specialist"><b>walidshaari/Certified-Kubernetes-Security-Specialist</b></a><br><sub>Curated resources help you prepare for the CNCF/Linux Foundation CKS 2021 &quot;Kubernetes Certified Security Specialist&quot; Ce…</sub></td>
-<td align="right"><b>2,138</b></td>
+<td align="right"><b>2,139</b></td>
 <td align="right">560</td>
 <td>AGS Script</td>
 </tr>
@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/a7md0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a7md0/WakeOnLan"><b>a7md0/WakeOnLan</b></a><br><sub>Wake On LAN magic packets generator library for ESP8266 &amp; ESP32 boards</sub></td>
 <td align="right"><b>224</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td>C++</td>
 </tr>
 <tr>

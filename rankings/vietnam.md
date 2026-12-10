@@ -151,69 +151,69 @@
 <td align="right">19</td>
 <td><img src="https://github.com/thangchung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thangchung/go-coffeeshop"><b>thangchung/go-coffeeshop</b></a><br><sub>☕ A practical event-driven microservices demo built with Golang. Nomad, Consul Connect, Vault, and Terraform for deploy…</sub></td>
 <td align="right"><b>4,360</b></td>
-<td align="right">457</td>
+<td align="right">456</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/windwp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/windwp/nvim-autopairs"><b>windwp/nvim-autopairs</b></a><br><sub>autopairs for neovim written in lua</sub></td>
-<td align="right"><b>4,114</b></td>
-<td align="right">147</td>
+<td align="right"><b>4,112</b></td>
+<td align="right">148</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/pnnbao97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pnnbao97/VieNeu-TTS"><b>pnnbao97/VieNeu-TTS</b></a><br><sub>Vietnamese TTS with instant voice cloning • On-device • Real-time CPU inference • 48kHz audio quality • Chuyển văn bản…</sub></td>
-<td align="right"><b>3,759</b></td>
-<td align="right">1,133</td>
+<td align="right"><b>3,785</b></td>
+<td align="right">1,135</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/nextlevelbuilder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextlevelbuilder/goclaw"><b>nextlevelbuilder/goclaw</b></a><br><sub>GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant isolation, 5-layer security, and native concurrency. Depl…</sub></td>
-<td align="right"><b>3,728</b></td>
-<td align="right">1,105</td>
+<td align="right"><b>3,731</b></td>
+<td align="right">1,107</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/duongductrong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duongductrong/Snapzy"><b>duongductrong/Snapzy</b></a><br><sub>An open-source native macOS screenshot and screen recording app. A CleanShot X alternative.</sub></td>
-<td align="right"><b>3,687</b></td>
-<td align="right">215</td>
+<td align="right"><b>3,705</b></td>
+<td align="right">218</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/Elaina69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elaina69/Yes-Steve-Model-Repo"><b>Elaina69/Yes-Steve-Model-Repo</b></a><br><sub>YSM models I collected from various sources, free to use. Please join YSM discord server if you have any question:</sub></td>
-<td align="right"><b>3,683</b></td>
-<td align="right">395</td>
+<td align="right"><b>3,687</b></td>
+<td align="right">396</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/tamnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tamnd/kage"><b>tamnd/kage</b></a><br><sub>Shadow any website for offline viewing, with the JavaScript stripped out</sub></td>
-<td align="right"><b>3,570</b></td>
+<td align="right"><b>3,575</b></td>
 <td align="right">138</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/vietanhdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vietanhdev/anylabeling"><b>vietanhdev/anylabeling</b></a><br><sub>Effortless AI-assisted data labeling with AI support from YOLO, Segment Anything (SAM+SAM2/2.1+SAM3), MobileSAM!!</sub></td>
-<td align="right"><b>3,537</b></td>
+<td align="right"><b>3,540</b></td>
 <td align="right">357</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/maxrave-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxrave-dev/kotlin-footguns"><b>maxrave-dev/kotlin-footguns</b></a><br><sub>Battle-tested agent skills mapping the footguns of Kotlin, Compose Multiplatform and the desktop JVM — mined from a pro…</sub></td>
-<td align="right"><b>3,065</b></td>
+<td align="right"><b>3,172</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/pass-with-high-score.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pass-with-high-score/blockads-android"><b>pass-with-high-score/blockads-android</b></a><br><sub>Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.</sub></td>
-<td align="right"><b>2,944</b></td>
+<td align="right"><b>2,975</b></td>
 <td align="right">190</td>
 <td>Kotlin</td>
 </tr>
@@ -227,14 +227,14 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/hudy9x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hudy9x/namviek"><b>hudy9x/namviek</b></a><br><sub>The open-source project management tool for tiny teams</sub></td>
-<td align="right"><b>2,557</b></td>
-<td align="right">303</td>
+<td align="right"><b>2,556</b></td>
+<td align="right">304</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/vietnam-devs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vietnam-devs/coolstore-microservices"><b>vietnam-devs/coolstore-microservices</b></a><br><sub>A full-stack .NET microservices build on Dapr and Tye</sub></td>
-<td align="right"><b>2,533</b></td>
+<td align="right"><b>2,532</b></td>
 <td align="right">571</td>
 <td>C#</td>
 </tr>
@@ -242,28 +242,28 @@
 <td align="right">32</td>
 <td><img src="https://github.com/hungps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hungps/flutter_pokedex"><b>hungps/flutter&#95;pokedex</b></a><br><sub>Pokedex app built with Flutter (with lots of animations) using Clean Architecture</sub></td>
 <td align="right"><b>2,526</b></td>
-<td align="right">564</td>
+<td align="right">565</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/khang-nd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khang-nd/7.css"><b>khang-nd/7.css</b></a><br><sub>A JS-independent, tree-shakeable CSS framework for building faithful recreations of the Windows 7 UI.</sub></td>
-<td align="right"><b>2,498</b></td>
+<td align="right"><b>2,500</b></td>
 <td align="right">126</td>
 <td>SCSS</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/phongnguyend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phongnguyend/Practical.CleanArchitecture"><b>phongnguyend/Practical.CleanArchitecture</b></a><br><sub>Full-stack .Net 11 Clean Architecture (Microservices, Modular Monolith, Monolith), Blazor, Angular 22, React 19, Vue 3.…</sub></td>
-<td align="right"><b>2,463</b></td>
+<td align="right"><b>2,464</b></td>
 <td align="right">608</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ncdai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncdai/chanhdai.com"><b>ncdai/chanhdai.com</b></a><br><sub>A pixel-perfect dev portfolio and shadcn registry.</sub></td>
-<td align="right"><b>2,445</b></td>
-<td align="right">336</td>
+<td align="right"><b>2,452</b></td>
+<td align="right">335</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -276,21 +276,21 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/shirai91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shirai91/nx2android"><b>shirai91/nx2android</b></a><br><sub>A compatibility layer for porting Switch games to Android, one game at a time</sub></td>
-<td align="right"><b>2,265</b></td>
-<td align="right">300</td>
+<td align="right"><b>2,317</b></td>
+<td align="right">307</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/hunglc007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hunglc007/tensorflow-yolov4-tflite"><b>hunglc007/tensorflow-yolov4-tflite</b></a><br><sub>YOLOv4, YOLOv4-tiny, YOLOv3, YOLOv3-tiny Implemented in Tensorflow 2.0, Android. Convert YOLO v4 .weights tensorflow, t…</sub></td>
-<td align="right"><b>2,250</b></td>
+<td align="right"><b>2,251</b></td>
 <td align="right">1,208</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/mrgoonie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrgoonie/claudekit-skills"><b>mrgoonie/claudekit-skills</b></a><br><sub>All powerful skills of ClaudeKit.cc!</sub></td>
-<td align="right"><b>2,248</b></td>
+<td align="right"><b>2,249</b></td>
 <td align="right">417</td>
 <td>Python</td>
 </tr>
@@ -304,57 +304,57 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/windwp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/windwp/nvim-ts-autotag"><b>windwp/nvim-ts-autotag</b></a><br><sub>Use treesitter to auto close and auto rename html tag</sub></td>
-<td align="right"><b>2,133</b></td>
-<td align="right">112</td>
+<td align="right"><b>2,135</b></td>
+<td align="right">113</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/loda-kun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loda-kun/spring-boot-learning"><b>loda-kun/spring-boot-learning</b></a><br><sub>🍀 Hướng dẫn tất tần tật về Spring Boot, Spring Cloud ☘️ Code mẫu tiếng việt, có bài viết hướng dẫn đi kèm hình ảnh dễ…</sub></td>
-<td align="right"><b>2,073</b></td>
-<td align="right">1,213</td>
+<td align="right"><b>2,074</b></td>
+<td align="right">1,212</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/mezonai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mezonai/mezon"><b>mezonai/mezon</b></a><br><sub>Mezon is a new way to communicate with your team. It&#39;s faster, better organized, better for WFH.</sub></td>
-<td align="right"><b>2,049</b></td>
+<td align="right"><b>2,050</b></td>
 <td align="right">63</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/PokeAPI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PokeAPI/sprites"><b>PokeAPI/sprites</b></a><br><sub>Repository containing many Pokémon sprites</sub></td>
-<td align="right"><b>2,033</b></td>
-<td align="right">411</td>
+<td align="right"><b>2,038</b></td>
+<td align="right">412</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/nashtech-garage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nashtech-garage/yas"><b>nashtech-garage/yas</b></a><br><sub>YAS: Yet Another Shop, a sample microservices project in Java</sub></td>
-<td align="right"><b>1,992</b></td>
+<td align="right"><b>1,991</b></td>
 <td align="right">742</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/pass-with-high-score.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pass-with-high-score/universal-installer"><b>pass-with-high-score/universal-installer</b></a><br><sub>A modern Android app for installing and managing APK packages with split APK support, silent install via Shizuku, and V…</sub></td>
-<td align="right"><b>1,922</b></td>
+<td align="right"><b>1,942</b></td>
 <td align="right">103</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/angular-vietnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angular-vietnam/100-days-of-angular"><b>angular-vietnam/100-days-of-angular</b></a><br><sub>Series độc quyền cung cấp bởi thành viên của Angular Vietnam về các chủ đề liên quan tới Angular trong vòng 100 ngày.</sub></td>
-<td align="right"><b>1,891</b></td>
+<td align="right"><b>1,890</b></td>
 <td align="right">774</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/thanglequoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thanglequoc/vietnamese-provinces-database"><b>thanglequoc/vietnamese-provinces-database</b></a><br><sub>Comprehensive SQL and GIS datasets for Vietnamese administrative units, including provinces, districts, wards, postal c…</sub></td>
-<td align="right"><b>1,882</b></td>
-<td align="right">441</td>
+<td align="right"><b>1,886</b></td>
+<td align="right">440</td>
 <td>PLpgSQL</td>
 </tr>
 <tr>
@@ -381,7 +381,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/kombai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kombai/freewall"><b>kombai/freewall</b></a><br><sub>Freewall is a cross-browser and responsive jQuery plugin to help you create grid, image and masonry layouts for desktop…</sub></td>
-<td align="right"><b>1,832</b></td>
+<td align="right"><b>1,833</b></td>
 <td align="right">362</td>
 <td>HTML</td>
 </tr>
@@ -402,30 +402,30 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/kirevdokimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kirevdokimov/Unity-UI-Rounded-Corners"><b>kirevdokimov/Unity-UI-Rounded-Corners</b></a><br><sub>These components and shaders allow you to add rounded corners to UI elements!</sub></td>
-<td align="right"><b>1,765</b></td>
+<td align="right"><b>1,763</b></td>
 <td align="right">149</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/vanloctech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vanloctech/youwee"><b>vanloctech/youwee</b></a><br><sub>A beautiful, cross-platform downloader for YouTube, TikTok, Instagram, and 1800+ sites (yt-dlp GUI) with AI video summa…</sub></td>
-<td align="right"><b>1,693</b></td>
+<td align="right"><b>1,707</b></td>
 <td align="right">236</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/hugo53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugo53/awesome-RemoteWork"><b>hugo53/awesome-RemoteWork</b></a><br><sub>Resources for remote workers: approaches, hiring page, remote life and more.</sub></td>
-<td align="right"><b>1,668</b></td>
-<td align="right">239</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><img src="https://github.com/viettranx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viettranx/3dviz-pro-max"><b>viettranx/3dviz-pro-max</b></a><br><sub>Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring. Claude Code + Co…</sub></td>
 <td align="right"><b>1,668</b></td>
 <td align="right">185</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/hugo53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugo53/awesome-RemoteWork"><b>hugo53/awesome-RemoteWork</b></a><br><sub>Resources for remote workers: approaches, hiring page, remote life and more.</sub></td>
+<td align="right"><b>1,667</b></td>
+<td align="right">247</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">59</td>

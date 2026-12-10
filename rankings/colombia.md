@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/CO.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/CO.json">JSON</a> |
 
 </div>
 
@@ -38,15 +38,15 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/openfold"><b>aqlaboratory/openfold</b></a><br><sub>Trainable, memory-efficient, and GPU-friendly PyTorch reproduction of AlphaFold 2</sub></td>
-<td align="right"><b>3,459</b></td>
-<td align="right">704</td>
+<td align="right"><b>3,461</b></td>
+<td align="right">706</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/UN-GCPDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UN-GCPDS/qt-material"><b>UN-GCPDS/qt-material</b></a><br><sub>Material inspired stylesheet for PySide2, PySide6, PyQt5 and PyQt6</sub></td>
-<td align="right"><b>2,858</b></td>
-<td align="right">286</td>
+<td align="right"><b>2,860</b></td>
+<td align="right">285</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -191,17 +191,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>A new lease on life for your vehicle’s Android screen.</sub></td>
+<td align="right"><b>696</b></td>
+<td align="right">97</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/lfades.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lfades/static-tweet"><b>lfades/static-tweet</b></a></td>
 <td align="right"><b>686</b></td>
 <td align="right">106</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>A new lease on life for your vehicle’s Android screen.</sub></td>
-<td align="right"><b>669</b></td>
-<td align="right">90</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -326,13 +326,13 @@
 <td align="right">44</td>
 <td><img src="https://github.com/DeveloperMDCM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeveloperMDCM/Youtube-tools-extension"><b>DeveloperMDCM/Youtube-tools-extension</b></a><br><sub>add extra options to youtube page / añade opciones extras a la pagina de youtube</sub></td>
 <td align="right"><b>491</b></td>
-<td align="right">68</td>
+<td align="right">67</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/M1Lr05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M1Lr05/IsTheApp"><b>M1Lr05/IsTheApp</b></a> <sub>archived</sub><br><sub>Open-source android spyware</sub></td>
-<td align="right"><b>480</b></td>
+<td align="right"><b>481</b></td>
 <td align="right">234</td>
 <td>Kotlin</td>
 </tr>
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/TheJobInterviewGuide"><b>proyecto26/TheJobInterviewGuide</b></a><br><sub>A job guide to help developers get through interviews and get amazing jobs!</sub></td>
-<td align="right"><b>445</b></td>
+<td align="right"><b>446</b></td>
 <td align="right">68</td>
 <td>—</td>
 </tr>
@@ -388,8 +388,8 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/DragonJAR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DragonJAR/Android-Pentesting-Skill"><b>DragonJAR/Android-Pentesting-Skill</b></a><br><sub>Skill de Pentesting para Android</sub></td>
-<td align="right"><b>436</b></td>
-<td align="right">69</td>
+<td align="right"><b>438</b></td>
+<td align="right">70</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -410,7 +410,7 @@
 <td align="right">56</td>
 <td><img src="https://github.com/juanluisbaptiste.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanluisbaptiste/docker-postfix"><b>juanluisbaptiste/docker-postfix</b></a><br><sub>Simple SMTP relay docker image.</sub></td>
 <td align="right"><b>422</b></td>
-<td align="right">178</td>
+<td align="right">179</td>
 <td>Shell</td>
 </tr>
 <tr>

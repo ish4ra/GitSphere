@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **400** | 01 Dec 2026 | <a href="../../data/developers/FJ.json">JSON</a> |
+| 🟡 Provisional | **400** | 02 Dec 2026 | <a href="../../data/developers/FJ.json">JSON</a> |
 
 </div>
 

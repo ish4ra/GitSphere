@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 06 Dec 2026 | <a href="../data/KG.json">JSON</a> |
+| 🟡 Provisional | **20** | 07 Dec 2026 | <a href="../data/KG.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-secretballot"><b>bashu/django-secretballot</b></a><br><sub>🗳 Django voting application that allows semi-anonymous voting</sub></td>
 <td align="right"><b>208</b></td>
-<td align="right">65</td>
+<td align="right">64</td>
 <td>Python</td>
 </tr>
 <tr>

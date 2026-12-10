@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **89** | 06 Dec 2026 | <a href="../data/CR.json">JSON</a> |
+| 🟡 Provisional | **94** | 07 Dec 2026 | <a href="../data/CR.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/glittercowboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glittercowboy/taches-cc-resources"><b>glittercowboy/taches-cc-resources</b></a><br><sub>A collection of my favorite custom Claude Code resources to make life easier.</sub></td>
-<td align="right"><b>1,986</b></td>
+<td align="right"><b>1,987</b></td>
 <td align="right">393</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/Jeffser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeffser/Alpaca"><b>Jeffser/Alpaca</b></a><br><sub>🦙 Local and online AI hub</sub></td>
-<td align="right"><b>1,670</b></td>
+<td align="right"><b>1,674</b></td>
 <td align="right">152</td>
 <td>Python</td>
 </tr>
@@ -79,17 +79,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/Jeffser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeffser/Nocturne"><b>Jeffser/Nocturne</b></a><br><sub>🌙 The home for your music</sub></td>
-<td align="right"><b>465</b></td>
-<td align="right">40</td>
-<td>Python</td>
+<td><img src="https://github.com/r0r0x-xx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity"><b>r0r0x-xx/AeroSpace-Cybersecurity</b></a></td>
+<td align="right"><b>473</b></td>
+<td align="right">49</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/r0r0x-xx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity"><b>r0r0x-xx/AeroSpace-Cybersecurity</b></a></td>
-<td align="right"><b>464</b></td>
-<td align="right">49</td>
-<td>—</td>
+<td><img src="https://github.com/Jeffser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeffser/Nocturne"><b>Jeffser/Nocturne</b></a><br><sub>🌙 The home for your music</sub></td>
+<td align="right"><b>466</b></td>
+<td align="right">40</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -100,17 +100,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/fernando-skills"><b>Klerith/fernando-skills</b></a><br><sub>Spec-driven development skills for Claude Code, Cursor, Codex, and Antigravity. By Fernando Herrera.</sub></td>
+<td align="right"><b>437</b></td>
+<td align="right">69</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><img src="https://github.com/simplyhexagonal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simplyhexagonal/short-unique-id"><b>simplyhexagonal/short-unique-id</b></a><br><sub>Short Unique ID (UUID) generation library. Available in NPM.</sub></td>
 <td align="right"><b>436</b></td>
 <td align="right">20</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/fernando-skills"><b>Klerith/fernando-skills</b></a><br><sub>Spec-driven development skills for Claude Code, Cursor, Codex, and Antigravity. By Fernando Herrera.</sub></td>
-<td align="right"><b>432</b></td>
-<td align="right">68</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/glittercowboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glittercowboy/plugin-freedom-system"><b>glittercowboy/plugin-freedom-system</b></a><br><sub>AI-assisted JUCE plugin development system for MacOS by TÂCHES</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">74</td>
 <td>HTML</td>
 </tr>
@@ -221,7 +221,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/tigera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tigera/operator"><b>tigera/operator</b></a><br><sub>Kubernetes operator for installing Calico and Calico Enterprise</sub></td>
 <td align="right"><b>217</b></td>
-<td align="right">160</td>
+<td align="right">161</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -431,7 +431,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/JoanEsquivel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoanEsquivel/cypress-cucumber-boilerplate"><b>JoanEsquivel/cypress-cucumber-boilerplate</b></a><br><sub>Cypress.IO Project using Javascript and Cucumber to start automating E2E tests just cloning it and installing dependenc…</sub></td>
 <td align="right"><b>109</b></td>
-<td align="right">123</td>
+<td align="right">122</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -644,6 +644,41 @@
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/databus-editor"><b>simovilab/databus-editor</b></a><br><sub>Interactive web application for creating and editing GTFS Schedule datasets with visual map interface and validation to…</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">0</td>
+<td>Vue</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/bikenv"><b>simovilab/bikenv</b></a><br><sub>Análisis topográfico y topológico de la red vial de una región para un estudio de las variables ambientales que influye…</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/bucr-web"><b>simovilab/bucr-web</b></a><br><sub>Sitio web del servicio de bus interno de la Universidad de Costa Rica (primera versión estática).</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/databus-stop-times"><b>simovilab/databus-stop-times</b></a><br><sub>Machine learning service for predicting vehicle arrival times using online and heuristic search forecasting algorithms</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/infobus-app"><b>simovilab/infobus-app</b></a><br><sub>Native mobile application for iOS and Android providing personalized transit experience with offline maps and push noti…</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -652,7 +687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 88 stars; 89 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 86 stars; 94 attributed candidates are tracked.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

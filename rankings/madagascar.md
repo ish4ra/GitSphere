@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 06 Dec 2026 | <a href="../data/MG.json">JSON</a> |
+| 🟡 Provisional | **15** | 07 Dec 2026 | <a href="../data/MG.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/RivoLink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RivoLink/leaf"><b>RivoLink/leaf</b></a><br><sub>Terminal Markdown previewer — GUI-like experience.</sub></td>
-<td align="right"><b>2,544</b></td>
-<td align="right">132</td>
+<td align="right"><b>2,559</b></td>
+<td align="right">131</td>
 <td>Rust</td>
 </tr>
 <tr>

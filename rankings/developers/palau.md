@@ -65,35 +65,35 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/yukihikohatta"><img src="https://avatars.githubusercontent.com/u/281943744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yukihikohatta"><b>Yukihiko Hatta</b></a><br><sub>&#64;yukihikohatta</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Palau</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/fatobeedeepee"><img src="https://avatars.githubusercontent.com/u/181611303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatobeedeepee"><b>fatobeedeepee</b></a><br><sub>&#64;fatobeedeepee</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Palau (PW)</sub></td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/lustrecker-lang"><img src="https://avatars.githubusercontent.com/u/224547613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lustrecker-lang"><b>Lu Ca St</b></a><br><sub>&#64;lustrecker-lang</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Palau</sub></td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/Redacted85"><img src="https://avatars.githubusercontent.com/u/135111581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Redacted85"><b>Matt Hall</b></a><br><sub>&#64;Redacted85</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Palau</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
-<td><a href="https://github.com/melania88"><img src="https://avatars.githubusercontent.com/u/8012388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melania88"><b>melania 88</b></a><br><sub>&#64;melania88</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Palau</sub></td>
-</tr>
-<tr>
 <td align="right">11</td>
-<td><a href="https://github.com/yukihikohatta"><img src="https://avatars.githubusercontent.com/u/281943744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yukihikohatta"><b>Yukihiko Hatta</b></a><br><sub>&#64;yukihikohatta</sub></td>
+<td><a href="https://github.com/melania88"><img src="https://avatars.githubusercontent.com/u/8012388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melania88"><b>melania 88</b></a><br><sub>&#64;melania88</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Palau</sub></td>
@@ -142,7 +142,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 16 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 18 of 40 in round 1.
+- **Location discovery:** term 21 of 40 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

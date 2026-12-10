@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **74** | 06 Dec 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **75** | 07 Dec 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -39,20 +39,20 @@
 <td align="right">3</td>
 <td><img src="https://github.com/vmihailenco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vmihailenco/msgpack"><b>vmihailenco/msgpack</b></a><br><sub>msgpack.org&#91;Go&#93; MessagePack encoding for Golang</sub></td>
 <td align="right"><b>2,675</b></td>
-<td align="right">269</td>
+<td align="right">270</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Rudolf-Barbu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rudolf-Barbu/Ward"><b>Rudolf-Barbu/Ward</b></a><br><sub>Server dashboard that enables you to monitor and track the status of your server.</sub></td>
 <td align="right"><b>2,308</b></td>
-<td align="right">218</td>
+<td align="right">219</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/griddycode"><b>face-hh/griddycode</b></a><br><sub>A code editor made with Godot. Code has never been more lit!</sub></td>
-<td align="right"><b>2,213</b></td>
+<td align="right"><b>2,215</b></td>
 <td align="right">133</td>
 <td>Lua</td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/CyberShadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberShadow/aconfmgr"><b>CyberShadow/aconfmgr</b></a><br><sub>A configuration manager for Arch Linux</sub></td>
-<td align="right"><b>1,694</b></td>
+<td align="right"><b>1,693</b></td>
 <td align="right">49</td>
 <td>Shell</td>
 </tr>
@@ -268,17 +268,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/bruh"><b>face-hh/bruh</b></a><br><sub>An unconventional Image Format, that stores pixel data as plain-text hexadecimal values with &quot;.bruh&quot; extension.</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">36</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/dimmg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimmg/flusk"><b>dimmg/flusk</b></a><br><sub>Boilerplate API on how to structure big Flask applications (includes SQLAlchemy, Docker, nginx)</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">24</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/bruh"><b>face-hh/bruh</b></a><br><sub>An unconventional Image Format, that stores pixel data as plain-text hexadecimal values with &quot;.bruh&quot; extension.</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">36</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -534,6 +534,13 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/vova07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vova07/yii2-console-runner-extension"><b>vova07/yii2-console-runner-extension</b></a><br><sub>An extension for running console commands on background in Yii framework.</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">24</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/xfreebird.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xfreebird/kcpassword"><b>xfreebird/kcpassword</b></a><br><sub>OS X autologin enabler utility</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">17</td>
@@ -547,7 +554,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 88 stars; 74 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 88 stars; 75 attributed candidates are tracked.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -45,49 +45,49 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/essentials"><b>sameerasw/essentials</b></a><br><sub>Essential tools and mods for Android nerds</sub></td>
-<td align="right"><b>4,149</b></td>
-<td align="right">123</td>
+<td align="right"><b>4,184</b></td>
+<td align="right">122</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/chanakaudaya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chanakaudaya/solution-architecture-patterns"><b>chanakaudaya/solution-architecture-patterns</b></a><br><sub>Reusable, vendor-neutral, industry-specific, vendor-specific solution architecture patterns for enterprise</sub></td>
-<td align="right"><b>3,483</b></td>
-<td align="right">673</td>
-<td>—</td>
+<td><img src="https://github.com/ravindu644.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ravindu644/Droidspaces-OSS"><b>ravindu644/Droidspaces-OSS</b></a><br><sub>A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero perfor…</sub></td>
+<td align="right"><b>3,608</b></td>
+<td align="right">396</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/ravindu644.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ravindu644/Droidspaces-OSS"><b>ravindu644/Droidspaces-OSS</b></a><br><sub>A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero perfor…</sub></td>
-<td align="right"><b>3,468</b></td>
-<td align="right">436</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/chanakaudaya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chanakaudaya/solution-architecture-patterns"><b>chanakaudaya/solution-architecture-patterns</b></a><br><sub>Reusable, vendor-neutral, industry-specific, vendor-specific solution architecture patterns for enterprise</sub></td>
+<td align="right"><b>3,484</b></td>
+<td align="right">672</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Worklenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Worklenz/worklenz"><b>Worklenz/worklenz</b></a><br><sub>All in one project management tool for efficient teams</sub></td>
-<td align="right"><b>3,325</b></td>
-<td align="right">404</td>
+<td align="right"><b>3,327</b></td>
+<td align="right">406</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/xCuri0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xCuri0/ReBarUEFI"><b>xCuri0/ReBarUEFI</b></a><br><sub>Resizable BAR for (almost) any UEFI system</sub></td>
-<td align="right"><b>2,614</b></td>
+<td align="right"><b>2,618</b></td>
 <td align="right">130</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/CutWire-Studios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CutWire-Studios/Drift"><b>CutWire-Studios/Drift</b></a><br><sub>Drift is a free, open-source, beginner-friendly desktop video editor built with Qt 6 and FFmpeg.</sub></td>
-<td align="right"><b>2,568</b></td>
-<td align="right">232</td>
+<td align="right"><b>2,591</b></td>
+<td align="right">234</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/arunoda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arunoda/meteor-up-legacy"><b>arunoda/meteor-up-legacy</b></a><br><sub>Production Quality Meteor Deployments</sub></td>
-<td align="right"><b>2,232</b></td>
+<td align="right"><b>2,231</b></td>
 <td align="right">380</td>
 <td>JavaScript</td>
 </tr>
@@ -101,8 +101,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/mmz-001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmz-001/knowledge_gpt"><b>mmz-001/knowledge&#95;gpt</b></a> <sub>archived</sub><br><sub>Accurate answers and instant citations for your documents.</sub></td>
-<td align="right"><b>1,625</b></td>
-<td align="right">772</td>
+<td align="right"><b>1,624</b></td>
+<td align="right">771</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -374,14 +374,14 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/Thavarshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thavarshan/fetch-php"><b>Thavarshan/fetch-php</b></a><br><sub>🚀 Modern PHP HTTP client inspired by JavaScript&#39;s fetch API. Async/await, streaming, SSE, middleware, RFC 7234 caching…</sub></td>
-<td align="right"><b>450</b></td>
+<td align="right"><b>449</b></td>
 <td align="right">27</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/dropcreations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dropcreations/Manzana-Apple-Music-Downloader"><b>dropcreations/Manzana-Apple-Music-Downloader</b></a><br><sub>A python program to download albums and songs with AAC codec in .m4a container format and music-videos up to 4K in AVC…</sub></td>
-<td align="right"><b>420</b></td>
+<td align="right"><b>421</b></td>
 <td align="right">51</td>
 <td>Python</td>
 </tr>
@@ -716,10 +716,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/gayanvirajith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gayanvirajith/harmony"><b>gayanvirajith/harmony</b></a><br><sub>A responsive Jekyll theme.</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">191</td>
-<td>CSS</td>
+<td><img src="https://github.com/klsdfernando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klsdfernando/VoidTunnel"><b>klsdfernando/VoidTunnel</b></a><br><sub>A powerful Linux VPN/Proxy client (GUI) built with Python &amp; PyQt6. Uses Xray-core for VMess, VLESS, Trojan, Shadowsocks…</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">1</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 219 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 221 stars; 150 attributed candidates are tracked.
 - 82 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

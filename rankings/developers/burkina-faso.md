@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **712** | 01 Dec 2026 | <a href="../../data/developers/BF.json">JSON</a> |
+| 🟡 Provisional | **712** | 02 Dec 2026 | <a href="../../data/developers/BF.json">JSON</a> |
 
 </div>
 
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Kidchris"><img src="https://avatars.githubusercontent.com/u/71444843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kidchris"><b>Kidchris</b></a><br><sub>&#64;Kidchris</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>63</b></td>
 <td align="right">88</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <td align="right">28</td>
 <td><a href="https://github.com/Tiama01"><img src="https://avatars.githubusercontent.com/u/82291439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tiama01"><b>Tiama Bernard</b></a><br><sub>&#64;Tiama01</sub></td>
 <td align="right"><b>26</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
@@ -296,24 +296,24 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/KABORE-DEV"><img src="https://avatars.githubusercontent.com/u/125933389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KABORE-DEV"><b>Frank Baowendsom KABORE</b></a><br><sub>&#64;KABORE-DEV</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">13</td>
+<td><sub>Bobo - Dioulasso , Burkina Faso</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/Sopur"><img src="https://avatars.githubusercontent.com/u/64606245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sopur"><b>Sopur</b></a><br><sub>&#64;Sopur</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td><sub>Near you</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/07gitgp01"><img src="https://avatars.githubusercontent.com/u/121047534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/07gitgp01"><b>W.Paulin GUIGMA</b></a><br><sub>&#64;07gitgp01</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">21</td>
 <td><sub>BURKINA FASO/OUAGADOUGOU</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/KABORE-DEV"><img src="https://avatars.githubusercontent.com/u/125933389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KABORE-DEV"><b>Frank Baowendsom KABORE</b></a><br><sub>&#64;KABORE-DEV</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">13</td>
-<td><sub>Bobo - Dioulasso , Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 06 Dec 2026 | <a href="../data/BJ.json">JSON</a> |
+| 🟡 Provisional | **24** | 07 Dec 2026 | <a href="../data/BJ.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterEbookApp"><b>JideGuru/FlutterEbookApp</b></a><br><sub>A simple Flutter app to Read and Download eBooks.</sub></td>
-<td align="right"><b>3,331</b></td>
-<td align="right">918</td>
+<td align="right"><b>3,332</b></td>
+<td align="right">919</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterSocialAppUIKit"><b>JideGuru/FlutterSocialAppUIKit</b></a><br><sub>Flutter representation of a Social App Concept.</sub></td>
-<td align="right"><b>1,979</b></td>
+<td align="right"><b>1,978</b></td>
 <td align="right">502</td>
 <td>Dart</td>
 </tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/BOCOVO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BOCOVO/db-schema-visualizer"><b>BOCOVO/db-schema-visualizer</b></a><br><sub>A Visual Studio Code extension to visualize database schemas as Entity Relationship Diagrams (ERD) from DBML or Prisma…</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>152</b></td>
 <td align="right">27</td>
 <td>TypeScript</td>
 </tr>
@@ -182,6 +182,13 @@
 <td align="right">16</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/lbgm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lbgm/vue-pro-calendar"><b>lbgm/vue-pro-calendar</b></a><br><sub>Professional Calendar for Vue</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">15</td>
+<td>Vue</td>
+</tr>
 </tbody>
 </table>
 
@@ -190,7 +197,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 90 stars; 23 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 85 stars; 24 attributed candidates are tracked.
 - 4 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

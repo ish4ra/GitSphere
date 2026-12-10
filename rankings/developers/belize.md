@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **374** | 01 Dec 2026 | <a href="../../data/developers/BZ.json">JSON</a> |
+| 🟡 Provisional | **374** | 02 Dec 2026 | <a href="../../data/developers/BZ.json">JSON</a> |
 
 </div>
 
@@ -396,7 +396,7 @@
 <td align="right">54</td>
 <td><a href="https://github.com/DrianeDiojanPerez"><img src="https://avatars.githubusercontent.com/u/103059421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrianeDiojanPerez"><b>Driane Diojan Perez</b></a><br><sub>&#64;DrianeDiojanPerez</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><sub>Avenida Primitivo Aragon, Sarteneja, Corozal, B…</sub></td>
 </tr>
 <tr>
@@ -912,38 +912,38 @@
 </tr>
 <tr>
 <td align="right">128</td>
+<td><a href="https://github.com/kylealibz"><img src="https://avatars.githubusercontent.com/u/321680917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kylealibz"><b>Kyle Ali</b></a><br><sub>&#64;kylealibz</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">12</td>
+<td><sub>Belize City, Belize</sub></td>
+</tr>
+<tr>
+<td align="right">129</td>
 <td><a href="https://github.com/lovnelisk"><img src="https://avatars.githubusercontent.com/u/27322416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lovnelisk"><b>Biochem Pharma</b></a><br><sub>&#64;lovnelisk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><a href="https://github.com/Retwit"><img src="https://avatars.githubusercontent.com/u/131388843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Retwit"><b>Habib Qwertyuiop</b></a><br><sub>&#64;Retwit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">130</td>
+<td align="right">131</td>
 <td><a href="https://github.com/beta-side"><img src="https://avatars.githubusercontent.com/u/13230287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beta-side"><b>jonas6900</b></a><br><sub>&#64;beta-side</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">131</td>
+<td align="right">132</td>
 <td><a href="https://github.com/dsolutiontech"><img src="https://avatars.githubusercontent.com/u/153535899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dsolutiontech"><b>Daren Wade</b></a><br><sub>&#64;dsolutiontech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Belize</sub></td>
-</tr>
-<tr>
-<td align="right">132</td>
-<td><a href="https://github.com/kylealibz"><img src="https://avatars.githubusercontent.com/u/321680917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kylealibz"><b>Kyle Ali</b></a><br><sub>&#64;kylealibz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">11</td>
-<td><sub>Belize City, Belize</sub></td>
 </tr>
 <tr>
 <td align="right">133</td>

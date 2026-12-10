@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **411** | 01 Dec 2026 | <a href="../../data/developers/ZW.json">JSON</a> |
+| 🟡 Provisional | **411** | 02 Dec 2026 | <a href="../../data/developers/ZW.json">JSON</a> |
 
 </div>
 
@@ -72,24 +72,24 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/who0sy"><img src="https://avatars.githubusercontent.com/u/40428449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/who0sy"><b>小二</b></a><br><sub>&#64;who0sy</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">312</td>
-<td><sub>Arcturus</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/kculz"><img src="https://avatars.githubusercontent.com/u/52626263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kculz"><b>Kudzai Munyama</b></a><br><sub>&#64;kculz</sub></td>
-<td align="right"><b>196</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">66</td>
 <td><sub>Mutare, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/skyridertk"><img src="https://avatars.githubusercontent.com/u/18192375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyridertk"><b>Tanaka I Kahwai</b></a><br><sub>&#64;skyridertk</sub></td>
-<td align="right"><b>196</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">46</td>
 <td><sub>Harare, Zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/who0sy"><img src="https://avatars.githubusercontent.com/u/40428449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/who0sy"><b>小二</b></a><br><sub>&#64;who0sy</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">312</td>
+<td><sub>Arcturus</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>

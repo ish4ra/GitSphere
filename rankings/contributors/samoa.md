@@ -53,11 +53,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Planeshiffhter"><img src="https://avatars.githubusercontent.com/u/202428910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Planeshiffhter"><b>Philipp Burckhardt</b></a><br><sub>&#64;Planeshiffhter · 0 followers</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">91</td>
-<td align="right">8</td>
+<td align="right"><b>138</b></td>
+<td align="right">103</td>
+<td align="right">12</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">5</td>

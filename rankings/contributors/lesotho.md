@@ -79,7 +79,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/LomNtetha"><img src="https://avatars.githubusercontent.com/u/67831973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LomNtetha"><b>Lumkile Ntetha</b></a><br><sub>&#64;LomNtetha · 213 followers</sub></td>
+<td><a href="https://github.com/LomNtetha"><img src="https://avatars.githubusercontent.com/u/67831973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LomNtetha"><b>Lumkile Ntetha</b></a><br><sub>&#64;LomNtetha · 212 followers</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">211</td>
 <td align="right">0</td>
@@ -601,7 +601,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/AtomLaw"><img src="https://avatars.githubusercontent.com/u/3714732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AtomLaw"><b>Hlompho</b></a><br><sub>&#64;AtomLaw · 30 followers</sub></td>
+<td><a href="https://github.com/AtomLaw"><img src="https://avatars.githubusercontent.com/u/3714732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AtomLaw"><b>Hlompho</b></a><br><sub>&#64;AtomLaw · 29 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td align="right">7</td>
@@ -957,7 +957,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 156 of 562 discovered developers (406 awaiting measurement).
+- **Measured:** 157 of 562 discovered developers (405 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 13 of 47 in round 1.

@@ -59,35 +59,35 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/lingdojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lingdojo/kana-dojo"><b>lingdojo/kana-dojo</b></a><br><sub>Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype, built with Next.js and sponso…</sub></td>
-<td align="right"><b>3,973</b></td>
-<td align="right">4,088</td>
+<td align="right"><b>3,976</b></td>
+<td align="right">4,116</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/octopus"><b>bestruirui/octopus</b></a><br><sub>One Hub All LLMs For You &#124; 为个人打造的 LLM API 聚合网关</sub></td>
-<td align="right"><b>2,766</b></td>
+<td align="right"><b>2,768</b></td>
 <td align="right">450</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bluefin"><b>ublue-os/bluefin</b></a><br><sub>The next generation Linux workstation, designed for reliability, performance, and sustainability.</sub></td>
-<td align="right"><b>2,649</b></td>
+<td align="right"><b>2,654</b></td>
 <td align="right">264</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Configurations"><b>MarlinFirmware/Configurations</b></a><br><sub>Configurations for Marlin Firmware</sub></td>
-<td align="right"><b>2,293</b></td>
-<td align="right">3,434</td>
+<td align="right"><b>2,295</b></td>
+<td align="right">3,433</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/BestSub"><b>bestruirui/BestSub</b></a><br><sub>Best Sub, Best for Your Net</sub></td>
-<td align="right"><b>2,140</b></td>
+<td align="right"><b>2,143</b></td>
 <td align="right">1,423</td>
 <td>TypeScript</td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/nvk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvk/llm-wiki"><b>nvk/llm-wiki</b></a><br><sub>LLM-compiled knowledge bases for any AI agent. Parallel multi-agent research, thesis-driven investigation, source inges…</sub></td>
-<td align="right"><b>1,594</b></td>
+<td align="right"><b>1,601</b></td>
 <td align="right">148</td>
 <td>Python</td>
 </tr>
@@ -206,8 +206,8 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/Alle"><b>bestruirui/Alle</b></a><br><sub>AI Powered Email Aggregation Client &#124; AI识别的邮件聚合客户端</sub></td>
-<td align="right"><b>461</b></td>
-<td align="right">158</td>
+<td align="right"><b>465</b></td>
+<td align="right">157</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -221,7 +221,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/containers"><b>home-operations/containers</b></a><br><sub>Community project for building application containers</sub></td>
 <td align="right"><b>447</b></td>
-<td align="right">55</td>
+<td align="right">56</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
@@ -242,13 +242,13 @@
 <td align="right">32</td>
 <td><img src="https://github.com/paulaime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulaime/awesome-privacy"><b>paulaime/awesome-privacy</b></a><br><sub>A curated list of tools and services that respect your privacy.</sub></td>
 <td align="right"><b>418</b></td>
-<td align="right">93</td>
+<td align="right">96</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/tfdsoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfdsoft/famidash"><b>tfdsoft/famidash</b></a><br><sub>Geometry Dash for the Nintendo Entertainment System</sub></td>
-<td align="right"><b>412</b></td>
+<td align="right"><b>413</b></td>
 <td align="right">54</td>
 <td>Assembly</td>
 </tr>
@@ -373,17 +373,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><img src="https://github.com/projectbluefin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/projectbluefin/dakota"><b>projectbluefin/dakota</b></a><br><sub>The buildstream for making Bluefin.</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">43</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/stddoc.c"><b>r-lyeh/stddoc.c</b></a><br><sub>Tiny documentation generator for 60 programming languages. Using Markdeep.</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">10</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><img src="https://github.com/projectbluefin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/projectbluefin/dakota"><b>projectbluefin/dakota</b></a><br><sub>The buildstream for making Bluefin.</sub></td>
-<td align="right"><b>213</b></td>
-<td align="right">42</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -507,8 +507,8 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/kopiur"><b>home-operations/kopiur</b></a><br><sub>A Kopia-native Kubernetes backup operator written in Rust</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">13</td>
+<td align="right"><b>154</b></td>
+<td align="right">14</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -674,17 +674,17 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/akmods"><b>ublue-os/akmods</b></a><br><sub>A caching layer for pre-built Fedora akmod RPMs</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">87</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/RedCarlos26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedCarlos26/HIGTools"><b>RedCarlos26/HIGTools</b></a><br><sub>Highway Tools for Meteor Client.</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">20</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/akmods"><b>ublue-os/akmods</b></a><br><sub>A caching layer for pre-built Fedora akmod RPMs</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">87</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -704,7 +704,7 @@
 <td align="right">98</td>
 <td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Moviebox-API"><b>walterwhite-69/Moviebox-API</b></a> <sub>archived</sub><br><sub>High-performance, asynchronous REST API for MovieBox Featuring real-time metadata scraping, search suggestions, and dir…</sub></td>
 <td align="right"><b>107</b></td>
-<td align="right">191</td>
+<td align="right">193</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 104 stars; 116 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 104 stars; 120 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

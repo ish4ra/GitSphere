@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **66** | 02 Dec 2026 | <a href="../../data/developers/JE.json">JSON</a> |
+| 🟡 Provisional | **66** | 03 Dec 2026 | <a href="../../data/developers/JE.json">JSON</a> |
 
 </div>
 
@@ -114,31 +114,31 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/jerseyfoxcom"><img src="https://avatars.githubusercontent.com/u/20533209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jerseyfoxcom"><b>Adam O&#39;Neil</b></a><br><sub>&#64;jerseyfoxcom</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Jersey</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/ranjithspandana"><img src="https://avatars.githubusercontent.com/u/17600060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ranjithspandana"><b>ranjithspandana</b></a><br><sub>&#64;ranjithspandana</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>West New York New Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/AManteneri"><img src="https://avatars.githubusercontent.com/u/38876860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AManteneri"><b>Tony</b></a><br><sub>&#64;AManteneri</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Central New Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/Axel1991"><img src="https://avatars.githubusercontent.com/u/52715845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Axel1991"><b>Axel</b></a><br><sub>&#64;Axel1991</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Jersey, Channel Islands</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/jerseyfoxcom"><img src="https://avatars.githubusercontent.com/u/20533209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jerseyfoxcom"><b>Adam O&#39;Neil</b></a><br><sub>&#64;jerseyfoxcom</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Jersey</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>

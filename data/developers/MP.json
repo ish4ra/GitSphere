@@ -15,7 +15,7 @@
   {"rank":6,"id":"U_kgDOByKEpg","login":"EveMHallock","name":"Eve M. Hallock","url":"https://github.com/EveMHallock","avatarUrl":"https://avatars.githubusercontent.com/u/119702694?s=80&v=4","followers":2,"publicRepos":11,"location":"Saipan, MP","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-08"},
   {"rank":7,"id":"U_kgDOBpuWHQ","login":"michaelrodgers-marianas","name":"Michael Rodgers","url":"https://github.com/michaelrodgers-marianas","avatarUrl":"https://avatars.githubusercontent.com/u/110859805?s=80&v=4","followers":1,"publicRepos":8,"location":"Saipan, MP","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-08"},
   {"rank":8,"id":"U_kgDOBnG2Qg","login":"BaiJaCheng","name":"Shanti Walker","url":"https://github.com/BaiJaCheng","avatarUrl":"https://avatars.githubusercontent.com/u/108115522?s=80&v=4","followers":1,"publicRepos":5,"location":"715 ,Cristopher Forge ,Williehaven ,Virginia ,Northern Mariana Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
-  {"rank":9,"id":"MDQ6VXNlcjMzNjMyODY0","login":"ellieroark","name":"Ellie Roark","url":"https://github.com/ellieroark","avatarUrl":"https://avatars.githubusercontent.com/u/33632864?s=80&v=4","followers":1,"publicRepos":3,"location":"Saipan, MP","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-02"},
+  {"rank":9,"id":"MDQ6VXNlcjMzNjMyODY0","login":"ellieroark","name":"Ellie Roark","url":"https://github.com/ellieroark","avatarUrl":"https://avatars.githubusercontent.com/u/33632864?s=80&v=4","followers":1,"publicRepos":3,"location":"Saipan, MP","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-10"},
   {"rank":10,"id":"U_kgDODZAoNg","login":"Bradley-Jones-Hisashi","name":"Bradley-Jones-Hisashi","url":"https://github.com/Bradley-Jones-Hisashi","avatarUrl":"https://avatars.githubusercontent.com/u/227551286?s=80&v=4","followers":0,"publicRepos":7,"location":"Northern Mariana Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
   {"rank":11,"id":"U_kgDOCtM8Ww","login":"bratmasarukioto","name":null,"url":"https://github.com/bratmasarukioto","avatarUrl":"https://avatars.githubusercontent.com/u/181615707?s=80&v=4","followers":0,"publicRepos":4,"location":"Northern Mariana Islands (MP)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-09"},
   {"rank":12,"id":"MDQ6VXNlcjExNzI2NTg4","login":"isaaccalvo","name":null,"url":"https://github.com/isaaccalvo","avatarUrl":"https://avatars.githubusercontent.com/u/11726588?s=80&v=4","followers":0,"publicRepos":4,"location":"Northern Mariana Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
@@ -26,8 +26,8 @@
   {"rank":17,"id":"MDQ6VXNlcjcwMjg2NTEy","login":"Oceania-The-Queen","name":null,"url":"https://github.com/Oceania-The-Queen","avatarUrl":"https://avatars.githubusercontent.com/u/70286512?s=80&v=4","followers":0,"publicRepos":0,"location":"Northern Mariana Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
   {"rank":18,"id":"U_kgDODQ8pxw","login":"SajalKeshari","name":"Sajal Keshari","url":"https://github.com/SajalKeshari","avatarUrl":"https://avatars.githubusercontent.com/u/219097543?s=80&v=4","followers":0,"publicRepos":0,"location":"Northern Mariana Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"}
 ],
-"contentHash": "d13c2a937a838ee9",
-"updatedAt": "2026-12-09T11:55:56.258Z",
-"verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-09T11:55:56.258Z"
+"contentHash": "9cc4bbb2325284ff",
+"updatedAt": "2026-12-10T03:40:45.459Z",
+"verifiedOn": "2026-12-06",
+"generatedAt": "2026-12-10T03:40:45.459Z"
 }

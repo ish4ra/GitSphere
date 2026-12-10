@@ -5,10 +5,10 @@
 "country": {"code":"NR","name":"Nauru","slug":"nauru"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":12,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":21,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":12,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":21,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "4535a34d61c8d6b1",
-"updatedAt": "2026-12-09T11:55:56.258Z",
+"contentHash": "544929c1347d266c",
+"updatedAt": "2026-12-10T03:40:45.459Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-09T11:55:56.258Z"
+"generatedAt": "2026-12-10T03:40:45.459Z"
 }

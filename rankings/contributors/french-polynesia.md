@@ -160,6 +160,15 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/heilea"><img src="https://avatars.githubusercontent.com/u/139827082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heilea"><b>heiariix99</b></a><br><sub>&#64;heilea · 0 followers</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">78</td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/xbrimee"><img src="https://avatars.githubusercontent.com/u/230787416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xbrimee"><b>Noah Temeharo</b></a><br><sub>&#64;xbrimee · 0 followers</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">68</td>
@@ -168,7 +177,7 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/paraita"><img src="https://avatars.githubusercontent.com/u/1413759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paraita"><b>Paraita Wohler</b></a><br><sub>&#64;paraita · 23 followers</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">90</td>
@@ -177,22 +186,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/jalik"><img src="https://avatars.githubusercontent.com/u/1948429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jalik"><b>Karl Stein</b></a><br><sub>&#64;jalik · 27 followers</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">90</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/heilea"><img src="https://avatars.githubusercontent.com/u/139827082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heilea"><b>heiariix99</b></a><br><sub>&#64;heilea · 0 followers</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">67</td>
-<td align="right">16</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -492,7 +492,7 @@
 - **Measured:** 144 of 144 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 17 of 55 in round 1.
+- **Location discovery:** term 20 of 55 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

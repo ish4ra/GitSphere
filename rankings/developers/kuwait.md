@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 01 Dec 2026 | <a href="../../data/developers/KW.json">JSON</a> |
+| 🟡 Provisional | **402** | 02 Dec 2026 | <a href="../../data/developers/KW.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/NYAN-x-CAT"><img src="https://avatars.githubusercontent.com/u/32758426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NYAN-x-CAT"><b>NYAN CAT</b></a><br><sub>&#64;NYAN-x-CAT</sub></td>
-<td align="right"><b>3,187</b></td>
+<td align="right"><b>3,186</b></td>
 <td align="right">33</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -163,16 +163,16 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/Abdulkader-Safi"><img src="https://avatars.githubusercontent.com/u/53955839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulkader-Safi"><b>Abdulkader Safi</b></a><br><sub>&#64;Abdulkader-Safi</sub></td>
+<td><a href="https://github.com/MoathOthman"><img src="https://avatars.githubusercontent.com/u/1166727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoathOthman"><b>Moath othman</b></a><br><sub>&#64;MoathOthman</sub></td>
 <td align="right"><b>82</b></td>
-<td align="right">255</td>
+<td align="right">82</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/MoathOthman"><img src="https://avatars.githubusercontent.com/u/1166727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoathOthman"><b>Moath othman</b></a><br><sub>&#64;MoathOthman</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">82</td>
+<td><a href="https://github.com/Abdulkader-Safi"><img src="https://avatars.githubusercontent.com/u/53955839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulkader-Safi"><b>Abdulkader Safi</b></a><br><sub>&#64;Abdulkader-Safi</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">255</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
@@ -198,23 +198,23 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/selmux"><img src="https://avatars.githubusercontent.com/u/73164386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selmux"><b>Sulaiman Alhasawi</b></a><br><sub>&#64;selmux</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">4</td>
+<td><sub>Kuwait</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/EdwardMuturi"><img src="https://avatars.githubusercontent.com/u/9773206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdwardMuturi"><b>Edward Muturi</b></a><br><sub>&#64;EdwardMuturi</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">73</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/melsheikh92"><img src="https://avatars.githubusercontent.com/u/5676934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melsheikh92"><b>Mahmoud Elsheikh</b></a><br><sub>&#64;melsheikh92</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">26</td>
-<td><sub>Kuwait</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/selmux"><img src="https://avatars.githubusercontent.com/u/73164386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selmux"><b>Sulaiman Alhasawi</b></a><br><sub>&#64;selmux</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>

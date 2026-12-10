@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **64** | 06 Dec 2026 | <a href="../data/PR.json">JSON</a> |
+| 🟡 Provisional | **66** | 06 Dec 2026 | <a href="../data/PR.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/josean-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josean-dev/dev-environment-files"><b>josean-dev/dev-environment-files</b></a></td>
-<td align="right"><b>4,144</b></td>
+<td align="right"><b>4,148</b></td>
 <td align="right">884</td>
 <td>Lua</td>
 </tr>
@@ -53,20 +53,20 @@
 <td align="right">5</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/dnsrecon"><b>darkoperator/dnsrecon</b></a><br><sub>DNS Enumeration Script</sub></td>
 <td align="right"><b>3,100</b></td>
-<td align="right">573</td>
+<td align="right">574</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/WalterInSH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WalterInSH/risk-management-note"><b>WalterInSH/risk-management-note</b></a><br><sub>🧯风险控制笔记，适用于互联网企业</sub></td>
-<td align="right"><b>2,390</b></td>
+<td align="right"><b>2,388</b></td>
 <td align="right">668</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/kryonet"><b>EsotericSoftware/kryonet</b></a><br><sub>TCP/UDP client/server library for Java, based on Kryo</sub></td>
-<td align="right"><b>1,850</b></td>
+<td align="right"><b>1,849</b></td>
 <td align="right">409</td>
 <td>Java</td>
 </tr>
@@ -171,8 +171,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/mimikatz-missing-manual"><b>darkoperator/mimikatz-missing-manual</b></a><br><sub>The Mimikatz Missing Manual</sub></td>
-<td align="right"><b>469</b></td>
-<td align="right">64</td>
+<td align="right"><b>470</b></td>
+<td align="right">66</td>
 <td>—</td>
 </tr>
 <tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/clawdbrunner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clawdbrunner/captcha-solver"><b>clawdbrunner/captcha-solver</b></a><br><sub>CAPTCHA solver: CloakBrowser prevention + 2Captcha/CapSolver fallback. 30+ types supported.</sub></td>
-<td align="right"><b>233</b></td>
+<td align="right"><b>235</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/Posh-Shodan"><b>darkoperator/Posh-Shodan</b></a><br><sub>PowerShell Module to interact with the Shodan service</sub></td>
-<td align="right"><b>148</b></td>
+<td align="right"><b>149</b></td>
 <td align="right">55</td>
 <td>PowerShell</td>
 </tr>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/FutoRicky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FutoRicky/linkedin-email-extractor"><b>FutoRicky/linkedin-email-extractor</b></a><br><sub>A node web scraper to extract your linkedin connection emails</sub></td>
-<td align="right"><b>108</b></td>
+<td align="right"><b>109</b></td>
 <td align="right">30</td>
 <td>JavaScript</td>
 </tr>
@@ -469,6 +469,20 @@
 <td align="right">29</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/shawntabrizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shawntabrizi/rust-state-machine"><b>shawntabrizi/rust-state-machine</b></a><br><sub>A tutorial for building a Polkadot SDK-like state machine written from scratch in Rust.</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">40</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/shawntabrizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shawntabrizi/substrate-contracts-workshop"><b>shawntabrizi/substrate-contracts-workshop</b></a> <sub>archived</sub><br><sub>A guided tutorial for building smart contracts on Parity Substrate</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">57</td>
+<td>Rust</td>
+</tr>
 </tbody>
 </table>
 
@@ -477,7 +491,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 98 stars; 64 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 86 stars; 66 attributed candidates are tracked.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

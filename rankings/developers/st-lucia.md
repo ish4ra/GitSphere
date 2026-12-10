@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **206** | 01 Dec 2026 | <a href="../../data/developers/LC.json">JSON</a> |
+| 🟡 Provisional | **206** | 02 Dec 2026 | <a href="../../data/developers/LC.json">JSON</a> |
 
 </div>
 
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/swelanauguste"><img src="https://avatars.githubusercontent.com/u/51264116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swelanauguste"><b>Swelan R. Auguste</b></a><br><sub>&#64;swelanauguste</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">105</td>
+<td align="right">106</td>
 <td><sub>Saint Lucia</sub></td>
 </tr>
 <tr>

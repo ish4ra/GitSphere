@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **144** | 01 Dec 2026 | <a href="../../data/developers/PF.json">JSON</a> |
+| 🟡 Provisional | **144** | 02 Dec 2026 | <a href="../../data/developers/PF.json">JSON</a> |
 
 </div>
 
@@ -555,24 +555,24 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/heilea"><img src="https://avatars.githubusercontent.com/u/139827082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heilea"><b>heiariix99</b></a><br><sub>&#64;heilea</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">9</td>
+<td><sub>French Polynesia</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/Maasaki"><img src="https://avatars.githubusercontent.com/u/38191389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maasaki"><b>Mathys LYOEN--JARRY</b></a><br><sub>&#64;Maasaki</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Tahiti, Polynésie Française</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/dbelrose"><img src="https://avatars.githubusercontent.com/u/36456663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbelrose"><b>Didier Belrose</b></a><br><sub>&#64;dbelrose</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Punaauia, Tahiti, French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/heilea"><img src="https://avatars.githubusercontent.com/u/139827082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heilea"><b>heiariix99</b></a><br><sub>&#64;heilea</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>French Polynesia</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1038,7 +1038,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 144 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 17 of 55 in round 1.
+- **Location discovery:** term 20 of 55 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

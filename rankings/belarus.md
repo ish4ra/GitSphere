@@ -52,8 +52,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/BEPb"><b>BEPb/BEPb</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>3,261</b></td>
-<td align="right">929</td>
+<td align="right"><b>3,260</b></td>
+<td align="right">928</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -66,14 +66,14 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/nillerusr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nillerusr/source-engine"><b>nillerusr/source-engine</b></a><br><sub>Modified source engine (2017) developed by valve and leaked in 2020. Not for commercial purporses</sub></td>
-<td align="right"><b>2,349</b></td>
-<td align="right">457</td>
+<td align="right"><b>2,354</b></td>
+<td align="right">460</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/ermig1979.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ermig1979/Simd"><b>ermig1979/Simd</b></a><br><sub>C++ image processing and machine learning library with using of SIMD: SSE, AVX, AVX-512, AMX for x86/x64, NEON, SVE for…</sub></td>
-<td align="right"><b>2,282</b></td>
+<td align="right"><b>2,283</b></td>
 <td align="right">458</td>
 <td>C++</td>
 </tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/DockStation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DockStation/dockstation"><b>DockStation/dockstation</b></a> <sub>archived</sub><br><sub>DockStation is developer-centric application to managing projects based on Docker. Instead of lots of CLI commands you…</sub></td>
-<td align="right"><b>2,148</b></td>
+<td align="right"><b>2,147</b></td>
 <td align="right">111</td>
 <td>—</td>
 </tr>
@@ -95,7 +95,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/asaskevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asaskevich/EventBus"><b>asaskevich/EventBus</b></a><br><sub>&#91;Go&#93; Lightweight eventbus with async compatibility for Go</sub></td>
 <td align="right"><b>1,983</b></td>
-<td align="right">243</td>
+<td align="right">244</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ermig1979.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ermig1979/AntiDupl"><b>ermig1979/AntiDupl</b></a><br><sub>A program to search similar and defect pictures on the disk</sub></td>
-<td align="right"><b>1,711</b></td>
+<td align="right"><b>1,714</b></td>
 <td align="right">121</td>
 <td>C#</td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/alexzhirkevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexzhirkevich/compose-cupertino"><b>alexzhirkevich/compose-cupertino</b></a><br><sub>Compose Multiplatform UI components for iOS (Cupertino Widgets)</sub></td>
-<td align="right"><b>1,671</b></td>
+<td align="right"><b>1,674</b></td>
 <td align="right">65</td>
 <td>Kotlin</td>
 </tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/Jagailo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jagailo/YetAnotherKeyDisplayer"><b>Jagailo/YetAnotherKeyDisplayer</b></a><br><sub>Key displayer for Windows that shows pressed keyboard and mouse keys on screen - in a separate window or as an RTSS ove…</sub></td>
-<td align="right"><b>450</b></td>
+<td align="right"><b>451</b></td>
 <td align="right">20</td>
 <td>C#</td>
 </tr>
@@ -284,7 +284,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/Lolendor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lolendor/reVCDOS"><b>Lolendor/reVCDOS</b></a><br><sub>Web-based port of GTA: Vice City running in browser via WebAssembly.</sub></td>
 <td align="right"><b>431</b></td>
-<td align="right">194</td>
+<td align="right">196</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -472,14 +472,14 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/Sinomor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sinomor/delta-shell"><b>Sinomor/delta-shell</b></a><br><sub>A shell for for niri and hyprland</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>220</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/zhiburt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhiburt/expectrl"><b>zhiburt/expectrl</b></a><br><sub>A rust library for controlling interactive programs in a pseudo-terminal</sub></td>
-<td align="right"><b>216</b></td>
+<td align="right"><b>217</b></td>
 <td align="right">18</td>
 <td>Rust</td>
 </tr>

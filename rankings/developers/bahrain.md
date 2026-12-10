@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **397** | 01 Dec 2026 | <a href="../../data/developers/BH.json">JSON</a> |
+| 🟡 Provisional | **397** | 02 Dec 2026 | <a href="../../data/developers/BH.json">JSON</a> |
 
 </div>
 
@@ -2410,52 +2410,52 @@
 </tr>
 <tr>
 <td align="right">342</td>
+<td><a href="https://github.com/3li7aleem"><img src="https://avatars.githubusercontent.com/u/21338340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3li7aleem"><b>ali abdelhaleem mohamed</b></a><br><sub>&#64;3li7aleem</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">11</td>
+<td><sub>bahrain</sub></td>
+</tr>
+<tr>
+<td align="right">343</td>
 <td><a href="https://github.com/doniljaison"><img src="https://avatars.githubusercontent.com/u/202290161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doniljaison"><b>Donil Jaison</b></a><br><sub>&#64;doniljaison</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">343</td>
+<td align="right">344</td>
 <td><a href="https://github.com/alsahlawi"><img src="https://avatars.githubusercontent.com/u/36734055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alsahlawi"><b>Ahmed Alsahlawi</b></a><br><sub>&#64;alsahlawi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">344</td>
+<td align="right">345</td>
 <td><a href="https://github.com/AbdelrahmannAdel"><img src="https://avatars.githubusercontent.com/u/94322387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdelrahmannAdel"><b>AR</b></a><br><sub>&#64;AbdelrahmannAdel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">345</td>
+<td align="right">346</td>
 <td><a href="https://github.com/Hazim-sulaiman"><img src="https://avatars.githubusercontent.com/u/40733829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hazim-sulaiman"><b>HAZIM ALSARHAN</b></a><br><sub>&#64;Hazim-sulaiman</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">346</td>
+<td align="right">347</td>
 <td><a href="https://github.com/mafzal88"><img src="https://avatars.githubusercontent.com/u/176197716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mafzal88"><b>Mohsin Afzal</b></a><br><sub>&#64;mafzal88</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">347</td>
+<td align="right">348</td>
 <td><a href="https://github.com/Pupz124"><img src="https://avatars.githubusercontent.com/u/86720070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pupz124"><b>PUPZ&#95;DEVEOPER</b></a><br><sub>&#64;Pupz124</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>BAHRAIN</sub></td>
-</tr>
-<tr>
-<td align="right">348</td>
-<td><a href="https://github.com/3li7aleem"><img src="https://avatars.githubusercontent.com/u/21338340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3li7aleem"><b>ali abdelhaleem mohamed</b></a><br><sub>&#64;3li7aleem</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>bahrain</sub></td>
 </tr>
 <tr>
 <td align="right">349</td>

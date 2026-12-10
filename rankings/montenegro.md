@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **45** | 06 Dec 2026 | <a href="../data/ME.json">JSON</a> |
+| 🟡 Provisional | **46** | 07 Dec 2026 | <a href="../data/ME.json">JSON</a> |
 
 </div>
 
@@ -336,6 +336,13 @@
 <td align="right">16</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/blake2s-js"><b>dchest/blake2s-js</b></a><br><sub>BLAKE2s cryptographic hash function in JavaScript</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">15</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -344,7 +351,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 93 stars; 45 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 86 stars; 46 attributed candidates are tracked.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

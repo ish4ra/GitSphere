@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **491** | 01 Dec 2026 | <a href="../../data/developers/AZ.json">JSON</a> |
+| 🟡 Provisional | **492** | 02 Dec 2026 | <a href="../../data/developers/AZ.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56</sub></td>
-<td align="right"><b>2,067</b></td>
+<td align="right"><b>2,066</b></td>
 <td align="right">131</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
@@ -206,14 +206,14 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/MehrajLatifli"><img src="https://avatars.githubusercontent.com/u/30021708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MehrajLatifli"><b>Mehrac Lətifli</b></a><br><sub>&#64;MehrajLatifli</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>218</b></td>
 <td align="right">234</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/NurullaBackEnd"><img src="https://avatars.githubusercontent.com/u/182861170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NurullaBackEnd"><b>Nurulla</b></a><br><sub>&#64;NurullaBackEnd</sub></td>
-<td align="right"><b>216</b></td>
+<td align="right"><b>215</b></td>
 <td align="right">18</td>
 <td><sub>Baku</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <td align="right">29</td>
 <td><a href="https://github.com/thisisyusub"><img src="https://avatars.githubusercontent.com/u/44983544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thisisyusub"><b>Kanan Yusubov</b></a><br><sub>&#64;thisisyusub</sub></td>
 <td align="right"><b>208</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
@@ -3458,6 +3458,13 @@
 <td align="right">0</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
+<tr>
+<td align="right">492</td>
+<td><a href="https://github.com/Urmuz"><img src="https://avatars.githubusercontent.com/u/4378793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Urmuz"><b>Urmuz Tagizade</b></a><br><sub>&#64;Urmuz</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Baku</sub></td>
+</tr>
 </tbody>
 </table>
 
@@ -3466,7 +3473,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 491 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 492 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

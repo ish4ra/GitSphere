@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/DZ.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/DZ.json">JSON</a> |
 
 </div>
 
@@ -39,13 +39,13 @@
 <td align="right">3</td>
 <td><img src="https://github.com/Younesfdj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Younesfdj/gitfut"><b>Younesfdj/gitfut</b></a><br><sub>Your GitHub stats, turned into a World-Cup-style player card</sub></td>
 <td align="right"><b>2,700</b></td>
-<td align="right">144</td>
+<td align="right">145</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sabri-zaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sabri-zaki/EasY_HaCk"><b>sabri-zaki/EasY&#95;HaCk</b></a><br><sub>Hack the World using Termux</sub></td>
-<td align="right"><b>2,547</b></td>
+<td align="right"><b>2,552</b></td>
 <td align="right">262</td>
 <td>Python</td>
 </tr>
@@ -172,20 +172,20 @@
 <td align="right">22</td>
 <td><img src="https://github.com/linuxscout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxscout/pyarabic"><b>linuxscout/pyarabic</b></a><br><sub>pyarabic</sub></td>
 <td align="right"><b>497</b></td>
-<td align="right">93</td>
+<td align="right">94</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/0xHadyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xHadyy/isl-python"><b>0xHadyy/isl-python</b></a><br><sub>Documenting my study of&quot; An Introduction to Statistical Learning with Python &quot; book - theory, code, exercises, notes an…</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>481</b></td>
 <td align="right">44</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/mustafachyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mustafachyi/NordVPN-WireGuard-Config-Generator"><b>mustafachyi/NordVPN-WireGuard-Config-Generator</b></a><br><sub>A high performance Python CLI for generating optimized NordVPN WireGuard configurations based on server load and proxim…</sub></td>
-<td align="right"><b>462</b></td>
+<td align="right"><b>465</b></td>
 <td align="right">51</td>
 <td>Python</td>
 </tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/yuroyami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuroyami/syncplay-mobile"><b>yuroyami/syncplay-mobile</b></a><br><sub>📱 Syncplay Mobile (now Synkplay) is a Syncplay client app for Android and iOS. Watch stuff in sync with your friends.…</sub></td>
-<td align="right"><b>411</b></td>
+<td align="right"><b>412</b></td>
 <td align="right">20</td>
 <td>Kotlin</td>
 </tr>
@@ -347,7 +347,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/CharafeddineMechalikh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CharafeddineMechalikh/PureEdgeSim"><b>CharafeddineMechalikh/PureEdgeSim</b></a><br><sub>PureEdgeSim: A simulation framework for performance evaluation of cloud, fog, and pure edge computing environments.</sub></td>
 <td align="right"><b>221</b></td>
-<td align="right">87</td>
+<td align="right">88</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -506,17 +506,17 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/h4x0r-dz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h4x0r-dz/CVE-2024-21762"><b>h4x0r-dz/CVE-2024-21762</b></a><br><sub>out-of-bounds write in Fortinet FortiOS CVE-2024-21762 vulnerability</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">25</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/haithamaouati.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haithamaouati/BW11"><b>haithamaouati/BW11</b></a><br><sub>Bypass Windows 11 System Requirements</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">38</td>
 <td>Batchfile</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/h4x0r-dz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h4x0r-dz/CVE-2024-21762"><b>h4x0r-dz/CVE-2024-21762</b></a><br><sub>out-of-bounds write in Fortinet FortiOS CVE-2024-21762 vulnerability</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">24</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 113 stars; 133 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 113 stars; 141 attributed candidates are tracked.
 - 75 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

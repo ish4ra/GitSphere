@@ -5,12 +5,12 @@
 "country": {"code":"FM","name":"Micronesia","slug":"micronesia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":119,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":18,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":59,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":119,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":17,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":59,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOVhzdWw","name":"NIKKE-Launcher-Check","nameWithOwner":"MotherSphere/NIKKE-Launcher-Check","url":"https://github.com/MotherSphere/NIKKE-Launcher-Check","description":"Read-only check for traces of the November 2026 NIKKE PC launcher compromise. Windows, Linux (Proton, Steam Deck) and macOS.","stars":119,"forks":4,"primaryLanguage":"Rust","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-11-03T19:19:24Z","pushedAt":"2026-11-09T18:00:56Z","archived":false,"owner":{"login":"MotherSphere","name":"MotherSphere","type":"User","url":"https://github.com/MotherSphere","location":"Colony","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-09"}
 ],
-"contentHash": "4d9b7bb1ebdbf530",
-"updatedAt": "2026-12-09T00:49:36.339Z",
+"contentHash": "1c99698c85994249",
+"updatedAt": "2026-12-10T03:40:45.459Z",
 "verifiedOn": "2026-12-09",
-"generatedAt": "2026-12-09T00:49:36.339Z"
+"generatedAt": "2026-12-10T03:40:45.459Z"
 }

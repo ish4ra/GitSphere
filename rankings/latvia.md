@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/LV.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/LV.json">JSON</a> |
 
 </div>
 
@@ -95,42 +95,42 @@
 <td align="right">11</td>
 <td><img src="https://github.com/arthepsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arthepsy/ssh-audit"><b>arthepsy/ssh-audit</b></a><br><sub>SSH server auditing (banner, key exchange, encryption, mac, compression, compatibility, security, etc)</sub></td>
 <td align="right"><b>2,990</b></td>
-<td align="right">261</td>
+<td align="right">259</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/Bootstrap-Admin-Template"><b>puikinsh/Bootstrap-Admin-Template</b></a><br><sub>Metis - Free Bootstrap 5 Admin Dashboard Template</sub></td>
-<td align="right"><b>2,859</b></td>
-<td align="right">1,318</td>
+<td align="right"><b>2,860</b></td>
+<td align="right">1,317</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/tostercx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tostercx/GTAO_Booster_PoC"><b>tostercx/GTAO&#95;Booster&#95;PoC</b></a> <sub>archived</sub></td>
-<td align="right"><b>2,859</b></td>
+<td align="right"><b>2,857</b></td>
 <td align="right">172</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/YahnisElsts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahnisElsts/plugin-update-checker"><b>YahnisElsts/plugin-update-checker</b></a><br><sub>A custom update checker for WordPress plugins. Useful if you don&#39;t want to host your project in the official WP reposit…</sub></td>
-<td align="right"><b>2,583</b></td>
+<td align="right"><b>2,585</b></td>
 <td align="right">434</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/Docker-DocumentServer"><b>ONLYOFFICE/Docker-DocumentServer</b></a><br><sub>ONLYOFFICE Document Server is an online office suite comprising viewers and editors for texts, spreadsheets and present…</sub></td>
-<td align="right"><b>2,560</b></td>
+<td align="right"><b>2,570</b></td>
 <td align="right">715</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/nezvers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nezvers/Godot-GameTemplate"><b>nezvers/Godot-GameTemplate</b></a><br><sub>Template for top-down shooter, with solutions for tough problems.</sub></td>
-<td align="right"><b>1,678</b></td>
-<td align="right">105</td>
+<td align="right"><b>1,680</b></td>
+<td align="right">106</td>
 <td>GDScript</td>
 </tr>
 <tr>
@@ -380,17 +380,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/denis-g.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denis-g/steam-deck-optimization-guide"><b>denis-g/steam-deck-optimization-guide</b></a><br><sub>🎮 This guide contains descriptions of settings and utilities for safely improving the performance, and useful informat…</sub></td>
+<td align="right"><b>455</b></td>
+<td align="right">14</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/Crypt32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Crypt32/PSPKI"><b>Crypt32/PSPKI</b></a><br><sub>PowerShell PKI Module</sub></td>
 <td align="right"><b>454</b></td>
 <td align="right">66</td>
 <td>PowerShell</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/denis-g.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denis-g/steam-deck-optimization-guide"><b>denis-g/steam-deck-optimization-guide</b></a><br><sub>🎮 This guide contains descriptions of settings and utilities for safely improving the performance, and useful informat…</sub></td>
-<td align="right"><b>454</b></td>
-<td align="right">14</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -402,28 +402,28 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/netxms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netxms/netxms"><b>netxms/netxms</b></a><br><sub>NetXMS - Open Source network and infrastructure monitoring and management</sub></td>
-<td align="right"><b>440</b></td>
-<td align="right">85</td>
+<td align="right"><b>442</b></td>
+<td align="right">87</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/Sparkling"><b>ColorlibHQ/Sparkling</b></a><br><sub>Free responsive WordPress blog, business and WooCommerce theme built on Bootstrap — full-width slider, four sidebar lay…</sub></td>
-<td align="right"><b>431</b></td>
-<td align="right">329</td>
-<td>PHP</td>
+<td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/core"><b>ONLYOFFICE/core</b></a><br><sub>Server core components which are a part of ONLYOFFICE Document Server</sub></td>
+<td align="right"><b>432</b></td>
+<td align="right">330</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/core"><b>ONLYOFFICE/core</b></a><br><sub>Server core components which are a part of ONLYOFFICE Document Server</sub></td>
+<td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/Sparkling"><b>ColorlibHQ/Sparkling</b></a><br><sub>Free responsive WordPress blog, business and WooCommerce theme built on Bootstrap — full-width slider, four sidebar lay…</sub></td>
 <td align="right"><b>431</b></td>
-<td align="right">329</td>
-<td>C++</td>
+<td align="right">328</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/docker-onlyoffice-nextcloud"><b>ONLYOFFICE/docker-onlyoffice-nextcloud</b></a></td>
-<td align="right"><b>420</b></td>
+<td align="right"><b>419</b></td>
 <td align="right">167</td>
 <td>Shell</td>
 </tr>

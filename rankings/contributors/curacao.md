@@ -53,29 +53,29 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/dwarfland"><img src="https://avatars.githubusercontent.com/u/184026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dwarfland"><b>marc hoffman</b></a><br><sub>&#64;dwarfland · 63 followers</sub></td>
-<td align="right"><b>597</b></td>
-<td align="right">591</td>
+<td align="right"><b>608</b></td>
+<td align="right">602</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/weyert"><img src="https://avatars.githubusercontent.com/u/7049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weyert"><b>Weyert de Boer</b></a><br><sub>&#64;weyert · 43 followers</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">111</td>
-<td align="right">15</td>
-<td align="right">12</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/theowlsden"><img src="https://avatars.githubusercontent.com/u/38991581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theowlsden"><b>Shaquil Maria</b></a><br><sub>&#64;theowlsden · 5 followers</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">93</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><a href="https://github.com/weyert"><img src="https://avatars.githubusercontent.com/u/7049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weyert"><b>Weyert de Boer</b></a><br><sub>&#64;weyert · 43 followers</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">70</td>
+<td align="right">6</td>
+<td align="right">10</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">7</td>

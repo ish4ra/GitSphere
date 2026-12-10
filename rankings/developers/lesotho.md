@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **562** | 01 Dec 2026 | <a href="../../data/developers/LS.json">JSON</a> |
+| 🟡 Provisional | **562** | 02 Dec 2026 | <a href="../../data/developers/LS.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/LomNtetha"><img src="https://avatars.githubusercontent.com/u/67831973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LomNtetha"><b>Lumkile Ntetha</b></a><br><sub>&#64;LomNtetha</sub></td>
-<td align="right"><b>213</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">19</td>
 <td><sub>Maseru</sub></td>
 </tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/AtomLaw"><img src="https://avatars.githubusercontent.com/u/3714732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AtomLaw"><b>Hlompho</b></a><br><sub>&#64;AtomLaw</sub></td>
-<td align="right"><b>30</b></td>
+<td align="right"><b>29</b></td>
 <td align="right">255</td>
 <td><sub>Lesotho</sub></td>
 </tr>

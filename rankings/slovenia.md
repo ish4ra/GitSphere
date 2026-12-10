@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/SI.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/SI.json">JSON</a> |
 
 </div>
 
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/filips123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filips123/PWAsForFirefox"><b>filips123/PWAsForFirefox</b></a><br><sub>A tool to install, manage and use Progressive Web Apps (PWAs) in Mozilla Firefox</sub></td>
-<td align="right"><b>3,171</b></td>
-<td align="right">78</td>
+<td align="right"><b>3,172</b></td>
+<td align="right">79</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -101,14 +101,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/CANopenNode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CANopenNode/CANopenNode"><b>CANopenNode/CANopenNode</b></a><br><sub>CANopen protocol stack</sub></td>
-<td align="right"><b>2,066</b></td>
+<td align="right"><b>2,067</b></td>
 <td align="right">826</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/decaporg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decaporg/gatsby-starter-decap-cms"><b>decaporg/gatsby-starter-decap-cms</b></a><br><sub>Example Gatsby + Decap CMS project</sub></td>
-<td align="right"><b>2,040</b></td>
+<td align="right"><b>2,039</b></td>
 <td align="right">935</td>
 <td>JavaScript</td>
 </tr>
@@ -116,7 +116,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/luksa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luksa/kubernetes-in-action"><b>luksa/kubernetes-in-action</b></a><br><sub>Code from the Kubernetes in Action book</sub></td>
 <td align="right"><b>1,984</b></td>
-<td align="right">1,484</td>
+<td align="right">1,483</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/pavlin-policar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pavlin-policar/openTSNE"><b>pavlin-policar/openTSNE</b></a><br><sub>Extensible, parallel implementations of t-SNE</sub></td>
-<td align="right"><b>1,626</b></td>
+<td align="right"><b>1,627</b></td>
 <td align="right">185</td>
 <td>Python</td>
 </tr>
@@ -653,31 +653,31 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/biasvariancelabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/biasvariancelabs/aitlas"><b>biasvariancelabs/aitlas</b></a><br><sub>AiTLAS implements state-of-the-art AI methods for exploratory and predictive analysis of satellite images.</sub></td>
+<td align="right"><b>234</b></td>
+<td align="right">45</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/RTEdbg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RTEdbg/RTEdbg"><b>RTEdbg/RTEdbg</b></a><br><sub>A fast and flexible data logging/tracing toolkit for software testing, debugging, and visualization. Features minimally…</sub></td>
+<td align="right"><b>233</b></td>
+<td align="right">23</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/litera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/litera/jquery-scrollintoview"><b>litera/jquery-scrollintoview</b></a><br><sub>Animated scroll into view jQuery plugin</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">132</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">92</td>
-<td><img src="https://github.com/biasvariancelabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/biasvariancelabs/aitlas"><b>biasvariancelabs/aitlas</b></a><br><sub>AiTLAS implements state-of-the-art AI methods for exploratory and predictive analysis of satellite images.</sub></td>
-<td align="right"><b>232</b></td>
-<td align="right">45</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Jinjinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jinjinov/Ididit"><b>Jinjinov/Ididit</b></a><br><sub>C# .NET 7 Blazor habit tracker application. Works on Web, Windows, Linux, Android, iOS and macOS.</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">26</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/RTEdbg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RTEdbg/RTEdbg"><b>RTEdbg/RTEdbg</b></a><br><sub>A fast and flexible data logging/tracing toolkit for software testing, debugging, and visualization. Features minimally…</sub></td>
-<td align="right"><b>232</b></td>
-<td align="right">23</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 224 stars; 150 attributed candidates are tracked.
-- 66 multi-repository owners are queued for expansion.
+- 55 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **404** | 01 Dec 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
+| 🟡 Provisional | **404** | 02 Dec 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/DandelionSprout"><img src="https://avatars.githubusercontent.com/u/22780683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DandelionSprout"><b>Imre Eilertsen</b></a><br><sub>&#64;DandelionSprout</sub></td>
-<td align="right"><b>452</b></td>
+<td align="right"><b>454</b></td>
 <td align="right">224</td>
 <td><sub>A chair.</sub></td>
 </tr>

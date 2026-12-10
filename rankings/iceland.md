@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/IS.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/IS.json">JSON</a> |
 
 </div>
 
@@ -52,22 +52,22 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/EhViewer-NekoInverter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EhViewer-NekoInverter/EhViewer"><b>EhViewer-NekoInverter/EhViewer</b></a><br><sub>🥥 A fork of EhViewer, feature requests are not accepted. Forked from https://gitlab.com/NekoInverter/EhViewer</sub></td>
-<td align="right"><b>3,860</b></td>
-<td align="right">178</td>
+<td align="right"><b>3,867</b></td>
+<td align="right">180</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/sveinbjornt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sveinbjornt/Platypus"><b>sveinbjornt/Platypus</b></a><br><sub>Create native macOS applications from command line scripts.</sub></td>
-<td align="right"><b>3,467</b></td>
+<td align="right"><b>3,468</b></td>
 <td align="right">200</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/imbue-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbue-bit/AlphaGPT"><b>imbue-bit/AlphaGPT</b></a><br><sub>基于深度强化学习的开源自动因子工厂。</sub></td>
-<td align="right"><b>3,311</b></td>
-<td align="right">3,228</td>
+<td align="right"><b>3,317</b></td>
+<td align="right">3,227</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -94,14 +94,14 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/HermannBjorgvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HermannBjorgvin/Clawdmeter"><b>HermannBjorgvin/Clawdmeter</b></a><br><sub>ESP32 display that shows you your Claude Code usage</sub></td>
-<td align="right"><b>2,397</b></td>
-<td align="right">430</td>
+<td align="right"><b>2,411</b></td>
+<td align="right">432</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/einaregilsson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/einaregilsson/Redirector"><b>einaregilsson/Redirector</b></a><br><sub>Browser extension (Firefox, Chrome, Opera, Edge) to redirect urls based on regex patterns, like a client side mod&#95;rewri…</sub></td>
-<td align="right"><b>2,112</b></td>
+<td align="right"><b>2,113</b></td>
 <td align="right">200</td>
 <td>JavaScript</td>
 </tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/birkir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/birkir/prime"><b>birkir/prime</b></a><br><sub>✨Open Source GraphQL CMS</sub></td>
-<td align="right"><b>1,714</b></td>
+<td align="right"><b>1,713</b></td>
 <td align="right">114</td>
 <td>TypeScript</td>
 </tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/LSafer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LSafer/edgeseek"><b>LSafer/edgeseek</b></a><br><sub>The Source Code of Edge Seek</sub></td>
-<td align="right"><b>443</b></td>
+<td align="right"><b>441</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
@@ -599,7 +599,7 @@
 <td align="right">83</td>
 <td><img src="https://github.com/domitry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/domitry/nyaplot"><b>domitry/nyaplot</b></a><br><sub>interactive plots generator for Ruby</sub></td>
 <td align="right"><b>222</b></td>
-<td align="right">27</td>
+<td align="right">25</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -612,7 +612,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/Durtur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Durtur/Dungeoneer"><b>Durtur/Dungeoneer</b></a><br><sub>A virtual tabletop designed for 5e D&amp;D, includes a map tool with dynamic lighting, initiative tracker, combat tracker a…</sub></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">20</td>
 <td>JavaScript</td>
 </tr>

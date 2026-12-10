@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":61,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":13,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjI1MDA2NDkw","login":"PrinsFrank","name":null,"url":"https://github.com/PrinsFrank","avatarUrl":"https://avatars.githubusercontent.com/u/25006490?s=80&v=4","followers":108,"publicRepos":101,"location":"Haarlem, Netherlands & Longyearbyen, Svalbard","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
+  {"rank":1,"id":"MDQ6VXNlcjI1MDA2NDkw","login":"PrinsFrank","name":null,"url":"https://github.com/PrinsFrank","avatarUrl":"https://avatars.githubusercontent.com/u/25006490?s=80&v=4","followers":108,"publicRepos":101,"location":"Haarlem, Netherlands & Longyearbyen, Svalbard","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-10"},
   {"rank":2,"id":"MDQ6VXNlcjE1NTY3MTQ=","login":"10d9e","name":"lodge","url":"https://github.com/10d9e","avatarUrl":"https://avatars.githubusercontent.com/u/1556714?s=80&v=4","followers":107,"publicRepos":117,"location":"Svalbard","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
   {"rank":3,"id":"MDQ6VXNlcjMwMTY5NjU=","login":"jakubcech","name":"Jakub Cech","url":"https://github.com/jakubcech","avatarUrl":"https://avatars.githubusercontent.com/u/3016965?s=80&v=4","followers":34,"publicRepos":31,"location":"Svalbard","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-02"},
   {"rank":4,"id":"U_kgDOBgRaCw","login":"encrize","name":"encrize","url":"https://github.com/encrize","avatarUrl":"https://avatars.githubusercontent.com/u/100948491?s=80&v=4","followers":13,"publicRepos":47,"location":"Svalbard og Jan Mayen","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08"},
@@ -22,7 +22,7 @@
   {"rank":13,"id":"MDQ6VXNlcjUyNjc3MjI3","login":"ThalesAbyss","name":"David Parmenter","url":"https://github.com/ThalesAbyss","avatarUrl":"https://avatars.githubusercontent.com/u/52677227?s=80&v=4","followers":4,"publicRepos":0,"location":"Longyearbyen, Svalbard & Jan Mayen","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-06"},
   {"rank":14,"id":"U_kgDOCUNPPg","login":"sabersp1ce","name":"Lina","url":"https://github.com/sabersp1ce","avatarUrl":"https://avatars.githubusercontent.com/u/155406142?s=80&v=4","followers":3,"publicRepos":4,"location":"Svalbard","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
   {"rank":15,"id":"U_kgDODhz3Pg","login":"SantiChoped","name":"Santiago Gonzalez","url":"https://github.com/SantiChoped","avatarUrl":"https://avatars.githubusercontent.com/u/236779326?s=80&v=4","followers":3,"publicRepos":1,"location":"Longyearbyen","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-06"},
-  {"rank":16,"id":"U_kgDOBhq9yw","login":"BillLoic","name":"billloic","url":"https://github.com/BillLoic","avatarUrl":"https://avatars.githubusercontent.com/u/102415819?s=80&v=4","followers":2,"publicRepos":40,"location":"Svalbard","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-02"},
+  {"rank":16,"id":"U_kgDOBhq9yw","login":"BillLoic","name":"billloic","url":"https://github.com/BillLoic","avatarUrl":"https://avatars.githubusercontent.com/u/102415819?s=80&v=4","followers":2,"publicRepos":40,"location":"Svalbard","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-10"},
   {"rank":17,"id":"MDQ6VXNlcjI1MzA3MDY=","login":"ngvrnd","name":"Nick Caruso","url":"https://github.com/ngvrnd","avatarUrl":"https://avatars.githubusercontent.com/u/2530706?s=80&v=4","followers":2,"publicRepos":22,"location":"Svalbard and Jan Mayen","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08"},
   {"rank":18,"id":"MDQ6VXNlcjIwNTA5MzQ=","login":"slipeer","name":"Pavel","url":"https://github.com/slipeer","avatarUrl":"https://avatars.githubusercontent.com/u/2050934?s=80&v=4","followers":2,"publicRepos":13,"location":"Barentsburg, Svalbard og Jan Mayen","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-08"},
   {"rank":19,"id":"U_kgDOBl__kA","login":"elden-l0rd","name":null,"url":"https://github.com/elden-l0rd","avatarUrl":"https://avatars.githubusercontent.com/u/106954640?s=80&v=4","followers":2,"publicRepos":8,"location":"Longyearbyen","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-03"},
@@ -69,8 +69,8 @@
   {"rank":60,"id":"U_kgDOBtmjNA","login":"SvalbardenergiAS","name":null,"url":"https://github.com/SvalbardenergiAS","avatarUrl":"https://avatars.githubusercontent.com/u/114926388?s=80&v=4","followers":0,"publicRepos":0,"location":"Longyearbyen","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-09"},
   {"rank":61,"id":"MDQ6VXNlcjc5Njk4MTQ3","login":"zberjoz","name":"In the Ghetto","url":"https://github.com/zberjoz","avatarUrl":"https://avatars.githubusercontent.com/u/79698147?s=80&v=4","followers":0,"publicRepos":0,"location":"Svalbard","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"}
 ],
-"contentHash": "8a808c7eacc8d4fd",
-"updatedAt": "2026-12-09T11:55:56.258Z",
+"contentHash": "7f3366b2515731ab",
+"updatedAt": "2026-12-10T03:40:45.459Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-09T11:55:56.258Z"
+"generatedAt": "2026-12-10T03:40:45.459Z"
 }

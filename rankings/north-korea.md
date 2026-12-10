@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 06 Dec 2026 | <a href="../data/KP.json">JSON</a> |
+| 🟡 Provisional | **16** | 07 Dec 2026 | <a href="../data/KP.json">JSON</a> |
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/lijiaxing1997.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lijiaxing1997/Gr33k"><b>lijiaxing1997/Gr33k</b></a><br><sub>图形化漏洞利用集成工具</sub></td>
-<td align="right"><b>411</b></td>
-<td align="right">94</td>
+<td align="right"><b>410</b></td>
+<td align="right">93</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -119,6 +119,20 @@
 <td align="right">13</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/dofera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dofera/dofedex"><b>dofera/dofedex</b></a><br><sub>A Dofus Retro encyclopedia</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">34</td>
+<td>ActionScript</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/chihongze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chihongze/girlfriend"><b>chihongze/girlfriend</b></a><br><sub>基于工作流的Python脚本引擎，从此写代码就像做填空题 ~</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">15</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -127,7 +141,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 88 stars; 14 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 87 stars; 16 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

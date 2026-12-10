@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/longsizhuo"><img src="https://avatars.githubusercontent.com/u/114939201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/longsizhuo"><b>Siz Long</b></a><br><sub>&#64;longsizhuo · 136 followers</sub></td>
+<td><a href="https://github.com/longsizhuo"><img src="https://avatars.githubusercontent.com/u/114939201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/longsizhuo"><b>Siz Long</b></a><br><sub>&#64;longsizhuo · 137 followers</sub></td>
 <td align="right"><b>2,727</b></td>
 <td align="right">2,017</td>
 <td align="right">566</td>
@@ -1047,7 +1047,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 150 of 401 discovered developers (251 awaiting measurement).
+- **Measured:** 151 of 401 discovered developers (250 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 91 in round 1.

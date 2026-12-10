@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 06 Dec 2026 | <a href="../data/NI.json">JSON</a> |
+| 🟡 Provisional | **11** | 07 Dec 2026 | <a href="../data/NI.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/miaru3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miaru3d/FacebookBot"><b>miaru3d/FacebookBot</b></a><br><sub>A facebook bot to scrap, post, spam and more without the facebook API</sub></td>
-<td align="right"><b>414</b></td>
+<td align="right"><b>413</b></td>
 <td align="right">122</td>
 <td>Python</td>
 </tr>

@@ -5,16 +5,18 @@
 "cycle": 1,
 "cycleStartedAt": "2026-11-22T10:32:48.200Z",
 "queue": [
-  {"metric":[88,88],"created":["2014-12-05T03:57:19Z","2017-04-27T05:16:24Z"],"cursor":"Y3Vyc29yOjQwMA==","page":5,"retrieved":400,"attempts":0},
-  {"metric":[88,88],"created":["2012-07-14T02:38:13Z","2014-12-05T03:57:18Z"],"cursor":null,"page":1},
-  {"metric":[88,88],"created":["2007-10-01T00:00:00Z","2012-07-14T02:38:12Z"],"cursor":null,"page":1},
-  {"metric":[87,87],"created":null,"cursor":null,"page":1},
-  {"metric":[50,86],"created":null,"cursor":null,"page":1}
+  {"metric":[85,85],"created":["2022-02-08T07:54:37Z","2024-07-01T09:13:42Z"],"cursor":"Y3Vyc29yOjcwMA==","page":8,"retrieved":700,"attempts":0},
+  {"metric":[85,85],"created":["2017-04-27T05:16:25Z","2022-02-08T07:54:36Z"],"cursor":null,"page":1},
+  {"metric":[85,85],"created":["2007-10-01T00:00:00Z","2017-04-27T05:16:24Z"],"cursor":null,"page":1},
+  {"metric":[83,84],"created":null,"cursor":null,"page":1},
+  {"metric":[78,82],"created":null,"cursor":null,"page":1},
+  {"metric":[69,77],"created":null,"cursor":null,"page":1},
+  {"metric":[50,68],"created":null,"cursor":null,"page":1}
 ],
 "unresolved": [],
-"stats": {"pages":5864,"splits":817,"leaves":813,"nodes":546076,"cyclePages":6681,"cycleNodes":546076},
+"stats": {"pages":6000,"splits":837,"leaves":831,"nodes":558959,"cyclePages":6837,"cycleNodes":558959},
 "completedCycles": [],
 "createdAt": "2026-11-22T10:32:48.200Z",
-"updatedAt": "2026-12-09T11:26:49.139Z",
+"updatedAt": "2026-12-10T03:10:32.512Z",
 "nextFloor": 50
 }

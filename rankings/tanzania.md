@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **47** | 06 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
+| 🟡 Provisional | **48** | 07 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
 
 </div>
 
@@ -24,28 +24,28 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/3DTilesRendererJS"><b>NASA-AMMOS/3DTilesRendererJS</b></a><br><sub>Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f</sub></td>
-<td align="right"><b>2,553</b></td>
-<td align="right">438</td>
+<td align="right"><b>2,558</b></td>
+<td align="right">439</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/utron"><b>gernest/utron</b></a> <sub>archived</sub><br><sub>A lightweight MVC framework for Go(Golang)</sub></td>
 <td align="right"><b>2,211</b></td>
-<td align="right">145</td>
+<td align="right">144</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/vinceanalytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinceanalytics/vince"><b>vinceanalytics/vince</b></a><br><sub>Self Hosted Alternative To Google Analytics</sub></td>
-<td align="right"><b>2,010</b></td>
+<td align="right"><b>2,009</b></td>
 <td align="right">79</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/nasa-gibs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nasa-gibs/worldview"><b>nasa-gibs/worldview</b></a><br><sub>Interactive interface for browsing global, full-resolution satellite imagery</sub></td>
-<td align="right"><b>1,981</b></td>
+<td align="right"><b>1,986</b></td>
 <td align="right">361</td>
 <td>JavaScript</td>
 </tr>
@@ -350,6 +350,13 @@
 <td align="right">23</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/pyswahili"><b>Kalebu/pyswahili</b></a><br><sub>A Swahili version of programming language to allow Swahili speakers get started with programming</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">16</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -358,7 +365,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 91 stars; 47 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 86 stars; 48 attributed candidates are tracked.
 - 72 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

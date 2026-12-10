@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 06 Dec 2026 | <a href="../data/CM.json">JSON</a> |
+| 🟡 Provisional | **37** | 07 Dec 2026 | <a href="../data/CM.json">JSON</a> |
 
 </div>
 
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/nkanven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nkanven/MT4-MT5-Trading-EA-Collections"><b>nkanven/MT4-MT5-Trading-EA-Collections</b></a><br><sub>This repository is about some of my various MT4/MT5 EA you everyone can use for free. I implemented various strategies…</sub></td>
-<td align="right"><b>148</b></td>
+<td align="right"><b>149</b></td>
 <td align="right">66</td>
 <td>MQL5</td>
 </tr>
@@ -247,17 +247,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/dzeiocom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dzeiocom/lucide-astro"><b>dzeiocom/lucide-astro</b></a> <sub>archived</sub><br><sub>Astro library to get the Lucide.dev icons to the Astro Framework https://lucide-astro.dzeio.com</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">8</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/CodeBoy722.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeBoy722/MediaFacer"><b>CodeBoy722/MediaFacer</b></a><br><sub>An android library aimed at helping in the structured querying of the MediaStore to get media files in the simplest way…</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">24</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/dzeiocom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dzeiocom/lucide-astro"><b>dzeiocom/lucide-astro</b></a> <sub>archived</sub><br><sub>Astro library to get the Lucide.dev icons to the Astro Framework https://lucide-astro.dzeio.com</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">8</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -273,6 +273,13 @@
 <td align="right">0</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/douggilliland.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/douggilliland/Retro-Computers"><b>douggilliland/Retro-Computers</b></a><br><sub>Retro-Computer Designs (Z80, 65C816, etc)</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">28</td>
+<td>C</td>
+</tr>
 </tbody>
 </table>
 
@@ -281,7 +288,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 94 stars; 36 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 87 stars; 37 attributed candidates are tracked.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,10 +5,10 @@
 "country": {"code":"PM","name":"St. Pierre & Miquelon","slug":"st-pierre-miquelon"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":17,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":22,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":17,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":22,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "f536cd001b2bd6f1",
-"updatedAt": "2026-12-07T02:34:48.804Z",
+"contentHash": "54aa0ae89d1e3927",
+"updatedAt": "2026-12-10T03:40:45.459Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-07T02:34:48.804Z"
+"generatedAt": "2026-12-10T03:40:45.459Z"
 }

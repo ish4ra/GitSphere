@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -32,27 +32,27 @@
 <td align="right">2</td>
 <td><img src="https://github.com/Adembc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adembc/lazyssh"><b>Adembc/lazyssh</b></a><br><sub>A terminal-based SSH manager inspired by lazydocker and k9s - Written in go</sub></td>
 <td align="right"><b>4,033</b></td>
-<td align="right">162</td>
+<td align="right">161</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/carthage-software.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carthage-software/mago"><b>carthage-software/mago</b></a><br><sub>Mago is a toolchain for PHP that aims to provide a set of tools to help developers write better code.</sub></td>
-<td align="right"><b>3,598</b></td>
-<td align="right">230</td>
+<td align="right"><b>3,602</b></td>
+<td align="right">235</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/anouarbensaad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anouarbensaad/vulnx"><b>anouarbensaad/vulnx</b></a><br><sub>vulnx 🕷️ an intelligent Bot, Shell can achieve automatic injection, and help researchers detect security vulnerabiliti…</sub></td>
-<td align="right"><b>2,176</b></td>
+<td align="right"><b>2,175</b></td>
 <td align="right">365</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/SocialBox"><b>Cyb0r9/SocialBox</b></a><br><sub>SocialBox is a Bruteforce Attack Framework &#91; Facebook , Gmail , Instagram ,Twitter &#93; , Coded By Belahsan Ouerghi</sub></td>
-<td align="right"><b>2,107</b></td>
+<td align="right"><b>2,111</b></td>
 <td align="right">543</td>
 <td>Shell</td>
 </tr>
@@ -66,14 +66,14 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/compose-rich-editor"><b>MohamedRejeb/compose-rich-editor</b></a><br><sub>A Rich text editor library for both Jetpack Compose and Compose Multiplatform, fully customizable, supports HTML and Ma…</sub></td>
-<td align="right"><b>1,872</b></td>
+<td align="right"><b>1,873</b></td>
 <td align="right">161</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/Calf"><b>MohamedRejeb/Calf</b></a><br><sub>Calf is a library that allows you to easily create adaptive UIs and access platform specific APIs with Compose Multipla…</sub></td>
-<td align="right"><b>1,760</b></td>
+<td align="right"><b>1,761</b></td>
 <td align="right">97</td>
 <td>Kotlin</td>
 </tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Loukious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loukious/StreamLabsTikTokStreamKeyGenerator"><b>Loukious/StreamLabsTikTokStreamKeyGenerator</b></a><br><sub>TikTok Live Stream Key Generator for OBS Studio using Streamlabs API</sub></td>
-<td align="right"><b>456</b></td>
+<td align="right"><b>457</b></td>
 <td align="right">91</td>
 <td>Python</td>
 </tr>
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/Flutter-Tiktok-UI-API-Clone"><b>X-SLAYER/Flutter-Tiktok-UI-API-Clone</b></a><br><sub>Flutter Tiktok Ui clone with TikTok private API to fetch videos</sub></td>
-<td align="right"><b>229</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">68</td>
 <td>Dart</td>
 </tr>
@@ -395,7 +395,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/Kirazul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kirazul/Verome-API"><b>Kirazul/Verome-API</b></a><br><sub>A music API built with Deno for searching, streaming, and exploring music data from YouTube Music, YouTube, and Last.fm.</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>203</b></td>
 <td align="right">47</td>
 <td>TypeScript</td>
 </tr>
@@ -515,7 +515,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/youssefbrr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youssefbrr/self-hosted-runner"><b>youssefbrr/self-hosted-runner</b></a><br><sub>Dockerized solution for setting up a self-hosted GitHub Actions runner. Easily deploy and scale your runners using Dock…</sub></td>
 <td align="right"><b>152</b></td>
-<td align="right">52</td>
+<td align="right">53</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 111 stars; 132 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 111 stars; 137 attributed candidates are tracked.
 - 66 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

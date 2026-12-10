@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/ismoilovdevml"><img src="https://avatars.githubusercontent.com/u/107093598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismoilovdevml"><b>Otabek Ismoilov</b></a><br><sub>&#64;ismoilovdevml · 216 followers</sub></td>
+<td><a href="https://github.com/ismoilovdevml"><img src="https://avatars.githubusercontent.com/u/107093598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismoilovdevml"><b>Otabek Ismoilov</b></a><br><sub>&#64;ismoilovdevml · 219 followers</sub></td>
 <td align="right"><b>2,732</b></td>
 <td align="right">2,261</td>
 <td align="right">154</td>
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/professorDeveloper"><img src="https://avatars.githubusercontent.com/u/108933534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/professorDeveloper"><b>Azamov X</b></a><br><sub>&#64;professorDeveloper · 246 followers</sub></td>
+<td><a href="https://github.com/professorDeveloper"><img src="https://avatars.githubusercontent.com/u/108933534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/professorDeveloper"><b>Azamov X</b></a><br><sub>&#64;professorDeveloper · 247 followers</sub></td>
 <td align="right"><b>1,193</b></td>
 <td align="right">1,033</td>
 <td align="right">124</td>
@@ -133,7 +133,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/AHEKOT"><img src="https://avatars.githubusercontent.com/u/119136212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AHEKOT"><b>MiuProject</b></a><br><sub>&#64;AHEKOT · 120 followers</sub></td>
+<td><a href="https://github.com/AHEKOT"><img src="https://avatars.githubusercontent.com/u/119136212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AHEKOT"><b>MiuProject</b></a><br><sub>&#64;AHEKOT · 121 followers</sub></td>
 <td align="right"><b>735</b></td>
 <td align="right">573</td>
 <td align="right">143</td>
@@ -502,7 +502,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/anvarnarz"><img src="https://avatars.githubusercontent.com/u/24692667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anvarnarz"><b>Anvar Narzullaev</b></a><br><sub>&#64;anvarnarz · 2,617 followers</sub></td>
+<td><a href="https://github.com/anvarnarz"><img src="https://avatars.githubusercontent.com/u/24692667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anvarnarz"><b>Anvar Narzullaev</b></a><br><sub>&#64;anvarnarz · 2,621 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">67</td>
 <td align="right">0</td>
@@ -628,7 +628,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/asakew"><img src="https://avatars.githubusercontent.com/u/46191008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asakew"><b>Akmal Sindarov</b></a><br><sub>&#64;asakew · 196 followers</sub></td>
+<td><a href="https://github.com/asakew"><img src="https://avatars.githubusercontent.com/u/46191008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asakew"><b>Akmal Sindarov</b></a><br><sub>&#64;asakew · 194 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">41</td>
 <td align="right">1</td>
@@ -655,7 +655,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/Andrey0189"><img src="https://avatars.githubusercontent.com/u/39239738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andrey0189"><b>Andrew</b></a><br><sub>&#64;Andrey0189 · 312 followers</sub></td>
+<td><a href="https://github.com/Andrey0189"><img src="https://avatars.githubusercontent.com/u/39239738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andrey0189"><b>Andrew</b></a><br><sub>&#64;Andrey0189 · 311 followers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">34</td>
 <td align="right">1</td>
@@ -952,7 +952,7 @@
 </tr>
 <tr>
 <td align="right">104</td>
-<td><a href="https://github.com/amriddin26"><img src="https://avatars.githubusercontent.com/u/136697714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amriddin26"><b>Amriddin Jo&#39;rayev</b></a><br><sub>&#64;amriddin26 · 212 followers</sub></td>
+<td><a href="https://github.com/amriddin26"><img src="https://avatars.githubusercontent.com/u/136697714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amriddin26"><b>Amriddin Jo&#39;rayev</b></a><br><sub>&#64;amriddin26 · 215 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -1038,7 +1038,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 136 of 514 discovered developers (378 awaiting measurement).
+- **Measured:** 137 of 515 discovered developers (378 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 147 in round 1.

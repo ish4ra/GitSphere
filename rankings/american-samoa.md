@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 06 Dec 2026 | <a href="../data/AS.json">JSON</a> |
+| 🟡 Provisional | **35** | 07 Dec 2026 | <a href="../data/AS.json">JSON</a> |
 
 </div>
 
@@ -81,7 +81,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-java"><b>neoclide/coc-java</b></a><br><sub>Java extension for coc.nvim</sub></td>
 <td align="right"><b>469</b></td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-git"><b>neoclide/coc-git</b></a><br><sub>Git integration of coc.nvim</sub></td>
-<td align="right"><b>420</b></td>
+<td align="right"><b>421</b></td>
 <td align="right">41</td>
 <td>TypeScript</td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-sources"><b>neoclide/coc-sources</b></a><br><sub>Additional common sources of coc.nvim</sub></td>
-<td align="right"><b>211</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/grantforge"><b>devlive-community/grantforge</b></a><br><sub>GrantForge (formerly AuthX) is an open-source (MIT) unified permission platform. It answers two questions in one place:…</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>110</b></td>
 <td align="right">30</td>
 <td>Java</td>
 </tr>

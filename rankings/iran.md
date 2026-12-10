@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/IR.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/IR.json">JSON</a> |
 
 </div>
 
@@ -53,27 +53,27 @@
 <td align="right">5</td>
 <td><img src="https://github.com/IRNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNova/NovaWorker"><b>IRNova/NovaWorker</b></a><br><sub>Nova — A self-hosted Cloudflare Worker proxy with a web panel, subscription management, and Telegram bot integration.</sub></td>
 <td align="right"><b>3,466</b></td>
-<td align="right">844</td>
+<td align="right">843</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Hameds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hameds/APIs-made-in-Iran"><b>Hameds/APIs-made-in-Iran</b></a><br><sub>A list of APIs from Iran</sub></td>
-<td align="right"><b>2,172</b></td>
+<td align="right"><b>2,173</b></td>
 <td align="right">227</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/The404Hacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/The404Hacking/AndroRAT"><b>The404Hacking/AndroRAT</b></a><br><sub>AndroRAT &#124; Remote Administrator Tool for Android OS Hacking</sub></td>
-<td align="right"><b>1,766</b></td>
+<td align="right"><b>1,768</b></td>
 <td align="right">391</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/bezzad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bezzad/Downloader"><b>bezzad/Downloader</b></a><br><sub>Fast, cross-platform and reliable multipart downloader with asynchronous progress events for .NET applications.</sub></td>
-<td align="right"><b>1,732</b></td>
+<td align="right"><b>1,734</b></td>
 <td align="right">253</td>
 <td>C#</td>
 </tr>
@@ -422,16 +422,16 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/Incognito-Coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Incognito-Coder/tx-ui"><b>Incognito-Coder/tx-ui</b></a><br><sub>Advanced Xray Panel Support Multi Protocols</sub></td>
-<td align="right"><b>503</b></td>
-<td align="right">92</td>
+<td><img src="https://github.com/Incognito-Coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Incognito-Coder/tx-ui"><b>Incognito-Coder/tx-ui</b></a><br><sub>Advanced Xray Panel Support Multi Protocols and External Nodes</sub></td>
+<td align="right"><b>505</b></td>
+<td align="right">93</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/warpkey"><b>ircfspace/warpkey</b></a> <sub>archived</sub><br><sub>WARP+ Keys Collector</sub></td>
 <td align="right"><b>492</b></td>
-<td align="right">123</td>
+<td align="right">122</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -450,30 +450,30 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><img src="https://github.com/Dashboard-Design.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dashboard-Design/Power-BI-Design-Files"><b>Dashboard-Design/Power-BI-Design-Files</b></a><br><sub>A library of Power BI dashboards, design files, datasets, and visualization resources. Learn dashboard design, explore…</sub></td>
+<td align="right"><b>463</b></td>
+<td align="right">134</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><img src="https://github.com/AzadNetCH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzadNetCH/Clash"><b>AzadNetCH/Clash</b></a><br><sub>Free ShadowSocks &amp; V2ray Config</sub></td>
 <td align="right"><b>463</b></td>
 <td align="right">56</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">63</td>
-<td><img src="https://github.com/Dashboard-Design.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dashboard-Design/Power-BI-Design-Files"><b>Dashboard-Design/Power-BI-Design-Files</b></a><br><sub>A library of Power BI dashboards, design files, datasets, and visualization resources. Learn dashboard design, explore…</sub></td>
-<td align="right"><b>458</b></td>
-<td align="right">134</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
 <td align="right">64</td>
-<td><img src="https://github.com/mnwato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mnwato/tradingview-scraper"><b>mnwato/tradingview-scraper</b></a><br><sub>This is a tool to scrape everything on https://tradingview.com &lt;Thank to contributers&gt;</sub></td>
-<td align="right"><b>458</b></td>
-<td align="right">105</td>
+<td><img src="https://github.com/a-shygun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-shygun/Terrascope"><b>a-shygun/Terrascope</b></a><br><sub>Braille-rendered terminal world map with live weather, aircraft, earthquakes, and day/night layers.</sub></td>
+<td align="right"><b>462</b></td>
+<td align="right">23</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/a-shygun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-shygun/Terrascope"><b>a-shygun/Terrascope</b></a><br><sub>Braille-rendered terminal world map with live weather, aircraft, earthquakes, and day/night layers.</sub></td>
-<td align="right"><b>458</b></td>
-<td align="right">23</td>
+<td><img src="https://github.com/mnwato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mnwato/tradingview-scraper"><b>mnwato/tradingview-scraper</b></a><br><sub>This is a tool to scrape everything on https://tradingview.com &lt;Thank to contributers&gt;</sub></td>
+<td align="right"><b>459</b></td>
+<td align="right">105</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -486,7 +486,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/ErfanRht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ErfanRht/MovieLab"><b>ErfanRht/MovieLab</b></a><br><sub>An open source movie tracker and movie finder.</sub></td>
-<td align="right"><b>455</b></td>
+<td align="right"><b>456</b></td>
 <td align="right">103</td>
 <td>Dart</td>
 </tr>
@@ -513,23 +513,23 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/MatrixTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatrixTM/OutlookGen"><b>MatrixTM/OutlookGen</b></a><br><sub>✨ Outlook Account Generator Written in Python ✨</sub></td>
+<td align="right"><b>444</b></td>
+<td align="right">96</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/mehdi-fathi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mehdi-fathi/eloquent-filter"><b>mehdi-fathi/eloquent-filter</b></a><br><sub>Eloquent Filter is a package for filter data of models by the query strings. Easy to use and fully dynamic.</sub></td>
 <td align="right"><b>444</b></td>
 <td align="right">41</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/MatrixTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatrixTM/OutlookGen"><b>MatrixTM/OutlookGen</b></a><br><sub>✨ Outlook Account Generator Written in Python ✨</sub></td>
-<td align="right"><b>442</b></td>
-<td align="right">97</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">73</td>
 <td><img src="https://github.com/mmnaderi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmnaderi/antigravity-rtl"><b>mmnaderi/antigravity-rtl</b></a><br><sub>Smart RTL (Right-to-Left) UI patcher for Antigravity &amp; Antigravity IDE with Persian, Arabic, and Hebrew typography supp…</sub></td>
-<td align="right"><b>439</b></td>
-<td align="right">22</td>
+<td align="right"><b>444</b></td>
+<td align="right">23</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -549,14 +549,14 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/alidehkhodaei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alidehkhodaei/kotlin-cheat-sheet"><b>alidehkhodaei/kotlin-cheat-sheet</b></a><br><sub>📄 A cheat sheet for Kotlin programming language</sub></td>
-<td align="right"><b>428</b></td>
-<td align="right">53</td>
+<td align="right"><b>429</b></td>
+<td align="right">54</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/B3hnamR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B3hnamR/XHTTPRelayECO"><b>B3hnamR/XHTTPRelayECO</b></a><br><sub>Low-overhead hardened XHTTP relay on Vercel Node runtime</sub></td>
-<td align="right"><b>415</b></td>
+<td align="right"><b>414</b></td>
 <td align="right">202</td>
 <td>PowerShell</td>
 </tr>

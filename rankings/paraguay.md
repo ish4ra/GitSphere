@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 06 Dec 2026 | <a href="../data/PY.json">JSON</a> |
+| 🟡 Provisional | **34** | 07 Dec 2026 | <a href="../data/PY.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/tchx84.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tchx84/Flatseal"><b>tchx84/Flatseal</b></a><br><sub>Manage Flatpak permissions</sub></td>
-<td align="right"><b>1,835</b></td>
+<td align="right"><b>1,840</b></td>
 <td align="right">120</td>
 <td>JavaScript</td>
 </tr>
@@ -66,14 +66,14 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/matiasinsaurralde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasinsaurralde/go-dotnet"><b>matiasinsaurralde/go-dotnet</b></a><br><sub>Go wrapper for the .NET Core Runtime.</sub></td>
-<td align="right"><b>494</b></td>
+<td align="right"><b>495</b></td>
 <td align="right">42</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/olrtg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olrtg/emmet-language-server"><b>olrtg/emmet-language-server</b></a><br><sub>A language server for emmet.io</sub></td>
-<td align="right"><b>472</b></td>
+<td align="right"><b>473</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/tchx84.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tchx84/Portfolio"><b>tchx84/Portfolio</b></a><br><sub>A minimalist file manager for those who want to use Linux mobile devices.</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">30</td>
 <td>Python</td>
 </tr>
@@ -268,7 +268,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 95 stars; 34 attributed candidates are tracked.
-- 12 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/AIEraDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AIEraDev/Clypra"><b>AIEraDev/Clypra</b></a><br><sub>A hardware-accelerated video editor built on Rust, Tauri v2, and React 19. Sub-10ms frame decoding, GPU-native renderin…</sub></td>
-<td align="right"><b>3,417</b></td>
+<td align="right"><b>3,420</b></td>
 <td align="right">352</td>
 <td>TypeScript</td>
 </tr>
@@ -87,23 +87,23 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/BolajiAyodeji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BolajiAyodeji/awesome-technical-writing"><b>BolajiAyodeji/awesome-technical-writing</b></a><br><sub>:books: A curated list of awesome resources: articles, books, videos, tools, podcasts about technical writing.</sub></td>
-<td align="right"><b>2,335</b></td>
-<td align="right">406</td>
+<td align="right"><b>2,339</b></td>
+<td align="right">413</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/classroomio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/classroomio/classroomio"><b>classroomio/classroomio</b></a><br><sub>AI-native Customer Education Platform that helps companies teach, train and certify customers and partners.</sub></td>
+<td align="right"><b>1,757</b></td>
+<td align="right">420</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/ishell"><b>abiosoft/ishell</b></a><br><sub>Library for creating interactive cli applications.</sub></td>
 <td align="right"><b>1,757</b></td>
 <td align="right">214</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><img src="https://github.com/classroomio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/classroomio/classroomio"><b>classroomio/classroomio</b></a><br><sub>AI-native Customer Education Platform that helps companies teach, train and certify customers and partners.</sub></td>
-<td align="right"><b>1,754</b></td>
-<td align="right">419</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/JayWebtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JayWebtech/autoshorts"><b>JayWebtech/autoshorts</b></a><br><sub>AutoShorts is a local-first desktop application for turning long-form video or audio recordings into high-impact, verti…</sub></td>
-<td align="right"><b>1,612</b></td>
+<td align="right"><b>1,611</b></td>
 <td align="right">286</td>
 <td>Rust</td>
 </tr>

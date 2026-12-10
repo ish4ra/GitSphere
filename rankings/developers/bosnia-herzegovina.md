@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **427** | 01 Dec 2026 | <a href="../../data/developers/BA.json">JSON</a> |
+| 🟡 Provisional | **427** | 02 Dec 2026 | <a href="../../data/developers/BA.json">JSON</a> |
 
 </div>
 
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/vladimir-cicovic"><img src="https://avatars.githubusercontent.com/u/10092723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladimir-cicovic"><b>Vladimir Cicovic</b></a><br><sub>&#64;vladimir-cicovic</sub></td>
-<td align="right"><b>174</b></td>
+<td align="right"><b>175</b></td>
 <td align="right">36</td>
 <td><sub>&#64;Bosnia and Herzegovina</sub></td>
 </tr>

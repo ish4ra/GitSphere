@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/EG.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/EG.json">JSON</a> |
 
 </div>
 
@@ -80,28 +80,28 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/TarekRaafat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TarekRaafat/autoComplete.js"><b>TarekRaafat/autoComplete.js</b></a><br><sub>Simple autocomplete pure vanilla Javascript library.</sub></td>
-<td align="right"><b>4,035</b></td>
+<td align="right"><b>4,034</b></td>
 <td align="right">245</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/M-Abozaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M-Abozaid/esp32-c3-adblock"><b>M-Abozaid/esp32-c3-adblock</b></a><br><sub>Pi-hole-class DNS ad-blocker on a $2 ESP32-C3 (no PSRAM): 537k domains as 40-bit FNV-1a hashes in flash, binary-searche…</sub></td>
-<td align="right"><b>3,718</b></td>
-<td align="right">424</td>
+<td align="right"><b>3,740</b></td>
+<td align="right">433</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/llm-awq"><b>mit-han-lab/llm-awq</b></a><br><sub>&#91;MLSys 2024 Best Paper Award&#93; AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration</sub></td>
-<td align="right"><b>3,676</b></td>
-<td align="right">327</td>
+<td align="right"><b>3,680</b></td>
+<td align="right">328</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/efficientvit"><b>mit-han-lab/efficientvit</b></a><br><sub>Efficient vision foundation models for high-resolution generation and perception.</sub></td>
-<td align="right"><b>3,381</b></td>
+<td align="right"><b>3,380</b></td>
 <td align="right">259</td>
 <td>Python</td>
 </tr>
@@ -109,21 +109,21 @@
 <td align="right">13</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/bevfusion"><b>mit-han-lab/bevfusion</b></a> <sub>archived</sub><br><sub>&#91;ICRA&#39;23&#93; BEVFusion: Multi-Task Multi-Sensor Fusion with Unified Bird&#39;s-Eye View Representation</sub></td>
 <td align="right"><b>3,234</b></td>
-<td align="right">624</td>
+<td align="right">625</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/w4po.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/w4po/ExplorerTabUtility"><b>w4po/ExplorerTabUtility</b></a><br><sub>🚀 Supercharge Windows 11&#39;s File Explorer: Auto-convert windows to tabs, duplicate tabs, reopen closed ones, and more!</sub></td>
-<td align="right"><b>3,071</b></td>
-<td align="right">113</td>
+<td align="right"><b>3,080</b></td>
+<td align="right">114</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/amElnagdy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amElnagdy/delegate-skills"><b>amElnagdy/delegate-skills</b></a><br><sub>Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.</sub></td>
-<td align="right"><b>2,709</b></td>
-<td align="right">230</td>
+<td align="right"><b>2,729</b></td>
+<td align="right">232</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -136,8 +136,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/moazbuilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moazbuilds/CodeMachine-CLI"><b>moazbuilds/CodeMachine-CLI</b></a><br><sub>CodeMachine is an open-source tool that orchestrates AI coding agents into repeatable, long-running workflows. ⚡️</sub></td>
-<td align="right"><b>2,516</b></td>
-<td align="right">233</td>
+<td align="right"><b>2,518</b></td>
+<td align="right">232</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -150,8 +150,8 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/mhss1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhss1/MyBrain"><b>mhss1/MyBrain</b></a><br><sub>All-in-one productivity app and AI assistant with Tasks, Notes, Calendar, Diary and Bookmarks.</sub></td>
-<td align="right"><b>2,250</b></td>
-<td align="right">198</td>
+<td align="right"><b>2,251</b></td>
+<td align="right">199</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -164,15 +164,15 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/abanoub-asaad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abanoub-asaad/Java-Backend"><b>abanoub-asaad/Java-Backend</b></a><br><sub>These are resources, roadmaps, links to learn Java Backend :)</sub></td>
-<td align="right"><b>2,219</b></td>
-<td align="right">318</td>
+<td align="right"><b>2,224</b></td>
+<td align="right">319</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/Cr3dOv3r"><b>D4Vinci/Cr3dOv3r</b></a><br><sub>Know the dangers of credential reuse attacks.</sub></td>
-<td align="right"><b>2,172</b></td>
-<td align="right">409</td>
+<td align="right"><b>2,173</b></td>
+<td align="right">411</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -184,29 +184,29 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/once-for-all"><b>mit-han-lab/once-for-all</b></a><br><sub>&#91;ICLR 2020&#93; Once for All: Train One Network and Specialize it for Efficient Deployment</sub></td>
-<td align="right"><b>1,956</b></td>
-<td align="right">344</td>
+<td><img src="https://github.com/gaitco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gaitco/quran-database"><b>gaitco/quran-database</b></a><br><sub>A complete, structured Quran database — verses, translations and metadata, free for any project.</sub></td>
+<td align="right"><b>1,958</b></td>
+<td align="right">337</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/gaitco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gaitco/quran-database"><b>gaitco/quran-database</b></a><br><sub>A complete, structured Quran database — verses, translations and metadata, free for any project.</sub></td>
-<td align="right"><b>1,956</b></td>
-<td align="right">336</td>
+<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/once-for-all"><b>mit-han-lab/once-for-all</b></a><br><sub>&#91;ICLR 2020&#93; Once for All: Train One Network and Specialize it for Efficient Deployment</sub></td>
+<td align="right"><b>1,957</b></td>
+<td align="right">344</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/ahegazy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahegazy0/linux-basics-for-hackers-notes"><b>ahegazy0/linux-basics-for-hackers-notes</b></a><br><sub>A structured course built from personal study notes of the book Linux Basics for Hackers by OccupyTheWeb.</sub></td>
-<td align="right"><b>1,944</b></td>
+<td align="right"><b>1,945</b></td>
 <td align="right">167</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Abdelrhman-AK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdelrhman-AK/WinPaletter"><b>Abdelrhman-AK/WinPaletter</b></a><br><sub>Advanced Windows Appearance Editor</sub></td>
-<td align="right"><b>1,927</b></td>
+<td align="right"><b>1,930</b></td>
 <td align="right">71</td>
 <td>C#</td>
 </tr>
@@ -214,21 +214,21 @@
 <td align="right">28</td>
 <td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/One-Lin3r"><b>D4Vinci/One-Lin3r</b></a><br><sub>Gives you one-liners that aids in penetration testing operations, privilege escalation and more</sub></td>
 <td align="right"><b>1,798</b></td>
-<td align="right">300</td>
+<td align="right">301</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/mbadry1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbadry1/Top-Deep-Learning"><b>mbadry1/Top-Deep-Learning</b></a><br><sub>Top 200 deep learning Github repositories sorted by the number of stars.</sub></td>
 <td align="right"><b>1,779</b></td>
-<td align="right">438</td>
+<td align="right">437</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/mit-cml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-cml/appinventor-sources"><b>mit-cml/appinventor-sources</b></a><br><sub>MIT App Inventor Public Open Source</sub></td>
-<td align="right"><b>1,763</b></td>
-<td align="right">2,365</td>
+<td align="right"><b>1,765</b></td>
+<td align="right">2,370</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/torchquantum"><b>mit-han-lab/torchquantum</b></a><br><sub>A PyTorch-based framework for Quantum Classical Simulation, Quantum Machine Learning, Quantum Neural Networks, Paramete…</sub></td>
-<td align="right"><b>1,683</b></td>
+<td align="right"><b>1,686</b></td>
 <td align="right">264</td>
 <td>Jupyter Notebook</td>
 </tr>

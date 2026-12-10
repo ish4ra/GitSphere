@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **30** | 06 Dec 2026 | <a href="../data/KY.json">JSON</a> |
+| 🟡 Provisional | **30** | 07 Dec 2026 | <a href="../data/KY.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/web"><b>gitcoinco/web</b></a><br><sub>Grow Open Source</sub></td>
-<td align="right"><b>1,823</b></td>
-<td align="right">772</td>
+<td align="right"><b>1,822</b></td>
+<td align="right">771</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/guhhhhaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guhhhhaa/4675-scifi"><b>guhhhhaa/4675-scifi</b></a><br><sub>chinese NLP corpus of chinese science fiction,chinese science fiction corpus : About 4675 Chinese science fiction novel…</sub></td>
-<td align="right"><b>492</b></td>
+<td align="right"><b>493</b></td>
 <td align="right">81</td>
 <td>—</td>
 </tr>

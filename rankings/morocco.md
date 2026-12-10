@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/MA.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/MA.json">JSON</a> |
 
 </div>
 
@@ -45,14 +45,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/wassim249.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template"><b>wassim249/fastapi-langgraph-agent-production-ready-template</b></a><br><sub>A production-ready FastAPI template for building AI agent applications with LangGraph integration. This template provid…</sub></td>
-<td align="right"><b>2,768</b></td>
-<td align="right">651</td>
+<td align="right"><b>2,772</b></td>
+<td align="right">652</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/yassinebenaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassinebenaid/bunster"><b>yassinebenaid/bunster</b></a><br><sub>Compile shell scripts to static binaries.</sub></td>
-<td align="right"><b>2,680</b></td>
+<td align="right"><b>2,681</b></td>
 <td align="right">71</td>
 <td>Go</td>
 </tr>
@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/yjose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yjose/reactjs-popup"><b>yjose/reactjs-popup</b></a><br><sub>React Popup Component - Modals,Tooltips and Menus — All in one</sub></td>
 <td align="right"><b>1,803</b></td>
-<td align="right">208</td>
+<td align="right">209</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -255,30 +255,30 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/AmineSoukara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmineSoukara/amazon-music"><b>AmineSoukara/amazon-music</b></a><br><sub>Amazon Music API, offering metadata, playback, search, and lookups for tracks, albums, artists, playlists, and podcasts…</sub></td>
-<td align="right"><b>501</b></td>
+<td align="right"><b>502</b></td>
 <td align="right">40</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/yassir-jeraidi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassir-jeraidi/full-calendar"><b>yassir-jeraidi/full-calendar</b></a><br><sub>A feature-rich calendar application built with React, TypeScript, and ShadCN UI components. This project provides a cus…</sub></td>
-<td align="right"><b>486</b></td>
+<td align="right"><b>487</b></td>
 <td align="right">57</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/yezz123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezz123/SoIG"><b>yezz123/SoIG</b></a><br><sub>OSINT Tool gets a range of information from an Instagram account 🛠</sub></td>
+<td align="right"><b>466</b></td>
+<td align="right">44</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/ayoub0x1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoub0x1/C-Piscine-exam"><b>ayoub0x1/C-Piscine-exam</b></a><br><sub>Get ready for your 1337/42 exams</sub></td>
 <td align="right"><b>465</b></td>
 <td align="right">47</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/yezz123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezz123/SoIG"><b>yezz123/SoIG</b></a><br><sub>OSINT Tool gets a range of information from an Instagram account 🛠</sub></td>
-<td align="right"><b>465</b></td>
-<td align="right">44</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/yjose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yjose/awesome-new"><b>yjose/awesome-new</b></a><br><sub>A list of &#96;.new&#96; domains to perform online actions in one quick action.</sub></td>
-<td align="right"><b>410</b></td>
+<td align="right"><b>411</b></td>
 <td align="right">51</td>
 <td>—</td>
 </tr>
@@ -681,17 +681,17 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/AnasAito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnasAito/SkillNER"><b>AnasAito/SkillNER</b></a><br><sub>A (smart) rule based NLP module to extract job skills from text</sub></td>
+<td align="right"><b>217</b></td>
+<td align="right">66</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/elghazal-a.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elghazal-a/autowire"><b>elghazal-a/autowire</b></a><br><sub>Automatically configure Wireguard interfaces in distributed system. It supports Consul as backend.</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">20</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/AnasAito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnasAito/SkillNER"><b>AnasAito/SkillNER</b></a><br><sub>A (smart) rule based NLP module to extract job skills from text</sub></td>
-<td align="right"><b>216</b></td>
-<td align="right">66</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">97</td>

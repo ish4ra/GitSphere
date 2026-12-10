@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **422** | 01 Dec 2026 | <a href="../../data/developers/GM.json">JSON</a> |
+| 🟡 Provisional | **422** | 02 Dec 2026 | <a href="../../data/developers/GM.json">JSON</a> |
 
 </div>
 
@@ -137,7 +137,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/Dawdaborje"><img src="https://avatars.githubusercontent.com/u/99279232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dawdaborje"><b>Dawda Börje Kujabi</b></a><br><sub>&#64;Dawdaborje</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">91</td>
+<td align="right">87</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
@@ -303,38 +303,38 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/Dion-verse"><img src="https://avatars.githubusercontent.com/u/246143059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dion-verse"><b>Dawda Mbowe</b></a><br><sub>&#64;Dion-verse</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">26</td>
+<td><sub>gambia</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/thanos14million605"><img src="https://avatars.githubusercontent.com/u/217688750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thanos14million605"><b>Ebrima Gajaga</b></a><br><sub>&#64;thanos14million605</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">12</td>
 <td><sub>Brikama, Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/molaminJabbi"><img src="https://avatars.githubusercontent.com/u/178023784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/molaminJabbi"><b>Muhammed Lamin Jabbi</b></a><br><sub>&#64;molaminJabbi</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">8</td>
 <td><sub>Faraba, WCR, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Sissoho4pf"><img src="https://avatars.githubusercontent.com/u/110915552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sissoho4pf"><b>Ismail sissoho</b></a><br><sub>&#64;Sissoho4pf</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/C-Jalloh"><img src="https://avatars.githubusercontent.com/u/100509637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/C-Jalloh"><b>Ebrima S Jallow</b></a><br><sub>&#64;C-Jalloh</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">64</td>
 <td><sub>the Gambia</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/Dion-verse"><img src="https://avatars.githubusercontent.com/u/246143059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dion-verse"><b>Dawda Mbowe</b></a><br><sub>&#64;Dion-verse</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">26</td>
-<td><sub>gambia</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>

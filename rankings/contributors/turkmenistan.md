@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/vbauerster"><img src="https://avatars.githubusercontent.com/u/2206533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vbauerster"><b>Vladimir Bauer</b></a><br><sub>&#64;vbauerster · 64 followers</sub></td>
+<td><a href="https://github.com/vbauerster"><img src="https://avatars.githubusercontent.com/u/2206533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vbauerster"><b>Vladimir Bauer</b></a><br><sub>&#64;vbauerster · 65 followers</sub></td>
 <td align="right"><b>907</b></td>
 <td align="right">892</td>
 <td align="right">4</td>
@@ -984,7 +984,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 138 of 616 discovered developers (478 awaiting measurement).
+- **Measured:** 139 of 616 discovered developers (477 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 11 of 131 in round 1.

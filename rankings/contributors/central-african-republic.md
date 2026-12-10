@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 02 Dec 2026 | <a href="../../data/contributors/CF.json">JSON</a> |
+| 🟡 Provisional | **12** | 03 Dec 2026 | <a href="../../data/contributors/CF.json">JSON</a> |
 
 </div>
 
@@ -88,15 +88,6 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/ikouecode"><img src="https://avatars.githubusercontent.com/u/152781883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikouecode"><b>ikouecode</b></a><br><sub>&#64;ikouecode · 6 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/b-kranthireddy23"><img src="https://avatars.githubusercontent.com/u/69736305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b-kranthireddy23"><b>Kranthi Reddy</b></a><br><sub>&#64;b-kranthireddy23 · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -105,7 +96,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/badalkibienvenu300"><img src="https://avatars.githubusercontent.com/u/323709937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badalkibienvenu300"><b>Badalki bienvenu</b></a><br><sub>&#64;badalkibienvenu300 · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -114,7 +105,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">10</td>
 <td><a href="https://github.com/delmaskevinromuald-debug"><img src="https://avatars.githubusercontent.com/u/295764676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delmaskevinromuald-debug"><b>Delmas Kévin romuald DONGOBADA</b></a><br><sub>&#64;delmaskevinromuald-debug · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -123,7 +114,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><a href="https://github.com/Elsoldat"><img src="https://avatars.githubusercontent.com/u/276307872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elsoldat"><b>NERY CHANEL</b></a><br><sub>&#64;Elsoldat · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -132,7 +123,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/nguerekamba"><img src="https://avatars.githubusercontent.com/u/130383475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nguerekamba"><b>NGUEREKAMBA Berenger Pestige</b></a><br><sub>&#64;nguerekamba · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 06 Dec 2026 | <a href="../data/SD.json">JSON</a> |
+| 🟡 Provisional | **5** | 07 Dec 2026 | <a href="../data/SD.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/wadgamaraldeen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wadgamaraldeen/My-Hunting-Methodology-"><b>wadgamaraldeen/My-Hunting-Methodology-</b></a><br><sub>My Private Bug Hunting Methodology</sub></td>
-<td align="right"><b>456</b></td>
+<td align="right"><b>457</b></td>
 <td align="right">84</td>
 <td>—</td>
 </tr>
@@ -49,6 +49,13 @@
 <td align="right">11</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/the94air.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the94air/laravel-ajax-crud"><b>the94air/laravel-ajax-crud</b></a> <sub>archived</sub><br><sub>🧐 The Ultimate Guide For Creating Laravel CRUD AJAX Application using Laravel 5.8, Vue 2, Tailwindcss, Vue-router, and…</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">14</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -57,7 +64,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 102 stars; 4 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 87 stars; 5 attributed candidates are tracked.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

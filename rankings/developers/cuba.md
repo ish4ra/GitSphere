@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **400** | 01 Dec 2026 | <a href="../../data/developers/CU.json">JSON</a> |
+| 🟡 Provisional | **400** | 02 Dec 2026 | <a href="../../data/developers/CU.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Aran-tm"><img src="https://avatars.githubusercontent.com/u/113542332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aran-tm"><b>Aran</b></a><br><sub>&#64;Aran-tm</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>218</b></td>
 <td align="right">32</td>
 <td><sub>Habana</sub></td>
 </tr>
@@ -282,17 +282,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/AlexSanchez-bit"><img src="https://avatars.githubusercontent.com/u/67154693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexSanchez-bit"><b>Alex Sánchez</b></a><br><sub>&#64;AlexSanchez-bit</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">40</td>
-<td><sub>Havana Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/DevWolf31"><img src="https://avatars.githubusercontent.com/u/88561321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevWolf31"><b>DEV WOLF</b></a><br><sub>&#64;DevWolf31</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">5</td>
 <td><sub>Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/AlexSanchez-bit"><img src="https://avatars.githubusercontent.com/u/67154693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexSanchez-bit"><b>Alex Sánchez</b></a><br><sub>&#64;AlexSanchez-bit</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">41</td>
+<td><sub>Havana Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -926,17 +926,17 @@
 </tr>
 <tr>
 <td align="right">130</td>
+<td><a href="https://github.com/drenepiedra"><img src="https://avatars.githubusercontent.com/u/209814436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drenepiedra"><b>Dann</b></a><br><sub>&#64;drenepiedra</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">45</td>
+<td><sub>La Habana,Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">131</td>
 <td><a href="https://github.com/frankperez-github"><img src="https://avatars.githubusercontent.com/u/82460793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frankperez-github"><b>Frank Pérez Fleita</b></a><br><sub>&#64;frankperez-github</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">45</td>
 <td><sub>Havana, Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">131</td>
-<td><a href="https://github.com/drenepiedra"><img src="https://avatars.githubusercontent.com/u/209814436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drenepiedra"><b>Dann</b></a><br><sub>&#64;drenepiedra</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">41</td>
-<td><sub>La Habana,Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">132</td>

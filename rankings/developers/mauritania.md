@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **365** | 01 Dec 2026 | <a href="../../data/developers/MR.json">JSON</a> |
+| 🟡 Provisional | **365** | 02 Dec 2026 | <a href="../../data/developers/MR.json">JSON</a> |
 
 </div>
 

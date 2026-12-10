@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 06 Dec 2026 | <a href="../data/OM.json">JSON</a> |
+| 🟡 Provisional | **19** | 07 Dec 2026 | <a href="../data/OM.json">JSON</a> |
 
 </div>
 
@@ -147,6 +147,13 @@
 <td align="right">11</td>
 <td>Jupyter Notebook</td>
 </tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/HPouyanmehr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HPouyanmehr/mui-markdown"><b>HPouyanmehr/mui-markdown</b></a><br><sub>mui-markdown helps you render MD/MDX files with MUI components.</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">17</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -155,8 +162,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 92 stars; 18 attributed candidates are tracked.
-- **Location discovery:** term 0 of 41 in round 1.
+- **Cutoff:** the last listed repository has 87 stars; 19 attributed candidates are tracked.
+- **Location discovery:** term 0 of 46 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

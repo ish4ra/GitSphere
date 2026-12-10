@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 02 Dec 2026 | <a href="../../data/contributors/KM.json">JSON</a> |
+| 🟡 Provisional | **24** | 03 Dec 2026 | <a href="../../data/contributors/KM.json">JSON</a> |
 
 </div>
 

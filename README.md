@@ -27,7 +27,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>10,130 repositories ranked · 207 countries with results</sub>
+<sub>10,213 repositories ranked · 207 countries with results</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="./rankings/developers/README.md">
@@ -39,7 +39,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/developers/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>115,007 developers ranked · 250 countries with results</sub>
+<sub>115,395 developers ranked · 250 countries with results</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="./rankings/contributors/README.md">
@@ -51,14 +51,14 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/contributors/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>23,135 contributors ranked · 250 countries with results</sub>
+<sub>23,323 contributors ranked · 250 countries with results</sub>
 </td>
 </tr>
 </table>
 
 <div align="center">
 
-<sub>Last successful refresh <b>06 Dec 2026</b> · ⚠️ latest run made no progress (health:repositories-cycle-overdue: cycle 1 has run 17 days without completing) · 250 countries and territories · Star scan verified to <b>89★</b> · Follower scan verified to <b>100</b></sub>
+<sub>Last successful refresh <b>06 Dec 2026</b> · ⚠️ latest run made no progress (health:repositories-cycle-overdue: cycle 1 has run 17 days without completing) · 250 countries and territories · Star scan verified to <b>86★</b> · Follower scan verified to <b>100</b></sub>
 
 </div>
 
@@ -66,9 +66,9 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 
 | Ranking | 🟢 Published | 🟡 Provisional | 🔵 Building | 🟠 Stale | ⚪ No attributable results | 🔴 Blocked | Total |
 | :-- | --: | --: | --: | --: | --: | --: | --: |
-| Top Repositories | 78 | 129 | 35 | 0 | 8 | 0 | 250 |
-| Top Developers | 30 | 220 | 0 | 0 | 0 | 0 | 250 |
-| Top Contributors | 13 | 46 | 0 | 191 | 0 | 0 | 250 |
+| Top Repositories | 78 | 129 | 33 | 0 | 10 | 0 | 250 |
+| Top Developers | 32 | 218 | 0 | 0 | 0 | 0 | 250 |
+| Top Contributors | 15 | 43 | 0 | 192 | 0 | 0 | 250 |
 
 Every country has exactly one status per ranking. **Published** means coverage was established by the scans; **Provisional** rankings are verified results while deeper discovery continues. Nothing is presented as complete unless the scan establishes it.
 

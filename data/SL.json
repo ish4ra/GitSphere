@@ -5,12 +5,12 @@
 "country": {"code":"SL","name":"Sierra Leone","slug":"sierra-leone"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":132,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":68,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":69,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":132,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":68,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":69,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxOTM4ODUxNg==","name":"homepage","nameWithOwner":"gokoururi/homepage","url":"https://github.com/gokoururi/homepage","description":"Cute girls doing cute things (on my homepage)","stars":132,"forks":45,"primaryLanguage":"CSS","license":{"spdxId":"NOASSERTION"},"createdAt":"2014-05-02T21:02:28Z","pushedAt":"2015-01-10T16:17:19Z","archived":false,"owner":{"login":"gokoururi","name":"Gokou Ruri","type":"User","url":"https://github.com/gokoururi","location":"Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"}
 ],
-"contentHash": "13bce1ddc80637d5",
-"updatedAt": "2026-12-09T11:55:56.258Z",
+"contentHash": "8e5d1b3d980d64a5",
+"updatedAt": "2026-12-10T03:40:45.459Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-09T11:55:56.258Z"
+"generatedAt": "2026-12-10T03:40:45.459Z"
 }

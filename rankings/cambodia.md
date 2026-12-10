@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 06 Dec 2026 | <a href="../data/KH.json">JSON</a> |
+| 🟡 Provisional | **42** | 07 Dec 2026 | <a href="../data/KH.json">JSON</a> |
 
 </div>
 
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/newVkDing2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newVkDing2/coinc"><b>newVkDing2/coinc</b></a><br><sub>开源数字货币合约交易所，基于Java开发的比特币交易所 &#124; BTC交易所 &#124; ETH交易所 &#124; 数字货币交易所 &#124; 交易平台。本项目有完整的源码（app 源码）（管理台源码）（PC官网源码）后端Java，前端Vue开源项目仅供学习参考，请…</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">36</td>
 <td>Java</td>
 </tr>
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/seanghay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seanghay/awesome-khmer-language"><b>seanghay/awesome-khmer-language</b></a><br><sub>A large collection of Khmer language resources. Khmer is a language used by Cambodia.</sub></td>
-<td align="right"><b>210</b></td>
-<td align="right">44</td>
+<td align="right"><b>211</b></td>
+<td align="right">45</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -287,6 +287,34 @@
 <td align="right">30</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/rohKane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohKane/Kane-qb-hud-Nopixel-4.0-inspired"><b>rohKane/Kane-qb-hud-Nopixel-4.0-inspired</b></a><br><sub>This is a Heavily edited of QBCore Hud by kane into Nopixel 4.0 inspired design with manual transmission.</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">48</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/java-ui-dashboard-001"><b>DJ-Raven/java-ui-dashboard-001</b></a><br><sub>java swing ui design</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">42</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/HeroSony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeroSony/crud-vuejs"><b>HeroSony/crud-vuejs</b></a><br><sub>Insert, update, delete by Vue JS</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">55</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/swing-datetime-picker"><b>DJ-Raven/swing-datetime-picker</b></a><br><sub>Java swing flatlaf datetime picker</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">17</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -295,7 +323,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 88 stars; 38 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 85 stars; 42 attributed candidates are tracked.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

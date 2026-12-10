@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 06 Dec 2026 | <a href="../data/LB.json">JSON</a> |
+| 🟡 Provisional | **39** | 07 Dec 2026 | <a href="../data/LB.json">JSON</a> |
 
 </div>
 
@@ -31,15 +31,15 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/FouadRaheb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp"><b>FouadRaheb/Watusi-for-WhatsApp</b></a><br><sub>Your all-in-one tweak for WhatsApp Messenger!</sub></td>
-<td align="right"><b>2,037</b></td>
+<td align="right"><b>2,043</b></td>
 <td align="right">189</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/shahednasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahednasser/awesome-resources"><b>shahednasser/awesome-resources</b></a><br><sub>:sunglasses: List of helpful resources added by the community for the community!</sub></td>
-<td align="right"><b>1,975</b></td>
-<td align="right">617</td>
+<td align="right"><b>1,976</b></td>
+<td align="right">616</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/FouadRaheb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FouadRaheb/Regram-for-Instagram"><b>FouadRaheb/Regram-for-Instagram</b></a><br><sub>The all-in-one tweak for Instagram</sub></td>
-<td align="right"><b>418</b></td>
+<td align="right"><b>417</b></td>
 <td align="right">33</td>
 <td>—</td>
 </tr>
@@ -287,6 +287,13 @@
 <td align="right">11</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/Ahmed-GoCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahmed-GoCode/Quant-Edge-Indicators"><b>Ahmed-GoCode/Quant-Edge-Indicators</b></a><br><sub>⚡ A professional open-source algorithmic trading suite for TradingView. Features 16 Pine Script v6 strategies covering…</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">12</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -295,7 +302,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 88 stars; 38 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 85 stars; 39 attributed candidates are tracked.
 - 65 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

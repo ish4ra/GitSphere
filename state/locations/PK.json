@@ -1,14 +1,14 @@
 {
 "schemaVersion": 3,
 "country": "PK",
-"round": 1,
-"roundStartedAt": "2026-11-24T01:06:49.405Z",
-"terms": {"count":147,"fingerprint":"147:fade9596"},
+"round": 2,
+"roundStartedAt": "2026-12-10T03:12:46.830Z",
+"terms": {"count":147,"fingerprint":"147:ff96d1d5"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Pakistan","kind":"users","queue":[{"metric":[382,762],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,381],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:06:49.405Z","stats":{"splits":18,"leaves":17,"pages":18}},
+"active": {"term":"Pakistan","kind":"users","queue":[{"metric":[0,12500000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T03:12:46.830Z","stats":{"splits":3,"leaves":3,"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":36,"pages":18,"accounts":97},
-"updatedAt": "2026-11-24T01:06:49.405Z"
+"stats": {"requests":6,"pages":3,"accounts":0},
+"updatedAt": "2026-12-10T03:12:46.830Z"
 }

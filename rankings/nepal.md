@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/NP.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/NP.json">JSON</a> |
 
 </div>
 
@@ -31,42 +31,42 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/casualsnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casualsnek/waydroid_script"><b>casualsnek/waydroid&#95;script</b></a><br><sub>Python Script to add OpenGapps, Magisk, libhoudini translation library and libndk translation library to waydroid !</sub></td>
-<td align="right"><b>3,934</b></td>
-<td align="right">289</td>
+<td align="right"><b>3,938</b></td>
+<td align="right">290</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/casualsnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casualsnek/cassowary"><b>casualsnek/cassowary</b></a><br><sub>Run Windows Applications on Linux as if they are native, Use linux applications to launch files files located in window…</sub></td>
-<td align="right"><b>3,590</b></td>
+<td align="right"><b>3,588</b></td>
 <td align="right">104</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/codse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codse/animata"><b>codse/animata</b></a><br><sub>Bring your site to life with easy to use animation &amp; interaction code. Copy. Paste. Animate.</sub></td>
-<td align="right"><b>3,038</b></td>
-<td align="right">249</td>
+<td align="right"><b>3,043</b></td>
+<td align="right">250</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/erluxman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erluxman/awesomefluttertips"><b>erluxman/awesomefluttertips</b></a><br><sub>❤️ Awesome Flutter Tips and Tricks ❤️</sub></td>
-<td align="right"><b>2,930</b></td>
+<td align="right"><b>2,927</b></td>
 <td align="right">247</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/xandemon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xandemon/developer-icons"><b>xandemon/developer-icons</b></a><br><sub>A collection of well-optimized SVG tech logos for developers and designers—customizable, scalable, and free.</sub></td>
-<td align="right"><b>2,694</b></td>
-<td align="right">212</td>
+<td align="right"><b>2,695</b></td>
+<td align="right">214</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/prajwalch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prajwalch/TorrentSearch"><b>prajwalch/TorrentSearch</b></a><br><sub>An Android app for searching torrents across multiple providers with fast search speed, detailed results, and packed wi…</sub></td>
-<td align="right"><b>2,279</b></td>
+<td align="right"><b>2,284</b></td>
 <td align="right">78</td>
 <td>Kotlin</td>
 </tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/shishir0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shishir0x/GoogleUnlimited"><b>shishir0x/GoogleUnlimited</b></a><br><sub>Unlimited Google Photos auto-sync on Windows with Pixel original quality spoofing,native, portable, and zero-quota.</sub></td>
-<td align="right"><b>437</b></td>
+<td align="right"><b>440</b></td>
 <td align="right">71</td>
 <td>PowerShell</td>
 </tr>
@@ -207,7 +207,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/mesaugat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesaugat/tech-companies-in-nepal"><b>mesaugat/tech-companies-in-nepal</b></a><br><sub>List of tech companies based or working in Nepal. 🇳🇵</sub></td>
 <td align="right"><b>434</b></td>
-<td align="right">293</td>
+<td align="right">294</td>
 <td>—</td>
 </tr>
 <tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/sujit-baniya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sujit-baniya/fiber-boilerplate"><b>sujit-baniya/fiber-boilerplate</b></a><br><sub>This is the go boilerplate on the top of fiber web framework. With simple setup you can use many features out of the box</sub></td>
-<td align="right"><b>431</b></td>
+<td align="right"><b>432</b></td>
 <td align="right">52</td>
 <td>Go</td>
 </tr>
@@ -240,7 +240,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/sarbagyastha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarbagyastha/flutter_rating_bar"><b>sarbagyastha/flutter&#95;rating&#95;bar</b></a><br><sub>A simple ratingbar for flutter which also include a rating bar indicator, supporting any fraction of rating.</sub></td>
+<td><img src="https://github.com/sarbagyastha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarbagyastha/flutter_rating_bar"><b>sarbagyastha/flutter&#95;rating&#95;bar</b></a><br><sub>⭐ Customizable rating bar for Flutter: any fraction, any icon, shape or widget, Material 3 Expressive morphing shapes,…</sub></td>
 <td align="right"><b>419</b></td>
 <td align="right">117</td>
 <td>Dart</td>
@@ -450,36 +450,36 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><img src="https://github.com/rajendra7169.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rajendra7169/blazify"><b>rajendra7169/blazify</b></a><br><sub>Blazify. A free, open-source music player and YouTube Music client for Android: millions of songs, offline downloads, w…</sub></td>
+<td align="right"><b>244</b></td>
+<td align="right">13</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><img src="https://github.com/rubiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubiin/tsumiki"><b>rubiin/tsumiki</b></a><br><sub>modular panel written on fabric</sub></td>
 <td align="right"><b>239</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/sunil9813.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunil9813/Bonik-Ecommerice-Website-in-React"><b>sunil9813/Bonik-Ecommerice-Website-in-React</b></a></td>
 <td align="right"><b>238</b></td>
 <td align="right">237</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
-<td><img src="https://github.com/rajendra7169.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rajendra7169/blazify"><b>rajendra7169/blazify</b></a><br><sub>Blazify. A free, open-source music player and YouTube Music client for Android: millions of songs, offline downloads, w…</sub></td>
-<td align="right"><b>237</b></td>
-<td align="right">12</td>
-<td>Kotlin</td>
-</tr>
-<tr>
 <td align="right">65</td>
 <td><img src="https://github.com/susonthapa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/susonthapa/curved-bottom-navigation"><b>susonthapa/curved-bottom-navigation</b></a><br><sub>A simple bottom navigation with animating cut out</sub></td>
-<td align="right"><b>231</b></td>
+<td align="right"><b>232</b></td>
 <td align="right">49</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/neplextech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neplextech/vectorizer"><b>neplextech/vectorizer</b></a><br><sub>Fast JavaScript library to convert and optimize raster images to svg using vtracer</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">13</td>
 <td>Rust</td>
 </tr>
@@ -493,7 +493,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/milanaryal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanaryal/web-development-resources"><b>milanaryal/web-development-resources</b></a><br><sub>A list of open source front-end tools and resources for web designers and developers.</sub></td>
-<td align="right"><b>222</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">67</td>
 <td>—</td>
 </tr>
@@ -507,14 +507,14 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/Nabinji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nabinji/100-DaysOf-Futter"><b>Nabinji/100-DaysOf-Futter</b></a><br><sub>Flutter UI design, API, Animation, Firebase with video on Youtube.</sub></td>
-<td align="right"><b>211</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">143</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/dhakalnirajan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhakalnirajan/Books-Collection"><b>dhakalnirajan/Books-Collection</b></a><br><sub>These are the collection of my books I read and my suggestions to others.</sub></td>
-<td align="right"><b>210</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">30</td>
 <td>—</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 155 stars; 150 attributed candidates are tracked.
-- 96 multi-repository owners are queued for expansion.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

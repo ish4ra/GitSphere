@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **72** | 06 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **77** | 06 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/AHEKOT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHEKOT/ComfyUI_VNCCS"><b>AHEKOT/ComfyUI&#95;VNCCS</b></a><br><sub>Visual Novel Character Creation Suite is a comprehensive tool for creating character sprites for visual novels. It allo…</sub></td>
-<td align="right"><b>1,824</b></td>
-<td align="right">122</td>
+<td align="right"><b>1,830</b></td>
+<td align="right">121</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/iota-uz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iota-uz/iota-sdk"><b>iota-uz/iota-sdk</b></a><br><sub>IOTA-SDK - is an open-source modular ERP. An alternative to SAP, Oracle, Odoo written in Go with modern look &amp; feel</sub></td>
-<td align="right"><b>488</b></td>
+<td align="right"><b>489</b></td>
 <td align="right">86</td>
 <td>Go</td>
 </tr>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/humanizer-ru"><b>smixs/humanizer-ru</b></a><br><sub>Skill для AI-агентов (Claude Code, Codex, OpenClaw, Hermes): убирает 37 признаков AI-генерации из русского текста и про…</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">40</td>
 <td>Python</td>
 </tr>
@@ -525,6 +525,41 @@
 <td align="right">1</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/AHEKOT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHEKOT/ComfyUI_HYWorld2"><b>AHEKOT/ComfyUI&#95;HYWorld2</b></a></td>
+<td align="right"><b>87</b></td>
+<td align="right">10</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/Erkinbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Erkinbek/bigtext"><b>Erkinbek/bigtext</b></a><br><sub>Free large file editor and log viewer for Windows, Linux and macOS. Opens, searches and edits 50 GB text, log, CSV and…</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">5</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/anvarnarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarnarz/algoritm-darslar"><b>anvarnarz/algoritm-darslar</b></a><br><sub>Ma&#39;lumotlar Tuzilmasi va Algoritmlar Draslari uchun kodlar</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">19</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/dwm-gruvbox"><b>Andrey0189/dwm-gruvbox</b></a><br><sub>My Gruvbox themed dwm configuration</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">11</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/professorDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/professorDeveloper/sozo-tv"><b>professorDeveloper/sozo-tv</b></a><br><sub>Sozo app for Tv</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">5</td>
+<td>Kotlin</td>
+</tr>
 </tbody>
 </table>
 
@@ -533,7 +568,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 88 stars; 72 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 85 stars; 77 attributed candidates are tracked.
 - 46 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

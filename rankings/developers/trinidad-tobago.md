@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **825** | 01 Dec 2026 | <a href="../../data/developers/TT.json">JSON</a> |
+| 🟡 Provisional | **825** | 02 Dec 2026 | <a href="../../data/developers/TT.json">JSON</a> |
 
 </div>
 
@@ -73,8 +73,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/matteing"><img src="https://avatars.githubusercontent.com/u/7959397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matteing"><b>Sergio Mattei</b></a><br><sub>&#64;matteing</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">125</td>
+<td align="right"><b>206</b></td>
+<td align="right">126</td>
 <td><sub>SFO</sub></td>
 </tr>
 <tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ArmstrongSubero"><img src="https://avatars.githubusercontent.com/u/24461182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArmstrongSubero"><b>Armstrong Subero</b></a><br><sub>&#64;ArmstrongSubero</sub></td>
-<td align="right"><b>80</b></td>
+<td align="right"><b>81</b></td>
 <td align="right">49</td>
 <td><sub>Moruga, Trinidad and Tobago</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/konakonee"><img src="https://avatars.githubusercontent.com/u/79860992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konakonee"><b>kona✦</b></a><br><sub>&#64;konakonee</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><sub>trinidad (trinidad &amp; tobago)</sub></td>
 </tr>
 <tr>

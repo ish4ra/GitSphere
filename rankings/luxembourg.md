@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/LU.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/LU.json">JSON</a> |
 
 </div>
 
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/ddns-updater"><b>qdm12/ddns-updater</b></a><br><sub>Container to update DNS records periodically with WebUI for many DNS providers</sub></td>
-<td align="right"><b>3,306</b></td>
+<td align="right"><b>3,308</b></td>
 <td align="right">289</td>
 <td>Go</td>
 </tr>
@@ -233,17 +233,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/barnumbirr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barnumbirr/coinmarketcap"><b>barnumbirr/coinmarketcap</b></a> <sub>archived</sub><br><sub>A python wrapper around the https://coinmarketcap.com API.</sub></td>
-<td align="right"><b>432</b></td>
-<td align="right">105</td>
-<td>Python</td>
+<td><img src="https://github.com/SvenGDK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SvenGDK/PS-Multi-Tools"><b>SvenGDK/PS-Multi-Tools</b></a><br><sub>Backup manager with utilities for PS1, PS2, PSX (DVR), PS3, PS4, PS5, PSP &amp; PS Vita, containing downloads for homebrew,…</sub></td>
+<td align="right"><b>434</b></td>
+<td align="right">30</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/SvenGDK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SvenGDK/PS-Multi-Tools"><b>SvenGDK/PS-Multi-Tools</b></a><br><sub>Backup manager with utilities for PS1, PS2, PSX (DVR), PS3, PS4, PS5, PSP &amp; PS Vita, containing downloads for homebrew,…</sub></td>
+<td><img src="https://github.com/barnumbirr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barnumbirr/coinmarketcap"><b>barnumbirr/coinmarketcap</b></a> <sub>archived</sub><br><sub>A python wrapper around the https://coinmarketcap.com API.</sub></td>
 <td align="right"><b>432</b></td>
-<td align="right">30</td>
-<td>C#</td>
+<td align="right">104</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -493,7 +493,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/latexdevcontainer"><b>qdm12/latexdevcontainer</b></a><br><sub>LaTeX development container for Visual Studio Code Remote Containers Development</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">45</td>
 <td>Dockerfile</td>
 </tr>
@@ -506,30 +506,30 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/Deadlyelder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Deadlyelder/Tools-for-Cryptanalysis"><b>Deadlyelder/Tools-for-Cryptanalysis</b></a><br><sub>A repository that aims to provide tools for cryptography and cryptanalysis</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">51</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/zhiqiangzhongddu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhiqiangzhongddu/Data-Science-Interview-Questions-and-Answers-General-"><b>zhiqiangzhongddu/Data-Science-Interview-Questions-and-Answers-General-</b></a><br><sub>Data Science Questions and Answers (General) for beginner</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">92</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/Deadlyelder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Deadlyelder/Tools-for-Cryptanalysis"><b>Deadlyelder/Tools-for-Cryptanalysis</b></a><br><sub>A repository that aims to provide tools for cryptography and cryptanalysis</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">51</td>
-<td>HTML</td>
-</tr>
-<tr>
 <td align="right">72</td>
-<td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/space_robotics_bench"><b>AndrejOrsula/space&#95;robotics&#95;bench</b></a><br><sub>Robot Learning Beyond Earth</sub></td>
+<td><img src="https://github.com/BESSER-PEARL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BESSER-PEARL/BESSER"><b>BESSER-PEARL/BESSER</b></a><br><sub>Reliable agentic development combining low-code and AI. Built with Python. Create your UML models or describe your app.…</sub></td>
 <td align="right"><b>220</b></td>
-<td align="right">31</td>
+<td align="right">45</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/BESSER-PEARL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BESSER-PEARL/BESSER"><b>BESSER-PEARL/BESSER</b></a><br><sub>Reliable agentic development combining low-code and AI. Built with Python. Create your UML models or describe your app.…</sub></td>
-<td align="right"><b>218</b></td>
-<td align="right">45</td>
+<td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/space_robotics_bench"><b>AndrejOrsula/space&#95;robotics&#95;bench</b></a><br><sub>Robot Learning Beyond Earth</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">31</td>
 <td>Python</td>
 </tr>
 <tr>

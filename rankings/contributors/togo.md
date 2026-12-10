@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **117** | 22 Nov 2026 | <a href="../../data/contributors/TG.json">JSON</a> |
+| 🟠 Stale | **118** | 22 Nov 2026 | <a href="../../data/contributors/TG.json">JSON</a> |
 
 </div>
 
@@ -997,6 +997,15 @@
 </tr>
 <tr>
 <td align="right">109</td>
+<td><a href="https://github.com/marcusholloway17"><img src="https://avatars.githubusercontent.com/u/48413539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcusholloway17"><b>Marcus</b></a><br><sub>&#64;marcusholloway17 · 7 followers</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">110</td>
 <td><a href="https://github.com/nimondo"><img src="https://avatars.githubusercontent.com/u/48599831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nimondo"><b>Nimondo</b></a><br><sub>&#64;nimondo · 5 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -1005,7 +1014,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">110</td>
+<td align="right">111</td>
 <td><a href="https://github.com/tiger-githubb"><img src="https://avatars.githubusercontent.com/u/98205891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiger-githubb"><b>KARBOU Aristide</b></a><br><sub>&#64;tiger-githubb · 23 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -1014,7 +1023,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><a href="https://github.com/MarcelAleza1"><img src="https://avatars.githubusercontent.com/u/44221683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcelAleza1"><b>Mazi Essoloani Aleza</b></a><br><sub>&#64;MarcelAleza1 · 14 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -1023,7 +1032,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><a href="https://github.com/sewonou"><img src="https://avatars.githubusercontent.com/u/34137169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sewonou"><b>Sewonou Lokossou</b></a><br><sub>&#64;sewonou · 7 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -1032,7 +1041,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><a href="https://github.com/kosher9"><img src="https://avatars.githubusercontent.com/u/34873327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kosher9"><b>Cédric Kossi</b></a><br><sub>&#64;kosher9 · 43 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -1041,7 +1050,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">114</td>
+<td align="right">115</td>
 <td><a href="https://github.com/knsamati"><img src="https://avatars.githubusercontent.com/u/11072789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knsamati"><b>Komlan Nouwokpo Samati</b></a><br><sub>&#64;knsamati · 26 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1050,7 +1059,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">115</td>
+<td align="right">116</td>
 <td><a href="https://github.com/DibeRebecca"><img src="https://avatars.githubusercontent.com/u/56256658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DibeRebecca"><b>TABOUKOUNA Rebecca</b></a><br><sub>&#64;DibeRebecca · 14 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1059,7 +1068,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">116</td>
+<td align="right">117</td>
 <td><a href="https://github.com/wisdomtohe"><img src="https://avatars.githubusercontent.com/u/38359803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wisdomtohe"><b>Wisdom TOHE</b></a><br><sub>&#64;wisdomtohe · 9 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1068,7 +1077,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">117</td>
+<td align="right">118</td>
 <td><a href="https://github.com/Godwinh19"><img src="https://avatars.githubusercontent.com/u/51889272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Godwinh19"><b>Godwin H</b></a><br><sub>&#64;Godwinh19 · 8 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1083,7 +1092,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 140 of 398 discovered developers (258 awaiting measurement).
+- **Measured:** 141 of 398 discovered developers (257 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 37 in round 1.

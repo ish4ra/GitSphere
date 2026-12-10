@@ -87,56 +87,56 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/zakirullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirullin/files.md"><b>zakirullin/files.md</b></a><br><sub>🌱 Private, quiet space for thinking. Simple app for .md files.</sub></td>
-<td align="right"><b>4,201</b></td>
-<td align="right">220</td>
+<td align="right"><b>4,204</b></td>
+<td align="right">221</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/TrustTunnel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TrustTunnel/TrustTunnel"><b>TrustTunnel/TrustTunnel</b></a><br><sub>Modern, fast and obfuscated VPN protocol</sub></td>
-<td align="right"><b>3,652</b></td>
-<td align="right">257</td>
+<td align="right"><b>3,653</b></td>
+<td align="right">262</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/dnsproxy"><b>AdguardTeam/dnsproxy</b></a><br><sub>Simple DNS proxy with DoH, DoT, DoQ and DNSCrypt support</sub></td>
-<td align="right"><b>3,427</b></td>
+<td align="right"><b>3,431</b></td>
 <td align="right">351</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/pikvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pikvm/ustreamer"><b>pikvm/ustreamer</b></a><br><sub>µStreamer - Lightweight and fast MJPEG-HTTP streamer</sub></td>
-<td align="right"><b>2,048</b></td>
-<td align="right">289</td>
+<td align="right"><b>2,049</b></td>
+<td align="right">288</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForAndroid"><b>AdguardTeam/AdguardForAndroid</b></a><br><sub>Open bug tracker for Android version of AdGuard.</sub></td>
-<td align="right"><b>1,986</b></td>
-<td align="right">121</td>
+<td align="right"><b>1,990</b></td>
+<td align="right">123</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/GreenmaskIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GreenmaskIO/greenmask"><b>GreenmaskIO/greenmask</b></a><br><sub>Database anonymization and test data management</sub></td>
-<td align="right"><b>1,820</b></td>
+<td align="right"><b>1,821</b></td>
 <td align="right">89</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForiOS"><b>AdguardTeam/AdguardForiOS</b></a><br><sub>The most advanced ad blocker for iOS</sub></td>
-<td align="right"><b>1,733</b></td>
-<td align="right">250</td>
+<td align="right"><b>1,734</b></td>
+<td align="right">253</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/goaop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goaop/framework"><b>goaop/framework</b></a><br><sub>:gem: Go! AOP PHP - modern declarative behaviour framework for the new level of software development</sub></td>
-<td align="right"><b>1,678</b></td>
+<td align="right"><b>1,677</b></td>
 <td align="right">166</td>
 <td>PHP</td>
 </tr>
@@ -444,21 +444,21 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/alexanderskulikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts"><b>alexanderskulikov/discrete-math-python-scripts</b></a><br><sub>Python code snippets from Discrete Mathematics for Computer Science specialization at Coursera</sub></td>
-<td align="right"><b>465</b></td>
+<td align="right"><b>464</b></td>
 <td align="right">175</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/blackhatethicalhacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackhatethicalhacking/DDoSlayer"><b>blackhatethicalhacking/DDoSlayer</b></a><br><sub>An Advanced Layer 7 DDoS tool, Able to bypass CF and offers various DoS Techniques</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>464</b></td>
 <td align="right">102</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/lisachenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lisachenko/z-engine"><b>lisachenko/z-engine</b></a><br><sub>:zap: PHP Engine Direct API</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>464</b></td>
 <td align="right">24</td>
 <td>C</td>
 </tr>
@@ -472,7 +472,7 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/Xiaohan-Chen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xiaohan-Chen/bear_fault_diagnosis"><b>Xiaohan-Chen/bear&#95;fault&#95;diagnosis</b></a><br><sub>Bearing fault diagnosis model based on MCNN-LSTM</sub></td>
-<td align="right"><b>453</b></td>
+<td align="right"><b>454</b></td>
 <td align="right">53</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -501,13 +501,13 @@
 <td align="right">69</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/adguardcert"><b>AdguardTeam/adguardcert</b></a><br><sub>Magisk module that allows using AdGuard&#39;s HTTPS filtering for all apps</sub></td>
 <td align="right"><b>431</b></td>
-<td align="right">36</td>
+<td align="right">37</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/HostlistsRegistry"><b>AdguardTeam/HostlistsRegistry</b></a><br><sub>Known hosts blocklists that are made available to the users of AdGuard products</sub></td>
-<td align="right"><b>425</b></td>
+<td align="right"><b>426</b></td>
 <td align="right">115</td>
 <td>JavaScript</td>
 </tr>

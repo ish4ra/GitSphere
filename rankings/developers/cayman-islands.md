@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **287** | 01 Dec 2026 | <a href="../../data/developers/KY.json">JSON</a> |
+| 🟡 Provisional | **287** | 02 Dec 2026 | <a href="../../data/developers/KY.json">JSON</a> |
 
 </div>
 
@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/SuperMohit"><img src="https://avatars.githubusercontent.com/u/7871501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SuperMohit"><b>Mohit Talniya</b></a><br><sub>&#64;SuperMohit</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">277</td>
+<td align="right">278</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>

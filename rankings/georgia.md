@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/GE.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/GE.json">JSON</a> |
 
 </div>
 
@@ -45,28 +45,28 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/php-developer-roadmap"><b>thecodeholic/php-developer-roadmap</b></a><br><sub>This is PHP Developer Roadmap</sub></td>
-<td align="right"><b>3,642</b></td>
+<td align="right"><b>3,643</b></td>
 <td align="right">748</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/samgozman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samgozman/YoptaScript"><b>samgozman/YoptaScript</b></a><br><sub>Joke programming language for &#39;gopniks&#39; in Russia. Back from 2016!</sub></td>
-<td align="right"><b>2,258</b></td>
+<td align="right"><b>2,259</b></td>
 <td align="right">104</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/malbiruk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malbiruk/driftwm"><b>malbiruk/driftwm</b></a><br><sub>A trackpad-first infinite canvas Wayland compositor.</sub></td>
-<td align="right"><b>1,966</b></td>
+<td align="right"><b>1,980</b></td>
 <td align="right">86</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Stichoza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stichoza/google-translate-php"><b>Stichoza/google-translate-php</b></a><br><sub>🔤 Free Google Translate API PHP Package. Translates totally free of charge.</sub></td>
-<td align="right"><b>1,942</b></td>
+<td align="right"><b>1,941</b></td>
 <td align="right">382</td>
 <td>PHP</td>
 </tr>
@@ -79,24 +79,24 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/ViktorUJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViktorUJ/cks"><b>ViktorUJ/cks</b></a><br><sub>Open-source Platform for learning kubernetes and aws eks and preparation for for Certified Kubernetes exams (CKA ,CKS ,…</sub></td>
-<td align="right"><b>1,710</b></td>
-<td align="right">343</td>
-<td>Shell</td>
+<td><img src="https://github.com/Paxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paxa/postbird"><b>Paxa/postbird</b></a><br><sub>Open source PostgreSQL GUI client for macOS, Linux and Windows</sub></td>
+<td align="right"><b>1,716</b></td>
+<td align="right">131</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
+<td><img src="https://github.com/ViktorUJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViktorUJ/cks"><b>ViktorUJ/cks</b></a><br><sub>Open-source Platform for learning kubernetes and aws eks and preparation for for Certified Kubernetes exams (CKA ,CKS ,…</sub></td>
+<td align="right"><b>1,711</b></td>
+<td align="right">345</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><img src="https://github.com/n7olkachev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n7olkachev/imgdiff"><b>n7olkachev/imgdiff</b></a><br><sub>Faster than the fastest in the world pixel-by-pixel image difference tool.</sub></td>
 <td align="right"><b>1,700</b></td>
 <td align="right">69</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><img src="https://github.com/Paxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paxa/postbird"><b>Paxa/postbird</b></a><br><sub>Open source PostgreSQL GUI client for macOS, Linux and Windows</sub></td>
-<td align="right"><b>1,643</b></td>
-<td align="right">129</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -283,15 +283,15 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/DZakh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DZakh/sury"><b>DZakh/sury</b></a><br><sub>🧬 Schema for everything - faster than hand-written code.</sub></td>
-<td align="right"><b>494</b></td>
+<td align="right"><b>495</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Babunashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Babunashvili/Books-To-Read-Before-You-Die"><b>Babunashvili/Books-To-Read-Before-You-Die</b></a></td>
-<td align="right"><b>477</b></td>
-<td align="right">182</td>
+<td align="right"><b>478</b></td>
+<td align="right">183</td>
 <td>—</td>
 </tr>
 <tr>
@@ -311,8 +311,8 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/H2xDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/H2xDev/GodotVMF"><b>H2xDev/GodotVMF</b></a><br><sub>Run Valve Hammer (VMF) maps in Godot Engine</sub></td>
-<td align="right"><b>421</b></td>
-<td align="right">17</td>
+<td align="right"><b>423</b></td>
+<td align="right">18</td>
 <td>GDScript</td>
 </tr>
 <tr>
@@ -583,24 +583,24 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/Pronexsteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pronexsteam/deviload"><b>Pronexsteam/deviload</b></a><br><sub>Free desktop app for music and video. Devil Music: a full player for the YouTube Music catalog and your own files, with…</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">18</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/dgk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dgk/django-business-logic"><b>dgk/django-business-logic</b></a><br><sub>Visual DSL framework for django</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">40</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/php-crash-course-2020"><b>thecodeholic/php-crash-course-2020</b></a></td>
 <td align="right"><b>234</b></td>
 <td align="right">224</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/Pronexsteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pronexsteam/deviload"><b>Pronexsteam/deviload</b></a><br><sub>Free desktop app for music and video. Devil Music: a full player for the YouTube Music catalog and your own files, with…</sub></td>
-<td align="right"><b>233</b></td>
-<td align="right">18</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -641,7 +641,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/fest"><b>DimiMikadze/fest</b></a><br><sub>SaaS boilerplate built with Node.js &amp; React.</sub></td>
 <td align="right"><b>208</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>

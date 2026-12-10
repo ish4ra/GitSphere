@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 06 Dec 2026 | <a href="../data/GY.json">JSON</a> |
+| 🟡 Provisional | **5** | 07 Dec 2026 | <a href="../data/GY.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/LUCKYS1NGHH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LUCKYS1NGHH/ChillPill-Shell"><b>LUCKYS1NGHH/ChillPill-Shell</b></a><br><sub>A Lightweight and feature-rich dynamic pill bar made for No Dedicated GPU machines for Hyprland</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">26</td>
 <td>QML</td>
 </tr>
@@ -49,6 +49,13 @@
 <td align="right">16</td>
 <td>Liquid</td>
 </tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/vrudikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vrudikov/typescript-rest-boilerplate"><b>vrudikov/typescript-rest-boilerplate</b></a><br><sub>Boilerplate project for awesome typescript-rest(https://github.com/thiagobustamante/typescript-rest) library</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">47</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -57,7 +64,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 149 stars; 4 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 86 stars; 5 attributed candidates are tracked.
 - 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

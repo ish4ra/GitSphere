@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 06 Dec 2026 | <a href="../data/BM.json">JSON</a> |
+| 🟡 Provisional | **15** | 07 Dec 2026 | <a href="../data/BM.json">JSON</a> |
 
 </div>
 
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/kWSL"><b>DesktopECHO/kWSL</b></a><br><sub>KDE Neon 6.0 installer for WSL1 or WSL2.</sub></td>
-<td align="right"><b>207</b></td>
+<td align="right"><b>206</b></td>
 <td align="right">50</td>
 <td>Batchfile</td>
 </tr>

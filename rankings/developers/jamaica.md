@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **417** | 01 Dec 2026 | <a href="../../data/developers/JM.json">JSON</a> |
+| 🟡 Provisional | **417** | 02 Dec 2026 | <a href="../../data/developers/JM.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/Gr1mmie"><img src="https://avatars.githubusercontent.com/u/57014148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gr1mmie"><b>Grimmie</b></a><br><sub>&#64;Gr1mmie</sub></td>
-<td align="right"><b>666</b></td>
+<td align="right"><b>667</b></td>
 <td align="right">23</td>
 <td><sub>Elysium, First Low Orbit Station</sub></td>
 </tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/erskingardner"><img src="https://avatars.githubusercontent.com/u/202880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erskingardner"><b>JeffG</b></a><br><sub>&#64;erskingardner</sub></td>
-<td align="right"><b>291</b></td>
+<td align="right"><b>290</b></td>
 <td align="right">56</td>
 <td><sub>The alps</sub></td>
 </tr>

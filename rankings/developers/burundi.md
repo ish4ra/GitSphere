@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **592** | 01 Dec 2026 | <a href="../../data/developers/BI.json">JSON</a> |
+| 🟡 Provisional | **592** | 02 Dec 2026 | <a href="../../data/developers/BI.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/liberatricebaizer"><img src="https://avatars.githubusercontent.com/u/92096502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liberatricebaizer"><b>liberatrice bayizere</b></a><br><sub>&#64;liberatricebaizer</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>201</b></td>
 <td align="right">19</td>
 <td><sub>Bujumbura Burundi</sub></td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/INGANZAMARUMPU"><img src="https://avatars.githubusercontent.com/u/38755447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/INGANZAMARUMPU"><b>NKURUNZIZA</b></a><br><sub>&#64;INGANZAMARUMPU</sub></td>
-<td align="right"><b>74</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">91</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
@@ -317,24 +317,24 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/kitarabudju4-prog"><img src="https://avatars.githubusercontent.com/u/229487270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kitarabudju4-prog"><b>kitara budju</b></a><br><sub>&#64;kitarabudju4-prog</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">10</td>
+<td><sub>Bujumbura</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/ChrispinMk"><img src="https://avatars.githubusercontent.com/u/114681383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrispinMk"><b>Chrispin Mkangya</b></a><br><sub>&#64;ChrispinMk</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">9</td>
 <td><sub>burundi/kamenge/mirango</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Ildephonse-Mwene"><img src="https://avatars.githubusercontent.com/u/114442781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ildephonse-Mwene"><b>Idé Mwenebitu</b></a><br><sub>&#64;Ildephonse-Mwene</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/kitarabudju4-prog"><img src="https://avatars.githubusercontent.com/u/229487270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kitarabudju4-prog"><b>kitara budju</b></a><br><sub>&#64;kitarabudju4-prog</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">10</td>
-<td><sub>Bujumbura</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>

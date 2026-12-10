@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 02 Dec 2026 | <a href="../../data/contributors/VI.json">JSON</a> |
+| 🟡 Provisional | **14** | 03 Dec 2026 | <a href="../../data/contributors/VI.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>02 Dec 2025</b> to <b>02 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>10 Dec 2025</b> to <b>10 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,9 +26,9 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/blakeg83"><img src="https://avatars.githubusercontent.com/u/12187927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blakeg83"><b>Blake Gauthier</b></a><br><sub>&#64;blakeg83 · 3 followers</sub></td>
-<td align="right"><b>666</b></td>
-<td align="right">572</td>
-<td align="right">93</td>
+<td align="right"><b>669</b></td>
+<td align="right">574</td>
+<td align="right">94</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

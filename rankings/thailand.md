@@ -88,21 +88,21 @@
 <td align="right">10</td>
 <td><img src="https://github.com/waf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waf/CSharpRepl"><b>waf/CSharpRepl</b></a><br><sub>A command line C# REPL with syntax highlighting – explore the language, libraries and nuget packages interactively.</sub></td>
 <td align="right"><b>3,370</b></td>
-<td align="right">125</td>
+<td align="right">126</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/plugin87.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plugin87/ux-ui-agent-skills"><b>plugin87/ux-ui-agent-skills</b></a><br><sub>Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 des…</sub></td>
-<td align="right"><b>3,290</b></td>
-<td align="right">320</td>
+<td align="right"><b>3,301</b></td>
+<td align="right">321</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/signintech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/signintech/gopdf"><b>signintech/gopdf</b></a><br><sub>A simple library for generating PDF written in Go lang</sub></td>
-<td align="right"><b>2,946</b></td>
-<td align="right">310</td>
+<td align="right"><b>2,948</b></td>
+<td align="right">311</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -115,29 +115,29 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/blutter"><b>worawit/blutter</b></a><br><sub>Flutter Mobile Application Reverse Engineering Tool</sub></td>
-<td align="right"><b>2,862</b></td>
-<td align="right">408</td>
+<td align="right"><b>2,868</b></td>
+<td align="right">410</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/insthync.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/insthync/awesome-unity3d"><b>insthync/awesome-unity3d</b></a><br><sub>A categorized collection of awesome opensource unity3d repos</sub></td>
-<td align="right"><b>2,754</b></td>
+<td align="right"><b>2,756</b></td>
 <td align="right">301</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/akexorcist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akexorcist/round-corner-progress-bar"><b>akexorcist/round-corner-progress-bar</b></a><br><sub>&#91;Android&#93; Round Corner Progress Bar Library for Android</sub></td>
-<td align="right"><b>2,607</b></td>
+<td align="right"><b>2,606</b></td>
 <td align="right">368</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/IlyaRice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IlyaRice/RAG-Challenge-2"><b>IlyaRice/RAG-Challenge-2</b></a><br><sub>Implementation of my RAG system that won all categories in Enterprise RAG Challenge 2</sub></td>
-<td align="right"><b>2,479</b></td>
-<td align="right">496</td>
+<td align="right"><b>2,482</b></td>
+<td align="right">498</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -164,15 +164,15 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/kittinan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kittinan/spotify-github-profile"><b>kittinan/spotify-github-profile</b></a><br><sub>Show your Spotify playing on your Github profile</sub></td>
-<td align="right"><b>2,294</b></td>
-<td align="right">893</td>
+<td align="right"><b>2,298</b></td>
+<td align="right">894</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/MS17-010"><b>worawit/MS17-010</b></a><br><sub>MS17-010</sub></td>
-<td align="right"><b>2,264</b></td>
-<td align="right">1,069</td>
+<td align="right"><b>2,265</b></td>
+<td align="right">1,070</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -185,28 +185,28 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/reverse-shell"><b>lukechilds/reverse-shell</b></a><br><sub>Reverse Shell as a Service</sub></td>
-<td align="right"><b>2,078</b></td>
-<td align="right">248</td>
+<td align="right"><b>2,079</b></td>
+<td align="right">249</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/dockerpi"><b>lukechilds/dockerpi</b></a><br><sub>A Virtualised Raspberry Pi inside a Docker image</sub></td>
 <td align="right"><b>2,045</b></td>
-<td align="right">217</td>
+<td align="right">216</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/JustFly1984.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JustFly1984/react-google-maps-api"><b>JustFly1984/react-google-maps-api</b></a><br><sub>React Google Maps API</sub></td>
-<td align="right"><b>1,978</b></td>
+<td align="right"><b>1,977</b></td>
 <td align="right">444</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Famolus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Famolus/awesome-sass"><b>Famolus/awesome-sass</b></a><br><sub>🎨 Curated list of awesome Sass and SCSS frameworks, libraries, style guides, articles, and resources.</sub></td>
-<td align="right"><b>1,902</b></td>
+<td align="right"><b>1,901</b></td>
 <td align="right">131</td>
 <td>—</td>
 </tr>
@@ -235,13 +235,13 @@
 <td align="right">31</td>
 <td><img src="https://github.com/mechaniac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mechaniac/Map-of-Javascript"><b>mechaniac/Map-of-Javascript</b></a><br><sub>Javascript on one sheet. (and one for algorithms)</sub></td>
 <td align="right"><b>1,698</b></td>
-<td align="right">144</td>
+<td align="right">143</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/dtinth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dtinth/superwhite"><b>dtinth/superwhite</b></a><br><sub>display a very bright white color on HDR-enabled displays</sub></td>
-<td align="right"><b>1,649</b></td>
+<td align="right"><b>1,648</b></td>
 <td align="right">32</td>
 <td>—</td>
 </tr>
@@ -249,7 +249,7 @@
 <td align="right">33</td>
 <td><img src="https://github.com/insthync.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/insthync/awesome-unreal"><b>insthync/awesome-unreal</b></a><br><sub>A categorized collection of awesome opensource Unreal Engine 4 and 5 repos</sub></td>
 <td align="right"><b>1,641</b></td>
-<td align="right">144</td>
+<td align="right">145</td>
 <td>—</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **56** | 06 Dec 2026 | <a href="../data/VE.json">JSON</a> |
+| 🟡 Provisional | **60** | 07 Dec 2026 | <a href="../data/VE.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/lsp-zero.nvim"><b>VonHeikemen/lsp-zero.nvim</b></a><br><sub>A starting point to setup some lsp related features in neovim.</sub></td>
-<td align="right"><b>3,959</b></td>
+<td align="right"><b>3,957</b></td>
 <td align="right">88</td>
 <td>Lua</td>
 </tr>
@@ -413,6 +413,34 @@
 <td align="right">63</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/GeorgeNava.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeorgeNava/phpwebsocket"><b>GeorgeNava/phpwebsocket</b></a><br><sub>PHP and WebSockets</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">43</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/alexcocopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexcocopro/solana-sniper-bot"><b>alexcocopro/solana-sniper-bot</b></a><br><sub>solana sniper bot for meme coins</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/headshot2017.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/headshot2017/3dpinball-nds"><b>headshot2017/3dpinball-nds</b></a><br><sub>Port of Space Cadet Pinball decompilation to Nintendo DS</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">2</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/danestves.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danestves/laravel-polar"><b>danestves/laravel-polar</b></a><br><sub>A package to easily integrate your Laravel application with Polar.sh.</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">13</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -421,8 +449,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 88 stars; 56 attributed candidates are tracked.
-- 36 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 85 stars; 60 attributed candidates are tracked.
+- 33 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

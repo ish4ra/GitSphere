@@ -745,7 +745,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/Muawia24"><img src="https://avatars.githubusercontent.com/u/121751565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muawia24"><b>Ahmed Muawia</b></a><br><sub>&#64;Muawia24 · 88 followers</sub></td>
+<td><a href="https://github.com/Muawia24"><img src="https://avatars.githubusercontent.com/u/121751565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muawia24"><b>Ahmed Muawia</b></a><br><sub>&#64;Muawia24 · 87 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td align="right">0</td>
@@ -939,7 +939,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 144 of 483 discovered developers (339 awaiting measurement).
+- **Measured:** 145 of 484 discovered developers (339 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 106 in round 1.

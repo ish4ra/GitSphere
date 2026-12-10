@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 06 Dec 2026 | <a href="../data/HN.json">JSON</a> |
+| 🟡 Provisional | **9** | 07 Dec 2026 | <a href="../data/HN.json">JSON</a> |
 
 </div>
 
@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/dansiegel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dansiegel/CodeGenHelpers"><b>dansiegel/CodeGenHelpers</b></a><br><sub>The CodeGenHelpers is meant to help anyone who is working on C# CodeGenerator</sub></td>
 <td align="right"><b>107</b></td>
-<td align="right">20</td>
+<td align="right">19</td>
 <td>C#</td>
 </tr>
 <tr>

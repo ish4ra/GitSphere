@@ -340,7 +340,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/sunnyforge"><img src="https://avatars.githubusercontent.com/u/34314456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunnyforge"><b>Dillon Witcher</b></a><br><sub>&#64;sunnyforge · 205 followers</sub></td>
+<td><a href="https://github.com/sunnyforge"><img src="https://avatars.githubusercontent.com/u/34314456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunnyforge"><b>Dillon Witcher</b></a><br><sub>&#64;sunnyforge · 209 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">14</td>
 <td align="right">6</td>
@@ -367,7 +367,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/tahirou-hama"><img src="https://avatars.githubusercontent.com/u/258407001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tahirou-hama"><b>Junior Full-Stack Developer &#124; React &#124; Node.js &#124; Express &#124; MySQL &#124; JavaScript</b></a><br><sub>&#64;tahirou-hama · 1 followers</sub></td>
+<td><a href="https://github.com/mouhamedsouleymane"><img src="https://avatars.githubusercontent.com/u/199851816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouhamedsouleymane"><b>Mouhamed MSI.Dev</b></a><br><sub>&#64;mouhamedsouleymane · 1 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">39</td>
 <td align="right">1</td>
@@ -376,7 +376,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/mouhamedsouleymane"><img src="https://avatars.githubusercontent.com/u/199851816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouhamedsouleymane"><b>Mouhamed MSI.Dev</b></a><br><sub>&#64;mouhamedsouleymane · 0 followers</sub></td>
+<td><a href="https://github.com/tahirou-hama"><img src="https://avatars.githubusercontent.com/u/258407001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tahirou-hama"><b>Junior Full-Stack Developer &#124; React &#124; Node.js &#124; Express &#124; MySQL &#124; JavaScript</b></a><br><sub>&#64;tahirou-hama · 1 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">39</td>
 <td align="right">1</td>
@@ -930,7 +930,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 149 of 412 discovered developers (263 awaiting measurement).
+- **Measured:** 150 of 412 discovered developers (262 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 13 of 65 in round 1.

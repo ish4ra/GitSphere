@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 06 Dec 2026 | <a href="../data/MN.json">JSON</a> |
+| 🟡 Provisional | **13** | 07 Dec 2026 | <a href="../data/MN.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/clearflask.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clearflask/clearflask"><b>clearflask/clearflask</b></a><br><sub>Listen to your users during product development with ClearFlask</sub></td>
-<td align="right"><b>454</b></td>
+<td align="right"><b>455</b></td>
 <td align="right">46</td>
 <td>Java</td>
 </tr>
@@ -121,7 +121,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 94 stars; 13 attributed candidates are tracked.
-- 19 multi-repository owners are queued for expansion.
+- 18 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

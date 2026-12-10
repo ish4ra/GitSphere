@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **434** | 01 Dec 2026 | <a href="../../data/developers/CV.json">JSON</a> |
+| 🟡 Provisional | **434** | 02 Dec 2026 | <a href="../../data/developers/CV.json">JSON</a> |
 
 </div>
 
@@ -86,22 +86,22 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/Dnuns"><img src="https://avatars.githubusercontent.com/u/51808846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dnuns"><b>David Nunes</b></a><br><sub>&#64;Dnuns</sub></td>
+<td align="right"><b>212</b></td>
+<td align="right">19</td>
+<td><sub>Cape Verde</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/Gonzih"><img src="https://avatars.githubusercontent.com/u/266275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gonzih"><b>Maksim Soltan</b></a><br><sub>&#64;Gonzih</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">453</td>
 <td><sub>SF, CA</sub></td>
 </tr>
 <tr>
-<td align="right">11</td>
-<td><a href="https://github.com/Dnuns"><img src="https://avatars.githubusercontent.com/u/51808846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dnuns"><b>David Nunes</b></a><br><sub>&#64;Dnuns</sub></td>
-<td align="right"><b>210</b></td>
-<td align="right">19</td>
-<td><sub>Cape Verde</sub></td>
-</tr>
-<tr>
 <td align="right">12</td>
 <td><a href="https://github.com/deveyNull"><img src="https://avatars.githubusercontent.com/u/9810527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deveyNull"><b>Dennis Devey</b></a><br><sub>&#64;deveyNull</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>195</b></td>
 <td align="right">47</td>
 <td><sub>Mo&#39; B</sub></td>
 </tr>
@@ -352,17 +352,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/anaximeno"><img src="https://avatars.githubusercontent.com/u/63073056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anaximeno"><b>Anaxímeno Brito</b></a><br><sub>&#64;anaximeno</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">82</td>
-<td><sub>Cabo Verde</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/Stivifortes"><img src="https://avatars.githubusercontent.com/u/48479009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stivifortes"><b>Stiven Fortes</b></a><br><sub>&#64;Stivifortes</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">62</td>
 <td><sub>Mindelo, Cabo Verde</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/anaximeno"><img src="https://avatars.githubusercontent.com/u/63073056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anaximeno"><b>Anaxímeno Brito</b></a><br><sub>&#64;anaximeno</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">54</td>
+<td><sub>Cabo Verde</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -970,7 +970,7 @@
 <td align="right">136</td>
 <td><a href="https://github.com/Leoxznn"><img src="https://avatars.githubusercontent.com/u/153086721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leoxznn"><b>Leonardo</b></a><br><sub>&#64;Leoxznn</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><sub>Mindelo, Cabo Verde</sub></td>
 </tr>
 <tr>

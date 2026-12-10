@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/HK.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/HK.json">JSON</a> |
 
 </div>
 
@@ -395,8 +395,8 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/elliothux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elliothux/open-compute"><b>elliothux/open-compute</b></a><br><sub>Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectoriz…</sub></td>
-<td align="right"><b>4,678</b></td>
-<td align="right">341</td>
+<td align="right"><b>4,669</b></td>
+<td align="right">338</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -436,43 +436,43 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/yusing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yusing/godoxy"><b>yusing/godoxy</b></a><br><sub>High-performance reverse proxy and container orchestrator for self-hosters</sub></td>
-<td align="right"><b>4,202</b></td>
-<td align="right">192</td>
-<td>Go</td>
+<td><img src="https://github.com/Javis603.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Javis603/token-monitor"><b>Javis603/token-monitor</b></a><br><sub>Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 56+ AI coding too…</sub></td>
+<td align="right"><b>4,244</b></td>
+<td align="right">411</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/yusing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yusing/godoxy"><b>yusing/godoxy</b></a><br><sub>High-performance reverse proxy and container orchestrator for self-hosters</sub></td>
+<td align="right"><b>4,202</b></td>
+<td align="right">190</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/Charmve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charmve/Surface-Defect-Detection"><b>Charmve/Surface-Defect-Detection</b></a><br><sub>📈 目前最大的工业缺陷检测数据库及论文集 Constantly summarizing open source dataset and critical papers in the field of surface defect res…</sub></td>
-<td align="right"><b>4,166</b></td>
+<td align="right"><b>4,169</b></td>
 <td align="right">614</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">62</td>
-<td><img src="https://github.com/Javis603.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Javis603/token-monitor"><b>Javis603/token-monitor</b></a><br><sub>Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 56+ AI coding too…</sub></td>
-<td align="right"><b>4,147</b></td>
-<td align="right">407</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">63</td>
 <td><img src="https://github.com/VectorSpaceLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VectorSpaceLab/OmniGen2"><b>VectorSpaceLab/OmniGen2</b></a><br><sub>OmniGen2: Exploration to Advanced Multimodal Generation. https://arxiv.org/abs/2506.18871</sub></td>
-<td align="right"><b>4,118</b></td>
+<td align="right"><b>4,120</b></td>
 <td align="right">40</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/cshum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cshum/imagor"><b>cshum/imagor</b></a><br><sub>Fast, secure image processing server and Go library, using libvips</sub></td>
-<td align="right"><b>4,071</b></td>
-<td align="right">181</td>
+<td align="right"><b>4,074</b></td>
+<td align="right">182</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/thebaselab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thebaselab/codeapp"><b>thebaselab/codeapp</b></a><br><sub>Building a full-fledged code editor for iPad</sub></td>
-<td align="right"><b>4,007</b></td>
+<td align="right"><b>4,009</b></td>
 <td align="right">403</td>
 <td>Swift</td>
 </tr>
@@ -500,7 +500,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/Paper2Slides"><b>HKUDS/Paper2Slides</b></a><br><sub>&quot;Paper2Slides: From Paper to Presentation in One Click&quot;</sub></td>
-<td align="right"><b>3,868</b></td>
+<td align="right"><b>3,874</b></td>
 <td align="right">478</td>
 <td>Python</td>
 </tr>
@@ -514,42 +514,42 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/juggleim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juggleim/im-server"><b>juggleim/im-server</b></a><br><sub>IM Chat, High-performance, scalable, self-hosted instant messaging server in Go — private chat, groups, chatrooms, WebS…</sub></td>
-<td align="right"><b>3,552</b></td>
-<td align="right">378</td>
+<td align="right"><b>3,555</b></td>
+<td align="right">379</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/VideoRAG"><b>HKUDS/VideoRAG</b></a><br><sub>&#91;KDD&#39;2026&#93; &quot;VideoRAG: Chat with Your Videos&quot;</sub></td>
-<td align="right"><b>3,539</b></td>
-<td align="right">495</td>
+<td align="right"><b>3,547</b></td>
+<td align="right">496</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/HKUST-Aerial-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUST-Aerial-Robotics/Fast-Planner"><b>HKUST-Aerial-Robotics/Fast-Planner</b></a><br><sub>A Robust and Efficient Trajectory Planner for Quadrotors</sub></td>
-<td align="right"><b>3,461</b></td>
-<td align="right">781</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><img src="https://github.com/wendy7756.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wendy7756/AI-Video-Transcriber"><b>wendy7756/AI-Video-Transcriber</b></a><br><sub>Transcribe and summarize videos and podcasts using AI. Open-source, multi-platform, and supports multiple languages.</sub></td>
-<td align="right"><b>3,459</b></td>
+<td align="right"><b>3,469</b></td>
 <td align="right">443</td>
 <td>Python</td>
 </tr>
 <tr>
+<td align="right">74</td>
+<td><img src="https://github.com/HKUST-Aerial-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUST-Aerial-Robotics/Fast-Planner"><b>HKUST-Aerial-Robotics/Fast-Planner</b></a><br><sub>A Robust and Efficient Trajectory Planner for Quadrotors</sub></td>
+<td align="right"><b>3,465</b></td>
+<td align="right">781</td>
+<td>C++</td>
+</tr>
+<tr>
 <td align="right">75</td>
 <td><img src="https://github.com/Icalingua-plus-plus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Icalingua-plus-plus/Icalingua-plus-plus"><b>Icalingua-plus-plus/Icalingua-plus-plus</b></a><br><sub>A client for QQ and more. :electron:</sub></td>
-<td align="right"><b>3,380</b></td>
+<td align="right"><b>3,378</b></td>
 <td align="right">189</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/hbb1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hbb1/2d-gaussian-splatting"><b>hbb1/2d-gaussian-splatting</b></a><br><sub>&#91;SIGGRAPH&#39;24&#93; 2D Gaussian Splatting for Geometrically Accurate Radiance Fields</sub></td>
-<td align="right"><b>3,353</b></td>
+<td align="right"><b>3,354</b></td>
 <td align="right">338</td>
 <td>Python</td>
 </tr>
@@ -557,7 +557,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/PixArt-alpha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PixArt-alpha/PixArt-alpha"><b>PixArt-alpha/PixArt-alpha</b></a><br><sub>PixArt-α: Fast Training of Diffusion Transformer for Photorealistic Text-to-Image Synthesis</sub></td>
 <td align="right"><b>3,319</b></td>
-<td align="right">197</td>
+<td align="right">198</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -570,15 +570,15 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/Akagi201.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akagi201/learning-cmake"><b>Akagi201/learning-cmake</b></a><br><sub>learning cmake</sub></td>
-<td align="right"><b>3,295</b></td>
+<td align="right"><b>3,296</b></td>
 <td align="right">774</td>
 <td>CMake</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/OpenDriveLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenDriveLab/AgiBot-World"><b>OpenDriveLab/AgiBot-World</b></a><br><sub>&#91;IROS 2025 Best Paper Award Finalist &amp; IEEE TRO 2026&#93; The Large-scale Manipulation Platform for Scalable and Intelligen…</sub></td>
-<td align="right"><b>3,233</b></td>
-<td align="right">222</td>
+<td align="right"><b>3,235</b></td>
+<td align="right">223</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -598,43 +598,43 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/eolinker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eolinker/goku_lite"><b>eolinker/goku&#95;lite</b></a><br><sub>A Powerful HTTP API Gateway in pure golang！Goku API Gateway （中文名：悟空 API 网关）是一个基于 Golang开发的微服务网关，能够实现高性能 HTTP API 转发、服务编…</sub></td>
-<td align="right"><b>3,118</b></td>
+<td align="right"><b>3,117</b></td>
 <td align="right">588</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/KOP-XIAO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KOP-XIAO/QuantumultX"><b>KOP-XIAO/QuantumultX</b></a></td>
-<td align="right"><b>3,021</b></td>
-<td align="right">636</td>
+<td align="right"><b>3,022</b></td>
+<td align="right">635</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/1Panel-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1Panel-dev/KubePi"><b>1Panel-dev/KubePi</b></a><br><sub>🚀 现代化、开源的 K8s 面板，1Panel 官方出品。</sub></td>
-<td align="right"><b>2,998</b></td>
+<td align="right"><b>3,000</b></td>
 <td align="right">375</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/dictcp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dictcp/awesome-git"><b>dictcp/awesome-git</b></a><br><sub>A curated list of amazingly awesome Git tools, resources and shiny things</sub></td>
-<td align="right"><b>2,985</b></td>
-<td align="right">527</td>
+<td align="right"><b>2,988</b></td>
+<td align="right">532</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/nextify-limited.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextify-limited/saasfly"><b>nextify-limited/saasfly</b></a><br><sub>Your Next SaaS Template or Boilerplate ! A magic trip start with &#96;bun create saasfly&#96; . The more stars, the more surpri…</sub></td>
-<td align="right"><b>2,966</b></td>
-<td align="right">431</td>
+<td align="right"><b>2,967</b></td>
+<td align="right">432</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/EnhancedJax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EnhancedJax/Bagels"><b>EnhancedJax/Bagels</b></a><br><sub>Powerful expense tracker that lives in your terminal.</sub></td>
-<td align="right"><b>2,953</b></td>
-<td align="right">110</td>
+<td align="right"><b>2,960</b></td>
+<td align="right">111</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -647,78 +647,78 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/Saiyan-World.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saiyan-World/goku"><b>Saiyan-World/goku</b></a><br><sub>&#91;CVPR2025 Highlight&#93; Video Generation Foundation Models: https://saiyan-world.github.io/goku/</sub></td>
-<td align="right"><b>2,909</b></td>
+<td align="right"><b>2,910</b></td>
 <td align="right">307</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/1Panel-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1Panel-dev/CordysCRM"><b>1Panel-dev/CordysCRM</b></a><br><sub>🔥 Cordys 是由飞致云匠心打造的新一代的开源 AI CRM 系统，深度融合信息化、数字化与智能化能力，支持私有化部署，全面保障企业数据安全与主权。</sub></td>
-<td align="right"><b>2,889</b></td>
-<td align="right">593</td>
+<td align="right"><b>2,893</b></td>
+<td align="right">595</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/Charmve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charmve/computer-vision-in-action"><b>Charmve/computer-vision-in-action</b></a><br><sub>A computer vision closed-loop learning platform where code can be run interactively online. 学习闭环《计算机视觉实战演练：算法与应用》中文电子书、…</sub></td>
 <td align="right"><b>2,875</b></td>
-<td align="right">403</td>
+<td align="right">402</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/nolangz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nolangz/pixel2motion"><b>nolangz/pixel2motion</b></a><br><sub>AI logo animation skill: turn raster logos into smooth SVG animation, animated HTML demos, GIF/video previews, and moti…</sub></td>
-<td align="right"><b>2,761</b></td>
-<td align="right">222</td>
+<td align="right"><b>2,782</b></td>
+<td align="right">223</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/AutoSwarm"><b>HKUDS/AutoSwarm</b></a><br><sub>AutoSwarm: Unify All Your Agents. Break Context Barriers. Watch Them Work Together for You.</sub></td>
+<td align="right"><b>2,754</b></td>
+<td align="right">458</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/YiChenCityU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YiChenCityU/Recent_SLAM_Research"><b>YiChenCityU/Recent&#95;SLAM&#95;Research</b></a><br><sub>Track Advancement of SLAM 跟踪SLAM前沿动态【2021 version】業務調整，暫停更新</sub></td>
 <td align="right"><b>2,743</b></td>
 <td align="right">716</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/AutoSwarm"><b>HKUDS/AutoSwarm</b></a><br><sub>AutoSwarm: Unify All Your Agents. Break Context Barriers. Watch Them Work Together for You.</sub></td>
-<td align="right"><b>2,737</b></td>
-<td align="right">455</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">96</td>
 <td><img src="https://github.com/DEEP-PolyU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DEEP-PolyU/Awesome-GraphRAG"><b>DEEP-PolyU/Awesome-GraphRAG</b></a><br><sub>Awesome-GraphRAG: A curated list of resources (surveys, papers, benchmarks, and opensource projects) on graph-based ret…</sub></td>
-<td align="right"><b>2,687</b></td>
+<td align="right"><b>2,689</b></td>
 <td align="right">241</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/SummerSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SummerSec/ShiroAttack2"><b>SummerSec/ShiroAttack2</b></a><br><sub>shiro反序列化漏洞综合利用（仅限授权测试使用）</sub></td>
-<td align="right"><b>2,651</b></td>
-<td align="right">293</td>
-<td>Java</td>
+<td><img src="https://github.com/DestinyLinker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DestinyLinker/MingLi-Bench"><b>DestinyLinker/MingLi-Bench</b></a><br><sub>A benchmark for evaluating LLMs on Chinese traditional fortune telling — Bazi (八字) and Ziwei Doushu (紫微斗数).</sub></td>
+<td align="right"><b>2,656</b></td>
+<td align="right">373</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/tiann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiann/understand-plugin-framework"><b>tiann/understand-plugin-framework</b></a><br><sub>demos to help understand plugin framwork</sub></td>
-<td align="right"><b>2,649</b></td>
-<td align="right">758</td>
+<td><img src="https://github.com/SummerSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SummerSec/ShiroAttack2"><b>SummerSec/ShiroAttack2</b></a><br><sub>shiro反序列化漏洞综合利用（仅限授权测试使用）</sub></td>
+<td align="right"><b>2,650</b></td>
+<td align="right">292</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/DestinyLinker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DestinyLinker/MingLi-Bench"><b>DestinyLinker/MingLi-Bench</b></a><br><sub>A benchmark for evaluating LLMs on Chinese traditional fortune telling — Bazi (八字) and Ziwei Doushu (紫微斗数).</sub></td>
-<td align="right"><b>2,645</b></td>
-<td align="right">372</td>
-<td>Python</td>
+<td><img src="https://github.com/tiann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiann/understand-plugin-framework"><b>tiann/understand-plugin-framework</b></a><br><sub>demos to help understand plugin framwork</sub></td>
+<td align="right"><b>2,648</b></td>
+<td align="right">757</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/edmundhung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edmundhung/conform"><b>edmundhung/conform</b></a><br><sub>Progressively enhance HTML forms with React. Build resilient, type-safe forms with no hassle using web standards.</sub></td>
-<td align="right"><b>2,586</b></td>
-<td align="right">146</td>
+<td align="right"><b>2,587</b></td>
+<td align="right">147</td>
 <td>TypeScript</td>
 </tr>
 </tbody>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2,586 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 2,587 stars; 150 attributed candidates are tracked.
 - 122 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

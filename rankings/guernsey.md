@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 06 Dec 2026 | <a href="../data/GG.json">JSON</a> |
+| 🟡 Provisional | **7** | 07 Dec 2026 | <a href="../data/GG.json">JSON</a> |
 
 </div>
 

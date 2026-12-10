@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **403** | 01 Dec 2026 | <a href="../../data/developers/XK.json">JSON</a> |
+| 🟡 Provisional | **403** | 02 Dec 2026 | <a href="../../data/developers/XK.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/vjanz"><img src="https://avatars.githubusercontent.com/u/25842655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjanz"><b>Valon Januzaj</b></a><br><sub>&#64;vjanz</sub></td>
-<td align="right"><b>8,983</b></td>
+<td align="right"><b>8,982</b></td>
 <td align="right">20</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/naimsulejmani"><img src="https://avatars.githubusercontent.com/u/12331526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naimsulejmani"><b>Naim Sulejmani</b></a><br><sub>&#64;naimsulejmani</sub></td>
 <td align="right"><b>86</b></td>
-<td align="right">161</td>
+<td align="right">162</td>
 <td><sub>Fushë Kosovë, Republic of Kosovo</sub></td>
 </tr>
 <tr>
@@ -205,31 +205,31 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/vigan-abd"><img src="https://avatars.githubusercontent.com/u/20401969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vigan-abd"><b>Vigan Abdurrahmani</b></a><br><sub>&#64;vigan-abd</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">92</td>
+<td><sub>Prishtina 10000, Kosovo</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/egzonpllana"><img src="https://avatars.githubusercontent.com/u/27929436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egzonpllana"><b>Egzon Pllana</b></a><br><sub>&#64;egzonpllana</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">23</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/ylber-gashi"><img src="https://avatars.githubusercontent.com/u/58399076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ylber-gashi"><b>Ylber Gashi</b></a><br><sub>&#64;ylber-gashi</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">9</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/engjellavdiu"><img src="https://avatars.githubusercontent.com/u/23200749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engjellavdiu"><b>Engjell Avdiu</b></a><br><sub>&#64;engjellavdiu</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">6</td>
 <td><sub>Kosovo</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/vigan-abd"><img src="https://avatars.githubusercontent.com/u/20401969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vigan-abd"><b>Vigan Abdurrahmani</b></a><br><sub>&#64;vigan-abd</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">89</td>
-<td><sub>Prishtina 10000, Kosovo</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>

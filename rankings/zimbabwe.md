@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 06 Dec 2026 | <a href="../data/ZW.json">JSON</a> |
+| 🟡 Provisional | **20** | 06 Dec 2026 | <a href="../data/ZW.json">JSON</a> |
 
 </div>
 
@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/Loydtafireyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loydtafireyi/ZimCart-Laravel-Ecommerce"><b>Loydtafireyi/ZimCart-Laravel-Ecommerce</b></a><br><sub>ZimCart is an Open Source eCommerce platform by Loyd Tafireyi using Laravel and it is available as a free and paid vers…</sub></td>
 <td align="right"><b>210</b></td>
-<td align="right">64</td>
+<td align="right">65</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -147,6 +147,20 @@
 <td align="right">34</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/mrxdking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrxdking/malvin-pair"><b>mrxdking/malvin-pair</b></a><br><sub>A pair session genarator for all baileys bots by malvin king</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">309</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/mrxdking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrxdking/jinwoo-xd"><b>mrxdking/jinwoo-xd</b></a><br><sub>Jinwoo-bot : — The Best WhatsApp Bot by Malvin King Blazing-fast 🤖 &#124; Packed with features 🎯 &#124; Media, Groups, AI, Fun…</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">239</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -155,8 +169,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 91 stars; 18 attributed candidates are tracked.
-- 17 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 86 stars; 20 attributed candidates are tracked.
+- 13 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

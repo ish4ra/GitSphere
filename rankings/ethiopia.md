@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **41** | 06 Dec 2026 | <a href="../data/ET.json">JSON</a> |
+| 🟡 Provisional | **43** | 07 Dec 2026 | <a href="../data/ET.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/sql-studio"><b>frectonz/sql-studio</b></a><br><sub>SQL Database Explorer &#91;SQLite, libSQL, PostgreSQL, MySQL/MariaDB, ClickHouse, DuckDB, Microsoft SQL Server&#93;</sub></td>
-<td align="right"><b>3,699</b></td>
+<td align="right"><b>3,698</b></td>
 <td align="right">134</td>
 <td>Rust</td>
 </tr>
@@ -308,6 +308,20 @@
 <td align="right">0</td>
 <td>Elm</td>
 </tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/codingWithElias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingWithElias/school-management-system-php"><b>codingWithElias/school-management-system-php</b></a><br><sub>School Management System PHP &amp; MYSQL</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">46</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/Natnael-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Natnael-k/AI-based-Traffic-Control-System--"><b>Natnael-k/AI-based-Traffic-Control-System--</b></a><br><sub>This project is about the use of edge inference for counting number of cars from all directions on a traffic light to d…</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">21</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -316,7 +330,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 89 stars; 41 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 86 stars; 43 attributed candidates are tracked.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

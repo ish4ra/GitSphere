@@ -5,13 +5,13 @@
 "country": {"code":"NC","name":"New Caledonia","slug":"new-caledonia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":139,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":102,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":65,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":139,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":101,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":65,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk2NjgyMTYzOA==","name":"yaac-another-awesome-cv","nameWithOwner":"darwiin/yaac-another-awesome-cv","url":"https://github.com/darwiin/yaac-another-awesome-cv","description":"YAAC: Another Awesome CV is a template using Font Awesome and Adobe Source Font.","stars":1054,"forks":287,"primaryLanguage":"TeX","license":{"spdxId":"LPPL-1.3c"},"createdAt":"2016-08-29T07:29:23Z","pushedAt":"2022-11-14T22:46:27Z","archived":false,"owner":{"login":"darwiin","name":"Christophe ROGER","type":"User","url":"https://github.com/darwiin","location":"New Caledonia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-07"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk3MjY3NDMyMA==","name":"forecastxgb-r-package","nameWithOwner":"ellisp/forecastxgb-r-package","url":"https://github.com/ellisp/forecastxgb-r-package","description":"An R package for time series models and forecasts with xgboost compatible with {forecast} S3 classes","stars":139,"forks":39,"primaryLanguage":"HTML","license":{"spdxId":"GPL-3.0"},"createdAt":"2016-11-02T19:31:58Z","pushedAt":"2017-05-20T01:28:16Z","archived":false,"owner":{"login":"ellisp","name":"Peter Ellis","type":"User","url":"https://github.com/ellisp","location":"Nouméa, Nouvelle-Calédonie","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-08"}
 ],
-"contentHash": "b520411de1db3970",
-"updatedAt": "2026-12-09T11:55:56.258Z",
+"contentHash": "86a736eb11eb12f1",
+"updatedAt": "2026-12-10T03:40:45.459Z",
 "verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-09T11:55:56.258Z"
+"generatedAt": "2026-12-10T03:40:45.459Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **400** | 01 Dec 2026 | <a href="../../data/developers/HN.json">JSON</a> |
+| 🟡 Provisional | **400** | 02 Dec 2026 | <a href="../../data/developers/HN.json">JSON</a> |
 
 </div>
 
@@ -1565,7 +1565,7 @@
 <td align="right">221</td>
 <td><a href="https://github.com/JonDManningDev"><img src="https://avatars.githubusercontent.com/u/168458732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonDManningDev"><b>Jonathan Manning</b></a><br><sub>&#64;JonDManningDev</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">133</td>
+<td align="right">134</td>
 <td><sub>Tegucigalpa, Honduras</sub></td>
 </tr>
 <tr>

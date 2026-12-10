@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **49** | 06 Dec 2026 | <a href="../data/JM.json">JSON</a> |
+| 🟡 Provisional | **49** | 07 Dec 2026 | <a href="../data/JM.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/ntfargo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntfargo/Relapse-Exploit"><b>ntfargo/Relapse-Exploit</b></a> <sub>archived</sub><br><sub>Exploit chain for PS5 7.00 - 13.60</sub></td>
-<td align="right"><b>2,756</b></td>
-<td align="right">655</td>
+<td align="right"><b>2,757</b></td>
+<td align="right">658</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/WorldEdit-BE"><b>SIsilicon/WorldEdit-BE</b></a><br><sub>A Minecraft Bedrock addon port of the famous WorldEdit mod for Minecraft: Java Edition.</sub></td>
-<td align="right"><b>436</b></td>
-<td align="right">61</td>
+<td align="right"><b>437</b></td>
+<td align="right">62</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Gr1mmie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gr1mmie/AtlasC2"><b>Gr1mmie/AtlasC2</b></a><br><sub>C# C2 Framework centered around Stage 1 operations</sub></td>
-<td align="right"><b>211</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">40</td>
 <td>C#</td>
 </tr>
@@ -198,17 +198,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><img src="https://github.com/0xNslabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xNslabs/CanaryTokenScanner"><b>0xNslabs/CanaryTokenScanner</b></a><br><sub>Detects CanaryTokens in Office docs and PDFs (docx, xlsx, pptx, pdf) without triggering alerts</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">17</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><img src="https://github.com/trevoirwilliams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trevoirwilliams/HR.LeaveManagement.Clean"><b>trevoirwilliams/HR.LeaveManagement.Clean</b></a><br><sub>Educational .NET Core Leave Management System built using Clean Architecture</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">103</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><img src="https://github.com/0xNslabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xNslabs/CanaryTokenScanner"><b>0xNslabs/CanaryTokenScanner</b></a><br><sub>Detects CanaryTokens in Office docs and PDFs (docx, xlsx, pptx, pdf) without triggering alerts</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">17</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>

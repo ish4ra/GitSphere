@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 02 Dec 2026 | <a href="../../data/contributors/WF.json">JSON</a> |
+| 🟡 Provisional | **1** | 06 Dec 2026 | <a href="../../data/contributors/WF.json">JSON</a> |
 
 </div>
 
@@ -31,15 +31,6 @@
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">2</td>
-<td><a href="https://github.com/marcas1"><img src="https://avatars.githubusercontent.com/u/19856708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcas1"><b>marcas1</b></a><br><sub>&#64;marcas1 · 1 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 </tbody>
 </table>

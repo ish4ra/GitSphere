@@ -151,7 +151,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/kasketis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kasketis/netfox"><b>kasketis/netfox</b></a><br><sub>A lightweight, one line setup, iOS / OSX network debugging library! 🦊</sub></td>
 <td align="right"><b>3,754</b></td>
-<td align="right">404</td>
+<td align="right">405</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -164,43 +164,43 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/chrisvel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisvel/tududi"><b>chrisvel/tududi</b></a><br><sub>A calm, open system for organizing life and work. Tasks, projects, notes, areas, and smart workflows - self-hosted or h…</sub></td>
-<td align="right"><b>3,606</b></td>
-<td align="right">309</td>
+<td align="right"><b>3,608</b></td>
+<td align="right">315</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/trickster0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trickster0/OffensiveRust"><b>trickster0/OffensiveRust</b></a><br><sub>Rust Weaponization for Red Team Engagements.</sub></td>
-<td align="right"><b>3,040</b></td>
-<td align="right">340</td>
+<td align="right"><b>3,039</b></td>
+<td align="right">339</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/mini.css"><b>Chalarangelo/mini.css</b></a> <sub>archived</sub><br><sub>A minimal, responsive, style-agnostic CSS framework!</sub></td>
-<td align="right"><b>2,944</b></td>
+<td align="right"><b>2,943</b></td>
 <td align="right">195</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/lipis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lipis/bootstrap-social"><b>lipis/bootstrap-social</b></a><br><sub>:couple: Social Sign-In Buttons for Bootstrap</sub></td>
-<td align="right"><b>2,881</b></td>
-<td align="right">783</td>
-<td>HTML</td>
+<td><img src="https://github.com/smartHomeHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smartHomeHub/SmartIR"><b>smartHomeHub/SmartIR</b></a><br><sub>Home Assistant integration to manage climate systems, TVs, fans and lights using IR/RF controllers. Compatible with Bro…</sub></td>
+<td align="right"><b>2,882</b></td>
+<td align="right">1,254</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/smartHomeHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smartHomeHub/SmartIR"><b>smartHomeHub/SmartIR</b></a><br><sub>Home Assistant integration to manage climate systems, TVs, fans and lights using IR/RF controllers. Compatible with Bro…</sub></td>
-<td align="right"><b>2,878</b></td>
-<td align="right">1,253</td>
-<td>Python</td>
+<td><img src="https://github.com/lipis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lipis/bootstrap-social"><b>lipis/bootstrap-social</b></a><br><sub>:couple: Social Sign-In Buttons for Bootstrap</sub></td>
+<td align="right"><b>2,881</b></td>
+<td align="right">782</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Cranot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cranot/claude-code-guide"><b>Cranot/claude-code-guide</b></a><br><sub>The Complete Claude Code CLI Guide - Live &amp; Auto-Updated Every 2 Days</sub></td>
-<td align="right"><b>2,863</b></td>
-<td align="right">312</td>
+<td align="right"><b>2,865</b></td>
+<td align="right">311</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -213,21 +213,21 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/k4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4m4/kickthemout"><b>k4m4/kickthemout</b></a><br><sub>💤 Kick devices off your network by performing an ARP Spoof attack.</sub></td>
-<td align="right"><b>2,693</b></td>
-<td align="right">442</td>
+<td align="right"><b>2,691</b></td>
+<td align="right">441</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/chrisk44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisk44/Hijacker"><b>chrisk44/Hijacker</b></a> <sub>archived</sub><br><sub>Aircrack, Airodump, Aireplay, MDK3 and Reaver GUI Application for Android</sub></td>
-<td align="right"><b>2,602</b></td>
-<td align="right">464</td>
+<td align="right"><b>2,603</b></td>
+<td align="right">465</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/sfikas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sfikas/medical-imaging-datasets"><b>sfikas/medical-imaging-datasets</b></a><br><sub>A list of Medical imaging datasets.</sub></td>
-<td align="right"><b>2,583</b></td>
+<td align="right"><b>2,582</b></td>
 <td align="right">446</td>
 <td>—</td>
 </tr>
@@ -235,7 +235,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/gakonst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gakonst/ethers-rs"><b>gakonst/ethers-rs</b></a> <sub>archived</sub><br><sub>Complete Ethereum &amp; Celo library and wallet implementation in Rust. https://docs.rs/ethers</sub></td>
 <td align="right"><b>2,508</b></td>
-<td align="right">770</td>
+<td align="right">771</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -255,21 +255,21 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/Achno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Achno/gowall"><b>Achno/gowall</b></a><br><sub>A tool to convert a Wallpaper&#39;s color scheme / palette, OCR with VLM&#39;s Traditional &amp; Hybrid, Image Compression ,color p…</sub></td>
-<td align="right"><b>2,331</b></td>
-<td align="right">40</td>
+<td align="right"><b>2,330</b></td>
+<td align="right">39</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/AAndyProgram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AAndyProgram/SCrawler"><b>AAndyProgram/SCrawler</b></a><br><sub>🏳️🌈 Media downloader from any sites, including Twitter, Reddit, Instagram, BlueSky, TikTok, Threads, Facebook, OnlyFa…</sub></td>
-<td align="right"><b>2,275</b></td>
-<td align="right">158</td>
+<td align="right"><b>2,278</b></td>
+<td align="right">156</td>
 <td>Visual Basic .NET</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/jiawanlong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiawanlong/Cesium-Examples"><b>jiawanlong/Cesium-Examples</b></a><br><sub>CesiumJS2026年最新Examples，200多个原生示例：自定义纹理、地形开挖、可视域分析、洪水淹没、缓冲分析、日照分析、方量分析、通透分析、剖面、单体化、视频融合、视频投射、雨雪雾、天空盒、场景出图、体积云、闪电、视锥体、雷达…</sub></td>
-<td align="right"><b>2,240</b></td>
+<td align="right"><b>2,243</b></td>
 <td align="right">497</td>
 <td>JavaScript</td>
 </tr>
@@ -277,42 +277,42 @@
 <td align="right">37</td>
 <td><img src="https://github.com/brightio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brightio/penelope"><b>brightio/penelope</b></a><br><sub>Penelope Shell Handler</sub></td>
 <td align="right"><b>2,235</b></td>
-<td align="right">249</td>
+<td align="right">250</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/skorokithakis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skorokithakis/shortuuid"><b>skorokithakis/shortuuid</b></a><br><sub>A generator library for concise, unambiguous and URL-safe UUIDs.</sub></td>
-<td align="right"><b>2,198</b></td>
+<td align="right"><b>2,199</b></td>
 <td align="right">124</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/MFDGaming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MFDGaming/ubuntu-in-termux"><b>MFDGaming/ubuntu-in-termux</b></a><br><sub>This is a script by which you can install Ubuntu in your termux application without a rooted device</sub></td>
-<td align="right"><b>1,966</b></td>
+<td align="right"><b>1,965</b></td>
 <td align="right">426</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/charkost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charkost/prosopite"><b>charkost/prosopite</b></a><br><sub>Rails N+1 queries auto-detection with zero false positives / false negatives</sub></td>
-<td align="right"><b>1,924</b></td>
+<td align="right"><b>1,925</b></td>
 <td align="right">63</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/daviwil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daviwil/emacs-from-scratch"><b>daviwil/emacs-from-scratch</b></a><br><sub>An example of a fully custom Emacs configuration developed live on YouTube!</sub></td>
-<td align="right"><b>1,918</b></td>
+<td align="right"><b>1,919</b></td>
 <td align="right">307</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/PS5SX2"><b>Swordpdf/PS5SX2</b></a><br><sub>A port of PCSX2 for PS5</sub></td>
-<td align="right"><b>1,732</b></td>
-<td align="right">155</td>
+<td align="right"><b>1,739</b></td>
+<td align="right">157</td>
 <td>C++</td>
 </tr>
 <tr>

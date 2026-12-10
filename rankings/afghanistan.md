@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **39** | 06 Dec 2026 | <a href="../data/AF.json">JSON</a> |
+| 🟡 Provisional | **42** | 07 Dec 2026 | <a href="../data/AF.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/olcrtc"><b>openlibrecommunity/olcrtc</b></a> <sub>archived</sub><br><sub>using meet services to access web</sub></td>
-<td align="right"><b>2,005</b></td>
-<td align="right">182</td>
+<td align="right"><b>2,004</b></td>
+<td align="right">181</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/olcng"><b>openlibrecommunity/olcng</b></a><br><sub>olcng - fast, simple VPN</sub></td>
-<td align="right"><b>415</b></td>
+<td align="right"><b>416</b></td>
 <td align="right">22</td>
 <td>Kotlin</td>
 </tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/PHP-MVC-REST-API"><b>afgprogrammer/PHP-MVC-REST-API</b></a><br><sub>A simple PHP MVC REST API framework with PHP 7.2 With routes and some tools to develop your API.</sub></td>
-<td align="right"><b>148</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">41</td>
 <td>PHP</td>
 </tr>
@@ -294,6 +294,27 @@
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/Ph0rk0z.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ph0rk0z/SageAttention2"><b>Ph0rk0z/SageAttention2</b></a><br><sub>Sage attention for turning.</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">17</td>
+<td>Cuda</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-simple-chat-app"><b>afgprogrammer/Flutter-simple-chat-app</b></a><br><sub>Simple chat app UI design in Flutter - Day 61.</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">19</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/ShafiqSadat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ShafiqSadat/HamsterKeyGenWeb"><b>ShafiqSadat/HamsterKeyGenWeb</b></a><br><sub>Web version of my python script to generate Hamster Kombat Keys</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">48</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -302,8 +323,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 98 stars; 39 attributed candidates are tracked.
-- 51 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 85 stars; 42 attributed candidates are tracked.
+- 49 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -101,14 +101,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/egonelbre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egonelbre/gophers"><b>egonelbre/gophers</b></a><br><sub>Free gophers</sub></td>
-<td align="right"><b>3,858</b></td>
-<td align="right">181</td>
+<td align="right"><b>3,866</b></td>
+<td align="right">180</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Voog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voog/wysihtml"><b>Voog/wysihtml</b></a><br><sub>Open source rich text editor for the modern web</sub></td>
-<td align="right"><b>3,341</b></td>
+<td align="right"><b>3,342</b></td>
 <td align="right">328</td>
 <td>JavaScript</td>
 </tr>
@@ -123,7 +123,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/erengy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erengy/taiga"><b>erengy/taiga</b></a><br><sub>A lightweight anime tracker for Windows</sub></td>
 <td align="right"><b>2,346</b></td>
-<td align="right">265</td>
+<td align="right">266</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -136,8 +136,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Wirasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wirasm/prp"><b>Wirasm/prp</b></a><br><sub>Prompts, workflows and more for agentic engineering</sub></td>
-<td align="right"><b>2,267</b></td>
-<td align="right">591</td>
+<td align="right"><b>2,271</b></td>
+<td align="right">592</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -150,22 +150,22 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/rebing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebing/graphql-laravel"><b>rebing/graphql-laravel</b></a><br><sub>Laravel wrapper for Facebook&#39;s GraphQL</sub></td>
-<td align="right"><b>2,225</b></td>
+<td align="right"><b>2,223</b></td>
 <td align="right">270</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/namespace-ee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namespace-ee/react-calendar-timeline"><b>namespace-ee/react-calendar-timeline</b></a><br><sub>A modern and responsive react timeline component.</sub></td>
-<td align="right"><b>2,165</b></td>
+<td align="right"><b>2,166</b></td>
 <td align="right">671</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/LumePart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LumePart/Explo"><b>LumePart/Explo</b></a><br><sub>Spotify&#39;s &quot;Discover Weekly&quot; for self-hosted music systems</sub></td>
-<td align="right"><b>2,129</b></td>
-<td align="right">61</td>
+<td align="right"><b>2,133</b></td>
+<td align="right">62</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -178,15 +178,15 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/bxcodec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bxcodec/faker"><b>bxcodec/faker</b></a> <sub>archived</sub><br><sub>Go (Golang) Fake Data Generator for Struct. &#91;Notes&#93;This repository is archived, moved to the new repository https://git…</sub></td>
-<td align="right"><b>2,075</b></td>
+<td align="right"><b>2,074</b></td>
 <td align="right">144</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/carlrobertoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlrobertoh/ProxyAI"><b>carlrobertoh/ProxyAI</b></a><br><sub>The leading open-source AI copilot for JetBrains. Connect to any model in any environment, and customize your coding ex…</sub></td>
-<td align="right"><b>1,938</b></td>
-<td align="right">407</td>
+<td align="right"><b>1,940</b></td>
+<td align="right">406</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/mailparser"><b>nodemailer/mailparser</b></a><br><sub>Decode mime formatted e-mails</sub></td>
 <td align="right"><b>1,675</b></td>
-<td align="right">288</td>
+<td align="right">289</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -711,7 +711,7 @@
 <td align="right">99</td>
 <td><img src="https://github.com/dennwc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dennwc/dom"><b>dennwc/dom</b></a><br><sub>DOM library for Go and WASM</sub></td>
 <td align="right"><b>506</b></td>
-<td align="right">61</td>
+<td align="right">62</td>
 <td>Go</td>
 </tr>
 <tr>

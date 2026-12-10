@@ -6,9 +6,9 @@
 "terms": {"count":109,"fingerprint":"109:af8d672c"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Singapore","kind":"users","queue":[{"metric":[382,762],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,381],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:10:11.723Z","stats":{"splits":18,"leaves":17,"pages":18}},
+"active": {"term":"Singapore","kind":"users","queue":[{"metric":[191,381],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,190],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:10:11.723Z","stats":{"splits":19,"leaves":18,"pages":23}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":36,"pages":18,"accounts":149},
+"stats": {"requests":42,"pages":23,"accounts":360},
 "updatedAt": "2026-11-24T01:10:11.723Z"
 }

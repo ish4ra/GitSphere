@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **55** | 04 Dec 2026 | <a href="../../data/contributors/AX.json">JSON</a> |
+| 🟡 Provisional | **56** | 04 Dec 2026 | <a href="../../data/contributors/AX.json">JSON</a> |
 
 </div>
 
@@ -466,6 +466,15 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/weeezes"><img src="https://avatars.githubusercontent.com/u/3356380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weeezes"><b>Vesa Hagström</b></a><br><sub>&#64;weeezes · 21 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/danielkert-dev"><img src="https://avatars.githubusercontent.com/u/72834950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielkert-dev"><b>Daniel Kert - Danke</b></a><br><sub>&#64;danielkert-dev · 18 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -474,7 +483,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/xrisc"><img src="https://avatars.githubusercontent.com/u/127022693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xrisc"><b>Dick Carstens</b></a><br><sub>&#64;xrisc · 5 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -483,7 +492,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/CiceronData"><img src="https://avatars.githubusercontent.com/u/250131599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CiceronData"><b>Ciceron Data AB</b></a><br><sub>&#64;CiceronData · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -492,7 +501,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/flundberg81"><img src="https://avatars.githubusercontent.com/u/33448061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flundberg81"><b>Fredrik Lundberg</b></a><br><sub>&#64;flundberg81 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -501,7 +510,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/GritYassine"><img src="https://avatars.githubusercontent.com/u/324364566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GritYassine"><b>Yassine Lafkih</b></a><br><sub>&#64;GritYassine · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -510,7 +519,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/nauticaautomarinheaven-max"><img src="https://avatars.githubusercontent.com/u/293417803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nauticaautomarinheaven-max"><b>Kim Herlin</b></a><br><sub>&#64;nauticaautomarinheaven-max · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -525,7 +534,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 111 of 111 discovered developers (0 awaiting measurement).
+- **Measured:** 112 of 112 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 19 of 33 in round 1.

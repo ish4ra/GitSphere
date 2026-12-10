@@ -52,19 +52,19 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/AkeemGit"><img src="https://avatars.githubusercontent.com/u/181169312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AkeemGit"><b>Akeem Richards</b></a><br><sub>&#64;AkeemGit · 0 followers</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">33</td>
-<td align="right">19</td>
+<td><a href="https://github.com/Gesille"><img src="https://avatars.githubusercontent.com/u/123176172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gesille"><b>Giselle Georges</b></a><br><sub>&#64;Gesille · 0 followers</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">32</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/Gesille"><img src="https://avatars.githubusercontent.com/u/123176172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gesille"><b>Giselle Georges</b></a><br><sub>&#64;Gesille · 0 followers</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">32</td>
-<td align="right">0</td>
+<td><a href="https://github.com/AkeemGit"><img src="https://avatars.githubusercontent.com/u/181169312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AkeemGit"><b>Akeem Richards</b></a><br><sub>&#64;AkeemGit · 0 followers</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">25</td>
+<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

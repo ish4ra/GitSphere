@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **8** | 02 Dec 2026 | <a href="../../data/contributors/HM.json">JSON</a> |
+| 🟢 Published | **8** | 06 Dec 2026 | <a href="../../data/contributors/HM.json">JSON</a> |
 
 </div>
 
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sgorbietto"><img src="https://avatars.githubusercontent.com/u/180861927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgorbietto"><b>sgorbietto</b></a><br><sub>&#64;sgorbietto · 0 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">9</td>
+<td align="right"><b>12</b></td>
+<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

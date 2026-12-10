@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **421** | 01 Dec 2026 | <a href="../../data/developers/BO.json">JSON</a> |
+| 🟡 Provisional | **421** | 02 Dec 2026 | <a href="../../data/developers/BO.json">JSON</a> |
 
 </div>
 
@@ -86,17 +86,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/Nicolas-Pedernera"><img src="https://avatars.githubusercontent.com/u/300781681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nicolas-Pedernera"><b>Nicolas Pedernera</b></a><br><sub>&#64;Nicolas-Pedernera</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">22</td>
+<td><sub>Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/cwpachecol"><img src="https://avatars.githubusercontent.com/u/20022413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cwpachecol"><b>Carlos Walter Pacheco Lora</b></a><br><sub>&#64;cwpachecol</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">16</td>
 <td><sub>Sucre - Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/Nicolas-Pedernera"><img src="https://avatars.githubusercontent.com/u/300781681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nicolas-Pedernera"><b>Nicolas Pedernera</b></a><br><sub>&#64;Nicolas-Pedernera</sub></td>
-<td align="right"><b>218</b></td>
-<td align="right">22</td>
-<td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Bryan-M-Almeida"><img src="https://avatars.githubusercontent.com/u/187692907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bryan-M-Almeida"><b>Bryan</b></a><br><sub>&#64;Bryan-M-Almeida</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">27</td>
+<td align="right"><b>196</b></td>
+<td align="right">28</td>
 <td><sub>Bolívia</sub></td>
 </tr>
 <tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/mariocesar"><img src="https://avatars.githubusercontent.com/u/25034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariocesar"><b>Mario-César</b></a><br><sub>&#64;mariocesar</sub></td>
-<td align="right"><b>176</b></td>
+<td align="right"><b>177</b></td>
 <td align="right">83</td>
 <td><sub>Santa Cruz de la Sierra, Bolivia</sub></td>
 </tr>
@@ -479,7 +479,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/Mats2208"><img src="https://avatars.githubusercontent.com/u/197782816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mats2208"><b>Mateo Andres Soto Gareca</b></a><br><sub>&#64;Mats2208</sub></td>
-<td align="right"><b>19</b></td>
+<td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Santa Cruz, Bolivia</sub></td>
 </tr>

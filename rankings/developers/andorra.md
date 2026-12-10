@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **498** | 01 Dec 2026 | <a href="../../data/developers/AD.json">JSON</a> |
+| 🟡 Provisional | **498** | 02 Dec 2026 | <a href="../../data/developers/AD.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco</sub></td>
-<td align="right"><b>276</b></td>
+<td align="right"><b>278</b></td>
 <td align="right">52</td>
 <td><sub>Andorra</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/l3wi"><img src="https://avatars.githubusercontent.com/u/1716917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l3wi"><b>Lewis Freiberg</b></a><br><sub>&#64;l3wi</sub></td>
 <td align="right"><b>85</b></td>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/madmongo1"><img src="https://avatars.githubusercontent.com/u/5172425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madmongo1"><b>Richard Hodges</b></a><br><sub>&#64;madmongo1</sub></td>
-<td align="right"><b>78</b></td>
+<td align="right"><b>79</b></td>
 <td align="right">115</td>
 <td><sub>Andorra</sub></td>
 </tr>

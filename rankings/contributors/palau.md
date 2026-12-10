@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 02 Dec 2026 | <a href="../../data/contributors/PW.json">JSON</a> |
+| 🟡 Provisional | **4** | 03 Dec 2026 | <a href="../../data/contributors/PW.json">JSON</a> |
 
 </div>
 
@@ -35,8 +35,8 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/yukihikohatta"><img src="https://avatars.githubusercontent.com/u/281943744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yukihikohatta"><b>Yukihiko Hatta</b></a><br><sub>&#64;yukihikohatta · 0 followers</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">18</td>
+<td align="right"><b>26</b></td>
+<td align="right">21</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -69,7 +69,7 @@
 - **Measured:** 16 of 16 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 18 of 40 in round 1.
+- **Location discovery:** term 21 of 40 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

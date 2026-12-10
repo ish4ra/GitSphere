@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 06 Dec 2026 | <a href="../data/TT.json">JSON</a> |
+| 🟡 Provisional | **38** | 07 Dec 2026 | <a href="../data/TT.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/trinib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinib/Linux-Bash-Commands"><b>trinib/Linux-Bash-Commands</b></a><br><sub>:godmode: Ultimate list of Linux bash commands, cheatsheets and resources</sub></td>
-<td align="right"><b>4,186</b></td>
+<td align="right"><b>4,191</b></td>
 <td align="right">316</td>
 <td>—</td>
 </tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/nagwww.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nagwww/s3-leaks"><b>nagwww/s3-leaks</b></a><br><sub>List of S3 Hacks</sub></td>
-<td align="right"><b>466</b></td>
+<td align="right"><b>465</b></td>
 <td align="right">51</td>
 <td>Python</td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/echo-contrib"><b>labstack/echo-contrib</b></a><br><sub>Echo community contribution</sub></td>
-<td align="right"><b>210</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">101</td>
 <td>Go</td>
 </tr>
@@ -266,6 +266,27 @@
 <td align="right">7</td>
 <td>Lua</td>
 </tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-pager"><b>triniwiz/nativescript-pager</b></a></td>
+<td align="right"><b>87</b></td>
+<td align="right">47</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/ArmstrongSubero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArmstrongSubero/PIC16-Projects"><b>ArmstrongSubero/PIC16-Projects</b></a><br><sub>Projects with 8-bit PIC16 in C (PIC16F1717/PIC16F1718/PIC16F1719) and Assembly (PIC16F1718) also legacy (PIC16F506)</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">28</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/etano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etano/graphscii"><b>etano/graphscii</b></a><br><sub>Print ASCII graphs in the terminal.</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">14</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -274,8 +295,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 93 stars; 35 attributed candidates are tracked.
-- 12 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 86 stars; 38 attributed candidates are tracked.
+- 9 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

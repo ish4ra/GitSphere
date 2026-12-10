@@ -97,21 +97,21 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/YuriGuernsey"><img src="https://avatars.githubusercontent.com/u/7033558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YuriGuernsey"><b>Yuri Alves</b></a><br><sub>&#64;YuriGuernsey · 6 followers</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">52</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/Elania-Marvers"><img src="https://avatars.githubusercontent.com/u/83014218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elania-Marvers"><b>Elania</b></a><br><sub>&#64;Elania-Marvers · 30 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">37</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/YuriGuernsey"><img src="https://avatars.githubusercontent.com/u/7033558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YuriGuernsey"><b>Yuri Alves</b></a><br><sub>&#64;YuriGuernsey · 6 followers</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">48</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">11</td>

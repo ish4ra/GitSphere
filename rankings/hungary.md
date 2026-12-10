@@ -73,42 +73,42 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/kovacsv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kovacsv/Online3DViewer"><b>kovacsv/Online3DViewer</b></a><br><sub>A solution to visualize and explore 3D models in your browser.</sub></td>
-<td align="right"><b>3,788</b></td>
-<td align="right">789</td>
+<td align="right"><b>3,792</b></td>
+<td align="right">790</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/garmin-grafana"><b>arpanghosh8453/garmin-grafana</b></a><br><sub>A Dockerized python Script to fetch Garmin health data and populate that in a InfluxDB Database, for visualization long…</sub></td>
-<td align="right"><b>3,572</b></td>
-<td align="right">248</td>
+<td align="right"><b>3,574</b></td>
+<td align="right">247</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/guildxyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guildxyz/guild.xyz"><b>guildxyz/guild.xyz</b></a><br><sub>Guild.xyz interface (earlier version). Token-gate Discord and Telegram, run points and quests, and manage a community f…</sub></td>
-<td align="right"><b>3,478</b></td>
-<td align="right">479</td>
+<td align="right"><b>3,476</b></td>
+<td align="right">478</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/nxrighthere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nxrighthere/UnrealCLR"><b>nxrighthere/UnrealCLR</b></a><br><sub>Unreal Engine .NET 6 integration</sub></td>
 <td align="right"><b>3,303</b></td>
-<td align="right">249</td>
+<td align="right">250</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/drawille"><b>asciimoo/drawille</b></a><br><sub>Pixel graphics in terminal with unicode braille characters</sub></td>
-<td align="right"><b>3,258</b></td>
-<td align="right">134</td>
+<td align="right"><b>3,259</b></td>
+<td align="right">135</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/ags"><b>Aylur/ags</b></a><br><sub>Scaffolding CLI for Astal+Gnim</sub></td>
-<td align="right"><b>3,122</b></td>
+<td align="right"><b>3,123</b></td>
 <td align="right">148</td>
 <td>TypeScript</td>
 </tr>
@@ -130,13 +130,13 @@
 <td align="right">16</td>
 <td><img src="https://github.com/icebob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icebob/vue-express-mongo-boilerplate"><b>icebob/vue-express-mongo-boilerplate</b></a> <sub>archived</sub><br><sub>:star: MEVN Full stack JS web app boilerplate with NodeJS, Express, Mongo and VueJS</sub></td>
 <td align="right"><b>2,818</b></td>
-<td align="right">717</td>
+<td align="right">716</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rdbende.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdbende/Sun-Valley-ttk-theme"><b>rdbende/Sun-Valley-ttk-theme</b></a><br><sub>A gorgeous theme for Tkinter/ttk, based on the Sun Valley visual style ✨</sub></td>
-<td align="right"><b>2,585</b></td>
+<td align="right"><b>2,583</b></td>
 <td align="right">128</td>
 <td>Tcl</td>
 </tr>
@@ -164,15 +164,15 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/vizzuhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vizzuhq/vizzu-lib"><b>vizzuhq/vizzu-lib</b></a><br><sub>Library for animated data visualizations and data stories.</sub></td>
-<td align="right"><b>2,053</b></td>
+<td align="right"><b>2,054</b></td>
 <td align="right">88</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/mmatyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmatyas/pegasus-frontend"><b>mmatyas/pegasus-frontend</b></a><br><sub>A cross platform, customizable graphical frontend for launching emulators and managing your game collection.</sub></td>
-<td align="right"><b>1,948</b></td>
-<td align="right">183</td>
+<td align="right"><b>1,952</b></td>
+<td align="right">182</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -213,8 +213,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Hiflylabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hiflylabs/awesome-dbt"><b>Hiflylabs/awesome-dbt</b></a><br><sub>A curated list of awesome dbt resources</sub></td>
-<td align="right"><b>1,758</b></td>
-<td align="right">201</td>
+<td align="right"><b>1,759</b></td>
+<td align="right">202</td>
 <td>—</td>
 </tr>
 <tr>
@@ -227,8 +227,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/open-dronelog"><b>arpanghosh8453/open-dronelog</b></a><br><sub>Drone Log analyzer: A high-performance universal dashboard application for organizing and analyzing DJI/Litchi flight l…</sub></td>
-<td align="right"><b>1,613</b></td>
-<td align="right">226</td>
+<td align="right"><b>1,621</b></td>
+<td align="right">230</td>
 <td>TypeScript</td>
 </tr>
 <tr>

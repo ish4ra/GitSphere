@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **247** | 01 Dec 2026 | <a href="../../data/developers/NC.json">JSON</a> |
+| 🟡 Provisional | **247** | 02 Dec 2026 | <a href="../../data/developers/NC.json">JSON</a> |
 
 </div>
 
@@ -151,7 +151,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/6pheR"><img src="https://avatars.githubusercontent.com/u/26140030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/6pheR"><b>CipheR&#95;</b></a><br><sub>&#64;6pheR</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><sub>New Caledonia</sub></td>
 </tr>
 <tr>
@@ -436,14 +436,14 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/sidneywm"><img src="https://avatars.githubusercontent.com/u/70834356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidneywm"><b>Sidney Wimart</b></a><br><sub>&#64;sidneywm</sub></td>
+<td><a href="https://github.com/SqrrtSqrrt"><img src="https://avatars.githubusercontent.com/u/188806170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SqrrtSqrrt"><b>Hugo Fantin</b></a><br><sub>&#64;SqrrtSqrrt</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>New Caledonia</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/SqrrtSqrrt"><img src="https://avatars.githubusercontent.com/u/188806170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SqrrtSqrrt"><b>Hugo Fantin</b></a><br><sub>&#64;SqrrtSqrrt</sub></td>
+<td><a href="https://github.com/sidneywm"><img src="https://avatars.githubusercontent.com/u/70834356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidneywm"><b>Sidney Wimart</b></a><br><sub>&#64;sidneywm</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>New Caledonia</sub></td>
@@ -653,45 +653,45 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/samuelpeignon21"><img src="https://avatars.githubusercontent.com/u/239127058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelpeignon21"><b>Samuel PEIGNON</b></a><br><sub>&#64;samuelpeignon21</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">2</td>
+<td><sub>Nouméa, new caledonia</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/ioanadraghici"><img src="https://avatars.githubusercontent.com/u/32151131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ioanadraghici"><b>Ioana Draghici</b></a><br><sub>&#64;ioanadraghici</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>New Caledonia</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/jcornet"><img src="https://avatars.githubusercontent.com/u/2607321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcornet"><b>Jeremie</b></a><br><sub>&#64;jcornet</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>New Caledonia</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/lours974"><img src="https://avatars.githubusercontent.com/u/2421963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lours974"><b>lours974</b></a><br><sub>&#64;lours974</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Nouvelle Calédonie</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/melvind94"><img src="https://avatars.githubusercontent.com/u/178064996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melvind94"><b>Melvin Deplanque</b></a><br><sub>&#64;melvind94</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Nouméa, New Caledonia</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/mogwaii"><img src="https://avatars.githubusercontent.com/u/36461490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mogwaii"><b>Pierre Hénaff</b></a><br><sub>&#64;mogwaii</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Noumea, New Caledonia</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><a href="https://github.com/samuelpeignon21"><img src="https://avatars.githubusercontent.com/u/239127058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelpeignon21"><b>Samuel PEIGNON</b></a><br><sub>&#64;samuelpeignon21</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Nouméa, new caledonia</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -1661,77 +1661,77 @@
 </tr>
 <tr>
 <td align="right">235</td>
-<td><a href="https://github.com/SHARP-Hennerick"><img src="https://avatars.githubusercontent.com/u/283920514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SHARP-Hennerick"><b>Hennerick ROY</b></a><br><sub>&#64;SHARP-Hennerick</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>New caledonia</sub></td>
-</tr>
-<tr>
-<td align="right">236</td>
 <td><a href="https://github.com/sixrandanes"><img src="https://avatars.githubusercontent.com/u/4890664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sixrandanes"><b>Sylvain</b></a><br><sub>&#64;sixrandanes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>New Caledonia</sub></td>
 </tr>
 <tr>
-<td align="right">237</td>
+<td align="right">236</td>
 <td><a href="https://github.com/SoMush"><img src="https://avatars.githubusercontent.com/u/39060182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoMush"><b>Larry Muchamad</b></a><br><sub>&#64;SoMush</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Nouvelle-Calédonie</sub></td>
 </tr>
 <tr>
-<td align="right">238</td>
+<td align="right">237</td>
 <td><a href="https://github.com/SSEPPRO"><img src="https://avatars.githubusercontent.com/u/30224629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SSEPPRO"><b>sseppro</b></a><br><sub>&#64;SSEPPRO</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>New caledonia</sub></td>
 </tr>
 <tr>
-<td align="right">239</td>
+<td align="right">238</td>
 <td><a href="https://github.com/St4rZz"><img src="https://avatars.githubusercontent.com/u/131956935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/St4rZz"><b>Tom ROBERT</b></a><br><sub>&#64;St4rZz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Nouvelle-Calédonie</sub></td>
 </tr>
 <tr>
-<td align="right">240</td>
+<td align="right">239</td>
 <td><a href="https://github.com/strzempek"><img src="https://avatars.githubusercontent.com/u/33715938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/strzempek"><b>Patrick</b></a><br><sub>&#64;strzempek</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>New Caledonia</sub></td>
 </tr>
 <tr>
-<td align="right">241</td>
+<td align="right">240</td>
 <td><a href="https://github.com/tamfraicheur-emilie"><img src="https://avatars.githubusercontent.com/u/349407591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamfraicheur-emilie"><b>Tamfraicheur</b></a><br><sub>&#64;tamfraicheur-emilie</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>nouvelle calédonie</sub></td>
 </tr>
 <tr>
-<td align="right">242</td>
+<td align="right">241</td>
 <td><a href="https://github.com/TELINGE"><img src="https://avatars.githubusercontent.com/u/80740468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TELINGE"><b>Laurent TELINGE</b></a><br><sub>&#64;TELINGE</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Nouvelle Calédonie</sub></td>
 </tr>
 <tr>
-<td align="right">243</td>
+<td align="right">242</td>
 <td><a href="https://github.com/TheALaMenthe"><img src="https://avatars.githubusercontent.com/u/11076007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheALaMenthe"><b>Clarence W</b></a><br><sub>&#64;TheALaMenthe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Nouméa, Nouvelle Calédonie</sub></td>
 </tr>
 <tr>
-<td align="right">244</td>
+<td align="right">243</td>
 <td><a href="https://github.com/VilliX3S"><img src="https://avatars.githubusercontent.com/u/74745791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VilliX3S"><b>William</b></a><br><sub>&#64;VilliX3S</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>New-Caledonia</sub></td>
 </tr>
 <tr>
-<td align="right">245</td>
+<td align="right">244</td>
 <td><a href="https://github.com/vincenttrouillat"><img src="https://avatars.githubusercontent.com/u/17733177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vincenttrouillat"><b>Vincent</b></a><br><sub>&#64;vincenttrouillat</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>New caledonia</sub></td>
+</tr>
+<tr>
+<td align="right">245</td>
+<td><a href="https://github.com/Workload-HR"><img src="https://avatars.githubusercontent.com/u/283920514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Workload-HR"><b>Hennerick ROY</b></a><br><sub>&#64;Workload-HR</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>New caledonia</sub></td>

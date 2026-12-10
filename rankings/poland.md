@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/PL.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/PL.json">JSON</a> |
 
 </div>
 
@@ -570,28 +570,28 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/owu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owu/wsl-dashboard"><b>owu/wsl-dashboard</b></a><br><sub>A GUI manager for WSL featuring a modern UI — a lightweight, low‑memory, high‑performance dashboard to manage WSL insta…</sub></td>
-<td align="right"><b>4,230</b></td>
-<td align="right">197</td>
+<td align="right"><b>4,256</b></td>
+<td align="right">198</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/bblimke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bblimke/webmock"><b>bblimke/webmock</b></a><br><sub>Library for stubbing and setting expectations on HTTP requests in Ruby.</sub></td>
 <td align="right"><b>4,046</b></td>
-<td align="right">588</td>
+<td align="right">589</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/JohnSundell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnSundell/SwiftTips"><b>JohnSundell/SwiftTips</b></a><br><sub>A collection of Swift tips &amp; tricks that I&#39;ve shared on Twitter</sub></td>
-<td align="right"><b>4,006</b></td>
+<td align="right"><b>4,004</b></td>
 <td align="right">241</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/hasherezade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasherezade/pe-sieve"><b>hasherezade/pe-sieve</b></a><br><sub>Scans a given process. Recognizes and dumps a variety of potentially malicious implants (replaced/injected PEs, shellco…</sub></td>
-<td align="right"><b>3,972</b></td>
+<td align="right"><b>3,974</b></td>
 <td align="right">493</td>
 <td>C++</td>
 </tr>
@@ -605,28 +605,28 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/hasherezade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasherezade/pe-bear"><b>hasherezade/pe-bear</b></a><br><sub>Portable Executable reversing tool with a friendly GUI</sub></td>
-<td align="right"><b>3,921</b></td>
+<td align="right"><b>3,925</b></td>
 <td align="right">256</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/the-moonwitch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the-moonwitch/Cozette"><b>the-moonwitch/Cozette</b></a><br><sub>A bitmap programming font optimized for coziness 💜</sub></td>
-<td align="right"><b>3,903</b></td>
+<td align="right"><b>3,908</b></td>
 <td align="right">59</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/notscuffed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/notscuffed/repkg"><b>notscuffed/repkg</b></a><br><sub>Wallpaper engine PKG extractor/TEX to image converter</sub></td>
-<td align="right"><b>3,900</b></td>
-<td align="right">305</td>
+<td align="right"><b>3,901</b></td>
+<td align="right">307</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/fcambus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcambus/nginx-resources"><b>fcambus/nginx-resources</b></a><br><sub>A collection of resources covering Nginx, Nginx + Lua, OpenResty and Tengine</sub></td>
-<td align="right"><b>3,874</b></td>
+<td align="right"><b>3,876</b></td>
 <td align="right">329</td>
 <td>—</td>
 </tr>
@@ -641,34 +641,34 @@
 <td align="right">89</td>
 <td><img src="https://github.com/wojtekmaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wojtekmaj/react-calendar"><b>wojtekmaj/react-calendar</b></a><br><sub>Ultimate calendar for your React app.</sub></td>
 <td align="right"><b>3,788</b></td>
-<td align="right">529</td>
+<td align="right">530</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/kirillzyusko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kirillzyusko/react-native-keyboard-controller"><b>kirillzyusko/react-native-keyboard-controller</b></a><br><sub>⌨️ Keyboard manager which works in identical way on both iOS and Android</sub></td>
-<td align="right"><b>3,769</b></td>
-<td align="right">232</td>
+<td align="right"><b>3,770</b></td>
+<td align="right">233</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/software-mansion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/software-mansion/react-native-screens"><b>software-mansion/react-native-screens</b></a><br><sub>Native navigation primitives for your React Native app.</sub></td>
-<td align="right"><b>3,761</b></td>
-<td align="right">816</td>
+<td align="right"><b>3,760</b></td>
+<td align="right">823</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/mciastek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mciastek/sal"><b>mciastek/sal</b></a><br><sub>🚀 Performance focused, lightweight scroll animation library 🚀</sub></td>
-<td align="right"><b>3,694</b></td>
+<td align="right"><b>3,692</b></td>
 <td align="right">169</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/oskardudycz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oskardudycz/EventSourcing.NetCore"><b>oskardudycz/EventSourcing.NetCore</b></a><br><sub>Examples and Tutorials of Event Sourcing in .NET</sub></td>
-<td align="right"><b>3,686</b></td>
+<td align="right"><b>3,685</b></td>
 <td align="right">545</td>
 <td>C#</td>
 </tr>
@@ -676,7 +676,7 @@
 <td align="right">94</td>
 <td><img src="https://github.com/krzjoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krzjoa/awesome-python-data-science"><b>krzjoa/awesome-python-data-science</b></a><br><sub>Probably the best curated list of data science software in Python.</sub></td>
 <td align="right"><b>3,668</b></td>
-<td align="right">476</td>
+<td align="right">477</td>
 <td>—</td>
 </tr>
 <tr>
@@ -710,15 +710,15 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/wojciech-kulik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wojciech-kulik/FlashSpace"><b>wojciech-kulik/FlashSpace</b></a><br><sub>FlashSpace is a blazingly fast virtual workspace manager for macOS ⚡</sub></td>
-<td align="right"><b>3,570</b></td>
-<td align="right">67</td>
+<td align="right"><b>3,575</b></td>
+<td align="right">66</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/Legcord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Legcord/Legcord"><b>Legcord/Legcord</b></a><br><sub>Legcord is a custom client designed to enhance your Discord experience while keeping everything lightweight.</sub></td>
-<td align="right"><b>3,530</b></td>
-<td align="right">160</td>
+<td align="right"><b>3,528</b></td>
+<td align="right">161</td>
 <td>TypeScript</td>
 </tr>
 </tbody>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,530 stars; 150 attributed candidates are tracked.
-- 125 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 3,528 stars; 150 attributed candidates are tracked.
+- 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

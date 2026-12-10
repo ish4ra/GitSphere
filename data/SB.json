@@ -5,12 +5,13 @@
 "country": {"code":"SB","name":"Solomon Islands","slug":"solomon-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":126,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":44,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":17,"terms":37,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":86,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":44,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":20,"terms":37,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"R_kgDOKCVu7w","name":"clewd","nameWithOwner":"h-a-s-k/clewd","url":"https://github.com/h-a-s-k/clewd","description":null,"stars":126,"forks":1179,"primaryLanguage":"JavaScript","license":null,"createdAt":"2023-08-01T21:44:28Z","pushedAt":"2025-06-19T00:00:06Z","archived":false,"owner":{"login":"h-a-s-k","name":"Hask","type":"User","url":"https://github.com/h-a-s-k","location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"}
+  {"rank":1,"id":"R_kgDOKCVu7w","name":"clewd","nameWithOwner":"h-a-s-k/clewd","url":"https://github.com/h-a-s-k/clewd","description":null,"stars":126,"forks":1179,"primaryLanguage":"JavaScript","license":null,"createdAt":"2023-08-01T21:44:28Z","pushedAt":"2025-06-19T00:00:06Z","archived":false,"owner":{"login":"h-a-s-k","name":"Hask","type":"User","url":"https://github.com/h-a-s-k","location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"},
+  {"rank":2,"id":"R_kgDOScKotQ","name":"openflow","nameWithOwner":"lininn/openflow","url":"https://github.com/lininn/openflow","description":null,"stars":86,"forks":15,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-05-13T08:29:37Z","pushedAt":"2026-09-01T07:30:25Z","archived":false,"owner":{"login":"lininn","name":"Emerson Towne","type":"User","url":"https://github.com/lininn","location":"029 ,Bosco Views ,Aishaburgh ,South Carolina ,Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"}
 ],
-"contentHash": "02ac94e1ffe52fa0",
-"updatedAt": "2026-12-08T13:52:07.613Z",
+"contentHash": "0edfa9173fe04a10",
+"updatedAt": "2026-12-10T03:40:45.459Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-08T13:52:07.613Z"
+"generatedAt": "2026-12-10T03:40:45.459Z"
 }

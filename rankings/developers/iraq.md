@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **458** | 01 Dec 2026 | <a href="../../data/developers/IQ.json">JSON</a> |
+| 🟡 Provisional | **458** | 02 Dec 2026 | <a href="../../data/developers/IQ.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Ha3MrX"><img src="https://avatars.githubusercontent.com/u/33704360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ha3MrX"><b>Ha3MrX</b></a><br><sub>&#64;Ha3MrX</sub></td>
-<td align="right"><b>2,082</b></td>
+<td align="right"><b>2,086</b></td>
 <td align="right">14</td>
 <td><sub>Iraq</sub></td>
 </tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/engsafaaj"><img src="https://avatars.githubusercontent.com/u/51041648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engsafaaj"><b>U تكنو</b></a><br><sub>&#64;engsafaaj</sub></td>
-<td align="right"><b>781</b></td>
+<td align="right"><b>782</b></td>
 <td align="right">61</td>
 <td><sub>Iraq</sub></td>
 </tr>

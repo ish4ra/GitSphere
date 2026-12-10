@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 06 Dec 2026 | <a href="../data/MH.json">JSON</a> |
+| 🟡 Provisional | **12** | 07 Dec 2026 | <a href="../data/MH.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/awesome-codex-plugins"><b>hashgraph-online/awesome-codex-plugins</b></a><br><sub>A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace. See live plu…</sub></td>
-<td align="right"><b>1,655</b></td>
-<td align="right">605</td>
+<td align="right"><b>1,662</b></td>
+<td align="right">634</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/registry-broker-skills"><b>hashgraph-online/registry-broker-skills</b></a><br><sub>AI agent skills for the Universal Registry - search, chat, and register 72,000+ agents across 14+ protocols. Works with…</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>480</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>

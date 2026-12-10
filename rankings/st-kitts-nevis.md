@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 06 Dec 2026 | <a href="../data/KN.json">JSON</a> |
+| 🟡 Provisional | **6** | 07 Dec 2026 | <a href="../data/KN.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/cake_wallet"><b>cake-tech/cake&#95;wallet</b></a><br><sub>The open source repository for Cake Wallet, a noncustodial multi-currency wallet, and Monero.com, a noncustodial Monero…</sub></td>
-<td align="right"><b>2,057</b></td>
-<td align="right">422</td>
+<td align="right"><b>2,069</b></td>
+<td align="right">426</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/RaoFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoFoundation/subtensor"><b>RaoFoundation/subtensor</b></a><br><sub>Bittensor</sub></td>
-<td align="right"><b>411</b></td>
-<td align="right">361</td>
+<td align="right"><b>413</b></td>
+<td align="right">363</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -72,7 +72,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 129 stars; 6 attributed candidates are tracked.
-- 38 multi-repository owners are queued for expansion.
+- 37 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

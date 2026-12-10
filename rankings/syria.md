@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 06 Dec 2026 | <a href="../data/SY.json">JSON</a> |
+| 🟡 Provisional | **22** | 07 Dec 2026 | <a href="../data/SY.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/evoiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evoiz/Agentic-Design-Patterns"><b>evoiz/Agentic-Design-Patterns</b></a></td>
-<td align="right"><b>4,223</b></td>
+<td align="right"><b>4,235</b></td>
 <td align="right">653</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -102,7 +102,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/ahmed-alnassif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-alnassif/GKID-Kernels"><b>ahmed-alnassif/GKID-Kernels</b></a><br><sub>Blazing-fast GKI kernels with KernelSU / ReSukiSU + SUSFS, Baseband Guard, 300Hz, BBRv3, MGLRU &amp; battery/performance op…</sub></td>
 <td align="right"><b>107</b></td>
-<td align="right">67</td>
+<td align="right">68</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -140,6 +140,41 @@
 <td align="right">29</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/Hamza-Rashed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hamza-Rashed/web-scraper"><b>Hamza-Rashed/web-scraper</b></a></td>
+<td align="right"><b>87</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/hamid-kano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hamid-kano/Biggest-Flutter-UI-Kit"><b>hamid-kano/Biggest-Flutter-UI-Kit</b></a><br><sub>As the name says, Prokit is the Biggest Flutter UI kit. It is the ultimate library of Flutter UI app templates combined…</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">21</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/Hamza-Rashed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hamza-Rashed/automation"><b>Hamza-Rashed/automation</b></a></td>
+<td align="right"><b>86</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/Hamza-Rashed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hamza-Rashed/Hamza-Rashed"><b>Hamza-Rashed/Hamza-Rashed</b></a></td>
+<td align="right"><b>86</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/Hamza-Rashed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hamza-Rashed/task-list-react-typescript"><b>Hamza-Rashed/task-list-react-typescript</b></a></td>
+<td align="right"><b>86</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -148,8 +183,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 90 stars; 17 attributed candidates are tracked.
-- 37 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 86 stars; 22 attributed candidates are tracked.
+- 36 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

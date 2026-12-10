@@ -39,27 +39,27 @@
 <td align="right">3</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX"><b>Dark-Xploit/CypherX</b></a><br><sub>𝙏𝙃𝙀 𝙊𝙁𝙁𝙄𝘾𝙄𝘼𝙇 𝘾𝙔𝙋𝙃𝙀𝙍 𝙓 𝙍𝙀𝙋𝙊𝙎𝙄𝙏𝙊𝙍𝙔.</sub></td>
 <td align="right"><b>2,981</b></td>
-<td align="right">7,840</td>
+<td align="right">7,842</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/st3v3nmw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/st3v3nmw/obsidian-spaced-repetition"><b>st3v3nmw/obsidian-spaced-repetition</b></a><br><sub>Fight the forgetting curve by reviewing flashcards &amp; entire notes on Obsidian</sub></td>
-<td align="right"><b>2,633</b></td>
-<td align="right">326</td>
+<td align="right"><b>2,635</b></td>
+<td align="right">329</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/larymak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/larymak/Python-project-Scripts"><b>larymak/Python-project-Scripts</b></a><br><sub>This repositories contains a list of python scripts projects from beginner level advancing slowly. More code snippets t…</sub></td>
-<td align="right"><b>2,548</b></td>
+<td align="right"><b>2,549</b></td>
 <td align="right">1,159</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Njengah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Njengah/claude-code-cheat-sheet"><b>Njengah/claude-code-cheat-sheet</b></a><br><sub>Ultimate collection of Claude Code tips, tricks, hacks, and workflows that you can use to master Claude Code in minutes</sub></td>
-<td align="right"><b>2,000</b></td>
+<td align="right"><b>2,003</b></td>
 <td align="right">279</td>
 <td>—</td>
 </tr>
@@ -73,8 +73,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/franceking1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franceking1/Flash-Md-V3"><b>franceking1/Flash-Md-V3</b></a><br><sub>Feel Free To Use FLASH-MD, Remember To STAR🌟 The Repo before Forking</sub></td>
-<td align="right"><b>1,788</b></td>
-<td align="right">6,408</td>
+<td align="right"><b>1,789</b></td>
+<td align="right">6,407</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -227,8 +227,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/SilvaTechB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SilvaTechB/silva-md-bot"><b>SilvaTechB/silva-md-bot</b></a><br><sub>Silva MD Bot is a smart tool that enhances your WhatsApp experience by automating interactions and offering useful feat…</sub></td>
-<td align="right"><b>431</b></td>
-<td align="right">1,922</td>
+<td align="right"><b>432</b></td>
+<td align="right">1,928</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/maxwellito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxwellito/minimator"><b>maxwellito/minimator</b></a><br><sub>Minimalist graphical editor</sub></td>
-<td align="right"><b>407</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">23</td>
 <td>TypeScript</td>
 </tr>
@@ -548,24 +548,24 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/officialpkdriller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/officialpkdriller/PK-XMD"><b>officialpkdriller/PK-XMD</b></a><br><sub>𝙋𝙆-𝙓𝙈𝘿 𝘽𝙊𝙏 ♻️🫶 𝙔𝙊𝙐𝙍 𝙊𝙉𝙀 𝙎𝙏𝙊𝙋 𝙎𝙊𝙇𝙐𝙏𝙄𝙊𝙉 𝙁𝙊𝙍 𝙁𝙐𝙉, 𝙐𝙏𝙄𝙇𝙄𝙏𝙔,𝘼𝙉𝘿 𝙈𝙊𝙍𝙀 𝙄𝙉 𝙒…</sub></td>
-<td align="right"><b>220</b></td>
-<td align="right">510</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/LTS-tech-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LTS-tech-community/data-science-resources"><b>LTS-tech-community/data-science-resources</b></a><br><sub>Data science, machine learning books and resources</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">69</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/officialpkdriller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/officialpkdriller/PK-XMD"><b>officialpkdriller/PK-XMD</b></a><br><sub>𝙋𝙆-𝙓𝙈𝘿 𝘽𝙊𝙏 ♻️🫶 𝙔𝙊𝙐𝙍 𝙊𝙉𝙀 𝙎𝙏𝙊𝙋 𝙎𝙊𝙇𝙐𝙏𝙄𝙊𝙉 𝙁𝙊𝙍 𝙁𝙐𝙉, 𝙐𝙏𝙄𝙇𝙄𝙏𝙔,𝘼𝙉𝘿 𝙈𝙊𝙍𝙀 𝙄𝙉 𝙒…</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">509</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/muigukenneth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muigukenneth/ElegantDialog"><b>muigukenneth/ElegantDialog</b></a><br><sub>A beautiful, customizable and interactive dialog for Android written in Kotlin/Java 😍</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">19</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/LTS-tech-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LTS-tech-community/data-science-resources"><b>LTS-tech-community/data-science-resources</b></a><br><sub>Data science, machine learning books and resources</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">69</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">79</td>

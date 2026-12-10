@@ -157,14 +157,14 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/micku7zu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micku7zu/vanilla-tilt.js"><b>micku7zu/vanilla-tilt.js</b></a><br><sub>A smooth 3D tilt javascript library.</sub></td>
-<td align="right"><b>4,011</b></td>
+<td align="right"><b>4,012</b></td>
 <td align="right">181</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/awesome-design-skills"><b>bergside/awesome-design-skills</b></a><br><sub>List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex…</sub></td>
-<td align="right"><b>3,927</b></td>
+<td align="right"><b>3,979</b></td>
 <td align="right">368</td>
 <td>—</td>
 </tr>
@@ -185,21 +185,21 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/cristianbote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cristianbote/goober"><b>cristianbote/goober</b></a><br><sub>🥜 goober, a less than 1KB 🎉 css-in-js alternative with a familiar API</sub></td>
-<td align="right"><b>3,276</b></td>
+<td align="right"><b>3,275</b></td>
 <td align="right">132</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/design-md-chrome"><b>bergside/design-md-chrome</b></a><br><sub>Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on Type…</sub></td>
-<td align="right"><b>3,252</b></td>
+<td align="right"><b>3,262</b></td>
 <td align="right">348</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Bogdanp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bogdanp/awesome-advent-of-code"><b>Bogdanp/awesome-advent-of-code</b></a> <sub>archived</sub><br><sub>A collection of awesome resources related to the yearly Advent of Code challenge.</sub></td>
-<td align="right"><b>3,238</b></td>
+<td align="right"><b>3,237</b></td>
 <td align="right">946</td>
 <td>Markdown</td>
 </tr>
@@ -207,13 +207,13 @@
 <td align="right">27</td>
 <td><img src="https://github.com/cretueusebiu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cretueusebiu/laravel-vue-spa"><b>cretueusebiu/laravel-vue-spa</b></a><br><sub>A Laravel-Vue SPA starter kit.</sub></td>
 <td align="right"><b>3,014</b></td>
-<td align="right">924</td>
+<td align="right">923</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/iRaul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iRaul/creative-portfolios"><b>iRaul/creative-portfolios</b></a><br><sub>🌀 A curated list of Creative Portfolios</sub></td>
-<td align="right"><b>2,883</b></td>
+<td align="right"><b>2,882</b></td>
 <td align="right">309</td>
 <td>JavaScript</td>
 </tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/vladmihalcea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladmihalcea/hypersistence-utils"><b>vladmihalcea/hypersistence-utils</b></a><br><sub>The Hypersistence Utils library (previously known as Hibernate Types) gives you Spring and Hibernate utilities that can…</sub></td>
-<td align="right"><b>2,672</b></td>
+<td align="right"><b>2,674</b></td>
 <td align="right">398</td>
 <td>Java</td>
 </tr>
@@ -248,36 +248,36 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/react-ui-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/react-ui-kit/dribbble2react"><b>react-ui-kit/dribbble2react</b></a><br><sub>Transform Dribbble designs to React-Native code &#124; Shop UI Kit &gt;&gt;</sub></td>
-<td align="right"><b>2,555</b></td>
-<td align="right">1,337</td>
+<td align="right"><b>2,553</b></td>
+<td align="right">1,336</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/typeui"><b>bergside/typeui</b></a><br><sub>Build better UI with AI</sub></td>
-<td align="right"><b>2,297</b></td>
-<td align="right">159</td>
+<td align="right"><b>2,302</b></td>
+<td align="right">160</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/cthackers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cthackers/adm-zip"><b>cthackers/adm-zip</b></a><br><sub>A Javascript implementation of zip for nodejs. Allows user to create or extract zip files both in memory or to/from disk</sub></td>
 <td align="right"><b>2,189</b></td>
-<td align="right">437</td>
+<td align="right">438</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/3rd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3rd/image.nvim"><b>3rd/image.nvim</b></a><br><sub>🖼️ Bringing images to Neovim.</sub></td>
-<td align="right"><b>2,122</b></td>
-<td align="right">116</td>
+<td align="right"><b>2,121</b></td>
+<td align="right">117</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/razvandimescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/razvandimescu/numa"><b>razvandimescu/numa</b></a><br><sub>Portable DNS resolver in Rust: .numa local domains, ad blocking, developer overrides, DoT/DoH/ODoH and DNSSEC</sub></td>
-<td align="right"><b>2,007</b></td>
-<td align="right">146</td>
+<td align="right"><b>2,009</b></td>
+<td align="right">147</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -297,28 +297,28 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/FuzzyIdeas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FuzzyIdeas/Clop"><b>FuzzyIdeas/Clop</b></a><br><sub>Clipboard optimizer for macOS</sub></td>
-<td align="right"><b>1,909</b></td>
+<td align="right"><b>1,910</b></td>
 <td align="right">85</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/ntdevlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntdevlabs/nano11"><b>ntdevlabs/nano11</b></a><br><sub>Script to build possibly the most trimmed-down Windows 11 experience.</sub></td>
-<td align="right"><b>1,847</b></td>
+<td align="right"><b>1,851</b></td>
 <td align="right">166</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/mihaifm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mihaifm/linq"><b>mihaifm/linq</b></a><br><sub>linq.js - LINQ for JavaScript</sub></td>
-<td align="right"><b>1,724</b></td>
+<td align="right"><b>1,725</b></td>
 <td align="right">230</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/florinpop17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/florinpop17/10-projects-10-hours"><b>florinpop17/10-projects-10-hours</b></a></td>
-<td align="right"><b>1,723</b></td>
+<td align="right"><b>1,724</b></td>
 <td align="right">630</td>
 <td>JavaScript</td>
 </tr>
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/stefangabos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefangabos/world_countries"><b>stefangabos/world&#95;countries</b></a><br><sub>Constantly updated lists of world countries and their associated alpha-2, alpha-3 and numeric country codes as defined…</sub></td>
-<td align="right"><b>1,592</b></td>
+<td align="right"><b>1,591</b></td>
 <td align="right">385</td>
 <td>PHP</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 782 stars; 150 attributed candidates are tracked.
-- 122 multi-repository owners are queued for expansion.
+- 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

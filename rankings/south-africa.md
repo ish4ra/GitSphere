@@ -73,14 +73,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Profiles4limbo"><b>limbopro/Profiles4limbo</b></a><br><sub>毒奶自用，懒人配置文件（Quantumult X）：去广告分流规则、blackmatrix7分流规则，Clash订阅转换。</sub></td>
-<td align="right"><b>3,578</b></td>
-<td align="right">244</td>
+<td align="right"><b>3,579</b></td>
+<td align="right">243</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Trixarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trixarian/NetherSX2-patch"><b>Trixarian/NetherSX2-patch</b></a><br><sub>Continuation of NetherSX2 based on AetherSX2 4248</sub></td>
-<td align="right"><b>2,847</b></td>
+<td align="right"><b>2,856</b></td>
 <td align="right">108</td>
 <td>HTML</td>
 </tr>
@@ -101,35 +101,35 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/TCNOco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TCNOco/TcNo-Acc-Switcher"><b>TCNOco/TcNo-Acc-Switcher</b></a><br><sub>A Super-fast account switcher for Steam, Battle.net, Epic Games, Origin, Riot, Ubisoft and many others!</sub></td>
-<td align="right"><b>2,417</b></td>
-<td align="right">167</td>
+<td align="right"><b>2,421</b></td>
+<td align="right">169</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/snaplet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snaplet/postgres-wasm"><b>snaplet/postgres-wasm</b></a> <sub>archived</sub><br><sub>A PostgresQL server running in your browser</sub></td>
 <td align="right"><b>2,317</b></td>
-<td align="right">82</td>
+<td align="right">83</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/heartrate"><b>alexmojaki/heartrate</b></a><br><sub>Simple real time visualisation of the execution of a Python program.</sub></td>
-<td align="right"><b>1,842</b></td>
+<td align="right"><b>1,841</b></td>
 <td align="right">122</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/birdseye"><b>alexmojaki/birdseye</b></a><br><sub>Graphical Python debugger which lets you easily view the values of all evaluated expressions</sub></td>
-<td align="right"><b>1,774</b></td>
+<td align="right"><b>1,775</b></td>
 <td align="right">79</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/rossmacarthur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rossmacarthur/sheldon"><b>rossmacarthur/sheldon</b></a><br><sub>:bowtie: Fast, configurable, shell plugin manager</sub></td>
-<td align="right"><b>1,609</b></td>
+<td align="right"><b>1,613</b></td>
 <td align="right">26</td>
 <td>Rust</td>
 </tr>
@@ -500,22 +500,22 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/Trixarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trixarian/EtherealSX2"><b>Trixarian/EtherealSX2</b></a><br><sub>Port of PCSX2 for mobile platforms</sub></td>
-<td align="right"><b>497</b></td>
+<td align="right"><b>496</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/FilledStacks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FilledStacks/expression-ui"><b>FilledStacks/expression-ui</b></a><br><sub>A framework that allows you to build UI&#39;s using animation software</sub></td>
-<td align="right"><b>466</b></td>
+<td align="right"><b>467</b></td>
 <td align="right">23</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/leonvanzyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonvanzyl/agentic-coding-starter-kit"><b>leonvanzyl/agentic-coding-starter-kit</b></a></td>
-<td align="right"><b>455</b></td>
-<td align="right">197</td>
+<td align="right"><b>456</b></td>
+<td align="right">198</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -528,8 +528,8 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/MWR-CyberSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MWR-CyberSec/PXEThief"><b>MWR-CyberSec/PXEThief</b></a><br><sub>PXEThief is a set of tooling that can extract passwords from the Operating System Deployment functionality in Microsoft…</sub></td>
-<td align="right"><b>439</b></td>
-<td align="right">73</td>
+<td align="right"><b>440</b></td>
+<td align="right">74</td>
 <td>Python</td>
 </tr>
 <tr>

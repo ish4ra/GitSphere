@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/SE.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/SE.json">JSON</a> |
 
 </div>
 
@@ -661,28 +661,28 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/emilybache.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emilybache/GildedRose-Refactoring-Kata"><b>emilybache/GildedRose-Refactoring-Kata</b></a><br><sub>Starting code for the GildedRose Refactoring Kata in many programming languages.</sub></td>
-<td align="right"><b>4,331</b></td>
-<td align="right">6,200</td>
+<td align="right"><b>4,336</b></td>
+<td align="right">6,201</td>
 <td>XSLT</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/hakimel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hakimel/stroll.js"><b>hakimel/stroll.js</b></a><br><sub>CSS3 list scroll effects</sub></td>
-<td align="right"><b>4,329</b></td>
+<td align="right"><b>4,327</b></td>
 <td align="right">697</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/raiyanyahya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raiyanyahya/how-to-train-your-gpt"><b>raiyanyahya/how-to-train-your-gpt</b></a><br><sub>Build a modern LLM from scratch. Every line commented. Explained like we are five.</sub></td>
-<td align="right"><b>4,251</b></td>
+<td align="right"><b>4,277</b></td>
 <td align="right">516</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/xacrimon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xacrimon/dashmap"><b>xacrimon/dashmap</b></a><br><sub>Blazing fast concurrent HashMap for Rust.</sub></td>
-<td align="right"><b>4,246</b></td>
+<td align="right"><b>4,276</b></td>
 <td align="right">199</td>
 <td>Rust</td>
 </tr>
@@ -690,34 +690,34 @@
 <td align="right">96</td>
 <td><img src="https://github.com/webrtc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webrtc/apprtc"><b>webrtc/apprtc</b></a> <sub>archived</sub><br><sub>appr.tc has been shutdown. Please use the Dockerfile to run your own test/dev instance.</sub></td>
 <td align="right"><b>4,214</b></td>
-<td align="right">1,341</td>
+<td align="right">1,342</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/grananqvist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grananqvist/Awesome-Quant-Machine-Learning-Trading"><b>grananqvist/Awesome-Quant-Machine-Learning-Trading</b></a><br><sub>Quant/Algorithm trading resources with an emphasis on Machine Learning</sub></td>
-<td align="right"><b>4,167</b></td>
+<td align="right"><b>4,171</b></td>
 <td align="right">707</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/alex-shpak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alex-shpak/hugo-book"><b>alex-shpak/hugo-book</b></a><br><sub>Hugo documentation theme as simple as plain book</sub></td>
-<td align="right"><b>4,116</b></td>
+<td align="right"><b>4,117</b></td>
 <td align="right">1,305</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/happi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/happi/theBeamBook"><b>happi/theBeamBook</b></a><br><sub>A description of the Erlang Runtime System ERTS and the virtual Machine BEAM.</sub></td>
-<td align="right"><b>4,116</b></td>
+<td align="right"><b>4,115</b></td>
 <td align="right">267</td>
 <td>Erlang</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/tulios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tulios/kafkajs"><b>tulios/kafkajs</b></a><br><sub>A modern Apache Kafka client for node.js</sub></td>
-<td align="right"><b>3,995</b></td>
+<td align="right"><b>3,997</b></td>
 <td align="right">607</td>
 <td>JavaScript</td>
 </tr>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,995 stars; 150 attributed candidates are tracked.
-- 124 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 3,997 stars; 150 attributed candidates are tracked.
+- 113 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

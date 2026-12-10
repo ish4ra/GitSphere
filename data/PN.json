@@ -3,12 +3,12 @@
 "mode": "repositories",
 "methodologyVersion": "1.0.0",
 "country": {"code":"PN","name":"Pitcairn Islands","slug":"pitcairn-islands"},
-"status": "building",
+"status": "empty",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":10,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":16,"terms":18,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":10,"candidates":0,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":18,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "5c4ccb6387cc1bf3",
-"updatedAt": "2026-12-07T02:34:48.804Z",
+"contentHash": "8b57f092a6816cf3",
+"updatedAt": "2026-12-10T03:40:45.459Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-07T02:34:48.804Z"
+"generatedAt": "2026-12-10T03:40:45.459Z"
 }

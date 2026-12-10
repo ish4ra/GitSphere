@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 06 Dec 2026 | <a href="../data/TM.json">JSON</a> |
+| 🟡 Provisional | **5** | 09 Dec 2026 | <a href="../data/TM.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/vbauerster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vbauerster/mpb"><b>vbauerster/mpb</b></a><br><sub>multi progress bar for Go cli applications</sub></td>
-<td align="right"><b>2,513</b></td>
+<td align="right"><b>2,512</b></td>
 <td align="right">132</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/Shatlyk1011.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shatlyk1011/my-best-resources"><b>Shatlyk1011/my-best-resources</b></a><br><sub>A curated set of design resources, component libraries, stock images, and tools to simplify workflows for frontend deve…</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">38</td>
 <td>—</td>
 </tr>
@@ -65,7 +65,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 107 stars; 5 attributed candidates are tracked.
-- 11 multi-repository owners are queued for expansion.
+- 10 multi-repository owners are queued for expansion.
 - **Location discovery:** term 11 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

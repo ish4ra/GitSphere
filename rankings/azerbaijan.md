@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **41** | 06 Dec 2026 | <a href="../data/AZ.json">JSON</a> |
+| 🟡 Provisional | **42** | 07 Dec 2026 | <a href="../data/AZ.json">JSON</a> |
 
 </div>
 
@@ -73,14 +73,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/redcell"><b>martian56/redcell</b></a><br><sub>AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the rep…</sub></td>
-<td align="right"><b>510</b></td>
+<td align="right"><b>513</b></td>
 <td align="right">119</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/NIVOS"><b>theahmadov/NIVOS</b></a><br><sub>NIVOS is a hacking tool that allows you to scan deeply , crack wifi, see people on your network. It applies to all linu…</sub></td>
-<td align="right"><b>484</b></td>
+<td align="right"><b>485</b></td>
 <td align="right">53</td>
 <td>Python</td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/doofzoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doofzoff/SIMURG"><b>doofzoff/SIMURG</b></a><br><sub>Zero-leak online detection of LLM decoding corruption and Free Web Search for your AI agents! Catch repetition loops, l…</sub></td>
-<td align="right"><b>108</b></td>
+<td align="right"><b>109</b></td>
 <td align="right">15</td>
 <td>Python</td>
 </tr>
@@ -308,6 +308,13 @@
 <td align="right">4</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/Urmuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Urmuz/Yii2-All-For-Development"><b>Urmuz/Yii2-All-For-Development</b></a><br><sub>All for Yii2</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">34</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -316,7 +323,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 89 stars; 41 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 86 stars; 42 attributed candidates are tracked.
 - 6 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

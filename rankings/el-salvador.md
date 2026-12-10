@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/SV.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/SV.json">JSON</a> |
 
 </div>
 
@@ -46,42 +46,42 @@
 <td align="right">4</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/qiandao"><b>binux/qiandao</b></a><br><sub>签到</sub></td>
 <td align="right"><b>3,412</b></td>
-<td align="right">671</td>
+<td align="right">670</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/anthonyshort.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anthonyshort/deku"><b>anthonyshort/deku</b></a><br><sub>Render interfaces using pure functions and virtual DOM</sub></td>
 <td align="right"><b>3,385</b></td>
-<td align="right">129</td>
+<td align="right">128</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/mars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mars/create-react-app-buildpack"><b>mars/create-react-app-buildpack</b></a> <sub>archived</sub><br><sub>⚛️ Heroku Buildpack for create-react-app: static hosting for React.js web apps</sub></td>
-<td align="right"><b>3,231</b></td>
-<td align="right">625</td>
+<td align="right"><b>3,230</b></td>
+<td align="right">624</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/Xpatch"><b>WindySha/Xpatch</b></a><br><sub>This is a tool to repackage apk file, then the apk can load any xposed modules installed in the device. It is another w…</sub></td>
-<td align="right"><b>3,065</b></td>
+<td align="right"><b>3,069</b></td>
 <td align="right">427</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvp/uhubctl"><b>mvp/uhubctl</b></a><br><sub>uhubctl - USB hub per-port power control</sub></td>
-<td align="right"><b>2,900</b></td>
-<td align="right">267</td>
+<td align="right"><b>2,903</b></td>
+<td align="right">268</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/zhm-real.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhm-real/MotionPlanning"><b>zhm-real/MotionPlanning</b></a><br><sub>Motion planning algorithms commonly used on autonomous vehicles. (path planning + path tracking)</sub></td>
-<td align="right"><b>2,765</b></td>
-<td align="right">637</td>
+<td align="right"><b>2,767</b></td>
+<td align="right">636</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -101,14 +101,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/gokceneraslan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokceneraslan/awesome-deepbio"><b>gokceneraslan/awesome-deepbio</b></a><br><sub>A curated list of awesome deep learning applications in the field of computational biology</sub></td>
-<td align="right"><b>1,996</b></td>
+<td align="right"><b>1,995</b></td>
 <td align="right">310</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/huytd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huytd/kanban-app"><b>huytd/kanban-app</b></a><br><sub>Kanban board built with Rust and Elm</sub></td>
-<td align="right"><b>1,800</b></td>
+<td align="right"><b>1,801</b></td>
 <td align="right">68</td>
 <td>Rust</td>
 </tr>
@@ -269,8 +269,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/ManifestEditor"><b>WindySha/ManifestEditor</b></a><br><sub>This is a tool used to modify Android Manifest binary file.</sub></td>
-<td align="right"><b>425</b></td>
-<td align="right">114</td>
+<td align="right"><b>424</b></td>
+<td align="right">115</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -592,7 +592,7 @@
 <td align="right">82</td>
 <td><img src="https://github.com/NewWorldComingSoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NewWorldComingSoon/llvm-msvc-build"><b>NewWorldComingSoon/llvm-msvc-build</b></a><br><sub>This project migrated to https://github.com/backengineering/llvm-msvc</sub></td>
 <td align="right"><b>148</b></td>
-<td align="right">24</td>
+<td align="right">23</td>
 <td>—</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 122 stars; 141 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 122 stars; 147 attributed candidates are tracked.
 - 79 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

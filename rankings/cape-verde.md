@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 06 Dec 2026 | <a href="../data/CV.json">JSON</a> |
+| 🟡 Provisional | **25** | 07 Dec 2026 | <a href="../data/CV.json">JSON</a> |
 
 </div>
 
@@ -189,6 +189,13 @@
 <td align="right">8</td>
 <td>OpenSCAD</td>
 </tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/arthurhenrique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arthurhenrique/rusti-cal"><b>arthurhenrique/rusti-cal</b></a><br><sub>⚡️ A cal(1) clone lightning-fast ~ more than 9999 years ~ Written in Rust 🦀</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">8</td>
+<td>Rust</td>
+</tr>
 </tbody>
 </table>
 
@@ -197,7 +204,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 93 stars; 24 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 87 stars; 25 attributed candidates are tracked.
 - 73 multi-repository owners are queued for expansion.
 - **Location discovery:** term 17 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

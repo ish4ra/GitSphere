@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **146** | 22 Nov 2026 | <a href="../../data/contributors/CD.json">JSON</a> |
+| 🟠 Stale | **147** | 22 Nov 2026 | <a href="../../data/contributors/CD.json">JSON</a> |
 
 </div>
 
@@ -295,7 +295,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Kgermando"><img src="https://avatars.githubusercontent.com/u/36142147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kgermando"><b>Kgermain</b></a><br><sub>&#64;Kgermando · 195 followers</sub></td>
+<td><a href="https://github.com/Kgermando"><img src="https://avatars.githubusercontent.com/u/36142147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kgermando"><b>Kgermain</b></a><br><sub>&#64;Kgermando · 194 followers</sub></td>
 <td align="right"><b>247</b></td>
 <td align="right">228</td>
 <td align="right">0</td>
@@ -1294,7 +1294,7 @@
 </tr>
 <tr>
 <td align="right">142</td>
-<td><a href="https://github.com/klausmonga"><img src="https://avatars.githubusercontent.com/u/18692386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klausmonga"><b>4B6555S</b></a><br><sub>&#64;klausmonga · 3 followers</sub></td>
+<td><a href="https://github.com/klausmonga"><img src="https://avatars.githubusercontent.com/u/18692386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klausmonga"><b>4B6555S</b></a><br><sub>&#64;klausmonga · 4 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -1321,7 +1321,7 @@
 </tr>
 <tr>
 <td align="right">145</td>
-<td><a href="https://github.com/kevinolenga"><img src="https://avatars.githubusercontent.com/u/45733781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinolenga"><b>Kevin Olenga</b></a><br><sub>&#64;kevinolenga · 3 followers</sub></td>
+<td><a href="https://github.com/land-bit"><img src="https://avatars.githubusercontent.com/u/141019256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/land-bit"><b>Landry Bitege</b></a><br><sub>&#64;land-bit · 10 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1330,6 +1330,15 @@
 </tr>
 <tr>
 <td align="right">146</td>
+<td><a href="https://github.com/kevinolenga"><img src="https://avatars.githubusercontent.com/u/45733781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinolenga"><b>Kevin Olenga</b></a><br><sub>&#64;kevinolenga · 3 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">147</td>
 <td><a href="https://github.com/bmpacifique"><img src="https://avatars.githubusercontent.com/u/12438810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmpacifique"><b>Pacifique BISIMWA MUGISHO</b></a><br><sub>&#64;bmpacifique · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1344,7 +1353,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 168 of 1,084 discovered developers (916 awaiting measurement).
+- **Measured:** 170 of 1,084 discovered developers (914 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 4 of 112 in round 1.

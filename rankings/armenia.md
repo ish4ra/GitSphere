@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/AM.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/AM.json">JSON</a> |
 
 </div>
 
@@ -45,14 +45,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ivbeg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivbeg/awesome-status-pages"><b>ivbeg/awesome-status-pages</b></a><br><sub>Awesome list of status page open source software, services and public status pages of major internet companies</sub></td>
-<td align="right"><b>3,859</b></td>
-<td align="right">319</td>
+<td align="right"><b>3,858</b></td>
+<td align="right">321</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/screeps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/screeps/screeps"><b>screeps/screeps</b></a><br><sub>A standalone server for programming game Screeps</sub></td>
-<td align="right"><b>3,363</b></td>
+<td align="right"><b>3,365</b></td>
 <td align="right">236</td>
 <td>JavaScript</td>
 </tr>
@@ -66,28 +66,28 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/modularcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/modularcode/modular-admin-html"><b>modularcode/modular-admin-html</b></a><br><sub>ModularAdmin - Free Dashboard Theme Built On Bootstrap 4 &#124; HTML Version</sub></td>
-<td align="right"><b>2,968</b></td>
-<td align="right">792</td>
+<td align="right"><b>2,967</b></td>
+<td align="right">793</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/NarHakobyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NarHakobyan/awesome-nest-boilerplate"><b>NarHakobyan/awesome-nest-boilerplate</b></a><br><sub>Awesome NestJS Boilerplate 😍, Typescript 💪, Postgres 🎉, TypeORM 🥳</sub></td>
-<td align="right"><b>2,823</b></td>
-<td align="right">521</td>
+<td align="right"><b>2,824</b></td>
+<td align="right">520</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/Kandinsky-2"><b>ai-forever/Kandinsky-2</b></a><br><sub>Kandinsky 2 — multilingual text2image latent diffusion model</sub></td>
-<td align="right"><b>2,814</b></td>
+<td align="right"><b>2,815</b></td>
 <td align="right">318</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/vtereshkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vtereshkov/umka-lang"><b>vtereshkov/umka-lang</b></a><br><sub>Umka: a statically typed embeddable scripting language</sub></td>
-<td align="right"><b>2,148</b></td>
+<td align="right"><b>2,149</b></td>
 <td align="right">83</td>
 <td>C</td>
 </tr>
@@ -108,21 +108,21 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/ru-dalle"><b>ai-forever/ru-dalle</b></a><br><sub>Generate images from texts. In Russian</sub></td>
-<td align="right"><b>1,641</b></td>
+<td align="right"><b>1,640</b></td>
 <td align="right">242</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/ghost"><b>ai-forever/ghost</b></a><br><sub>A new one shot face swap approach for image and video domains</sub></td>
-<td align="right"><b>1,606</b></td>
+<td align="right"><b>1,607</b></td>
 <td align="right">308</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Vagr9K.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vagr9K/gatsby-advanced-starter"><b>Vagr9K/gatsby-advanced-starter</b></a><br><sub>A high performance skeleton starter for GatsbyJS with an advanced feature set.</sub></td>
-<td align="right"><b>1,557</b></td>
+<td align="right"><b>1,556</b></td>
 <td align="right">389</td>
 <td>TypeScript</td>
 </tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/donbarbos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donbarbos/telegram-bot-template"><b>donbarbos/telegram-bot-template</b></a><br><sub>🤖 Template for telegram bot using postgres, pgbouncer, redis, docker, amplitude, prometheus, grafana, CI with admin pa…</sub></td>
-<td align="right"><b>480</b></td>
+<td align="right"><b>483</b></td>
 <td align="right">83</td>
 <td>Python</td>
 </tr>
@@ -347,7 +347,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/rockbite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rockbite/talos"><b>rockbite/talos</b></a><br><sub>Talos Particle Engine</sub></td>
 <td align="right"><b>460</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/karpetrosyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karpetrosyan/hishel"><b>karpetrosyan/hishel</b></a><br><sub>Elegant HTTP Caching for Python</sub></td>
-<td align="right"><b>422</b></td>
+<td align="right"><b>424</b></td>
 <td align="right">58</td>
 <td>Python</td>
 </tr>

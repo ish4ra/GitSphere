@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **288** | 01 Dec 2026 | <a href="../../data/developers/MM.json">JSON</a> |
+| 🟡 Provisional | **288** | 02 Dec 2026 | <a href="../../data/developers/MM.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/eimg"><img src="https://avatars.githubusercontent.com/u/339304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eimg"><b>Ei Maung</b></a><br><sub>&#64;eimg</sub></td>
-<td align="right"><b>4,399</b></td>
+<td align="right"><b>4,403</b></td>
 <td align="right">109</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Hein-HtetSan"><img src="https://avatars.githubusercontent.com/u/99192842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hein-HtetSan"><b>dev&#64;hnhts</b></a><br><sub>&#64;Hein-HtetSan</sub></td>
-<td align="right"><b>202</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">89</td>
 <td><sub>Myanmar, Yangon</sub></td>
 </tr>

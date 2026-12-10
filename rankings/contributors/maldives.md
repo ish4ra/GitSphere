@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **122** | 22 Nov 2026 | <a href="../../data/contributors/MV.json">JSON</a> |
+| 🟠 Stale | **123** | 22 Nov 2026 | <a href="../../data/contributors/MV.json">JSON</a> |
 
 </div>
 
@@ -1078,6 +1078,15 @@
 </tr>
 <tr>
 <td align="right">118</td>
+<td><a href="https://github.com/afras-kc"><img src="https://avatars.githubusercontent.com/u/26007743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afras-kc"><b>Afras</b></a><br><sub>&#64;afras-kc · 2 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">119</td>
 <td><a href="https://github.com/DaniAsh551"><img src="https://avatars.githubusercontent.com/u/20218355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DaniAsh551"><b>Dani</b></a><br><sub>&#64;DaniAsh551 · 14 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -1086,7 +1095,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">119</td>
+<td align="right">120</td>
 <td><a href="https://github.com/shaisalym"><img src="https://avatars.githubusercontent.com/u/124811568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaisalym"><b>shai</b></a><br><sub>&#64;shaisalym · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -1095,7 +1104,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">120</td>
+<td align="right">121</td>
 <td><a href="https://github.com/muhannad0"><img src="https://avatars.githubusercontent.com/u/7235837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhannad0"><b>Monde</b></a><br><sub>&#64;muhannad0 · 44 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1104,7 +1113,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">122</td>
 <td><a href="https://github.com/subbe"><img src="https://avatars.githubusercontent.com/u/3587988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/subbe"><b>Mohamed Suhaib</b></a><br><sub>&#64;subbe · 4 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1113,7 +1122,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><a href="https://github.com/guoliangshuai"><img src="https://avatars.githubusercontent.com/u/18160285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guoliangshuai"><b>guoliangshuai</b></a><br><sub>&#64;guoliangshuai · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1128,7 +1137,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 153 of 884 discovered developers (731 awaiting measurement).
+- **Measured:** 154 of 884 discovered developers (730 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 10 of 68 in round 1.

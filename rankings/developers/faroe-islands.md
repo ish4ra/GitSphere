@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **120** | 01 Dec 2026 | <a href="../../data/developers/FO.json">JSON</a> |
+| 🟡 Provisional | **120** | 02 Dec 2026 | <a href="../../data/developers/FO.json">JSON</a> |
 
 </div>
 
@@ -51,17 +51,17 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/cybercrimecat"><img src="https://avatars.githubusercontent.com/u/168133319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cybercrimecat"><b>vio</b></a><br><sub>&#64;cybercrimecat</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">1</td>
-<td><sub>faroe islands</sub></td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/Smilex"><img src="https://avatars.githubusercontent.com/u/887918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Smilex"><b>Ian T. Jacobsen</b></a><br><sub>&#64;Smilex</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">48</td>
 <td><sub>Faroe Islands</sub></td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><a href="https://github.com/cybercrimecat"><img src="https://avatars.githubusercontent.com/u/168133319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cybercrimecat"><b>vio</b></a><br><sub>&#64;cybercrimecat</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">1</td>
+<td><sub>faroe islands</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>

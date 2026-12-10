@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **435** | 01 Dec 2026 | <a href="../../data/developers/AO.json">JSON</a> |
+| 🟡 Provisional | **435** | 02 Dec 2026 | <a href="../../data/developers/AO.json">JSON</a> |
 
 </div>
 
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/trupakufi"><img src="https://avatars.githubusercontent.com/u/72455038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trupakufi"><b>Mário Varela</b></a><br><sub>&#64;trupakufi</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>205</b></td>
 <td align="right">17</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
@@ -919,259 +919,259 @@
 </tr>
 <tr>
 <td align="right">129</td>
-<td><a href="https://github.com/C00SEVEN"><img src="https://avatars.githubusercontent.com/u/74876620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/C00SEVEN"><b>Carlos Almeida</b></a><br><sub>&#64;C00SEVEN</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Angola</sub></td>
-</tr>
-<tr>
-<td align="right">130</td>
 <td><a href="https://github.com/CardosoMungongo"><img src="https://avatars.githubusercontent.com/u/187097149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CardosoMungongo"><b>Cardoso CM</b></a><br><sub>&#64;CardosoMungongo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">131</td>
+<td align="right">130</td>
 <td><a href="https://github.com/carloskosi18-ai"><img src="https://avatars.githubusercontent.com/u/250344901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carloskosi18-ai"><b>Carlos&#95;DEV</b></a><br><sub>&#64;carloskosi18-ai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">132</td>
+<td align="right">131</td>
 <td><a href="https://github.com/Cazombo76"><img src="https://avatars.githubusercontent.com/u/187162280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cazombo76"><b>Mario Cazombo</b></a><br><sub>&#64;Cazombo76</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">133</td>
+<td align="right">132</td>
 <td><a href="https://github.com/CesaltinaPaulino"><img src="https://avatars.githubusercontent.com/u/110477917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CesaltinaPaulino"><b>Cesaltina Paulino</b></a><br><sub>&#64;CesaltinaPaulino</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Angola/Luanda</sub></td>
 </tr>
 <tr>
-<td align="right">134</td>
+<td align="right">133</td>
 <td><a href="https://github.com/chyhagoncalves"><img src="https://avatars.githubusercontent.com/u/113846630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chyhagoncalves"><b>chyhagoncalves</b></a><br><sub>&#64;chyhagoncalves</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Angola-Luanda</sub></td>
 </tr>
 <tr>
-<td align="right">135</td>
+<td align="right">134</td>
 <td><a href="https://github.com/constantino-pedro-bumba"><img src="https://avatars.githubusercontent.com/u/171385425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/constantino-pedro-bumba"><b>constantino-pedro-bumba</b></a><br><sub>&#64;constantino-pedro-bumba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Cazenga, Luanda - Angola</sub></td>
 </tr>
 <tr>
-<td align="right">136</td>
+<td align="right">135</td>
 <td><a href="https://github.com/diejidossantos37"><img src="https://avatars.githubusercontent.com/u/182769424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diejidossantos37"><b>Dieji dos Santos</b></a><br><sub>&#64;diejidossantos37</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Angola, Luanda no munícipio da Samba</sub></td>
 </tr>
 <tr>
-<td align="right">137</td>
+<td align="right">136</td>
 <td><a href="https://github.com/eczinn"><img src="https://avatars.githubusercontent.com/u/202815840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eczinn"><b>Emiliano Cumpanhe</b></a><br><sub>&#64;eczinn</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">138</td>
+<td align="right">137</td>
 <td><a href="https://github.com/JONj11"><img src="https://avatars.githubusercontent.com/u/84454533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JONj11"><b>Jon Jay Cacoco</b></a><br><sub>&#64;JONj11</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">139</td>
+<td align="right">138</td>
 <td><a href="https://github.com/JoseJamb5"><img src="https://avatars.githubusercontent.com/u/196822326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoseJamb5"><b>José Jamba</b></a><br><sub>&#64;JoseJamb5</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Angola, Luanda</sub></td>
 </tr>
 <tr>
-<td align="right">140</td>
+<td align="right">139</td>
 <td><a href="https://github.com/Kingofthelook230"><img src="https://avatars.githubusercontent.com/u/204030835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kingofthelook230"><b>King of The look</b></a><br><sub>&#64;Kingofthelook230</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Luanda Angola</sub></td>
 </tr>
 <tr>
-<td align="right">141</td>
+<td align="right">140</td>
 <td><a href="https://github.com/Lusnick"><img src="https://avatars.githubusercontent.com/u/205936833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lusnick"><b>Isabel Lusakueno</b></a><br><sub>&#64;Lusnick</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Luanda, Angola (Open to Remote)</sub></td>
 </tr>
 <tr>
-<td align="right">142</td>
+<td align="right">141</td>
 <td><a href="https://github.com/mbalapedrokialadomingos"><img src="https://avatars.githubusercontent.com/u/150608651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbalapedrokialadomingos"><b>Mbala Pedro Kiala Domingos</b></a><br><sub>&#64;mbalapedrokialadomingos</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Angola/Luanda</sub></td>
 </tr>
 <tr>
-<td align="right">143</td>
+<td align="right">142</td>
 <td><a href="https://github.com/Migueldireito"><img src="https://avatars.githubusercontent.com/u/150187490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Migueldireito"><b>Chackradev</b></a><br><sub>&#64;Migueldireito</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Angola, luanda,Zango</sub></td>
 </tr>
 <tr>
-<td align="right">144</td>
+<td align="right">143</td>
 <td><a href="https://github.com/monicaalmeida"><img src="https://avatars.githubusercontent.com/u/116636716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monicaalmeida"><b>Mónica Almeida</b></a><br><sub>&#64;monicaalmeida</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">145</td>
+<td align="right">144</td>
 <td><a href="https://github.com/paulodevmaster"><img src="https://avatars.githubusercontent.com/u/166211173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulodevmaster"><b>Paulo André</b></a><br><sub>&#64;paulodevmaster</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Angola, Luanda</sub></td>
 </tr>
 <tr>
-<td align="right">146</td>
+<td align="right">145</td>
 <td><a href="https://github.com/vanoskyprogrammer"><img src="https://avatars.githubusercontent.com/u/111366043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vanoskyprogrammer"><b>Afonso Mario Miranda</b></a><br><sub>&#64;vanoskyprogrammer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Angola/Luanda</sub></td>
 </tr>
 <tr>
-<td align="right">147</td>
+<td align="right">146</td>
 <td><a href="https://github.com/933410752"><img src="https://avatars.githubusercontent.com/u/7905542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/933410752"><b>Nelson Xavier</b></a><br><sub>&#64;933410752</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Viana, Luada - Angola</sub></td>
 </tr>
 <tr>
-<td align="right">148</td>
+<td align="right">147</td>
 <td><a href="https://github.com/ac-barbosa123"><img src="https://avatars.githubusercontent.com/u/25099978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ac-barbosa123"><b>António Barbosa</b></a><br><sub>&#64;ac-barbosa123</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Luanda - Angola</sub></td>
 </tr>
 <tr>
-<td align="right">149</td>
+<td align="right">148</td>
 <td><a href="https://github.com/Adelina-Nguinamau"><img src="https://avatars.githubusercontent.com/u/225468715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adelina-Nguinamau"><b>Adelina Nguinamau</b></a><br><sub>&#64;Adelina-Nguinamau</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">150</td>
+<td align="right">149</td>
 <td><a href="https://github.com/ADMARTEC"><img src="https://avatars.githubusercontent.com/u/22565640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ADMARTEC"><b>ADMARTEC,LDA</b></a><br><sub>&#64;ADMARTEC</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Angola - Luanda</sub></td>
 </tr>
 <tr>
-<td align="right">151</td>
+<td align="right">150</td>
 <td><a href="https://github.com/ailtondasilva95"><img src="https://avatars.githubusercontent.com/u/167222429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ailtondasilva95"><b>Ailton Domingos Dias da Silva</b></a><br><sub>&#64;ailtondasilva95</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Luanda - Angola</sub></td>
 </tr>
 <tr>
-<td align="right">152</td>
+<td align="right">151</td>
 <td><a href="https://github.com/aimithwete"><img src="https://avatars.githubusercontent.com/u/276403120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aimithwete"><b>Aimith De Jesus Da Silva Wete</b></a><br><sub>&#64;aimithwete</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Luanda, Talatona, Angola</sub></td>
 </tr>
 <tr>
-<td align="right">153</td>
+<td align="right">152</td>
 <td><a href="https://github.com/albcorreia"><img src="https://avatars.githubusercontent.com/u/121724692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albcorreia"><b>Alberto Correia</b></a><br><sub>&#64;albcorreia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">154</td>
+<td align="right">153</td>
 <td><a href="https://github.com/anaguedespaulo8"><img src="https://avatars.githubusercontent.com/u/270666432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anaguedespaulo8"><b>Ana Guedes</b></a><br><sub>&#64;anaguedespaulo8</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uíge, Angola</sub></td>
 </tr>
 <tr>
-<td align="right">155</td>
+<td align="right">154</td>
 <td><a href="https://github.com/Anderlord10"><img src="https://avatars.githubusercontent.com/u/166574980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anderlord10"><b>Anderlord</b></a><br><sub>&#64;Anderlord10</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">156</td>
+<td align="right">155</td>
 <td><a href="https://github.com/Anderson1507m"><img src="https://avatars.githubusercontent.com/u/81279691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anderson1507m"><b>Anderson Cláudio</b></a><br><sub>&#64;Anderson1507m</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Angola (Luanda)</sub></td>
 </tr>
 <tr>
-<td align="right">157</td>
+<td align="right">156</td>
 <td><a href="https://github.com/AndroidX9"><img src="https://avatars.githubusercontent.com/u/96596112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndroidX9"><b>José Arsénio</b></a><br><sub>&#64;AndroidX9</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Angola Luanda</sub></td>
 </tr>
 <tr>
-<td align="right">158</td>
+<td align="right">157</td>
 <td><a href="https://github.com/antonicandonge"><img src="https://avatars.githubusercontent.com/u/145917818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonicandonge"><b>Antonica N´donge</b></a><br><sub>&#64;antonicandonge</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">159</td>
+<td align="right">158</td>
 <td><a href="https://github.com/AraoNsidiDaniel"><img src="https://avatars.githubusercontent.com/u/133343192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AraoNsidiDaniel"><b>Arão Nsidi Daniel</b></a><br><sub>&#64;AraoNsidiDaniel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Angola, Luanda</sub></td>
 </tr>
 <tr>
-<td align="right">160</td>
+<td align="right">159</td>
 <td><a href="https://github.com/Aureo-z"><img src="https://avatars.githubusercontent.com/u/216942817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aureo-z"><b>Áureo</b></a><br><sub>&#64;Aureo-z</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">161</td>
+<td align="right">160</td>
 <td><a href="https://github.com/Belo-Januario"><img src="https://avatars.githubusercontent.com/u/114186458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Belo-Januario"><b>Chipokka</b></a><br><sub>&#64;Belo-Januario</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Angola, Benguela</sub></td>
 </tr>
 <tr>
-<td align="right">162</td>
+<td align="right">161</td>
 <td><a href="https://github.com/Benvindo01Silvestre"><img src="https://avatars.githubusercontent.com/u/246581761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benvindo01Silvestre"><b>B</b></a><br><sub>&#64;Benvindo01Silvestre</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">163</td>
+<td align="right">162</td>
 <td><a href="https://github.com/Bernardo-BG"><img src="https://avatars.githubusercontent.com/u/190202670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bernardo-BG"><b>Bernardo Geraldo Pedro</b></a><br><sub>&#64;Bernardo-BG</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Angola, Luanda</sub></td>
 </tr>
 <tr>
-<td align="right">164</td>
+<td align="right">163</td>
 <td><a href="https://github.com/Bernardo-Daniel"><img src="https://avatars.githubusercontent.com/u/186161682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bernardo-Daniel"><b>Bernardo Daniel</b></a><br><sub>&#64;Bernardo-Daniel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Lubango, Angola</sub></td>
 </tr>
 <tr>
-<td align="right">165</td>
+<td align="right">164</td>
 <td><a href="https://github.com/bonitoangelo202-a11y"><img src="https://avatars.githubusercontent.com/u/317810306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonitoangelo202-a11y"><b>Bonito social</b></a><br><sub>&#64;bonitoangelo202-a11y</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Angola</sub></td>
+</tr>
+<tr>
+<td align="right">165</td>
+<td><a href="https://github.com/C00SEVEN"><img src="https://avatars.githubusercontent.com/u/74876620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/C00SEVEN"><b>Carlos Almeida</b></a><br><sub>&#64;C00SEVEN</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Angola</sub></td>

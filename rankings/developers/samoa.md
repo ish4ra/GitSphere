@@ -151,7 +151,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/Planeshiffhter"><img src="https://avatars.githubusercontent.com/u/202428910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Planeshiffhter"><b>Philipp Burckhardt</b></a><br><sub>&#64;Planeshiffhter</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><sub>Samoa</sub></td>
 </tr>
 <tr>

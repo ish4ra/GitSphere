@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 06 Dec 2026 | <a href="../data/SN.json">JSON</a> |
+| 🟡 Provisional | **9** | 07 Dec 2026 | <a href="../data/SN.json">JSON</a> |
 
 </div>
 
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/abdoufermat5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdoufermat5/unix-and-linux-sysadmin-notes"><b>abdoufermat5/unix-and-linux-sysadmin-notes</b></a><br><sub>Unix and Linux system administration handbook by Evi Nemeth Garth Snyder Trent R. Hein Ben Whaley Dan Mackin</sub></td>
-<td align="right"><b>493</b></td>
-<td align="right">54</td>
+<td align="right"><b>494</b></td>
+<td align="right">53</td>
 <td>Shell</td>
 </tr>
 <tr>

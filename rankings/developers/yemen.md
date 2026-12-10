@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **403** | 01 Dec 2026 | <a href="../../data/developers/YE.json">JSON</a> |
+| 🟡 Provisional | **403** | 02 Dec 2026 | <a href="../../data/developers/YE.json">JSON</a> |
 
 </div>
 

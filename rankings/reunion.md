@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 06 Dec 2026 | <a href="../data/RE.json">JSON</a> |
+| 🟡 Provisional | **9** | 07 Dec 2026 | <a href="../data/RE.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/edouard-claude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edouard-claude/snip"><b>edouard-claude/snip</b></a><br><sub>CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rt…</sub></td>
-<td align="right"><b>490</b></td>
+<td align="right"><b>491</b></td>
 <td align="right">50</td>
 <td>Go</td>
 </tr>
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Diablolend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Diablolend/Alternative-A2DP-Driver"><b>Diablolend/Alternative-A2DP-Driver</b></a><br><sub>For informational and research purposes only! Alternative A2DP Driver is a device driver that replaces Windows 10/11 in…</sub></td>
-<td align="right"><b>210</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">13</td>
 <td>—</td>
 </tr>
@@ -93,8 +93,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 95 stars; 9 attributed candidates are tracked.
-- 74 multi-repository owners are queued for expansion.
-- **Location discovery:** term 13 of 24 in round 1.
+- 70 multi-repository owners are queued for expansion.
+- **Location discovery:** term 16 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

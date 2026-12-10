@@ -5,12 +5,12 @@
 "country": {"code":"MQ","name":"Martinique","slug":"martinique"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":563,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":104,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":19,"terms":23,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":563,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":103,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":19,"terms":23,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOUFiidg","name":"qwen3.8-Flash-DGX","nameWithOwner":"blazux/qwen3.8-Flash-DGX","url":"https://github.com/blazux/qwen3.8-Flash-DGX","description":"recipe for running Qwen3.8-Flash-Next on a single DGX Spark","stars":563,"forks":77,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-08-27T02:29:15Z","pushedAt":"2026-11-29T23:32:20Z","archived":false,"owner":{"login":"blazux","name":"Vincent B.","type":"User","url":"https://github.com/blazux","location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-09"}
 ],
-"contentHash": "ed759f505cb6bf64",
-"updatedAt": "2026-12-09T11:55:56.258Z",
+"contentHash": "723ebcffed349709",
+"updatedAt": "2026-12-10T03:40:45.459Z",
 "verifiedOn": "2026-12-09",
-"generatedAt": "2026-12-09T11:55:56.258Z"
+"generatedAt": "2026-12-10T03:40:45.459Z"
 }

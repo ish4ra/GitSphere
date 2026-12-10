@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/SA.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/SA.json">JSON</a> |
 
 </div>
 
@@ -24,21 +24,21 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/orangci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orangci/walls-catppuccin-mocha"><b>orangci/walls-catppuccin-mocha</b></a><br><sub>orangc&#39;s catppuccin wallpaper repository.</sub></td>
-<td align="right"><b>3,007</b></td>
-<td align="right">122</td>
+<td align="right"><b>3,011</b></td>
+<td align="right">123</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/BandarHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BandarHL/BHTwitter"><b>BandarHL/BHTwitter</b></a><br><sub>Awesome tweak for Twitter</sub></td>
-<td align="right"><b>2,605</b></td>
+<td align="right"><b>2,603</b></td>
 <td align="right">849</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Matrix07ksa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matrix07ksa/Brute_Force"><b>Matrix07ksa/Brute&#95;Force</b></a><br><sub>Brute&#95;Force&#95;Attack Gmail Hotmail Twitter Facebook Netflix</sub></td>
-<td align="right"><b>1,846</b></td>
+<td align="right"><b>1,847</b></td>
 <td align="right">272</td>
 <td>Python</td>
 </tr>
@@ -178,14 +178,14 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/KAUST-Academy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KAUST-Academy/Artificial-Intelligence-Courses"><b>KAUST-Academy/Artificial-Intelligence-Courses</b></a></td>
-<td align="right"><b>492</b></td>
+<td align="right"><b>493</b></td>
 <td align="right">89</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/az7rb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/az7rb/crt.sh"><b>az7rb/crt.sh</b></a><br><sub>A fast, parallel subdomain enumeration tool that queries 4 Certificate Transparency log sources simultaneously.</sub></td>
-<td align="right"><b>481</b></td>
+<td align="right"><b>489</b></td>
 <td align="right">54</td>
 <td>Go</td>
 </tr>
@@ -199,14 +199,14 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/BotolMehedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BotolMehedi/battack"><b>BotolMehedi/battack</b></a><br><sub>©SMS BOMBING &amp; CALL BOMBING TOOL FOR TERMUX</sub></td>
-<td align="right"><b>458</b></td>
+<td align="right"><b>457</b></td>
 <td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/M4DM0e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M4DM0e/DirDar"><b>M4DM0e/DirDar</b></a><br><sub>DirDar is a tool that searches for (403-Forbidden) directories to break it and get dir listing on it</sub></td>
-<td align="right"><b>453</b></td>
+<td align="right"><b>452</b></td>
 <td align="right">90</td>
 <td>Go</td>
 </tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/WadhahEssam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WadhahEssam/react-native-theme-switch-animation"><b>WadhahEssam/react-native-theme-switch-animation</b></a><br><sub>A Plug &amp; Play Animations for Switching (Dark/Light) Themes. 🌖</sub></td>
-<td align="right"><b>422</b></td>
+<td align="right"><b>421</b></td>
 <td align="right">30</td>
 <td>Objective-C++</td>
 </tr>
@@ -500,7 +500,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/mengdi-li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mengdi-li/awesome-RLAIF"><b>mengdi-li/awesome-RLAIF</b></a><br><sub>A continually updated list of literature on Reinforcement Learning from AI Feedback (RLAIF)</sub></td>
-<td align="right"><b>210</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
-- 89 multi-repository owners are queued for expansion.
+- 76 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

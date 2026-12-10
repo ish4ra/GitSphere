@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 06 Dec 2026 | <a href="../data/MK.json">JSON</a> |
+| 🟡 Provisional | **33** | 07 Dec 2026 | <a href="../data/MK.json">JSON</a> |
 
 </div>
 
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/eritislami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eritislami/evobot"><b>eritislami/evobot</b></a><br><sub>🤖 EvoBot is a Discord Music Bot built with TypeScript + Discord.js, includes Docker builds &amp; localization in 20+ langu…</sub></td>
-<td align="right"><b>1,861</b></td>
-<td align="right">1,952</td>
+<td align="right"><b>1,860</b></td>
+<td align="right">1,951</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -129,8 +129,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/losisin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/losisin/helm-values-schema-json"><b>losisin/helm-values-schema-json</b></a><br><sub>Helm plugin for generating values.schema.json from multiple values files</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">32</td>
+<td align="right"><b>226</b></td>
+<td align="right">33</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -261,7 +261,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 100 stars; 33 attributed candidates are tracked.
-- 14 multi-repository owners are queued for expansion.
+- 10 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

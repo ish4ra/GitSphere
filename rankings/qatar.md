@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 06 Dec 2026 | <a href="../data/QA.json">JSON</a> |
+| 🟡 Provisional | **36** | 07 Dec 2026 | <a href="../data/QA.json">JSON</a> |
 
 </div>
 
@@ -80,14 +80,14 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/vahid-nejad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahid-nejad/next-auth-fullstack"><b>vahid-nejad/next-auth-fullstack</b></a></td>
-<td align="right"><b>221</b></td>
+<td align="right"><b>220</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/LsassReflectDumping"><b>Offensive-Panda/LsassReflectDumping</b></a><br><sub>This tool leverages the Process Forking technique using the RtlCreateProcessReflection API to clone the lsass.exe proce…</sub></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">27</td>
 <td>C++</td>
 </tr>

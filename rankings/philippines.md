@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/PH.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/PH.json">JSON</a> |
 
 </div>
 
@@ -66,14 +66,14 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/SeaDve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeaDve/Kooha"><b>SeaDve/Kooha</b></a><br><sub>Elegantly record your screen</sub></td>
-<td align="right"><b>3,575</b></td>
+<td align="right"><b>3,576</b></td>
 <td align="right">107</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mikeric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikeric/rivets"><b>mikeric/rivets</b></a><br><sub>A lightweight data binding library.</sub></td>
-<td align="right"><b>3,218</b></td>
+<td align="right"><b>3,219</b></td>
 <td align="right">299</td>
 <td>JavaScript</td>
 </tr>
@@ -95,28 +95,28 @@
 <td align="right">11</td>
 <td><img src="https://github.com/jamesflorentino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jamesflorentino/nanoScrollerJS"><b>jamesflorentino/nanoScrollerJS</b></a><br><sub>A jQuery plugin that offers a simplistic way of implementing Lion OS scrollbars.</sub></td>
 <td align="right"><b>2,672</b></td>
-<td align="right">488</td>
+<td align="right">487</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/tyron12233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tyron12233/CodeAssist"><b>tyron12233/CodeAssist</b></a><br><sub>An IDE for building Android applicatons on Android.</sub></td>
-<td align="right"><b>2,271</b></td>
-<td align="right">459</td>
+<td align="right"><b>2,289</b></td>
+<td align="right">460</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/benborla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benborla/mcp-server-mysql"><b>benborla/mcp-server-mysql</b></a><br><sub>A Model Context Protocol server that provides read-only access to MySQL databases. This server enables LLMs to inspect…</sub></td>
-<td align="right"><b>2,235</b></td>
-<td align="right">273</td>
+<td align="right"><b>2,238</b></td>
+<td align="right">274</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/lodev09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lodev09/react-native-true-sheet"><b>lodev09/react-native-true-sheet</b></a><br><sub>The true native bottom sheet experience 💩</sub></td>
-<td align="right"><b>2,120</b></td>
-<td align="right">140</td>
+<td align="right"><b>2,122</b></td>
+<td align="right">142</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/AeolusUX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AeolusUX/ArkOS-R3XS"><b>AeolusUX/ArkOS-R3XS</b></a> <sub>archived</sub><br><sub>Community Maintained Image of ArkOS for the RetroBox Console / Game Station / Game Consoie R35S / R36S / PowKiddy RGB20S</sub></td>
-<td align="right"><b>1,601</b></td>
+<td align="right"><b>1,602</b></td>
 <td align="right">86</td>
 <td>HTML</td>
 </tr>
@@ -542,7 +542,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/jeffreycayao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeffreycayao/pinginfoview"><b>jeffreycayao/pinginfoview</b></a><br><sub>PingInfoView is a small utility that allows you to easily ping multiple host names and IP addresses, and watch the resu…</sub></td>
-<td align="right"><b>473</b></td>
+<td align="right"><b>474</b></td>
 <td align="right">86</td>
 <td>—</td>
 </tr>
@@ -557,7 +557,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/benjsicam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benjsicam/nestjs-rest-microservices"><b>benjsicam/nestjs-rest-microservices</b></a><br><sub>REST API with gRPC back-end microservices built using the NestJS framework. Used for learning/trial &amp; boilerplate purpo…</sub></td>
 <td align="right"><b>464</b></td>
-<td align="right">119</td>
+<td align="right">120</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -571,29 +571,29 @@
 <td align="right">79</td>
 <td><img src="https://github.com/AccountGo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AccountGo/accountgo"><b>AccountGo/accountgo</b></a><br><sub>Modern multi-tenant cloud ERP and accounting suite built with .NET 10, React 19, and Tailwind CSS v4 on Cloudflare Work…</sub></td>
 <td align="right"><b>450</b></td>
-<td align="right">321</td>
+<td align="right">322</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/dlarroder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dlarroder/dalelarroder"><b>dlarroder/dalelarroder</b></a><br><sub>⚡️ My website built with Next.js, TypeScript, Tailwind, MDX</sub></td>
-<td align="right"><b>442</b></td>
-<td align="right">68</td>
+<td align="right"><b>443</b></td>
+<td align="right">67</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/codeitlikemiley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeitlikemiley/DSA"><b>codeitlikemiley/DSA</b></a><br><sub>Free Premium Books For Learning Data Structure and Algorithm</sub></td>
+<td align="right"><b>426</b></td>
+<td align="right">219</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/geeofree.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geeofree/kalendaryo"><b>geeofree/kalendaryo</b></a><br><sub>An unopinionated React date component :atom&#95;symbol: + :date:fns</sub></td>
 <td align="right"><b>426</b></td>
 <td align="right">29</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/codeitlikemiley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeitlikemiley/DSA"><b>codeitlikemiley/DSA</b></a><br><sub>Free Premium Books For Learning Data Structure and Algorithm</sub></td>
-<td align="right"><b>425</b></td>
-<td align="right">217</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 355 stars; 150 attributed candidates are tracked.
-- 113 multi-repository owners are queued for expansion.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

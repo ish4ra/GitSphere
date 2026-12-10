@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **281** | 01 Dec 2026 | <a href="../../data/developers/GY.json">JSON</a> |
+| 🟡 Provisional | **281** | 02 Dec 2026 | <a href="../../data/developers/GY.json">JSON</a> |
 
 </div>
 
@@ -87,128 +87,128 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/starfelltraveler"><img src="https://avatars.githubusercontent.com/u/178031920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starfelltraveler"><b>⑅ ． haruヽzai</b></a><br><sub>&#64;starfelltraveler</sub></td>
-<td align="right"><b>208</b></td>
+<td align="right"><b>207</b></td>
 <td align="right">0</td>
 <td><sub>𓂅 docks・mcyt・gi area・w/ friends</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Pikaboo-x3"><img src="https://avatars.githubusercontent.com/u/204652527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pikaboo-x3"><b>Pikaboo / Dree</b></a><br><sub>&#64;Pikaboo-x3</sub></td>
-<td align="right"><b>202</b></td>
+<td align="right"><b>206</b></td>
 <td align="right">0</td>
 <td><sub>mostly around. Crk area or near spawn/above bak…</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/hopelessr0mantic"><img src="https://avatars.githubusercontent.com/u/260848249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hopelessr0mantic"><b>ɪɴꜱᴏᴍɴɪᴀ ッ</b></a><br><sub>&#64;hopelessr0mantic</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">0</td>
-<td><sub>𓏵┊ 𝒻𝒶𝓃𝒹𝑜𝓂 ~ 𝓈𝒾𝓉𝓉𝒾𝓃𝑔 𝓌/ 𝒻𝓇𝒾𝑒�…</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/ExpiredBeanz"><img src="https://avatars.githubusercontent.com/u/223079244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ExpiredBeanz"><b>todd!!!🐶&#42;. : ･ DNC.</b></a><br><sub>&#64;ExpiredBeanz</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">1</td>
 <td><sub>&#91; ★╭ You will probably find me &#64; kingdom rps so…</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/panoply"><img src="https://avatars.githubusercontent.com/u/7041324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/panoply"><b>ΝΙΚΟΛΑΣ</b></a><br><sub>&#64;panoply</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">95</td>
 <td><sub>Stockholm • Amsterdam</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/pr0bhal14"><img src="https://avatars.githubusercontent.com/u/177406251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pr0bhal14"><b>haley (w2i)</b></a><br><sub>&#64;pr0bhal14</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">1</td>
 <td><sub>pt -&gt; at upper/docks, near bakery or w/ friends!</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/zeekyboogydoog"><img src="https://avatars.githubusercontent.com/u/219071742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeekyboogydoog"><b>andy</b></a><br><sub>&#64;zeekyboogydoog</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">1</td>
 <td><sub>safe server ; afk anywhere w/ friends</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/Knucklesfangirl"><img src="https://avatars.githubusercontent.com/u/195807884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Knucklesfangirl"><b>𝘚𝘵𝘳𝘢𝘸𝘣𝘦𝘳𝘳𝘺 𝘔𝘦𝘵𝘢𝘭 (𐰁.ᐟ)</b></a><br><sub>&#64;Knucklesfangirl</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">1</td>
 <td><sub>⭑ sth - tadc - crk areas , &#91;sometimes on the is…</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/pt-of-forsaken"><img src="https://avatars.githubusercontent.com/u/230443973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pt-of-forsaken"><b>(=^&#95;^=)</b></a><br><sub>&#64;pt-of-forsaken</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">2</td>
 <td><sub>Nominate yourself, friends, anyone :3</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/engrammed"><img src="https://avatars.githubusercontent.com/u/178596485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engrammed"><b>v (17- dni)</b></a><br><sub>&#64;engrammed</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">1</td>
 <td><sub>at 18+ docks or w/ friends</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/spl1tv1sion"><img src="https://avatars.githubusercontent.com/u/244632065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spl1tv1sion"><b>𓎟𓎟。aeros 🐾 𝜚</b></a><br><sub>&#64;spl1tv1sion</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">1</td>
 <td><sub>◟ &#96;&#96; ⸝⸝⠀˒ hh , crk , gm area , friends ! ◞</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/viciousfangs"><img src="https://avatars.githubusercontent.com/u/250455682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viciousfangs"><b>fang (deco 🎄)</b></a><br><sub>&#64;viciousfangs</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">1</td>
 <td><sub>anywhere or w/ friends</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/Lycan-1314"><img src="https://avatars.githubusercontent.com/u/291404771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lycan-1314"><b>Sword//Lycanthropy</b></a><br><sub>&#64;Lycan-1314</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">1</td>
 <td><sub>1. Phighting area, 2. If I’m upset or bored osc…</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/Akanjiro"><img src="https://avatars.githubusercontent.com/u/150699528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akanjiro"><b>Calaffe Christian</b></a><br><sub>&#64;Akanjiro</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">9</td>
 <td><sub>French Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/JoshuaKissoon"><img src="https://avatars.githubusercontent.com/u/1193750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshuaKissoon"><b>Joshua Kissoon</b></a><br><sub>&#64;JoshuaKissoon</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">32</td>
 <td><sub>Georgetown, Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/codedbychavez"><img src="https://avatars.githubusercontent.com/u/74829200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codedbychavez"><b>Chavez Harris</b></a><br><sub>&#64;codedbychavez</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">152</td>
 <td><sub>Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/MichaelATang"><img src="https://avatars.githubusercontent.com/u/4612916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichaelATang"><b>Michael Tang</b></a><br><sub>&#64;MichaelATang</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">23</td>
 <td><sub>Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/Alien-nick"><img src="https://avatars.githubusercontent.com/u/8863382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alien-nick"><b>Nicholas Seetaram</b></a><br><sub>&#64;Alien-nick</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">23</td>
 <td><sub>South America, Guyana, Georgetown</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/vrudikov"><img src="https://avatars.githubusercontent.com/u/493714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vrudikov"><b>Valentin</b></a><br><sub>&#64;vrudikov</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">0</td>
+<td><sub>Wastelands</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>

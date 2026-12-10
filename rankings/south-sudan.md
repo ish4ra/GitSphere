@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 06 Dec 2026 | <a href="../data/SS.json">JSON</a> |
+| 🟡 Provisional | **15** | 07 Dec 2026 | <a href="../data/SS.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/in0finite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/in0finite/SanAndreasUnity"><b>in0finite/SanAndreasUnity</b></a><br><sub>Open source reimplementation of GTA San Andreas game engine in Unity</sub></td>
-<td align="right"><b>2,727</b></td>
+<td align="right"><b>2,734</b></td>
 <td align="right">489</td>
 <td>C#</td>
 </tr>
@@ -135,8 +135,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 103 stars; 15 attributed candidates are tracked.
-- 123 multi-repository owners are queued for expansion.
-- **Location discovery:** term 14 of 47 in round 1.
+- 121 multi-repository owners are queued for expansion.
+- **Location discovery:** term 16 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

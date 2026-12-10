@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **64** | 06 Dec 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **66** | 07 Dec 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -88,13 +88,13 @@
 <td align="right">10</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/AspNetIdentity.WebApi"><b>tjoudeh/AspNetIdentity.WebApi</b></a><br><sub>Tutorial for Building Simple Membership System using ASP.NET Identity 2.1, ASP.NET Web API, and AngularJS</sub></td>
 <td align="right"><b>445</b></td>
-<td align="right">270</td>
+<td align="right">271</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/NSAntoine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NSAntoine/Samra"><b>NSAntoine/Samra</b></a><br><sub>Proper, full-fledged native Asset Catalog explorer &amp; editor for macOS.</sub></td>
-<td align="right"><b>430</b></td>
+<td align="right"><b>429</b></td>
 <td align="right">34</td>
 <td>Swift</td>
 </tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/TRoboto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TRoboto/Maha"><b>TRoboto/Maha</b></a><br><sub>Maha is a text processing library specially developed to deal with Arabic text.</sub></td>
-<td align="right"><b>217</b></td>
+<td align="right"><b>216</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
@@ -469,6 +469,20 @@
 <td align="right">9</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/mohatb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohatb/kubectl-exec"><b>mohatb/kubectl-exec</b></a><br><sub>kubectl-exec is a shell script getting a shell into your kuberntes nodes.</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">24</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/NSAntoine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NSAntoine/PrivateKits"><b>NSAntoine/PrivateKits</b></a><br><sub>Swift wrappers of various Private System Frameworks for Darwin platforms</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">31</td>
+<td>C</td>
+</tr>
 </tbody>
 </table>
 
@@ -477,8 +491,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 88 stars; 64 attributed candidates are tracked.
-- 26 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 86 stars; 66 attributed candidates are tracked.
+- 22 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

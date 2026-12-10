@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 06 Dec 2026 | <a href="../data/PS.json">JSON</a> |
+| 🟡 Provisional | **20** | 07 Dec 2026 | <a href="../data/PS.json">JSON</a> |
 
 </div>
 
@@ -67,7 +67,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/ahmedasmar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedasmar/devops-claude-skills"><b>ahmedasmar/devops-claude-skills</b></a><br><sub>A Claude Code Skills Marketplace for DevOps workflows</sub></td>
 <td align="right"><b>207</b></td>
-<td align="right">40</td>
+<td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/tr4cex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tr4cex/TikTok-Encryption"><b>tr4cex/TikTok-Encryption</b></a><br><sub>Free &amp; open-source TikTok encryption algorithms - Includes x-argus, x-ladon, x-gorgon, x-khronos, x-ss-req-ticket, x-tt…</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">42</td>
 <td>Python</td>
 </tr>
@@ -154,6 +154,13 @@
 <td align="right">18</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/shadeed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadeed/underliner"><b>shadeed/underliner</b></a><br><sub>Underliner is a simple script that can help in creating custom link underline effects with SVG paths.</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">3</td>
+<td>CSS</td>
+</tr>
 </tbody>
 </table>
 
@@ -162,8 +169,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 95 stars; 19 attributed candidates are tracked.
-- 20 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 87 stars; 20 attributed candidates are tracked.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,10 +5,10 @@
 "country": {"code":"EH","name":"Western Sahara","slug":"western-sahara"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":22,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":21,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":34,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "551fa956baa0c910",
-"updatedAt": "2026-12-08T13:52:07.613Z",
+"contentHash": "e132b117e3ca8b4b",
+"updatedAt": "2026-12-10T03:40:45.459Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-08T13:52:07.613Z"
+"generatedAt": "2026-12-10T03:40:45.459Z"
 }

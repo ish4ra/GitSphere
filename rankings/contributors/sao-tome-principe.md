@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 02 Dec 2026 | <a href="../../data/contributors/ST.json">JSON</a> |
+| 🟡 Provisional | **7** | 04 Dec 2026 | <a href="../../data/contributors/ST.json">JSON</a> |
 
 </div>
 
@@ -34,18 +34,18 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/josias-gsd"><img src="https://avatars.githubusercontent.com/u/150050395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josias-gsd"><b>Josias Gentil</b></a><br><sub>&#64;josias-gsd · 1 followers</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">17</td>
+<td><a href="https://github.com/pretpo"><img src="https://avatars.githubusercontent.com/u/259558818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pretpo"><b>Manuel &quot;pretpo&quot; Santos</b></a><br><sub>&#64;pretpo · 0 followers</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/pretpo"><img src="https://avatars.githubusercontent.com/u/259558818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pretpo"><b>Manuel &quot;pretpo&quot; Santos</b></a><br><sub>&#64;pretpo · 0 followers</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">12</td>
+<td><a href="https://github.com/josias-gsd"><img src="https://avatars.githubusercontent.com/u/150050395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josias-gsd"><b>Josias Gentil</b></a><br><sub>&#64;josias-gsd · 1 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 07 Dec 2026 | <a href="../data/PA.json">JSON</a> |
+| 🟡 Provisional | **19** | 07 Dec 2026 | <a href="../data/PA.json">JSON</a> |
 
 </div>
 
@@ -147,6 +147,13 @@
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/Oil3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oil3/List-of-modern-Quick-Look-extensions"><b>Oil3/List-of-modern-Quick-Look-extensions</b></a><br><sub>List of modern .appex-based Quick Look Previewer extensions compatible with macOS 15 Sequoia and beyond. No deprecated…</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">7</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -155,7 +162,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 88 stars; 18 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 86 stars; 19 attributed candidates are tracked.
 - **Location discovery:** term 0 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

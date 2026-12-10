@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 06 Dec 2026 | <a href="../data/LI.json">JSON</a> |
+| 🟡 Provisional | **17** | 07 Dec 2026 | <a href="../data/LI.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Hilti-Research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hilti-Research/hilti-trimble-slam-challenge-2026"><b>Hilti-Research/hilti-trimble-slam-challenge-2026</b></a><br><sub>&#91;RA-L 2026&#93; 360 Visual-Inertial Benchmark with Floor Plan Priors for SLAM and Localization</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
@@ -149,7 +149,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 105 stars; 17 attributed candidates are tracked.
-- 69 multi-repository owners are queued for expansion.
+- 68 multi-repository owners are queued for expansion.
 - **Location discovery:** term 17 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

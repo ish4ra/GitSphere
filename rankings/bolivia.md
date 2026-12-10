@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 06 Dec 2026 | <a href="../data/BO.json">JSON</a> |
+| 🟡 Provisional | **20** | 07 Dec 2026 | <a href="../data/BO.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/ospfranco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ospfranco/sol"><b>ospfranco/sol</b></a><br><sub>MacOS launcher &amp; command palette</sub></td>
-<td align="right"><b>3,240</b></td>
-<td align="right">199</td>
+<td align="right"><b>3,247</b></td>
+<td align="right">200</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/vitiko98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitiko98/qobuz-dl"><b>vitiko98/qobuz-dl</b></a><br><sub>A complete Lossless and Hi-Res music downloader for Qobuz</sub></td>
-<td align="right"><b>2,434</b></td>
+<td align="right"><b>2,438</b></td>
 <td align="right">320</td>
 <td>Python</td>
 </tr>
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><img src="https://github.com/mariocesar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariocesar/sorl-thumbnail"><b>mariocesar/sorl-thumbnail</b></a><br><sub>Thumbnails for Django: resize, crop and convert images in templates with Pillow, libvips or ImageMagick, on any storage…</sub></td>
 <td align="right"><b>1,796</b></td>
-<td align="right">496</td>
+<td align="right">495</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Mats2208.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mats2208/MCP-Packet-Tracer"><b>Mats2208/MCP-Packet-Tracer</b></a><br><sub>AI-powered Cisco Packet Tracer automation over MCP. Describe a network in natural language and it generates, validates…</sub></td>
-<td align="right"><b>460</b></td>
+<td align="right"><b>468</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>
@@ -170,7 +170,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 91 stars; 20 attributed candidates are tracked.
-- 10 multi-repository owners are queued for expansion.
+- 7 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

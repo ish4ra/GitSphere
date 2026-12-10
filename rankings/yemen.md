@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 06 Dec 2026 | <a href="../data/YE.json">JSON</a> |
+| 🟡 Provisional | **12** | 07 Dec 2026 | <a href="../data/YE.json">JSON</a> |
 
 </div>
 
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/O2sa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/O2sa/CCNA-Labs"><b>O2sa/CCNA-Labs</b></a><br><sub>A comprehensive collection of Cisco Packet Tracer labs for CCNA. Covers Routing (OSPF, EIGRP), Switching (VLANs), Secur…</sub></td>
-<td align="right"><b>108</b></td>
+<td align="right"><b>109</b></td>
 <td align="right">18</td>
 <td>—</td>
 </tr>
@@ -91,6 +91,20 @@
 <td align="right">33</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/YemenOpenSource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YemenOpenSource/Yemen-info"><b>YemenOpenSource/Yemen-info</b></a><br><sub>ملفات برمجية عن المحافظات والمديريات والعزل والقرى اليمنية &#124; Programming files for Yemeni governorates, districts, uzaa…</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">21</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/k-j-alarashi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k-j-alarashi/Python"><b>k-j-alarashi/Python</b></a><br><sub>This Repo for python exercises that are taken in the Lab.</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">8</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -99,7 +113,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 90 stars; 10 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 85 stars; 12 attributed candidates are tracked.
 - **Location discovery:** term 0 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

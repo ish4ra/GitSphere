@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **384** | 01 Dec 2026 | <a href="../../data/developers/MC.json">JSON</a> |
+| 🟡 Provisional | **384** | 02 Dec 2026 | <a href="../../data/developers/MC.json">JSON</a> |
 
 </div>
 
@@ -51,16 +51,16 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/Akira98000"><img src="https://avatars.githubusercontent.com/u/75495075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akira98000"><b>Santhakumaran Akira</b></a><br><sub>&#64;Akira98000</sub></td>
+<td><a href="https://github.com/vjandrea"><img src="https://avatars.githubusercontent.com/u/1639757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjandrea"><b>Andrea Bergamasco</b></a><br><sub>&#64;vjandrea</sub></td>
 <td align="right"><b>38</b></td>
-<td align="right">44</td>
+<td align="right">190</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/vjandrea"><img src="https://avatars.githubusercontent.com/u/1639757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjandrea"><b>Andrea Bergamasco</b></a><br><sub>&#64;vjandrea</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">190</td>
+<td><a href="https://github.com/Akira98000"><img src="https://avatars.githubusercontent.com/u/75495075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akira98000"><b>Santhakumaran Akira</b></a><br><sub>&#64;Akira98000</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">44</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
@@ -72,16 +72,16 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/LovelessCodes"><img src="https://avatars.githubusercontent.com/u/45143926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LovelessCodes"><b>LovelessCodes</b></a><br><sub>&#64;LovelessCodes</sub></td>
+<td><a href="https://github.com/jmbertin"><img src="https://avatars.githubusercontent.com/u/143587714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmbertin"><b>Jean-Michel Bertin</b></a><br><sub>&#64;jmbertin</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">72</td>
+<td align="right">39</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/jmbertin"><img src="https://avatars.githubusercontent.com/u/143587714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmbertin"><b>Jean-Michel Bertin</b></a><br><sub>&#64;jmbertin</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">39</td>
+<td><a href="https://github.com/LovelessCodes"><img src="https://avatars.githubusercontent.com/u/45143926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LovelessCodes"><b>LovelessCodes</b></a><br><sub>&#64;LovelessCodes</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">72</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>

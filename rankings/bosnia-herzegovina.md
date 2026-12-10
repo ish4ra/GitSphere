@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **79** | 06 Dec 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **81** | 06 Dec 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/borisdj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borisdj/EFCore.BulkExtensions"><b>borisdj/EFCore.BulkExtensions</b></a><br><sub>Entity Framework EF Core efcore Bulk Batch Extensions with BulkCopy in .Net for Insert Update Delete Read (CRUD), Trunc…</sub></td>
-<td align="right"><b>3,997</b></td>
-<td align="right">635</td>
+<td align="right"><b>3,996</b></td>
+<td align="right">634</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/elvirbrk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elvirbrk/NoteHighlight2016"><b>elvirbrk/NoteHighlight2016</b></a><br><sub>Source code syntax highlighting for OneNote 2016 and OneNote for O365 . NoteHighlight 2013 port for OneNote 2016 (32-bi…</sub></td>
-<td align="right"><b>3,928</b></td>
+<td align="right"><b>3,929</b></td>
 <td align="right">390</td>
 <td>C#</td>
 </tr>
@@ -59,14 +59,14 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/enisdenjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enisdenjo/graphql-ws"><b>enisdenjo/graphql-ws</b></a><br><sub>Coherent, zero-dependency, lazy, simple, GraphQL over WebSocket Protocol compliant server and client.</sub></td>
-<td align="right"><b>1,874</b></td>
-<td align="right">188</td>
+<td align="right"><b>1,873</b></td>
+<td align="right">189</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Kodiqa-Solutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kodiqa-Solutions/VaultS3"><b>Kodiqa-Solutions/VaultS3</b></a><br><sub>Lightweight, S3-compatible object storage server with built-in web dashboard. Single binary, low memory, encryption at…</sub></td>
-<td align="right"><b>1,748</b></td>
+<td align="right"><b>1,749</b></td>
 <td align="right">104</td>
 <td>Go</td>
 </tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Toni-d-e-v.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Toni-d-e-v/Aurora-Icloud-bypass"><b>Toni-d-e-v/Aurora-Icloud-bypass</b></a><br><sub>Free set of tools and scripts for unlocking older IOS devices using checkra1n and python</sub></td>
-<td align="right"><b>485</b></td>
+<td align="right"><b>487</b></td>
 <td align="right">141</td>
 <td>PHP</td>
 </tr>
@@ -574,6 +574,20 @@
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/SamirHodzic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamirHodzic/ngx-youtube-player"><b>SamirHodzic/ngx-youtube-player</b></a><br><sub>YouTube player app built with Angular 7</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">45</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/adnanh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanh/webscrot"><b>adnanh/webscrot</b></a><br><sub>Render screenshots of given urls on Linux using Xvfb, midori, ratpoison &amp; ImageMagick</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">9</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -582,7 +596,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 89 stars; 79 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 86 stars; 81 attributed candidates are tracked.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

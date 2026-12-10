@@ -130,21 +130,21 @@
 <td align="right">16</td>
 <td><img src="https://github.com/garylab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garylab/dnmp"><b>garylab/dnmp</b></a><br><sub>Docker LNMP (Nginx, PHP7/PHP5, MySQL, Redis)</sub></td>
 <td align="right"><b>4,077</b></td>
-<td align="right">1,400</td>
+<td align="right">1,399</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/TarrySingh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials"><b>TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials</b></a><br><sub>Synapsa Commons: free, hands-on AI courses that run anywhere (Colab, Kaggle, Binder, Codespaces, Jupyter). EU AI Act co…</sub></td>
-<td align="right"><b>4,036</b></td>
+<td align="right"><b>4,038</b></td>
 <td align="right">1,616</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/anmol098.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anmol098/waka-readme-stats"><b>anmol098/waka-readme-stats</b></a><br><sub>This GitHub action helps to add cool dev metrics to your github profile Readme</sub></td>
-<td align="right"><b>4,010</b></td>
-<td align="right">656</td>
+<td align="right"><b>4,009</b></td>
+<td align="right">657</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -157,15 +157,15 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/themsaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/themsaid/wink"><b>themsaid/wink</b></a><br><sub>A Laravel-based publishing platform</sub></td>
-<td align="right"><b>2,925</b></td>
+<td align="right"><b>2,923</b></td>
 <td align="right">395</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/morethanwords.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morethanwords/tweb"><b>morethanwords/tweb</b></a><br><sub>Telegram Web K, GPL v3</sub></td>
-<td align="right"><b>2,753</b></td>
-<td align="right">1,060</td>
+<td align="right"><b>2,755</b></td>
+<td align="right">1,065</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -178,22 +178,22 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/saleem-hadad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saleem-hadad/larecipe"><b>saleem-hadad/larecipe</b></a><br><sub>✏️ LaRecipe lives inside your Laravel app. Your coding agents write the docs and update them with every change. People…</sub></td>
-<td align="right"><b>2,528</b></td>
+<td align="right"><b>2,529</b></td>
 <td align="right">268</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/Dive-into-Claude-Code"><b>VILA-Lab/Dive-into-Claude-Code</b></a><br><sub>A Systematic Analysis and Discussion of Claude Code for Designing Today&#39;s and Future AI Agent Systems</sub></td>
-<td align="right"><b>2,276</b></td>
-<td align="right">339</td>
+<td align="right"><b>2,279</b></td>
+<td align="right">340</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/fityanos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fityanos/awesome-quality-assurance-roadmap"><b>fityanos/awesome-quality-assurance-roadmap</b></a><br><sub>:books: The starting point of your career as a Software Quality Assurance Engineer &#124; Quality Automation Engineer :books:</sub></td>
-<td align="right"><b>2,217</b></td>
-<td align="right">364</td>
+<td align="right"><b>2,218</b></td>
+<td align="right">363</td>
 <td>—</td>
 </tr>
 <tr>
@@ -206,23 +206,23 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/mpatacchiola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mpatacchiola/deepgaze"><b>mpatacchiola/deepgaze</b></a><br><sub>Computer Vision library for human-computer interaction. It implements Head Pose and Gaze Direction Estimation Using Con…</sub></td>
-<td align="right"><b>1,891</b></td>
+<td align="right"><b>1,892</b></td>
 <td align="right">479</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
+<td><img src="https://github.com/maddada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maddada/Ghostex"><b>maddada/Ghostex</b></a><br><sub>The Best Native Agents Workspace. Fully Rust &amp; GPUI based. Mobile apps. 20+ agents. Native Ghostty.</sub></td>
+<td align="right"><b>1,857</b></td>
+<td align="right">151</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/perlin-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/perlin-network/noise"><b>perlin-network/noise</b></a><br><sub>A decentralized P2P networking stack written in Go.</sub></td>
 <td align="right"><b>1,834</b></td>
 <td align="right">207</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/maddada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maddada/Ghostex"><b>maddada/Ghostex</b></a><br><sub>The Best Native Agents Workspace. Fully Rust &amp; GPUI based. Mobile apps. 20+ agents. Native Ghostty.</sub></td>
-<td align="right"><b>1,830</b></td>
-<td align="right">147</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/namshi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namshi/jose"><b>namshi/jose</b></a><br><sub>JSON Object Signing and Encryption library for PHP.</sub></td>
-<td align="right"><b>1,801</b></td>
+<td align="right"><b>1,800</b></td>
 <td align="right">130</td>
 <td>PHP</td>
 </tr>
@@ -242,20 +242,20 @@
 <td align="right">32</td>
 <td><img src="https://github.com/miromannino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miromannino/Justified-Gallery"><b>miromannino/Justified-Gallery</b></a><br><sub>Javascript library to help creating high quality justified galleries of images. Used by thousands of websites as well a…</sub></td>
 <td align="right"><b>1,746</b></td>
-<td align="right">289</td>
+<td align="right">288</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/rinvex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rinvex/countries"><b>rinvex/countries</b></a><br><sub>Rinvex Country is a simple and lightweight package for retrieving country details with flexibility. A whole bunch of da…</sub></td>
-<td align="right"><b>1,742</b></td>
-<td align="right">212</td>
+<td align="right"><b>1,741</b></td>
+<td align="right">211</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/onsails.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onsails/lspkind.nvim"><b>onsails/lspkind.nvim</b></a><br><sub>VS Code–style pictograms for Neovim completion items</sub></td>
-<td align="right"><b>1,695</b></td>
+<td align="right"><b>1,693</b></td>
 <td align="right">42</td>
 <td>Lua</td>
 </tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/codeaprendiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeaprendiz/learn-devops"><b>codeaprendiz/learn-devops</b></a><br><sub>I am using this repository to document my devops journey. I follow the process of learning everything by tasks. Every t…</sub></td>
-<td align="right"><b>1,597</b></td>
+<td align="right"><b>1,596</b></td>
 <td align="right">256</td>
 <td>HCL</td>
 </tr>

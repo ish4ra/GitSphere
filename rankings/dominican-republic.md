@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **58** | 06 Dec 2026 | <a href="../data/DO.json">JSON</a> |
+| 🟡 Provisional | **61** | 07 Dec 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
 
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/gavilanch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gavilanch/CursoRESTfulAPIsASPNETCore"><b>gavilanch/CursoRESTfulAPIsASPNETCore</b></a><br><sub>Repositorio del curso de construcción de WebAPIs con ASP.NET Core</sub></td>
-<td align="right"><b>221</b></td>
+<td align="right"><b>220</b></td>
 <td align="right">180</td>
 <td>C#</td>
 </tr>
@@ -427,6 +427,27 @@
 <td align="right">37</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/dionyself.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dionyself/golang-cms"><b>dionyself/golang-cms</b></a><br><sub>Simple cms based on Beego framework</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">29</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/carlosrod723.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlosrod723/MQL5-Trading-Bot"><b>carlosrod723/MQL5-Trading-Bot</b></a><br><sub>An MQL5 EA for MetaTrader 5 featuring fractal-based liquidity sweeps, Fibonacci zones, order blocks, partial exits, tra…</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">42</td>
+<td>MQL5</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/sgermosen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgermosen/tSocialNetworkMvc"><b>sgermosen/tSocialNetworkMvc</b></a><br><sub>Is an open source social networking web application that provides a robust app on which to build all kinds of social en…</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">42</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -435,7 +456,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 89 stars; 58 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 86 stars; 61 attributed candidates are tracked.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

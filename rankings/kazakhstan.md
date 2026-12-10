@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/KZ.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/KZ.json">JSON</a> |
 
 </div>
 
@@ -59,36 +59,36 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/asm"><b>0xAX/asm</b></a><br><sub>Learning assembly for Linux x86&#95;64</sub></td>
-<td align="right"><b>3,678</b></td>
-<td align="right">393</td>
+<td align="right"><b>3,682</b></td>
+<td align="right">394</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/artemnovichkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovichkov/iOS-11-by-Examples"><b>artemnovichkov/iOS-11-by-Examples</b></a><br><sub>👨🏻💻 Examples of new iOS 11 APIs</sub></td>
 <td align="right"><b>3,281</b></td>
-<td align="right">297</td>
+<td align="right">298</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/fnc12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fnc12/sqlite_orm"><b>fnc12/sqlite&#95;orm</b></a><br><sub>❤️ SQLite ORM light header only library for modern C++</sub></td>
-<td align="right"><b>2,704</b></td>
+<td align="right"><b>2,703</b></td>
 <td align="right">341</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/go-algorithms"><b>0xAX/go-algorithms</b></a><br><sub>Algorithms and data structures for golang</sub></td>
-<td align="right"><b>1,949</b></td>
-<td align="right">356</td>
+<td align="right"><b>1,951</b></td>
+<td align="right">357</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/HmnDev-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HmnDev-Tech/shevery"><b>HmnDev-Tech/shevery</b></a><br><sub>Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.</sub></td>
-<td align="right"><b>1,864</b></td>
-<td align="right">77</td>
+<td align="right"><b>1,900</b></td>
+<td align="right">66</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -101,22 +101,22 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/kefir500.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kefir500/apk-editor-studio"><b>kefir500/apk-editor-studio</b></a><br><sub>Powerful yet easy to use APK editor for PC and Mac.</sub></td>
-<td align="right"><b>1,716</b></td>
-<td align="right">207</td>
+<td align="right"><b>1,719</b></td>
+<td align="right">208</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/bivlked.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bivlked/amneziawg-installer"><b>bivlked/amneziawg-installer</b></a><br><sub>Install your own AmneziaWG 3.1 VPN server on a fresh Ubuntu or Debian VPS with one command. Made for networks that bloc…</sub></td>
-<td align="right"><b>1,672</b></td>
-<td align="right">124</td>
+<td align="right"><b>1,683</b></td>
+<td align="right">123</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/raindropio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raindropio/app"><b>raindropio/app</b></a><br><sub>Source code of web app and browser extensions</sub></td>
-<td align="right"><b>1,643</b></td>
-<td align="right">176</td>
+<td align="right"><b>1,645</b></td>
+<td align="right">175</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/cyrealtype.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyrealtype/Lora-Cyrillic"><b>cyrealtype/Lora-Cyrillic</b></a><br><sub>Lora – opensource Variable text typeface</sub></td>
-<td align="right"><b>505</b></td>
+<td align="right"><b>506</b></td>
 <td align="right">35</td>
 <td>Python</td>
 </tr>
@@ -312,14 +312,14 @@
 <td align="right">42</td>
 <td><img src="https://github.com/Hexlet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexlet/interactive-courses"><b>Hexlet/interactive-courses</b></a><br><sub>Список небольших интерактивных курсов (игровых) по разным направлениям</sub></td>
 <td align="right"><b>477</b></td>
-<td align="right">73</td>
+<td align="right">74</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/franzose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franzose/ClosureTable"><b>franzose/ClosureTable</b></a><br><sub>Adjacency List’ed Closure Table database design pattern implementation for the Laravel framework.</sub></td>
 <td align="right"><b>463</b></td>
-<td align="right">107</td>
+<td align="right">106</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/Hexlet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexlet/hexletguides.github.io"><b>Hexlet/hexletguides.github.io</b></a> <sub>archived</sub><br><sub>Hexlet Guides</sub></td>
-<td align="right"><b>433</b></td>
+<td align="right"><b>435</b></td>
 <td align="right">154</td>
 <td>SCSS</td>
 </tr>

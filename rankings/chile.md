@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/CL.json">JSON</a> |
+| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/CL.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/agucova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agucova/awesome-esp"><b>agucova/awesome-esp</b></a><br><sub>📶 A curated list of awesome ESP8266/32 projects and code</sub></td>
-<td align="right"><b>2,843</b></td>
+<td align="right"><b>2,848</b></td>
 <td align="right">198</td>
 <td>—</td>
 </tr>
@@ -52,22 +52,22 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ignaciocastro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciocastro/a-dove-is-dumb"><b>ignaciocastro/a-dove-is-dumb</b></a><br><sub>Easily block Adobe telemetry checking domains. Continuously Updated. Useful for HostsMan / SwitchHosts / Pi-hole users ✨</sub></td>
-<td align="right"><b>1,942</b></td>
+<td align="right"><b>1,945</b></td>
 <td align="right">75</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Lord-Kamina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lord-Kamina/SwiftDefaultApps"><b>Lord-Kamina/SwiftDefaultApps</b></a><br><sub>Replacement for RCDefaultApps, written in Swift.</sub></td>
-<td align="right"><b>1,766</b></td>
+<td align="right"><b>1,765</b></td>
 <td align="right">70</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/tomas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomas/needle"><b>tomas/needle</b></a><br><sub>Nimble, streamable HTTP client for Node.js. With proxy, iconv, cookie, deflate &amp; multipart support.</sub></td>
-<td align="right"><b>1,635</b></td>
-<td align="right">238</td>
+<td align="right"><b>1,634</b></td>
+<td align="right">239</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -381,15 +381,15 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/CleoMenezesJr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CleoMenezesJr/MosaicWM"><b>CleoMenezesJr/MosaicWM</b></a><br><sub>Rethinking window management for GNOME Shell</sub></td>
-<td align="right"><b>459</b></td>
-<td align="right">24</td>
+<td align="right"><b>458</b></td>
+<td align="right">25</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/ColdGrub1384.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColdGrub1384/Pisth"><b>ColdGrub1384/Pisth</b></a><br><sub>SSH and SFTP client for iOS</sub></td>
 <td align="right"><b>438</b></td>
-<td align="right">69</td>
+<td align="right">70</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/rhobuild.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhobuild/runpool"><b>rhobuild/runpool</b></a><br><sub>Docker-native control plane for autoscaling ephemeral CI runners on a single host—without Kubernetes.</sub></td>
-<td align="right"><b>412</b></td>
+<td align="right"><b>410</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>

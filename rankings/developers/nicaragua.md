@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **410** | 01 Dec 2026 | <a href="../../data/developers/NI.json">JSON</a> |
+| 🟡 Provisional | **410** | 02 Dec 2026 | <a href="../../data/developers/NI.json">JSON</a> |
 
 </div>
 
@@ -382,7 +382,7 @@
 <td align="right">52</td>
 <td><a href="https://github.com/Elliam-Sanchez510"><img src="https://avatars.githubusercontent.com/u/88247130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elliam-Sanchez510"><b>Elliam Sánchez</b></a><br><sub>&#64;Elliam-Sanchez510</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">48</td>
+<td align="right">50</td>
 <td><sub>Nueva Guinea, Nicaragua</sub></td>
 </tr>
 <tr>
@@ -1278,7 +1278,7 @@
 <td align="right">180</td>
 <td><a href="https://github.com/aperezg97"><img src="https://avatars.githubusercontent.com/u/13372911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aperezg97"><b>Alexander Pérez</b></a><br><sub>&#64;aperezg97</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>

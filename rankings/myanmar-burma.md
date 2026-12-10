@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **31** | 06 Dec 2026 | <a href="../data/MM.json">JSON</a> |
+| 🟡 Provisional | **31** | 07 Dec 2026 | <a href="../data/MM.json">JSON</a> |
 
 </div>
 
@@ -101,8 +101,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/MrZXN777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrZXN777/WormGPT-"><b>MrZXN777/WormGPT-</b></a><br><sub>🔥 The WormGPT Ollama UI is complete with: • All 70+ features implemented • 3 revolutionary features (Context Visualize…</sub></td>
-<td align="right"><b>233</b></td>
-<td align="right">64</td>
+<td align="right"><b>239</b></td>
+<td align="right">65</td>
 <td>—</td>
 </tr>
 <tr>

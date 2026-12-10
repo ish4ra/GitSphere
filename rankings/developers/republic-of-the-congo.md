@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **345** | 01 Dec 2026 | <a href="../../data/developers/CG.json">JSON</a> |
+| 🟡 Provisional | **345** | 02 Dec 2026 | <a href="../../data/developers/CG.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/Shadow8021"><img src="https://avatars.githubusercontent.com/u/116173539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shadow8021"><b>Red&#95;Sh&#64;dow</b></a><br><sub>&#64;Shadow8021</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">20</td>
 <td><sub>Congo, brazzaville</sub></td>
 </tr>
@@ -1430,17 +1430,17 @@
 </tr>
 <tr>
 <td align="right">202</td>
+<td><a href="https://github.com/TJ2107"><img src="https://avatars.githubusercontent.com/u/222837418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TJ2107"><b>Teddy-Jordan</b></a><br><sub>&#64;TJ2107</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">15</td>
+<td><sub>Congo Brazzaville CG</sub></td>
+</tr>
+<tr>
+<td align="right">203</td>
 <td><a href="https://github.com/BitoyaSteve"><img src="https://avatars.githubusercontent.com/u/204581610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BitoyaSteve"><b>BITOYA BEDEL</b></a><br><sub>&#64;BitoyaSteve</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Brazzaville, Congo</sub></td>
-</tr>
-<tr>
-<td align="right">203</td>
-<td><a href="https://github.com/TJ2107"><img src="https://avatars.githubusercontent.com/u/222837418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TJ2107"><b>Teddy-Jordan</b></a><br><sub>&#64;TJ2107</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">14</td>
-<td><sub>Congo Brazzaville CG</sub></td>
 </tr>
 <tr>
 <td align="right">204</td>

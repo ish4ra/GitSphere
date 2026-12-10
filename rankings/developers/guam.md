@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **180** | 01 Dec 2026 | <a href="../../data/developers/GU.json">JSON</a> |
+| 🟡 Provisional | **180** | 02 Dec 2026 | <a href="../../data/developers/GU.json">JSON</a> |
 
 </div>
 
@@ -53,7 +53,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/Chovin"><img src="https://avatars.githubusercontent.com/u/17536161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chovin"><b>Chovin</b></a><br><sub>&#64;Chovin</sub></td>
 <td align="right"><b>22</b></td>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>

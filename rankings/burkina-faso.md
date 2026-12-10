@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 06 Dec 2026 | <a href="../data/BF.json">JSON</a> |
+| 🟡 Provisional | **6** | 08 Dec 2026 | <a href="../data/BF.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/awesome-one-person-games"><b>Yonaba/awesome-one-person-games</b></a><br><sub>:video&#95;game: A curated list of successul games, made (quite) entirely by a lone gamedev.</sub></td>
-<td align="right"><b>424</b></td>
+<td align="right"><b>425</b></td>
 <td align="right">29</td>
 <td>—</td>
 </tr>
@@ -72,7 +72,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 110 stars; 6 attributed candidates are tracked.
-- 60 multi-repository owners are queued for expansion.
+- 59 multi-repository owners are queued for expansion.
 - **Location discovery:** term 13 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
