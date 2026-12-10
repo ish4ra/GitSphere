@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **270** | 02 Dec 2026 | <a href="../../data/developers/GP.json">JSON</a> |
+| 🟡 Provisional | **270** | 03 Dec 2026 | <a href="../../data/developers/GP.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/iamcryptoki"><img src="https://avatars.githubusercontent.com/u/22425397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamcryptoki"><b>Gael Gentil</b></a><br><sub>&#64;iamcryptoki</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">23</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>

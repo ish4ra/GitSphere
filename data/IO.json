@@ -7,11 +7,11 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
 "coverage": {"basis":"partial","cutoffStars":102,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":12,"candidates":2,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":21,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNDM2NzQ4NDI=","name":"tedis","nameWithOwner":"silkjs/tedis","url":"https://github.com/silkjs/tedis","description":"redis client with typescript and esnext for nodejs","stars":147,"forks":19,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2018-08-06T04:05:17Z","pushedAt":"2023-12-04T06:29:51Z","archived":false,"owner":{"login":"silkjs","name":"silkjs","type":"Organization","url":"https://github.com/silkjs","location":"IO","attribution":{"confidence":"medium","evidence":"country-code"}},"verifiedOn":"2026-12-07"},
-  {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNzg5NTUxNzA=","name":"Writing-a-Interpreter-in-Go-Translation","nameWithOwner":"LixvYang/Writing-a-Interpreter-in-Go-Translation","url":"https://github.com/LixvYang/Writing-a-Interpreter-in-Go-Translation","description":"Writing a Interpreter in Go翻译","stars":102,"forks":26,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2021-06-21T14:16:46Z","pushedAt":"2024-08-09T04:13:02Z","archived":false,"owner":{"login":"LixvYang","name":"Larson","type":"User","url":"https://github.com/LixvYang","location":"British Indian Ocean Territory","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-07"}
+  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNDM2NzQ4NDI=","name":"tedis","nameWithOwner":"silkjs/tedis","url":"https://github.com/silkjs/tedis","description":"redis client with typescript and esnext for nodejs","stars":147,"forks":19,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2018-08-06T04:05:17Z","pushedAt":"2023-12-04T06:29:51Z","archived":false,"owner":{"login":"silkjs","name":"silkjs","type":"Organization","url":"https://github.com/silkjs","location":"IO","attribution":{"confidence":"medium","evidence":"country-code"}},"verifiedOn":"2026-12-10"},
+  {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNzg5NTUxNzA=","name":"Writing-a-Interpreter-in-Go-Translation","nameWithOwner":"LixvYang/Writing-a-Interpreter-in-Go-Translation","url":"https://github.com/LixvYang/Writing-a-Interpreter-in-Go-Translation","description":"Writing a Interpreter in Go翻译","stars":102,"forks":26,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2021-06-21T14:16:46Z","pushedAt":"2024-08-09T04:13:02Z","archived":false,"owner":{"login":"LixvYang","name":"Larson","type":"User","url":"https://github.com/LixvYang","location":"British Indian Ocean Territory","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"}
 ],
-"contentHash": "d295b5dcc4c9c74a",
-"updatedAt": "2026-12-09T00:49:36.339Z",
-"verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-09T00:49:36.339Z"
+"contentHash": "17bb969b8c3599be",
+"updatedAt": "2026-12-10T18:45:10.550Z",
+"verifiedOn": "2026-12-10",
+"generatedAt": "2026-12-10T18:45:10.550Z"
 }

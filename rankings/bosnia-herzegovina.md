@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **81** | 06 Dec 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **82** | 08 Dec 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -80,14 +80,14 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/berbicanes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berbicanes/apiark"><b>berbicanes/apiark</b></a><br><sub>Privacy-first API platform built with Tauri v2. No login, no cloud, ~60 MB RAM. A lightweight Postman alternative.</sub></td>
-<td align="right"><b>1,304</b></td>
+<td align="right"><b>1,305</b></td>
 <td align="right">85</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/marko-cerovac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marko-cerovac/material.nvim"><b>marko-cerovac/material.nvim</b></a><br><sub>:trident: Material colorscheme for NeoVim written in Lua with built-in support for native LSP, TreeSitter and many more…</sub></td>
-<td align="right"><b>1,093</b></td>
+<td align="right"><b>1,092</b></td>
 <td align="right">137</td>
 <td>Lua</td>
 </tr>
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/mrakodol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrakodol/Laravel-5-Bootstrap-3-Starter-Site"><b>mrakodol/Laravel-5-Bootstrap-3-Starter-Site</b></a><br><sub>Laravel Framework 5 Bootstrap 3 Starter Site is a basic application with news, photo and video galeries.</sub></td>
 <td align="right"><b>876</b></td>
-<td align="right">390</td>
+<td align="right">389</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -588,6 +588,13 @@
 <td align="right">9</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/amerhukic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amerhukic/Browser"><b>amerhukic/Browser</b></a><br><sub>Clone of the redesigned Safari iOS app for iOS 15</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">12</td>
+<td>Swift</td>
+</tr>
 </tbody>
 </table>
 
@@ -596,7 +603,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 86 stars; 81 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 84 stars; 82 attributed candidates are tracked.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

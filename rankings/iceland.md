@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/IS.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/IS.json">JSON</a> |
 
 </div>
 
@@ -130,13 +130,13 @@
 <td align="right">16</td>
 <td><img src="https://github.com/gunnartorfis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gunnartorfis/sonner-native-toasts"><b>gunnartorfis/sonner-native-toasts</b></a><br><sub>An opinionated toast component for React Native. A port of &#64;emilkowalski&#39;s sonner.</sub></td>
 <td align="right"><b>1,369</b></td>
-<td align="right">65</td>
+<td align="right">66</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/driftingly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/driftingly/rector-laravel"><b>driftingly/rector-laravel</b></a><br><sub>Rector upgrades rules for Laravel</sub></td>
-<td align="right"><b>1,302</b></td>
+<td align="right"><b>1,304</b></td>
 <td align="right">123</td>
 <td>PHP</td>
 </tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/glucauze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glucauze/sd-webui-faceswaplab"><b>glucauze/sd-webui-faceswaplab</b></a><br><sub>Extended faceswap extension for StableDiffusion web-ui with multiple faceswaps, inpainting, checkpoints, ....</sub></td>
-<td align="right"><b>817</b></td>
+<td align="right"><b>818</b></td>
 <td align="right">120</td>
 <td>Python</td>
 </tr>
@@ -394,17 +394,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/phunterlau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phunterlau/wangfeng-rnn"><b>phunterlau/wangfeng-rnn</b></a><br><sub>Multi-layer RNN building Wang Feng style lyric</sub></td>
-<td align="right"><b>332</b></td>
-<td align="right">81</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><img src="https://github.com/opinkerfi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opinkerfi/adagios"><b>opinkerfi/adagios</b></a><br><sub>Adagios - Web Based Nagios Configuration</sub></td>
 <td align="right"><b>332</b></td>
 <td align="right">73</td>
 <td>HTML</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/phunterlau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phunterlau/wangfeng-rnn"><b>phunterlau/wangfeng-rnn</b></a><br><sub>Multi-layer RNN building Wang Feng style lyric</sub></td>
+<td align="right"><b>331</b></td>
+<td align="right">81</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -682,7 +682,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/flother.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flother/spreet"><b>flother/spreet</b></a><br><sub>Create a spritesheet from a set of SVG images</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>199</b></td>
 <td align="right">13</td>
 <td>Rust</td>
 </tr>
@@ -690,7 +690,7 @@
 <td align="right">96</td>
 <td><img src="https://github.com/SHsuperCM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHsuperCM/CITResewn"><b>SHsuperCM/CITResewn</b></a> <sub>archived</sub><br><sub>Fabric implementation of mcpatcher&#39;s cit</sub></td>
 <td align="right"><b>195</b></td>
-<td align="right">142</td>
+<td align="right">143</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -718,7 +718,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/DahnJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DahnJ/EO-jobs"><b>DahnJ/EO-jobs</b></a><br><sub>🛰️ List of earth observation companies and job sites</sub></td>
 <td align="right"><b>189</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td>Haskell</td>
 </tr>
 </tbody>

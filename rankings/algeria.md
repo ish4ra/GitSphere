@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/DZ.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/DZ.json">JSON</a> |
 
 </div>
 
@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/abdallahmehiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdallahmehiz/mpvKt"><b>abdallahmehiz/mpvKt</b></a><br><sub>A media player for android, based on mpv-android and built with Jetpack Compose.</sub></td>
-<td align="right"><b>1,333</b></td>
-<td align="right">91</td>
+<td align="right"><b>1,334</b></td>
+<td align="right">92</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/M4sc3r4n0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M4sc3r4n0/Evil-Droid"><b>M4sc3r4n0/Evil-Droid</b></a></td>
-<td align="right"><b>1,098</b></td>
+<td align="right"><b>1,100</b></td>
 <td align="right">456</td>
 <td>Shell</td>
 </tr>
@@ -88,14 +88,14 @@
 <td align="right">10</td>
 <td><img src="https://github.com/aissat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aissat/easy_localization"><b>aissat/easy&#95;localization</b></a><br><sub>Easy and Fast internationalizing your Flutter Apps</sub></td>
 <td align="right"><b>1,052</b></td>
-<td align="right">376</td>
+<td align="right">375</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/azouaoui-med.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azouaoui-med/pro-sidebar-template"><b>azouaoui-med/pro-sidebar-template</b></a><br><sub>Responsive layout with advanced sidebar menu built with SCSS and vanilla Javascript</sub></td>
 <td align="right"><b>1,011</b></td>
-<td align="right">438</td>
+<td align="right">439</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -206,14 +206,14 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/bing0o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bing0o/SubEnum"><b>bing0o/SubEnum</b></a><br><sub>bash script for Subdomain Enumeration</sub></td>
-<td align="right"><b>409</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">75</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/edaywalid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edaywalid/undo"><b>edaywalid/undo</b></a><br><sub>Undo what the last shell command did to the filesystem</sub></td>
-<td align="right"><b>401</b></td>
+<td align="right"><b>400</b></td>
 <td align="right">14</td>
 <td>Go</td>
 </tr>
@@ -416,7 +416,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/bing0o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bing0o/bash_scripting"><b>bing0o/bash&#95;scripting</b></a><br><sub>bash scripting thing!</sub></td>
-<td align="right"><b>193</b></td>
+<td align="right"><b>192</b></td>
 <td align="right">65</td>
 <td>Shell</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 113 stars; 141 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 113 stars; 147 attributed candidates are tracked.
 - 75 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

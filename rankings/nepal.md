@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/NP.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/NP.json">JSON</a> |
 
 </div>
 
@@ -81,35 +81,35 @@
 <td align="right">9</td>
 <td><img src="https://github.com/casualsnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casualsnek/onthespot"><b>casualsnek/onthespot</b></a><br><sub>qt based music downloader written in python</sub></td>
 <td align="right"><b>1,249</b></td>
-<td align="right">218</td>
+<td align="right">219</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/bishwaghimire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bishwaghimire/ai-learning-roadmaps"><b>bishwaghimire/ai-learning-roadmaps</b></a><br><sub>A complete, structured hub for learning Artificial Intelligence — covering AI, Machine Learning, Deep Learning, and Dat…</sub></td>
-<td align="right"><b>1,222</b></td>
+<td align="right"><b>1,226</b></td>
 <td align="right">139</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/QaidVoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QaidVoid/Complete-Single-GPU-Passthrough"><b>QaidVoid/Complete-Single-GPU-Passthrough</b></a><br><sub>Single GPU VFIO Passthrough Guide</sub></td>
-<td align="right"><b>1,142</b></td>
+<td align="right"><b>1,140</b></td>
 <td align="right">52</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Prajwal100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Prajwal100/Complete-Ecommerce-in-laravel-10"><b>Prajwal100/Complete-Ecommerce-in-laravel-10</b></a><br><sub>Complete E-commerce Website in Laravel 10 - Full-featured eCommerce solution with modern UI, admin panel, PayPal integr…</sub></td>
-<td align="right"><b>1,022</b></td>
+<td align="right"><b>1,023</b></td>
 <td align="right">561</td>
 <td>Blade</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ghimiresunil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghimiresunil/Top-AI-Tools"><b>ghimiresunil/Top-AI-Tools</b></a><br><sub>Curated list of AI Tools</sub></td>
-<td align="right"><b>961</b></td>
-<td align="right">755</td>
+<td align="right"><b>962</b></td>
+<td align="right">770</td>
 <td>—</td>
 </tr>
 <tr>
@@ -123,13 +123,13 @@
 <td align="right">15</td>
 <td><img src="https://github.com/sarbagyastha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarbagyastha/youtube_player_flutter"><b>sarbagyastha/youtube&#95;player&#95;flutter</b></a><br><sub>A Flutter plugin for inline playback or streaming of YouTube videos using the official iFrame Player API.</sub></td>
 <td align="right"><b>815</b></td>
-<td align="right">1,002</td>
+<td align="right">1,003</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/bhimrazy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhimrazy/receipt-ocr"><b>bhimrazy/receipt-ocr</b></a><br><sub>An efficient OCR engine for receipt image processing.</sub></td>
-<td align="right"><b>769</b></td>
+<td align="right"><b>771</b></td>
 <td align="right">92</td>
 <td>Python</td>
 </tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/AbhishekBarali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbhishekBarali/SpeakoFlow"><b>AbhishekBarali/SpeakoFlow</b></a><br><sub>Free, open-source offline voice dictation for Windows, macOS, and Linux. A Wispr Flow alternative with an AI assistant…</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>418</b></td>
 <td align="right">48</td>
 <td>Rust</td>
 </tr>
@@ -270,7 +270,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/paurakhsharma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paurakhsharma/python-microservice-fastapi"><b>paurakhsharma/python-microservice-fastapi</b></a><br><sub>Learn to build your own microservice using Python and FastAPI</sub></td>
 <td align="right"><b>390</b></td>
-<td align="right">143</td>
+<td align="right">142</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/S4NKALP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S4NKALP/Modus"><b>S4NKALP/Modus</b></a><br><sub>A modular and extensible shell for Hyprland, written on Fabric.</sub></td>
-<td align="right"><b>337</b></td>
+<td align="right"><b>338</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
@@ -368,7 +368,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/Bikranshu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bikranshu/express-react-boilerplate"><b>Bikranshu/express-react-boilerplate</b></a><br><sub>Express, MySQL, React/Redux, NodeJs Application Boilerplate</sub></td>
 <td align="right"><b>299</b></td>
-<td align="right">112</td>
+<td align="right">111</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -542,8 +542,8 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/chamanbravo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chamanbravo/upstat"><b>chamanbravo/upstat</b></a><br><sub>🟢 a simple open-source, self-hosted status monitoring tool</sub></td>
-<td align="right"><b>200</b></td>
-<td align="right">22</td>
+<td align="right"><b>199</b></td>
+<td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -584,7 +584,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/yarsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yarsa/nepal-compliance"><b>yarsa/nepal-compliance</b></a><br><sub>Open source ERP for Nepal with HR, Payroll &amp; Accounting compliance, based on ERPNext by Frappe Technologies.</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">93</td>
 <td>Python</td>
 </tr>
@@ -604,31 +604,31 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/isDipesh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isDipesh/gnome-shell-extension-sensors"><b>isDipesh/gnome-shell-extension-sensors</b></a><br><sub>Gnome shell extension: Shows CPU temperature, HDD temperature, voltage and fan RPM</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">165</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/adityathebe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adityathebe/telegramForwarder"><b>adityathebe/telegramForwarder</b></a> <sub>archived</sub><br><sub>Telegram bot to forward messages</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">112</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/nodebeats.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodebeats/nodebeats"><b>nodebeats/nodebeats</b></a><br><sub>An Open Source Content Management System built using MEAN Framework</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">65</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/exendahal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exendahal/ecommerce_maui"><b>exendahal/ecommerce&#95;maui</b></a><br><sub>e-commerce design using .NET MAUI (.NET 11)</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">56</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/isDipesh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isDipesh/gnome-shell-extension-sensors"><b>isDipesh/gnome-shell-extension-sensors</b></a><br><sub>Gnome shell extension: Shows CPU temperature, HDD temperature, voltage and fan RPM</sub></td>
-<td align="right"><b>171</b></td>
-<td align="right">165</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">88</td>

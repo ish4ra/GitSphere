@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **422** | 02 Dec 2026 | <a href="../../data/developers/AL.json">JSON</a> |
+| 🟡 Provisional | **422** | 03 Dec 2026 | <a href="../../data/developers/AL.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/gutogalego"><img src="https://avatars.githubusercontent.com/u/31139680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gutogalego"><b>Augusto Miranda Galego</b></a><br><sub>&#64;gutogalego</sub></td>
-<td align="right"><b>1,164</b></td>
+<td align="right"><b>1,173</b></td>
 <td align="right">30</td>
 <td><sub>CET</sub></td>
 </tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/NiazMorshed2007"><img src="https://avatars.githubusercontent.com/u/77217706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NiazMorshed2007"><b>Niaz Morshed</b></a><br><sub>&#64;NiazMorshed2007</sub></td>
-<td align="right"><b>210</b></td>
+<td align="right"><b>209</b></td>
 <td align="right">61</td>
 <td><sub>Planet</sub></td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/banago"><img src="https://avatars.githubusercontent.com/u/339914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/banago"><b>Baki Goxhaj</b></a><br><sub>&#64;banago</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">28</td>
 <td><sub>Vlorë, Albania</sub></td>
 </tr>

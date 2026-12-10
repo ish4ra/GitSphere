@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **405** | 02 Dec 2026 | <a href="../../data/developers/SO.json">JSON</a> |
+| 🟡 Provisional | **405** | 03 Dec 2026 | <a href="../../data/developers/SO.json">JSON</a> |
 
 </div>
 
@@ -884,7 +884,7 @@
 </tr>
 <tr>
 <td align="right">124</td>
-<td><a href="https://github.com/Kainanabdilahi"><img src="https://avatars.githubusercontent.com/u/102585633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kainanabdilahi"><b>Kaynan Abdilahi</b></a><br><sub>&#64;Kainanabdilahi</sub></td>
+<td><a href="https://github.com/Kainanabdilahi"><img src="https://avatars.githubusercontent.com/u/102585633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kainanabdilahi"><b>Kaynan Abdullahi</b></a><br><sub>&#64;Kainanabdilahi</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">45</td>
 <td><sub>Mogadishu/Somalia</sub></td>

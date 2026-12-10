@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/VN.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/VN.json">JSON</a> |
 
 </div>
 
@@ -408,17 +408,17 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><img src="https://github.com/viettranx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viettranx/3dviz-pro-max"><b>viettranx/3dviz-pro-max</b></a><br><sub>Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring. Claude Code + Co…</sub></td>
+<td align="right"><b>1,709</b></td>
+<td align="right">186</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/vanloctech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vanloctech/youwee"><b>vanloctech/youwee</b></a><br><sub>A beautiful, cross-platform downloader for YouTube, TikTok, Instagram, and 1800+ sites (yt-dlp GUI) with AI video summa…</sub></td>
 <td align="right"><b>1,707</b></td>
 <td align="right">236</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><img src="https://github.com/viettranx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viettranx/3dviz-pro-max"><b>viettranx/3dviz-pro-max</b></a><br><sub>Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring. Claude Code + Co…</sub></td>
-<td align="right"><b>1,668</b></td>
-<td align="right">185</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -438,13 +438,13 @@
 <td align="right">60</td>
 <td><img src="https://github.com/NearHuscarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NearHuscarl/flutter_login"><b>NearHuscarl/flutter&#95;login</b></a><br><sub>Provides login screen with login/signup functionalities to help speed up development</sub></td>
 <td align="right"><b>1,587</b></td>
-<td align="right">804</td>
+<td align="right">803</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/lelinhtinh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lelinhtinh/de4js"><b>lelinhtinh/de4js</b></a> <sub>archived</sub><br><sub>JavaScript Deobfuscator and Unpacker</sub></td>
-<td align="right"><b>1,580</b></td>
+<td align="right"><b>1,579</b></td>
 <td align="right">364</td>
 <td>JavaScript</td>
 </tr>
@@ -458,57 +458,57 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/nduckmink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nduckmink/arkon"><b>nduckmink/arkon</b></a><br><sub>Arkon: Enterprise AI Knowledge Hub &amp; MCP Server. Self-hosted knowledge base for teams to manage RAG contexts, access po…</sub></td>
-<td align="right"><b>1,534</b></td>
+<td align="right"><b>1,537</b></td>
 <td align="right">305</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/serwist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serwist/serwist"><b>serwist/serwist</b></a><br><sub>A Swiss Army knife for service workers.</sub></td>
-<td align="right"><b>1,511</b></td>
+<td align="right"><b>1,513</b></td>
 <td align="right">40</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/aiko-chan-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aiko-chan-ai/DiscordBotClient"><b>aiko-chan-ai/DiscordBotClient</b></a><br><sub>A patched version of Discord, with bot login &amp; Vencord support</sub></td>
+<td align="right"><b>1,511</b></td>
+<td align="right">117</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/kakserpom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kakserpom/phpdaemon"><b>kakserpom/phpdaemon</b></a><br><sub>Asynchronous server-side framework for network applications implemented in PHP using libevent</sub></td>
 <td align="right"><b>1,509</b></td>
 <td align="right">220</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">66</td>
-<td><img src="https://github.com/aiko-chan-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aiko-chan-ai/DiscordBotClient"><b>aiko-chan-ai/DiscordBotClient</b></a><br><sub>A patched version of Discord, with bot login &amp; Vencord support</sub></td>
-<td align="right"><b>1,508</b></td>
-<td align="right">117</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">67</td>
 <td><img src="https://github.com/thinh-vu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thinh-vu/vnstock"><b>thinh-vu/vnstock</b></a><br><sub>A beginner-friendly yet powerful Python toolkit for financial analysis and automation — built to make modern investing…</sub></td>
-<td align="right"><b>1,424</b></td>
+<td align="right"><b>1,425</b></td>
 <td align="right">295</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/ChatbotXIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChatbotXIO/ChatbotX"><b>ChatbotXIO/ChatbotX</b></a><br><sub>Open-source ManyChat alternative, built for AI. Omnichannel marketing across WhatsApp, TikTok, Facebook, Instagram, Tel…</sub></td>
+<td align="right"><b>1,390</b></td>
+<td align="right">441</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/hoang8f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoang8f/android-flat-button"><b>hoang8f/android-flat-button</b></a><br><sub>FButton - a flat button library for Android</sub></td>
 <td align="right"><b>1,388</b></td>
 <td align="right">315</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/chnirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chnirt/nestjs-graphql-best-practice"><b>chnirt/nestjs-graphql-best-practice</b></a> <sub>archived</sub><br><sub>NestJS (Express + TypeORM + GraphQL + MongoDB) codebase containing real world examples (CRUD, auth, advanced patterns,…</sub></td>
 <td align="right"><b>1,369</b></td>
 <td align="right">238</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/ChatbotXIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChatbotXIO/ChatbotX"><b>ChatbotXIO/ChatbotX</b></a><br><sub>Open-source ManyChat alternative, built for AI. Omnichannel marketing across WhatsApp, TikTok, Facebook, Instagram, Tel…</sub></td>
-<td align="right"><b>1,365</b></td>
-<td align="right">435</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -522,13 +522,13 @@
 <td align="right">72</td>
 <td><img src="https://github.com/versenilvis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/versenilvis/IRIS"><b>versenilvis/IRIS</b></a><br><sub>A shell auto-completion tool for your terminal</sub></td>
 <td align="right"><b>1,342</b></td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/maudzung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maudzung/Complex-YOLOv4-Pytorch"><b>maudzung/Complex-YOLOv4-Pytorch</b></a><br><sub>The PyTorch Implementation based on YOLOv4 of the paper: &quot;Complex-YOLO: Real-time 3D Object Detection on Point Clouds&quot;</sub></td>
-<td align="right"><b>1,333</b></td>
+<td align="right"><b>1,334</b></td>
 <td align="right">266</td>
 <td>Python</td>
 </tr>
@@ -549,15 +549,15 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/dungngminh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dungngminh/simutil"><b>dungngminh/simutil</b></a><br><sub>Utilities for Android emulators, iOS simulators and real devices: launch, stream, control, record and automate them fro…</sub></td>
-<td align="right"><b>1,235</b></td>
+<td align="right"><b>1,238</b></td>
 <td align="right">143</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/aiko-chan-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aiko-chan-ai/discord.js-selfbot-v13"><b>aiko-chan-ai/discord.js-selfbot-v13</b></a> <sub>archived</sub><br><sub>An unofficial discord.js fork for creating selfbots</sub></td>
-<td align="right"><b>1,233</b></td>
-<td align="right">283</td>
+<td align="right"><b>1,232</b></td>
+<td align="right">285</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -577,7 +577,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/heyhuynhgiabuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyhuynhgiabuu/proxypal"><b>heyhuynhgiabuu/proxypal</b></a><br><sub>A desktop app that lets you use your AI subscriptions (Claude, ChatGPT, Gemini, GitHub Copilot) with any coding tool. W…</sub></td>
-<td align="right"><b>1,199</b></td>
+<td align="right"><b>1,201</b></td>
 <td align="right">223</td>
 <td>TypeScript</td>
 </tr>
@@ -590,36 +590,36 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/vndee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vndee/llm-sandbox"><b>vndee/llm-sandbox</b></a><br><sub>Lightweight and portable LLM sandbox runtime (code interpreter) Python library.</sub></td>
-<td align="right"><b>1,152</b></td>
-<td align="right">108</td>
-<td>Python</td>
+<td><img src="https://github.com/codepawl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codepawl/crucible"><b>codepawl/crucible</b></a><br><sub>3D engine that AI agents drive</sub></td>
+<td align="right"><b>1,168</b></td>
+<td align="right">117</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/codepawl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codepawl/crucible"><b>codepawl/crucible</b></a><br><sub>3D engine that AI agents drive</sub></td>
-<td align="right"><b>1,151</b></td>
-<td align="right">113</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/vndee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vndee/llm-sandbox"><b>vndee/llm-sandbox</b></a><br><sub>Lightweight and portable LLM sandbox runtime (code interpreter) Python library.</sub></td>
+<td align="right"><b>1,152</b></td>
+<td align="right">110</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/tuan3w.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuan3w/obsidian-template"><b>tuan3w/obsidian-template</b></a><br><sub>Starter templates for Obsidian</sub></td>
-<td align="right"><b>1,144</b></td>
+<td align="right"><b>1,146</b></td>
 <td align="right">149</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/maudzung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maudzung/SFA3D"><b>maudzung/SFA3D</b></a><br><sub>Super Fast and Accurate 3D Object Detection based on 3D LiDAR Point Clouds (The PyTorch implementation)</sub></td>
-<td align="right"><b>1,129</b></td>
+<td align="right"><b>1,130</b></td>
 <td align="right">277</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/truong-bui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truong-bui/AsyncLoadingScreen"><b>truong-bui/AsyncLoadingScreen</b></a><br><sub>Async Loading Screen is a free and open-source plugin for Unreal Engine. Async Loading Screen allows you to easily conf…</sub></td>
-<td align="right"><b>1,123</b></td>
+<td align="right"><b>1,124</b></td>
 <td align="right">142</td>
 <td>C++</td>
 </tr>
@@ -667,31 +667,31 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/blogminhquy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blogminhquy/javis-os"><b>blogminhquy/javis-os</b></a></td>
+<td align="right"><b>1,048</b></td>
+<td align="right">323</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/vnphanquang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vnphanquang/svelte-put"><b>vnphanquang/svelte-put</b></a><br><sub>Useful svelte stuff to put in your projects</sub></td>
-<td align="right"><b>1,040</b></td>
+<td align="right"><b>1,041</b></td>
 <td align="right">26</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/YangJiiii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YangJiiii/3105"><b>YangJiiii/3105</b></a><br><sub>Native iOS app-data browser, portable patch manager, limited cleaner, and PosterBoard wallpaper lab.</sub></td>
-<td align="right"><b>1,033</b></td>
-<td align="right">217</td>
+<td align="right"><b>1,037</b></td>
+<td align="right">222</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/fromhgbwithluv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fromhgbwithluv/WSA-Script"><b>fromhgbwithluv/WSA-Script</b></a> <sub>archived</sub><br><sub>Integrate Magisk root and Google Apps into WSA (Windows Subsystem for Android) with GitHub Actions</sub></td>
-<td align="right"><b>1,030</b></td>
+<td align="right"><b>1,029</b></td>
 <td align="right">202</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/blogminhquy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blogminhquy/javis-os"><b>blogminhquy/javis-os</b></a></td>
-<td align="right"><b>1,026</b></td>
-<td align="right">313</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -703,22 +703,22 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/tuyenvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuyenvm/OpenKey"><b>tuyenvm/OpenKey</b></a><br><sub>Vietnamese Input for macOS, Windows and Linux - Bộ gõ Tiếng Việt nguồn mở đa nền tảng</sub></td>
-<td align="right"><b>982</b></td>
-<td align="right">379</td>
+<td align="right"><b>985</b></td>
+<td align="right">383</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/vinhnx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinhnx/VTCode"><b>vinhnx/VTCode</b></a><br><sub>VT Code is an open-source agent harness.</sub></td>
-<td align="right"><b>928</b></td>
+<td align="right"><b>931</b></td>
 <td align="right">105</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/htkhiem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htkhiem/euphonica"><b>htkhiem/euphonica</b></a><br><sub>Local music player with delusions of grandeur, powered by MPD</sub></td>
-<td align="right"><b>919</b></td>
-<td align="right">34</td>
+<td align="right"><b>922</b></td>
+<td align="right">37</td>
 <td>Rust</td>
 </tr>
 </tbody>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 919 stars; 150 attributed candidates are tracked.
-- 119 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 922 stars; 150 attributed candidates are tracked.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

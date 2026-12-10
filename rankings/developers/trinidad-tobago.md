@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **825** | 02 Dec 2026 | <a href="../../data/developers/TT.json">JSON</a> |
+| 🟡 Provisional | **825** | 03 Dec 2026 | <a href="../../data/developers/TT.json">JSON</a> |
 
 </div>
 
@@ -247,23 +247,23 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/KamiKitsune420"><img src="https://avatars.githubusercontent.com/u/66650605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamiKitsune420"><b>Adel Spence</b></a><br><sub>&#64;KamiKitsune420</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">35</td>
+<td><sub>Trinidad and Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/DionMS8"><img src="https://avatars.githubusercontent.com/u/55777067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DionMS8"><b>Dion Singh</b></a><br><sub>&#64;DionMS8</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">65</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/wyntonfranklin"><img src="https://avatars.githubusercontent.com/u/30404746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wyntonfranklin"><b>Wynton Franklin</b></a><br><sub>&#64;wyntonfranklin</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">39</td>
-<td><sub>Trinidad and Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/KamiKitsune420"><img src="https://avatars.githubusercontent.com/u/66650605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamiKitsune420"><b>Adel Spence</b></a><br><sub>&#64;KamiKitsune420</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">33</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
@@ -275,17 +275,17 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/GerardRagbir"><img src="https://avatars.githubusercontent.com/u/44400451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GerardRagbir"><b>Gerard Ragbir</b></a><br><sub>&#64;GerardRagbir</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">15</td>
+<td><sub>Trinidad &amp; Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/aaronbesson"><img src="https://avatars.githubusercontent.com/u/13420186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaronbesson"><b>AaronB</b></a><br><sub>&#64;aaronbesson</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">272</td>
 <td><sub>Trinidad and Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/GerardRagbir"><img src="https://avatars.githubusercontent.com/u/44400451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GerardRagbir"><b>Gerard Ragbir</b></a><br><sub>&#64;GerardRagbir</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">15</td>
-<td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -422,59 +422,59 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/andelh"><img src="https://avatars.githubusercontent.com/u/9642862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andelh"><b>Andel Husbands</b></a><br><sub>&#64;andelh</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">34</td>
-<td><sub>Trinidad &amp; Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/jefroy"><img src="https://avatars.githubusercontent.com/u/38733594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jefroy"><b>Ajay Sieunarine</b></a><br><sub>&#64;jefroy</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">27</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/s-marcelle"><img src="https://avatars.githubusercontent.com/u/8363454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s-marcelle"><b>Sherwin Marcelle</b></a><br><sub>&#64;s-marcelle</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">25</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/DNoel26"><img src="https://avatars.githubusercontent.com/u/59779922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DNoel26"><b>Darnell Noel</b></a><br><sub>&#64;DNoel26</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">23</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/johnny-kyllah"><img src="https://avatars.githubusercontent.com/u/95767527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnny-kyllah"><b>Marlon</b></a><br><sub>&#64;johnny-kyllah</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">7</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Battler08"><img src="https://avatars.githubusercontent.com/u/32271719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Battler08"><b>Battler08</b></a><br><sub>&#64;Battler08</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/rezarajan"><img src="https://avatars.githubusercontent.com/u/28660160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rezarajan"><b>Reza Rajan</b></a><br><sub>&#64;rezarajan</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">50</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/uelSmall"><img src="https://avatars.githubusercontent.com/u/600903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uelSmall"><b>U&#39;el Azdrian Small</b></a><br><sub>&#64;uelSmall</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">48</td>
 <td><sub>Trinidad and Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><a href="https://github.com/andelh"><img src="https://avatars.githubusercontent.com/u/9642862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andelh"><b>Andel Husbands</b></a><br><sub>&#64;andelh</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">34</td>
+<td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -492,52 +492,52 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/jasn-armstrng"><img src="https://avatars.githubusercontent.com/u/44088579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasn-armstrng"><b>Jason Armstrong</b></a><br><sub>&#64;jasn-armstrng</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">8</td>
-<td><sub>San Fernando, Trinidad &amp; Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/Brandonbr1"><img src="https://avatars.githubusercontent.com/u/74426342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brandonbr1"><b>Java sauce</b></a><br><sub>&#64;Brandonbr1</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">173</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/A-Hazzard"><img src="https://avatars.githubusercontent.com/u/62683196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-Hazzard"><b>Aaron Hazzard</b></a><br><sub>&#64;A-Hazzard</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">40</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/JanBCodes"><img src="https://avatars.githubusercontent.com/u/60527939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JanBCodes"><b>Janielle</b></a><br><sub>&#64;JanBCodes</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">30</td>
 <td><sub>Canada &amp;&amp; Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/peteryeungtt"><img src="https://avatars.githubusercontent.com/u/66895564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peteryeungtt"><b>Peter Yeung</b></a><br><sub>&#64;peteryeungtt</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">28</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/Zetvue"><img src="https://avatars.githubusercontent.com/u/87939327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zetvue"><b>Zetvue</b></a><br><sub>&#64;Zetvue</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">20</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Pioneer2BE"><img src="https://avatars.githubusercontent.com/u/6239524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pioneer2BE"><b>Brandon Edgehill</b></a><br><sub>&#64;Pioneer2BE</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
 <td><sub>Trinidad and Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/jasn-armstrng"><img src="https://avatars.githubusercontent.com/u/44088579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasn-armstrng"><b>Jason Armstrong</b></a><br><sub>&#64;jasn-armstrng</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">8</td>
+<td><sub>San Fernando, Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -716,14 +716,14 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/brandonserrao"><img src="https://avatars.githubusercontent.com/u/52131983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandonserrao"><b>Brandon Serrao</b></a><br><sub>&#64;brandonserrao</sub></td>
+<td><a href="https://github.com/HectorwTT"><img src="https://avatars.githubusercontent.com/u/36535376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HectorwTT"><b>Hector Williams</b></a><br><sub>&#64;HectorwTT</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
 <td align="right">101</td>
-<td><a href="https://github.com/HectorwTT"><img src="https://avatars.githubusercontent.com/u/36535376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HectorwTT"><b>Hector Williams</b></a><br><sub>&#64;HectorwTT</sub></td>
+<td><a href="https://github.com/brandonserrao"><img src="https://avatars.githubusercontent.com/u/52131983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandonserrao"><b>Brandon Serrao</b></a><br><sub>&#64;brandonserrao</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">9</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
@@ -5805,7 +5805,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 825 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 9 of 46 in round 1.
+- **Location discovery:** term 12 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

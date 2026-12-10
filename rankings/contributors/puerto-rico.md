@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **100** | 22 Nov 2026 | <a href="../../data/contributors/PR.json">JSON</a> |
+| 🟠 Stale | **101** | 22 Nov 2026 | <a href="../../data/contributors/PR.json">JSON</a> |
 
 </div>
 
@@ -673,6 +673,15 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/elving"><img src="https://avatars.githubusercontent.com/u/476733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elving"><b>Elving Rodríguez</b></a><br><sub>&#64;elving · 56 followers</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">10</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/Albith"><img src="https://avatars.githubusercontent.com/u/491098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Albith"><b>ardelgado</b></a><br><sub>&#64;Albith · 4 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
@@ -681,7 +690,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/ChristopherCruz21"><img src="https://avatars.githubusercontent.com/u/37718616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChristopherCruz21"><b>Christopher Cruz Collazo</b></a><br><sub>&#64;ChristopherCruz21 · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
@@ -690,7 +699,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Yadier01"><img src="https://avatars.githubusercontent.com/u/34198812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yadier01"><b>Yadier Gonzalez</b></a><br><sub>&#64;Yadier01 · 4 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
@@ -699,7 +708,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/EpicDuque"><img src="https://avatars.githubusercontent.com/u/19176401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EpicDuque"><b>Pedro R. Duquesne</b></a><br><sub>&#64;EpicDuque · 4 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
@@ -708,7 +717,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/JohnCartoonist"><img src="https://avatars.githubusercontent.com/u/86744606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnCartoonist"><b>Juan Andres Diaz Torres</b></a><br><sub>&#64;JohnCartoonist · 1 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
@@ -717,7 +726,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/ignaciogomezpr"><img src="https://avatars.githubusercontent.com/u/141792416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ignaciogomezpr"><b>Ignacio Gabriel Gómez</b></a><br><sub>&#64;ignaciogomezpr · 2 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
@@ -726,7 +735,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/isaul-garcia"><img src="https://avatars.githubusercontent.com/u/56583387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isaul-garcia"><b>Isaúl García</b></a><br><sub>&#64;isaul-garcia · 2 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
@@ -735,7 +744,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/Waasi"><img src="https://avatars.githubusercontent.com/u/3706198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Waasi"><b>Eric Santos</b></a><br><sub>&#64;Waasi · 60 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
@@ -744,7 +753,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/RiveraAlan"><img src="https://avatars.githubusercontent.com/u/43929258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RiveraAlan"><b>Alan Rivera</b></a><br><sub>&#64;RiveraAlan · 2 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
@@ -753,7 +762,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/cliu822"><img src="https://avatars.githubusercontent.com/u/28999173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cliu822"><b>cliu822</b></a><br><sub>&#64;cliu822 · 4 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
@@ -762,7 +771,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/AldwinPagan"><img src="https://avatars.githubusercontent.com/u/7434752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AldwinPagan"><b>AldwinPagan</b></a><br><sub>&#64;AldwinPagan · 3 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
@@ -771,7 +780,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Sparragus"><img src="https://avatars.githubusercontent.com/u/80982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sparragus"><b>Richard B. Kaufman-López</b></a><br><sub>&#64;Sparragus · 690 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
@@ -780,7 +789,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/oliuz"><img src="https://avatars.githubusercontent.com/u/5214293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oliuz"><b>Jose Rosado</b></a><br><sub>&#64;oliuz · 49 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
@@ -789,7 +798,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/heckio"><img src="https://avatars.githubusercontent.com/u/52719321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heckio"><b>Edwin Vega</b></a><br><sub>&#64;heckio · 3 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
@@ -798,7 +807,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/Superxwolf"><img src="https://avatars.githubusercontent.com/u/1631605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Superxwolf"><b>Superxwolf</b></a><br><sub>&#64;Superxwolf · 4 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -807,7 +816,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/AlbertoJL3"><img src="https://avatars.githubusercontent.com/u/102048476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlbertoJL3"><b>Alberto Lopez</b></a><br><sub>&#64;AlbertoJL3 · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -816,7 +825,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/JamesMessinger"><img src="https://avatars.githubusercontent.com/u/3453903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamesMessinger"><b>James Messinger</b></a><br><sub>&#64;JamesMessinger · 226 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -825,7 +834,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/JonathanDebug"><img src="https://avatars.githubusercontent.com/u/78386719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonathanDebug"><b>hachi.dev</b></a><br><sub>&#64;JonathanDebug · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -834,7 +843,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/pedrocruzio"><img src="https://avatars.githubusercontent.com/u/25227327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedrocruzio"><b>Pedro Cruz</b></a><br><sub>&#64;pedrocruzio · 70 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -843,7 +852,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/jgarciait"><img src="https://avatars.githubusercontent.com/u/68254023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgarciait"><b>Joel García</b></a><br><sub>&#64;jgarciait · 2 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -852,7 +861,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/PaulCapestany"><img src="https://avatars.githubusercontent.com/u/458245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulCapestany"><b>Paul Capestany</b></a><br><sub>&#64;PaulCapestany · 90 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -861,7 +870,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/rickymunizjr"><img src="https://avatars.githubusercontent.com/u/1891780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rickymunizjr"><b>Ric</b></a><br><sub>&#64;rickymunizjr · 47 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -870,7 +879,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/avazquezpr"><img src="https://avatars.githubusercontent.com/u/3937516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avazquezpr"><b>Angel Vázquez</b></a><br><sub>&#64;avazquezpr · 4 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -879,7 +888,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/AlexStrubbe"><img src="https://avatars.githubusercontent.com/u/70544459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexStrubbe"><b>Alex J. Strubbe</b></a><br><sub>&#64;AlexStrubbe · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -888,7 +897,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/aryxns"><img src="https://avatars.githubusercontent.com/u/52833999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aryxns"><b>Aryan Sharma</b></a><br><sub>&#64;aryxns · 158 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -897,7 +906,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/jonabox"><img src="https://avatars.githubusercontent.com/u/25730297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonabox"><b>Jonathan Esteban</b></a><br><sub>&#64;jonabox · 3 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -906,7 +915,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/legoraystudios"><img src="https://avatars.githubusercontent.com/u/49772068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/legoraystudios"><b>Raymond</b></a><br><sub>&#64;legoraystudios · 3 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -915,7 +924,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/mlugocamacho"><img src="https://avatars.githubusercontent.com/u/70920149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mlugocamacho"><b>Marcos Lugo Camacho</b></a><br><sub>&#64;mlugocamacho · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -930,7 +939,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 149 of 419 discovered developers (270 awaiting measurement).
+- **Measured:** 151 of 419 discovered developers (268 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 84 in round 1.

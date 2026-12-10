@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/GR.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/GR.json">JSON</a> |
 
 </div>
 
@@ -325,14 +325,14 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/twelvesec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twelvesec/gasmask"><b>twelvesec/gasmask</b></a><br><sub>Information gathering tool - OSINT</sub></td>
-<td align="right"><b>1,532</b></td>
+<td align="right"><b>1,534</b></td>
 <td align="right">178</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/XhmikosR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XhmikosR/notepad2-mod"><b>XhmikosR/notepad2-mod</b></a> <sub>archived</sub><br><sub>LOOKING FOR DEVELOPERS - Notepad2-mod, a Notepad2 fork, a fast and light-weight Notepad-like text editor with syntax hi…</sub></td>
-<td align="right"><b>1,465</b></td>
+<td align="right"><b>1,464</b></td>
 <td align="right">273</td>
 <td>C++</td>
 </tr>
@@ -340,7 +340,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/bitloops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitloops/ddd-hexagonal-cqrs-es-eda"><b>bitloops/ddd-hexagonal-cqrs-es-eda</b></a><br><sub>Complete working example of using Domain Driven Design (DDD), Hexagonal Architecture, CQRS, Event Sourcing (ES), Event…</sub></td>
 <td align="right"><b>1,454</b></td>
-<td align="right">125</td>
+<td align="right">126</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/dspinellis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dspinellis/latex-advice"><b>dspinellis/latex-advice</b></a><br><sub>Advice for writing LaTeX documents</sub></td>
-<td align="right"><b>1,288</b></td>
+<td align="right"><b>1,289</b></td>
 <td align="right">132</td>
 <td>TeX</td>
 </tr>
@@ -409,7 +409,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/hardpixel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hardpixel/unite-shell"><b>hardpixel/unite-shell</b></a><br><sub>Unite is an extension that makes GNOME Shell look like Ubuntu Unity Shell.</sub></td>
-<td align="right"><b>1,090</b></td>
+<td align="right"><b>1,091</b></td>
 <td align="right">73</td>
 <td>JavaScript</td>
 </tr>
@@ -423,14 +423,14 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/educ8s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2"><b>educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2</b></a><br><sub>Raylib C++ Starter Template for VSCODE V2</sub></td>
-<td align="right"><b>1,075</b></td>
+<td align="right"><b>1,078</b></td>
 <td align="right">87</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ggeop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggeop/Python-ai-assistant"><b>ggeop/Python-ai-assistant</b></a><br><sub>Python AI assistant 🧠</sub></td>
-<td align="right"><b>1,014</b></td>
+<td align="right"><b>1,016</b></td>
 <td align="right">245</td>
 <td>Python</td>
 </tr>
@@ -450,16 +450,16 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/maldevel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maldevel/EmailHarvester"><b>maldevel/EmailHarvester</b></a><br><sub>Email addresses harvester</sub></td>
-<td align="right"><b>998</b></td>
-<td align="right">196</td>
+<td><img src="https://github.com/maldevel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maldevel/IPGeoLocation"><b>maldevel/IPGeoLocation</b></a><br><sub>Retrieve IP Geolocation information</sub></td>
+<td align="right"><b>999</b></td>
+<td align="right">349</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/maldevel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maldevel/IPGeoLocation"><b>maldevel/IPGeoLocation</b></a><br><sub>Retrieve IP Geolocation information</sub></td>
-<td align="right"><b>996</b></td>
-<td align="right">349</td>
+<td><img src="https://github.com/maldevel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maldevel/EmailHarvester"><b>maldevel/EmailHarvester</b></a><br><sub>Email addresses harvester</sub></td>
+<td align="right"><b>999</b></td>
+<td align="right">196</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -500,14 +500,14 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/daviwil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daviwil/dotfiles"><b>daviwil/dotfiles</b></a><br><sub>&#91;MIRROR&#93; The path to GNUrvana</sub></td>
-<td align="right"><b>896</b></td>
+<td align="right"><b>898</b></td>
 <td align="right">163</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/1nikolas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1nikolas/play-integrity-checker-app"><b>1nikolas/play-integrity-checker-app</b></a><br><sub>Get info about your Device Integrity through the Play Intergrity API</sub></td>
-<td align="right"><b>889</b></td>
+<td align="right"><b>890</b></td>
 <td align="right">105</td>
 <td>Java</td>
 </tr>
@@ -549,30 +549,30 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/homelab-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/homelab-00/TranscriptionSuite"><b>homelab-00/TranscriptionSuite</b></a><br><sub>A fully local and private Speech-To-Text app, offering multiple model backends, diarization &amp; calendar mode - Available…</sub></td>
-<td align="right"><b>824</b></td>
-<td align="right">78</td>
+<td align="right"><b>829</b></td>
+<td align="right">79</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/Mcompetitions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mcompetitions/M4-methods"><b>Mcompetitions/M4-methods</b></a><br><sub>Data, Benchmarks, and methods submitted to the M4 forecasting competition</sub></td>
-<td align="right"><b>817</b></td>
+<td align="right"><b>816</b></td>
 <td align="right">310</td>
 <td>R</td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/fakiolinho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fakiolinho/react-loading"><b>fakiolinho/react-loading</b></a><br><sub>React component for loading animations</sub></td>
+<td><img src="https://github.com/withlogicco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/withlogicco/ceryx"><b>withlogicco/ceryx</b></a><br><sub>Rock-solid, blazing fast, programmable HTTP/S gateway with an API</sub></td>
 <td align="right"><b>815</b></td>
-<td align="right">107</td>
-<td>JavaScript</td>
+<td align="right">146</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/withlogicco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/withlogicco/ceryx"><b>withlogicco/ceryx</b></a><br><sub>Dynamic reverse proxy based on NGINX OpenResty with an API</sub></td>
-<td align="right"><b>814</b></td>
-<td align="right">145</td>
-<td>Python</td>
+<td><img src="https://github.com/fakiolinho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fakiolinho/react-loading"><b>fakiolinho/react-loading</b></a><br><sub>React component for loading animations</sub></td>
+<td align="right"><b>815</b></td>
+<td align="right">107</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -583,17 +583,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/tsironis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsironis/lockr"><b>tsironis/lockr</b></a><br><sub>A minimal API wrapper for localStorage</sub></td>
+<td><img src="https://github.com/educ8s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/educ8s/Raylib-CPP-Starter-Template-for-VSCODE"><b>educ8s/Raylib-CPP-Starter-Template-for-VSCODE</b></a><br><sub>Raylib C++ Starter Template for VSCODE</sub></td>
 <td align="right"><b>809</b></td>
-<td align="right">74</td>
-<td>HTML</td>
+<td align="right">60</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/educ8s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/educ8s/Raylib-CPP-Starter-Template-for-VSCODE"><b>educ8s/Raylib-CPP-Starter-Template-for-VSCODE</b></a><br><sub>Raylib C++ Starter Template for VSCODE</sub></td>
+<td><img src="https://github.com/tsironis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsironis/lockr"><b>tsironis/lockr</b></a><br><sub>A minimal API wrapper for localStorage</sub></td>
 <td align="right"><b>808</b></td>
-<td align="right">60</td>
-<td>C++</td>
+<td align="right">74</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -605,7 +605,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/npat-efault.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npat-efault/picocom"><b>npat-efault/picocom</b></a><br><sub>Minimal dumb-terminal emulation program</sub></td>
-<td align="right"><b>782</b></td>
+<td align="right"><b>783</b></td>
 <td align="right">144</td>
 <td>C</td>
 </tr>
@@ -626,7 +626,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/rewindui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rewindui/rewindui"><b>rewindui/rewindui</b></a><br><sub>A React component library for building modern web applications using Tailwind CSS.</sub></td>
-<td align="right"><b>760</b></td>
+<td align="right"><b>761</b></td>
 <td align="right">41</td>
 <td>TypeScript</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 07 Dec 2026 | <a href="../data/VG.json">JSON</a> |
+| 🟡 Provisional | **7** | 08 Dec 2026 | <a href="../data/VG.json">JSON</a> |
 
 </div>
 
@@ -63,6 +63,13 @@
 <td align="right">39</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/Dener1111.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dener1111/LowRes"><b>Dener1111/LowRes</b></a><br><sub>Low resolution effect for Unity URP PPv3</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">3</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -71,9 +78,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 125 stars; 6 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 83 stars; 7 attributed candidates are tracked.
 - 67 multi-repository owners are queued for expansion.
-- **Location discovery:** term 15 of 19 in round 1.
+- **Location discovery:** term 18 of 19 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

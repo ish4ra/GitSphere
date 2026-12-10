@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **436** | 02 Dec 2026 | <a href="../../data/developers/AF.json">JSON</a> |
+| 🟡 Provisional | **436** | 03 Dec 2026 | <a href="../../data/developers/AF.json">JSON</a> |
 
 </div>
 
@@ -576,31 +576,31 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/PoriyaSultani"><img src="https://avatars.githubusercontent.com/u/354604027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PoriyaSultani"><b>PoriyaSultani</b></a><br><sub>&#64;PoriyaSultani</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">3</td>
+<td><sub>Herat, Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/MahdiRezaeiDev"><img src="https://avatars.githubusercontent.com/u/50738922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahdiRezaeiDev"><b>Mahdi Rezaei</b></a><br><sub>&#64;MahdiRezaeiDev</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">65</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Komail-Ahmadi25"><img src="https://avatars.githubusercontent.com/u/216630952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Komail-Ahmadi25"><b>Komail</b></a><br><sub>&#64;Komail-Ahmadi25</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">35</td>
 <td><sub>Ghazni Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/banosarwari8928"><img src="https://avatars.githubusercontent.com/u/244779870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/banosarwari8928"><b>Mahjabin Sarwari</b></a><br><sub>&#64;banosarwari8928</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">29</td>
 <td><sub>Jaghori,Ghazni,Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/PoriyaSultani"><img src="https://avatars.githubusercontent.com/u/354604027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PoriyaSultani"><b>PoriyaSultani</b></a><br><sub>&#64;PoriyaSultani</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">3</td>
-<td><sub>Herat, Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>

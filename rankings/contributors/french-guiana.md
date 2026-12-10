@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 02 Dec 2026 | <a href="../../data/contributors/GF.json">JSON</a> |
+| 🟡 Provisional | **32** | 03 Dec 2026 | <a href="../../data/contributors/GF.json">JSON</a> |
 
 </div>
 
@@ -43,6 +43,15 @@
 </tr>
 <tr>
 <td align="right">3</td>
+<td><a href="https://github.com/Shyrka973"><img src="https://avatars.githubusercontent.com/u/5006726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shyrka973"><b>Shyrka973</b></a><br><sub>&#64;Shyrka973 · 4 followers</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">59</td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">60</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/fredericguiose"><img src="https://avatars.githubusercontent.com/u/277449443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredericguiose"><b>Frédéric Guiose</b></a><br><sub>&#64;fredericguiose · 1 followers</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">122</td>
@@ -51,22 +60,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/Hanaasagi"><img src="https://avatars.githubusercontent.com/u/9482395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanaasagi"><b>Hanaasagi</b></a><br><sub>&#64;Hanaasagi · 447 followers</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">84</td>
 <td align="right">35</td>
 <td align="right">3</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/Shyrka973"><img src="https://avatars.githubusercontent.com/u/5006726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shyrka973"><b>Shyrka973</b></a><br><sub>&#64;Shyrka973 · 4 followers</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">28</td>
-<td align="right">14</td>
-<td align="right">0</td>
-<td align="right">57</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -286,7 +286,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/Equim-chan"><img src="https://avatars.githubusercontent.com/u/17795845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Equim-chan"><b>Equim</b></a><br><sub>&#64;Equim-chan · 450 followers</sub></td>
+<td><a href="https://github.com/Equim-chan"><img src="https://avatars.githubusercontent.com/u/17795845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Equim-chan"><b>Equim</b></a><br><sub>&#64;Equim-chan · 451 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td align="right">0</td>

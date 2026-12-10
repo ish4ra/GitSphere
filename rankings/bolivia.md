@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 07 Dec 2026 | <a href="../data/BO.json">JSON</a> |
+| 🟡 Provisional | **21** | 08 Dec 2026 | <a href="../data/BO.json">JSON</a> |
 
 </div>
 
@@ -45,14 +45,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/owen2345.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owen2345/camaleon-cms"><b>owen2345/camaleon-cms</b></a><br><sub>Camaleon CMS is a dynamic and advanced content management system based on Ruby on Rails</sub></td>
-<td align="right"><b>1,237</b></td>
+<td align="right"><b>1,236</b></td>
 <td align="right">289</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/cuevhv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cuevhv/mamma"><b>cuevhv/mamma</b></a><br><sub>Official code for MAMMA: Markerless Accurate Multi-person Motion Acquisition.</sub></td>
-<td align="right"><b>929</b></td>
+<td align="right"><b>933</b></td>
 <td align="right">89</td>
 <td>Python</td>
 </tr>
@@ -161,6 +161,13 @@
 <td align="right">29</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/SergioRibera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergioRibera/Simplemoji"><b>SergioRibera/Simplemoji</b></a><br><sub>Fast Application for look your amazing emojis write in Rust</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">7</td>
+<td>Rust</td>
+</tr>
 </tbody>
 </table>
 
@@ -169,8 +176,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 91 stars; 20 attributed candidates are tracked.
-- 7 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 84 stars; 21 attributed candidates are tracked.
+- 3 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

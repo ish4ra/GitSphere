@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/GE.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/GE.json">JSON</a> |
 
 </div>
 
@@ -115,14 +115,14 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/orca"><b>DimiMikadze/orca</b></a><br><sub>AI agent for deep LinkedIn profile analysis.</sub></td>
-<td align="right"><b>1,327</b></td>
+<td align="right"><b>1,330</b></td>
 <td align="right">300</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/bumbeishvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bumbeishvili/org-chart"><b>bumbeishvili/org-chart</b></a><br><sub>Highly customizable org chart. Integrations available for Angular, React, Vue</sub></td>
-<td align="right"><b>1,226</b></td>
+<td align="right"><b>1,227</b></td>
 <td align="right">385</td>
 <td>HTML</td>
 </tr>
@@ -136,28 +136,28 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/shalva97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shalva97/kde-configuration-files"><b>shalva97/kde-configuration-files</b></a><br><sub>KDE plasma configuration files</sub></td>
-<td align="right"><b>1,079</b></td>
+<td align="right"><b>1,082</b></td>
 <td align="right">66</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/lukakldiashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukakldiashvili/Unified-Universal-Blur"><b>lukakldiashvili/Unified-Universal-Blur</b></a><br><sub>UI blur (translucent) effect for Unity.</sub></td>
-<td align="right"><b>996</b></td>
+<td align="right"><b>995</b></td>
 <td align="right">89</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/thecmdguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecmdguy/Ducky"><b>thecmdguy/Ducky</b></a><br><sub>Ducky is a powerful, open-source, all-in-one desktop application built with Python and PySide6. It is designed to be th…</sub></td>
-<td align="right"><b>925</b></td>
+<td align="right"><b>924</b></td>
 <td align="right">85</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/asmyshlyaev177.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmyshlyaev177/react-horizontal-scrolling-menu"><b>asmyshlyaev177/react-horizontal-scrolling-menu</b></a><br><sub>Horizontal scrolling menu component for React with per-item visibility tracking. Supports mouse and touch devices, SSR-…</sub></td>
-<td align="right"><b>789</b></td>
+<td align="right"><b>790</b></td>
 <td align="right">102</td>
 <td>TypeScript</td>
 </tr>
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/cofob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cofob/autogenlib"><b>cofob/autogenlib</b></a><br><sub>Import wisdom, export code.</sub></td>
-<td align="right"><b>385</b></td>
+<td align="right"><b>384</b></td>
 <td align="right">15</td>
 <td>Python</td>
 </tr>
@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/georgegognadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/georgegognadze/awesome-resources"><b>georgegognadze/awesome-resources</b></a><br><sub>:zap: Awesome coding resources for all stages and ages</sub></td>
 <td align="right"><b>370</b></td>
-<td align="right">100</td>
+<td align="right">101</td>
 <td>—</td>
 </tr>
 <tr>
@@ -395,7 +395,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/sokomishalov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sokomishalov/skraper"><b>sokomishalov/skraper</b></a><br><sub>Kotlin/Java library and cli tool for scraping posts and media from various sources with neither authorization nor full…</sub></td>
-<td align="right"><b>351</b></td>
+<td align="right"><b>352</b></td>
 <td align="right">49</td>
 <td>Kotlin</td>
 </tr>
@@ -408,17 +408,17 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><img src="https://github.com/artichokeee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artichokeee/test-assignments"><b>artichokeee/test-assignments</b></a><br><sub>Тестовые задания для тестировщиков и автоматизаторов: API, веб, мобильные, SQL, тест-дизайн, документация</sub></td>
+<td align="right"><b>348</b></td>
+<td align="right">120</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/dimaip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimaip/server-side-rendering"><b>dimaip/server-side-rendering</b></a><br><sub>Interactive guide to server-side rendering with Webpack, React, React Transmit, CSS modules and more</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><img src="https://github.com/artichokeee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artichokeee/test-assignments"><b>artichokeee/test-assignments</b></a><br><sub>Тестовые задания для тестировщиков и автоматизаторов: API, веб, мобильные, SQL, тест-дизайн, документация</sub></td>
-<td align="right"><b>346</b></td>
-<td align="right">120</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/dartungar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dartungar/obsidian-mermaid"><b>dartungar/obsidian-mermaid</b></a><br><sub>Tools for improved Mermaid.js experience in Obsidian.md</sub></td>
-<td align="right"><b>340</b></td>
+<td align="right"><b>341</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
@@ -452,13 +452,13 @@
 <td align="right">62</td>
 <td><img src="https://github.com/sepivip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sepivip/SeekerClaw"><b>sepivip/SeekerClaw</b></a><br><sub>Turn your Solana Seeker (or any Android phone) into a 24/7 personal AI agent</sub></td>
 <td align="right"><b>322</b></td>
-<td align="right">82</td>
+<td align="right">83</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/nika-begiashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nika-begiashvili/libarchivejs"><b>nika-begiashvili/libarchivejs</b></a><br><sub>Archive library for browsers</sub></td>
-<td align="right"><b>320</b></td>
+<td align="right"><b>321</b></td>
 <td align="right">42</td>
 <td>JavaScript</td>
 </tr>
@@ -668,7 +668,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/laravel11-react-spa"><b>thecodeholic/laravel11-react-spa</b></a><br><sub>Laravel 11 + React SPA with Inertia for managing projects and Tasks.</sub></td>
-<td align="right"><b>202</b></td>
+<td align="right"><b>203</b></td>
 <td align="right">90</td>
 <td>JavaScript</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **455** | 02 Dec 2026 | <a href="../../data/developers/EC.json">JSON</a> |
+| 🟡 Provisional | **455** | 03 Dec 2026 | <a href="../../data/developers/EC.json">JSON</a> |
 
 </div>
 
@@ -331,17 +331,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/vargasjona"><img src="https://avatars.githubusercontent.com/u/23468720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vargasjona"><b>Jonathan Vargas</b></a><br><sub>&#64;vargasjona</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">131</td>
+<td><sub>Quito, Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/statick88"><img src="https://avatars.githubusercontent.com/u/4395506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/statick88"><b>Diego Medardo Saavedra García</b></a><br><sub>&#64;statick88</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">439</td>
 <td><sub>Loja, Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/vargasjona"><img src="https://avatars.githubusercontent.com/u/23468720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vargasjona"><b>Jonathan Vargas</b></a><br><sub>&#64;vargasjona</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">131</td>
-<td><sub>Quito, Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -478,17 +478,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/dmgk"><img src="https://avatars.githubusercontent.com/u/5332688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmgk"><b>Dmitri Goutnik</b></a><br><sub>&#64;dmgk</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">14</td>
+<td><sub>Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/adrianeguez"><img src="https://avatars.githubusercontent.com/u/5687655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianeguez"><b>Adrian Eguez</b></a><br><sub>&#64;adrianeguez</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">140</td>
 <td><sub>Quito, Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/dmgk"><img src="https://avatars.githubusercontent.com/u/5332688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmgk"><b>Dmitri Goutnik</b></a><br><sub>&#64;dmgk</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">14</td>
-<td><sub>Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>

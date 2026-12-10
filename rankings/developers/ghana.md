@@ -317,17 +317,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/Programming-Sai"><img src="https://avatars.githubusercontent.com/u/151084650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Programming-Sai"><b>Programming-Sai</b></a><br><sub>&#64;Programming-Sai</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">73</td>
+<td><sub>Accra, Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/Morkporkpor"><img src="https://avatars.githubusercontent.com/u/110994343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morkporkpor"><b>Divine</b></a><br><sub>&#64;Morkporkpor</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">6</td>
 <td><sub>Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/Programming-Sai"><img src="https://avatars.githubusercontent.com/u/151084650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Programming-Sai"><b>Programming-Sai</b></a><br><sub>&#64;Programming-Sai</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">73</td>
-<td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -338,29 +338,29 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/noahalorwu"><img src="https://avatars.githubusercontent.com/u/7665391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noahalorwu"><b>Noah Alorwu</b></a><br><sub>&#64;noahalorwu</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">26</td>
+<td><sub>Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/duhowise"><img src="https://avatars.githubusercontent.com/u/17531922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duhowise"><b>Wise Duho</b></a><br><sub>&#64;duhowise</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">202</td>
 <td><sub>Tema,Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Sami64"><img src="https://avatars.githubusercontent.com/u/18492770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sami64"><b>Samuel Kow Paintsil</b></a><br><sub>&#64;Sami64</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">163</td>
 <td><sub>KNUST - Kumasi, GHANA</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
-<td><a href="https://github.com/noahalorwu"><img src="https://avatars.githubusercontent.com/u/7665391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noahalorwu"><b>Noah Alorwu</b></a><br><sub>&#64;noahalorwu</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">26</td>
-<td><sub>Ghana</sub></td>
-</tr>
-<tr>
 <td align="right">49</td>
 <td><a href="https://github.com/AnimBadger"><img src="https://avatars.githubusercontent.com/u/109007785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnimBadger"><b>Stephen Ansah Anim</b></a><br><sub>&#64;AnimBadger</sub></td>
-<td align="right"><b>181</b></td>
+<td align="right"><b>184</b></td>
 <td align="right">57</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
@@ -387,17 +387,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/devkad09"><img src="https://avatars.githubusercontent.com/u/277531487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devkad09"><b>Kelvin Atsu Djayouri</b></a><br><sub>&#64;devkad09</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">15</td>
+<td><sub>Accra Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/thedumbtechguy"><img src="https://avatars.githubusercontent.com/u/923493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thedumbtechguy"><b>TheDumbTechGuy</b></a><br><sub>&#64;thedumbtechguy</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">74</td>
 <td><sub>Accra, Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/devkad09"><img src="https://avatars.githubusercontent.com/u/277531487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devkad09"><b>Kelvin Atsu Djayouri</b></a><br><sub>&#64;devkad09</sub></td>
-<td align="right"><b>179</b></td>
-<td align="right">15</td>
-<td><sub>Accra Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -464,16 +464,16 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/atok624"><img src="https://avatars.githubusercontent.com/u/84607674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atok624"><b>Nicholas Amissah</b></a><br><sub>&#64;atok624</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">49</td>
+<td><a href="https://github.com/MusheAbdulHakim"><img src="https://avatars.githubusercontent.com/u/58814410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MusheAbdulHakim"><b>Mushe Abdul-Hakim</b></a><br><sub>&#64;MusheAbdulHakim</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">34</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/MusheAbdulHakim"><img src="https://avatars.githubusercontent.com/u/58814410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MusheAbdulHakim"><b>Mushe Abdul-Hakim</b></a><br><sub>&#64;MusheAbdulHakim</sub></td>
+<td><a href="https://github.com/atok624"><img src="https://avatars.githubusercontent.com/u/84607674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atok624"><b>Nicholas Amissah</b></a><br><sub>&#64;atok624</sub></td>
 <td align="right"><b>168</b></td>
-<td align="right">34</td>
+<td align="right">49</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>

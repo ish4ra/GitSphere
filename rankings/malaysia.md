@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/MY.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/MY.json">JSON</a> |
 
 </div>
 
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/Anlinux-Resources"><b>EXALAB/Anlinux-Resources</b></a><br><sub>Scripts, Rootfs and other content for AnLinux</sub></td>
-<td align="right"><b>1,217</b></td>
+<td align="right"><b>1,218</b></td>
 <td align="right">789</td>
 <td>Shell</td>
 </tr>
@@ -171,36 +171,36 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene-TV"><b>MoonTechLab/Selene-TV</b></a><br><sub>以 MoonTV v100 版本 / Helios 为后端的 Android TV 客户端，针对遥控器设备优化</sub></td>
-<td align="right"><b>1,194</b></td>
+<td align="right"><b>1,196</b></td>
 <td align="right">160</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/Zeyad-Azima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zeyad-Azima/Offensive-Resources"><b>Zeyad-Azima/Offensive-Resources</b></a><br><sub>A Huge Learning Resources with Labs For Offensive Security Players</sub></td>
-<td align="right"><b>1,189</b></td>
+<td align="right"><b>1,190</b></td>
 <td align="right">248</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/RavinRau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RavinRau/Ebooks"><b>RavinRau/Ebooks</b></a><br><sub>A carefully curated collection of life-changing books focused on web technologies, cloud computing, business growth, an…</sub></td>
-<td align="right"><b>1,087</b></td>
-<td align="right">371</td>
+<td align="right"><b>1,095</b></td>
+<td align="right">372</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/jefferyleo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jefferyleo/f.lux"><b>jefferyleo/f.lux</b></a><br><sub>flux for iOS</sub></td>
 <td align="right"><b>1,080</b></td>
-<td align="right">182</td>
+<td align="right">183</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/drshahizan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drshahizan/learn-github"><b>drshahizan/learn-github</b></a><br><sub>A step-by-step guide to getting started with Git and GitHub for beginners.</sub></td>
 <td align="right"><b>1,050</b></td>
-<td align="right">692</td>
+<td align="right">691</td>
 <td>—</td>
 </tr>
 <tr>
@@ -220,8 +220,8 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/zernonia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zernonia/supabase-schema"><b>zernonia/supabase-schema</b></a><br><sub>Secured &amp; Simple Supabase Schema Visualizer</sub></td>
-<td align="right"><b>861</b></td>
-<td align="right">53</td>
+<td align="right"><b>863</b></td>
+<td align="right">52</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -240,29 +240,29 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS4PKGTool"><b>pearlxcore/PS4PKGTool</b></a><br><sub>Manage and perform various operations on PS4 PKG.</sub></td>
+<td align="right"><b>807</b></td>
+<td align="right">69</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/joscha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joscha/play-authenticate"><b>joscha/play-authenticate</b></a> <sub>archived</sub><br><sub>An authentication plugin for Play Framework 2.x (Java)</sub></td>
 <td align="right"><b>804</b></td>
 <td align="right">347</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/mkhairi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkhairi/materialize-sass"><b>mkhairi/materialize-sass</b></a><br><sub>Materializecss rubygem for Rails Asset Pipeline / Sprockets</sub></td>
 <td align="right"><b>799</b></td>
 <td align="right">239</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">34</td>
-<td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS4PKGTool"><b>pearlxcore/PS4PKGTool</b></a><br><sub>Manage and perform various operations on PS4 PKG.</sub></td>
-<td align="right"><b>798</b></td>
-<td align="right">69</td>
-<td>C#</td>
-</tr>
-<tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ruben2020.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruben2020/codequery"><b>ruben2020/codequery</b></a><br><sub>A code-understanding, code-browsing or code-search tool. This is a tool to index, then query or search C, C++, Java, Py…</sub></td>
-<td align="right"><b>778</b></td>
+<td align="right"><b>777</b></td>
 <td align="right">88</td>
 <td>C++</td>
 </tr>
@@ -520,17 +520,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/Kiyoraka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kiyoraka/Project-AI-MemoryCore"><b>Kiyoraka/Project-AI-MemoryCore</b></a></td>
+<td align="right"><b>392</b></td>
+<td align="right">120</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/jamesssooi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jamesssooi/Croppr.js"><b>jamesssooi/Croppr.js</b></a><br><sub>A vanilla JavaScript image cropper that&#39;s lightweight, awesome, and has absolutely zero dependencies.</sub></td>
 <td align="right"><b>392</b></td>
 <td align="right">89</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/Kiyoraka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kiyoraka/Project-AI-MemoryCore"><b>Kiyoraka/Project-AI-MemoryCore</b></a></td>
-<td align="right"><b>389</b></td>
-<td align="right">120</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -564,41 +564,41 @@
 <td align="right">78</td>
 <td><img src="https://github.com/katiehuangx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/katiehuangx/8-Week-SQL-Challenge"><b>katiehuangx/8-Week-SQL-Challenge</b></a><br><sub>Case study solutions for the #8WeekSQLChallenge.</sub></td>
 <td align="right"><b>332</b></td>
-<td align="right">202</td>
+<td align="right">201</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/therezacuet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/therezacuet/Motion-Tab-Bar"><b>therezacuet/Motion-Tab-Bar</b></a><br><sub>A beautiful animated flutter widget package library. The tab bar will attempt to use your current theme out of the box,…</sub></td>
-<td align="right"><b>315</b></td>
+<td align="right"><b>314</b></td>
 <td align="right">85</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/xiesuichao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiesuichao/KLineView"><b>xiesuichao/KLineView</b></a><br><sub>Android股票走势图K线控件</sub></td>
+<td align="right"><b>313</b></td>
+<td align="right">72</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/AzimsTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzimsTech/Android_Hacking"><b>AzimsTech/Android&#95;Hacking</b></a><br><sub>All things Android &#124; Happy New Year 🎉 2026️⃣</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">46</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS5PKGTool"><b>pearlxcore/PS5PKGTool</b></a><br><sub>A Windows app for managing your PS5 dump and image collection, reading PS5 packages, and building or converting images.</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">30</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">82</td>
-<td><img src="https://github.com/xiesuichao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiesuichao/KLineView"><b>xiesuichao/KLineView</b></a><br><sub>Android股票走势图K线控件</sub></td>
-<td align="right"><b>312</b></td>
-<td align="right">72</td>
-<td>Java</td>
-</tr>
-<tr>
 <td align="right">83</td>
 <td><img src="https://github.com/rc-chuah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rc-chuah/Kali-Nethunter-In-Termux"><b>rc-chuah/Kali-Nethunter-In-Termux</b></a> <sub>archived</sub><br><sub>This is a script by which you can install Kali Nethunter (Kali Linux) in your termux application without rooted phone.</sub></td>
-<td align="right"><b>311</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">50</td>
 <td>Shell</td>
 </tr>

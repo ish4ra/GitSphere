@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **37** | 07 Dec 2026 | <a href="../data/IQ.json">JSON</a> |
+| 🟡 Provisional | **38** | 08 Dec 2026 | <a href="../data/IQ.json">JSON</a> |
 
 </div>
 
@@ -52,15 +52,15 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/Gemail-Hack"><b>Ha3MrX/Gemail-Hack</b></a><br><sub>python script for Hack gmail account brute force</sub></td>
-<td align="right"><b>1,274</b></td>
+<td align="right"><b>1,275</b></td>
 <td align="right">422</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Xoshbin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xoshbin/asyar"><b>Xoshbin/asyar</b></a><br><sub>The power of Raycast. The speed of Alfred. Privacy by design.</sub></td>
-<td align="right"><b>1,107</b></td>
-<td align="right">86</td>
+<td align="right"><b>1,124</b></td>
+<td align="right">89</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/facebook-cracker"><b>Ha3MrX/facebook-cracker</b></a><br><sub>Facebook Cracker Version 1.0 can crack into Facebook Database 100% without Interruption By Facebook Firewall</sub></td>
-<td align="right"><b>778</b></td>
+<td align="right"><b>782</b></td>
 <td align="right">391</td>
 <td>Python</td>
 </tr>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/devmuaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devmuaz/CoreDeck"><b>devmuaz/CoreDeck</b></a><br><sub>Engineered for fast, low-overhead workflows, CoreDeck brings a sleek C++20 desktop interface to official Android SDK to…</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">17</td>
 <td>C++</td>
 </tr>
@@ -280,6 +280,13 @@
 <td align="right">52</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/devs-krd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devs-krd/awesome-kurds"><b>devs-krd/awesome-kurds</b></a><br><sub>A curated list of awesome Kurds.</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">129</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -288,8 +295,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 86 stars; 37 attributed candidates are tracked.
-- 18 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 85 stars; 38 attributed candidates are tracked.
+- 17 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

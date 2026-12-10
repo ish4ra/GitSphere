@@ -6,9 +6,9 @@
 "terms": {"count":66,"fingerprint":"66:9a0f41f1"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Zimbabwe","kind":"users","queue":[{"metric":[0,381],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:26:17.458Z","stats":{"splits":18,"leaves":18,"pages":18}},
+"active": {"term":"Zimbabwe","kind":"users","queue":[{"metric":[0,47],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:26:17.458Z","stats":{"splits":21,"leaves":21,"pages":21}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":36,"pages":18,"accounts":4},
+"stats": {"requests":42,"pages":21,"accounts":55},
 "updatedAt": "2026-11-24T21:26:17.458Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 07 Dec 2026 | <a href="../data/YE.json">JSON</a> |
+| 🟡 Provisional | **14** | 08 Dec 2026 | <a href="../data/YE.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/AhmedSaadi0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedSaadi0/NibrasShell"><b>AhmedSaadi0/NibrasShell</b></a><br><sub>AI‑integrated shell.</sub></td>
-<td align="right"><b>782</b></td>
+<td align="right"><b>783</b></td>
 <td align="right">43</td>
 <td>QML</td>
 </tr>
@@ -105,6 +105,20 @@
 <td align="right">8</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/abdullahalhakimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullahalhakimi/SmoothMotion"><b>abdullahalhakimi/SmoothMotion</b></a><br><sub>Smooth Motion is a Kotlin library for simplifying animations and transitions in Jetpack Compose. It provides pre-built…</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">5</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/hetari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hetari/pyutube"><b>hetari/pyutube</b></a><br><sub>A simple user friendly command line tool to download YouTube videos and playlists with fewer steps.</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -113,7 +127,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 85 stars; 12 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 83 stars; 14 attributed candidates are tracked.
 - **Location discovery:** term 0 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

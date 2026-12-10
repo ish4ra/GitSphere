@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 02 Dec 2026 | <a href="../../data/developers/UM.json">JSON</a> |
+| 🟡 Provisional | **16** | 03 Dec 2026 | <a href="../../data/developers/UM.json">JSON</a> |
 
 </div>
 
@@ -114,13 +114,20 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/iifr"><img src="https://avatars.githubusercontent.com/u/212674833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iifr"><b>Yet Another GitHub Account</b></a><br><sub>&#64;iifr</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Baker Island</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/kaylie30"><img src="https://avatars.githubusercontent.com/u/22398239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaylie30"><b>Schmidt</b></a><br><sub>&#64;kaylie30</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>United States Minor Outlying Islands</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/session96706"><img src="https://avatars.githubusercontent.com/u/98303433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/session96706"><b>Jordan S.</b></a><br><sub>&#64;session96706</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -134,8 +141,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 15 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 17 of 29 in round 1.
+- Organizations are excluded. 16 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 20 of 29 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

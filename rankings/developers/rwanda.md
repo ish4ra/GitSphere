@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **481** | 02 Dec 2026 | <a href="../../data/developers/RW.json">JSON</a> |
+| 🟡 Provisional | **483** | 03 Dec 2026 | <a href="../../data/developers/RW.json">JSON</a> |
 
 </div>
 
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/innocentemutabazi"><img src="https://avatars.githubusercontent.com/u/159420918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innocentemutabazi"><b>Innocente Mutabazi Umuhuza</b></a><br><sub>&#64;innocentemutabazi</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>178</b></td>
 <td align="right">75</td>
 <td><sub>Kigali</sub></td>
 </tr>
@@ -3388,6 +3388,20 @@
 <td align="right">0</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
+<tr>
+<td align="right">482</td>
+<td><a href="https://github.com/RadiantAdm"><img src="https://avatars.githubusercontent.com/u/56867072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RadiantAdm"><b>RadiantPro</b></a><br><sub>&#64;RadiantAdm</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Rwanda ,Kigali, Chic Building House</sub></td>
+</tr>
+<tr>
+<td align="right">483</td>
+<td><a href="https://github.com/shoppersstopafrica"><img src="https://avatars.githubusercontent.com/u/228439923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shoppersstopafrica"><b>Shoppers Stop</b></a><br><sub>&#64;shoppersstopafrica</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>#A019/A023, CHIC Complex, Nyarugenge. PO Box 49…</sub></td>
+</tr>
 </tbody>
 </table>
 
@@ -3396,7 +3410,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 481 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 483 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

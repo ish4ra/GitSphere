@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **405** | 02 Dec 2026 | <a href="../../data/developers/BS.json">JSON</a> |
+| 🟡 Provisional | **405** | 03 Dec 2026 | <a href="../../data/developers/BS.json">JSON</a> |
 
 </div>
 
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/M3gaPixel"><img src="https://avatars.githubusercontent.com/u/85138887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M3gaPixel"><b>Pixelated</b></a><br><sub>&#64;M3gaPixel</sub></td>
-<td align="right"><b>20</b></td>
+<td align="right"><b>19</b></td>
 <td align="right">5</td>
 <td><sub>Bahamas</sub></td>
 </tr>

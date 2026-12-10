@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/BG.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/BG.json">JSON</a> |
 
 </div>
 
@@ -326,7 +326,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/kirilkirkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kirilkirkov/Ecommerce-CodeIgniter-Bootstrap"><b>kirilkirkov/Ecommerce-CodeIgniter-Bootstrap</b></a><br><sub>Responsive, Multi-Vendor, MultiLanguage Online Store Platform (shopping cart solution)</sub></td>
 <td align="right"><b>1,437</b></td>
-<td align="right">971</td>
+<td align="right">969</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -347,13 +347,13 @@
 <td align="right">47</td>
 <td><img src="https://github.com/dnaeon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dnaeon/go-vcr"><b>dnaeon/go-vcr</b></a><br><sub>Record and replay your HTTP interactions for fast, deterministic and accurate tests</sub></td>
 <td align="right"><b>1,401</b></td>
-<td align="right">87</td>
+<td align="right">86</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/mariostoev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariostoev/finviz"><b>mariostoev/finviz</b></a><br><sub>Unofficial API for finviz.com</sub></td>
-<td align="right"><b>1,377</b></td>
+<td align="right"><b>1,378</b></td>
 <td align="right">300</td>
 <td>Python</td>
 </tr>
@@ -381,15 +381,15 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/metacraft-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/metacraft-labs/codetracer"><b>metacraft-labs/codetracer</b></a><br><sub>CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of programming languages.</sub></td>
-<td align="right"><b>1,313</b></td>
-<td align="right">27</td>
+<td align="right"><b>1,314</b></td>
+<td align="right">28</td>
 <td>Nim</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/kiwitcms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiwitcms/kiwitcms"><b>kiwitcms/kiwitcms</b></a><br><sub>open source test management system with over 2 million downloads!</sub></td>
-<td align="right"><b>1,305</b></td>
-<td align="right">380</td>
+<td align="right"><b>1,310</b></td>
+<td align="right">381</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -417,7 +417,7 @@
 <td align="right">57</td>
 <td><img src="https://github.com/NepipenkoIgor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NepipenkoIgor/ngx-mask"><b>NepipenkoIgor/ngx-mask</b></a><br><sub>Angular Plugin to make masks on form fields and html elements.</sub></td>
 <td align="right"><b>1,243</b></td>
-<td align="right">308</td>
+<td align="right">309</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -430,8 +430,8 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/bobbyiliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbyiliev/101-linux-commands"><b>bobbyiliev/101-linux-commands</b></a><br><sub>101 Linux commands Open-source eBook and CLI tool</sub></td>
-<td align="right"><b>1,216</b></td>
-<td align="right">154</td>
+<td align="right"><b>1,219</b></td>
+<td align="right">153</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -444,7 +444,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/NikolayIT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NikolayIT/ASP.NET-Core-Template"><b>NikolayIT/ASP.NET-Core-Template</b></a><br><sub>A ready-to-use, layered ASP.NET Core 10 MVC solution template with Identity, EF Core, the repository pattern, Mapster m…</sub></td>
-<td align="right"><b>1,191</b></td>
+<td align="right"><b>1,192</b></td>
 <td align="right">174</td>
 <td>C#</td>
 </tr>
@@ -479,36 +479,36 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/bobbyiliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbyiliev/introduction-to-git-and-github-ebook"><b>bobbyiliev/introduction-to-git-and-github-ebook</b></a><br><sub>Free Introduction to Git and GitHub eBook</sub></td>
-<td align="right"><b>1,129</b></td>
+<td align="right"><b>1,130</b></td>
 <td align="right">201</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/zenburn-emacs"><b>bbatsov/zenburn-emacs</b></a><br><sub>The Zenburn colour theme ported to Emacs</sub></td>
+<td align="right"><b>1,089</b></td>
+<td align="right">265</td>
+<td>Emacs Lisp</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/ivopetkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivopetkov/responsively-lazy"><b>ivopetkov/responsively-lazy</b></a><br><sub>Lazy load responsive images and HTML</sub></td>
 <td align="right"><b>1,089</b></td>
 <td align="right">44</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
-<td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/zenburn-emacs"><b>bbatsov/zenburn-emacs</b></a><br><sub>The Zenburn colour theme ported to Emacs</sub></td>
-<td align="right"><b>1,087</b></td>
-<td align="right">265</td>
-<td>Emacs Lisp</td>
-</tr>
-<tr>
 <td align="right">69</td>
 <td><img src="https://github.com/curiousily.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curiousily/Deep-Learning-For-Hackers"><b>curiousily/Deep-Learning-For-Hackers</b></a><br><sub>Machine Learning tutorials with TensorFlow 2 and Keras in Python (Jupyter notebooks included) - (LSTMs, Hyperameter tun…</sub></td>
-<td align="right"><b>1,081</b></td>
+<td align="right"><b>1,082</b></td>
 <td align="right">430</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/dbrizov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbrizov/Unity-CharacterController"><b>dbrizov/Unity-CharacterController</b></a><br><sub>Third Person Controller for Unity</sub></td>
-<td align="right"><b>1,077</b></td>
-<td align="right">146</td>
+<td align="right"><b>1,078</b></td>
+<td align="right">145</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -521,7 +521,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/Whimfoome.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Whimfoome/godot-FirstPersonStarter"><b>Whimfoome/godot-FirstPersonStarter</b></a><br><sub>FPS (First Person Shooter) controller template for Godot 4 to give starter content for a new or already existing projec…</sub></td>
-<td align="right"><b>1,044</b></td>
+<td align="right"><b>1,046</b></td>
 <td align="right">66</td>
 <td>GDScript</td>
 </tr>
@@ -549,8 +549,8 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/PactInteractive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PactInteractive/image-downloader"><b>PactInteractive/image-downloader</b></a><br><sub>⬇️ Download images from the web with ease. A browser extension for Google Chrome, Microsoft Edge, and Brave.</sub></td>
-<td align="right"><b>995</b></td>
-<td align="right">326</td>
+<td align="right"><b>999</b></td>
+<td align="right">323</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -562,23 +562,23 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/curiousily.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curiousily/AI-Bootcamp"><b>curiousily/AI-Bootcamp</b></a><br><sub>Self-paced bootcamp on Generative AI. Tutorials on ML fundamentals, Ollama, LLMs, RAGs, LangChain, LangGraph, Fine-tuni…</sub></td>
+<td><img src="https://github.com/HackSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackSoftware/Django-Styleguide-Example"><b>HackSoftware/Django-Styleguide-Example</b></a><br><sub>Repository for example styleguide project</sub></td>
 <td align="right"><b>960</b></td>
+<td align="right">146</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/curiousily.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curiousily/AI-Bootcamp"><b>curiousily/AI-Bootcamp</b></a><br><sub>Self-paced bootcamp on Generative AI. Tutorials on ML fundamentals, Ollama, LLMs, RAGs, LangChain, LangGraph, Fine-tuni…</sub></td>
+<td align="right"><b>959</b></td>
 <td align="right">300</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><img src="https://github.com/HackSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackSoftware/Django-Styleguide-Example"><b>HackSoftware/Django-Styleguide-Example</b></a><br><sub>Repository for example styleguide project</sub></td>
-<td align="right"><b>960</b></td>
-<td align="right">145</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">80</td>
 <td><img src="https://github.com/dvmarinoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvmarinoff/Auuki"><b>dvmarinoff/Auuki</b></a><br><sub>Indoor Cycling App for Structured Training</sub></td>
-<td align="right"><b>934</b></td>
-<td align="right">179</td>
+<td align="right"><b>935</b></td>
+<td align="right">180</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -613,7 +613,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/erusev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erusev/parsedown-extra"><b>erusev/parsedown-extra</b></a><br><sub>Markdown Extra Extension for Parsedown</sub></td>
 <td align="right"><b>844</b></td>
-<td align="right">131</td>
+<td align="right">130</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -633,7 +633,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/me-no-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-no-dev/AsyncTCP"><b>me-no-dev/AsyncTCP</b></a> <sub>archived</sub><br><sub>Async TCP Library for ESP32</sub></td>
-<td align="right"><b>799</b></td>
+<td align="right"><b>798</b></td>
 <td align="right">491</td>
 <td>C++</td>
 </tr>

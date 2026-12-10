@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **48** | 22 Nov 2026 | <a href="../../data/contributors/GL.json">JSON</a> |
+| 🟠 Stale | **49** | 23 Nov 2026 | <a href="../../data/contributors/GL.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>22 Nov 2025</b> to <b>22 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>10 Dec 2025</b> to <b>10 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,11 +26,11 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/sgoggins"><img src="https://avatars.githubusercontent.com/u/379847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgoggins"><b>Sean P. Goggins</b></a><br><sub>&#64;sgoggins · 201 followers</sub></td>
-<td align="right"><b>2,021</b></td>
-<td align="right">1,672</td>
-<td align="right">204</td>
-<td align="right">75</td>
-<td align="right">8</td>
+<td align="right"><b>2,034</b></td>
+<td align="right">1,694</td>
+<td align="right">206</td>
+<td align="right">62</td>
+<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">2</td>
@@ -455,6 +455,15 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/zhangjunfei611-netizen"><img src="https://avatars.githubusercontent.com/u/296776727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhangjunfei611-netizen"><b>Jonathan Zhang</b></a><br><sub>&#64;zhangjunfei611-netizen · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
 </tbody>
 </table>
 
@@ -462,7 +471,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 162 of 163 discovered developers (1 awaiting measurement).
+- **Measured:** 163 of 163 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 19 of 36 in round 1.

@@ -151,7 +151,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/rahulwagh"><img src="https://avatars.githubusercontent.com/u/6808425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahulwagh"><b>Rahul Wagh</b></a><br><sub>&#64;rahulwagh · 631 followers</sub></td>
+<td><a href="https://github.com/rahulwagh"><img src="https://avatars.githubusercontent.com/u/6808425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahulwagh"><b>Rahul Wagh</b></a><br><sub>&#64;rahulwagh · 632 followers</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">116</td>
 <td align="right">1</td>

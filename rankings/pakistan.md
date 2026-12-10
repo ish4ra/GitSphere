@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/PK.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/PK.json">JSON</a> |
 
 </div>
 
@@ -410,7 +410,7 @@
 <td align="right">56</td>
 <td><img src="https://github.com/skyw4tch3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skyw4tch3r/RootKits-List-Download"><b>skyw4tch3r/RootKits-List-Download</b></a><br><sub>This is the list of all rootkits found so far on github and other sites.</sub></td>
 <td align="right"><b>1,488</b></td>
-<td align="right">389</td>
+<td align="right">390</td>
 <td>—</td>
 </tr>
 <tr>
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/Fractal-PrivacyPolicy"><b>byted-technologies/Fractal-PrivacyPolicy</b></a></td>
-<td align="right"><b>1,420</b></td>
+<td align="right"><b>1,418</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
@@ -437,7 +437,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/fractalgithubreadme"><b>byted-technologies/fractalgithubreadme</b></a></td>
-<td align="right"><b>1,395</b></td>
+<td align="right"><b>1,394</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
@@ -452,7 +452,7 @@
 <td align="right">62</td>
 <td><img src="https://github.com/ossamamehmood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ossamamehmood/Hacktoberfest"><b>ossamamehmood/Hacktoberfest</b></a><br><sub>Hacktoberfest OPEN FIRST Pull Request 🎉</sub></td>
 <td align="right"><b>1,343</b></td>
-<td align="right">4,945</td>
+<td align="right">4,944</td>
 <td>—</td>
 </tr>
 <tr>
@@ -478,17 +478,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/meerilahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meerilahi/Books-Collection"><b>meerilahi/Books-Collection</b></a><br><sub>This repository contains a collection of books I have downloaded related to &#42;&#42;Mathematics&#42;&#42;, &#42;&#42;Artificial Intelligence…</sub></td>
+<td align="right"><b>1,130</b></td>
+<td align="right">377</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/mzeeshanid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mzeeshanid/MZDownloadManager"><b>mzeeshanid/MZDownloadManager</b></a><br><sub>This download manager uses NSURLSession api to download files. It can download multiple files at a time. It can downloa…</sub></td>
 <td align="right"><b>1,116</b></td>
 <td align="right">233</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/meerilahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meerilahi/Books-Collection"><b>meerilahi/Books-Collection</b></a><br><sub>This repository contains a collection of books I have downloaded related to &#42;&#42;Mathematics&#42;&#42;, &#42;&#42;Artificial Intelligence…</sub></td>
-<td align="right"><b>1,098</b></td>
-<td align="right">369</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -500,42 +500,42 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/codex-cli-best-practice"><b>shanraisshan/codex-cli-best-practice</b></a><br><sub>from vibe coding to agentic engineering - practice makes codex perfect</sub></td>
-<td align="right"><b>1,043</b></td>
-<td align="right">68</td>
+<td align="right"><b>1,045</b></td>
+<td align="right">69</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/production-grade-agentic-system"><b>FareedKhan-dev/production-grade-agentic-system</b></a><br><sub>Core 7 layers of production grade agentic system</sub></td>
+<td align="right"><b>1,030</b></td>
+<td align="right">243</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/Enclavely.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Enclavely/tailor"><b>Enclavely/tailor</b></a><br><sub>Build beautiful page layouts quickly and easily using your favourite WordPress theme.</sub></td>
 <td align="right"><b>1,030</b></td>
 <td align="right">98</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/production-grade-agentic-system"><b>FareedKhan-dev/production-grade-agentic-system</b></a><br><sub>Core 7 layers of production grade agentic system</sub></td>
+<td align="right">72</td>
+<td><img src="https://github.com/naqashafzal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naqashafzal/AI-Content-Studio"><b>naqashafzal/AI-Content-Studio</b></a><br><sub>A 100% free &amp; open-source AI Content Automation Tool that writes scripts, generates voiceovers, creates videos, and upl…</sub></td>
 <td align="right"><b>1,029</b></td>
-<td align="right">240</td>
+<td align="right">253</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/ranahaani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ranahaani/GNews"><b>ranahaani/GNews</b></a><br><sub>A Happy and lightweight Python Package that Provides an API to search for articles on Google News and returns a JSON re…</sub></td>
 <td align="right"><b>1,019</b></td>
 <td align="right">151</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
-<td><img src="https://github.com/naqashafzal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naqashafzal/AI-Content-Studio"><b>naqashafzal/AI-Content-Studio</b></a><br><sub>A 100% free &amp; open-source AI Content Automation Tool that writes scripts, generates voiceovers, creates videos, and upl…</sub></td>
-<td align="right"><b>1,018</b></td>
-<td align="right">247</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">74</td>
-<td><img src="https://github.com/Rykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rykode/GodotHub"><b>Rykode/GodotHub</b></a><br><sub>What if Unity Hub and GitHub Desktop had a Baby but its Adopted? Yeah..</sub></td>
-<td align="right"><b>1,008</b></td>
+<td><img src="https://github.com/Rykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rykode/Golem"><b>Rykode/Golem</b></a><br><sub>GOLEM (prev. GodotHub): What if Unity Hub and GitHub Desktop had a Baby but its Adopted? Yeah..</sub></td>
+<td align="right"><b>1,010</b></td>
 <td align="right">44</td>
 <td>Dart</td>
 </tr>
@@ -557,41 +557,41 @@
 <td align="right">77</td>
 <td><img src="https://github.com/hash3liZer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hash3liZer/SillyRAT"><b>hash3liZer/SillyRAT</b></a><br><sub>A Python based RAT 🐀 (Remote Access Trojan) for getting reverse shell 🖥️</sub></td>
 <td align="right"><b>948</b></td>
-<td align="right">176</td>
+<td align="right">177</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/ahmad9059.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmad9059/HyprFlux"><b>ahmad9059/HyprFlux</b></a><br><sub>HyprFlux : Minimal, productive, elegant, and fast</sub></td>
-<td align="right"><b>909</b></td>
-<td align="right">62</td>
-<td>CSS</td>
+<td><img src="https://github.com/bc160201983.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port"><b>bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port</b></a><br><sub>Uncharted: The Nathan Drake Collection PC port (no game files)</sub></td>
+<td align="right"><b>910</b></td>
+<td align="right">30</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/bc160201983.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port"><b>bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port</b></a><br><sub>Uncharted: The Nathan Drake Collection PC port (no game files)</sub></td>
-<td align="right"><b>905</b></td>
-<td align="right">32</td>
-<td>C++</td>
+<td><img src="https://github.com/ahmad9059.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmad9059/HyprFlux"><b>ahmad9059/HyprFlux</b></a><br><sub>HyprFlux : Minimal, productive, elegant, and fast</sub></td>
+<td align="right"><b>907</b></td>
+<td align="right">61</td>
+<td>CSS</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/uzairfarooq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uzairfarooq/arrive"><b>uzairfarooq/arrive</b></a><br><sub>Watch for DOM elements creation and removal</sub></td>
-<td align="right"><b>900</b></td>
+<td align="right"><b>899</b></td>
 <td align="right">94</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/gdm-settings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdm-settings/gdm-settings"><b>gdm-settings/gdm-settings</b></a><br><sub>A settings app for GNOME&#39;s Login Manager, GDM</sub></td>
-<td align="right"><b>873</b></td>
-<td align="right">47</td>
+<td align="right"><b>874</b></td>
+<td align="right">48</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/quantumcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quantumcore/paradoxiaRAT"><b>quantumcore/paradoxiaRAT</b></a><br><sub>ParadoxiaRat : Native Windows Remote access Tool.</sub></td>
-<td align="right"><b>833</b></td>
+<td align="right"><b>834</b></td>
 <td align="right">155</td>
 <td>C</td>
 </tr>
@@ -605,8 +605,8 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/train-deepseek-r1"><b>FareedKhan-dev/train-deepseek-r1</b></a><br><sub>Building DeepSeek R1 from Scratch</sub></td>
-<td align="right"><b>811</b></td>
-<td align="right">135</td>
+<td align="right"><b>813</b></td>
+<td align="right">136</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -633,14 +633,14 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/msrbuilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msrbuilds/elementor-mcp"><b>msrbuilds/elementor-mcp</b></a><br><sub>WordPress MCP server with 249 Free tools and 606 total with Pro for building pages, managing content, and operating you…</sub></td>
-<td align="right"><b>778</b></td>
-<td align="right">164</td>
+<td align="right"><b>781</b></td>
+<td align="right">165</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/github_"><b>byted-technologies/github&#95;</b></a><br><sub>Official Fractal Compute Orchestrations ecosystem hub (v3.1 non-commercial source-available): FractalWorkspace, Fractal…</sub></td>
-<td align="right"><b>769</b></td>
+<td align="right"><b>768</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>

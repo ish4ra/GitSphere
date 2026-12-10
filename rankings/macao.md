@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **46** | 06 Dec 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **49** | 08 Dec 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sou350121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sou350121/VLA-Handbook"><b>sou350121/VLA-Handbook</b></a><br><sub>本项目旨在为致力于进入VLA(Vision-Language-Action)领域的算法工程师提供一份全中文、实战导向的学习/面试手册。 不同于通用的 CV/NLP 面试指南，本项目聚焦于 Robotics 特有的挑战</sub></td>
-<td align="right"><b>814</b></td>
-<td align="right">50</td>
+<td align="right"><b>818</b></td>
+<td align="right">51</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/speedtest.net-CN-ID"><b>spiritLHLS/speedtest.net-CN-ID</b></a><br><sub>speedtest.net部分地区的测速节点合集(数据每天更新一次)</sub></td>
-<td align="right"><b>385</b></td>
+<td align="right"><b>386</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
@@ -343,6 +343,27 @@
 <td align="right">5</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/ygqygq2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ygqygq2/fastdfs-nginx"><b>ygqygq2/fastdfs-nginx</b></a><br><sub>修改 https://github.com/luhuiguo/fastdfs-docker 整合nginx</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">44</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/ken0225.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ken0225/Framework-of-Robust-Transmission-Design-for-IRS-Aided-MISO-Communications"><b>ken0225/Framework-of-Robust-Transmission-Design-for-IRS-Aided-MISO-Communications</b></a><br><sub>Simulation code for “A Framework of Robust Transmission Design for IRS-Aided MISO Communications With Imperfect Cascade…</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">28</td>
+<td>MATLAB</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/awesome-homography-estimation-and-image-alignment"><b>DoongLi/awesome-homography-estimation-and-image-alignment</b></a><br><sub>This repo contains a curative list of homography estimation, image alignment and related application.</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -351,7 +372,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 87 stars; 46 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 83 stars; 49 attributed candidates are tracked.
 - **Location discovery:** term 1 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

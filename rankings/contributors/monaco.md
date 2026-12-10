@@ -151,7 +151,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/brighteyekid"><img src="https://avatars.githubusercontent.com/u/183620883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brighteyekid"><b>Must&#95;be&#95;the&#95;Water</b></a><br><sub>&#64;brighteyekid · 184 followers</sub></td>
+<td><a href="https://github.com/brighteyekid"><img src="https://avatars.githubusercontent.com/u/183620883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brighteyekid"><b>Must&#95;be&#95;the&#95;Water</b></a><br><sub>&#64;brighteyekid · 183 followers</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">81</td>
 <td align="right">2</td>
@@ -777,7 +777,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 154 of 384 discovered developers (230 awaiting measurement).
+- **Measured:** 156 of 384 discovered developers (228 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 16 of 23 in round 1.

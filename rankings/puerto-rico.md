@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **66** | 06 Dec 2026 | <a href="../data/PR.json">JSON</a> |
+| 🟡 Provisional | **66** | 08 Dec 2026 | <a href="../data/PR.json">JSON</a> |
 
 </div>
 
@@ -199,21 +199,21 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Chain-Love.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chain-Love/chain-love"><b>Chain-Love/chain-love</b></a><br><sub>Open-source collaborative database of all the Web3 infrastructure services. Discover, compare and access Web3 services…</sub></td>
-<td align="right"><b>345</b></td>
-<td align="right">430</td>
+<td align="right"><b>355</b></td>
+<td align="right">438</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/n6617x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n6617x/Fortnitebuilds"><b>n6617x/Fortnitebuilds</b></a><br><sub>The largest Fortnite Builds archive.</sub></td>
-<td align="right"><b>344</b></td>
+<td align="right"><b>345</b></td>
 <td align="right">97</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/FrenzyExists.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FrenzyExists/aquarium-vim"><b>FrenzyExists/aquarium-vim</b></a><br><sub>🌊 Aquarium, a simple vibrant dark theme for vim 🗒</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>328</b></td>
 <td align="right">15</td>
 <td>Vim Script</td>
 </tr>
@@ -326,7 +326,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/Sparragus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sparragus/platzi-badges"><b>Sparragus/platzi-badges</b></a><br><sub>Código del proyecto del Curso de React.js de Platzi</sub></td>
 <td align="right"><b>170</b></td>
-<td align="right">329</td>
+<td align="right">328</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -452,7 +452,7 @@
 <td align="right">62</td>
 <td><img src="https://github.com/sontek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sontek/pyramid_celery"><b>sontek/pyramid&#95;celery</b></a><br><sub>Pyramid configuration with celery integration. Allows you to use pyramid .ini files to configure celery and have your p…</sub></td>
 <td align="right"><b>105</b></td>
-<td align="right">59</td>
+<td align="right">58</td>
 <td>Python</td>
 </tr>
 <tr>

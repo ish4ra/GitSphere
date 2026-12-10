@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **422** | 02 Dec 2026 | <a href="../../data/developers/MD.json">JSON</a> |
+| 🟡 Provisional | **422** | 03 Dec 2026 | <a href="../../data/developers/MD.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/vmihailenco"><img src="https://avatars.githubusercontent.com/u/290976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vmihailenco"><b>Vladimir Mihailenco</b></a><br><sub>&#64;vmihailenco</sub></td>
-<td align="right"><b>1,378</b></td>
+<td align="right"><b>1,377</b></td>
 <td align="right">74</td>
 <td><sub>Moldova</sub></td>
 </tr>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Ywxig"><img src="https://avatars.githubusercontent.com/u/82500877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ywxig"><b>Ywxig</b></a><br><sub>&#64;Ywxig</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>180</b></td>
 <td align="right">23</td>
 <td><sub>Moldova Chisinau</sub></td>
 </tr>
@@ -779,45 +779,45 @@
 </tr>
 <tr>
 <td align="right">109</td>
-<td><a href="https://github.com/The4erepaha"><img src="https://avatars.githubusercontent.com/u/236428852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/The4erepaha"><b>Alxn</b></a><br><sub>&#64;The4erepaha</sub></td>
+<td><a href="https://github.com/selic"><img src="https://avatars.githubusercontent.com/u/406983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selic"><b>Eugene Samotija</b></a><br><sub>&#64;selic</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">8</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">110</td>
-<td><a href="https://github.com/VictorBitca"><img src="https://avatars.githubusercontent.com/u/4920063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VictorBitca"><b>Victor Bitca</b></a><br><sub>&#64;VictorBitca</sub></td>
+<td><a href="https://github.com/The4erepaha"><img src="https://avatars.githubusercontent.com/u/236428852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/The4erepaha"><b>Alxn</b></a><br><sub>&#64;The4erepaha</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">8</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">111</td>
-<td><a href="https://github.com/mujiciok"><img src="https://avatars.githubusercontent.com/u/26109260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mujiciok"><b>mujiciok</b></a><br><sub>&#64;mujiciok</sub></td>
+<td><a href="https://github.com/VictorBitca"><img src="https://avatars.githubusercontent.com/u/4920063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VictorBitca"><b>Victor Bitca</b></a><br><sub>&#64;VictorBitca</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">112</td>
-<td><a href="https://github.com/selic"><img src="https://avatars.githubusercontent.com/u/406983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selic"><b>Eugene Samotija</b></a><br><sub>&#64;selic</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">7</td>
-<td><sub>Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">113</td>
 <td><a href="https://github.com/KristyaIgor"><img src="https://avatars.githubusercontent.com/u/53598032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KristyaIgor"><b>Cristea Igor</b></a><br><sub>&#64;KristyaIgor</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">6</td>
 <td><sub>Chisinau , Republica Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">114</td>
+<td align="right">113</td>
 <td><a href="https://github.com/vchelban"><img src="https://avatars.githubusercontent.com/u/1575837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vchelban"><b>Vasile Chelban</b></a><br><sub>&#64;vchelban</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">6</td>
 <td><sub>Moldova, Chișinău</sub></td>
+</tr>
+<tr>
+<td align="right">114</td>
+<td><a href="https://github.com/wrallin"><img src="https://avatars.githubusercontent.com/u/329449143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wrallin"><b>wrallin</b></a><br><sub>&#64;wrallin</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">6</td>
+<td><sub>🇲🇩 Republic of Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">115</td>
@@ -842,17 +842,17 @@
 </tr>
 <tr>
 <td align="right">118</td>
-<td><a href="https://github.com/vkwireless15"><img src="https://avatars.githubusercontent.com/u/88687757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vkwireless15"><b>Victor</b></a><br><sub>&#64;vkwireless15</sub></td>
+<td><a href="https://github.com/mujiciok"><img src="https://avatars.githubusercontent.com/u/26109260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mujiciok"><b>mujiciok</b></a><br><sub>&#64;mujiciok</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">119</td>
-<td><a href="https://github.com/wrallin"><img src="https://avatars.githubusercontent.com/u/329449143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wrallin"><b>wrallin</b></a><br><sub>&#64;wrallin</sub></td>
+<td><a href="https://github.com/vkwireless15"><img src="https://avatars.githubusercontent.com/u/88687757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vkwireless15"><b>Victor</b></a><br><sub>&#64;vkwireless15</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
-<td><sub>🇲🇩 Republic of Moldova</sub></td>
+<td><sub>Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">120</td>
@@ -905,31 +905,31 @@
 </tr>
 <tr>
 <td align="right">127</td>
+<td><a href="https://github.com/deep314md"><img src="https://avatars.githubusercontent.com/u/72211683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deep314md"><b>Dumitru Mariuta</b></a><br><sub>&#64;deep314md</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">9</td>
+<td><sub>Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">128</td>
 <td><a href="https://github.com/denisvlah"><img src="https://avatars.githubusercontent.com/u/12544479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denisvlah"><b>Denis Vlah</b></a><br><sub>&#64;denisvlah</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">9</td>
 <td><sub>Chisinau (Moldova)</sub></td>
 </tr>
 <tr>
-<td align="right">128</td>
+<td align="right">129</td>
 <td><a href="https://github.com/lexlibman"><img src="https://avatars.githubusercontent.com/u/43685275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lexlibman"><b>Aleksei Libman</b></a><br><sub>&#64;lexlibman</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">9</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><a href="https://github.com/roscandra6"><img src="https://avatars.githubusercontent.com/u/108181119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roscandra6"><b>roscandra6</b></a><br><sub>&#64;roscandra6</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">9</td>
 <td><sub>moldova</sub></td>
-</tr>
-<tr>
-<td align="right">130</td>
-<td><a href="https://github.com/deep314md"><img src="https://avatars.githubusercontent.com/u/72211683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deep314md"><b>Dumitru Mariuta</b></a><br><sub>&#64;deep314md</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">8</td>
-<td><sub>Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">131</td>
@@ -975,325 +975,325 @@
 </tr>
 <tr>
 <td align="right">137</td>
+<td><a href="https://github.com/mxm-mrz"><img src="https://avatars.githubusercontent.com/u/62469711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mxm-mrz"><b>Maxim Mirza</b></a><br><sub>&#64;mxm-mrz</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">6</td>
+<td><sub>Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">138</td>
 <td><a href="https://github.com/nicolae-lupei"><img src="https://avatars.githubusercontent.com/u/56689983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicolae-lupei"><b>Nicolae Lupei</b></a><br><sub>&#64;nicolae-lupei</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">138</td>
+<td align="right">139</td>
 <td><a href="https://github.com/ruslanMacari"><img src="https://avatars.githubusercontent.com/u/23722909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruslanMacari"><b>Ruslan Macari</b></a><br><sub>&#64;ruslanMacari</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
 <td><sub>Republic of Moldova, Chisinau</sub></td>
 </tr>
 <tr>
-<td align="right">139</td>
+<td align="right">140</td>
 <td><a href="https://github.com/serghei-topor"><img src="https://avatars.githubusercontent.com/u/1078082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serghei-topor"><b>Serghei Topor</b></a><br><sub>&#64;serghei-topor</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">140</td>
+<td align="right">141</td>
 <td><a href="https://github.com/Smekalisty"><img src="https://avatars.githubusercontent.com/u/4802041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Smekalisty"><b>Evghenii Smirnov</b></a><br><sub>&#64;Smekalisty</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
 <td><sub>Republic of Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">141</td>
+<td align="right">142</td>
 <td><a href="https://github.com/alexdlov"><img src="https://avatars.githubusercontent.com/u/171702266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexdlov"><b>Alexander Danilov</b></a><br><sub>&#64;alexdlov</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">5</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">142</td>
-<td><a href="https://github.com/mxm-mrz"><img src="https://avatars.githubusercontent.com/u/62469711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mxm-mrz"><b>Maxim Mirza</b></a><br><sub>&#64;mxm-mrz</sub></td>
+<td align="right">143</td>
+<td><a href="https://github.com/kochetovdv"><img src="https://avatars.githubusercontent.com/u/46729118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kochetovdv"><b>Dmitry Kochetov</b></a><br><sub>&#64;kochetovdv</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">5</td>
-<td><sub>Moldova</sub></td>
+<td><sub>Repulbic of Moldova, Chisinau</sub></td>
 </tr>
 <tr>
-<td align="right">143</td>
+<td align="right">144</td>
 <td><a href="https://github.com/Clainy10"><img src="https://avatars.githubusercontent.com/u/166385881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Clainy10"><b>Clainy</b></a><br><sub>&#64;Clainy10</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">144</td>
+<td align="right">145</td>
 <td><a href="https://github.com/danbg12"><img src="https://avatars.githubusercontent.com/u/180764742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danbg12"><b>Dan</b></a><br><sub>&#64;danbg12</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">145</td>
+<td align="right">146</td>
 <td><a href="https://github.com/TheSerjio"><img src="https://avatars.githubusercontent.com/u/84933638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheSerjio"><b>The Serjio</b></a><br><sub>&#64;TheSerjio</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">146</td>
+<td align="right">147</td>
 <td><a href="https://github.com/light4everyone"><img src="https://avatars.githubusercontent.com/u/26088821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/light4everyone"><b>Evgheni Cerneavschi</b></a><br><sub>&#64;light4everyone</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td><sub>Moldova, Chișinău</sub></td>
 </tr>
 <tr>
-<td align="right">147</td>
+<td align="right">148</td>
 <td><a href="https://github.com/AdrianNextMD"><img src="https://avatars.githubusercontent.com/u/55710297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdrianNextMD"><b>Pavaleanu Adrian</b></a><br><sub>&#64;AdrianNextMD</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Chisinau/Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">148</td>
+<td align="right">149</td>
 <td><a href="https://github.com/dmitmatveev"><img src="https://avatars.githubusercontent.com/u/47452727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmitmatveev"><b>Dima Matveev</b></a><br><sub>&#64;dmitmatveev</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Moldova, Kishinev</sub></td>
 </tr>
 <tr>
-<td align="right">149</td>
+<td align="right">150</td>
 <td><a href="https://github.com/SorinJE"><img src="https://avatars.githubusercontent.com/u/66471123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SorinJE"><b>Sorin P.</b></a><br><sub>&#64;SorinJE</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">150</td>
+<td align="right">151</td>
 <td><a href="https://github.com/vflck"><img src="https://avatars.githubusercontent.com/u/124532528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vflck"><b>vflck</b></a><br><sub>&#64;vflck</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Chishinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">151</td>
+<td align="right">152</td>
 <td><a href="https://github.com/jadenpeek"><img src="https://avatars.githubusercontent.com/u/290446565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jadenpeek"><b>jadenpeek</b></a><br><sub>&#64;jadenpeek</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">152</td>
+<td align="right">153</td>
 <td><a href="https://github.com/nigredo"><img src="https://avatars.githubusercontent.com/u/248285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nigredo"><b>Igor Bannicov</b></a><br><sub>&#64;nigredo</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>Rep. of Moldova, Chisinau</sub></td>
 </tr>
 <tr>
-<td align="right">153</td>
+<td align="right">154</td>
 <td><a href="https://github.com/alxf1"><img src="https://avatars.githubusercontent.com/u/9550411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alxf1"><b>Alexandru Raileanu</b></a><br><sub>&#64;alxf1</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td><sub>Chisinau, Republic of Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">154</td>
+<td align="right">155</td>
 <td><a href="https://github.com/AndrewChirtoca"><img src="https://avatars.githubusercontent.com/u/12412700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrewChirtoca"><b>Andrei Chirtoca</b></a><br><sub>&#64;AndrewChirtoca</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">10</td>
 <td><sub>Chisinau, Moldova Republic of</sub></td>
 </tr>
 <tr>
-<td align="right">155</td>
+<td align="right">156</td>
 <td><a href="https://github.com/0vint0"><img src="https://avatars.githubusercontent.com/u/2275859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0vint0"><b>Vitalie Svet</b></a><br><sub>&#64;0vint0</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">156</td>
+<td align="right">157</td>
 <td><a href="https://github.com/codru"><img src="https://avatars.githubusercontent.com/u/2649246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codru"><b>Maxim Vasiliev</b></a><br><sub>&#64;codru</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">157</td>
+<td align="right">158</td>
 <td><a href="https://github.com/danucebanu1"><img src="https://avatars.githubusercontent.com/u/145293519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danucebanu1"><b>stark</b></a><br><sub>&#64;danucebanu1</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Chisinau , Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">158</td>
+<td align="right">159</td>
 <td><a href="https://github.com/FlimixST"><img src="https://avatars.githubusercontent.com/u/57029290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FlimixST"><b>FlimixST</b></a><br><sub>&#64;FlimixST</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">159</td>
+<td align="right">160</td>
 <td><a href="https://github.com/future-apocalypse"><img src="https://avatars.githubusercontent.com/u/35393546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/future-apocalypse"><b>Mihail Verejan</b></a><br><sub>&#64;future-apocalypse</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Moldova/Orhei</sub></td>
 </tr>
 <tr>
-<td align="right">160</td>
+<td align="right">161</td>
 <td><a href="https://github.com/Magistrus"><img src="https://avatars.githubusercontent.com/u/1556270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Magistrus"><b>Vitaliy Unguryan</b></a><br><sub>&#64;Magistrus</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">161</td>
+<td align="right">162</td>
 <td><a href="https://github.com/IlieBonta"><img src="https://avatars.githubusercontent.com/u/109812107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IlieBonta"><b>Ilie Bonta</b></a><br><sub>&#64;IlieBonta</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Chisinau, Republic of Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">162</td>
+<td align="right">163</td>
 <td><a href="https://github.com/safronov-md"><img src="https://avatars.githubusercontent.com/u/76008342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/safronov-md"><b>Alexei Safronov</b></a><br><sub>&#64;safronov-md</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">163</td>
+<td align="right">164</td>
 <td><a href="https://github.com/abalmush"><img src="https://avatars.githubusercontent.com/u/4948857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abalmush"><b>Andrei Balmus</b></a><br><sub>&#64;abalmush</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">164</td>
+<td align="right">165</td>
 <td><a href="https://github.com/alex-macovetch1"><img src="https://avatars.githubusercontent.com/u/106371409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alex-macovetch1"><b>Alexandru Macovetchi</b></a><br><sub>&#64;alex-macovetch1</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">165</td>
+<td align="right">166</td>
 <td><a href="https://github.com/FlorinFil"><img src="https://avatars.githubusercontent.com/u/59345680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FlorinFil"><b>Florin Filip</b></a><br><sub>&#64;FlorinFil</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">166</td>
+<td align="right">167</td>
 <td><a href="https://github.com/Losty"><img src="https://avatars.githubusercontent.com/u/1233818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Losty"><b>Alexandr Dascal</b></a><br><sub>&#64;Losty</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Chisinau, Republic of Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">167</td>
+<td align="right">168</td>
 <td><a href="https://github.com/obj-QED"><img src="https://avatars.githubusercontent.com/u/65424840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obj-QED"><b>Serghei Ponomariov</b></a><br><sub>&#64;obj-QED</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Moldova, Chisinau</sub></td>
 </tr>
 <tr>
-<td align="right">168</td>
+<td align="right">169</td>
 <td><a href="https://github.com/vadim-tabaran"><img src="https://avatars.githubusercontent.com/u/11561670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vadim-tabaran"><b>Vadim Tabaran</b></a><br><sub>&#64;vadim-tabaran</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Moldova, Chisinau</sub></td>
 </tr>
 <tr>
-<td align="right">169</td>
+<td align="right">170</td>
 <td><a href="https://github.com/constantindirzu"><img src="https://avatars.githubusercontent.com/u/12577125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/constantindirzu"><b>Constantin Dirzu</b></a><br><sub>&#64;constantindirzu</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Moldova, Chisinau</sub></td>
 </tr>
 <tr>
-<td align="right">170</td>
+<td align="right">171</td>
+<td><a href="https://github.com/Kloowy"><img src="https://avatars.githubusercontent.com/u/93261232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kloowy"><b>Alexei Cernogorov</b></a><br><sub>&#64;Kloowy</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">6</td>
+<td><sub>Moldova, Chisinau</sub></td>
+</tr>
+<tr>
+<td align="right">172</td>
 <td><a href="https://github.com/mierlush"><img src="https://avatars.githubusercontent.com/u/163460760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mierlush"><b>-</b></a><br><sub>&#64;mierlush</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">171</td>
+<td align="right">173</td>
 <td><a href="https://github.com/Neffer-github"><img src="https://avatars.githubusercontent.com/u/76246085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Neffer-github"><b>Codreanu-Ion</b></a><br><sub>&#64;Neffer-github</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Moldova,chisinau</sub></td>
 </tr>
 <tr>
-<td align="right">172</td>
+<td align="right">174</td>
 <td><a href="https://github.com/platonvadim"><img src="https://avatars.githubusercontent.com/u/110481958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/platonvadim"><b>Vadim Platon</b></a><br><sub>&#64;platonvadim</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">173</td>
+<td align="right">175</td>
 <td><a href="https://github.com/vosadci"><img src="https://avatars.githubusercontent.com/u/16963369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vosadci"><b>Victor Osadci</b></a><br><sub>&#64;vosadci</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">174</td>
+<td align="right">176</td>
 <td><a href="https://github.com/VSelencov96"><img src="https://avatars.githubusercontent.com/u/148356510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VSelencov96"><b>Vasili Selencov</b></a><br><sub>&#64;VSelencov96</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">175</td>
+<td align="right">177</td>
 <td><a href="https://github.com/adelinapereteatcu"><img src="https://avatars.githubusercontent.com/u/39415036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adelinapereteatcu"><b>adelinapereteatcu</b></a><br><sub>&#64;adelinapereteatcu</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">176</td>
+<td align="right">178</td>
 <td><a href="https://github.com/andreintm"><img src="https://avatars.githubusercontent.com/u/2091718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreintm"><b>Andrei C.</b></a><br><sub>&#64;andreintm</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">177</td>
+<td align="right">179</td>
 <td><a href="https://github.com/artemkka12"><img src="https://avatars.githubusercontent.com/u/99508011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artemkka12"><b>Artiom Preatca</b></a><br><sub>&#64;artemkka12</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Chisinau, Moldova Republic of</sub></td>
 </tr>
 <tr>
-<td align="right">178</td>
+<td align="right">180</td>
 <td><a href="https://github.com/e-gaydarzhi"><img src="https://avatars.githubusercontent.com/u/107859162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/e-gaydarzhi"><b>Eugene Gaydarzhi</b></a><br><sub>&#64;e-gaydarzhi</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">179</td>
+<td align="right">181</td>
 <td><a href="https://github.com/IaamRich"><img src="https://avatars.githubusercontent.com/u/58290697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IaamRich"><b>Vladimir</b></a><br><sub>&#64;IaamRich</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">180</td>
+<td align="right">182</td>
 <td><a href="https://github.com/iulight"><img src="https://avatars.githubusercontent.com/u/94287810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iulight"><b>Iuliana Loghin</b></a><br><sub>&#64;iulight</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">181</td>
-<td><a href="https://github.com/Kloowy"><img src="https://avatars.githubusercontent.com/u/93261232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kloowy"><b>Alexei Cernogorov</b></a><br><sub>&#64;Kloowy</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">5</td>
-<td><sub>Moldova, Chisinau</sub></td>
-</tr>
-<tr>
-<td align="right">182</td>
-<td><a href="https://github.com/kochetovdv"><img src="https://avatars.githubusercontent.com/u/46729118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kochetovdv"><b>Dmitry Kochetov</b></a><br><sub>&#64;kochetovdv</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">5</td>
-<td><sub>Repulbic of Moldova, Chisinau</sub></td>
 </tr>
 <tr>
 <td align="right">183</td>
@@ -1493,73 +1493,73 @@
 </tr>
 <tr>
 <td align="right">211</td>
+<td><a href="https://github.com/nikothepico"><img src="https://avatars.githubusercontent.com/u/73251736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikothepico"><b>ikisato</b></a><br><sub>&#64;nikothepico</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">7</td>
+<td><sub>Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">212</td>
 <td><a href="https://github.com/220Aliona"><img src="https://avatars.githubusercontent.com/u/214087295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/220Aliona"><b>Aliona Karpinskaia</b></a><br><sub>&#64;220Aliona</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">212</td>
+<td align="right">213</td>
 <td><a href="https://github.com/alex-scripa"><img src="https://avatars.githubusercontent.com/u/289277710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alex-scripa"><b>Alexandru Scripcenco</b></a><br><sub>&#64;alex-scripa</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Chișinău, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">213</td>
+<td align="right">214</td>
 <td><a href="https://github.com/Tenshi1"><img src="https://avatars.githubusercontent.com/u/82416503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tenshi1"><b>Tensh1-</b></a><br><sub>&#64;Tenshi1</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">214</td>
+<td align="right">215</td>
 <td><a href="https://github.com/vasiliiburca"><img src="https://avatars.githubusercontent.com/u/32271922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasiliiburca"><b>Vasile Burca</b></a><br><sub>&#64;vasiliiburca</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">215</td>
+<td align="right">216</td>
 <td><a href="https://github.com/vasilileliuh"><img src="https://avatars.githubusercontent.com/u/52833819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasilileliuh"><b>vasilileliuh</b></a><br><sub>&#64;vasilileliuh</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">216</td>
+<td align="right">217</td>
 <td><a href="https://github.com/zbzalex"><img src="https://avatars.githubusercontent.com/u/23351950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zbzalex"><b>Sasha</b></a><br><sub>&#64;zbzalex</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">217</td>
+<td align="right">218</td>
 <td><a href="https://github.com/1nsanov"><img src="https://avatars.githubusercontent.com/u/73361511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1nsanov"><b>Victor Bezunov</b></a><br><sub>&#64;1nsanov</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">218</td>
+<td align="right">219</td>
 <td><a href="https://github.com/carbdevelopment"><img src="https://avatars.githubusercontent.com/u/194827328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carbdevelopment"><b>carbdevelopment</b></a><br><sub>&#64;carbdevelopment</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">219</td>
+<td align="right">220</td>
 <td><a href="https://github.com/grayk79"><img src="https://avatars.githubusercontent.com/u/18249695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grayk79"><b>Gray</b></a><br><sub>&#64;grayk79</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Moldova, Chisinau</sub></td>
-</tr>
-<tr>
-<td align="right">220</td>
-<td><a href="https://github.com/Murk1ins-ka"><img src="https://avatars.githubusercontent.com/u/151526011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Murk1ins-ka"><b>murk1ins</b></a><br><sub>&#64;Murk1ins-ka</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Moldova-Balți</sub></td>
 </tr>
 <tr>
 <td align="right">221</td>
@@ -1570,45 +1570,45 @@
 </tr>
 <tr>
 <td align="right">222</td>
-<td><a href="https://github.com/whydarcy"><img src="https://avatars.githubusercontent.com/u/119127173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whydarcy"><b>Ballistik</b></a><br><sub>&#64;whydarcy</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">223</td>
 <td><a href="https://github.com/codreanvs"><img src="https://avatars.githubusercontent.com/u/8024967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codreanvs"><b>Veaceslav Codrean</b></a><br><sub>&#64;codreanvs</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">224</td>
+<td align="right">223</td>
 <td><a href="https://github.com/GoodManVF"><img src="https://avatars.githubusercontent.com/u/101219261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GoodManVF"><b>Vyacheslav Fiodorov</b></a><br><sub>&#64;GoodManVF</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">225</td>
+<td align="right">224</td>
 <td><a href="https://github.com/igorsmoleac"><img src="https://avatars.githubusercontent.com/u/38285743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igorsmoleac"><b>Igor Smoleac</b></a><br><sub>&#64;igorsmoleac</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">226</td>
+<td align="right">225</td>
 <td><a href="https://github.com/Palina1990"><img src="https://avatars.githubusercontent.com/u/89634481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Palina1990"><b>Palina</b></a><br><sub>&#64;Palina1990</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">227</td>
+<td align="right">226</td>
 <td><a href="https://github.com/victoriakichuk"><img src="https://avatars.githubusercontent.com/u/90687174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victoriakichuk"><b>Victoria Kichuk</b></a><br><sub>&#64;victoriakichuk</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Cahul, Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">227</td>
+<td><a href="https://github.com/whydarcy"><img src="https://avatars.githubusercontent.com/u/119127173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whydarcy"><b>Ballistik</b></a><br><sub>&#64;whydarcy</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">4</td>
+<td><sub>Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">228</td>
@@ -2361,115 +2361,115 @@
 </tr>
 <tr>
 <td align="right">335</td>
-<td><a href="https://github.com/nikothepico"><img src="https://avatars.githubusercontent.com/u/73251736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikothepico"><b>ikisato</b></a><br><sub>&#64;nikothepico</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">336</td>
 <td><a href="https://github.com/Paiu-Alexandru"><img src="https://avatars.githubusercontent.com/u/62449452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paiu-Alexandru"><b>Paiu Alexandru</b></a><br><sub>&#64;Paiu-Alexandru</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">337</td>
+<td align="right">336</td>
 <td><a href="https://github.com/vitalik33-tir"><img src="https://avatars.githubusercontent.com/u/57088839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vitalik33-tir"><b>Vitaly</b></a><br><sub>&#64;vitalik33-tir</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">338</td>
+<td align="right">337</td>
 <td><a href="https://github.com/Arsitur"><img src="https://avatars.githubusercontent.com/u/65012562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arsitur"><b>Artur Gîscă</b></a><br><sub>&#64;Arsitur</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">339</td>
+<td align="right">338</td>
 <td><a href="https://github.com/cioban28"><img src="https://avatars.githubusercontent.com/u/54187173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cioban28"><b>Ivan Cioban</b></a><br><sub>&#64;cioban28</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Moldova, Chisinau</sub></td>
 </tr>
 <tr>
-<td align="right">340</td>
+<td align="right">339</td>
 <td><a href="https://github.com/igorko8f"><img src="https://avatars.githubusercontent.com/u/58587894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igorko8f"><b>Igor Coseanic</b></a><br><sub>&#64;igorko8f</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">341</td>
+<td align="right">340</td>
 <td><a href="https://github.com/johnwyer"><img src="https://avatars.githubusercontent.com/u/20702516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnwyer"><b>Alexander A.</b></a><br><sub>&#64;johnwyer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">342</td>
+<td align="right">341</td>
 <td><a href="https://github.com/Mr-HotIce"><img src="https://avatars.githubusercontent.com/u/185031916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-HotIce"><b>Mr. HotIce</b></a><br><sub>&#64;Mr-HotIce</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>MOLDOVA</sub></td>
 </tr>
 <tr>
-<td align="right">343</td>
+<td align="right">342</td>
 <td><a href="https://github.com/Saghetarius"><img src="https://avatars.githubusercontent.com/u/102223129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saghetarius"><b>Falinschi Serghei</b></a><br><sub>&#64;Saghetarius</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">344</td>
+<td align="right">343</td>
 <td><a href="https://github.com/vladpy8"><img src="https://avatars.githubusercontent.com/u/8675241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladpy8"><b>Vladislav Pyslaru</b></a><br><sub>&#64;vladpy8</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Chişinău, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">345</td>
+<td align="right">344</td>
 <td><a href="https://github.com/235Kate"><img src="https://avatars.githubusercontent.com/u/244139774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/235Kate"><b>Kate</b></a><br><sub>&#64;235Kate</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Chișinău, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">346</td>
+<td align="right">345</td>
 <td><a href="https://github.com/3h04m1"><img src="https://avatars.githubusercontent.com/u/54793972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3h04m1"><b>Max</b></a><br><sub>&#64;3h04m1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">347</td>
+<td align="right">346</td>
 <td><a href="https://github.com/66apostle"><img src="https://avatars.githubusercontent.com/u/94904322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/66apostle"><b>Pavel Stoianov</b></a><br><sub>&#64;66apostle</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">348</td>
+<td align="right">347</td>
 <td><a href="https://github.com/Dafarko"><img src="https://avatars.githubusercontent.com/u/26493569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dafarko"><b>Romaha Andrew</b></a><br><sub>&#64;Dafarko</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Moldova, Balti</sub></td>
 </tr>
 <tr>
-<td align="right">349</td>
+<td align="right">348</td>
 <td><a href="https://github.com/EdwardZed"><img src="https://avatars.githubusercontent.com/u/5979424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdwardZed"><b>Edward</b></a><br><sub>&#64;EdwardZed</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">350</td>
+<td align="right">349</td>
 <td><a href="https://github.com/iSp3akTV"><img src="https://avatars.githubusercontent.com/u/84391577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iSp3akTV"><b>El Comandante</b></a><br><sub>&#64;iSp3akTV</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Republica Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">350</td>
+<td><a href="https://github.com/Murk1ins-ka"><img src="https://avatars.githubusercontent.com/u/151526011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Murk1ins-ka"><b>murk1ins</b></a><br><sub>&#64;Murk1ins-ka</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Moldova-Balți</sub></td>
 </tr>
 <tr>
 <td align="right">351</td>
@@ -2515,140 +2515,140 @@
 </tr>
 <tr>
 <td align="right">357</td>
+<td><a href="https://github.com/ZadniproIon"><img src="https://avatars.githubusercontent.com/u/75757350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZadniproIon"><b>Zadnipro Ion</b></a><br><sub>&#64;ZadniproIon</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Republic of Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">358</td>
 <td><a href="https://github.com/aboldisor"><img src="https://avatars.githubusercontent.com/u/4804009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aboldisor"><b>Andrian Boldisor</b></a><br><sub>&#64;aboldisor</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">358</td>
+<td align="right">359</td>
 <td><a href="https://github.com/AciCrow"><img src="https://avatars.githubusercontent.com/u/100569115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AciCrow"><b>Oleg Lucasevici</b></a><br><sub>&#64;AciCrow</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">359</td>
+<td align="right">360</td>
 <td><a href="https://github.com/coalexandr"><img src="https://avatars.githubusercontent.com/u/106074213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coalexandr"><b>Coleadici Alexandr</b></a><br><sub>&#64;coalexandr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">360</td>
+<td align="right">361</td>
 <td><a href="https://github.com/CupidonDon"><img src="https://avatars.githubusercontent.com/u/138465461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CupidonDon"><b>Vladimir C</b></a><br><sub>&#64;CupidonDon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">361</td>
+<td align="right">362</td>
 <td><a href="https://github.com/digitskiy"><img src="https://avatars.githubusercontent.com/u/49765135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digitskiy"><b>Sergey Chernetskiy</b></a><br><sub>&#64;digitskiy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Republic of Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">362</td>
-<td><a href="https://github.com/luinov9bb"><img src="https://avatars.githubusercontent.com/u/231194835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luinov9bb"><b>Yevhenii</b></a><br><sub>&#64;luinov9bb</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Moldova</sub></td>
-</tr>
-<tr>
 <td align="right">363</td>
-<td><a href="https://github.com/m-y-s-t-i-c-1"><img src="https://avatars.githubusercontent.com/u/212262322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-y-s-t-i-c-1"><b>Vasea</b></a><br><sub>&#64;m-y-s-t-i-c-1</sub></td>
+<td><a href="https://github.com/Filosoff12"><img src="https://avatars.githubusercontent.com/u/137501746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Filosoff12"><b>Kostas Garcia</b></a><br><sub>&#64;Filosoff12</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">364</td>
+<td><a href="https://github.com/hatchori"><img src="https://avatars.githubusercontent.com/u/71517065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hatchori"><b>Dan B</b></a><br><sub>&#64;hatchori</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Chișinau, Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">365</td>
+<td><a href="https://github.com/luinov9bb"><img src="https://avatars.githubusercontent.com/u/231194835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luinov9bb"><b>Yevhenii</b></a><br><sub>&#64;luinov9bb</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">366</td>
 <td><a href="https://github.com/Onilanelly"><img src="https://avatars.githubusercontent.com/u/108592327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Onilanelly"><b>Nelea</b></a><br><sub>&#64;Onilanelly</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">365</td>
+<td align="right">367</td>
 <td><a href="https://github.com/viorel85"><img src="https://avatars.githubusercontent.com/u/58274392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viorel85"><b>Viorel Moldovanu</b></a><br><sub>&#64;viorel85</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Moldova Singerei</sub></td>
 </tr>
 <tr>
-<td align="right">366</td>
+<td align="right">368</td>
 <td><a href="https://github.com/vlncory"><img src="https://avatars.githubusercontent.com/u/146678017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vlncory"><b>Nichita</b></a><br><sub>&#64;vlncory</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">367</td>
-<td><a href="https://github.com/ZadniproIon"><img src="https://avatars.githubusercontent.com/u/75757350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZadniproIon"><b>Zadnipro Ion</b></a><br><sub>&#64;ZadniproIon</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Republic of Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">368</td>
+<td align="right">369</td>
 <td><a href="https://github.com/AdPunga"><img src="https://avatars.githubusercontent.com/u/122740198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdPunga"><b>Adrian Punga</b></a><br><sub>&#64;AdPunga</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">369</td>
+<td align="right">370</td>
 <td><a href="https://github.com/adriannicsan"><img src="https://avatars.githubusercontent.com/u/36344420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adriannicsan"><b>adriannicsan</b></a><br><sub>&#64;adriannicsan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Chișinău, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">370</td>
+<td align="right">371</td>
 <td><a href="https://github.com/CreatorTF"><img src="https://avatars.githubusercontent.com/u/73504641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CreatorTF"><b>CreatorTF</b></a><br><sub>&#64;CreatorTF</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Chișinău, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">371</td>
+<td align="right">372</td>
 <td><a href="https://github.com/DarthSmirnov"><img src="https://avatars.githubusercontent.com/u/1783792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarthSmirnov"><b>Alexandr Smirnov</b></a><br><sub>&#64;DarthSmirnov</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Moldova, Tiraspol</sub></td>
 </tr>
 <tr>
-<td align="right">372</td>
+<td align="right">373</td>
 <td><a href="https://github.com/dCataliNN"><img src="https://avatars.githubusercontent.com/u/121461923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dCataliNN"><b>CataliN</b></a><br><sub>&#64;dCataliNN</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">373</td>
-<td><a href="https://github.com/Filosoff12"><img src="https://avatars.githubusercontent.com/u/137501746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Filosoff12"><b>Kostas Garcia</b></a><br><sub>&#64;Filosoff12</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Moldova</sub></td>
-</tr>
-<tr>
 <td align="right">374</td>
-<td><a href="https://github.com/hatchori"><img src="https://avatars.githubusercontent.com/u/71517065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hatchori"><b>Dan B</b></a><br><sub>&#64;hatchori</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Chișinau, Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">375</td>
 <td><a href="https://github.com/irinasoledy"><img src="https://avatars.githubusercontent.com/u/37375692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irinasoledy"><b>Irina Frolov</b></a><br><sub>&#64;irinasoledy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">376</td>
+<td align="right">375</td>
 <td><a href="https://github.com/Khaledaldalati"><img src="https://avatars.githubusercontent.com/u/26165266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khaledaldalati"><b>Khaled</b></a><br><sub>&#64;Khaledaldalati</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">376</td>
+<td><a href="https://github.com/m-y-s-t-i-c-1"><img src="https://avatars.githubusercontent.com/u/212262322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-y-s-t-i-c-1"><b>Vasea</b></a><br><sub>&#64;m-y-s-t-i-c-1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Moldova</sub></td>

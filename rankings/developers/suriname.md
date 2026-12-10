@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **268** | 02 Dec 2026 | <a href="../../data/developers/SR.json">JSON</a> |
+| 🟡 Provisional | **268** | 03 Dec 2026 | <a href="../../data/developers/SR.json">JSON</a> |
 
 </div>
 
@@ -604,16 +604,16 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/Nilkanth1999"><img src="https://avatars.githubusercontent.com/u/9991845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nilkanth1999"><b>Baidjoe Nilkanth</b></a><br><sub>&#64;Nilkanth1999</sub></td>
+<td><a href="https://github.com/99syukhi"><img src="https://avatars.githubusercontent.com/u/218496615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/99syukhi"><b>Jo-Melly Amatbahrowi</b></a><br><sub>&#64;99syukhi</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/99syukhi"><img src="https://avatars.githubusercontent.com/u/218496615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/99syukhi"><b>Jo-Melly Amatbahrowi</b></a><br><sub>&#64;99syukhi</sub></td>
+<td><a href="https://github.com/Nilkanth1999"><img src="https://avatars.githubusercontent.com/u/9991845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nilkanth1999"><b>Baidjoe Nilkanth</b></a><br><sub>&#64;Nilkanth1999</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>

@@ -5,7 +5,7 @@
 "country": {"code":"TM","name":"Turkmenistan","slug":"turkmenistan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":107,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":10,"candidates":5,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":131,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":107,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":8,"candidates":5,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":132,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk3NjQ1NTQ2Mw==","name":"mpb","nameWithOwner":"vbauerster/mpb","url":"https://github.com/vbauerster/mpb","description":"multi progress bar for Go cli applications","stars":2512,"forks":132,"primaryLanguage":"Go","license":{"spdxId":"Unlicense"},"createdAt":"2016-12-14T11:56:29Z","pushedAt":"2026-12-04T17:00:51Z","archived":false,"owner":{"login":"vbauerster","name":"Vladimir Bauer","type":"User","url":"https://github.com/vbauerster","location":"Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
   {"rank":2,"id":"R_kgDOPPtthA","name":"my-best-resources","nameWithOwner":"Shatlyk1011/my-best-resources","url":"https://github.com/Shatlyk1011/my-best-resources","description":"A curated set of design resources, component libraries, stock images, and tools to simplify workflows for frontend developers and designers.","stars":228,"forks":38,"primaryLanguage":null,"license":null,"createdAt":"2025-07-20T14:49:23Z","pushedAt":"2026-12-04T15:03:46Z","archived":false,"owner":{"login":"Shatlyk1011","name":"Shatlyk","type":"User","url":"https://github.com/Shatlyk1011","location":"Turkmenabat","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-10"},
@@ -13,8 +13,8 @@
   {"rank":4,"id":"MDEwOlJlcG9zaXRvcnk3NzUxMDI0Ng==","name":"getparty","nameWithOwner":"vbauerster/getparty","url":"https://github.com/vbauerster/getparty","description":"HTTP Download Manager with multi-parts","stars":115,"forks":17,"primaryLanguage":"Go","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2016-12-28T06:49:36Z","pushedAt":"2026-12-04T17:48:30Z","archived":false,"owner":{"login":"vbauerster","name":"Vladimir Bauer","type":"User","url":"https://github.com/vbauerster","location":"Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-09"},
   {"rank":5,"id":"MDEwOlJlcG9zaXRvcnkxNjk4NDQ1Nzg=","name":"echo","nameWithOwner":"kakajansh/echo","url":"https://github.com/kakajansh/echo","description":"Laravel Echo for your Flutter apps.","stars":107,"forks":68,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2019-02-09T07:58:05Z","pushedAt":"2023-01-05T15:38:01Z","archived":false,"owner":{"login":"kakajansh","name":"Kakajan SH","type":"User","url":"https://github.com/kakajansh","location":"Ashgabat","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-10"}
 ],
-"contentHash": "c5199e683b3c0fe8",
-"updatedAt": "2026-12-10T03:40:45.459Z",
+"contentHash": "4125a109b57b4206",
+"updatedAt": "2026-12-10T18:45:10.550Z",
 "verifiedOn": "2026-12-09",
-"generatedAt": "2026-12-10T03:40:45.459Z"
+"generatedAt": "2026-12-10T18:45:10.550Z"
 }

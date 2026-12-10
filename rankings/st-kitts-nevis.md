@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 07 Dec 2026 | <a href="../data/KN.json">JSON</a> |
+| 🟡 Provisional | **7** | 08 Dec 2026 | <a href="../data/KN.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/RaoFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoFoundation/bittensor"><b>RaoFoundation/bittensor</b></a> <sub>archived</sub><br><sub>Internet-scale Neural Networks</sub></td>
-<td align="right"><b>1,465</b></td>
+<td align="right"><b>1,466</b></td>
 <td align="right">468</td>
 <td>Python</td>
 </tr>
@@ -63,6 +63,13 @@
 <td align="right">201</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/cupcake"><b>cake-tech/cupcake</b></a></td>
+<td align="right"><b>83</b></td>
+<td align="right">9</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -71,7 +78,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 129 stars; 6 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 83 stars; 7 attributed candidates are tracked.
 - 37 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

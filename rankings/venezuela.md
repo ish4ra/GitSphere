@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **60** | 07 Dec 2026 | <a href="../data/VE.json">JSON</a> |
+| 🟡 Provisional | **62** | 08 Dec 2026 | <a href="../data/VE.json">JSON</a> |
 
 </div>
 
@@ -52,14 +52,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/newmanls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newmanls/rofi-themes-collection"><b>newmanls/rofi-themes-collection</b></a><br><sub>Themes Collection for Rofi Launcher</sub></td>
-<td align="right"><b>1,053</b></td>
+<td align="right"><b>1,052</b></td>
 <td align="right">64</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/marsidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marsidev/react-turnstile"><b>marsidev/react-turnstile</b></a><br><sub>Cloudflare Turnstile integration for React.</sub></td>
-<td align="right"><b>877</b></td>
+<td align="right"><b>878</b></td>
 <td align="right">49</td>
 <td>TypeScript</td>
 </tr>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/searchbox.nvim"><b>VonHeikemen/searchbox.nvim</b></a><br><sub>Start your search from a more comfortable place, say the upper right corner?</sub></td>
-<td align="right"><b>359</b></td>
+<td align="right"><b>358</b></td>
 <td align="right">5</td>
 <td>Lua</td>
 </tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/JonathanM2ndoza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JonathanM2ndoza/Hexagonal-Architecture-DDD"><b>JonathanM2ndoza/Hexagonal-Architecture-DDD</b></a><br><sub>Example of Hexagonal Architecture and DDD</sub></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>185</b></td>
 <td align="right">31</td>
 <td>Java</td>
 </tr>
@@ -441,6 +441,20 @@
 <td align="right">13</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/druxorey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/druxorey/startpage"><b>druxorey/startpage</b></a><br><sub>A minimalist startpage designed for quick access to your favorite websites.</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">23</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/luisCartoGeo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisCartoGeo/GeoAI_Plugin"><b>luisCartoGeo/GeoAI&#95;Plugin</b></a><br><sub>Plugin para ejecutar el modelo de META Segment Anything en QGIS</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">15</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -449,8 +463,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 85 stars; 60 attributed candidates are tracked.
-- 33 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 83 stars; 62 attributed candidates are tracked.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

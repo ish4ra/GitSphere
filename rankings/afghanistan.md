@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **42** | 07 Dec 2026 | <a href="../data/AF.json">JSON</a> |
+| 🟡 Provisional | **42** | 08 Dec 2026 | <a href="../data/AF.json">JSON</a> |
 
 </div>
 
@@ -177,17 +177,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/alihussainzada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alihussainzada/BugHunterMethodology"><b>alihussainzada/BugHunterMethodology</b></a><br><sub>A comprehensive bug bounty methodology compiled from extensive research, covering web application reconnaissance, check…</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">42</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/flutter_expense_manager"><b>afgprogrammer/flutter&#95;expense&#95;manager</b></a><br><sub>Flutter Provider and Shared Preferences Sample Application.</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">51</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><img src="https://github.com/alihussainzada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alihussainzada/BugHunterMethodology"><b>alihussainzada/BugHunterMethodology</b></a><br><sub>A comprehensive bug bounty methodology compiled from extensive research, covering web application reconnaissance, check…</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">42</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -324,7 +324,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 85 stars; 42 attributed candidates are tracked.
-- 49 multi-repository owners are queued for expansion.
+- 48 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

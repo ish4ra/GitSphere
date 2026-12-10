@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 07 Dec 2026 | <a href="../data/TL.json">JSON</a> |
+| 🟡 Provisional | **2** | 09 Dec 2026 | <a href="../data/TL.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/Akokonunes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akokonunes/Private-Nuclei-Templates"><b>Akokonunes/Private-Nuclei-Templates</b></a></td>
-<td align="right"><b>180</b></td>
-<td align="right">46</td>
+<td align="right"><b>181</b></td>
+<td align="right">47</td>
 <td>—</td>
 </tr>
 <tr>
@@ -45,7 +45,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 90 stars; 2 attributed candidates are tracked.
 - 86 multi-repository owners are queued for expansion.
-- **Location discovery:** term 16 of 49 in round 1.
+- **Location discovery:** term 19 of 49 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

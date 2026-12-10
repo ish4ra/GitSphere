@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/CO.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/CO.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/react-native-inappbrowser"><b>proyecto26/react-native-inappbrowser</b></a><br><sub>📱InAppBrowser for React Native (Android &amp; iOS) 🤘</sub></td>
-<td align="right"><b>1,414</b></td>
+<td align="right"><b>1,413</b></td>
 <td align="right">232</td>
 <td>Java</td>
 </tr>
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/sdkcarlos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdkcarlos/artyom.js"><b>sdkcarlos/artyom.js</b></a><br><sub>A voice control - voice commands - speech recognition and speech synthesis javascript library. Create your own siri,goo…</sub></td>
 <td align="right"><b>1,265</b></td>
-<td align="right">359</td>
+<td align="right">358</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/awesome-jsgames"><b>proyecto26/awesome-jsgames</b></a><br><sub>A curated list of awesome JavaScript Games 🎮</sub></td>
-<td align="right"><b>997</b></td>
-<td align="right">138</td>
+<td align="right"><b>996</b></td>
+<td align="right">141</td>
 <td>—</td>
 </tr>
 <tr>
@@ -122,21 +122,21 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/jahirfiquitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jahirfiquitiva/Blueprint"><b>jahirfiquitiva/Blueprint</b></a><br><sub>Free, feature-rich, easily customizable Android dashboard for icon packs</sub></td>
-<td align="right"><b>953</b></td>
-<td align="right">180</td>
+<td align="right"><b>952</b></td>
+<td align="right">179</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/openfold-3"><b>aqlaboratory/openfold-3</b></a><br><sub>A fully open source biomolecular structure prediction model based on AlphaFold3</sub></td>
-<td align="right"><b>943</b></td>
+<td align="right"><b>945</b></td>
 <td align="right">195</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rohaquinlop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohaquinlop/complexipy"><b>rohaquinlop/complexipy</b></a><br><sub>Blazingly fast cognitive complexity analysis for Python, written in Rust.</sub></td>
-<td align="right"><b>938</b></td>
+<td align="right"><b>942</b></td>
 <td align="right">30</td>
 <td>Rust</td>
 </tr>
@@ -151,13 +151,13 @@
 <td align="right">19</td>
 <td><img src="https://github.com/scastillo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scastillo/not-youtube-dl"><b>scastillo/not-youtube-dl</b></a><br><sub>This is not youtube-dl</sub></td>
 <td align="right"><b>876</b></td>
-<td align="right">321</td>
+<td align="right">320</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/stivenhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stivenhacker/GhostStrike"><b>stivenhacker/GhostStrike</b></a><br><sub>Deploy stealthy reverse shells using advanced process hollowing with GhostStrike – a C++ tool for ethical hacking and R…</sub></td>
-<td align="right"><b>830</b></td>
+<td align="right"><b>831</b></td>
 <td align="right">94</td>
 <td>C++</td>
 </tr>
@@ -165,14 +165,14 @@
 <td align="right">21</td>
 <td><img src="https://github.com/bithavoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bithavoc/express-winston"><b>bithavoc/express-winston</b></a><br><sub>express.js middleware for winstonjs</sub></td>
 <td align="right"><b>790</b></td>
-<td align="right">186</td>
+<td align="right">185</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/elpapi42.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elpapi42/pi-observational-memory"><b>elpapi42/pi-observational-memory</b></a><br><sub>Make Pi sessions feel endless</sub></td>
-<td align="right"><b>771</b></td>
-<td align="right">109</td>
+<td align="right"><b>772</b></td>
+<td align="right">110</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -429,58 +429,58 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/Edu4rdSHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Edu4rdSHL/unimap"><b>Edu4rdSHL/unimap</b></a><br><sub>Scan only once by IP address and reduce scan times with Nmap for large amounts of data.</sub></td>
+<td><img src="https://github.com/CafeFPS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CafeFPS/r5_flowstate"><b>CafeFPS/r5&#95;flowstate</b></a><br><sub>Flowstate scripts. Bugs fixes, new features and more content. (REPOSITORY DEPRECATED)</sub></td>
 <td align="right"><b>399</b></td>
-<td align="right">41</td>
-<td>Rust</td>
+<td align="right">56</td>
+<td>Squirrel</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/rodrigo-arenas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodrigo-arenas/Sklearn-genetic-opt"><b>rodrigo-arenas/Sklearn-genetic-opt</b></a><br><sub>Hyperparameter tuning and feature selection for scikit-learn. A modern alternative to GridSearchCV and RandomizedSearch…</sub></td>
+<td><img src="https://github.com/rodrigo-arenas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodrigo-arenas/Sklearn-genetic-opt"><b>rodrigo-arenas/Sklearn-genetic-opt</b></a><br><sub>Genetic-algorithm hyperparameter tuning and feature selection for scikit-learn. Drop-in GridSearchCV / RandomizedSearch…</sub></td>
 <td align="right"><b>398</b></td>
 <td align="right">145</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/CafeFPS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CafeFPS/r5_flowstate"><b>CafeFPS/r5&#95;flowstate</b></a><br><sub>Flowstate scripts. Bugs fixes, new features and more content. (REPOSITORY DEPRECATED)</sub></td>
+<td><img src="https://github.com/Edu4rdSHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Edu4rdSHL/unimap"><b>Edu4rdSHL/unimap</b></a><br><sub>Scan only once by IP address and reduce scan times with Nmap for large amounts of data.</sub></td>
 <td align="right"><b>398</b></td>
-<td align="right">56</td>
-<td>Squirrel</td>
+<td align="right">41</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">62</td>
+<td><img src="https://github.com/Alorse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alorse/pinescript-strategies"><b>Alorse/pinescript-strategies</b></a><br><sub>A collection of custom Pinescript files for TradingView. Includes indicators, multi-alert scripts, and over 50 custom t…</sub></td>
+<td align="right"><b>386</b></td>
+<td align="right">108</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><img src="https://github.com/shixzie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shixzie/nlp"><b>shixzie/nlp</b></a><br><sub>&#91;UNMANTEINED&#93; Extract values from strings and fill your structs with nlp.</sub></td>
 <td align="right"><b>386</b></td>
 <td align="right">32</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Edu4rdSHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Edu4rdSHL/fly-to-podman"><b>Edu4rdSHL/fly-to-podman</b></a><br><sub>Migrate from Docker to Podman.</sub></td>
 <td align="right"><b>386</b></td>
 <td align="right">10</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/marlonlom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marlonlom/timeago"><b>marlonlom/timeago</b></a><br><sub>Simple java library for displaying dates as relative time ago language.</sub></td>
 <td align="right"><b>382</b></td>
 <td align="right">80</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">65</td>
-<td><img src="https://github.com/Alorse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alorse/pinescript-strategies"><b>Alorse/pinescript-strategies</b></a><br><sub>A collection of custom Pinescript files for TradingView. Includes indicators, multi-alert scripts, and over 50 custom t…</sub></td>
-<td align="right"><b>379</b></td>
-<td align="right">106</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">66</td>
 <td><img src="https://github.com/MakinGiants.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MakinGiants/awesome-android-learner"><b>MakinGiants/awesome-android-learner</b></a> <sub>archived</sub><br><sub>Awesome for mobile dev learning</sub></td>
 <td align="right"><b>376</b></td>
-<td align="right">38</td>
+<td align="right">37</td>
 <td>—</td>
 </tr>
 <tr>
@@ -494,7 +494,7 @@
 <td align="right">68</td>
 <td><img src="https://github.com/Mteheran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mteheran/api-colombia"><b>Mteheran/api-colombia</b></a><br><sub>Public api that contains info about Colombia, departments, cities, tourists places and presidents</sub></td>
 <td align="right"><b>362</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -513,17 +513,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/kmilo17pet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmilo17pet/QuarkTS"><b>kmilo17pet/QuarkTS</b></a><br><sub>An open-source OS for embedded applications that supports prioritized cooperative scheduling, time control, inter-task…</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">66</td>
-<td>C</td>
+<td><img src="https://github.com/jahirfiquitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jahirfiquitiva/jahir.dev"><b>jahirfiquitiva/jahir.dev</b></a><br><sub>My (previous) personal website ☻ – Built using Next.js, TypeScript, Tailwind CSS and MDX</sub></td>
+<td align="right"><b>358</b></td>
+<td align="right">41</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/jahirfiquitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jahirfiquitiva/jahir.dev"><b>jahirfiquitiva/jahir.dev</b></a><br><sub>My (previous) personal website ☻ – Built using Next.js, TypeScript, Tailwind CSS and MDX</sub></td>
+<td><img src="https://github.com/kmilo17pet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmilo17pet/QuarkTS"><b>kmilo17pet/QuarkTS</b></a><br><sub>An open-source OS for embedded applications that supports prioritized cooperative scheduling, time control, inter-task…</sub></td>
 <td align="right"><b>357</b></td>
-<td align="right">41</td>
-<td>TypeScript</td>
+<td align="right">65</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -556,7 +556,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/Valdes-Tresanco-MS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Valdes-Tresanco-MS/gmx_MMPBSA"><b>Valdes-Tresanco-MS/gmx&#95;MMPBSA</b></a><br><sub>gmx&#95;MMPBSA is a new tool based on AMBER&#39;s MMPBSA.py aiming to perform end-state free energy calculations with GROMACS f…</sub></td>
-<td align="right"><b>336</b></td>
+<td align="right"><b>337</b></td>
 <td align="right">89</td>
 <td>Python</td>
 </tr>
@@ -571,7 +571,7 @@
 <td align="right">79</td>
 <td><img src="https://github.com/dloperab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dloperab/PyImageSearch-CV-DL-CrashCourse"><b>dloperab/PyImageSearch-CV-DL-CrashCourse</b></a><br><sub>Repository for PyImageSearch Crash Course on Computer Vision and Deep Learning</sub></td>
 <td align="right"><b>323</b></td>
-<td align="right">200</td>
+<td align="right">198</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -633,7 +633,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/rmunate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmunate/SpellNumber"><b>rmunate/SpellNumber</b></a><br><sub>🔢 Convert Numbers to Words Effortlessly in Laravel! 🌟🔠 Say goodbye to complex coding! This ingenious library, seamle…</sub></td>
-<td align="right"><b>300</b></td>
+<td align="right"><b>301</b></td>
 <td align="right">49</td>
 <td>PHP</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **407** | 02 Dec 2026 | <a href="../../data/developers/MU.json">JSON</a> |
+| 🟡 Provisional | **407** | 03 Dec 2026 | <a href="../../data/developers/MU.json">JSON</a> |
 
 </div>
 
@@ -331,16 +331,16 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/kikislater"><img src="https://avatars.githubusercontent.com/u/13238064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kikislater"><b>Sylvain POULAIN</b></a><br><sub>&#64;kikislater</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">121</td>
+<td><a href="https://github.com/jeshwan"><img src="https://avatars.githubusercontent.com/u/78091708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeshwan"><b>Jeshwan Khoodeeram</b></a><br><sub>&#64;jeshwan</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">2</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/jeshwan"><img src="https://avatars.githubusercontent.com/u/78091708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeshwan"><b>Jeshwan Khoodeeram</b></a><br><sub>&#64;jeshwan</sub></td>
+<td><a href="https://github.com/kikislater"><img src="https://avatars.githubusercontent.com/u/13238064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kikislater"><b>Sylvain POULAIN</b></a><br><sub>&#64;kikislater</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">2</td>
+<td align="right">121</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
@@ -499,52 +499,52 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/nadimattari"><img src="https://avatars.githubusercontent.com/u/1199419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadimattari"><b>Bundhoo Mohammad Nadim</b></a><br><sub>&#64;nadimattari</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">20</td>
-<td><sub>Triolet, Mauritius</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><a href="https://github.com/vnsnippets"><img src="https://avatars.githubusercontent.com/u/16542151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vnsnippets"><b>Vidush H. Namah</b></a><br><sub>&#64;vnsnippets</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">12</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/nirmal-k-r"><img src="https://avatars.githubusercontent.com/u/45707150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nirmal-k-r"><b>Nirmal Rampersand</b></a><br><sub>&#64;nirmal-k-r</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">110</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/xeonnux"><img src="https://avatars.githubusercontent.com/u/80192120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeonnux"><b>Fabrice Madre</b></a><br><sub>&#64;xeonnux</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">86</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/legenie1"><img src="https://avatars.githubusercontent.com/u/72471055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/legenie1"><b>Moffo Sergeo</b></a><br><sub>&#64;legenie1</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">59</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/danshilm"><img src="https://avatars.githubusercontent.com/u/20923978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danshilm"><b>Danshil Kokil Mungur</b></a><br><sub>&#64;danshilm</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">26</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/raj"><img src="https://avatars.githubusercontent.com/u/22039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raj"><b>raj deenoo</b></a><br><sub>&#64;raj</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">21</td>
 <td><sub>Mauritius</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/nadimattari"><img src="https://avatars.githubusercontent.com/u/1199419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadimattari"><b>Bundhoo Mohammad Nadim</b></a><br><sub>&#64;nadimattari</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">20</td>
+<td><sub>Triolet, Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -660,37 +660,37 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/nicolasstrands"><img src="https://avatars.githubusercontent.com/u/23489046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicolasstrands"><b>Nicolas Mannoo</b></a><br><sub>&#64;nicolasstrands</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">9</td>
+<td><sub>Mauritius</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/mahima98"><img src="https://avatars.githubusercontent.com/u/45752743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahima98"><b>Mahima Ramgolam</b></a><br><sub>&#64;mahima98</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">49</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/derecklhw"><img src="https://avatars.githubusercontent.com/u/106345544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/derecklhw"><b>Dereck Lam Hon Wah</b></a><br><sub>&#64;derecklhw</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">32</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/youhackme"><img src="https://avatars.githubusercontent.com/u/920302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youhackme"><b>Hyder B</b></a><br><sub>&#64;youhackme</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">21</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Xlander11"><img src="https://avatars.githubusercontent.com/u/4533004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xlander11"><b>Alexandre Anseline</b></a><br><sub>&#64;Xlander11</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">11</td>
-<td><sub>Mauritius</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><a href="https://github.com/nicolasstrands"><img src="https://avatars.githubusercontent.com/u/23489046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicolasstrands"><b>Nicolas Mannoo</b></a><br><sub>&#64;nicolasstrands</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">9</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
@@ -1369,7 +1369,7 @@
 <td align="right">193</td>
 <td><a href="https://github.com/Enyelu"><img src="https://avatars.githubusercontent.com/u/85364781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Enyelu"><b>Chukwuebuka Enyelu</b></a><br><sub>&#64;Enyelu</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">19</td>
+<td align="right">22</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
@@ -1388,156 +1388,156 @@
 </tr>
 <tr>
 <td align="right">196</td>
-<td><a href="https://github.com/Meeran-O-Meter"><img src="https://avatars.githubusercontent.com/u/249413426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Meeran-O-Meter"><b>Meeran</b></a><br><sub>&#64;Meeran-O-Meter</sub></td>
+<td><a href="https://github.com/olivmaurel"><img src="https://avatars.githubusercontent.com/u/12349661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olivmaurel"><b>Olivier Maurel</b></a><br><sub>&#64;olivmaurel</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">197</td>
+<td><a href="https://github.com/Meeran-O-Meter"><img src="https://avatars.githubusercontent.com/u/249413426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Meeran-O-Meter"><b>Meeran</b></a><br><sub>&#64;Meeran-O-Meter</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">12</td>
+<td><sub>Mauritius</sub></td>
+</tr>
+<tr>
+<td align="right">198</td>
 <td><a href="https://github.com/ITPPA"><img src="https://avatars.githubusercontent.com/u/2368380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ITPPA"><b>ITPPA</b></a><br><sub>&#64;ITPPA</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">11</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">198</td>
+<td align="right">199</td>
 <td><a href="https://github.com/umarcallachand"><img src="https://avatars.githubusercontent.com/u/26273070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umarcallachand"><b>Callachand Muhammad Umar</b></a><br><sub>&#64;umarcallachand</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">10</td>
 <td><sub>Pailles, Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">199</td>
+<td align="right">200</td>
 <td><a href="https://github.com/kervin"><img src="https://avatars.githubusercontent.com/u/220409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kervin"><b>Kervin Ramen</b></a><br><sub>&#64;kervin</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">8</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">200</td>
+<td align="right">201</td>
 <td><a href="https://github.com/sabirbuxsoo"><img src="https://avatars.githubusercontent.com/u/48324612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sabirbuxsoo"><b>Sabir Buxsoo</b></a><br><sub>&#64;sabirbuxsoo</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">8</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">201</td>
+<td align="right">202</td>
 <td><a href="https://github.com/yousha9"><img src="https://avatars.githubusercontent.com/u/32910982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousha9"><b>Yousha</b></a><br><sub>&#64;yousha9</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">7</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">202</td>
+<td align="right">203</td>
 <td><a href="https://github.com/Ami080103"><img src="https://avatars.githubusercontent.com/u/201440992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ami080103"><b>Eris</b></a><br><sub>&#64;Ami080103</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">203</td>
+<td align="right">204</td>
 <td><a href="https://github.com/mjzyaad"><img src="https://avatars.githubusercontent.com/u/34031435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjzyaad"><b>Zyaad Jaunnoo</b></a><br><sub>&#64;mjzyaad</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">204</td>
+<td align="right">205</td>
 <td><a href="https://github.com/ygrayne"><img src="https://avatars.githubusercontent.com/u/40080622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ygrayne"><b>ygrayne</b></a><br><sub>&#64;ygrayne</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">205</td>
+<td align="right">206</td>
 <td><a href="https://github.com/curiousEngine"><img src="https://avatars.githubusercontent.com/u/78018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/curiousEngine"><b>curiousEngine</b></a><br><sub>&#64;curiousEngine</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">206</td>
+<td align="right">207</td>
 <td><a href="https://github.com/thieryl"><img src="https://avatars.githubusercontent.com/u/1104377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thieryl"><b>thiery louison</b></a><br><sub>&#64;thieryl</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">155</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">207</td>
+<td align="right">208</td>
 <td><a href="https://github.com/peacengell"><img src="https://avatars.githubusercontent.com/u/1186079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peacengell"><b>peacengell</b></a><br><sub>&#64;peacengell</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">137</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">208</td>
+<td align="right">209</td>
 <td><a href="https://github.com/RishiRajGujadhur"><img src="https://avatars.githubusercontent.com/u/17295261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RishiRajGujadhur"><b>Rishi</b></a><br><sub>&#64;RishiRajGujadhur</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">43</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">209</td>
+<td align="right">210</td>
 <td><a href="https://github.com/lakubuDavid"><img src="https://avatars.githubusercontent.com/u/32282902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lakubuDavid"><b>Lakubu Mayanda David</b></a><br><sub>&#64;lakubuDavid</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">39</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">210</td>
+<td align="right">211</td>
 <td><a href="https://github.com/TheNonFungibleHuman"><img src="https://avatars.githubusercontent.com/u/110940109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheNonFungibleHuman"><b>Hanif Olayiwola</b></a><br><sub>&#64;TheNonFungibleHuman</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">38</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">211</td>
+<td align="right">212</td>
 <td><a href="https://github.com/Masryeen"><img src="https://avatars.githubusercontent.com/u/51818512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Masryeen"><b>Alexander Contreras</b></a><br><sub>&#64;Masryeen</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">34</td>
 <td><sub>Port Jacob, Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">212</td>
+<td align="right">213</td>
 <td><a href="https://github.com/mervynmanilall"><img src="https://avatars.githubusercontent.com/u/37501781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mervynmanilall"><b>Mervyn Manilall</b></a><br><sub>&#64;mervynmanilall</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">34</td>
 <td><sub>Rose-Hill, Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">213</td>
+<td align="right">214</td>
 <td><a href="https://github.com/aliirfaan"><img src="https://avatars.githubusercontent.com/u/577793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliirfaan"><b>Irfaan Nujjoo</b></a><br><sub>&#64;aliirfaan</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">27</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">214</td>
+<td align="right">215</td>
 <td><a href="https://github.com/joydipnath"><img src="https://avatars.githubusercontent.com/u/6554403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joydipnath"><b>Joydip N</b></a><br><sub>&#64;joydipnath</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">21</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">215</td>
+<td align="right">216</td>
 <td><a href="https://github.com/AdarshMungra"><img src="https://avatars.githubusercontent.com/u/104065682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdarshMungra"><b>AdarshM</b></a><br><sub>&#64;AdarshMungra</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">18</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">216</td>
+<td align="right">217</td>
 <td><a href="https://github.com/jlslew"><img src="https://avatars.githubusercontent.com/u/1538744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlslew"><b>Jonathan</b></a><br><sub>&#64;jlslew</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">17</td>
-<td><sub>Mauritius</sub></td>
-</tr>
-<tr>
-<td align="right">217</td>
-<td><a href="https://github.com/olivmaurel"><img src="https://avatars.githubusercontent.com/u/12349661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olivmaurel"><b>Olivier Maurel</b></a><br><sub>&#64;olivmaurel</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">14</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
@@ -1647,9 +1647,9 @@
 </tr>
 <tr>
 <td align="right">233</td>
-<td><a href="https://github.com/iamevanss"><img src="https://avatars.githubusercontent.com/u/179764559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamevanss"><b>ㅤ༺ㅤꜱᴛᴀɪɴㅤ༻ㅤ</b></a><br><sub>&#64;iamevanss</sub></td>
+<td><a href="https://github.com/iamevanss"><img src="https://avatars.githubusercontent.com/u/179764559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamevanss"><b>ㅤ𝗦𝗧ꫝ𝗜𝗡...𖣐ㅤ</b></a><br><sub>&#64;iamevanss</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><sub>Port Louis Mauritius</sub></td>
 </tr>
 <tr>
@@ -1929,7 +1929,7 @@
 <td align="right">273</td>
 <td><a href="https://github.com/a-khavish"><img src="https://avatars.githubusercontent.com/u/301292531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a-khavish"><b>Khavish Auckaloo</b></a><br><sub>&#64;a-khavish</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>Mauritius Vacoas-Phoenix</sub></td>
 </tr>
 <tr>
@@ -2249,353 +2249,353 @@
 </tr>
 <tr>
 <td align="right">319</td>
-<td><a href="https://github.com/troublemutuva"><img src="https://avatars.githubusercontent.com/u/139777288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/troublemutuva"><b>Trouble Mutuva</b></a><br><sub>&#64;troublemutuva</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Mauritius</sub></td>
-</tr>
-<tr>
-<td align="right">320</td>
 <td><a href="https://github.com/Abhinav734"><img src="https://avatars.githubusercontent.com/u/38106295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abhinav734"><b>Abhinav734</b></a><br><sub>&#64;Abhinav734</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">321</td>
+<td align="right">320</td>
 <td><a href="https://github.com/hongda404"><img src="https://avatars.githubusercontent.com/u/47734175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hongda404"><b>Hongda Wang</b></a><br><sub>&#64;hongda404</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">322</td>
+<td align="right">321</td>
 <td><a href="https://github.com/Miguel07004"><img src="https://avatars.githubusercontent.com/u/94048932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miguel07004"><b>Miguel Larhubarbe</b></a><br><sub>&#64;Miguel07004</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">323</td>
+<td align="right">322</td>
 <td><a href="https://github.com/tina10000"><img src="https://avatars.githubusercontent.com/u/60602598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tina10000"><b>Tina</b></a><br><sub>&#64;tina10000</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">324</td>
+<td align="right">323</td>
 <td><a href="https://github.com/varun-horril-cko"><img src="https://avatars.githubusercontent.com/u/57096433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/varun-horril-cko"><b>Varun Horril</b></a><br><sub>&#64;varun-horril-cko</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">325</td>
+<td align="right">324</td>
 <td><a href="https://github.com/fernandokylas"><img src="https://avatars.githubusercontent.com/u/42619029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fernandokylas"><b>Fernando Kylas</b></a><br><sub>&#64;fernandokylas</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">326</td>
+<td align="right">325</td>
 <td><a href="https://github.com/IslandSatoshi"><img src="https://avatars.githubusercontent.com/u/36745330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IslandSatoshi"><b>Island Satoshi</b></a><br><sub>&#64;IslandSatoshi</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">327</td>
+<td align="right">326</td>
 <td><a href="https://github.com/ShuaIbMDev"><img src="https://avatars.githubusercontent.com/u/226968621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShuaIbMDev"><b>Shuaib &#124; Dev</b></a><br><sub>&#64;ShuaIbMDev</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">328</td>
+<td align="right">327</td>
 <td><a href="https://github.com/ziyaadramdianee"><img src="https://avatars.githubusercontent.com/u/39010415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ziyaadramdianee"><b>Ziyaad Ramdianee</b></a><br><sub>&#64;ziyaadramdianee</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">329</td>
+<td align="right">328</td>
 <td><a href="https://github.com/Anishacoopen"><img src="https://avatars.githubusercontent.com/u/66466705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anishacoopen"><b>Anisha</b></a><br><sub>&#64;Anishacoopen</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">330</td>
+<td align="right">329</td>
 <td><a href="https://github.com/Karenathi"><img src="https://avatars.githubusercontent.com/u/127602456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karenathi"><b>velvet&#95;vixen</b></a><br><sub>&#64;Karenathi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">58</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">331</td>
+<td align="right">330</td>
 <td><a href="https://github.com/Abdul-Jalil1234"><img src="https://avatars.githubusercontent.com/u/265343747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdul-Jalil1234"><b>Abdul-Jalil Fuseini</b></a><br><sub>&#64;Abdul-Jalil1234</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><sub>Pamplemousses,Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">332</td>
+<td align="right">331</td>
 <td><a href="https://github.com/raz-manoa"><img src="https://avatars.githubusercontent.com/u/33520096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raz-manoa"><b>Manoa Razanajatovo</b></a><br><sub>&#64;raz-manoa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">39</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">333</td>
+<td align="right">332</td>
 <td><a href="https://github.com/Dians98"><img src="https://avatars.githubusercontent.com/u/59869883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dians98"><b>Dian&#39;s</b></a><br><sub>&#64;Dians98</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">33</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">334</td>
+<td align="right">333</td>
 <td><a href="https://github.com/Cxde02"><img src="https://avatars.githubusercontent.com/u/105217847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cxde02"><b>AhmadR&#95;R</b></a><br><sub>&#64;Cxde02</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">30</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">335</td>
+<td align="right">334</td>
 <td><a href="https://github.com/BilalMP"><img src="https://avatars.githubusercontent.com/u/75298354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BilalMP"><b>Bilal</b></a><br><sub>&#64;BilalMP</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">29</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">336</td>
+<td align="right">335</td>
 <td><a href="https://github.com/hamzashoukat94"><img src="https://avatars.githubusercontent.com/u/50887243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamzashoukat94"><b>Hamza Shoukat</b></a><br><sub>&#64;hamzashoukat94</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">29</td>
 <td><sub>Port Louis, Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">337</td>
+<td align="right">336</td>
 <td><a href="https://github.com/GuiPro0408"><img src="https://avatars.githubusercontent.com/u/102585482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GuiPro0408"><b>Guillaume Juste</b></a><br><sub>&#64;GuiPro0408</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">27</td>
 <td><sub>Cap Malheureux, Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">338</td>
+<td align="right">337</td>
 <td><a href="https://github.com/sasatee"><img src="https://avatars.githubusercontent.com/u/123723844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sasatee"><b>sarvam seetohul</b></a><br><sub>&#64;sasatee</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">27</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">339</td>
+<td align="right">338</td>
 <td><a href="https://github.com/nguidjoi"><img src="https://avatars.githubusercontent.com/u/4534508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nguidjoi"><b>NGUIDJOI BELL Alain Roger</b></a><br><sub>&#64;nguidjoi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">26</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">340</td>
+<td align="right">339</td>
 <td><a href="https://github.com/Tandava060"><img src="https://avatars.githubusercontent.com/u/65770521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tandava060"><b>Tandava Appadoo</b></a><br><sub>&#64;Tandava060</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">25</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">341</td>
+<td align="right">340</td>
 <td><a href="https://github.com/luckyhuss"><img src="https://avatars.githubusercontent.com/u/4570197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luckyhuss"><b>Anwar Buchoo</b></a><br><sub>&#64;luckyhuss</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">23</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">342</td>
+<td align="right">341</td>
 <td><a href="https://github.com/RazafimanantsoaJohnson"><img src="https://avatars.githubusercontent.com/u/104650594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RazafimanantsoaJohnson"><b>Razafimanantsoa Johnson</b></a><br><sub>&#64;RazafimanantsoaJohnson</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">343</td>
+<td align="right">342</td>
 <td><a href="https://github.com/Rivonirina-prog"><img src="https://avatars.githubusercontent.com/u/115185326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rivonirina-prog"><b>Razafintsalama Rivomalala Nirina</b></a><br><sub>&#64;Rivonirina-prog</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Sodnac Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">344</td>
+<td align="right">343</td>
 <td><a href="https://github.com/voodootuna"><img src="https://avatars.githubusercontent.com/u/1666851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/voodootuna"><b>Jeannot Poisson</b></a><br><sub>&#64;voodootuna</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">345</td>
+<td align="right">344</td>
 <td><a href="https://github.com/netsiteweaver"><img src="https://avatars.githubusercontent.com/u/19675977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/netsiteweaver"><b>Reeaz Ramoly</b></a><br><sub>&#64;netsiteweaver</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Curepipe, Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">346</td>
+<td align="right">345</td>
 <td><a href="https://github.com/vasoov"><img src="https://avatars.githubusercontent.com/u/16384012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasoov"><b>Vasoo Veerapen</b></a><br><sub>&#64;vasoov</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">347</td>
+<td align="right">346</td>
 <td><a href="https://github.com/DidierBignoux"><img src="https://avatars.githubusercontent.com/u/20558707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DidierBignoux"><b>DidierBignoux</b></a><br><sub>&#64;DidierBignoux</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>L&#39;escalier, Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">348</td>
+<td align="right">347</td>
 <td><a href="https://github.com/1inker"><img src="https://avatars.githubusercontent.com/u/67271937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1inker"><b>1inker</b></a><br><sub>&#64;1inker</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Flic-en-Flac, Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">349</td>
+<td align="right">348</td>
 <td><a href="https://github.com/Hagestam"><img src="https://avatars.githubusercontent.com/u/169279508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hagestam"><b>Sudi Hagestam</b></a><br><sub>&#64;Hagestam</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Pamplemousses, Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">350</td>
+<td align="right">349</td>
 <td><a href="https://github.com/Zeus1003"><img src="https://avatars.githubusercontent.com/u/100748108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeus1003"><b>Adhisht Jodahsing</b></a><br><sub>&#64;Zeus1003</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">351</td>
+<td align="right">350</td>
 <td><a href="https://github.com/ad35h"><img src="https://avatars.githubusercontent.com/u/27800745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ad35h"><b>Bhoovandev A. Fakooa</b></a><br><sub>&#64;ad35h</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">352</td>
+<td align="right">351</td>
 <td><a href="https://github.com/pgducray"><img src="https://avatars.githubusercontent.com/u/15079560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pgducray"><b>Philippe Giblot Ducray</b></a><br><sub>&#64;pgducray</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">353</td>
+<td align="right">352</td>
 <td><a href="https://github.com/tinashekm"><img src="https://avatars.githubusercontent.com/u/101514458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinashekm"><b>Tinashe Mugari</b></a><br><sub>&#64;tinashekm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">354</td>
+<td align="right">353</td>
 <td><a href="https://github.com/abacousnac"><img src="https://avatars.githubusercontent.com/u/30023706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abacousnac"><b>Shyam Abacousnac</b></a><br><sub>&#64;abacousnac</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">355</td>
+<td align="right">354</td>
 <td><a href="https://github.com/moorateeahtashil"><img src="https://avatars.githubusercontent.com/u/30066932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moorateeahtashil"><b>Moorateeah Tashil Rye</b></a><br><sub>&#64;moorateeahtashil</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">356</td>
+<td align="right">355</td>
 <td><a href="https://github.com/Tsioriantenaina"><img src="https://avatars.githubusercontent.com/u/41894196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tsioriantenaina"><b>Tsioriantenaina</b></a><br><sub>&#64;Tsioriantenaina</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Quatre Bornes Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">357</td>
+<td align="right">356</td>
 <td><a href="https://github.com/HenriMichael"><img src="https://avatars.githubusercontent.com/u/80882739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HenriMichael"><b>Henri Michael</b></a><br><sub>&#64;HenriMichael</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">358</td>
+<td align="right">357</td>
 <td><a href="https://github.com/RamahefanimananaDomoina"><img src="https://avatars.githubusercontent.com/u/29658796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RamahefanimananaDomoina"><b>Domoina Ramahefanimanana</b></a><br><sub>&#64;RamahefanimananaDomoina</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">359</td>
+<td align="right">358</td>
 <td><a href="https://github.com/xRetr0Dot"><img src="https://avatars.githubusercontent.com/u/10138371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xRetr0Dot"><b>xRetr0Dot</b></a><br><sub>&#64;xRetr0Dot</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">360</td>
+<td align="right">359</td>
 <td><a href="https://github.com/ARISTOTYS"><img src="https://avatars.githubusercontent.com/u/1682590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ARISTOTYS"><b>GHUNSHYAM KUMAR ROGBEER</b></a><br><sub>&#64;ARISTOTYS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>MAURITIUS</sub></td>
 </tr>
 <tr>
-<td align="right">361</td>
+<td align="right">360</td>
 <td><a href="https://github.com/death49"><img src="https://avatars.githubusercontent.com/u/29782842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/death49"><b>Varma Ramgoolam</b></a><br><sub>&#64;death49</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">362</td>
+<td align="right">361</td>
 <td><a href="https://github.com/miltonthefirst"><img src="https://avatars.githubusercontent.com/u/33031936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miltonthefirst"><b>Milton Gore</b></a><br><sub>&#64;miltonthefirst</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">363</td>
+<td align="right">362</td>
 <td><a href="https://github.com/prennah"><img src="https://avatars.githubusercontent.com/u/126707936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prennah"><b>Prennah Sookdeb</b></a><br><sub>&#64;prennah</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">364</td>
+<td align="right">363</td>
 <td><a href="https://github.com/vashisth20"><img src="https://avatars.githubusercontent.com/u/25711766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vashisth20"><b>Vashisth Bikhari</b></a><br><sub>&#64;vashisth20</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">365</td>
+<td align="right">364</td>
 <td><a href="https://github.com/yusrap"><img src="https://avatars.githubusercontent.com/u/66622474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusrap"><b>Yusra Patel</b></a><br><sub>&#64;yusrap</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">366</td>
+<td align="right">365</td>
 <td><a href="https://github.com/AndrewRarijason"><img src="https://avatars.githubusercontent.com/u/124591868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrewRarijason"><b>Andrew Rarijason</b></a><br><sub>&#64;AndrewRarijason</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">367</td>
+<td align="right">366</td>
 <td><a href="https://github.com/lovvyrules"><img src="https://avatars.githubusercontent.com/u/39738656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lovvyrules"><b>Yuvraj Keenoo</b></a><br><sub>&#64;lovvyrules</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">368</td>
+<td align="right">367</td>
 <td><a href="https://github.com/shailsujeebun"><img src="https://avatars.githubusercontent.com/u/215616421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shailsujeebun"><b>Shail Sujeebun</b></a><br><sub>&#64;shailsujeebun</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Mauritius / Remote</sub></td>
+</tr>
+<tr>
+<td align="right">368</td>
+<td><a href="https://github.com/troublemutuva"><img src="https://avatars.githubusercontent.com/u/139777288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/troublemutuva"><b>Trouble Mutuva</b></a><br><sub>&#64;troublemutuva</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">6</td>
+<td><sub>Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">369</td>

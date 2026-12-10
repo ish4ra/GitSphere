@@ -520,7 +520,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Admer456"><img src="https://avatars.githubusercontent.com/u/49600504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Admer456"><b>Admer</b></a><br><sub>&#64;Admer456 · 194 followers</sub></td>
+<td><a href="https://github.com/Admer456"><img src="https://avatars.githubusercontent.com/u/49600504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Admer456"><b>Admer</b></a><br><sub>&#64;Admer456 · 193 followers</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">95</td>
 <td align="right">0</td>
@@ -925,7 +925,7 @@
 </tr>
 <tr>
 <td align="right">101</td>
-<td><a href="https://github.com/criticalbh"><img src="https://avatars.githubusercontent.com/u/5900925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/criticalbh"><b>Admir Sabanovic</b></a><br><sub>&#64;criticalbh · 30 followers</sub></td>
+<td><a href="https://github.com/criticalbh"><img src="https://avatars.githubusercontent.com/u/5900925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/criticalbh"><b>Admir Sabanovic</b></a><br><sub>&#64;criticalbh · 29 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
 <td align="right">2</td>
@@ -1186,7 +1186,7 @@
 </tr>
 <tr>
 <td align="right">130</td>
-<td><a href="https://github.com/TheAdnan"><img src="https://avatars.githubusercontent.com/u/7202517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheAdnan"><b>Adnan Kičin</b></a><br><sub>&#64;TheAdnan · 179 followers</sub></td>
+<td><a href="https://github.com/TheAdnan"><img src="https://avatars.githubusercontent.com/u/7202517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheAdnan"><b>Adnan Kičin</b></a><br><sub>&#64;TheAdnan · 178 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -1254,7 +1254,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 173 of 427 discovered developers (254 awaiting measurement).
+- **Measured:** 175 of 427 discovered developers (252 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 123 in round 1.

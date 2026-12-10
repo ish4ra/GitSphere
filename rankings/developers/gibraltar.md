@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **272** | 02 Dec 2026 | <a href="../../data/developers/GI.json">JSON</a> |
+| 🟢 Published | **272** | 03 Dec 2026 | <a href="../../data/developers/GI.json">JSON</a> |
 
 </div>
 
@@ -79,16 +79,16 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/carribus"><img src="https://avatars.githubusercontent.com/u/214218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carribus"><b>Peter Mares</b></a><br><sub>&#64;carribus</sub></td>
+<td><a href="https://github.com/VladimirHumeniuk"><img src="https://avatars.githubusercontent.com/u/20288162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VladimirHumeniuk"><b>vhmnk</b></a><br><sub>&#64;VladimirHumeniuk</sub></td>
 <td align="right"><b>27</b></td>
-<td align="right">39</td>
+<td align="right">30</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/VladimirHumeniuk"><img src="https://avatars.githubusercontent.com/u/20288162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VladimirHumeniuk"><b>vhmnk</b></a><br><sub>&#64;VladimirHumeniuk</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">30</td>
+<td><a href="https://github.com/carribus"><img src="https://avatars.githubusercontent.com/u/214218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carribus"><b>Peter Mares</b></a><br><sub>&#64;carribus</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">39</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>

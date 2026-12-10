@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/LT.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/LT.json">JSON</a> |
 
 </div>
 
@@ -128,9 +128,9 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/piratuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piratuks/invoice-builder"><b>piratuks/invoice-builder</b></a><br><sub>Invoice and quotation builder desktop app with PDF export, designed for small businesses and freelancers. Create, manag…</sub></td>
-<td align="right"><b>1,710</b></td>
-<td align="right">262</td>
+<td><img src="https://github.com/piratuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piratuks/invoice-builder"><b>piratuks/invoice-builder</b></a><br><sub>Open-source, offline-first invoicing and quoting for freelancers and small businesses. Create, customize, and export PD…</sub></td>
+<td align="right"><b>1,725</b></td>
+<td align="right">267</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Almantask.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Almantask/CSharp-From-Zero-To-Hero"><b>Almantask/CSharp-From-Zero-To-Hero</b></a><br><sub>C# boot camp</sub></td>
-<td align="right"><b>1,572</b></td>
+<td align="right"><b>1,573</b></td>
 <td align="right">560</td>
 <td>C#</td>
 </tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Decodo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Decodo/Decodo"><b>Decodo/Decodo</b></a><br><sub>HTTP(S)/SOCKS5 rotating residential proxies - code examples &amp; general information.</sub></td>
-<td align="right"><b>1,276</b></td>
+<td align="right"><b>1,277</b></td>
 <td align="right">60</td>
 <td>Java</td>
 </tr>
@@ -214,7 +214,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/razzmatazz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/razzmatazz/csharp-language-server"><b>razzmatazz/csharp-language-server</b></a><br><sub>Roslyn-based LSP server for C#</sub></td>
 <td align="right"><b>1,022</b></td>
-<td align="right">75</td>
+<td align="right">76</td>
 <td>F#</td>
 </tr>
 <tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/boxbilling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boxbilling/boxbilling"><b>boxbilling/boxbilling</b></a> <sub>archived</sub><br><sub>BoxBilling - Open source billing and client management software</sub></td>
-<td align="right"><b>833</b></td>
+<td align="right"><b>832</b></td>
 <td align="right">367</td>
 <td>PHP</td>
 </tr>
@@ -493,7 +493,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/gytis-ivaskevicius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gytis-ivaskevicius/high-quality-nix-content"><b>gytis-ivaskevicius/high-quality-nix-content</b></a><br><sub>GitHub repository containing highest quality Nix/NixOS content</sub></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>398</b></td>
 <td align="right">26</td>
 <td>Nix</td>
 </tr>
@@ -507,7 +507,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/m-khvoinitsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-khvoinitsky/dark-background-light-text-extension"><b>m-khvoinitsky/dark-background-light-text-extension</b></a><br><sub>Firefox addon that turns every page colors into &quot;light text on dark background&quot;</sub></td>
-<td align="right"><b>390</b></td>
+<td align="right"><b>389</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
@@ -529,13 +529,13 @@
 <td align="right">73</td>
 <td><img src="https://github.com/quassum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quassum/SwiftUI-Tooltip"><b>quassum/SwiftUI-Tooltip</b></a><br><sub>Easy Tooltip for your SwiftUI Project</sub></td>
 <td align="right"><b>374</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/smol-v"><b>aras-p/smol-v</b></a><br><sub>SMOL-V: like Vulkan/Khronos SPIR-V, but smaller.</sub></td>
-<td align="right"><b>368</b></td>
+<td align="right"><b>369</b></td>
 <td align="right">23</td>
 <td>C++</td>
 </tr>
@@ -675,7 +675,7 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/bring-shrubbery.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bring-shrubbery/ml-sharp-web"><b>bring-shrubbery/ml-sharp-web</b></a><br><sub>Web playground to create Gaussian Splats using Apple&#39;s SHARP model</sub></td>
-<td align="right"><b>303</b></td>
+<td align="right"><b>304</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>

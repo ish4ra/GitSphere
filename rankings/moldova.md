@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **75** | 07 Dec 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **77** | 08 Dec 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/sighook.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sighook/pixload"><b>sighook/pixload</b></a><br><sub>Image Payload Creating/Injecting tools</sub></td>
-<td align="right"><b>1,307</b></td>
+<td align="right"><b>1,308</b></td>
 <td align="right">252</td>
 <td>Perl</td>
 </tr>
@@ -297,14 +297,14 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/coltorapps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coltorapps/builder"><b>coltorapps/builder</b></a><br><sub>React Form Builder. Headless, full-stack, typesafe, multi-platform, framework agnostic, zero dependencies, unopinionate…</sub></td>
-<td align="right"><b>199</b></td>
+<td align="right"><b>200</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/madorin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madorin/fibplus"><b>madorin/fibplus</b></a><br><sub>FIBPlus Library for Delphi and C++Builder. Data access components for Firebird &amp; Interbase.</sub></td>
-<td align="right"><b>188</b></td>
+<td align="right"><b>189</b></td>
 <td align="right">63</td>
 <td>Pascal</td>
 </tr>
@@ -338,38 +338,38 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/eblan"><b>face-hh/eblan</b></a><br><sub>A chatbot trained on Counter-Strike 2 game chat, plus the toxicity benchmark and training pipeline behind it.</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">8</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/abereghici.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abereghici/remix-themes"><b>abereghici/remix-themes</b></a><br><sub>An abstraction for themes in your Remix app.</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">22</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/nickmessing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickmessing/babel-plugin-jsx-v-model"><b>nickmessing/babel-plugin-jsx-v-model</b></a><br><sub>JSX Syntactic Sugar Plugin for v-model</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/CyberShadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberShadow/term-keys"><b>CyberShadow/term-keys</b></a><br><sub>Lossless keyboard input for Emacs</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">11</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/nicubarbaros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicubarbaros/youtube-tutorials-repo"><b>nicubarbaros/youtube-tutorials-repo</b></a></td>
 <td align="right"><b>150</b></td>
 <td align="right">198</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/eblan"><b>face-hh/eblan</b></a><br><sub>A chatbot trained on Counter-Strike 2 game chat, plus the toxicity benchmark and training pipeline behind it.</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">7</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -546,6 +546,20 @@
 <td align="right">17</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/CRIK0VA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CRIK0VA/alethemes"><b>CRIK0VA/alethemes</b></a><br><sub>A WordPress Framework for themes development.</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">87</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/PlugaruT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlugaruT/wingpanel-indicator-sys-monitor"><b>PlugaruT/wingpanel-indicator-sys-monitor</b></a><br><sub>System monitor indicator for Wingpanel</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">17</td>
+<td>Vala</td>
+</tr>
 </tbody>
 </table>
 
@@ -554,7 +568,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 88 stars; 75 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 85 stars; 77 attributed candidates are tracked.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

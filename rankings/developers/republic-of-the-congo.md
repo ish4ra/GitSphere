@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **345** | 02 Dec 2026 | <a href="../../data/developers/CG.json">JSON</a> |
+| 🟡 Provisional | **346** | 03 Dec 2026 | <a href="../../data/developers/CG.json">JSON</a> |
 
 </div>
 
@@ -2081,356 +2081,363 @@
 </tr>
 <tr>
 <td align="right">295</td>
+<td><a href="https://github.com/solidariteprogres394-beep"><img src="https://avatars.githubusercontent.com/u/267785864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solidariteprogres394-beep"><b>SOLIDARITÉ POUR LE PROGRÈS</b></a><br><sub>&#64;solidariteprogres394-beep</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Ville de Tshikapa, Province du Kasaï en Républi…</sub></td>
+</tr>
+<tr>
+<td align="right">296</td>
 <td><a href="https://github.com/titantechcd"><img src="https://avatars.githubusercontent.com/u/77034906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/titantechcd"><b>titantechcd</b></a><br><sub>&#64;titantechcd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>congo(rdc) / kinshasa</sub></td>
 </tr>
 <tr>
-<td align="right">296</td>
+<td align="right">297</td>
 <td><a href="https://github.com/tsatidjovich25-dot"><img src="https://avatars.githubusercontent.com/u/244080814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsatidjovich25-dot"><b>tsatidjovich25-dot</b></a><br><sub>&#64;tsatidjovich25-dot</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>congo brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">297</td>
+<td align="right">298</td>
 <td><a href="https://github.com/Yannick206"><img src="https://avatars.githubusercontent.com/u/106408040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yannick206"><b>Yannick TATY</b></a><br><sub>&#64;Yannick206</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Congo-Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">298</td>
+<td align="right">299</td>
 <td><a href="https://github.com/yeabsirabirhanu"><img src="https://avatars.githubusercontent.com/u/305909758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeabsirabirhanu"><b>Yeabsira Birhanu</b></a><br><sub>&#64;yeabsirabirhanu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Brazzaville, Republic of the Congo</sub></td>
 </tr>
 <tr>
-<td align="right">299</td>
+<td align="right">300</td>
 <td><a href="https://github.com/armand-agro"><img src="https://avatars.githubusercontent.com/u/271286838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armand-agro"><b>MURHULA MUSHAGALUSA Armand</b></a><br><sub>&#64;armand-agro</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kinshasa, Democratic Republic of Congo</sub></td>
 </tr>
 <tr>
-<td align="right">300</td>
+<td align="right">301</td>
 <td><a href="https://github.com/bahatisaloe1-spec"><img src="https://avatars.githubusercontent.com/u/335933959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahatisaloe1-spec"><b>Salongo Bahati Emmanuel</b></a><br><sub>&#64;bahatisaloe1-spec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>GOMA DR CONGO</sub></td>
 </tr>
 <tr>
-<td align="right">301</td>
+<td align="right">302</td>
 <td><a href="https://github.com/beningw"><img src="https://avatars.githubusercontent.com/u/267474157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beningw"><b>Beni Ngwizani</b></a><br><sub>&#64;beningw</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kinshasa,Democratic Republic of Congo, Kinsala…</sub></td>
 </tr>
 <tr>
-<td align="right">302</td>
+<td align="right">303</td>
 <td><a href="https://github.com/biotropicsante-create"><img src="https://avatars.githubusercontent.com/u/311070748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biotropicsante-create"><b>Bio&#39;Tropic Santé</b></a><br><sub>&#64;biotropicsante-create</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Brazzaville, Congo</sub></td>
 </tr>
 <tr>
-<td align="right">303</td>
+<td align="right">304</td>
 <td><a href="https://github.com/chateaurieau"><img src="https://avatars.githubusercontent.com/u/147130363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chateaurieau"><b>Rio</b></a><br><sub>&#64;chateaurieau</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Congo Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">304</td>
+<td align="right">305</td>
 <td><a href="https://github.com/ChloeBongo"><img src="https://avatars.githubusercontent.com/u/244628530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChloeBongo"><b>Chloé Rosa BONGO NGATSOUA</b></a><br><sub>&#64;ChloeBongo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Brazzaville, République du Congo</sub></td>
 </tr>
 <tr>
-<td align="right">305</td>
+<td align="right">306</td>
 <td><a href="https://github.com/Claude-hill"><img src="https://avatars.githubusercontent.com/u/57707297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Claude-hill"><b>Mr Robot</b></a><br><sub>&#64;Claude-hill</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Brazzaville-Congo</sub></td>
 </tr>
 <tr>
-<td align="right">306</td>
+<td align="right">307</td>
 <td><a href="https://github.com/COLA6284"><img src="https://avatars.githubusercontent.com/u/210478318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/COLA6284"><b>COLA Marley</b></a><br><sub>&#64;COLA6284</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>CONGO Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">307</td>
+<td align="right">308</td>
 <td><a href="https://github.com/ColabingTech"><img src="https://avatars.githubusercontent.com/u/267010430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ColabingTech"><b>Colabing-Group Technologies</b></a><br><sub>&#64;ColabingTech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Brazzaville, Congo</sub></td>
 </tr>
 <tr>
-<td align="right">308</td>
+<td align="right">309</td>
 <td><a href="https://github.com/desire012"><img src="https://avatars.githubusercontent.com/u/284060519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/desire012"><b>DESIRE</b></a><br><sub>&#64;desire012</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Congo Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">309</td>
+<td align="right">310</td>
 <td><a href="https://github.com/fedin21"><img src="https://avatars.githubusercontent.com/u/165193788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fedin21"><b>fedin21</b></a><br><sub>&#64;fedin21</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Brazzaville, République du Congo</sub></td>
 </tr>
 <tr>
-<td align="right">310</td>
+<td align="right">311</td>
 <td><a href="https://github.com/HackerMONKA"><img src="https://avatars.githubusercontent.com/u/210101161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HackerMONKA"><b>Dieu-Veille MONKA</b></a><br><sub>&#64;HackerMONKA</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Brazzaville, République du Congo</sub></td>
 </tr>
 <tr>
-<td align="right">311</td>
+<td align="right">312</td>
 <td><a href="https://github.com/Henrigloire"><img src="https://avatars.githubusercontent.com/u/298018330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Henrigloire"><b>Henrigloire</b></a><br><sub>&#64;Henrigloire</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Congo Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">312</td>
+<td align="right">313</td>
 <td><a href="https://github.com/HMaz1"><img src="https://avatars.githubusercontent.com/u/162486683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HMaz1"><b>Hance Mazimi</b></a><br><sub>&#64;HMaz1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kinshasa, Democratic Republic of Congo</sub></td>
 </tr>
 <tr>
-<td align="right">313</td>
+<td align="right">314</td>
 <td><a href="https://github.com/inodiek"><img src="https://avatars.githubusercontent.com/u/122663046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inodiek"><b>diaka innocent</b></a><br><sub>&#64;inodiek</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kinshasa République Démocratique du Congo</sub></td>
 </tr>
 <tr>
-<td align="right">314</td>
+<td align="right">315</td>
 <td><a href="https://github.com/issatraoredev03"><img src="https://avatars.githubusercontent.com/u/302211996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/issatraoredev03"><b>Issa Traore</b></a><br><sub>&#64;issatraoredev03</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Brazzaville, Congo</sub></td>
 </tr>
 <tr>
-<td align="right">315</td>
+<td align="right">316</td>
 <td><a href="https://github.com/jeremie-sikila"><img src="https://avatars.githubusercontent.com/u/222396345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeremie-sikila"><b>Jeremie Sikila</b></a><br><sub>&#64;jeremie-sikila</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kinshasa(Democratic republic of Congo)</sub></td>
 </tr>
 <tr>
-<td align="right">316</td>
+<td align="right">317</td>
 <td><a href="https://github.com/jonathankalonji29-netizen"><img src="https://avatars.githubusercontent.com/u/262158676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathankalonji29-netizen"><b>Jonathan Kalonji</b></a><br><sub>&#64;jonathankalonji29-netizen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kinshasa république démocratique du Congo</sub></td>
 </tr>
 <tr>
-<td align="right">317</td>
+<td align="right">318</td>
 <td><a href="https://github.com/Jullya-nganga"><img src="https://avatars.githubusercontent.com/u/345450290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jullya-nganga"><b>NGANGA Jullya Archimède</b></a><br><sub>&#64;Jullya-nganga</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Brazzaville, République du Congo</sub></td>
 </tr>
 <tr>
-<td align="right">318</td>
+<td align="right">319</td>
 <td><a href="https://github.com/JurajMFH"><img src="https://avatars.githubusercontent.com/u/49797331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JurajMFH"><b>Juraj Mihaľov</b></a><br><sub>&#64;JurajMFH</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Pointe-Noire, Republic of the Congo</sub></td>
 </tr>
 <tr>
-<td align="right">319</td>
+<td align="right">320</td>
 <td><a href="https://github.com/Kongama-Academy"><img src="https://avatars.githubusercontent.com/u/257151298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kongama-Academy"><b>Kongama</b></a><br><sub>&#64;Kongama-Academy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Congo-Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">320</td>
+<td align="right">321</td>
 <td><a href="https://github.com/LeroiDavidk20"><img src="https://avatars.githubusercontent.com/u/191052557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeroiDavidk20"><b>LeroiDavidk20</b></a><br><sub>&#64;LeroiDavidk20</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Congo-Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">321</td>
+<td align="right">322</td>
 <td><a href="https://github.com/LFY-66"><img src="https://avatars.githubusercontent.com/u/166826209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LFY-66"><b>Yohanh Senga</b></a><br><sub>&#64;LFY-66</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Congo/Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">322</td>
+<td align="right">323</td>
 <td><a href="https://github.com/lromasco"><img src="https://avatars.githubusercontent.com/u/94558212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lromasco"><b>ji xing ping</b></a><br><sub>&#64;lromasco</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>THE PEOPLES democratic republic of congo</sub></td>
 </tr>
 <tr>
-<td align="right">323</td>
+<td align="right">324</td>
 <td><a href="https://github.com/lucphembaofficiel"><img src="https://avatars.githubusercontent.com/u/95339455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucphembaofficiel"><b>LUC PHEMBA</b></a><br><sub>&#64;lucphembaofficiel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kinshasa, Congo DR</sub></td>
 </tr>
 <tr>
-<td align="right">324</td>
+<td align="right">325</td>
 <td><a href="https://github.com/mackgode-dev"><img src="https://avatars.githubusercontent.com/u/75757541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mackgode-dev"><b>Godefroid Mackila</b></a><br><sub>&#64;mackgode-dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Congo DR</sub></td>
 </tr>
 <tr>
-<td align="right">325</td>
+<td align="right">326</td>
 <td><a href="https://github.com/mampassiremerciejuste-stack"><img src="https://avatars.githubusercontent.com/u/337292641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mampassiremerciejuste-stack"><b>Remercie Mampassi</b></a><br><sub>&#64;mampassiremerciejuste-stack</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Congo brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">326</td>
+<td align="right">327</td>
 <td><a href="https://github.com/mariusokomo25-pixel"><img src="https://avatars.githubusercontent.com/u/293135045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariusokomo25-pixel"><b>MARIUS OKOMO &#64;</b></a><br><sub>&#64;mariusokomo25-pixel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Congo -brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">327</td>
+<td align="right">328</td>
 <td><a href="https://github.com/Mazarinphilo"><img src="https://avatars.githubusercontent.com/u/202038328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mazarinphilo"><b>Mazarinphilo</b></a><br><sub>&#64;Mazarinphilo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Congo Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">328</td>
+<td align="right">329</td>
 <td><a href="https://github.com/melaku800"><img src="https://avatars.githubusercontent.com/u/59384903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melaku800"><b>Melaku Y. TEFERI</b></a><br><sub>&#64;melaku800</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Brazzaville, Republic of Congo</sub></td>
 </tr>
 <tr>
-<td align="right">329</td>
+<td align="right">330</td>
 <td><a href="https://github.com/merlinkamasatua"><img src="https://avatars.githubusercontent.com/u/231717644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/merlinkamasatua"><b>Merlin Kamasatua</b></a><br><sub>&#64;merlinkamasatua</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kinshasa, Democratic Republic of Congo</sub></td>
 </tr>
 <tr>
-<td align="right">330</td>
+<td align="right">331</td>
 <td><a href="https://github.com/mumberea"><img src="https://avatars.githubusercontent.com/u/13417685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mumberea"><b>Armel MUMBERE</b></a><br><sub>&#64;mumberea</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kinshasa, R.D. Congo</sub></td>
 </tr>
 <tr>
-<td align="right">331</td>
+<td align="right">332</td>
 <td><a href="https://github.com/nathsygamer10-cell"><img src="https://avatars.githubusercontent.com/u/257365679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nathsygamer10-cell"><b>Nathsy&#95;Tch&#95;L</b></a><br><sub>&#64;nathsygamer10-cell</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Congo Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">332</td>
+<td align="right">333</td>
 <td><a href="https://github.com/Nomadic-Viking"><img src="https://avatars.githubusercontent.com/u/78929185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nomadic-Viking"><b>WILLIAM Quam</b></a><br><sub>&#64;Nomadic-Viking</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Currently the Northwest coast of the United Sta…</sub></td>
 </tr>
 <tr>
-<td align="right">333</td>
+<td align="right">334</td>
 <td><a href="https://github.com/ONKILEKEMI"><img src="https://avatars.githubusercontent.com/u/177935391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ONKILEKEMI"><b>Lord Rossy ONKILEKEMI</b></a><br><sub>&#64;ONKILEKEMI</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Brazzaville - CONGO</sub></td>
 </tr>
 <tr>
-<td align="right">334</td>
+<td align="right">335</td>
 <td><a href="https://github.com/opinarachelle5-blip"><img src="https://avatars.githubusercontent.com/u/283377767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/opinarachelle5-blip"><b>Victoir opina le cedi noir</b></a><br><sub>&#64;opinarachelle5-blip</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Congo Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">335</td>
+<td align="right">336</td>
 <td><a href="https://github.com/prezdee"><img src="https://avatars.githubusercontent.com/u/220575521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prezdee"><b>Delors</b></a><br><sub>&#64;prezdee</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kinshasha DR Congo</sub></td>
 </tr>
 <tr>
-<td align="right">336</td>
+<td align="right">337</td>
 <td><a href="https://github.com/priscillearmella-cloud"><img src="https://avatars.githubusercontent.com/u/285032055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/priscillearmella-cloud"><b>Priscille MALONGA</b></a><br><sub>&#64;priscillearmella-cloud</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Congo Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">337</td>
+<td align="right">338</td>
 <td><a href="https://github.com/ProvidenceBara3"><img src="https://avatars.githubusercontent.com/u/78029135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProvidenceBara3"><b>Providencia</b></a><br><sub>&#64;ProvidenceBara3</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Goma- DR CONGO</sub></td>
 </tr>
 <tr>
-<td align="right">338</td>
+<td align="right">339</td>
 <td><a href="https://github.com/ramsesmelack"><img src="https://avatars.githubusercontent.com/u/169362003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramsesmelack"><b>MELACK</b></a><br><sub>&#64;ramsesmelack</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Sembé Sangha Congo Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">339</td>
+<td align="right">340</td>
 <td><a href="https://github.com/razielbackoulas"><img src="https://avatars.githubusercontent.com/u/22943782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/razielbackoulas"><b>Raziel BACKOULAS</b></a><br><sub>&#64;razielbackoulas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Congo Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">340</td>
+<td align="right">341</td>
 <td><a href="https://github.com/revenudev"><img src="https://avatars.githubusercontent.com/u/313988267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revenudev"><b>revenu-coder</b></a><br><sub>&#64;revenudev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Congo Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">341</td>
+<td align="right">342</td>
 <td><a href="https://github.com/safoupoupouche"><img src="https://avatars.githubusercontent.com/u/73185568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/safoupoupouche"><b>SAFOU Poupouche Lotsé</b></a><br><sub>&#64;safoupoupouche</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Congo - Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">342</td>
+<td align="right">343</td>
 <td><a href="https://github.com/samuelprosper"><img src="https://avatars.githubusercontent.com/u/146637138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelprosper"><b>Sam&#95;Prod</b></a><br><sub>&#64;samuelprosper</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Congo-Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">343</td>
+<td align="right">344</td>
 <td><a href="https://github.com/SJL-Ambassadeur"><img src="https://avatars.githubusercontent.com/u/280654508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SJL-Ambassadeur"><b>Monsieur l&#39;Ambassadeur Joyeux Aurel Précieux BOUKAKA.</b></a><br><sub>&#64;SJL-Ambassadeur</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Brazzaville, Republic of the Congo.</sub></td>
 </tr>
 <tr>
-<td align="right">344</td>
+<td align="right">345</td>
 <td><a href="https://github.com/smytch"><img src="https://avatars.githubusercontent.com/u/240696680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smytch"><b>Johnson Smytch</b></a><br><sub>&#64;smytch</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Rép du Congo / Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">345</td>
+<td align="right">346</td>
 <td><a href="https://github.com/tokanou21"><img src="https://avatars.githubusercontent.com/u/224657987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tokanou21"><b>Pirate21💀</b></a><br><sub>&#64;tokanou21</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -2444,7 +2451,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 345 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 346 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 2 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

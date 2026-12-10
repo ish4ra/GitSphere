@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/IL.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/IL.json">JSON</a> |
 
 </div>
 
@@ -662,22 +662,22 @@
 <td align="right">92</td>
 <td><img src="https://github.com/garrylachman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garrylachman/ElectroCRUD"><b>garrylachman/ElectroCRUD</b></a><br><sub>Database CRUD Application Built on Electron &#124; MySQL, Postgres, SQLite</sub></td>
 <td align="right"><b>1,550</b></td>
-<td align="right">303</td>
+<td align="right">302</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/tontinton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tontinton/maki"><b>tontinton/maki</b></a><br><sub>An efficient AI coding agent extendable by neovim-like Lua plugins</sub></td>
+<td align="right"><b>1,513</b></td>
+<td align="right">247</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/matfish2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matfish2/vue-tables-2"><b>matfish2/vue-tables-2</b></a> <sub>archived</sub><br><sub>Vue.js 2 grid components</sub></td>
 <td align="right"><b>1,508</b></td>
 <td align="right">293</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/tontinton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tontinton/maki"><b>tontinton/maki</b></a><br><sub>An efficient AI coding agent extendable by neovim-like Lua plugins</sub></td>
-<td align="right"><b>1,496</b></td>
-<td align="right">241</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -689,7 +689,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/ealush.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ealush/emoji-picker-react"><b>ealush/emoji-picker-react</b></a><br><sub>The most popular emoji picker for React — plug and play out of the box, or bring your own style system (Tailwind, shadc…</sub></td>
-<td align="right"><b>1,480</b></td>
+<td align="right"><b>1,482</b></td>
 <td align="right">214</td>
 <td>TypeScript</td>
 </tr>
@@ -717,7 +717,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/donno2048.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donno2048/snake"><b>donno2048/snake</b></a><br><sub>A 54 bytes snake game in x86 assembly</sub></td>
-<td align="right"><b>1,430</b></td>
+<td align="right"><b>1,431</b></td>
 <td align="right">45</td>
 <td>Assembly</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,430 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,431 stars; 150 attributed candidates are tracked.
 - 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

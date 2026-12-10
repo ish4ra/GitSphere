@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/AQ.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/AQ.json">JSON</a> |
 
 </div>
 
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Washi1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Washi1337/AsmResolver"><b>Washi1337/AsmResolver</b></a><br><sub>A library for creating, reading and editing PE files and .NET modules.</sub></td>
-<td align="right"><b>1,143</b></td>
+<td align="right"><b>1,144</b></td>
 <td align="right">158</td>
 <td>C#</td>
 </tr>
@@ -122,8 +122,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/image-template"><b>ublue-os/image-template</b></a><br><sub>Build your own custom Universal Blue Image!</sub></td>
-<td align="right"><b>904</b></td>
-<td align="right">192</td>
+<td align="right"><b>905</b></td>
+<td align="right">193</td>
 <td>Just</td>
 </tr>
 <tr>
@@ -136,8 +136,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/aurora"><b>ublue-os/aurora</b></a><br><sub>The ultimate productivity workstation</sub></td>
-<td align="right"><b>852</b></td>
-<td align="right">71</td>
+<td align="right"><b>856</b></td>
+<td align="right">73</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/fleek"><b>ublue-os/fleek</b></a> <sub>archived</sub><br><sub>&#91;deprecated&#93; Own your $HOME</sub></td>
-<td align="right"><b>814</b></td>
+<td align="right"><b>815</b></td>
 <td align="right">27</td>
 <td>Go</td>
 </tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/MarlinDocumentation"><b>MarlinFirmware/MarlinDocumentation</b></a><br><sub>Marlin Firmware Documentation Project</sub></td>
-<td align="right"><b>407</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">872</td>
 <td>JavaScript</td>
 </tr>
@@ -269,14 +269,14 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/tuppr"><b>home-operations/tuppr</b></a><br><sub>Kubernetes controller to upgrade Talos and Kubernetes</sub></td>
-<td align="right"><b>369</b></td>
-<td align="right">32</td>
+<td align="right"><b>374</b></td>
+<td align="right">31</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite-dx"><b>ublue-os/bazzite-dx</b></a> <sub>archived</sub><br><sub>The Bazzite Developer Experience</sub></td>
-<td align="right"><b>340</b></td>
+<td align="right"><b>339</b></td>
 <td align="right">57</td>
 <td>Shell</td>
 </tr>
@@ -297,7 +297,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/sympa-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sympa-community/sympa"><b>sympa-community/sympa</b></a><br><sub>Sympa, Mailing List Management Software</sub></td>
-<td align="right"><b>319</b></td>
+<td align="right"><b>320</b></td>
 <td align="right">149</td>
 <td>Perl</td>
 </tr>
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/stdstring.h"><b>r-lyeh/stdstring.h</b></a> <sub>archived</sub><br><sub>C string utils library (STB style, header-only).</sub></td>
-<td align="right"><b>196</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">16</td>
 <td>C</td>
 </tr>
@@ -472,7 +472,7 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/moneropay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneropay/moneropay"><b>moneropay/moneropay</b></a><br><sub>Standalone Monero payment processor for incoming and outgoing transactions.</sub></td>
-<td align="right"><b>176</b></td>
+<td align="right"><b>175</b></td>
 <td align="right">14</td>
 <td>Go</td>
 </tr>
@@ -681,45 +681,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/swcstudiospace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swcstudiospace/PumpGrok"><b>swcstudiospace/PumpGrok</b></a><br><sub>Memecoin &amp; Crypto Trading Desk for Grok Bot</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">38</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/RedCarlos26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedCarlos26/HIGTools"><b>RedCarlos26/HIGTools</b></a><br><sub>Highway Tools for Meteor Client.</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">20</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
+<td><img src="https://github.com/frostyard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frostyard/nsl"><b>frostyard/nsl</b></a><br><sub>NSpawn Subsystem for Linux: development environments for atomic hosts and people who want to keep the host clean</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">4</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/cayo"><b>ublue-os/cayo</b></a> <sub>archived</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">4</td>
 <td>Just</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/emre1393.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emre1393/xtreamui_mirror"><b>emre1393/xtreamui&#95;mirror</b></a><br><sub>This is an installation mirror for xtream ui software.</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">152</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Moviebox-API"><b>walterwhite-69/Moviebox-API</b></a> <sub>archived</sub><br><sub>High-performance, asynchronous REST API for MovieBox Featuring real-time metadata scraping, search suggestions, and dir…</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">193</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/cryptostorm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptostorm/cstorm_deepDNS"><b>cryptostorm/cstorm&#95;deepDNS</b></a><br><sub>cryptostorm&#39;s DeepDNS, a decentralized, crypto-hardened, DNS framework</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">13</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/infinity-universal-router"><b>pancakeswap/infinity-universal-router</b></a></td>
-<td align="right"><b>104</b></td>
-<td align="right">53</td>
-<td>Solidity</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 104 stars; 120 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 107 stars; 120 attributed candidates are tracked.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

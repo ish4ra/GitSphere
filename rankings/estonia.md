@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/EE.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/EE.json">JSON</a> |
 
 </div>
 
@@ -221,14 +221,14 @@
 <td align="right">29</td>
 <td><img src="https://github.com/tomialagbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomialagbe/flutter_ui_challenges"><b>tomialagbe/flutter&#95;ui&#95;challenges</b></a><br><sub>Flutter UI Challenges</sub></td>
 <td align="right"><b>1,513</b></td>
-<td align="right">281</td>
+<td align="right">280</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/harrisiirak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harrisiirak/cron-parser"><b>harrisiirak/cron-parser</b></a><br><sub>Typescript library for parsing crontab instructions</sub></td>
 <td align="right"><b>1,502</b></td>
-<td align="right">191</td>
+<td align="right">190</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -242,7 +242,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/vvscode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vvscode/js--interview-questions"><b>vvscode/js--interview-questions</b></a><br><sub>:grey&#95;question::question::grey&#95;question: Notes from technical (javascript) interviews. Tasks and quiz for different top…</sub></td>
 <td align="right"><b>1,416</b></td>
-<td align="right">271</td>
+<td align="right">269</td>
 <td>—</td>
 </tr>
 <tr>
@@ -269,8 +269,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/fastcrw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fastcrw/crw"><b>fastcrw/crw</b></a><br><sub>Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler &amp; search API with MCP server for AI agents…</sub></td>
-<td align="right"><b>1,361</b></td>
-<td align="right">112</td>
+<td align="right"><b>1,371</b></td>
+<td align="right">114</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -284,28 +284,28 @@
 <td align="right">38</td>
 <td><img src="https://github.com/surveyjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/surveyjs/survey-creator"><b>surveyjs/survey-creator</b></a><br><sub>Embeddable JSON form builder for React, Angular, Vue, and plain JavaScript. Drag-and-drop UI, your backend.</sub></td>
 <td align="right"><b>1,285</b></td>
-<td align="right">461</td>
+<td align="right">462</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Avalonia.Samples"><b>AvaloniaUI/Avalonia.Samples</b></a><br><sub>Avalonia.Samples aims to provide some minimal samples focusing on a particular issue at a time. This should help gettin…</sub></td>
-<td align="right"><b>1,179</b></td>
+<td align="right"><b>1,180</b></td>
 <td align="right">221</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/AvaloniaEdit"><b>AvaloniaUI/AvaloniaEdit</b></a><br><sub>Avalonia-based text editor (port of AvalonEdit)</sub></td>
-<td align="right"><b>1,153</b></td>
-<td align="right">243</td>
+<td align="right"><b>1,154</b></td>
+<td align="right">244</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/toggl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toggl/track-extension"><b>toggl/track-extension</b></a><br><sub>Toggl Track browser extension for Chrome and Firefox</sub></td>
-<td align="right"><b>1,151</b></td>
-<td align="right">557</td>
+<td align="right"><b>1,152</b></td>
+<td align="right">558</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -325,8 +325,8 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/iconify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconify/icon-sets"><b>iconify/icon-sets</b></a><br><sub>200+ open source icon sets. Icons are validated, cleaned up, optimised, ready to render as SVG. Updated automatically s…</sub></td>
-<td align="right"><b>1,097</b></td>
-<td align="right">100</td>
+<td align="right"><b>1,101</b></td>
+<td align="right">101</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -339,8 +339,8 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/emotixco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emotixco/claude-skills-founder"><b>emotixco/claude-skills-founder</b></a><br><sub>Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM p…</sub></td>
-<td align="right"><b>995</b></td>
-<td align="right">89</td>
+<td align="right"><b>1,010</b></td>
+<td align="right">90</td>
 <td>Markdown</td>
 </tr>
 <tr>
@@ -359,17 +359,17 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/smtp-server"><b>nodemailer/smtp-server</b></a><br><sub>Create custom SMTP servers on the fly</sub></td>
-<td align="right"><b>919</b></td>
-<td align="right">151</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/zeroturnaround.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zeroturnaround/zt-exec"><b>zeroturnaround/zt-exec</b></a><br><sub>ZeroTurnaround Process Executor</sub></td>
+<td align="right"><b>920</b></td>
+<td align="right">112</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/zeroturnaround.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zeroturnaround/zt-exec"><b>zeroturnaround/zt-exec</b></a><br><sub>ZeroTurnaround Process Executor</sub></td>
+<td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/smtp-server"><b>nodemailer/smtp-server</b></a><br><sub>Create custom SMTP servers on the fly</sub></td>
 <td align="right"><b>919</b></td>
-<td align="right">112</td>
-<td>Java</td>
+<td align="right">152</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/nordic-institute.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nordic-institute/X-Road"><b>nordic-institute/X-Road</b></a><br><sub>Source code of the X-Road® data exchange layer software</sub></td>
-<td align="right"><b>882</b></td>
+<td align="right"><b>883</b></td>
 <td align="right">278</td>
 <td>Java</td>
 </tr>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/usetania.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usetania/tania-core"><b>usetania/tania-core</b></a><br><sub>Tania is a farm management software for the hobbyist and smallholder farmer.</sub></td>
-<td align="right"><b>828</b></td>
+<td align="right"><b>829</b></td>
 <td align="right">170</td>
 <td>Go</td>
 </tr>

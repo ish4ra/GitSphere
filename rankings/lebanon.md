@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **39** | 07 Dec 2026 | <a href="../data/LB.json">JSON</a> |
+| 🟡 Provisional | **41** | 08 Dec 2026 | <a href="../data/LB.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/V-i-x-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V-i-x-x/AMSI-WRITE-RAID-BYPASS"><b>V-i-x-x/AMSI-WRITE-RAID-BYPASS</b></a><br><sub>&quot;AMSI WRITE RAID&quot; Vulnerability that leads to an effective AMSI BYPASS</sub></td>
-<td align="right"><b>342</b></td>
+<td align="right"><b>344</b></td>
 <td align="right">55</td>
 <td>PowerShell</td>
 </tr>
@@ -289,9 +289,23 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/nextpack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextpack/nextpack"><b>nextpack/nextpack</b></a><br><sub>PHP &amp; Laravel Packages Starter</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">24</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/Ahmed-GoCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahmed-GoCode/Quant-Edge-Indicators"><b>Ahmed-GoCode/Quant-Edge-Indicators</b></a><br><sub>⚡ A professional open-source algorithmic trading suite for TradingView. Features 16 Pine Script v6 strategies covering…</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">12</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/sboghossian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sboghossian/master-claude-for-legal"><b>sboghossian/master-claude-for-legal</b></a><br><sub>Master skill pack for legal teams using Claude. References, starter skills, templates, and the source webinar dataset.…</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">18</td>
 <td>—</td>
 </tr>
 </tbody>
@@ -302,7 +316,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 85 stars; 39 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 83 stars; 41 attributed candidates are tracked.
 - 65 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

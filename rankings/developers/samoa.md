@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **45** | 02 Dec 2026 | <a href="../../data/developers/WS.json">JSON</a> |
+| 🟡 Provisional | **45** | 03 Dec 2026 | <a href="../../data/developers/WS.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/raharinjatovo"><img src="https://avatars.githubusercontent.com/u/47436673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raharinjatovo"><b>Raharinjatovo Mbolatiana</b></a><br><sub>&#64;raharinjatovo</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><sub>Amirican Samoa</sub></td>
 </tr>
 <tr>
@@ -345,7 +345,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 45 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 16 of 41 in round 1.
+- **Location discovery:** term 19 of 41 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

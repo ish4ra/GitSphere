@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/SA.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/SA.json">JSON</a> |
 
 </div>
 
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/REVENGE977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/REVENGE977/stremio-enhanced"><b>REVENGE977/stremio-enhanced</b></a><br><sub>Electron-based Stremio desktop client with support for plugins and themes. This is a community project and is not affil…</sub></td>
-<td align="right"><b>916</b></td>
-<td align="right">50</td>
+<td align="right"><b>917</b></td>
+<td align="right">52</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -254,73 +254,73 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/SamiEnazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamiEnazi/infamous2-port"><b>SamiEnazi/infamous2-port</b></a><br><sub>inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilat…</sub></td>
+<td align="right"><b>382</b></td>
+<td align="right">15</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/yazeed44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazeed44/MultiImagePicker"><b>yazeed44/MultiImagePicker</b></a> <sub>archived</sub><br><sub>A library to pick multi images in Android</sub></td>
 <td align="right"><b>381</b></td>
 <td align="right">97</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/zaidalyafeai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zaidalyafeai/Notebooks"><b>zaidalyafeai/Notebooks</b></a><br><sub>Machine learning notebooks in different subjects optimized to run in google collaboratory</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">79</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/Yarob50.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yarob50/Tarmeez-React-Course"><b>Yarob50/Tarmeez-React-Course</b></a><br><sub>كل الأكواد الخاصة بسلسلة رياكت مقسمة في الفروع حسب الدرس</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>369</b></td>
 <td align="right">118</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/BandarHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BandarHL/BHTikTok"><b>BandarHL/BHTikTok</b></a><br><sub>An awesome tweak for TikTok!</sub></td>
-<td align="right"><b>364</b></td>
+<td align="right"><b>365</b></td>
 <td align="right">198</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/Hawzen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hawzen/hdp"><b>Hawzen/hdp</b></a><br><sub>What would happen if we didn&#39;t use TCP or UDP?</sub></td>
 <td align="right"><b>359</b></td>
 <td align="right">9</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/FatoomRe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FatoomRe/Tech-Books"><b>FatoomRe/Tech-Books</b></a><br><sub>This Repository will contain an updated list of Tech books across various fields</sub></td>
-<td align="right"><b>353</b></td>
+<td align="right"><b>354</b></td>
 <td align="right">109</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">40</td>
-<td><img src="https://github.com/SamiEnazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamiEnazi/infamous2-port"><b>SamiEnazi/infamous2-port</b></a><br><sub>inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilat…</sub></td>
-<td align="right"><b>351</b></td>
-<td align="right">12</td>
-<td>C</td>
-</tr>
-<tr>
 <td align="right">41</td>
 <td><img src="https://github.com/SaudiOpenSourceCommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaudiOpenSourceCommunity/SaudiOSS"><b>SaudiOpenSourceCommunity/SaudiOSS</b></a><br><sub>قائمة بالمشاريع السعودية المفتوحة المصدر</sub></td>
-<td align="right"><b>345</b></td>
+<td align="right"><b>344</b></td>
 <td align="right">83</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/BotolMehedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BotolMehedi/BDROID"><b>BotolMehedi/BDROID</b></a><br><sub>ANDROID BOTNET &#124; ANDROID RAT &#124; EASY TO USE &#124; EASY TO CONTROL &#124; WITHOUT ROOT &#124; REMOTELY CONTROL ANDROID 2022</sub></td>
+<td align="right"><b>335</b></td>
+<td align="right">111</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/moalamri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moalamri/vscode-inline-fold"><b>moalamri/vscode-inline-fold</b></a><br><sub>A custom decorator that &quot;fold&quot; matching content in single line</sub></td>
 <td align="right"><b>335</b></td>
 <td align="right">29</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><img src="https://github.com/BotolMehedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BotolMehedi/BDROID"><b>BotolMehedi/BDROID</b></a><br><sub>ANDROID BOTNET &#124; ANDROID RAT &#124; EASY TO USE &#124; EASY TO CONTROL &#124; WITHOUT ROOT &#124; REMOTELY CONTROL ANDROID 2022</sub></td>
-<td align="right"><b>333</b></td>
-<td align="right">111</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">44</td>

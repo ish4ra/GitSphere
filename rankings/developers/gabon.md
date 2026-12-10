@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **361** | 02 Dec 2026 | <a href="../../data/developers/GA.json">JSON</a> |
+| 🟡 Provisional | **361** | 03 Dec 2026 | <a href="../../data/developers/GA.json">JSON</a> |
 
 </div>
 
@@ -219,17 +219,17 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/eversDevMbini280"><img src="https://avatars.githubusercontent.com/u/173162292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eversDevMbini280"><b>Evers D MBINI</b></a><br><sub>&#64;eversDevMbini280</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">30</td>
+<td><sub>Gabon/Estuaire/Libreville</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/b1jimawax"><img src="https://avatars.githubusercontent.com/u/91673919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b1jimawax"><b>Benji&#95;Mawax</b></a><br><sub>&#64;b1jimawax</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">51</td>
 <td><sub>Libreville -GABON</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/eversDevMbini280"><img src="https://avatars.githubusercontent.com/u/173162292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eversDevMbini280"><b>Evers D MBINI</b></a><br><sub>&#64;eversDevMbini280</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">30</td>
-<td><sub>Gabon/Estuaire/Libreville</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -282,38 +282,38 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/NGOUBADJAMBO-Richard"><img src="https://avatars.githubusercontent.com/u/158032337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NGOUBADJAMBO-Richard"><b>NGOUBADJAMBO Richard</b></a><br><sub>&#64;NGOUBADJAMBO-Richard</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">76</td>
+<td><sub>Gabon - Libreville</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/glennNTM"><img src="https://avatars.githubusercontent.com/u/183907649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glennNTM"><b>Glenn Ntoutoume</b></a><br><sub>&#64;glennNTM</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">32</td>
 <td><sub>Libreville - Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Coulon-H"><img src="https://avatars.githubusercontent.com/u/66695585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coulon-H"><b>ThyHost</b></a><br><sub>&#64;Coulon-H</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">25</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/laurelYama"><img src="https://avatars.githubusercontent.com/u/161228377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurelYama"><b>Laurel YAMA</b></a><br><sub>&#64;laurelYama</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">21</td>
 <td><sub>Libreville Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/jealife"><img src="https://avatars.githubusercontent.com/u/83034287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jealife"><b>JEaLiFe</b></a><br><sub>&#64;jealife</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">105</td>
 <td><sub>Gabon</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/NGOUBADJAMBO-Richard"><img src="https://avatars.githubusercontent.com/u/158032337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NGOUBADJAMBO-Richard"><b>NGOUBADJAMBO Richard</b></a><br><sub>&#64;NGOUBADJAMBO-Richard</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">76</td>
-<td><sub>Gabon - Libreville</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/ZA.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/ZA.json">JSON</a> |
 
 </div>
 
@@ -136,14 +136,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/futurecoder"><b>alexmojaki/futurecoder</b></a><br><sub>100% free and interactive Python course for beginners</sub></td>
-<td align="right"><b>1,565</b></td>
+<td align="right"><b>1,568</b></td>
 <td align="right">192</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/snoop"><b>alexmojaki/snoop</b></a><br><sub>A powerful set of Python debugging tools, based on PySnooper</sub></td>
-<td align="right"><b>1,462</b></td>
+<td align="right"><b>1,463</b></td>
 <td align="right">43</td>
 <td>Python</td>
 </tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/AlexvZyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexvZyl/nordic.nvim"><b>AlexvZyl/nordic.nvim</b></a><br><sub>🌒 Nord for Neovim, but warmer and darker. Supports a variety of plugins and other platforms.</sub></td>
-<td align="right"><b>1,085</b></td>
+<td align="right"><b>1,083</b></td>
 <td align="right">70</td>
 <td>Lua</td>
 </tr>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Stacked-Org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stacked-Org/stacked"><b>Stacked-Org/stacked</b></a><br><sub>A Flutter application architecture created from real world scenarios</sub></td>
-<td align="right"><b>1,035</b></td>
+<td align="right"><b>1,036</b></td>
 <td align="right">247</td>
 <td>Dart</td>
 </tr>
@@ -191,8 +191,8 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/JichangTuijian"><b>limbopro/JichangTuijian</b></a><br><sub>毒奶博主的自用机场推荐 —— 150GB / 14元/月起，VLESS、AnyTLS 协议。Google、油管、Ins、X、电报日常流畅使用；ChatGPT 等 AI 工具尽力支持；Netflix 等主流媒体视节点情况支持区域解锁（会员需…</sub></td>
-<td align="right"><b>977</b></td>
+<td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/JichangTuijian"><b>limbopro/JichangTuijian</b></a><br><sub>毒奶博主日常自用机场推荐—— 150GB / 14元/月起，VLESS、AnyTLS 协议。Google、油管、Ins、X、电报日常流畅使用；ChatGPT 等 AI 工具尽力支持；Netflix 等主流媒体视节点情况支持区域解锁（会员需…</sub></td>
+<td align="right"><b>986</b></td>
 <td align="right">16</td>
 <td>—</td>
 </tr>
@@ -206,14 +206,14 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/fluffypony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fluffypony/dothething"><b>fluffypony/dothething</b></a><br><sub>an autonomous AI agent: you describe the thing, it does the thing.</sub></td>
-<td align="right"><b>871</b></td>
-<td align="right">140</td>
+<td align="right"><b>872</b></td>
+<td align="right">141</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/stevedonovan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stevedonovan/gentle-intro"><b>stevedonovan/gentle-intro</b></a><br><sub>A gentle Rust tutorial</sub></td>
-<td align="right"><b>849</b></td>
+<td align="right"><b>848</b></td>
 <td align="right">112</td>
 <td>Rust</td>
 </tr>
@@ -228,27 +228,27 @@
 <td align="right">30</td>
 <td><img src="https://github.com/ubikron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ubikron/Awesome-AI-OSINT"><b>ubikron/Awesome-AI-OSINT</b></a><br><sub>A list of articles, videos, and tools related to the use of AI for OSINT.</sub></td>
 <td align="right"><b>819</b></td>
-<td align="right">127</td>
+<td align="right">124</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/InitRoot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InitRoot/BurpJSLinkFinder"><b>InitRoot/BurpJSLinkFinder</b></a><br><sub>Burp Extension for a passive scanning JS files for endpoint links.</sub></td>
 <td align="right"><b>819</b></td>
-<td align="right">110</td>
+<td align="right">109</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/micah5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micah5/PSone.css"><b>micah5/PSone.css</b></a><br><sub>🎮 PS1 style CSS Framework, inspired by NES.css</sub></td>
-<td align="right"><b>807</b></td>
+<td align="right"><b>808</b></td>
 <td align="right">35</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/fluffypony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fluffypony/yojam"><b>fluffypony/yojam</b></a><br><sub>open links on macOS in whatever browser, app, or profile you need - whatever yo jam is</sub></td>
-<td align="right"><b>798</b></td>
+<td align="right"><b>800</b></td>
 <td align="right">409</td>
 <td>Swift</td>
 </tr>
@@ -584,7 +584,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/executing"><b>alexmojaki/executing</b></a><br><sub>Get information about what a Python frame is currently doing, particularly the AST node being executed</sub></td>
-<td align="right"><b>405</b></td>
+<td align="right"><b>406</b></td>
 <td align="right">42</td>
 <td>Python</td>
 </tr>
@@ -598,7 +598,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/xXxTheDarkprogramerxXx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xXxTheDarkprogramerxXx/PS4_Tools"><b>xXxTheDarkprogramerxXx/PS4&#95;Tools</b></a><br><sub>Collection Of Open Source PS4 Tools all in one Library All Written in C#</sub></td>
-<td align="right"><b>376</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">47</td>
 <td>Java</td>
 </tr>
@@ -606,22 +606,22 @@
 <td align="right">84</td>
 <td><img src="https://github.com/Razor12911.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Razor12911/xtool"><b>Razor12911/xtool</b></a> <sub>archived</sub><br><sub>Just some tool repackers like to use...</sub></td>
 <td align="right"><b>374</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td>Pascal</td>
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/arriemeijer-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arriemeijer-creator/AeroJAX"><b>arriemeijer-creator/AeroJAX</b></a><br><sub>AeroJAX: A differentiable, structure-preserving framework for real-time flow simulation, control, and inverse design. A…</sub></td>
+<td align="right"><b>365</b></td>
+<td align="right">38</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/Restioson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Restioson/xtra"><b>Restioson/xtra</b></a><br><sub>🎭 A tiny actor framework</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">41</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/arriemeijer-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arriemeijer-creator/AeroJAX"><b>arriemeijer-creator/AeroJAX</b></a><br><sub>AeroJAX: A differentiable, structure-preserving framework for real-time flow simulation, control, and inverse design. A…</sub></td>
-<td align="right"><b>362</b></td>
-<td align="right">37</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -653,17 +653,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/nqcm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nqcm/learning-blockchain"><b>nqcm/learning-blockchain</b></a><br><sub>Path to become a blockchain developer through self-education.</sub></td>
-<td align="right"><b>352</b></td>
-<td align="right">55</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><img src="https://github.com/kloon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kloon/WooCommerce-REST-API-Client-Library"><b>kloon/WooCommerce-REST-API-Client-Library</b></a><br><sub>A PHP wrapper for the WooCommerce REST API</sub></td>
 <td align="right"><b>351</b></td>
 <td align="right">163</td>
 <td>PHP</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/nqcm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nqcm/learning-blockchain"><b>nqcm/learning-blockchain</b></a><br><sub>Path to become a blockchain developer through self-education.</sub></td>
+<td align="right"><b>351</b></td>
+<td align="right">55</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -683,43 +683,43 @@
 <td align="right">95</td>
 <td><img src="https://github.com/kellerza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kellerza/sunsynk"><b>kellerza/sunsynk</b></a><br><sub>Deye/Sunsynk Inverter Python library and Home Assistant OS Addon</sub></td>
 <td align="right"><b>344</b></td>
-<td align="right">164</td>
+<td align="right">163</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/schalkburger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schalkburger/ExplorerF11Fix"><b>schalkburger/ExplorerF11Fix</b></a><br><sub>An AutoHotkey script that opens File Explorer and switches in and out of fullscreen mode (F11)</sub></td>
+<td><img src="https://github.com/LukeRenton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LukeRenton/explore-claude-code"><b>LukeRenton/explore-claude-code</b></a><br><sub>Learn Claude Code by exploring it as it was designed - interactive IDE-style docs for commands, MCP, skills, CLAUDE.md…</sub></td>
 <td align="right"><b>341</b></td>
+<td align="right">36</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/schalkburger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schalkburger/ExplorerF11Fix"><b>schalkburger/ExplorerF11Fix</b></a><br><sub>An AutoHotkey script that opens File Explorer and switches in and out of fullscreen mode (F11)</sub></td>
+<td align="right"><b>340</b></td>
 <td align="right">7</td>
 <td>AutoHotkey</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/malcolmkmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malcolmkmd/NetworkLayer"><b>malcolmkmd/NetworkLayer</b></a><br><sub>Network Layer in Swift: Protocol-Oriented Approach</sub></td>
 <td align="right"><b>339</b></td>
 <td align="right">71</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/LukeRenton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LukeRenton/explore-claude-code"><b>LukeRenton/explore-claude-code</b></a><br><sub>Learn Claude Code by exploring it as it was designed - interactive IDE-style docs for commands, MCP, skills, CLAUDE.md…</sub></td>
+<td align="right">99</td>
+<td><img src="https://github.com/mitchellkrogza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitchellkrogza/The-Big-List-of-Hacked-Malware-Web-Sites"><b>mitchellkrogza/The-Big-List-of-Hacked-Malware-Web-Sites</b></a><br><sub>This repository contains a list of all web sites I come across that are either hacked with or purposefully hosting malw…</sub></td>
 <td align="right"><b>338</b></td>
-<td align="right">36</td>
-<td>JavaScript</td>
+<td align="right">99</td>
+<td>Shell</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/iftheshoefritz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iftheshoefritz/solargraph-rails"><b>iftheshoefritz/solargraph-rails</b></a><br><sub>Solargraph plugin to add awareness of Rails-specific code</sub></td>
 <td align="right"><b>338</b></td>
 <td align="right">33</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/mitchellkrogza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitchellkrogza/The-Big-List-of-Hacked-Malware-Web-Sites"><b>mitchellkrogza/The-Big-List-of-Hacked-Malware-Web-Sites</b></a><br><sub>This repository contains a list of all web sites I come across that are either hacked with or purposefully hosting malw…</sub></td>
-<td align="right"><b>336</b></td>
-<td align="right">99</td>
-<td>Shell</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 336 stars; 150 attributed candidates are tracked.
-- 107 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 338 stars; 150 attributed candidates are tracked.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/RO.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/RO.json">JSON</a> |
 
 </div>
 
@@ -367,8 +367,8 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/ovidiuch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovidiuch/flatris"><b>ovidiuch/flatris</b></a><br><sub>Fast-paced two-player web game</sub></td>
-<td align="right"><b>1,502</b></td>
-<td align="right">5,643</td>
+<td align="right"><b>1,503</b></td>
+<td align="right">5,641</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -389,14 +389,14 @@
 <td align="right">53</td>
 <td><img src="https://github.com/ionelmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionelmc/pytest-benchmark"><b>ionelmc/pytest-benchmark</b></a><br><sub>pytest fixture for benchmarking code</sub></td>
 <td align="right"><b>1,459</b></td>
-<td align="right">142</td>
+<td align="right">144</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/NytroRST.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NytroRST/NetRipper"><b>NytroRST/NetRipper</b></a><br><sub>NetRipper - Smart traffic sniffing for penetration testers</sub></td>
 <td align="right"><b>1,384</b></td>
-<td align="right">304</td>
+<td align="right">305</td>
 <td>PowerShell</td>
 </tr>
 <tr>
@@ -416,8 +416,8 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/tiberiuzuld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiberiuzuld/angular-gridster2"><b>tiberiuzuld/angular-gridster2</b></a><br><sub>Angular gridster 2</sub></td>
-<td align="right"><b>1,349</b></td>
-<td align="right">386</td>
+<td align="right"><b>1,351</b></td>
+<td align="right">385</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -437,7 +437,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/danburzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danburzo/culori"><b>danburzo/culori</b></a><br><sub>A comprehensive color library for JavaScript.</sub></td>
-<td align="right"><b>1,268</b></td>
+<td align="right"><b>1,269</b></td>
 <td align="right">44</td>
 <td>JavaScript</td>
 </tr>
@@ -445,7 +445,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/icflorescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icflorescu/mantine-datatable"><b>icflorescu/mantine-datatable</b></a><br><sub>The table component for your Mantine data-rich applications, supporting asynchronous data loading, column sorting, cust…</sub></td>
 <td align="right"><b>1,263</b></td>
-<td align="right">106</td>
+<td align="right">107</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -472,14 +472,14 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/AndyTheFactory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndyTheFactory/newspaper4k"><b>AndyTheFactory/newspaper4k</b></a><br><sub>📰 Newspaper4k a fork of the beloved Newspaper3k. Extraction of articles, titles, and metadata from news websites.</sub></td>
-<td align="right"><b>1,172</b></td>
-<td align="right">125</td>
+<td align="right"><b>1,174</b></td>
+<td align="right">126</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/NytroRST.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NytroRST/ShellcodeCompiler"><b>NytroRST/ShellcodeCompiler</b></a><br><sub>Shellcode Compiler</sub></td>
-<td align="right"><b>1,162</b></td>
+<td align="right"><b>1,161</b></td>
 <td align="right">279</td>
 <td>C++</td>
 </tr>
@@ -492,23 +492,23 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/robertnisipeanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertnisipeanu/mgu-store"><b>robertnisipeanu/mgu-store</b></a><br><sub>App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks</sub></td>
+<td align="right"><b>1,124</b></td>
+<td align="right">162</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/renoki-co.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/renoki-co/laravel-eloquent-query-cache"><b>renoki-co/laravel-eloquent-query-cache</b></a><br><sub>Adding cache on your Laravel Eloquent queries&#39; results is now a breeze.</sub></td>
 <td align="right"><b>1,120</b></td>
 <td align="right">139</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><img src="https://github.com/robertnisipeanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertnisipeanu/mgu-store"><b>robertnisipeanu/mgu-store</b></a><br><sub>App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks</sub></td>
-<td align="right"><b>1,104</b></td>
-<td align="right">154</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">70</td>
 <td><img src="https://github.com/bitdefender.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitdefender/bddisasm"><b>bitdefender/bddisasm</b></a><br><sub>bddisasm is a fast, lightweight, x86/x64 instruction decoder. The project also features a fast, basic, x86/x64 instruct…</sub></td>
-<td align="right"><b>1,096</b></td>
-<td align="right">124</td>
+<td align="right"><b>1,098</b></td>
+<td align="right">125</td>
 <td>C</td>
 </tr>
 <tr>
@@ -520,24 +520,24 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/laravel-enso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laravel-enso/enso"><b>laravel-enso/enso</b></a><br><sub>Laravel Vue SPA, Bulma themed. For demo login use &#96;admin&#64;laravel-enso.com&#96; &amp; &#96;password&#96; -</sub></td>
-<td align="right"><b>1,091</b></td>
-<td align="right">272</td>
-<td>PHP</td>
+<td><img src="https://github.com/ovexro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovexro/dockpanel"><b>ovexro/dockpanel</b></a><br><sub>Modern server management panel built with Rust and React. Sites, databases, Docker apps, Git deploy, mail, DNS, monitor…</sub></td>
+<td align="right"><b>1,092</b></td>
+<td align="right">174</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/bitpoke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitpoke/mysql-operator"><b>bitpoke/mysql-operator</b></a><br><sub>Asynchronous MySQL Replication on Kubernetes using Percona Server and Openark&#39;s Orchestrator.</sub></td>
-<td align="right"><b>1,090</b></td>
+<td align="right"><b>1,091</b></td>
 <td align="right">274</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/ovexro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovexro/dockpanel"><b>ovexro/dockpanel</b></a><br><sub>Modern server management panel built with Rust and React. Sites, databases, Docker apps, Git deploy, mail, DNS, monitor…</sub></td>
-<td align="right"><b>1,073</b></td>
-<td align="right">169</td>
-<td>Rust</td>
+<td><img src="https://github.com/laravel-enso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laravel-enso/enso"><b>laravel-enso/enso</b></a><br><sub>Laravel Vue SPA, Bulma themed. For demo login use &#96;admin&#64;laravel-enso.com&#96; &amp; &#96;password&#96; -</sub></td>
+<td align="right"><b>1,091</b></td>
+<td align="right">270</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -549,7 +549,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/carcabot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carcabot/tiktok-signature"><b>carcabot/tiktok-signature</b></a><br><sub>Generate tiktok signature token using node</sub></td>
-<td align="right"><b>1,060</b></td>
+<td align="right"><b>1,063</b></td>
 <td align="right">346</td>
 <td>JavaScript</td>
 </tr>
@@ -563,7 +563,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/adrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrg/xdg"><b>adrg/xdg</b></a><br><sub>Go implementation of the XDG Base Directory Specification and XDG user directories</sub></td>
-<td align="right"><b>1,033</b></td>
+<td align="right"><b>1,034</b></td>
 <td align="right">41</td>
 <td>Go</td>
 </tr>
@@ -571,7 +571,7 @@
 <td align="right">79</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/haiku"><b>DavidHDev/haiku</b></a><br><sub>A clean &amp; lightweight collection of React Hooks &amp; Utilities!</sub></td>
 <td align="right"><b>1,012</b></td>
-<td align="right">113</td>
+<td align="right">114</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -584,7 +584,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/FuzzyIdeas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FuzzyIdeas/Cling"><b>FuzzyIdeas/Cling</b></a><br><sub>Instant fuzzy find any file on macOS</sub></td>
-<td align="right"><b>953</b></td>
+<td align="right"><b>955</b></td>
 <td align="right">41</td>
 <td>Swift</td>
 </tr>
@@ -619,7 +619,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/glorand.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glorand/laravel-model-settings"><b>glorand/laravel-model-settings</b></a><br><sub>Model Settings for your Laravel app</sub></td>
-<td align="right"><b>925</b></td>
+<td align="right"><b>926</b></td>
 <td align="right">60</td>
 <td>PHP</td>
 </tr>
@@ -633,7 +633,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/invergent-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/invergent-ai/surogate"><b>invergent-ai/surogate</b></a><br><sub>Train and serve LLMs at extreme speed and massive throughput.</sub></td>
-<td align="right"><b>898</b></td>
+<td align="right"><b>900</b></td>
 <td align="right">16</td>
 <td>C++</td>
 </tr>
@@ -676,20 +676,20 @@
 <td align="right">94</td>
 <td><img src="https://github.com/icflorescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icflorescu/trpc-sveltekit"><b>icflorescu/trpc-sveltekit</b></a><br><sub>End-to-end typesafe APIs with tRPC.io for your SvelteKit applications.</sub></td>
 <td align="right"><b>834</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/CanciuCostin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CanciuCostin/android-spyware"><b>CanciuCostin/android-spyware</b></a><br><sub>Rails c&amp;c web application for spying Android devices</sub></td>
-<td align="right"><b>830</b></td>
+<td align="right"><b>832</b></td>
 <td align="right">191</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/cloudbase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudbase/windows-imaging-tools"><b>cloudbase/windows-imaging-tools</b></a><br><sub>Tools to automate the creation of a Windows image for OpenStack, supporting KVM, Hyper-V, ESXi and more.</sub></td>
-<td align="right"><b>796</b></td>
+<td align="right"><b>797</b></td>
 <td align="right">243</td>
 <td>PowerShell</td>
 </tr>
@@ -702,17 +702,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/decebals.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decebals/claude-code-java"><b>decebals/claude-code-java</b></a><br><sub>Reusable AI development infrastructure for Java projects, optimized for Claude Code</sub></td>
-<td align="right"><b>784</b></td>
-<td align="right">154</td>
-<td>Shell</td>
+<td><img src="https://github.com/ClimenteA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClimenteA/flaskwebgui"><b>ClimenteA/flaskwebgui</b></a><br><sub>Create desktop applications with Flask/Django/FastAPI!</sub></td>
+<td align="right"><b>785</b></td>
+<td align="right">75</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/ClimenteA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClimenteA/flaskwebgui"><b>ClimenteA/flaskwebgui</b></a><br><sub>Create desktop applications with Flask/Django/FastAPI!</sub></td>
+<td><img src="https://github.com/decebals.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decebals/claude-code-java"><b>decebals/claude-code-java</b></a><br><sub>Reusable AI development infrastructure for Java projects, optimized for Claude Code</sub></td>
 <td align="right"><b>783</b></td>
-<td align="right">75</td>
-<td>Python</td>
+<td align="right">155</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">100</td>

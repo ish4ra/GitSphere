@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **463** | 02 Dec 2026 | <a href="../../data/developers/CM.json">JSON</a> |
+| 🟡 Provisional | **463** | 03 Dec 2026 | <a href="../../data/developers/CM.json">JSON</a> |
 
 </div>
 
@@ -1675,17 +1675,17 @@
 </tr>
 <tr>
 <td align="right">237</td>
-<td><a href="https://github.com/kribst"><img src="https://avatars.githubusercontent.com/u/96442478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kribst"><b>Ilassi djoba lionel vutus</b></a><br><sub>&#64;kribst</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">32</td>
-<td><sub>cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">238</td>
 <td><a href="https://github.com/Emmanueltt21"><img src="https://avatars.githubusercontent.com/u/81640127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmanueltt21"><b>Emmanuel Taah</b></a><br><sub>&#64;Emmanueltt21</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">31</td>
 <td><sub>Douala, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">238</td>
+<td><a href="https://github.com/kribst"><img src="https://avatars.githubusercontent.com/u/96442478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kribst"><b>Ilassi djoba lionel vutus</b></a><br><sub>&#64;kribst</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">31</td>
+<td><sub>cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">239</td>

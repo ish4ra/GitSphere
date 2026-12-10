@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **417** | 02 Dec 2026 | <a href="../../data/developers/JM.json">JSON</a> |
+| 🟡 Provisional | **417** | 03 Dec 2026 | <a href="../../data/developers/JM.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/HotCakeX"><img src="https://avatars.githubusercontent.com/u/118815227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HotCakeX"><b>Violet Hansen</b></a><br><sub>&#64;HotCakeX</sub></td>
-<td align="right"><b>1,253</b></td>
+<td align="right"><b>1,257</b></td>
 <td align="right">8</td>
 <td><sub>Silent Hill</sub></td>
 </tr>

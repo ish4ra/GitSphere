@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 02 Dec 2026 | <a href="../../data/developers/PW.json">JSON</a> |
+| 🟡 Provisional | **16** | 03 Dec 2026 | <a href="../../data/developers/PW.json">JSON</a> |
 
 </div>
 

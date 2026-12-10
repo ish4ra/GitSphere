@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **65** | 02 Dec 2026 | <a href="../../data/developers/YT.json">JSON</a> |
+| 🟡 Provisional | **65** | 03 Dec 2026 | <a href="../../data/developers/YT.json">JSON</a> |
 
 </div>
 
@@ -485,7 +485,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 65 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 17 of 56 in round 1.
+- **Location discovery:** term 20 of 56 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

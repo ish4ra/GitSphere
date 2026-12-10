@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 07 Dec 2026 | <a href="../data/PS.json">JSON</a> |
+| 🟡 Provisional | **21** | 08 Dec 2026 | <a href="../data/PS.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/skmail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skmail/responsive-viewer"><b>skmail/responsive-viewer</b></a><br><sub>Responsive Viewer - chrome extension to show multiple screens in one view.</sub></td>
-<td align="right"><b>848</b></td>
+<td align="right"><b>847</b></td>
 <td align="right">94</td>
 <td>TypeScript</td>
 </tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MrM8BRH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrM8BRH/SuperLibrary"><b>MrM8BRH/SuperLibrary</b></a><br><sub>A massive, curated collection of information security books, study guides, cheat sheets, and resources. This library is…</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">44</td>
 <td>Python</td>
 </tr>
@@ -161,6 +161,13 @@
 <td align="right">3</td>
 <td>CSS</td>
 </tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/Nazeh-Taha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nazeh-Taha/react-responsive-animate-navbar"><b>Nazeh-Taha/react-responsive-animate-navbar</b></a><br><sub>React js Library - Responsive Animated Navbar</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">26</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -169,7 +176,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 87 stars; 20 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 83 stars; 21 attributed candidates are tracked.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

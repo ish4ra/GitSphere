@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **421** | 02 Dec 2026 | <a href="../../data/developers/BO.json">JSON</a> |
+| 🟡 Provisional | **421** | 03 Dec 2026 | <a href="../../data/developers/BO.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/SergioRibera"><img src="https://avatars.githubusercontent.com/u/56278796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SergioRibera"><b>Sergio Alejandro Ribera Costa</b></a><br><sub>&#64;SergioRibera</sub></td>
-<td align="right"><b>263</b></td>
+<td align="right"><b>262</b></td>
 <td align="right">184</td>
 <td><sub>Santa Cruz de la Sierra, Bolivia</sub></td>
 </tr>

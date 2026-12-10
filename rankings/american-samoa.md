@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 07 Dec 2026 | <a href="../data/AS.json">JSON</a> |
+| 🟡 Provisional | **35** | 08 Dec 2026 | <a href="../data/AS.json">JSON</a> |
 
 </div>
 
@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/gowvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gowvp/owl"><b>gowvp/owl</b></a><br><sub>GB28181 - 2022 NVR &#124; ONVIF/RTMP/RTSP &#124; ZLMediaKit &#124; 本地 YOLO 检测 &#124; 私有部署</sub></td>
-<td align="right"><b>826</b></td>
-<td align="right">170</td>
+<td align="right"><b>832</b></td>
+<td align="right">171</td>
 <td>Go</td>
 </tr>
 <tr>

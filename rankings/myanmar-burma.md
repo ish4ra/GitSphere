@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **31** | 07 Dec 2026 | <a href="../data/MM.json">JSON</a> |
+| 🟡 Provisional | **33** | 08 Dec 2026 | <a href="../data/MM.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/ADB-OTG"><b>KhunHtetzNaing/ADB-OTG</b></a><br><sub>Android Debug Bridge On The Go.</sub></td>
-<td align="right"><b>1,010</b></td>
-<td align="right">431</td>
+<td align="right"><b>1,011</b></td>
+<td align="right">430</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/netgoat-xyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netgoat-xyz/netgoat"><b>netgoat-xyz/netgoat</b></a><br><sub>A Cloudflare alternative for local and cloud use, can be used ontop of cloudflare for cloudflares paid features, but fo…</sub></td>
 <td align="right"><b>904</b></td>
-<td align="right">52</td>
+<td align="right">51</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/RpcSsImpersonator"><b>sailay1996/RpcSsImpersonator</b></a><br><sub>Privilege Escalation Via RpcSs svc</sub></td>
-<td align="right"><b>179</b></td>
+<td align="right"><b>178</b></td>
 <td align="right">34</td>
 <td>C</td>
 </tr>
@@ -238,6 +238,20 @@
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/sanlinhtik3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanlinhtik3/thalika-voice-clone"><b>sanlinhtik3/thalika-voice-clone</b></a><br><sub>အသံတွေကို Clone လုပ်နိုင်တဲ့ &quot;သာလိကာ Voice Clone&quot; App ပါ။ သတိထားရမှာက ကိုယ်အသံ cone လုပ်မယ့်သူက ကိုယ့်အသံသာဖြစ်ရမယ်။ အက…</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">56</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/HyatMyat4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HyatMyat4/galaxy-portfolio"><b>HyatMyat4/galaxy-portfolio</b></a><br><sub>Next js 13 + App Router , TypeScript , React , Redux , Tailwind Css , HeroIcons , Next Auth , Jwt Token , dark/light</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">18</td>
+<td>HTML</td>
+</tr>
 </tbody>
 </table>
 
@@ -246,8 +260,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 95 stars; 31 attributed candidates are tracked.
-- 117 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 83 stars; 33 attributed candidates are tracked.
+- 115 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

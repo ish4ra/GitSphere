@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **458** | 02 Dec 2026 | <a href="../../data/developers/IQ.json">JSON</a> |
+| 🟡 Provisional | **458** | 03 Dec 2026 | <a href="../../data/developers/IQ.json">JSON</a> |
 
 </div>
 

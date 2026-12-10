@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **87** | 07 Dec 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **87** | 08 Dec 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/gruvbox-wallpapers"><b>AngelJumbo/gruvbox-wallpapers</b></a><br><sub>Gruvbox theme Wallpapers</sub></td>
-<td align="right"><b>1,301</b></td>
+<td align="right"><b>1,306</b></td>
 <td align="right">133</td>
 <td>Shell</td>
 </tr>
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/voice-satellite-card-integration"><b>jxlarrea/voice-satellite-card-integration</b></a><br><sub>Voice Satellite turns any tablet, phone, or browser into a hands-free voice assistant for Home Assistant</sub></td>
-<td align="right"><b>956</b></td>
-<td align="right">46</td>
+<td align="right"><b>957</b></td>
+<td align="right">45</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Eddycrack864.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eddycrack864/UVR5-UI"><b>Eddycrack864/UVR5-UI</b></a><br><sub>Ultimate Vocal Remover 5 with Gradio UI. Separate an audio file into various stems, using multiple models</sub></td>
-<td align="right"><b>837</b></td>
+<td align="right"><b>842</b></td>
 <td align="right">76</td>
 <td>Python</td>
 </tr>
@@ -219,45 +219,45 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite"><b>jxlarrea/lineageos-echo-kiosk-satellite</b></a><br><sub>LineageOS 18.1 (Android 11) images for Amazon Echo devices, tuned to run the full Kiosk Satellite experience out of the…</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">11</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/sssnake"><b>AngelJumbo/sssnake</b></a><br><sub>cli snake game that plays itself</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">17</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/livewire-resource-time-grid"><b>asantibanez/livewire-resource-time-grid</b></a><br><sub>Laravel Livewire component to show Events by time and resource in a good looking grid</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">46</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/CondorCoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CondorCoders/github-readme-profile"><b>CondorCoders/github-readme-profile</b></a></td>
 <td align="right"><b>231</b></td>
 <td align="right">19</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/DarkSMS"><b>Darkmux/DarkSMS</b></a><br><sub>DarkSMS es un script que utiliza la API del sitio web (https://textbelt.com) para enviar un mensaje de texto personaliz…</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">15</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/pedropalau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedropalau/react-bnb-gallery"><b>pedropalau/react-bnb-gallery</b></a><br><sub>Accessible React lightbox and photo gallery component inspired by Airbnb’s image gallery.</sub></td>
 <td align="right"><b>219</b></td>
 <td align="right">84</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite"><b>jxlarrea/lineageos-echo-kiosk-satellite</b></a><br><sub>LineageOS 18.1 (Android 11) images for Amazon Echo devices, tuned to run the full Kiosk Satellite experience out of the…</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">9</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/enmanuelmag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enmanuelmag/agent-harness-kit"><b>enmanuelmag/agent-harness-kit</b></a><br><sub>A provider-agnostic scaffolding kit for running structured multi-agent workflows in your codebase.</sub></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>186</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
@@ -331,17 +331,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/tree-sitter-comment"><b>stsewd/tree-sitter-comment</b></a><br><sub>Tree-sitter grammar for comment tags like TODO, FIXME(user).</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">21</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/GabySol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GabySol/OmesTutorials2020"><b>GabySol/OmesTutorials2020</b></a><br><sub>Programas realizados en el canal de youtube OMES.</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">162</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/tree-sitter-comment"><b>stsewd/tree-sitter-comment</b></a><br><sub>Tree-sitter grammar for comment tags like TODO, FIXME(user).</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">20</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -639,7 +639,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 86 stars; 87 attributed candidates are tracked.
-- 2 multi-repository owners are queued for expansion.
+- 1 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

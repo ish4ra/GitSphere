@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/AR.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/AR.json">JSON</a> |
 
 </div>
 
@@ -311,30 +311,30 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/marcosnils.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcosnils/bin"><b>marcosnils/bin</b></a><br><sub>Effortless binary manager</sub></td>
-<td align="right"><b>1,329</b></td>
+<td align="right"><b>1,333</b></td>
 <td align="right">78</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/CharlesWiltgen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CharlesWiltgen/Axiom"><b>CharlesWiltgen/Axiom</b></a><br><sub>Battle-tested Claude Code skills for modern xOS (iOS, iPadOS, watchOS, tvOS) development</sub></td>
-<td align="right"><b>1,283</b></td>
+<td align="right"><b>1,285</b></td>
 <td align="right">89</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/leandr0ck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leandr0ck/phaser-es6-webpack"><b>leandr0ck/phaser-es6-webpack</b></a><br><sub>A bootstrap project for create games with Phaser + ES6 + Webpack.</sub></td>
-<td align="right"><b>1,279</b></td>
-<td align="right">301</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/valpackett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valpackett/awesome-gtk"><b>valpackett/awesome-gtk</b></a><br><sub>List of awesome GTK (3/4) applications</sub></td>
+<td align="right"><b>1,280</b></td>
+<td align="right">71</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/valpackett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valpackett/awesome-gtk"><b>valpackett/awesome-gtk</b></a><br><sub>List of awesome GTK (3/4) applications</sub></td>
+<td><img src="https://github.com/leandr0ck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leandr0ck/phaser-es6-webpack"><b>leandr0ck/phaser-es6-webpack</b></a><br><sub>A bootstrap project for create games with Phaser + ES6 + Webpack.</sub></td>
 <td align="right"><b>1,279</b></td>
-<td align="right">71</td>
-<td>Python</td>
+<td align="right">300</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -353,21 +353,21 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/codedgar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codedgar/Puppertino"><b>codedgar/Puppertino</b></a><br><sub>A CSS framework based on Human Guidelines from apple</sub></td>
-<td align="right"><b>1,222</b></td>
-<td align="right">49</td>
+<td align="right"><b>1,223</b></td>
+<td align="right">48</td>
 <td>MDX</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/koalazak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koalazak/dorita980"><b>koalazak/dorita980</b></a><br><sub>Unofficial iRobot Roomba and Braava (i7/i7+, 980, 960, 900, e5, 690, 675, m6, etc) node.js library (SDK) to control you…</sub></td>
-<td align="right"><b>1,215</b></td>
+<td align="right"><b>1,216</b></td>
 <td align="right">179</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/mlomb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mlomb/chat-analytics"><b>mlomb/chat-analytics</b></a><br><sub>Generate interactive, beautiful and insightful chat analysis reports</sub></td>
-<td align="right"><b>1,201</b></td>
+<td align="right"><b>1,202</b></td>
 <td align="right">81</td>
 <td>TypeScript</td>
 </tr>
@@ -402,22 +402,22 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/juancarlospaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juancarlospaco/faster-than-requests"><b>juancarlospaco/faster-than-requests</b></a><br><sub>Faster requests on Python 3</sub></td>
-<td align="right"><b>1,134</b></td>
+<td align="right"><b>1,133</b></td>
 <td align="right">87</td>
 <td>Nim</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/Flode-Labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Flode-Labs/vid2densepose"><b>Flode-Labs/vid2densepose</b></a><br><sub>Convert your videos to densepose and use it on MagicAnimate</sub></td>
-<td align="right"><b>1,101</b></td>
+<td align="right"><b>1,102</b></td>
 <td align="right">133</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/asternic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asternic/wuzapi"><b>asternic/wuzapi</b></a><br><sub>Simple RESTful API for WhatsApp in Golang (using the Whatsmeow multi device library)</sub></td>
-<td align="right"><b>1,077</b></td>
-<td align="right">503</td>
+<td align="right"><b>1,079</b></td>
+<td align="right">506</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -465,8 +465,8 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/soyHenry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyHenry/Python-Prep"><b>soyHenry/Python-Prep</b></a></td>
-<td align="right"><b>1,000</b></td>
-<td align="right">15,189</td>
+<td align="right"><b>1,001</b></td>
+<td align="right">15,190</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -479,7 +479,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/react-dragula"><b>bevacqua/react-dragula</b></a><br><sub>:ok&#95;hand: Drag and drop so simple it hurts</sub></td>
-<td align="right"><b>996</b></td>
+<td align="right"><b>997</b></td>
 <td align="right">73</td>
 <td>JavaScript</td>
 </tr>
@@ -493,7 +493,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/RainbowCookie32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RainbowCookie32/rusty-psn"><b>RainbowCookie32/rusty-psn</b></a><br><sub>A GUI/CLI tool for downloading PS3, PS4, and PSVita game updates</sub></td>
-<td align="right"><b>955</b></td>
+<td align="right"><b>959</b></td>
 <td align="right">52</td>
 <td>Rust</td>
 </tr>
@@ -508,7 +508,7 @@
 <td align="right">70</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/feedi"><b>facundoolano/feedi</b></a><br><sub>A personal feed reader</sub></td>
 <td align="right"><b>934</b></td>
-<td align="right">32</td>
+<td align="right">33</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -522,7 +522,7 @@
 <td align="right">72</td>
 <td><img src="https://github.com/atralice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atralice/Curso.Prep.Henry"><b>atralice/Curso.Prep.Henry</b></a><br><sub>Curso de Preparación para Ingresar a Henry.</sub></td>
 <td align="right"><b>927</b></td>
-<td align="right">23,583</td>
+<td align="right">23,572</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -549,35 +549,35 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/lambdaclass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lambdaclass/ethrex"><b>lambdaclass/ethrex</b></a><br><sub>Minimalist, stable, modular, fast, and ZK native implementation of the Ethereum protocol in Rust. L1 and L2 execution c…</sub></td>
-<td align="right"><b>917</b></td>
-<td align="right">265</td>
+<td align="right"><b>918</b></td>
+<td align="right">268</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/reingart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reingart/pyfpdf"><b>reingart/pyfpdf</b></a><br><sub>Simple PDF generation for Python (FPDF PHP port)</sub></td>
 <td align="right"><b>912</b></td>
-<td align="right">668</td>
+<td align="right">671</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/linuxmobile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxmobile/shin"><b>linuxmobile/shin</b></a><br><sub>A study in structural evolution. An elegant NixOS environment designed to move with the rhythm of your creative core.</sub></td>
+<td align="right"><b>886</b></td>
+<td align="right">48</td>
+<td>Nix</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/elmasse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elmasse/nextein"><b>elmasse/nextein</b></a> <sub>archived</sub><br><sub>A static site generator with markdown + react for Next.js</sub></td>
 <td align="right"><b>886</b></td>
 <td align="right">33</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><img src="https://github.com/linuxmobile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxmobile/shin"><b>linuxmobile/shin</b></a><br><sub>A study in structural evolution. An elegant NixOS environment designed to move with the rhythm of your creative core.</sub></td>
-<td align="right"><b>885</b></td>
-<td align="right">48</td>
-<td>Nix</td>
-</tr>
-<tr>
 <td align="right">80</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/aso"><b>facundoolano/aso</b></a><br><sub>Tools for app store optimization on iTunes and Google Play</sub></td>
-<td align="right"><b>879</b></td>
+<td align="right"><b>880</b></td>
 <td align="right">145</td>
 <td>JavaScript</td>
 </tr>
@@ -605,8 +605,8 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/Haervwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Haervwe/open-webui-tools"><b>Haervwe/open-webui-tools</b></a><br><sub>Open‑WebUI Tools is a modular toolkit designed to extend and enrich your Open WebUI instance, turning it into a powerfu…</sub></td>
-<td align="right"><b>843</b></td>
-<td align="right">85</td>
+<td align="right"><b>844</b></td>
+<td align="right">87</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -619,7 +619,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/lucasromerodb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lucasromerodb/liquid-glass-effect-macos"><b>lucasromerodb/liquid-glass-effect-macos</b></a><br><sub>Demo here</sub></td>
-<td align="right"><b>831</b></td>
+<td align="right"><b>832</b></td>
 <td align="right">56</td>
 <td>HTML</td>
 </tr>
@@ -633,7 +633,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/enzonotario.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enzonotario/dolarapi.com"><b>enzonotario/dolarapi.com</b></a><br><sub>API desarrollada en EsJS para las diferentes cotizaciones de Dólar en Argentina, Chile, Venezuela, Uruguay, México, Bol…</sub></td>
-<td align="right"><b>775</b></td>
+<td align="right"><b>776</b></td>
 <td align="right">62</td>
 <td>JavaScript</td>
 </tr>
@@ -653,9 +653,9 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/aaaguirrep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aaaguirrep/offensive-docker"><b>aaaguirrep/offensive-docker</b></a><br><sub>Offensive Docker is an image with the more used offensive tools to create an environment easily and quickly to launch a…</sub></td>
-<td align="right"><b>771</b></td>
-<td align="right">156</td>
+<td><img src="https://github.com/aaaguirrep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aaaguirrep/offensive-docker"><b>aaaguirrep/offensive-docker</b></a> <sub>archived</sub><br><sub>Offensive Docker is an image with the more used offensive tools to create an environment easily and quickly to launch a…</sub></td>
+<td align="right"><b>772</b></td>
+<td align="right">157</td>
 <td>Dockerfile</td>
 </tr>
 <tr>

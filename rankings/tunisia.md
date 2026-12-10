@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/OussamaMater.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaMater/Laravel-Tips"><b>OussamaMater/Laravel-Tips</b></a><br><sub>Daily Laravel and PHP tips.</sub></td>
-<td align="right"><b>1,310</b></td>
+<td align="right"><b>1,308</b></td>
 <td align="right">100</td>
 <td>Shell</td>
 </tr>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/TFAGaming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TFAGaming/DiscordJS-V14-Bot-Template"><b>TFAGaming/DiscordJS-V14-Bot-Template</b></a> <sub>archived</sub><br><sub>A Discord bot with commands, components and events handler based on the latest discord.js v14 and fully written in Java…</sub></td>
-<td align="right"><b>408</b></td>
+<td align="right"><b>407</b></td>
 <td align="right">202</td>
 <td>JavaScript</td>
 </tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/omarabid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarabid/Self-Hosted-WordPress-Plugin-repository"><b>omarabid/Self-Hosted-WordPress-Plugin-repository</b></a><br><sub>Create your own self-hosted WordPress Plugin repository for pushing automatic updates.</sub></td>
-<td align="right"><b>396</b></td>
+<td align="right"><b>395</b></td>
 <td align="right">124</td>
 <td>PHP</td>
 </tr>
@@ -262,15 +262,15 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/TahaHachana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TahaHachana/OpenSEO"><b>TahaHachana/OpenSEO</b></a><br><sub>Desktop SEO checker: enter a URL, get a report. Rust + Tauri.</sub></td>
-<td align="right"><b>359</b></td>
-<td align="right">87</td>
+<td align="right"><b>367</b></td>
+<td align="right">89</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/AlaBouali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlaBouali/bane"><b>AlaBouali/bane</b></a><br><sub>The &quot;bane&quot; Python library stands out as a robust toolkit catering to a wide spectrum of cybersecurity and networking ta…</sub></td>
 <td align="right"><b>358</b></td>
-<td align="right">71</td>
+<td align="right">70</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Zephkek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zephkek/XStoreUnlocker"><b>Zephkek/XStoreUnlocker</b></a><br><sub>DLC unlocker for Microsoft Store and Xbox PC games.</sub></td>
-<td align="right"><b>307</b></td>
+<td align="right"><b>309</b></td>
 <td align="right">25</td>
 <td>C++</td>
 </tr>
@@ -451,7 +451,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/SkillPrompts"><b>Ademking/SkillPrompts</b></a><br><sub>A browser extension to create, organize, and reuse customizable AI prompts across multiple AI chat platforms for faster…</sub></td>
-<td align="right"><b>174</b></td>
+<td align="right"><b>175</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
@@ -639,87 +639,87 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/design-patterns-in-multiple-languages"><b>JawherKl/design-patterns-in-multiple-languages</b></a><br><sub>In this project, I will provide examples of all major design patterns and demonstrate how they are implemented in PHP,…</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">23</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/turbopape.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turbopape/milestones"><b>turbopape/milestones</b></a><br><sub>The Automagic Project Planner</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">21</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/azizamari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azizamari/Ncodi"><b>azizamari/Ncodi</b></a><br><sub>Tunisian Programming Language, Ncodi - Code in your own words.</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">11</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/HoussemTN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HoussemTN/Al-quran-Al-karim"><b>HoussemTN/Al-quran-Al-karim</b></a> <sub>archived</sub><br><sub>The Noble Qur’an - Hafs from Asim &#91;Arabic Edition&#93;</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">38</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
+<td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/devops-guide"><b>JawherKl/devops-guide</b></a><br><sub>This project serves as a comprehensive resource for anyone interested in learning and implementing DevOps tools, and wo…</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">34</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/tikservices.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tikservices/html5-video-everywhere"><b>tikservices/html5-video-everywhere</b></a><br><sub>Higher performance and stable video watching experience on the web</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">23</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/youssefbennour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youssefbennour/AspNetCore.Starter"><b>youssefbennour/AspNetCore.Starter</b></a><br><sub>A modular-monolith ASP.NET Core starter inspired by Evolutionary-architecture</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">15</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/cascader-shadcn"><b>Ademking/cascader-shadcn</b></a><br><sub>A cascading dropdown menu component for selecting hierarchical data like locations, categories, or organizational struc…</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/SLAYER-LEECHER"><b>X-SLAYER/SLAYER-LEECHER</b></a> <sub>archived</sub><br><sub>Slayer Leecher just Like any other Combo Leechers, it&#39;s a Combo Making Tool Coded By X-SLAYER. It&#39;s used to scrap and p…</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">81</td>
 <td>Visual Basic .NET</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Fakerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fakerr/goto"><b>Fakerr/goto</b></a><br><sub>Navigate long command lines using a minimalistic char-based decision tree.</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">3</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/zemmali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zemmali/DevSecOps-Toolchain"><b>zemmali/DevSecOps-Toolchain</b></a><br><sub>DevSecOps Toolchain</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">39</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/DVR-Exploiter"><b>Cyb0r9/DVR-Exploiter</b></a><br><sub>DVR-Exploiter a Bash Script Program Exploit The DVR&#39;s Based on CVE-2018-9995</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">35</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/ennouri0maak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ennouri0maak/forredditors"><b>ennouri0maak/forredditors</b></a><br><sub>the project that 1.9k redditors reclamed me to do, everything on the txt file</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">21</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/AliHichem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliHichem/AliDatatableBundle"><b>AliHichem/AliDatatableBundle</b></a> <sub>archived</sub><br><sub>Symfony2 Ajax Datagrid Bundle for doctrine2 entities</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">68</td>
-<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 111 stars; 137 attributed candidates are tracked.
-- 66 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 112 stars; 140 attributed candidates are tracked.
+- 59 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

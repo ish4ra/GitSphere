@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 07 Dec 2026 | <a href="../data/GL.json">JSON</a> |
+| 🟡 Provisional | **3** | 10 Dec 2026 | <a href="../data/GL.json">JSON</a> |
 
 </div>
 
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/MicroPythonOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MicroPythonOS/MicroPythonOS"><b>MicroPythonOS/MicroPythonOS</b></a><br><sub>A complete operating system for microcontrollers like the ESP32, inspired by Android and iOS.</sub></td>
-<td align="right"><b>790</b></td>
-<td align="right">102</td>
+<td align="right"><b>791</b></td>
+<td align="right">103</td>
 <td>C</td>
 </tr>
 </tbody>
@@ -50,7 +50,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 790 stars; 3 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 791 stars; 3 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 19 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

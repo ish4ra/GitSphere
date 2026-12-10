@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **101** | 22 Nov 2026 | <a href="../../data/contributors/SD.json">JSON</a> |
+| 🟠 Stale | **102** | 22 Nov 2026 | <a href="../../data/contributors/SD.json">JSON</a> |
 
 </div>
 
@@ -871,6 +871,15 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/esmail830"><img src="https://avatars.githubusercontent.com/u/108563945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esmail830"><b>Ismail Rabie</b></a><br><sub>&#64;esmail830 · 2 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/AbuzarAlkhateeb"><img src="https://avatars.githubusercontent.com/u/20515331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbuzarAlkhateeb"><b>abuzar ALkhateeb</b></a><br><sub>&#64;AbuzarAlkhateeb · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -879,7 +888,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/kldMohammed"><img src="https://avatars.githubusercontent.com/u/17613367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kldMohammed"><b>Khalid Mohammed</b></a><br><sub>&#64;kldMohammed · 30 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -888,7 +897,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/Hassan-gobara"><img src="https://avatars.githubusercontent.com/u/75006333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hassan-gobara"><b>Hassan Adel Hassan Gobara</b></a><br><sub>&#64;Hassan-gobara · 4 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -897,7 +906,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/aziz-cpu"><img src="https://avatars.githubusercontent.com/u/70357815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aziz-cpu"><b>MarioX</b></a><br><sub>&#64;aziz-cpu · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -906,7 +915,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/0xlong-sd"><img src="https://avatars.githubusercontent.com/u/193998182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xlong-sd"><b>7assin0x1</b></a><br><sub>&#64;0xlong-sd · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -915,7 +924,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/Amjadadam1"><img src="https://avatars.githubusercontent.com/u/170848389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amjadadam1"><b>AMJAD ABDULRAHMAN ADAM</b></a><br><sub>&#64;Amjadadam1 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -924,7 +933,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><a href="https://github.com/RainRahma"><img src="https://avatars.githubusercontent.com/u/49533076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RainRahma"><b>Deng Jelvado</b></a><br><sub>&#64;RainRahma · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -939,7 +948,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 145 of 484 discovered developers (339 awaiting measurement).
+- **Measured:** 147 of 484 discovered developers (337 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 106 in round 1.

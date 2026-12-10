@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **163** | 02 Dec 2026 | <a href="../../data/developers/GL.json">JSON</a> |
+| 🟡 Provisional | **163** | 03 Dec 2026 | <a href="../../data/developers/GL.json">JSON</a> |
 
 </div>
 
@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><a href="https://github.com/sgoggins"><img src="https://avatars.githubusercontent.com/u/379847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgoggins"><b>Sean P. Goggins</b></a><br><sub>&#64;sgoggins</sub></td>
 <td align="right"><b>201</b></td>
-<td align="right">254</td>
+<td align="right">256</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>

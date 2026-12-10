@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/LU.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/LU.json">JSON</a> |
 
 </div>
 
@@ -89,26 +89,26 @@
 <td><img src="https://github.com/CIRCL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CIRCL/AIL-framework"><b>CIRCL/AIL-framework</b></a><br><sub>AIL framework - Analysis Information Leak framework. Project moved to https://github.com/ail-project</sub></td>
 <td align="right"><b>1,387</b></td>
 <td align="right">285</td>
-<td>HTML</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/0xrawsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xrawsec/whids"><b>0xrawsec/whids</b></a><br><sub>Open Source EDR for Windows</sub></td>
-<td align="right"><b>1,325</b></td>
+<td align="right"><b>1,324</b></td>
 <td align="right">155</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/gluetun-wiki"><b>qdm12/gluetun-wiki</b></a><br><sub>Home to the Markdown Wiki page for Gluetun</sub></td>
-<td align="right"><b>1,210</b></td>
+<td align="right"><b>1,211</b></td>
 <td align="right">111</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/koosoli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koosoli/ESPHomeDesigner"><b>koosoli/ESPHomeDesigner</b></a><br><sub>A visual drag-and-drop editor for ESPHome displays (E-Ink, OLED, LCD, Touch), running as a Home Assistant integration o…</sub></td>
-<td align="right"><b>1,171</b></td>
+<td align="right"><b>1,175</b></td>
 <td align="right">85</td>
 <td>JavaScript</td>
 </tr>
@@ -116,14 +116,14 @@
 <td align="right">14</td>
 <td><img src="https://github.com/kimwalisch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimwalisch/primesieve"><b>kimwalisch/primesieve</b></a><br><sub>🚀 Fast prime number generator</sub></td>
 <td align="right"><b>1,133</b></td>
-<td align="right">145</td>
+<td align="right">146</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/kunai-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kunai-project/kunai"><b>kunai-project/kunai</b></a><br><sub>Threat-hunting tool for Linux</sub></td>
-<td align="right"><b>1,106</b></td>
-<td align="right">81</td>
+<td align="right"><b>1,112</b></td>
+<td align="right">83</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -135,17 +135,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/jobtoday.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jobtoday/react-native-image-viewing"><b>jobtoday/react-native-image-viewing</b></a><br><sub>Tiny, purely TS, modal component for viewing images 🏙</sub></td>
-<td align="right"><b>946</b></td>
-<td align="right">307</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><img src="https://github.com/morteza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morteza/bootstrap-rtl"><b>morteza/bootstrap-rtl</b></a><br><sub>RTL Theme for Bootstrap v3.x</sub></td>
 <td align="right"><b>945</b></td>
 <td align="right">401</td>
 <td>CSS</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/jobtoday.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jobtoday/react-native-image-viewing"><b>jobtoday/react-native-image-viewing</b></a><br><sub>Tiny, purely TS, modal component for viewing images 🏙</sub></td>
+<td align="right"><b>945</b></td>
+<td align="right">307</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/onizet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onizet/html2openxml"><b>onizet/html2openxml</b></a><br><sub>Generate professional OpenXML Word documents from HTML while reusing existing styles, numbering definitions, and corpor…</sub></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>398</b></td>
 <td align="right">131</td>
 <td>C#</td>
 </tr>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/pymoveit2"><b>AndrejOrsula/pymoveit2</b></a><br><sub>Python interface for MoveIt 2</sub></td>
-<td align="right"><b>369</b></td>
+<td align="right"><b>370</b></td>
 <td align="right">112</td>
 <td>Python</td>
 </tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/snt-arg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snt-arg/lidar_situational_graphs"><b>snt-arg/lidar&#95;situational&#95;graphs</b></a><br><sub>Repository to generate in real-time Situational Graphs (S-Graphs) for robot pose and map optimization using 3D LiDAR Da…</sub></td>
-<td align="right"><b>330</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">35</td>
 <td>C++</td>
 </tr>
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/KoStard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KoStard/ESP32S3-USB-Keyboard-To-BLE"><b>KoStard/ESP32S3-USB-Keyboard-To-BLE</b></a><br><sub>Add BLE to your USB Keyboard</sub></td>
-<td align="right"><b>320</b></td>
+<td align="right"><b>321</b></td>
 <td align="right">46</td>
 <td>C++</td>
 </tr>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/dns"><b>qdm12/dns</b></a><br><sub>Docker DNS server on steroids to access DNS-over-TLS from Cloudflare, Google, Quad9, Quadrant or CleanBrowsing</sub></td>
-<td align="right"><b>300</b></td>
+<td align="right"><b>301</b></td>
 <td align="right">44</td>
 <td>Go</td>
 </tr>
@@ -611,23 +611,23 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/righettod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/righettod/toolbox-pentest-web"><b>righettod/toolbox-pentest-web</b></a><br><sub>Docker toolbox for pentest of web based application.</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">36</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/jesse-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesse-ai/example-strategies"><b>jesse-ai/example-strategies</b></a><br><sub>Example trading strategies to get you started with Jesse</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">60</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
-<td><img src="https://github.com/righettod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/righettod/toolbox-pentest-web"><b>righettod/toolbox-pentest-web</b></a><br><sub>Docker toolbox for pentest of web based application.</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">36</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">87</td>
 <td><img src="https://github.com/artgris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artgris/FileManagerBundle"><b>artgris/FileManagerBundle</b></a><br><sub>FileManager is a simple Multilingual File Manager Bundle for Symfony</sub></td>
 <td align="right"><b>181</b></td>
-<td align="right">92</td>
+<td align="right">91</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -653,17 +653,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/gz_moveit2_examples"><b>AndrejOrsula/gz&#95;moveit2&#95;examples</b></a><br><sub>C++ &amp; Python examples of using MoveIt 2 inside Gazebo</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">27</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/0xrawsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xrawsec/gene"><b>0xrawsec/gene</b></a><br><sub>Signature engine for all your logs</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">18</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/gz_moveit2_examples"><b>AndrejOrsula/gz&#95;moveit2&#95;examples</b></a><br><sub>C++ &amp; Python examples of using MoveIt 2 inside Gazebo</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">27</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">93</td>

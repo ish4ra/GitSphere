@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/LV.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/LV.json">JSON</a> |
 
 </div>
 
@@ -144,13 +144,13 @@
 <td align="right">18</td>
 <td><img src="https://github.com/martinsbalodis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinsbalodis/web-scraper-chrome-extension"><b>martinsbalodis/web-scraper-chrome-extension</b></a><br><sub>Web data extraction tool implemented as chrome extension</sub></td>
 <td align="right"><b>1,362</b></td>
-<td align="right">433</td>
+<td align="right">434</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/joomcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joomcode/errorx"><b>joomcode/errorx</b></a><br><sub>A comprehensive error handling library for Go</sub></td>
-<td align="right"><b>1,273</b></td>
+<td align="right"><b>1,272</b></td>
 <td align="right">32</td>
 <td>Go</td>
 </tr>
@@ -164,22 +164,22 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/PKRoma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PKRoma/ProcessHacker"><b>PKRoma/ProcessHacker</b></a><br><sub>A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware—mirror…</sub></td>
-<td align="right"><b>1,220</b></td>
+<td align="right"><b>1,221</b></td>
 <td align="right">201</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/arthepsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arthepsy/CVE-2021-4034"><b>arthepsy/CVE-2021-4034</b></a><br><sub>PoC for PwnKit: Local Privilege Escalation Vulnerability in polkit’s pkexec (CVE-2021-4034)</sub></td>
-<td align="right"><b>1,178</b></td>
-<td align="right">313</td>
+<td align="right"><b>1,179</b></td>
+<td align="right">312</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/CoolAdmin"><b>puikinsh/CoolAdmin</b></a><br><sub>Free Bootstrap 5 based admin dashboard template - open source and licensed under MIT license</sub></td>
-<td align="right"><b>1,139</b></td>
-<td align="right">653</td>
+<td align="right"><b>1,140</b></td>
+<td align="right">655</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/seishun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seishun/node-steam"><b>seishun/node-steam</b></a> <sub>archived</sub><br><sub>Interface directly with Steam servers from Node.js</sub></td>
-<td align="right"><b>998</b></td>
+<td align="right"><b>997</b></td>
 <td align="right">172</td>
 <td>JavaScript</td>
 </tr>
@@ -234,23 +234,23 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/sufee-admin-dashboard"><b>puikinsh/sufee-admin-dashboard</b></a><br><sub>A simple yet powerful Bootstrap 5 admin dashboard template.</sub></td>
-<td align="right"><b>898</b></td>
-<td align="right">494</td>
+<td align="right"><b>899</b></td>
+<td align="right">495</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/Kirlovon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kirlovon/Tape-Operator"><b>Kirlovon/Tape-Operator</b></a><br><sub>Скрипт, превращающий IMDB, TMDB, Kinopoisk и Letterboxd в бесплатные онлайн - кинотеатры! 🎥</sub></td>
+<td><img src="https://github.com/YahnisElsts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahnisElsts/wp-update-server"><b>YahnisElsts/wp-update-server</b></a><br><sub>A custom update API for WordPress plugins and themes. Intended to be used in conjunction with my plugin-update-checker…</sub></td>
 <td align="right"><b>883</b></td>
-<td align="right">60</td>
-<td>JavaScript</td>
+<td align="right">178</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/YahnisElsts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahnisElsts/wp-update-server"><b>YahnisElsts/wp-update-server</b></a><br><sub>A custom update API for WordPress plugins and themes. Intended to be used in conjunction with my plugin-update-checker…</sub></td>
-<td align="right"><b>881</b></td>
-<td align="right">178</td>
-<td>PHP</td>
+<td><img src="https://github.com/Kirlovon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kirlovon/Tape-Operator"><b>Kirlovon/Tape-Operator</b></a><br><sub>Скрипт, превращающий IMDB, TMDB, Kinopoisk и Letterboxd в бесплатные онлайн - кинотеатры! 🎥</sub></td>
+<td align="right"><b>882</b></td>
+<td align="right">60</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/onlyoffice-nextcloud"><b>ONLYOFFICE/onlyoffice-nextcloud</b></a><br><sub>The app which enables the users to edit office documents from Nextcloud using ONLYOFFICE Document Server, allows multip…</sub></td>
-<td align="right"><b>764</b></td>
+<td align="right"><b>762</b></td>
 <td align="right">205</td>
 <td>PHP</td>
 </tr>
@@ -452,20 +452,20 @@
 <td align="right">62</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/notika"><b>puikinsh/notika</b></a><br><sub>Free Bootstrap admin dashboard</sub></td>
 <td align="right"><b>394</b></td>
-<td align="right">223</td>
+<td align="right">224</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/web-apps"><b>ONLYOFFICE/web-apps</b></a><br><sub>The frontend for ONLYOFFICE Document Server which builds the program interface</sub></td>
 <td align="right"><b>389</b></td>
-<td align="right">442</td>
+<td align="right">443</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/denis-g.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denis-g/windows10-latency-optimization"><b>denis-g/windows10-latency-optimization</b></a><br><sub>:rocket: Windows 10/11 Latency Optimization – гайд про оптимизацию Windows и уменьшение задержек (latency, input-lag, t…</sub></td>
-<td align="right"><b>388</b></td>
+<td align="right"><b>389</b></td>
 <td align="right">29</td>
 <td>Batchfile</td>
 </tr>
@@ -478,17 +478,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/aik099.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aik099/PhpStormProtocol"><b>aik099/PhpStormProtocol</b></a><br><sub>Custom protocol handler for the PhpStorm</sub></td>
-<td align="right"><b>353</b></td>
-<td align="right">67</td>
-<td>PHP</td>
+<td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/sdkjs"><b>ONLYOFFICE/sdkjs</b></a><br><sub>JavaScript SDK which is a part of ONLYOFFICE Document Server and ONLYOFFICE Desktop Editors</sub></td>
+<td align="right"><b>352</b></td>
+<td align="right">335</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/sdkjs"><b>ONLYOFFICE/sdkjs</b></a><br><sub>JavaScript SDK which is a part of ONLYOFFICE Document Server and ONLYOFFICE Desktop Editors</sub></td>
+<td><img src="https://github.com/aik099.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aik099/PhpStormProtocol"><b>aik099/PhpStormProtocol</b></a><br><sub>Custom protocol handler for the PhpStorm</sub></td>
 <td align="right"><b>352</b></td>
-<td align="right">333</td>
-<td>JavaScript</td>
+<td align="right">67</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -507,7 +507,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/DashboardPack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DashboardPack/architectui-html-theme-free"><b>DashboardPack/architectui-html-theme-free</b></a><br><sub>ArchitectUI Dashboard Free is lightweight and comes packed with the minimal set of components to get you started. If yo…</sub></td>
-<td align="right"><b>336</b></td>
+<td align="right"><b>337</b></td>
 <td align="right">153</td>
 <td>Handlebars</td>
 </tr>
@@ -521,8 +521,8 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/kiaalap"><b>puikinsh/kiaalap</b></a><br><sub>Free admin dashboard template focused on education, online course and school management. Build using Bootstrap 5 and Vi…</sub></td>
-<td align="right"><b>329</b></td>
-<td align="right">240</td>
+<td align="right"><b>330</b></td>
+<td align="right">241</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -534,17 +534,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/assistunion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/assistunion/xml-stream"><b>assistunion/xml-stream</b></a><br><sub>XML stream parser based on Expat. Made for Node.</sub></td>
+<td align="right"><b>321</b></td>
+<td align="right">105</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/aivarsk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aivarsk/scruffy"><b>aivarsk/scruffy</b></a><br><sub>Makes SVG shapes look hand-drawn and creates UML diagrams using yUML (http://yuml.me) syntax</sub></td>
 <td align="right"><b>321</b></td>
 <td align="right">55</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/assistunion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/assistunion/xml-stream"><b>assistunion/xml-stream</b></a><br><sub>XML stream parser based on Expat. Made for Node.</sub></td>
-<td align="right"><b>320</b></td>
-<td align="right">105</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -563,7 +563,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/mbrock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbrock/wisp"><b>mbrock/wisp</b></a><br><sub>Lisp in WebAssembly</sub></td>
-<td align="right"><b>308</b></td>
+<td align="right"><b>309</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
@@ -577,14 +577,14 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/desktop-apps"><b>ONLYOFFICE/desktop-apps</b></a><br><sub>The frontend for ONLYOFFICE Desktop Editors which builds the program interface</sub></td>
-<td align="right"><b>297</b></td>
-<td align="right">106</td>
+<td align="right"><b>298</b></td>
+<td align="right">107</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/watch-devtube.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/watch-devtube/web"><b>watch-devtube/web</b></a><br><sub>🍿 Free and open-source tech video hub.</sub></td>
-<td align="right"><b>294</b></td>
+<td align="right"><b>295</b></td>
 <td align="right">47</td>
 <td>JavaScript</td>
 </tr>

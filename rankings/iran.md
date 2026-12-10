@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/IR.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/IR.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/vfarid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarid/v2ray-worker"><b>vfarid/v2ray-worker</b></a><br><sub>Total solution for V2Ray over Cloudflare&#39;s worker</sub></td>
 <td align="right"><b>1,423</b></td>
-<td align="right">2,204</td>
+<td align="right">2,203</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ghost1372.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghost1372/HandyControls"><b>ghost1372/HandyControls</b></a><br><sub>Contains some simple and commonly used WPF controls based on HandyControl</sub></td>
-<td align="right"><b>1,316</b></td>
+<td align="right"><b>1,317</b></td>
 <td align="right">112</td>
 <td>C#</td>
 </tr>
@@ -129,49 +129,49 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/HirbodBehnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HirbodBehnam/MTProtoProxyInstaller"><b>HirbodBehnam/MTProtoProxyInstaller</b></a><br><sub>One-click script to install MTProto Proxy server on CentOS, Ubuntu and Debian</sub></td>
-<td align="right"><b>1,215</b></td>
-<td align="right">219</td>
+<td align="right"><b>1,214</b></td>
+<td align="right">221</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/FDX100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FDX100/Auto_Tor_IP_changer"><b>FDX100/Auto&#95;Tor&#95;IP&#95;changer</b></a><br><sub>change your Ip address automatically This tool based on tor project</sub></td>
-<td align="right"><b>1,186</b></td>
-<td align="right">307</td>
+<td align="right"><b>1,188</b></td>
+<td align="right">306</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/0xRadikal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xRadikal/Free-v2ray-Configs"><b>0xRadikal/Free-v2ray-Configs</b></a><br><sub>🔒 Free V2Ray configs auto-updated every 15m &#124; VLESS, VMess, Trojan, Shadowsocks, Hysteria2, Reality &#124; subscription lin…</sub></td>
-<td align="right"><b>978</b></td>
-<td align="right">70</td>
+<td align="right"><b>990</b></td>
+<td align="right">72</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/VahidN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VahidN/EFCoreSecondLevelCacheInterceptor"><b>VahidN/EFCoreSecondLevelCacheInterceptor</b></a><br><sub>EF Core Second Level Cache Interceptor</sub></td>
+<td align="right"><b>973</b></td>
+<td align="right">107</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/smarteist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smarteist/Android-Image-Slider"><b>smarteist/Android-Image-Slider</b></a><br><sub>Android Auto Image Slider</sub></td>
 <td align="right"><b>972</b></td>
 <td align="right">312</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">20</td>
-<td><img src="https://github.com/VahidN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VahidN/EFCoreSecondLevelCacheInterceptor"><b>VahidN/EFCoreSecondLevelCacheInterceptor</b></a><br><sub>EF Core Second Level Cache Interceptor</sub></td>
-<td align="right"><b>972</b></td>
-<td align="right">107</td>
-<td>C#</td>
-</tr>
-<tr>
 <td align="right">21</td>
 <td><img src="https://github.com/shetabit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shetabit/payment"><b>shetabit/payment</b></a><br><sub>simple laravel payment package , supports multiple drivers</sub></td>
-<td align="right"><b>961</b></td>
+<td align="right"><b>959</b></td>
 <td align="right">155</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/dotnetzoom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dotnetzoom/AspNetCore-WebApi-Course"><b>dotnetzoom/AspNetCore-WebApi-Course</b></a><br><sub>🥇 Professional REST API design with ASP.NET Core WebAPI</sub></td>
-<td align="right"><b>935</b></td>
+<td align="right"><b>936</b></td>
 <td align="right">149</td>
 <td>C#</td>
 </tr>
@@ -184,7 +184,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/artart222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artart222/CodeArt"><b>artart222/CodeArt</b></a><br><sub>Use NeoVim as general purpose IDE</sub></td>
+<td><img src="https://github.com/artart222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artart222/CodeArt"><b>artart222/CodeArt</b></a><br><sub>A complete Neovim IDE you clone and configure from one settings file: 29 language packs (LSP, formatter, debugger, test…</sub></td>
 <td align="right"><b>904</b></td>
 <td align="right">33</td>
 <td>Lua</td>
@@ -199,14 +199,14 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/IRNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNova/Nova-Proxy-App"><b>IRNova/Nova-Proxy-App</b></a><br><sub>نوا پروکسی - ابزار پروکسی محلی قدرتمند با قابلیتهای GSA (Google Apps Script) با Domain Fronting، تکهتکهسازی TLS، تزریق…</sub></td>
-<td align="right"><b>865</b></td>
-<td align="right">128</td>
+<td align="right"><b>864</b></td>
+<td align="right">127</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/junguler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junguler/m3u-radio-music-playlists"><b>junguler/m3u-radio-music-playlists</b></a><br><sub>m3u playlists for radio music, sorted by popularity</sub></td>
-<td align="right"><b>775</b></td>
+<td align="right"><b>776</b></td>
 <td align="right">114</td>
 <td>HTML</td>
 </tr>
@@ -220,8 +220,8 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/Kamva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kamva/mgm"><b>Kamva/mgm</b></a><br><sub>Mongo Go Models (mgm) is a fast and simple MongoDB ODM for Go (based on official Mongo Go Driver)</sub></td>
-<td align="right"><b>763</b></td>
-<td align="right">61</td>
+<td align="right"><b>764</b></td>
+<td align="right">60</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -563,29 +563,29 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/TheGreatAzizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheGreatAzizi/AzuDL-GC2GD"><b>TheGreatAzizi/AzuDL-GC2GD</b></a><br><sub>A powerful Google Colab downloader that saves torrents, YouTube videos, playlists, audio, and direct links straight to…</sub></td>
-<td align="right"><b>411</b></td>
+<td align="right"><b>412</b></td>
 <td align="right">108</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/binafy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binafy/laravel-cart"><b>binafy/laravel-cart</b></a><br><sub>Laravel Cart is a customizable package for adding shopping cart functionality to Laravel applications</sub></td>
+<td align="right"><b>409</b></td>
+<td align="right">19</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/Azumi67.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azumi67/6TO4-GRE-IPIP-SIT"><b>Azumi67/6TO4-GRE-IPIP-SIT</b></a><br><sub>&#91;Multiple Servers&#93; Tunneling methods such as 6to4, GRE6, and IP6IP6, Geneve provide solutions for transmitting IPv6 pac…</sub></td>
 <td align="right"><b>407</b></td>
 <td align="right">151</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
-<td><img src="https://github.com/binafy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binafy/laravel-cart"><b>binafy/laravel-cart</b></a><br><sub>Laravel Cart is a customizable package for adding shopping cart functionality to Laravel applications</sub></td>
-<td align="right"><b>407</b></td>
-<td align="right">19</td>
-<td>PHP</td>
-</tr>
-<tr>
 <td align="right">81</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/fragment"><b>ircfspace/fragment</b></a><br><sub>توسط ابزار فرگمنت میتونین دامنههای مردهتون رو مجدد زنده کنید! / Using the Fragment tool, you can revive your dead domai…</sub></td>
 <td align="right"><b>401</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -598,7 +598,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/mthri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mthri/dfp-persian"><b>mthri/dfp-persian</b></a><br><sub>ترجمه آزاد کتاب Django for Professionals</sub></td>
-<td align="right"><b>399</b></td>
+<td align="right"><b>398</b></td>
 <td align="right">90</td>
 <td>Markdown</td>
 </tr>
@@ -613,7 +613,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/mjnaderi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mjnaderi/Sharif-Judge"><b>mjnaderi/Sharif-Judge</b></a><br><sub>A free and open source online judge system for programming courses</sub></td>
 <td align="right"><b>395</b></td>
-<td align="right">157</td>
+<td align="right">156</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -626,37 +626,37 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/ALIILAPRO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ALIILAPRO/v2rayNG-Config"><b>ALIILAPRO/v2rayNG-Config</b></a><br><sub>Get new and fast config for bypassing net.</sub></td>
-<td align="right"><b>380</b></td>
+<td align="right"><b>381</b></td>
 <td align="right">53</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/FDX100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FDX100/GOD-KILLER"><b>FDX100/GOD-KILLER</b></a><br><sub>simple SMS-BOMBER and SMS Sender made with python work for Windows and Linux</sub></td>
+<td align="right"><b>376</b></td>
+<td align="right">70</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/mehrabmp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mehrabmp/kara-shop"><b>mehrabmp/kara-shop</b></a> <sub>archived</sub><br><sub>KARA - Ecommerce built with T3 Stack : NextJS, TypeScript, tRPC, Prisma, NextAuth and styled with Tailwind CSS</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">65</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><img src="https://github.com/FDX100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FDX100/GOD-KILLER"><b>FDX100/GOD-KILLER</b></a><br><sub>simple SMS-BOMBER and SMS Sender made with python work for Windows and Linux</sub></td>
-<td align="right"><b>375</b></td>
-<td align="right">70</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">90</td>
-<td><img src="https://github.com/ParsaKSH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParsaKSH/spoof-tunnel"><b>ParsaKSH/spoof-tunnel</b></a><br><sub>client-server tunnel with IP-Spoofing</sub></td>
-<td align="right"><b>372</b></td>
-<td align="right">116</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><img src="https://github.com/VahidN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VahidN/PdfReport.Core"><b>VahidN/PdfReport.Core</b></a><br><sub>PdfReport.Core is a code first reporting engine, which is built on top of the iTextSharp.LGPLv2.Core and EPPlus.Core li…</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">84</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/ParsaKSH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParsaKSH/spoof-tunnel"><b>ParsaKSH/spoof-tunnel</b></a><br><sub>client-server tunnel with IP-Spoofing</sub></td>
+<td align="right"><b>369</b></td>
+<td align="right">116</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -682,7 +682,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/IRNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNova/Nova-Server"><b>IRNova/Nova-Server</b></a><br><sub>Self-hosted, censorship-resistant proxy server with an all-in-one admin panel for Xray-core, sing-box, Hysteria2, and A…</sub></td>
-<td align="right"><b>362</b></td>
+<td align="right"><b>364</b></td>
 <td align="right">88</td>
 <td>Shell</td>
 </tr>
@@ -697,7 +697,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/vfarid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarid/cf-ip-scanner-py"><b>vfarid/cf-ip-scanner-py</b></a><br><sub>Cloudflare&#39;s IP Scanner in Python</sub></td>
 <td align="right"><b>356</b></td>
-<td align="right">70</td>
+<td align="right">71</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -710,16 +710,16 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/teleMirror"><b>ircfspace/teleMirror</b></a><br><sub>A simple desktop client for viewing Telegram channels, specifically designed for complex filtering environments like Ir…</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>355</b></td>
 <td align="right">60</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Hameds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hameds/IranCountryDivisions"><b>Hameds/IranCountryDivisions</b></a><br><sub>کلیه تقسیمات کشوری ایران تا سطح آبادی بر اساس اطلاعات مرکز آمار ایران تا پایان سال ۱۴۰۴</sub></td>
+<td><img src="https://github.com/ghost1372.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghost1372/DevWinUI"><b>ghost1372/DevWinUI</b></a><br><sub>DevWinUI is a collection of useful classes, controls, styles, and codes for WinUI 3. Create a WinUI app in less than a…</sub></td>
 <td align="right"><b>351</b></td>
-<td align="right">23</td>
-<td>TSQL</td>
+<td align="right">37</td>
+<td>C#</td>
 </tr>
 </tbody>
 </table>

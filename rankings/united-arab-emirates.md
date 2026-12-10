@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/AE.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/AE.json">JSON</a> |
 
 </div>
 
@@ -290,29 +290,29 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/FarazzShaikh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FarazzShaikh/THREE-CustomShaderMaterial"><b>FarazzShaikh/THREE-CustomShaderMaterial</b></a><br><sub>🧩 Extend Three.js standard materials with your own shaders!</sub></td>
-<td align="right"><b>1,376</b></td>
+<td align="right"><b>1,377</b></td>
 <td align="right">80</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/anastr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anastr/SpeedView"><b>anastr/SpeedView</b></a><br><sub>Dynamic Speedometer and Gauge for Android. amazing, powerful, and multi shape :zap:</sub></td>
-<td align="right"><b>1,352</b></td>
+<td align="right"><b>1,351</b></td>
 <td align="right">334</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/garylab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garylab/MakeMoneyWithAI"><b>garylab/MakeMoneyWithAI</b></a><br><sub>A list of open-source AI projects you can use to generate income easily.</sub></td>
-<td align="right"><b>1,294</b></td>
-<td align="right">183</td>
+<td align="right"><b>1,306</b></td>
+<td align="right">186</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/techwithtim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techwithtim/Price-Tracking-Web-Scraper"><b>techwithtim/Price-Tracking-Web-Scraper</b></a><br><sub>An automated price tracker that uses bright data, playwright, react and flask.</sub></td>
-<td align="right"><b>1,292</b></td>
-<td align="right">511</td>
+<td align="right"><b>1,295</b></td>
+<td align="right">510</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/hugeicons.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugeicons/hugeicons"><b>hugeicons/hugeicons</b></a><br><sub>Beautiful, consistent, pixel-perfect icons for every framework. 60,000+ icons (6,000+ free) for React, Vue, Svelte, Ang…</sub></td>
-<td align="right"><b>1,246</b></td>
+<td align="right"><b>1,247</b></td>
 <td align="right">51</td>
 <td>Dart</td>
 </tr>
@@ -346,15 +346,15 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/ayoubfathi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoubfathi/leaky-paths"><b>ayoubfathi/leaky-paths</b></a><br><sub>A collection of special paths linked to common sensitive APIs, devops internals, frameworks conf, known misconfiguratio…</sub></td>
-<td align="right"><b>1,207</b></td>
-<td align="right">172</td>
+<td align="right"><b>1,206</b></td>
+<td align="right">171</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/leap71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leap71/PicoGK"><b>leap71/PicoGK</b></a><br><sub>PicoGK is a compact and robust geometry kernel for Computational Engineering</sub></td>
-<td align="right"><b>1,190</b></td>
-<td align="right">200</td>
+<td align="right"><b>1,194</b></td>
+<td align="right">201</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -382,7 +382,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/tryAGI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tryAGI/LangChain"><b>tryAGI/LangChain</b></a><br><sub>C# implementation of LangChain. We try to be as close to the original as possible in terms of abstractions, but are ope…</sub></td>
 <td align="right"><b>1,083</b></td>
-<td align="right">154</td>
+<td align="right">157</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -395,7 +395,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/d35ha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d35ha/CallObfuscator"><b>d35ha/CallObfuscator</b></a><br><sub>Obfuscate specific windows apis with different apis</sub></td>
-<td align="right"><b>1,024</b></td>
+<td align="right"><b>1,023</b></td>
 <td align="right">173</td>
 <td>C++</td>
 </tr>
@@ -416,7 +416,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/ematvey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ematvey/tensorflow-seq2seq-tutorials"><b>ematvey/tensorflow-seq2seq-tutorials</b></a><br><sub>Dynamic seq2seq in TensorFlow, step by step</sub></td>
-<td align="right"><b>991</b></td>
+<td align="right"><b>990</b></td>
 <td align="right">367</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -473,7 +473,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/themsaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/themsaid/laravel-langman"><b>themsaid/laravel-langman</b></a><br><sub>Language files manager in your artisan console.</sub></td>
 <td align="right"><b>871</b></td>
-<td align="right">164</td>
+<td align="right">162</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -493,7 +493,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/haonan-li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haonan-li/CMMLU"><b>haonan-li/CMMLU</b></a><br><sub>CMMLU: Measuring massive multitask language understanding in Chinese</sub></td>
-<td align="right"><b>841</b></td>
+<td align="right"><b>842</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
@@ -529,7 +529,7 @@
 <td align="right">73</td>
 <td><img src="https://github.com/ematvey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ematvey/pybacktest"><b>ematvey/pybacktest</b></a><br><sub>Vectorized backtesting framework in Python / pandas, designed to make your backtesting easier — compact, simple and fast</sub></td>
 <td align="right"><b>824</b></td>
-<td align="right">238</td>
+<td align="right">239</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -548,16 +548,16 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/alexal1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexal1/Insomniac"><b>alexal1/Insomniac</b></a> <sub>archived</sub><br><sub>Instagram bot for automated Instagram interaction using Android device via ADB</sub></td>
-<td align="right"><b>816</b></td>
-<td align="right">170</td>
+<td><img src="https://github.com/2captcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2captcha/2captcha-python"><b>2captcha/2captcha-python</b></a><br><sub>Python 3 package for easy integration with the API of 2captcha captcha solving service to bypass recaptcha, сloudflare…</sub></td>
+<td align="right"><b>817</b></td>
+<td align="right">143</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/2captcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2captcha/2captcha-python"><b>2captcha/2captcha-python</b></a><br><sub>Python 3 package for easy integration with the API of 2captcha captcha solving service to bypass recaptcha, сloudflare…</sub></td>
+<td><img src="https://github.com/alexal1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexal1/Insomniac"><b>alexal1/Insomniac</b></a> <sub>archived</sub><br><sub>Instagram bot for automated Instagram interaction using Android device via ADB</sub></td>
 <td align="right"><b>816</b></td>
-<td align="right">143</td>
+<td align="right">170</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -571,7 +571,7 @@
 <td align="right">79</td>
 <td><img src="https://github.com/tiiuae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiiuae/Falcon-Perception"><b>tiiuae/Falcon-Perception</b></a><br><sub>Inference repo for Falcon-Perception and Falcon-OCR model, early-fusion, natively multimodal, dense Autoregressive Tran…</sub></td>
 <td align="right"><b>805</b></td>
-<td align="right">81</td>
+<td align="right">80</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -585,13 +585,13 @@
 <td align="right">81</td>
 <td><img src="https://github.com/mathusiast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathusiast/jquery.hotkeys"><b>mathusiast/jquery.hotkeys</b></a><br><sub>jquery.hotkeys plugin lets you easily add and remove handlers for keyboard events anywhere in your code supporting almo…</sub></td>
 <td align="right"><b>784</b></td>
-<td align="right">625</td>
+<td align="right">624</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/HavenDV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HavenDV/H.NotifyIcon"><b>HavenDV/H.NotifyIcon</b></a><br><sub>TrayIcon for WPF/WinUI/Uno/MAUI</sub></td>
-<td align="right"><b>773</b></td>
+<td align="right"><b>772</b></td>
 <td align="right">57</td>
 <td>C#</td>
 </tr>

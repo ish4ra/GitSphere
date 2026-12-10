@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/SV.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/SV.json">JSON</a> |
 
 </div>
 
@@ -122,8 +122,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/terrakube-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terrakube-io/terrakube"><b>terrakube-io/terrakube</b></a><br><sub>Open source IaC Automation and Collaboration Software.</sub></td>
-<td align="right"><b>1,021</b></td>
-<td align="right">161</td>
+<td align="right"><b>1,038</b></td>
+<td align="right">160</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-data-package-explorer"><b>Androz2091/discord-data-package-explorer</b></a><br><sub>🌀 What&#39;s really in your Discord Data package?</sub></td>
-<td align="right"><b>865</b></td>
+<td align="right"><b>866</b></td>
 <td align="right">70</td>
 <td>Svelte</td>
 </tr>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/mars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mars/heroku-nextjs"><b>mars/heroku-nextjs</b></a><br><sub>⏩ Deploy Next.js universal web apps to Heroku</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>366</b></td>
 <td align="right">37</td>
 <td>HTML</td>
 </tr>
@@ -466,22 +466,22 @@
 <td align="right">64</td>
 <td><img src="https://github.com/antongulin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antongulin/opencode-skill-creator"><b>antongulin/opencode-skill-creator</b></a><br><sub>Create, test, and optimize OpenCode skills. Supports OpenCode V2 and V1 ≥ 1.18.29. Adapted from Anthropic&#39;s skill-creat…</sub></td>
 <td align="right"><b>205</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/jmwilson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmwilson/oshw-active-probe"><b>jmwilson/oshw-active-probe</b></a><br><sub>2GHz single-ended active probe design</sub></td>
+<td align="right"><b>200</b></td>
+<td align="right">62</td>
+<td>Assembly</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/allejo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allejo/jekyll-anchor-headings"><b>allejo/jekyll-anchor-headings</b></a><br><sub>A GitHub Pages compatible way of adding anchors to your headings without a plug-in or JavaScript :octocat:</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">30</td>
 <td>Liquid</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/jmwilson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmwilson/oshw-active-probe"><b>jmwilson/oshw-active-probe</b></a><br><sub>2GHz single-ended active probe design</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">62</td>
-<td>Assembly</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -527,199 +527,199 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/cheng-kang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cheng-kang/wildfire"><b>cheng-kang/wildfire</b></a><br><sub>🔥From a little spark may burst a flame.</sub></td>
-<td align="right"><b>175</b></td>
-<td align="right">18</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/XSkinLoader"><b>WindySha/XSkinLoader</b></a><br><sub>侵入性最低，功能强大的Android换肤框架XSkinLoader</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">38</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/Poros"><b>WindySha/Poros</b></a><br><sub>This is a dynamic instrumentation tool that can inject xposed module into any appliation on rooted Android devices.</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">40</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><img src="https://github.com/saulhdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saulhdev/ZimLX"><b>saulhdev/ZimLX</b></a> <sub>archived</sub><br><sub>Open Source and free launcher for Android</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">26</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><img src="https://github.com/xeraa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeraa/elastic-docker"><b>xeraa/elastic-docker</b></a><br><sub>Development setups for Elasticsearch and Kibana with docker-compose</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">70</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><img src="https://github.com/leosuncin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leosuncin/nest-api-example"><b>leosuncin/nest-api-example</b></a><br><sub>Example of an Restful API with Nest.js and TypeORM</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">20</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><img src="https://github.com/hherzl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hherzl/EntityFrameworkCoreForTheEnterprise"><b>hherzl/EntityFrameworkCoreForTheEnterprise</b></a><br><sub>Entity Framework Core 2 for the Enterprise</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">89</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><img src="https://github.com/bitgetwallet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitgetwallet/download"><b>bitgetwallet/download</b></a><br><sub>Bitget Wallet Logos</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">65</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/webtorrent-share"><b>binux/webtorrent-share</b></a><br><sub>share files via webtorrent</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><img src="https://github.com/NewWorldComingSoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NewWorldComingSoon/llvm-msvc-build"><b>NewWorldComingSoon/llvm-msvc-build</b></a><br><sub>This project migrated to https://github.com/backengineering/llvm-msvc</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">23</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><img src="https://github.com/TKanX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TKanX/WPA-Dictionary"><b>TKanX/WPA-Dictionary</b></a> <sub>archived</sub><br><sub>Used to crack Wifi passwords (Current size: 3.1GB / Total number of passwords: 276 million)</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">15</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><img src="https://github.com/TKanX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TKanX/bio-forge"><b>TKanX/bio-forge</b></a><br><sub>A high-performance, pure Rust toolkit for standardizing and preparing biomolecular systems (proteins &amp; nucleic acids).…</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">7</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/insta.js"><b>Androz2091/insta.js</b></a><br><sub>💬 Object-oriented library for sending and receiving messages via Instagram</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">41</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/sosedoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sosedoff/opentable"><b>sosedoff/opentable</b></a> <sub>archived</sub><br><sub>Unofficial OpenTable API</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">37</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/xeraa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeraa/vagrant-elastic-stack"><b>xeraa/vagrant-elastic-stack</b></a><br><sub>Giving the Elastic Stack a try in Vagrant</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">43</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/xposed_module_loader"><b>WindySha/xposed&#95;module&#95;loader</b></a><br><sub>This is a library that can load installed xposed modules and load xposed modules by file path. And native libraries in…</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">53</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/bypassHiddenApiRestriction"><b>WindySha/bypassHiddenApiRestriction</b></a><br><sub>This is a library that can bypass the hidden api restriction on Android 9-12.</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">32</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/vitosans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitosans/rail"><b>vitosans/rail</b></a><br><sub>A modern terminal mail client for Gmail and Microsoft 365, with an MCP server for AI agents</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">9</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/slash-commands-gui"><b>Androz2091/slash-commands-gui</b></a><br><sub>GUI tool to explore Slash Commands of your bot, built on Vue 3 and TailwindCSS 🚀</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">22</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/calio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calio/ragel-cheat-sheet"><b>calio/ragel-cheat-sheet</b></a><br><sub>ragel cheat sheet</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">15</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/xeraa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeraa/microservice-monitoring"><b>xeraa/microservice-monitoring</b></a> <sub>archived</sub><br><sub>Monitor your Spring Boot application with the Elastic Stack all around</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">39</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/immoonancient.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/immoonancient/YTSubtitles"><b>immoonancient/YTSubtitles</b></a><br><sub>Contribute English subtitles for Chinese Youtubers</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">38</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/xposed-tool-app"><b>WindySha/xposed-tool-app</b></a><br><sub>This is the app based on Xpatch.</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">11</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/jesseward.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseward/discogs-oauth-example"><b>jesseward/discogs-oauth-example</b></a><br><sub>discogs-oauth-example was created to provide a very basic but functioning example of how a developer may utilize the py…</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">28</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/sosedoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sosedoff/grooveshark"><b>sosedoff/grooveshark</b></a><br><sub>Grooveshark.com unofficial API library</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">24</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/dumpus-app"><b>Androz2091/dumpus-app</b></a><br><sub>Get detailed insights and stats for your Discord account</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/tarnfeld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarnfeld/PusherChat-Rails"><b>tarnfeld/PusherChat-Rails</b></a><br><sub>A simple implementation of PusherApp with Ruby on Rails</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">43</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/honghaoz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/honghaoz/AutoKeyboardScrollView"><b>honghaoz/AutoKeyboardScrollView</b></a><br><sub>AutoKeyboardScrollView is an UIScrollView subclass which makes showing and dismissing keyboard for UITextFields much ea…</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">19</td>
 <td>Swift</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/calio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calio/form-input-nginx-module"><b>calio/form-input-nginx-module</b></a><br><sub>This is a nginx module that reads HTTP POST and PUT request body encoded in &quot;application/x-www-form-urlencoded&quot;, and pa…</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">36</td>
+<td>Perl</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 122 stars; 147 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 119 stars; 147 attributed candidates are tracked.
 - 79 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

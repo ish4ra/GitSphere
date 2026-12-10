@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **403** | 02 Dec 2026 | <a href="../../data/developers/XK.json">JSON</a> |
+| 🟡 Provisional | **403** | 03 Dec 2026 | <a href="../../data/developers/XK.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/arditbe"><img src="https://avatars.githubusercontent.com/u/88629825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arditbe"><b>ardit</b></a><br><sub>&#64;arditbe</sub></td>
-<td align="right"><b>152</b></td>
+<td align="right"><b>154</b></td>
 <td align="right">86</td>
 <td><sub>Kosovo, Ferizaj</sub></td>
 </tr>
@@ -81,14 +81,14 @@
 <td align="right">9</td>
 <td><a href="https://github.com/sallmin"><img src="https://avatars.githubusercontent.com/u/20702820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sallmin"><b>Sallmin Rexha</b></a><br><sub>&#64;sallmin</sub></td>
 <td align="right"><b>99</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><sub>Prizren, Kosovo</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/naimsulejmani"><img src="https://avatars.githubusercontent.com/u/12331526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naimsulejmani"><b>Naim Sulejmani</b></a><br><sub>&#64;naimsulejmani</sub></td>
 <td align="right"><b>86</b></td>
-<td align="right">162</td>
+<td align="right">163</td>
 <td><sub>Fushë Kosovë, Republic of Kosovo</sub></td>
 </tr>
 <tr>
@@ -121,17 +121,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Leart2003"><img src="https://avatars.githubusercontent.com/u/113311081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leart2003"><b>Leart Maloku</b></a><br><sub>&#64;Leart2003</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">16</td>
-<td><sub>Republic of Kosovo</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/lirimkrosa"><img src="https://avatars.githubusercontent.com/u/25111860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lirimkrosa"><b>Lirim Krosa</b></a><br><sub>&#64;lirimkrosa</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">13</td>
 <td><sub>Kosovo</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/Leart2003"><img src="https://avatars.githubusercontent.com/u/113311081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leart2003"><b>Leart Maloku</b></a><br><sub>&#64;Leart2003</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">16</td>
+<td><sub>Republic of Kosovo</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>

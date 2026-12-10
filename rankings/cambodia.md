@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **42** | 07 Dec 2026 | <a href="../data/KH.json">JSON</a> |
+| 🟡 Provisional | **43** | 08 Dec 2026 | <a href="../data/KH.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/nysamnang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nysamnang/react-native-raw-bottom-sheet"><b>nysamnang/react-native-raw-bottom-sheet</b></a><br><sub>Add Your Own Component To Bottom Sheet Whatever You Want (Android and iOS)</sub></td>
-<td align="right"><b>1,202</b></td>
+<td align="right"><b>1,203</b></td>
 <td align="right">191</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/theachoem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theachoem/storypad"><b>theachoem/storypad</b></a><br><sub>An open source diary &amp; journal app with over 100k downloads 🪴</sub></td>
-<td align="right"><b>1,059</b></td>
-<td align="right">135</td>
+<td align="right"><b>1,061</b></td>
+<td align="right">136</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -122,8 +122,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/cheat2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cheat2001/angkorgit"><b>cheat2001/angkorgit</b></a><br><sub>Everyday Git, made delightful. A modern, fast, beautiful open-source Git client for macOS, Windows, and Linux.</sub></td>
-<td align="right"><b>176</b></td>
-<td align="right">28</td>
+<td align="right"><b>177</b></td>
+<td align="right">29</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -156,17 +156,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/vichhka-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vichhka-git/OpenTor"><b>vichhka-git/OpenTor</b></a><br><sub>Tor/Dark Web access skill for AI agents (OpenCode &amp; Claude Code). Search 12 dark web engines, spider .onion sites, extr…</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">21</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/amvstrm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amvstrm/api"><b>amvstrm/api</b></a> <sub>archived</sub><br><sub>Open source anime streaming provider API</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">70</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><img src="https://github.com/vichhka-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vichhka-git/OpenTor"><b>vichhka-git/OpenTor</b></a><br><sub>Tor/Dark Web access skill for AI agents (OpenCode &amp; Claude Code). Search 12 dark web engines, spider .onion sites, extr…</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">21</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -315,6 +315,13 @@
 <td align="right">17</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/next-saas-blog"><b>Chensokheng/next-saas-blog</b></a></td>
+<td align="right"><b>84</b></td>
+<td align="right">40</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -323,7 +330,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 85 stars; 42 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 84 stars; 43 attributed candidates are tracked.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

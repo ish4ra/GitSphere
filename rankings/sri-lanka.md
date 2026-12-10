@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/LK.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/LK.json">JSON</a> |
 
 </div>
 
@@ -115,8 +115,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Sandakan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sandakan/Nora"><b>Sandakan/Nora</b></a><br><sub>An elegant music player built using Electron and React. Inspired from Oto Music for Android by Piyush Mamidwar.</sub></td>
-<td align="right"><b>1,266</b></td>
-<td align="right">63</td>
+<td align="right"><b>1,269</b></td>
+<td align="right">64</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -129,14 +129,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Dakkshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dakkshin/after-effects-mcp"><b>Dakkshin/after-effects-mcp</b></a><br><sub>MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Mod…</sub></td>
-<td align="right"><b>989</b></td>
-<td align="right">172</td>
+<td align="right"><b>1,001</b></td>
+<td align="right">173</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/mhdzumair.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhdzumair/MediaFusion"><b>mhdzumair/MediaFusion</b></a><br><sub>The ultimate open-source streaming platform</sub></td>
-<td align="right"><b>987</b></td>
+<td align="right"><b>990</b></td>
 <td align="right">146</td>
 <td>Rust</td>
 </tr>
@@ -156,37 +156,37 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-mac"><b>sameerasw/airsync-mac</b></a><br><sub>AirSync macOS - Bring the forbidden macOS continuity to Android</sub></td>
+<td align="right"><b>918</b></td>
+<td align="right">107</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/Oshan96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oshan96/monkey-dl"><b>Oshan96/monkey-dl</b></a><br><sub>Bulk download your favourite anime episodes from your favourite anime websites</sub></td>
 <td align="right"><b>917</b></td>
 <td align="right">82</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-mac"><b>sameerasw/airsync-mac</b></a><br><sub>AirSync macOS - Bring the forbidden macOS continuity to Android</sub></td>
-<td align="right"><b>915</b></td>
-<td align="right">105</td>
-<td>Swift</td>
-</tr>
-<tr>
 <td align="right">22</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/folder-icons"><b>sameerasw/folder-icons</b></a><br><sub>Folder icons I made in Windows 11 style.</sub></td>
-<td align="right"><b>911</b></td>
+<td align="right"><b>912</b></td>
 <td align="right">48</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/mhdzumair.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhdzumair/mediaflow-proxy"><b>mhdzumair/mediaflow-proxy</b></a><br><sub>A high-performance proxy server for streaming media, supporting HTTP(S), HLS, and MPEG-DASH with real-time DRM decrypti…</sub></td>
-<td align="right"><b>848</b></td>
-<td align="right">554</td>
+<td align="right"><b>852</b></td>
+<td align="right">557</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/nbbb15092.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nbbb15092/abc"><b>nbbb15092/abc</b></a></td>
 <td align="right"><b>790</b></td>
-<td align="right">4,099</td>
+<td align="right">4,098</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -549,8 +549,8 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-android"><b>sameerasw/airsync-android</b></a><br><sub>Android app for AirSync - Bring the forbidden mac continuity to Android</sub></td>
-<td align="right"><b>299</b></td>
-<td align="right">45</td>
+<td align="right"><b>300</b></td>
+<td align="right">46</td>
 <td>Kotlin</td>
 </tr>
 <tr>

@@ -5,7 +5,7 @@
 "country": {"code":"WF","name":"Wallis & Futuna","slug":"wallis-futuna"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":9,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":21,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":9,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":21,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjMzMTIwMDUz","login":"csaraiba","name":"Cristóbal","url":"https://github.com/csaraiba","avatarUrl":"https://avatars.githubusercontent.com/u/33120053?s=80&v=4","followers":8,"publicRepos":5,"location":"Wallis and Futuna isles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-07"},
   {"rank":2,"id":"U_kgDOBlocSA","login":"strategos-nzr","name":"Nick","url":"https://github.com/strategos-nzr","avatarUrl":"https://avatars.githubusercontent.com/u/106568776?s=80&v=4","followers":4,"publicRepos":13,"location":"Wallis and Futuna","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06"},
@@ -15,10 +15,10 @@
   {"rank":6,"id":"U_kgDOCuNPJA","login":"scooternicksari","name":null,"url":"https://github.com/scooternicksari","avatarUrl":"https://avatars.githubusercontent.com/u/182669092?s=80&v=4","followers":0,"publicRepos":4,"location":"Wallis en Futuna (WF)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-08"},
   {"rank":7,"id":"U_kgDOCTI0ig","login":"inbredgiraffe","name":"inbredgiraffe","url":"https://github.com/inbredgiraffe","avatarUrl":"https://avatars.githubusercontent.com/u/154285194?s=80&v=4","followers":0,"publicRepos":3,"location":"Wallis and Futuna","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08"},
   {"rank":8,"id":"U_kgDOCThLjA","login":"MintyMustache954","name":"MintyMustache954","url":"https://github.com/MintyMustache954","avatarUrl":"https://avatars.githubusercontent.com/u/154684300?s=80&v=4","followers":0,"publicRepos":1,"location":"Wallis and Futuna","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
-  {"rank":9,"id":"MDQ6VXNlcjg3ODI5NDk0","login":"techfut","name":"Michel BETTIN","url":"https://github.com/techfut","avatarUrl":"https://avatars.githubusercontent.com/u/87829494?s=80&v=4","followers":0,"publicRepos":1,"location":"Wallis et Futuna","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-02"}
+  {"rank":9,"id":"MDQ6VXNlcjg3ODI5NDk0","login":"techfut","name":"Michel BETTIN","url":"https://github.com/techfut","avatarUrl":"https://avatars.githubusercontent.com/u/87829494?s=80&v=4","followers":0,"publicRepos":1,"location":"Wallis et Futuna","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-10"}
 ],
-"contentHash": "a286382d69e2aacb",
-"updatedAt": "2026-12-10T03:40:45.459Z",
-"verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-10T03:40:45.459Z"
+"contentHash": "ffbe25423799d3fd",
+"updatedAt": "2026-12-10T18:45:10.550Z",
+"verifiedOn": "2026-12-06",
+"generatedAt": "2026-12-10T18:45:10.550Z"
 }

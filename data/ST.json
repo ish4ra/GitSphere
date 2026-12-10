@@ -5,10 +5,10 @@
 "country": {"code":"ST","name":"São Tomé & Príncipe","slug":"sao-tome-principe"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":16,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":33,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":16,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":33,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "c4f37907bce24e27",
-"updatedAt": "2026-12-07T12:11:36.172Z",
+"contentHash": "fc6d5c4d749c62b4",
+"updatedAt": "2026-12-10T18:45:10.550Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-07T12:11:36.172Z"
+"generatedAt": "2026-12-10T18:45:10.550Z"
 }

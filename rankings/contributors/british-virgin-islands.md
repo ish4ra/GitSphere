@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 02 Dec 2026 | <a href="../../data/contributors/VG.json">JSON</a> |
+| 🟡 Provisional | **19** | 03 Dec 2026 | <a href="../../data/contributors/VG.json">JSON</a> |
 
 </div>
 
@@ -204,7 +204,7 @@
 - **Measured:** 86 of 86 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 15 of 19 in round 1.
+- **Location discovery:** term 18 of 19 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 07 Dec 2026 | <a href="../data/GG.json">JSON</a> |
+| 🟡 Provisional | **7** | 08 Dec 2026 | <a href="../data/GG.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/tris203.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tris203/precognition.nvim"><b>tris203/precognition.nvim</b></a><br><sub>💭👀precognition.nvim - Precognition uses virtual text and gutter signs to show available motions.</sub></td>
 <td align="right"><b>1,391</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/damieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng/setledsmac"><b>damieng/setledsmac</b></a><br><sub>Set your keyboard LEDs from the Mac OS X command-line</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>172</b></td>
 <td align="right">39</td>
 <td>C</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **374** | 02 Dec 2026 | <a href="../../data/developers/BZ.json">JSON</a> |
+| 🟡 Provisional | **374** | 03 Dec 2026 | <a href="../../data/developers/BZ.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Maou-Shimazu"><img src="https://avatars.githubusercontent.com/u/45318740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maou-Shimazu"><b>Eldad Danladi</b></a><br><sub>&#64;Maou-Shimazu</sub></td>
-<td align="right"><b>33</b></td>
+<td align="right"><b>32</b></td>
 <td align="right">35</td>
 <td><sub>Belize</sub></td>
 </tr>

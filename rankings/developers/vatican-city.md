@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **98** | 02 Dec 2026 | <a href="../../data/developers/VA.json">JSON</a> |
+| 🟢 Published | **100** | 03 Dec 2026 | <a href="../../data/developers/VA.json">JSON</a> |
 
 </div>
 
@@ -534,174 +534,188 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/guiyingcaicode92338"><img src="https://avatars.githubusercontent.com/u/89110947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guiyingcaicode92338"><b>guiying</b></a><br><sub>&#64;guiyingcaicode92338</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>梵蒂冈</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/HereIsGabe"><img src="https://avatars.githubusercontent.com/u/105299378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HereIsGabe"><b>Gabe</b></a><br><sub>&#64;HereIsGabe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican - Holy City</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/idiot-proof"><img src="https://avatars.githubusercontent.com/u/119784579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/idiot-proof"><b>idiot.proof</b></a><br><sub>&#64;idiot-proof</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>The Holly See - Vatican City</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/iiopw"><img src="https://avatars.githubusercontent.com/u/53875079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iiopw"><b>io</b></a><br><sub>&#64;iiopw</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican City</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/JackRemzi"><img src="https://avatars.githubusercontent.com/u/61341475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JackRemzi"><b>Jack Remzi</b></a><br><sub>&#64;JackRemzi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican City State</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Krokson"><img src="https://avatars.githubusercontent.com/u/13385013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Krokson"><b>Krokson</b></a><br><sub>&#64;Krokson</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/laterano"><img src="https://avatars.githubusercontent.com/u/25027841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laterano"><b>Pontifical Lateran University</b></a><br><sub>&#64;laterano</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican City State</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/loveis-abattlefiedl-inrussian"><img src="https://avatars.githubusercontent.com/u/210946003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loveis-abattlefiedl-inrussian"><b>лукас</b></a><br><sub>&#64;loveis-abattlefiedl-inrussian</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>vatican city</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/masapp6"><img src="https://avatars.githubusercontent.com/u/356469840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masapp6"><b>masapp6</b></a><br><sub>&#64;masapp6</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>vatican</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/mohamadrezag1"><img src="https://avatars.githubusercontent.com/u/98862208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamadrezag1"><b>Alireza</b></a><br><sub>&#64;mohamadrezag1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatikan</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/NorgFire"><img src="https://avatars.githubusercontent.com/u/108142303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NorgFire"><b>omega&#95;nyaa</b></a><br><sub>&#64;NorgFire</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican City</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/notaprogrammer33"><img src="https://avatars.githubusercontent.com/u/92531535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/notaprogrammer33"><b>notaprogrammer33</b></a><br><sub>&#64;notaprogrammer33</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican City</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/papaj0n3s"><img src="https://avatars.githubusercontent.com/u/97248911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papaj0n3s"><b>papaj0n3s</b></a><br><sub>&#64;papaj0n3s</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican City</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/pososisoski"><img src="https://avatars.githubusercontent.com/u/257929425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pososisoski"><b>Razorcut69</b></a><br><sub>&#64;pososisoski</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican City State (Holy See)</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/profdiablo"><img src="https://avatars.githubusercontent.com/u/48796216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/profdiablo"><b>Professor L Diablo</b></a><br><sub>&#64;profdiablo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican City</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/Project-Anon1337"><img src="https://avatars.githubusercontent.com/u/218518517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Project-Anon1337"><b>Anon</b></a><br><sub>&#64;Project-Anon1337</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican City</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/reality-tcg"><img src="https://avatars.githubusercontent.com/u/250313981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reality-tcg"><b>REALITY</b></a><br><sub>&#64;reality-tcg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican City State (Holy See)</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/Riskkyyyy"><img src="https://avatars.githubusercontent.com/u/69639892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Riskkyyyy"><b>Riskkyyyy</b></a><br><sub>&#64;Riskkyyyy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican City</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Shkidchenko"><img src="https://avatars.githubusercontent.com/u/108398242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shkidchenko"><b>猫屋敷光熙</b></a><br><sub>&#64;Shkidchenko</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/SkatStudio"><img src="https://avatars.githubusercontent.com/u/133488420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SkatStudio"><b>Skat Studio</b></a><br><sub>&#64;SkatStudio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vaticano City</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/SlideSlip"><img src="https://avatars.githubusercontent.com/u/152934106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SlideSlip"><b>Slide</b></a><br><sub>&#64;SlideSlip</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican City</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/sorenjakobsenxo"><img src="https://avatars.githubusercontent.com/u/44535603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sorenjakobsenxo"><b>Sören</b></a><br><sub>&#64;sorenjakobsenxo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican state</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/spi-ga"><img src="https://avatars.githubusercontent.com/u/228666469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spi-ga"><b>Servizio Provider Internet - GA</b></a><br><sub>&#64;spi-ga</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican City State</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/susejed"><img src="https://avatars.githubusercontent.com/u/20867955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/susejed"><b>masu</b></a><br><sub>&#64;susejed</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican City</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
+<td><a href="https://github.com/TAST114"><img src="https://avatars.githubusercontent.com/u/295607833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TAST114"><b>TAST</b></a><br><sub>&#64;TAST114</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>梵蒂冈</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/the-one-and-only-me"><img src="https://avatars.githubusercontent.com/u/100605903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-one-and-only-me"><b>Verdigris</b></a><br><sub>&#64;the-one-and-only-me</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vatican City</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><a href="https://github.com/YoungChibrax"><img src="https://avatars.githubusercontent.com/u/215546199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YoungChibrax"><b>Young Chirax</b></a><br><sub>&#64;YoungChibrax</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -713,10 +727,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
-- Organizations are excluded. 98 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 16 of 17 in round 1.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
+- Organizations are excluded. 100 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** round completed 10 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

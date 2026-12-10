@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 07 Dec 2026 | <a href="../data/LI.json">JSON</a> |
+| 🟡 Provisional | **17** | 08 Dec 2026 | <a href="../data/LI.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/msanft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msanft/CVE-2025-55182"><b>msanft/CVE-2025-55182</b></a><br><sub>Explanation and full RCE PoC for CVE-2025-55182</sub></td>
-<td align="right"><b>1,438</b></td>
+<td align="right"><b>1,437</b></td>
 <td align="right">197</td>
 <td>Python</td>
 </tr>
@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/aeternity"><b>aeternity/aeternity</b></a><br><sub>æternity blockchain - scalable blockchain for the people - smart contracts, state channels, names, tokens</sub></td>
 <td align="right"><b>1,087</b></td>
-<td align="right">241</td>
+<td align="right">240</td>
 <td>Erlang</td>
 </tr>
 <tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/danheron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danheron/Heron.MudCalendar"><b>danheron/Heron.MudCalendar</b></a><br><sub>Calendar component for MudBlazor</sub></td>
-<td align="right"><b>333</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">66</td>
 <td>C#</td>
 </tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/vodtv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vodtv/api"><b>vodtv/api</b></a><br><sub>MoonTV/LunaTV源配置，每日自动检测API状态，可在CF部署CORSAPI中转被墙API，本人提供的CORSAPI仅为测试使用，请勿滥用！</sub></td>
-<td align="right"><b>173</b></td>
+<td align="right"><b>174</b></td>
 <td align="right">51</td>
 <td>JavaScript</td>
 </tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/niklasfrick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niklasfrick/spark-dashboard"><b>niklasfrick/spark-dashboard</b></a><br><sub>Real-time hardware and LLM inference monitoring — GPU, CPU, memory, and vLLM metrics streamed to a dashboard.</sub></td>
-<td align="right"><b>144</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">38</td>
 <td>TypeScript</td>
 </tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/IDNI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IDNI/tau-lang"><b>IDNI/tau-lang</b></a></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">20</td>
 <td>C++</td>
 </tr>
@@ -148,7 +148,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 105 stars; 17 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 106 stars; 17 attributed candidates are tracked.
 - 68 multi-repository owners are queued for expansion.
 - **Location discovery:** term 17 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **512** | 02 Dec 2026 | <a href="../../data/developers/LV.json">JSON</a> |
+| 🟡 Provisional | **512** | 03 Dec 2026 | <a href="../../data/developers/LV.json">JSON</a> |
 
 </div>
 
@@ -170,17 +170,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/elnormous"><img src="https://avatars.githubusercontent.com/u/1800338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elnormous"><b>Elviss Strazdins</b></a><br><sub>&#64;elnormous</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">105</td>
-<td><sub>Latvia</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/seishun"><img src="https://avatars.githubusercontent.com/u/988441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seishun"><b>Nikolai Vavilov</b></a><br><sub>&#64;seishun</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">38</td>
 <td><sub>Riga</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/elnormous"><img src="https://avatars.githubusercontent.com/u/1800338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elnormous"><b>Elviss Strazdins</b></a><br><sub>&#64;elnormous</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">105</td>
+<td><sub>Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/aivarsk"><img src="https://avatars.githubusercontent.com/u/103240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivarsk"><b>Aivars Kalvāns</b></a><br><sub>&#64;aivarsk</sub></td>
-<td align="right"><b>98</b></td>
+<td align="right"><b>99</b></td>
 <td align="right">52</td>
 <td><sub>Jelgava, Latvia</sub></td>
 </tr>
@@ -479,7 +479,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/aik099"><img src="https://avatars.githubusercontent.com/u/1277526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aik099"><b>Alex</b></a><br><sub>&#64;aik099</sub></td>
-<td align="right"><b>81</b></td>
+<td align="right"><b>82</b></td>
 <td align="right">123</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
@@ -781,7 +781,7 @@
 <td align="right">109</td>
 <td><a href="https://github.com/aivis"><img src="https://avatars.githubusercontent.com/u/935577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivis"><b>Aivis Silins</b></a><br><sub>&#64;aivis</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">0</td>
+<td align="right">15</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
@@ -1080,23 +1080,23 @@
 </tr>
 <tr>
 <td align="right">152</td>
+<td><a href="https://github.com/assistunion"><img src="https://avatars.githubusercontent.com/u/630183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assistunion"><b>AssistUnion</b></a><br><sub>&#64;assistunion</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td><sub>Riga, Latvia</sub></td>
+</tr>
+<tr>
+<td align="right">153</td>
 <td><a href="https://github.com/ruzrobert"><img src="https://avatars.githubusercontent.com/u/25375065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruzrobert"><b>ruzrobert</b></a><br><sub>&#64;ruzrobert</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">153</td>
-<td><a href="https://github.com/assistunion"><img src="https://avatars.githubusercontent.com/u/630183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assistunion"><b>AssistUnion</b></a><br><sub>&#64;assistunion</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td><sub>Riga, Latvia</sub></td>
-</tr>
-<tr>
 <td align="right">154</td>
 <td><a href="https://github.com/mjasnikovs"><img src="https://avatars.githubusercontent.com/u/12757881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjasnikovs"><b>Edgars Mjasnikovs</b></a><br><sub>&#64;mjasnikovs</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">0</td>
+<td align="right">40</td>
 <td><sub>Latvija, Dobele</sub></td>
 </tr>
 <tr>
@@ -1117,7 +1117,7 @@
 <td align="right">157</td>
 <td><a href="https://github.com/foroco"><img src="https://avatars.githubusercontent.com/u/60884621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foroco"><b>Artem Murugov</b></a><br><sub>&#64;foroco</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>

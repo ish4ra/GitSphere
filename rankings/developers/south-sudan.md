@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **373** | 02 Dec 2026 | <a href="../../data/developers/SS.json">JSON</a> |
+| 🟡 Provisional | **373** | 03 Dec 2026 | <a href="../../data/developers/SS.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/RshaCuDeVidro"><img src="https://avatars.githubusercontent.com/u/68353146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RshaCuDeVidro"><b>Rsha</b></a><br><sub>&#64;RshaCuDeVidro</sub></td>
-<td align="right"><b>56</b></td>
+<td align="right"><b>58</b></td>
 <td align="right">0</td>
 <td><sub>away</sub></td>
 </tr>

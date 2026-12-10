@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **81** | 07 Dec 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **82** | 08 Dec 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -72,16 +72,16 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/nathan-abela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nathan-abela/HackerRank-Solutions"><b>nathan-abela/HackerRank-Solutions</b></a><br><sub>Solutions to HackerRank practice, tutorials and interview preparation problems with Python, SQL, C# and JavaScript.</sub></td>
-<td align="right"><b>465</b></td>
-<td align="right">184</td>
+<td><img src="https://github.com/salitronic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salitronic/eda-agent"><b>salitronic/eda-agent</b></a><br><sub>Open-source MCP server that lets an AI drive a live session of Altium Designer, and optionally KiCad or EasyEDA Pro, ed…</sub></td>
+<td align="right"><b>470</b></td>
+<td align="right">101</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/salitronic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salitronic/eda-agent"><b>salitronic/eda-agent</b></a><br><sub>Open-source MCP server that lets an AI drive a live session of Altium Designer, and optionally KiCad or EasyEDA Pro, ed…</sub></td>
-<td align="right"><b>455</b></td>
-<td align="right">96</td>
+<td><img src="https://github.com/nathan-abela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nathan-abela/HackerRank-Solutions"><b>nathan-abela/HackerRank-Solutions</b></a><br><sub>Solutions to HackerRank practice, tutorials and interview preparation problems with Python, SQL, C# and JavaScript.</sub></td>
+<td align="right"><b>465</b></td>
+<td align="right">184</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/waynebonc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waynebonc/iDeviceLogAnalyzer-public"><b>waynebonc/iDeviceLogAnalyzer-public</b></a><br><sub>A quick and easy panic log extraction and analysis tool for iDevices.</sub></td>
-<td align="right"><b>398</b></td>
-<td align="right">110</td>
+<td align="right"><b>399</b></td>
+<td align="right">112</td>
 <td>—</td>
 </tr>
 <tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/MarkCiliaVincenti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarkCiliaVincenti/AsyncKeyedLock"><b>MarkCiliaVincenti/AsyncKeyedLock</b></a><br><sub>An asynchronous .NET library that allows you to lock based on a key (keyed semaphores), limiting concurrent threads sha…</sub></td>
-<td align="right"><b>347</b></td>
+<td align="right"><b>348</b></td>
 <td align="right">19</td>
 <td>C#</td>
 </tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/dalerank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalerank/caesaria-game"><b>dalerank/caesaria-game</b></a><br><sub>Caesar III (Open source remake)</sub></td>
-<td align="right"><b>298</b></td>
+<td align="right"><b>300</b></td>
 <td align="right">62</td>
 <td>C</td>
 </tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/CarlBugeja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CarlBugeja/PCB-Motor-v4"><b>CarlBugeja/PCB-Motor-v4</b></a></td>
-<td align="right"><b>191</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">47</td>
 <td>C</td>
 </tr>
@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/scalytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scalytics/kafSIEM"><b>scalytics/kafSIEM</b></a><br><sub>Entity graph platform for air-gapped defense and critical infrastructure. Kafka-native OSINT, OT fusion, and immutable…</sub></td>
 <td align="right"><b>169</b></td>
-<td align="right">31</td>
+<td align="right">30</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -588,6 +588,13 @@
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/nats-roundtripper"><b>ripienaar/nats-roundtripper</b></a> <sub>archived</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">3</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -596,7 +603,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 89 stars; 81 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 83 stars; 82 attributed candidates are tracked.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

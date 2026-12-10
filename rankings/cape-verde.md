@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 07 Dec 2026 | <a href="../data/CV.json">JSON</a> |
+| 🟡 Provisional | **27** | 08 Dec 2026 | <a href="../data/CV.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/blockcypher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blockcypher/explorer"><b>blockcypher/explorer</b></a><br><sub>Block explorer showcasing the BlockCypher APIs.</sub></td>
-<td align="right"><b>1,195</b></td>
-<td align="right">791</td>
+<td align="right"><b>1,197</b></td>
+<td align="right">793</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -156,17 +156,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/Rikinshah787.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rikinshah787/dotpals"><b>Rikinshah787/dotpals</b></a><br><sub>See what your coding agent actually did. A desktop pal and notch for Claude Code, Codex, Cursor, Gemini CLI and any age…</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">10</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/bdbergeron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bdbergeron/BDBOAuth1Manager"><b>bdbergeron/BDBOAuth1Manager</b></a> <sub>archived</sub><br><sub>OAuth 1.0a library for AFNetworking 2.x</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">33</td>
 <td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><img src="https://github.com/Rikinshah787.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rikinshah787/dotpals"><b>Rikinshah787/dotpals</b></a><br><sub>See what your coding agent actually did. A desktop pal and notch for Claude Code, Codex, Cursor, Gemini CLI and any age…</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">9</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -196,6 +196,20 @@
 <td align="right">8</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/NOSiCode-CV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NOSiCode-CV/IGRP-Framework"><b>NOSiCode-CV/IGRP-Framework</b></a><br><sub>IGRP-Framework (v1 and v2) - Java for Web Applications Developments</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">19</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/raphaelvigee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raphaelvigee/go-paginate"><b>raphaelvigee/go-paginate</b></a><br><sub>Cursor-based go paginator</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">7</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -204,8 +218,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 87 stars; 25 attributed candidates are tracked.
-- 73 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 84 stars; 27 attributed candidates are tracked.
+- 70 multi-repository owners are queued for expansion.
 - **Location discovery:** term 17 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

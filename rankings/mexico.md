@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/MX.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/MX.json">JSON</a> |
 
 </div>
 
@@ -129,14 +129,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/unosquare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unosquare/embedio"><b>unosquare/embedio</b></a> <sub>archived</sub><br><sub>A tiny, cross-platform, module based web server for .NET</sub></td>
-<td align="right"><b>1,571</b></td>
-<td align="right">190</td>
+<td align="right"><b>1,570</b></td>
+<td align="right">189</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Nitrux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nitrux/maui-shell"><b>Nitrux/maui-shell</b></a><br><sub>Maui Shell is a convergent shell for desktops, tablets, and phones.</sub></td>
-<td align="right"><b>1,534</b></td>
+<td align="right"><b>1,533</b></td>
 <td align="right">52</td>
 <td>C++</td>
 </tr>
@@ -149,17 +149,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/a-real-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-real-ai/pywinassistant"><b>a-real-ai/pywinassistant</b></a><br><sub>The first open-source Artificial Narrow Intelligence generalist agentic framework Computer-Using-Agent that fully opera…</sub></td>
-<td align="right"><b>1,342</b></td>
-<td align="right">190</td>
-<td>Python</td>
+<td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/candy-icons"><b>EliverLara/candy-icons</b></a><br><sub>:lollipop: Sweet gradient icons</sub></td>
+<td align="right"><b>1,344</b></td>
+<td align="right">146</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/candy-icons"><b>EliverLara/candy-icons</b></a><br><sub>:lollipop: Sweet gradient icons</sub></td>
-<td align="right"><b>1,342</b></td>
-<td align="right">145</td>
-<td>—</td>
+<td><img src="https://github.com/a-real-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-real-ai/pywinassistant"><b>a-real-ai/pywinassistant</b></a><br><sub>The first open-source Artificial Narrow Intelligence generalist agentic framework Computer-Using-Agent that fully opera…</sub></td>
+<td align="right"><b>1,343</b></td>
+<td align="right">190</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -171,56 +171,56 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/plasma-panel-colorizer"><b>luisbocanegra/plasma-panel-colorizer</b></a><br><sub>Latte-Dock and WM status bar customization for the KDE Plasma panels</sub></td>
-<td align="right"><b>1,306</b></td>
-<td align="right">37</td>
+<td align="right"><b>1,309</b></td>
+<td align="right">39</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/unosquare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unosquare/ffmediaelement"><b>unosquare/ffmediaelement</b></a><br><sub>FFME: The Advanced WPF MediaElement (based on FFmpeg)</sub></td>
-<td align="right"><b>1,272</b></td>
+<td align="right"><b>1,271</b></td>
 <td align="right">260</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/Elteoremadebeethoven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elteoremadebeethoven/AnimationsWithManim"><b>Elteoremadebeethoven/AnimationsWithManim</b></a><br><sub>Animation course with Manim</sub></td>
-<td align="right"><b>1,236</b></td>
+<td align="right"><b>1,237</b></td>
 <td align="right">216</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/terminator-themes"><b>EliverLara/terminator-themes</b></a><br><sub>:metal: The biggest collection of themes for Terminator terminal.</sub></td>
-<td align="right"><b>1,221</b></td>
+<td align="right"><b>1,220</b></td>
 <td align="right">107</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/jjsantos01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jjsantos01/qgis_mcp"><b>jjsantos01/qgis&#95;mcp</b></a><br><sub>Model Context Protocol (MCP) that allows LLMs to use QGIS Desktop</sub></td>
-<td align="right"><b>1,178</b></td>
-<td align="right">192</td>
+<td align="right"><b>1,181</b></td>
+<td align="right">193</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/arcanite24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arcanite24/pinyon-shift"><b>arcanite24/pinyon-shift</b></a><br><sub>A playable preview of Forza Horizon static recompilation</sub></td>
-<td align="right"><b>1,117</b></td>
-<td align="right">52</td>
+<td align="right"><b>1,120</b></td>
+<td align="right">54</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/ronaldo-avalos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronaldo-avalos/Maya"><b>ronaldo-avalos/Maya</b></a><br><sub>🖥️ 📱 ▶️ Wrap your iPhone screen recordings in a beautiful device frame, add cinematic zoom moments, and export ready-…</sub></td>
-<td align="right"><b>1,101</b></td>
+<td align="right"><b>1,103</b></td>
 <td align="right">63</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/kde-material-you-colors"><b>luisbocanegra/kde-material-you-colors</b></a><br><sub>Automatic color scheme generator from your wallpaper for KDE Plasma powered by Material You</sub></td>
-<td align="right"><b>1,079</b></td>
+<td align="right"><b>1,080</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
@@ -234,8 +234,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/okhosting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okhosting/awesome-storage"><b>okhosting/awesome-storage</b></a><br><sub>A curated list of storage open source tools. Backups, redundancy, sharing, distribution, encryption, etc.</sub></td>
-<td align="right"><b>1,039</b></td>
-<td align="right">71</td>
+<td align="right"><b>1,040</b></td>
+<td align="right">70</td>
 <td>—</td>
 </tr>
 <tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/cldrn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cldrn/nmap-nse-scripts"><b>cldrn/nmap-nse-scripts</b></a><br><sub>My collection of nmap NSE scripts</sub></td>
-<td align="right"><b>1,002</b></td>
+<td align="right"><b>1,004</b></td>
 <td align="right">362</td>
 <td>Lua</td>
 </tr>
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ElectronicCats.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElectronicCats/CatSniffer"><b>ElectronicCats/CatSniffer</b></a><br><sub>CatSniffer is an original multiprotocol and multiband board for sniffing, communicating, and attacking IoT (Internet of…</sub></td>
-<td align="right"><b>971</b></td>
+<td align="right"><b>972</b></td>
 <td align="right">112</td>
 <td>Python</td>
 </tr>
@@ -304,8 +304,8 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/BrunoSobrino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrunoSobrino/TheMystic-Bot-MD"><b>BrunoSobrino/TheMystic-Bot-MD</b></a><br><sub>Version 2027 · 𝙷𝚎𝚢!! 𝙷𝚘𝚕𝚊 👋, 𝚎𝚜 𝚞𝚗 𝚐𝚞𝚜𝚝𝚘 𝚝𝚎𝚗𝚎𝚛𝚝𝚎 𝚊𝚚𝚞í 𝚎𝚗 𝚎𝚜𝚝𝚎 𝚛𝚎𝚙𝚘𝚜𝚒𝚝𝚘𝚛𝚒𝚘 ¿…</sub></td>
-<td align="right"><b>897</b></td>
-<td align="right">1,957</td>
+<td align="right"><b>898</b></td>
+<td align="right">1,959</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -340,22 +340,22 @@
 <td align="right">46</td>
 <td><img src="https://github.com/obie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obie/claude-on-rails"><b>obie/claude-on-rails</b></a><br><sub>A development framework for Ruby on Rails developers using Claude Code, inspired by SuperClaude</sub></td>
 <td align="right"><b>818</b></td>
-<td align="right">48</td>
+<td align="right">47</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/okhosting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okhosting/awesome-cyber-security"><b>okhosting/awesome-cyber-security</b></a><br><sub>A curated list of cyber security resources and tools.</sub></td>
+<td align="right"><b>816</b></td>
+<td align="right">170</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/ableev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ableev/Zabbix-in-Telegram"><b>ableev/Zabbix-in-Telegram</b></a><br><sub>Zabbix Notifications with graphs in Telegram</sub></td>
 <td align="right"><b>815</b></td>
 <td align="right">237</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/okhosting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okhosting/awesome-cyber-security"><b>okhosting/awesome-cyber-security</b></a><br><sub>A curated list of cyber security resources and tools.</sub></td>
-<td align="right"><b>813</b></td>
-<td align="right">167</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">49</td>

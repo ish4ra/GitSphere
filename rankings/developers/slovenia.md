@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **538** | 02 Dec 2026 | <a href="../../data/developers/SI.json">JSON</a> |
+| 🟡 Provisional | **538** | 03 Dec 2026 | <a href="../../data/developers/SI.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/gto76"><img src="https://avatars.githubusercontent.com/u/1396046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gto76"><b>Jure Šorn</b></a><br><sub>&#64;gto76</sub></td>
-<td align="right"><b>1,232</b></td>
+<td align="right"><b>1,233</b></td>
 <td align="right">44</td>
 <td><sub>Ljubljana</sub></td>
 </tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/andrejbauer"><img src="https://avatars.githubusercontent.com/u/646599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrejbauer"><b>Andrej Bauer</b></a><br><sub>&#64;andrejbauer</sub></td>
-<td align="right"><b>939</b></td>
+<td align="right"><b>940</b></td>
 <td align="right">104</td>
 <td><sub>Slovenia</sub></td>
 </tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/itechdom"><img src="https://avatars.githubusercontent.com/u/12499719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itechdom"><b>Osama Alghanmi</b></a><br><sub>&#64;itechdom</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">67</td>
 <td><sub>Ljubljana, Slovenia</sub></td>
 </tr>
@@ -1054,7 +1054,7 @@
 <td align="right">148</td>
 <td><a href="https://github.com/alesbrelih"><img src="https://avatars.githubusercontent.com/u/10506436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alesbrelih"><b>Aleš Brelih</b></a><br><sub>&#64;alesbrelih</sub></td>
 <td align="right"><b>27</b></td>
-<td align="right">0</td>
+<td align="right">63</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>
@@ -1341,7 +1341,7 @@
 <td align="right">189</td>
 <td><a href="https://github.com/Vanja-S"><img src="https://avatars.githubusercontent.com/u/64472202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vanja-S"><b>Vanja Stojanović</b></a><br><sub>&#64;Vanja-S</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">22</td>
+<td align="right">24</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 07 Dec 2026 | <a href="../data/GF.json">JSON</a> |
+| 🟡 Provisional | **3** | 09 Dec 2026 | <a href="../data/GF.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/Equim-chan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Equim-chan/mjai-reviewer"><b>Equim-chan/mjai-reviewer</b></a><br><sub>🔍🀄️ Review mahjong game log with mjai-compatible mahjong AI.</sub></td>
-<td align="right"><b>1,278</b></td>
-<td align="right">139</td>
+<td align="right"><b>1,276</b></td>
+<td align="right">140</td>
 <td>Rust</td>
 </tr>
 <tr>

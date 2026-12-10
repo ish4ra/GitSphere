@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 02 Dec 2026 | <a href="../../data/developers/BW.json">JSON</a> |
+| 🟡 Provisional | **399** | 03 Dec 2026 | <a href="../../data/developers/BW.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/darula-hpp"><img src="https://avatars.githubusercontent.com/u/24443769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darula-hpp"><b>Olebogeng Mbedzi</b></a><br><sub>&#64;darula-hpp</sub></td>
-<td align="right"><b>83</b></td>
+<td align="right"><b>85</b></td>
 <td align="right">19</td>
 <td><sub>Gaborone</sub></td>
 </tr>

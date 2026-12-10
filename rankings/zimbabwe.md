@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 06 Dec 2026 | <a href="../data/ZW.json">JSON</a> |
+| 🟡 Provisional | **20** | 08 Dec 2026 | <a href="../data/ZW.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/MalvinTechInfo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MalvinTechInfo/MALVIN-XD"><b>MalvinTechInfo/MALVIN-XD</b></a><br><sub>MALVIN XD Whatsapp Bot &#124; World Best Whatsapp Bot &#124; Made In Zimbabwe ɓy Malvin King</sub></td>
-<td align="right"><b>1,592</b></td>
-<td align="right">3,756</td>
+<td align="right"><b>1,593</b></td>
+<td align="right">3,754</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -170,7 +170,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 86 stars; 20 attributed candidates are tracked.
-- 13 multi-repository owners are queued for expansion.
+- 4 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

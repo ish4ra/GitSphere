@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **157** | 22 Nov 2026 | <a href="../../data/contributors/CU.json">JSON</a> |
+| 🟠 Stale | **158** | 22 Nov 2026 | <a href="../../data/contributors/CU.json">JSON</a> |
 
 </div>
 
@@ -709,7 +709,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/GamerHack"><img src="https://avatars.githubusercontent.com/u/76641485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GamerHack"><b>GamerHack</b></a><br><sub>&#64;GamerHack · 246 followers</sub></td>
+<td><a href="https://github.com/GamerHack"><img src="https://avatars.githubusercontent.com/u/76641485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GamerHack"><b>GamerHack</b></a><br><sub>&#64;GamerHack · 247 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">140</td>
 <td align="right">0</td>
@@ -1357,6 +1357,15 @@
 </tr>
 <tr>
 <td align="right">149</td>
+<td><a href="https://github.com/JohnR117"><img src="https://avatars.githubusercontent.com/u/85033774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnR117"><b>John&#95;117</b></a><br><sub>&#64;JohnR117 · 12 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">150</td>
 <td><a href="https://github.com/WiseGeorge"><img src="https://avatars.githubusercontent.com/u/65507416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WiseGeorge"><b>Jorge Felix Martínez Pazos</b></a><br><sub>&#64;WiseGeorge · 39 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -1365,7 +1374,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">150</td>
+<td align="right">151</td>
 <td><a href="https://github.com/DDansAbelenda"><img src="https://avatars.githubusercontent.com/u/110293604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DDansAbelenda"><b>Daniel Dans Abelenda</b></a><br><sub>&#64;DDansAbelenda · 16 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -1374,7 +1383,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">151</td>
+<td align="right">152</td>
 <td><a href="https://github.com/orlandev"><img src="https://avatars.githubusercontent.com/u/38017009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orlandev"><b>Orlando Novas Rodriguez</b></a><br><sub>&#64;orlandev · 53 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1383,7 +1392,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">152</td>
+<td align="right">153</td>
 <td><a href="https://github.com/isaacvr"><img src="https://avatars.githubusercontent.com/u/18685720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isaacvr"><b>Isaac Vega</b></a><br><sub>&#64;isaacvr · 37 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1392,7 +1401,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">153</td>
+<td align="right">154</td>
 <td><a href="https://github.com/josem-nex"><img src="https://avatars.githubusercontent.com/u/110191406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josem-nex"><b>José Miguel Zayas</b></a><br><sub>&#64;josem-nex · 26 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1401,7 +1410,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">154</td>
+<td align="right">155</td>
 <td><a href="https://github.com/ScorpionXII"><img src="https://avatars.githubusercontent.com/u/17793149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScorpionXII"><b>Hery Martin</b></a><br><sub>&#64;ScorpionXII · 16 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1410,7 +1419,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">155</td>
+<td align="right">156</td>
 <td><a href="https://github.com/Tithand"><img src="https://avatars.githubusercontent.com/u/7946155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tithand"><b>Lisandro Díaz Delgado</b></a><br><sub>&#64;Tithand · 11 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1419,7 +1428,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">156</td>
+<td align="right">157</td>
 <td><a href="https://github.com/acanive"><img src="https://avatars.githubusercontent.com/u/3910020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acanive"><b>Abel Espinosa</b></a><br><sub>&#64;acanive · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1428,7 +1437,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">157</td>
+<td align="right">158</td>
 <td><a href="https://github.com/acm-97"><img src="https://avatars.githubusercontent.com/u/29048839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acm-97"><b>Alejandro Cabrera Mena</b></a><br><sub>&#64;acm-97 · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1443,7 +1452,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 169 of 400 discovered developers (231 awaiting measurement).
+- **Measured:** 171 of 401 discovered developers (230 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 90 in round 1.

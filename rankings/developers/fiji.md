@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **400** | 02 Dec 2026 | <a href="../../data/developers/FJ.json">JSON</a> |
+| 🟡 Provisional | **400** | 03 Dec 2026 | <a href="../../data/developers/FJ.json">JSON</a> |
 
 </div>
 
@@ -753,7 +753,7 @@
 <td align="right">105</td>
 <td><a href="https://github.com/helloxubo"><img src="https://avatars.githubusercontent.com/u/38270190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helloxubo"><b>xubo</b></a><br><sub>&#64;helloxubo</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
@@ -809,7 +809,7 @@
 <td align="right">113</td>
 <td><a href="https://github.com/anlostyle"><img src="https://avatars.githubusercontent.com/u/94455009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anlostyle"><b>anlostyle</b></a><br><sub>&#64;anlostyle</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **602** | 02 Dec 2026 | <a href="../../data/developers/BT.json">JSON</a> |
+| 🟡 Provisional | **602** | 03 Dec 2026 | <a href="../../data/developers/BT.json">JSON</a> |
 
 </div>
 
@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><a href="https://github.com/yesheytenzin"><img src="https://avatars.githubusercontent.com/u/133156653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesheytenzin"><b>Yeshey Tenzin</b></a><br><sub>&#64;yesheytenzin</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
@@ -212,38 +212,38 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/tshewang-rinzin"><img src="https://avatars.githubusercontent.com/u/6223163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tshewang-rinzin"><b>Tshewang Rinzin</b></a><br><sub>&#64;tshewang-rinzin</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">19</td>
+<td><sub>Thimphu, Bhutan</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/khushwanth"><img src="https://avatars.githubusercontent.com/u/32202243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khushwanth"><b>Khusant Chhetri</b></a><br><sub>&#64;khushwanth</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">12</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/tashi-dhendup"><img src="https://avatars.githubusercontent.com/u/58903779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tashi-dhendup"><b>Tashi Dhendup</b></a><br><sub>&#64;tashi-dhendup</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">5</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Ugyenjigmerangdrel"><img src="https://avatars.githubusercontent.com/u/53612211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ugyenjigmerangdrel"><b>Ugyen Jigme Rangdrel</b></a><br><sub>&#64;Ugyenjigmerangdrel</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">44</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/sangaywangchuk"><img src="https://avatars.githubusercontent.com/u/63005074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangaywangchuk"><b>Sangay Wangchuk</b></a><br><sub>&#64;sangaywangchuk</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">23</td>
 <td><sub>Bhutan</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/tshewang-rinzin"><img src="https://avatars.githubusercontent.com/u/6223163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tshewang-rinzin"><b>Tshewang Rinzin</b></a><br><sub>&#64;tshewang-rinzin</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">19</td>
-<td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>

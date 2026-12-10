@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **30** | 07 Dec 2026 | <a href="../data/KY.json">JSON</a> |
+| 🟡 Provisional | **31** | 08 Dec 2026 | <a href="../data/KY.json">JSON</a> |
 
 </div>
 
@@ -52,8 +52,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/superfluid-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/superfluid-org/protocol-monorepo"><b>superfluid-org/protocol-monorepo</b></a><br><sub>Superfluid Protocol Monorepo: the specification, implementations, peripherals and development kits.</sub></td>
-<td align="right"><b>903</b></td>
-<td align="right">271</td>
+<td align="right"><b>904</b></td>
+<td align="right">270</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -74,20 +74,20 @@
 <td align="right">8</td>
 <td><img src="https://github.com/OceanTroop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OceanTroop/orca-one"><b>OceanTroop/orca-one</b></a> <sub>archived</sub><br><sub>A collection of alternatives for running Flipper Zero functions on more affordable devices such as M5Stack, Liligo and…</sub></td>
 <td align="right"><b>378</b></td>
-<td align="right">27</td>
+<td align="right">26</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/grants-stack"><b>gitcoinco/grants-stack</b></a><br><sub>Round Manager &amp; Grant Explorer &amp; Project Builder of the Grants Protocol</sub></td>
-<td align="right"><b>351</b></td>
+<td align="right"><b>352</b></td>
 <td align="right">174</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/berachain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berachain/beacon-kit"><b>berachain/beacon-kit</b></a><br><sub>A modular framework for building EVM consensus clients ⛵️✨</sub></td>
-<td align="right"><b>325</b></td>
+<td align="right"><b>324</b></td>
 <td align="right">285</td>
 <td>Go</td>
 </tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/etherfi-protocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etherfi-protocol/smart-contracts"><b>etherfi-protocol/smart-contracts</b></a><br><sub>ether.fi protocol smart contracts</sub></td>
-<td align="right"><b>148</b></td>
+<td align="right"><b>149</b></td>
 <td align="right">67</td>
 <td>Solidity</td>
 </tr>
@@ -231,6 +231,13 @@
 <td align="right">88</td>
 <td>Solidity</td>
 </tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/gitbook-KB"><b>gitcoinco/gitbook-KB</b></a><br><sub>Gitcoin Gitbook Knowledgebase (support.gitcoin.co)</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">21</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -239,7 +246,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 88 stars; 30 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 84 stars; 31 attributed candidates are tracked.
 - 52 multi-repository owners are queued for expansion.
 - **Location discovery:** term 16 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

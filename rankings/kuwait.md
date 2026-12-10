@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **46** | 07 Dec 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **48** | 08 Dec 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -59,14 +59,14 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Lime-RAT"><b>NYAN-x-CAT/Lime-RAT</b></a> <sub>archived</sub><br><sub>LimeRAT &#124; Simple, yet powerful remote administration tool for Windows (RAT)</sub></td>
-<td align="right"><b>1,135</b></td>
+<td align="right"><b>1,134</b></td>
 <td align="right">409</td>
 <td>Visual Basic</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/arabcoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arabcoders/ytptube"><b>arabcoders/ytptube</b></a><br><sub>Media downloader, automation, and library manager for yt-dlp.</sub></td>
-<td align="right"><b>1,075</b></td>
+<td align="right"><b>1,077</b></td>
 <td align="right">41</td>
 <td>Python</td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/LimeUSB-Csharp"><b>NYAN-x-CAT/LimeUSB-Csharp</b></a><br><sub>Malware USB Spread &#124; Example C#</sub></td>
-<td align="right"><b>191</b></td>
+<td align="right"><b>192</b></td>
 <td align="right">69</td>
 <td>C#</td>
 </tr>
@@ -343,6 +343,20 @@
 <td align="right">38</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/yousefakbar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yousefakbar/notmuch.nvim"><b>yousefakbar/notmuch.nvim</b></a><br><sub>Read/write mail offline in your favorite text editor. Notmuch interface for neovim written in Lua</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">13</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/moalhaddar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moalhaddar/docx-to-pdf"><b>moalhaddar/docx-to-pdf</b></a><br><sub>A LibreOffice server wrapper that is exposed over HTTP to allow easy conversions from supported documents to PDF.</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">33</td>
+<td>Rust</td>
+</tr>
 </tbody>
 </table>
 
@@ -351,7 +365,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 92 stars; 46 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 83 stars; 48 attributed candidates are tracked.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

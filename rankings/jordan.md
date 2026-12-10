@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **66** | 07 Dec 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **67** | 08 Dec 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -31,15 +31,15 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/prisma-zod-generator"><b>omar-dulaimi/prisma-zod-generator</b></a><br><sub>Prisma 2+ generator to emit Zod schemas from your Prisma schema</sub></td>
-<td align="right"><b>829</b></td>
+<td align="right"><b>828</b></td>
 <td align="right">78</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Abdallah-Alwarawreh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdallah-Alwarawreh/Syrup"><b>Abdallah-Alwarawreh/Syrup</b></a> <sub>archived</sub><br><sub>Syrup, a Honey alternative</sub></td>
-<td align="right"><b>764</b></td>
-<td align="right">40</td>
+<td align="right"><b>762</b></td>
+<td align="right">41</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/yazanbaker94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazanbaker94/AntiGravity-AutoAccept"><b>yazanbaker94/AntiGravity-AutoAccept</b></a><br><sub>AntiGravity AutoAccept that actually works and safe</sub></td>
-<td align="right"><b>405</b></td>
+<td align="right"><b>406</b></td>
 <td align="right">43</td>
 <td>JavaScript</td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/DefinetlyNotAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack"><b>DefinetlyNotAI/Solidworks-Crack</b></a><br><sub>Guide/Cheatsheet to install Solidworks</sub></td>
-<td align="right"><b>332</b></td>
+<td align="right"><b>333</b></td>
 <td align="right">24</td>
 <td>—</td>
 </tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/Ti-03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ti-03/MacDirStat"><b>Ti-03/MacDirStat</b></a><br><sub>See where your disk space went</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">9</td>
 <td>Swift</td>
 </tr>
@@ -283,8 +283,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/NSAntoine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NSAntoine/Antoine"><b>NSAntoine/Antoine</b></a><br><sub>System Log UI for iOS</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">16</td>
+<td align="right"><b>168</b></td>
+<td align="right">17</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -483,6 +483,13 @@
 <td align="right">31</td>
 <td>C</td>
 </tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/AliOsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliOsm/arabic-text-diacritization"><b>AliOsm/arabic-text-diacritization</b></a><br><sub>Benchmark Arabic text diacritization dataset</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">22</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -491,8 +498,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 86 stars; 66 attributed candidates are tracked.
-- 22 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 84 stars; 67 attributed candidates are tracked.
+- 19 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

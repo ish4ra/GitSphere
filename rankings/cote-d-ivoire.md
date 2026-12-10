@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 07 Dec 2026 | <a href="../data/CI.json">JSON</a> |
+| 🟡 Provisional | **9** | 08 Dec 2026 | <a href="../data/CI.json">JSON</a> |
 
 </div>
 
@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/sidevesh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sidevesh/Luminance"><b>sidevesh/Luminance</b></a><br><sub>A simple GTK application to control brightness of displays including external displays supporting DDC/CI</sub></td>
 <td align="right"><b>185</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td>C</td>
 </tr>
 <tr>

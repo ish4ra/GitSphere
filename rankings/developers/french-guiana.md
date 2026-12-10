@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **80** | 02 Dec 2026 | <a href="../../data/developers/GF.json">JSON</a> |
+| 🟡 Provisional | **80** | 03 Dec 2026 | <a href="../../data/developers/GF.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Equim-chan"><img src="https://avatars.githubusercontent.com/u/17795845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Equim-chan"><b>Equim</b></a><br><sub>&#64;Equim-chan</sub></td>
-<td align="right"><b>450</b></td>
+<td align="right"><b>451</b></td>
 <td align="right">84</td>
 <td><sub>GF(2)</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/Shyrka973"><img src="https://avatars.githubusercontent.com/u/5006726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shyrka973"><b>Shyrka973</b></a><br><sub>&#64;Shyrka973</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><sub>Kourou / French Guiana</sub></td>
 </tr>
 <tr>

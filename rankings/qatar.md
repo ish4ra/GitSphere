@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 07 Dec 2026 | <a href="../data/QA.json">JSON</a> |
+| 🟡 Provisional | **37** | 08 Dec 2026 | <a href="../data/QA.json">JSON</a> |
 
 </div>
 
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/qcri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qcri/codebadger"><b>qcri/codebadger</b></a><br><sub>🦡 codebadger is a containerized Model Context Protocol (MCP) server that gives AI agents and LLMs deep, queryable acce…</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>194</b></td>
 <td align="right">25</td>
 <td>Python</td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/qcri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qcri/llmxcpg"><b>qcri/llmxcpg</b></a><br><sub>Source code for LLMxCPG paper</sub></td>
-<td align="right"><b>166</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">25</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/LOTTunnels.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LOTTunnels/LOTTunnels.github.io"><b>LOTTunnels/LOTTunnels.github.io</b></a></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">14</td>
 <td>HTML</td>
 </tr>
@@ -273,6 +273,13 @@
 <td align="right">49</td>
 <td>HTML</td>
 </tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/md-sohrab-alam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/md-sohrab-alam/android-obd-reader"><b>md-sohrab-alam/android-obd-reader</b></a><br><sub>Android OBD-II Reader application that support standard PIDs Mode 01</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">39</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -281,7 +288,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 90 stars; 36 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 84 stars; 37 attributed candidates are tracked.
 - **Location discovery:** term 0 of 43 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

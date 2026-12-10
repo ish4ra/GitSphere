@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 07 Dec 2026 | <a href="../data/AL.json">JSON</a> |
+| 🟡 Provisional | **34** | 08 Dec 2026 | <a href="../data/AL.json">JSON</a> |
 
 </div>
 
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/gutogalego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gutogalego/roadmap-dev"><b>gutogalego/roadmap-dev</b></a></td>
-<td align="right"><b>175</b></td>
+<td align="right"><b>176</b></td>
 <td align="right">38</td>
 <td>TypeScript</td>
 </tr>
@@ -191,17 +191,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/edisonneza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edisonneza/jspdf-invoice-template"><b>edisonneza/jspdf-invoice-template</b></a><br><sub>PDF template created to generate invoices based on props object. Using jsPDF library.</sub></td>
+<td><img src="https://github.com/fadion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fadion/Maneuver"><b>fadion/Maneuver</b></a><br><sub>Easily deploy Laravel projects via FTP or SFTP, using Git for versioning</sub></td>
 <td align="right"><b>171</b></td>
-<td align="right">43</td>
-<td>HTML</td>
+<td align="right">24</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/fadion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fadion/Maneuver"><b>fadion/Maneuver</b></a><br><sub>Easily deploy Laravel projects via FTP or SFTP, using Git for versioning</sub></td>
-<td align="right"><b>171</b></td>
-<td align="right">26</td>
-<td>PHP</td>
+<td><img src="https://github.com/edisonneza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edisonneza/jspdf-invoice-template"><b>edisonneza/jspdf-invoice-template</b></a><br><sub>PDF template created to generate invoices based on props object. Using jsPDF library.</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">43</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -252,6 +252,13 @@
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/NiazMorshed2007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NiazMorshed2007/popwola"><b>NiazMorshed2007/popwola</b></a><br><sub>Popwola: The ultimate no-code popup builder for powerful, customizable popups and stress-free engagement. ✨💪🚀</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">20</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -260,7 +267,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 93 stars; 33 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 83 stars; 34 attributed candidates are tracked.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

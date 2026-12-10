@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/UY.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/UY.json">JSON</a> |
 
 </div>
 
@@ -101,28 +101,28 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ElMassimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElMassimo/iles"><b>ElMassimo/iles</b></a><br><sub>🏝 The joyful site generator</sub></td>
-<td align="right"><b>1,160</b></td>
+<td align="right"><b>1,161</b></td>
 <td align="right">36</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/marcosfede.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcosfede/algorithms"><b>marcosfede/algorithms</b></a><br><sub>Solved algorithms and data structures problems in many languages</sub></td>
-<td align="right"><b>1,131</b></td>
+<td align="right"><b>1,132</b></td>
 <td align="right">138</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/hernansartorio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hernansartorio/react-nice-dates"><b>hernansartorio/react-nice-dates</b></a><br><sub>A responsive, touch-friendly, and modular date picker library for React.</sub></td>
-<td align="right"><b>1,094</b></td>
+<td align="right"><b>1,093</b></td>
 <td align="right">76</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/gmonce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gmonce/scikit-learn-book"><b>gmonce/scikit-learn-book</b></a><br><sub>Source code for the &quot;Learning scikit-learn: Machine Learning in Python&quot;</sub></td>
-<td align="right"><b>1,017</b></td>
+<td align="right"><b>1,020</b></td>
 <td align="right">342</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -137,14 +137,14 @@
 <td align="right">17</td>
 <td><img src="https://github.com/Vextil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vextil/Wwise-Unpacker"><b>Vextil/Wwise-Unpacker</b></a><br><sub>Unpack game audio Wwise files (pck, bnk)</sub></td>
 <td align="right"><b>815</b></td>
-<td align="right">117</td>
+<td align="right">119</td>
 <td>Batchfile</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/zzseba78.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zzseba78/Kick-Off"><b>zzseba78/Kick-Off</b></a><br><sub>UIkit 3 Starter Layout / Templates - Quick start for your UIkit 3 project!</sub></td>
 <td align="right"><b>787</b></td>
-<td align="right">172</td>
+<td align="right">171</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -241,22 +241,22 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/simonsanchezart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simonsanchezart/textract"><b>simonsanchezart/textract</b></a><br><sub>An application to extract textures from photos.</sub></td>
-<td align="right"><b>403</b></td>
+<td align="right"><b>404</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Tintef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tintef/react-google-places-autocomplete"><b>Tintef/react-google-places-autocomplete</b></a><br><sub>React Google Places Autocomplete input -- fully customizable</sub></td>
-<td align="right"><b>380</b></td>
+<td align="right"><b>381</b></td>
 <td align="right">167</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/ismamz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismamz/next-transition-router"><b>ismamz/next-transition-router</b></a><br><sub>Easily add animated transitions between pages using Next.js App Router and your favorite animation library.</sub></td>
-<td align="right"><b>371</b></td>
-<td align="right">24</td>
+<td align="right"><b>370</b></td>
+<td align="right">23</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -283,8 +283,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/rogsme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rogsme/yams"><b>rogsme/yams</b></a><br><sub>yams: Yet Another Media Server. My personal media server, easy to install in a bash script. This repository is a mirror…</sub></td>
-<td align="right"><b>324</b></td>
-<td align="right">26</td>
+<td align="right"><b>325</b></td>
+<td align="right">27</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -507,37 +507,37 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/DiegoCaraballo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiegoCaraballo/Email-extractor"><b>DiegoCaraballo/Email-extractor</b></a><br><sub>The main functionality is to extract all the emails from one or several URLs - La funcionalidad principal es extraer to…</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">74</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/ismamz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismamz/react-bootstrap-icons"><b>ismamz/react-bootstrap-icons</b></a><br><sub>React component for Bootstrap Icons</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">21</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/leopiney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leopiney/deep-forest"><b>leopiney/deep-forest</b></a><br><sub>An on going implementation of the gcForest algorithm</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">53</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
+<td><img src="https://github.com/git-artes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/git-artes/gr-isdbt"><b>git-artes/gr-isdbt</b></a><br><sub>DTV ISDB-T in GNURadio</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">44</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/missingus3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/missingus3r/friday-showcase"><b>missingus3r/friday-showcase</b></a><br><sub>Friday — A 24/7 AI Assistant Built Entirely on Claude Code. A Tiny Moon Labs product (tinymoonlabs.com).</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">24</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/ismamz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismamz/react-bootstrap-icons"><b>ismamz/react-bootstrap-icons</b></a><br><sub>React component for Bootstrap Icons</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">21</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/git-artes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/git-artes/gr-isdbt"><b>git-artes/gr-isdbt</b></a><br><sub>DTV ISDB-T in GNURadio</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">44</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 153 stars; 150 attributed candidates are tracked.
-- 89 multi-repository owners are queued for expansion.
+- 73 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

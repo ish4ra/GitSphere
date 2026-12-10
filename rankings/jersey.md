@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 07 Dec 2026 | <a href="../data/JE.json">JSON</a> |
+| 🟡 Provisional | **11** | 08 Dec 2026 | <a href="../data/JE.json">JSON</a> |
 
 </div>
 
@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/elhajahmadj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhajahmadj/offline-emergency-library"><b>elhajahmadj/offline-emergency-library</b></a><br><sub>One command downloads a complete offline, no-internet emergency library: local AI (CPU/GPU), document Q&amp;A, full Wikiped…</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">24</td>
+<td align="right"><b>189</b></td>
+<td align="right">25</td>
 <td>HTML</td>
 </tr>
 <tr>

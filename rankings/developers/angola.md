@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **435** | 02 Dec 2026 | <a href="../../data/developers/AO.json">JSON</a> |
+| 🟡 Provisional | **435** | 03 Dec 2026 | <a href="../../data/developers/AO.json">JSON</a> |
 
 </div>
 
@@ -401,24 +401,24 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/Silvano-Paulino"><img src="https://avatars.githubusercontent.com/u/108142022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Silvano-Paulino"><b>Silvano Paulino</b></a><br><sub>&#64;Silvano-Paulino</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">22</td>
+<td><sub>Talatona, Luanda - Angola</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/helciodev"><img src="https://avatars.githubusercontent.com/u/26149692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helciodev"><b>helcio andre</b></a><br><sub>&#64;helciodev</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">118</td>
 <td><sub>Angola, Luanda</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/FabioJunik"><img src="https://avatars.githubusercontent.com/u/73350218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FabioJunik"><b>Fábio Junik</b></a><br><sub>&#64;FabioJunik</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">53</td>
 <td><sub>Luanda, Angola</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/Silvano-Paulino"><img src="https://avatars.githubusercontent.com/u/108142022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Silvano-Paulino"><b>Silvano Paulino</b></a><br><sub>&#64;Silvano-Paulino</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">22</td>
-<td><sub>Talatona, Luanda - Angola</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -548,16 +548,16 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/anastaciopaulino"><img src="https://avatars.githubusercontent.com/u/53993371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anastaciopaulino"><b>Anastácio Paulino</b></a><br><sub>&#64;anastaciopaulino</sub></td>
+<td><a href="https://github.com/josymarss"><img src="https://avatars.githubusercontent.com/u/15615782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josymarss"><b>Josemar da Silva</b></a><br><sub>&#64;josymarss</sub></td>
 <td align="right"><b>59</b></td>
-<td align="right">9</td>
+<td align="right">19</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/josymarss"><img src="https://avatars.githubusercontent.com/u/15615782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josymarss"><b>Josemar da Silva</b></a><br><sub>&#64;josymarss</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">19</td>
+<td><a href="https://github.com/anastaciopaulino"><img src="https://avatars.githubusercontent.com/u/53993371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anastaciopaulino"><b>Anastácio Paulino</b></a><br><sub>&#64;anastaciopaulino</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">9</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **551** | 02 Dec 2026 | <a href="../../data/developers/CY.json">JSON</a> |
+| 🟡 Provisional | **551** | 03 Dec 2026 | <a href="../../data/developers/CY.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/protesilaos"><img src="https://avatars.githubusercontent.com/u/12828033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/protesilaos"><b>Protesilaos</b></a><br><sub>&#64;protesilaos</sub></td>
-<td align="right"><b>1,393</b></td>
+<td align="right"><b>1,394</b></td>
 <td align="right">160</td>
 <td><sub>Cyprus</sub></td>
 </tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/vsix8625"><img src="https://avatars.githubusercontent.com/u/193472312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vsix8625"><b>vsix8625</b></a><br><sub>&#64;vsix8625</sub></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">10</td>
 <td><sub>Cyprus</sub></td>
 </tr>
@@ -968,17 +968,17 @@
 </tr>
 <tr>
 <td align="right">136</td>
+<td><a href="https://github.com/rsaryev"><img src="https://avatars.githubusercontent.com/u/70219513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rsaryev"><b>Rustam Saryev</b></a><br><sub>&#64;rsaryev</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">20</td>
+<td><sub>Cyprus</sub></td>
+</tr>
+<tr>
+<td align="right">137</td>
 <td><a href="https://github.com/JacKeTUs"><img src="https://avatars.githubusercontent.com/u/10255375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JacKeTUs"><b>Oleg Makarenko</b></a><br><sub>&#64;JacKeTUs</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">0</td>
 <td><sub>Paphos</sub></td>
-</tr>
-<tr>
-<td align="right">137</td>
-<td><a href="https://github.com/rsaryev"><img src="https://avatars.githubusercontent.com/u/70219513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rsaryev"><b>Rustam Saryev</b></a><br><sub>&#64;rsaryev</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">0</td>
-<td><sub>Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">138</td>
@@ -1061,7 +1061,7 @@
 <td align="right">149</td>
 <td><a href="https://github.com/Ravvioli"><img src="https://avatars.githubusercontent.com/u/94033923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ravvioli"><b>Vitalii</b></a><br><sub>&#64;Ravvioli</sub></td>
 <td align="right"><b>41</b></td>
-<td align="right">0</td>
+<td align="right">20</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
@@ -1073,38 +1073,38 @@
 </tr>
 <tr>
 <td align="right">151</td>
+<td><a href="https://github.com/oorestisime"><img src="https://avatars.githubusercontent.com/u/3874836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oorestisime"><b>Orestis Ioannou</b></a><br><sub>&#64;oorestisime</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">47</td>
+<td><sub>Cyprus</sub></td>
+</tr>
+<tr>
+<td align="right">152</td>
 <td><a href="https://github.com/Viktorianec"><img src="https://avatars.githubusercontent.com/u/3342027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Viktorianec"><b>Viktor Grushevskii</b></a><br><sub>&#64;Viktorianec</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">13</td>
 <td><sub>Limassol, Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">152</td>
+<td align="right">153</td>
 <td><a href="https://github.com/ffeast"><img src="https://avatars.githubusercontent.com/u/5617530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ffeast"><b>Oleg</b></a><br><sub>&#64;ffeast</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">153</td>
-<td><a href="https://github.com/oorestisime"><img src="https://avatars.githubusercontent.com/u/3874836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oorestisime"><b>Orestis Ioannou</b></a><br><sub>&#64;oorestisime</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">0</td>
-<td><sub>Cyprus</sub></td>
+<td align="right">154</td>
+<td><a href="https://github.com/freethinkel"><img src="https://avatars.githubusercontent.com/u/26553511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freethinkel"><b>Egor Kolesnikov</b></a><br><sub>&#64;freethinkel</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">58</td>
+<td><sub>Larnaca, Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">154</td>
+<td align="right">155</td>
 <td><a href="https://github.com/softius"><img src="https://avatars.githubusercontent.com/u/586121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/softius"><b>Iacovos Constantinou</b></a><br><sub>&#64;softius</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">36</td>
 <td><sub>Nicosia, Cyprus</sub></td>
-</tr>
-<tr>
-<td align="right">155</td>
-<td><a href="https://github.com/freethinkel"><img src="https://avatars.githubusercontent.com/u/26553511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freethinkel"><b>Egor Kolesnikov</b></a><br><sub>&#64;freethinkel</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">0</td>
-<td><sub>Larnaca, Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">156</td>
@@ -1320,7 +1320,7 @@
 <td align="right">186</td>
 <td><a href="https://github.com/loadkpi"><img src="https://avatars.githubusercontent.com/u/17227196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loadkpi"><b>Pavel Kozlov</b></a><br><sub>&#64;loadkpi</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">0</td>
+<td align="right">41</td>
 <td><sub>Limassol, Cyprus</sub></td>
 </tr>
 <tr>
@@ -1808,7 +1808,7 @@
 </tr>
 <tr>
 <td align="right">256</td>
-<td><a href="https://github.com/LucasCFXHosting"><img src="https://avatars.githubusercontent.com/u/114596925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LucasCFXHosting"><b>ttl128</b></a><br><sub>&#64;LucasCFXHosting</sub></td>
+<td><a href="https://github.com/thresholdss"><img src="https://avatars.githubusercontent.com/u/114596925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thresholdss"><b>ttl128</b></a><br><sub>&#64;thresholdss</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">10</td>
 <td><sub>Limassol, Cyprus</sub></td>

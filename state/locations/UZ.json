@@ -6,9 +6,9 @@
 "terms": {"count":147,"fingerprint":"147:9a5e019d"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Uzbekistan","kind":"users","queue":[{"metric":[0,381],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:15:38.448Z","stats":{"splits":18,"leaves":18,"pages":18}},
+"active": {"term":"Uzbekistan","kind":"users","queue":[{"metric":[48,95],"created":null,"cursor":null,"page":1},{"metric":[0,47],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:15:38.448Z","stats":{"splits":21,"leaves":20,"pages":21}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":36,"pages":18,"accounts":15},
+"stats": {"requests":42,"pages":21,"accounts":127},
 "updatedAt": "2026-11-24T11:15:38.448Z"
 }

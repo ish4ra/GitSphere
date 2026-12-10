@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 07 Dec 2026 | <a href="../data/KG.json">JSON</a> |
+| 🟡 Provisional | **21** | 08 Dec 2026 | <a href="../data/KG.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/eszdman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eszdman/PhotonCamera"><b>eszdman/PhotonCamera</b></a><br><sub>Android Camera that uses Enhanced image processing</sub></td>
-<td align="right"><b>1,131</b></td>
-<td align="right">112</td>
+<td align="right"><b>1,138</b></td>
+<td align="right">113</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/artur-shaik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artur-shaik/vim-javacomplete2"><b>artur-shaik/vim-javacomplete2</b></a><br><sub>DEPRECATED in favor of jc.nvim</sub></td>
-<td align="right"><b>962</b></td>
+<td align="right"><b>963</b></td>
 <td align="right">79</td>
 <td>Vim Script</td>
 </tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/teimurjan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teimurjan/blazediff"><b>teimurjan/blazediff</b></a><br><sub>Blazing-fast image diffing for JS, Rust and Python</sub></td>
-<td align="right"><b>360</b></td>
+<td align="right"><b>359</b></td>
 <td align="right">7</td>
 <td>Rust</td>
 </tr>
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/alexanderlukanin13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexanderlukanin13/coolname"><b>alexanderlukanin13/coolname</b></a><br><sub>Random Name and Slug Generator</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">17</td>
+<td align="right"><b>188</b></td>
+<td align="right">18</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/CyberLight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberLight/caninclude-v2"><b>CyberLight/caninclude-v2</b></a><br><sub>(v2) CAN I INCLUDE one TAG to ANOTHER? WHAT IS A QUESTION! Yorik (c) :)</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>168</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
@@ -161,6 +161,13 @@
 <td align="right">22</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/KanybekMomukeyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KanybekMomukeyev/FacebookChat"><b>KanybekMomukeyev/FacebookChat</b></a><br><sub>Facebook chat over XMPPFramework</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">37</td>
+<td>Objective-C</td>
+</tr>
 </tbody>
 </table>
 
@@ -169,7 +176,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 99 stars; 20 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 85 stars; 21 attributed candidates are tracked.
 - **Location discovery:** term 0 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

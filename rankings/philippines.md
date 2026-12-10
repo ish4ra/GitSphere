@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/PH.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/PH.json">JSON</a> |
 
 </div>
 
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/bryllim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryllim/workout-guide"><b>bryllim/workout-guide</b></a><br><sub>302 open exercise illustrations and a framework-neutral npm package by Bryl Lim</sub></td>
-<td align="right"><b>1,458</b></td>
+<td align="right"><b>1,456</b></td>
 <td align="right">204</td>
 <td>Astro</td>
 </tr>
@@ -151,7 +151,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/mugnavo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mugnavo/cove"><b>mugnavo/cove</b></a><br><sub>The Cove Stack: 🏝️ minimal TanStack Start template with Vite+, Better Auth, Drizzle ORM, shadcn/ui</sub></td>
 <td align="right"><b>1,411</b></td>
-<td align="right">92</td>
+<td align="right">95</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/nextacular.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextacular/nextacular"><b>nextacular/nextacular</b></a><br><sub>An open-source starter kit that will help you build full-stack multi-tenant SaaS platforms efficiently and help you foc…</sub></td>
-<td align="right"><b>1,396</b></td>
+<td align="right"><b>1,398</b></td>
 <td align="right">245</td>
 <td>TypeScript</td>
 </tr>
@@ -172,7 +172,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/jgudo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jgudo/ecommerce-react"><b>jgudo/ecommerce-react</b></a><br><sub>eCommerce web application using React, Redux, Redux-Saga, Firebase and SASS.</sub></td>
 <td align="right"><b>1,344</b></td>
-<td align="right">711</td>
+<td align="right">712</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -186,7 +186,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/SeaDve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeaDve/Mousai"><b>SeaDve/Mousai</b></a><br><sub>Identify songs in seconds</sub></td>
 <td align="right"><b>1,224</b></td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/smoochiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smoochiee/Bluetooth-jammer-esp32"><b>smoochiee/Bluetooth-jammer-esp32</b></a> <sub>archived</sub><br><sub>Bluetooth jamming esp32 with nrf24l01</sub></td>
-<td align="right"><b>1,130</b></td>
+<td align="right"><b>1,133</b></td>
 <td align="right">239</td>
 <td>C++</td>
 </tr>
@@ -220,15 +220,15 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/adonespitogo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adonespitogo/AdoBot"><b>adonespitogo/AdoBot</b></a><br><sub>Open-source android spyware</sub></td>
-<td align="right"><b>1,079</b></td>
+<td align="right"><b>1,080</b></td>
 <td align="right">328</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/markterence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markterence/discord-quest-completer"><b>markterence/discord-quest-completer</b></a><br><sub>A Windows desktop application to complete quests on Discord without installing the full actual games.</sub></td>
-<td align="right"><b>1,025</b></td>
-<td align="right">99</td>
+<td align="right"><b>1,026</b></td>
+<td align="right">100</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -249,21 +249,21 @@
 <td align="right">33</td>
 <td><img src="https://github.com/silverbux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silverbux/laravel-angular-admin"><b>silverbux/laravel-angular-admin</b></a> <sub>archived</sub><br><sub>Laravel + Angularjs + Bootstrap + AdminLTE binded by Gulp workflow Admin Dashboard Boilerplate / Starter.</sub></td>
 <td align="right"><b>919</b></td>
-<td align="right">404</td>
+<td align="right">405</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/sejjy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sejjy/mechabar"><b>sejjy/mechabar</b></a><br><sub>A mecha-themed Waybar configuration</sub></td>
-<td align="right"><b>892</b></td>
+<td align="right"><b>891</b></td>
 <td align="right">77</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/yajra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yajra/laravel-oci8"><b>yajra/laravel-oci8</b></a><br><sub>Oracle DB driver for Laravel via OCI8</sub></td>
-<td align="right"><b>873</b></td>
-<td align="right">245</td>
+<td align="right"><b>872</b></td>
+<td align="right">246</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/smoochiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smoochiee/Noisy-boy-esp32-Bluetooth-jammer"><b>smoochiee/Noisy-boy-esp32-Bluetooth-jammer</b></a><br><sub>Bluetooth jammer using esp32 with webserver</sub></td>
-<td align="right"><b>849</b></td>
+<td align="right"><b>852</b></td>
 <td align="right">94</td>
 <td>HTML</td>
 </tr>
@@ -297,7 +297,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/qxb3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qxb3/conf"><b>qxb3/conf</b></a><br><sub>My hyprland configurations</sub></td>
-<td align="right"><b>798</b></td>
+<td align="right"><b>800</b></td>
 <td align="right">16</td>
 <td>—</td>
 </tr>
@@ -541,17 +541,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a> <sub>archived</sub><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
+<td align="right"><b>480</b></td>
+<td align="right">81</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/jeffreycayao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeffreycayao/pinginfoview"><b>jeffreycayao/pinginfoview</b></a><br><sub>PingInfoView is a small utility that allows you to easily ping multiple host names and IP addresses, and watch the resu…</sub></td>
 <td align="right"><b>474</b></td>
 <td align="right">86</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a> <sub>archived</sub><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
-<td align="right"><b>466</b></td>
-<td align="right">79</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -612,7 +612,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/AeolusUX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AeolusUX/R36S-DTB"><b>AeolusUX/R36S-DTB</b></a><br><sub>RetroBox Console / Game Station / Game Console R33S/R35S/R36S/PowKiddy RGB20S with Functional Function (FN) Button</sub></td>
-<td align="right"><b>405</b></td>
+<td align="right"><b>407</b></td>
 <td align="right">85</td>
 <td>—</td>
 </tr>
@@ -667,17 +667,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/mamertofabian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mamertofabian/mcp-everything-search"><b>mamertofabian/mcp-everything-search</b></a></td>
+<td align="right"><b>372</b></td>
+<td align="right">42</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/gambitph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gambitph/Titan-Framework"><b>gambitph/Titan-Framework</b></a><br><sub>The easiest to use WordPress option framework.</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">127</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/mamertofabian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mamertofabian/mcp-everything-search"><b>mamertofabian/mcp-everything-search</b></a></td>
-<td align="right"><b>371</b></td>
-<td align="right">41</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -709,17 +709,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/yulz008.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yulz008/GOLD_ORB"><b>yulz008/GOLD&#95;ORB</b></a><br><sub>Open Range Breakout Expert Advisor for XAUUSD (GOLD)</sub></td>
+<td align="right"><b>356</b></td>
+<td align="right">112</td>
+<td>MQL5</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/jondanao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jondanao/TheSidebarController"><b>jondanao/TheSidebarController</b></a><br><sub>A container view controller that implements different popular sidebar view controllers like Facebook, Airbnb, Flipboard…</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">46</td>
 <td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/lxsmnsyc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxsmnsyc/forgetti"><b>lxsmnsyc/forgetti</b></a><br><sub>Solve your hook spaghetti (with more spaghetti). Inspired by React Forget.</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">6</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 355 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 356 stars; 150 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

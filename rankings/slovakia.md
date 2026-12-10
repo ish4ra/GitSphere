@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/SK.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/SK.json">JSON</a> |
 
 </div>
 
@@ -143,8 +143,8 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/acoustid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acoustid/chromaprint"><b>acoustid/chromaprint</b></a><br><sub>C library for generating audio fingerprints used by AcoustID</sub></td>
-<td align="right"><b>1,446</b></td>
-<td align="right">179</td>
+<td align="right"><b>1,447</b></td>
+<td align="right">180</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -171,21 +171,21 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/madox2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madox2/vim-ai"><b>madox2/vim-ai</b></a><br><sub>AI-powered code assistant for Vim. OpenAI and ChatGPT plugin for Vim and Neovim.</sub></td>
-<td align="right"><b>1,192</b></td>
-<td align="right">111</td>
+<td align="right"><b>1,191</b></td>
+<td align="right">110</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/dorny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorny/test-reporter"><b>dorny/test-reporter</b></a><br><sub>Displays test results from popular testing frameworks directly in GitHub</sub></td>
-<td align="right"><b>1,187</b></td>
+<td align="right"><b>1,188</b></td>
 <td align="right">319</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/mkottman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkottman/AndroLua"><b>mkottman/AndroLua</b></a><br><sub>Lua and LuaJava ported to Android</sub></td>
-<td align="right"><b>1,115</b></td>
+<td align="right"><b>1,116</b></td>
 <td align="right">302</td>
 <td>C</td>
 </tr>
@@ -199,15 +199,15 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/wessamlauf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wessamlauf/homeassistant-frosted-glass-themes"><b>wessamlauf/homeassistant-frosted-glass-themes</b></a><br><sub>✨ Beautiful and modern Theme for Home Assistant</sub></td>
-<td align="right"><b>1,086</b></td>
+<td align="right"><b>1,090</b></td>
 <td align="right">29</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/AlephNullSK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlephNullSK/dnsgen"><b>AlephNullSK/dnsgen</b></a><br><sub>DNSGen is a powerful and flexible DNS name permutation tool designed for security researchers and penetration testers.…</sub></td>
-<td align="right"><b>1,084</b></td>
-<td align="right">131</td>
+<td align="right"><b>1,085</b></td>
+<td align="right">130</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/obeli-sk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obeli-sk/obelisk"><b>obeli-sk/obelisk</b></a><br><sub>Durable &amp; Deterministic Workflow Runtime</sub></td>
-<td align="right"><b>771</b></td>
+<td align="right"><b>772</b></td>
 <td align="right">19</td>
 <td>Rust</td>
 </tr>
@@ -597,24 +597,24 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/ChmaraX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChmaraX/herdr-nvim"><b>ChmaraX/herdr-nvim</b></a><br><sub>Neovim, fully integrated into your herdr workspace</sub></td>
+<td align="right"><b>407</b></td>
+<td align="right">62</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/itsgoingd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsgoingd/clockwork-chrome"><b>itsgoingd/clockwork-chrome</b></a> <sub>archived</sub><br><sub>Clockwork - php dev tools integrated to your browser - Chrome extension</sub></td>
 <td align="right"><b>406</b></td>
 <td align="right">23</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/jbutko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbutko/AngularJS-Boilerplate"><b>jbutko/AngularJS-Boilerplate</b></a><br><sub>Simple AngularJS Boilerplate to kick start your new project with SASS support and Gulp watch/build tasks</sub></td>
 <td align="right"><b>402</b></td>
-<td align="right">152</td>
+<td align="right">153</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/ChmaraX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChmaraX/herdr-nvim"><b>ChmaraX/herdr-nvim</b></a><br><sub>Neovim, fully integrated into your herdr workspace</sub></td>
-<td align="right"><b>402</b></td>
-<td align="right">61</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -704,22 +704,22 @@
 <td align="right">98</td>
 <td><img src="https://github.com/silverqx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silverqx/TinyORM"><b>silverqx/TinyORM</b></a><br><sub>Modern C++ ORM library</sub></td>
 <td align="right"><b>354</b></td>
-<td align="right">39</td>
+<td align="right">38</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/zaggino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zaggino/z-schema"><b>zaggino/z-schema</b></a><br><sub>JSON Schema validator written in JavaScript for NodeJS and Browsers</sub></td>
-<td align="right"><b>350</b></td>
-<td align="right">92</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><img src="https://github.com/j91321.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/j91321/rext"><b>j91321/rext</b></a><br><sub>Router EXploitation Toolkit - small toolkit for easy creation and usage of various python scripts that work with embedd…</sub></td>
 <td align="right"><b>349</b></td>
 <td align="right">101</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/zaggino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zaggino/z-schema"><b>zaggino/z-schema</b></a><br><sub>JSON Schema validator written in JavaScript for NodeJS and Browsers</sub></td>
+<td align="right"><b>349</b></td>
+<td align="right">92</td>
+<td>TypeScript</td>
 </tr>
 </tbody>
 </table>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **427** | 02 Dec 2026 | <a href="../../data/developers/BA.json">JSON</a> |
+| 🟡 Provisional | **427** | 03 Dec 2026 | <a href="../../data/developers/BA.json">JSON</a> |
 
 </div>
 
@@ -94,14 +94,14 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Admer456"><img src="https://avatars.githubusercontent.com/u/49600504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Admer456"><b>Admer</b></a><br><sub>&#64;Admer456</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">50</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/TheAdnan"><img src="https://avatars.githubusercontent.com/u/7202517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheAdnan"><b>Adnan Kičin</b></a><br><sub>&#64;TheAdnan</sub></td>
-<td align="right"><b>179</b></td>
+<td align="right"><b>178</b></td>
 <td align="right">73</td>
 <td><sub>Sarajevo</sub></td>
 </tr>
@@ -597,45 +597,45 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/criticalbh"><img src="https://avatars.githubusercontent.com/u/5900925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/criticalbh"><b>Admir Sabanovic</b></a><br><sub>&#64;criticalbh</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">36</td>
-<td><sub>Bosnia and Herzegovina</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/kklisura"><img src="https://avatars.githubusercontent.com/u/4710775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kklisura"><b>Kenan Klisura</b></a><br><sub>&#64;kklisura</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">0</td>
 <td><sub>Sarajevo, BiH</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Nbc66"><img src="https://avatars.githubusercontent.com/u/34843947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nbc66"><b>Kerim Čamdžić</b></a><br><sub>&#64;Nbc66</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">0</td>
 <td><sub>Sarajevo</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/kallefrombosnia"><img src="https://avatars.githubusercontent.com/u/30219259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kallefrombosnia"><b>Izet Mulalic</b></a><br><sub>&#64;kallefrombosnia</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">55</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/antekrtalic"><img src="https://avatars.githubusercontent.com/u/33372386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antekrtalic"><b>Ceki</b></a><br><sub>&#64;antekrtalic</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">46</td>
 <td><sub>Mostar, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/ajdinahmetovic"><img src="https://avatars.githubusercontent.com/u/31190418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajdinahmetovic"><b>Ajdin Ahmetovic</b></a><br><sub>&#64;ajdinahmetovic</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">41</td>
 <td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/criticalbh"><img src="https://avatars.githubusercontent.com/u/5900925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/criticalbh"><b>Admir Sabanovic</b></a><br><sub>&#64;criticalbh</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">36</td>
+<td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>

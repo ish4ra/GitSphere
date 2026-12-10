@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **39** | 02 Dec 2026 | <a href="../../data/developers/KI.json">JSON</a> |
+| 🟡 Provisional | **39** | 03 Dec 2026 | <a href="../../data/developers/KI.json">JSON</a> |
 
 </div>
 

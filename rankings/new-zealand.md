@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/NZ.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/NZ.json">JSON</a> |
 
 </div>
 
@@ -275,59 +275,59 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/artemnovitckii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovitckii/claude-animation-skills"><b>artemnovitckii/claude-animation-skills</b></a><br><sub>Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoo…</sub></td>
+<td align="right"><b>2,413</b></td>
+<td align="right">365</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-mlp"><b>ageron/handson-mlp</b></a><br><sub>A series of Jupyter notebooks that walk you through the fundamentals of Machine Learning and Deep Learning in Python us…</sub></td>
 <td align="right"><b>2,333</b></td>
 <td align="right">718</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/SwiftLaTeX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SwiftLaTeX/SwiftLaTeX"><b>SwiftLaTeX/SwiftLaTeX</b></a><br><sub>SwiftLaTeX, a WYSIWYG Browser-based LaTeX Editor</sub></td>
 <td align="right"><b>2,321</b></td>
 <td align="right">145</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/edgurgel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edgurgel/httpoison"><b>edgurgel/httpoison</b></a><br><sub>Yet Another HTTP client for Elixir powered by hackney</sub></td>
 <td align="right"><b>2,285</b></td>
 <td align="right">350</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/paulkinzett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulkinzett/toolbar"><b>paulkinzett/toolbar</b></a> <sub>archived</sub><br><sub>A tooltip style toolbar jQuery plugin</sub></td>
 <td align="right"><b>2,265</b></td>
 <td align="right">311</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/meganz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meganz/MEGAcmd"><b>meganz/MEGAcmd</b></a><br><sub>Command Line Interactive and Scriptable Application to access MEGA</sub></td>
 <td align="right"><b>2,239</b></td>
 <td align="right">431</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/dominictarr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dominictarr/event-stream"><b>dominictarr/event-stream</b></a> <sub>archived</sub><br><sub>EventStream is like functional programming meets IO</sub></td>
 <td align="right"><b>2,170</b></td>
 <td align="right">146</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/hellodigua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellodigua/code996"><b>hellodigua/code996</b></a><br><sub>统计 Git 项目的 commit 时间分布，进而推导出项目的编码工作强度。 Analyzes the commit time distribution of Git projects to infer coding work inten…</sub></td>
 <td align="right"><b>2,162</b></td>
 <td align="right">85</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><img src="https://github.com/artemnovitckii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovitckii/claude-animation-skills"><b>artemnovitckii/claude-animation-skills</b></a><br><sub>Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoo…</sub></td>
-<td align="right"><b>2,146</b></td>
-<td align="right">306</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -515,7 +515,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/mwh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwh/dragon"><b>mwh/dragon</b></a><br><sub>Drag and drop source/target for X</sub></td>
 <td align="right"><b>1,576</b></td>
-<td align="right">50</td>
+<td align="right">51</td>
 <td>C</td>
 </tr>
 <tr>
@@ -535,14 +535,14 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/CollectionViewClassifyMenu"><b>ChenYilong/CollectionViewClassifyMenu</b></a><br><sub>CollectionView做的两级菜单，可以折叠第二级菜单。应用场景：taglist、弹幕、搜索备选框、联系人tag</sub></td>
-<td align="right"><b>1,529</b></td>
+<td align="right"><b>1,528</b></td>
 <td align="right">358</td>
 <td>ArkTS</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/SmileyChris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SmileyChris/django-countries"><b>SmileyChris/django-countries</b></a><br><sub>A Django application that provides country choices for use with forms, flag icons static files, and a country field for…</sub></td>
-<td align="right"><b>1,528</b></td>
+<td align="right"><b>1,527</b></td>
 <td align="right">298</td>
 <td>Python</td>
 </tr>
@@ -556,15 +556,15 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/username-anarchy"><b>urbanadventurer/username-anarchy</b></a><br><sub>Username tools for penetration testing</sub></td>
-<td align="right"><b>1,511</b></td>
+<td align="right"><b>1,516</b></td>
 <td align="right">165</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/meganz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meganz/sdk"><b>meganz/sdk</b></a><br><sub>MEGA C++ SDK</sub></td>
-<td align="right"><b>1,482</b></td>
-<td align="right">603</td>
+<td align="right"><b>1,480</b></td>
+<td align="right">601</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -577,28 +577,28 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/ElementZoom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElementZoom/Material-Design-3-Dynamic-Mobile-Dashboard"><b>ElementZoom/Material-Design-3-Dynamic-Mobile-Dashboard</b></a> <sub>archived</sub><br><sub>Dynamic, adaptive Material Design 3 dashboard for Home Assistant with a transparent, modern aesthetic</sub></td>
-<td align="right"><b>1,463</b></td>
-<td align="right">47</td>
+<td align="right"><b>1,462</b></td>
+<td align="right">46</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/SamJoan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamJoan/droopescan"><b>SamJoan/droopescan</b></a><br><sub>A plugin-based scanner that aids security researchers in identifying issues with several CMSs, mainly Drupal &amp; Silverst…</sub></td>
-<td align="right"><b>1,456</b></td>
-<td align="right">269</td>
+<td align="right"><b>1,457</b></td>
+<td align="right">268</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/scottmckendry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scottmckendry/cyberdream.nvim"><b>scottmckendry/cyberdream.nvim</b></a><br><sub>🤖💤 High-contrast, Futuristic &amp; Vibrant Neovim Colorscheme</sub></td>
-<td align="right"><b>1,437</b></td>
-<td align="right">61</td>
+<td align="right"><b>1,440</b></td>
+<td align="right">60</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/qfgaohao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qfgaohao/pytorch-ssd"><b>qfgaohao/pytorch-ssd</b></a><br><sub>MobileNetV1, MobileNetV2, VGG based SSD/SSD-lite implementation in Pytorch 1.0 / Pytorch 0.4. Out-of-box support for re…</sub></td>
-<td align="right"><b>1,429</b></td>
+<td align="right"><b>1,428</b></td>
 <td align="right">536</td>
 <td>Python</td>
 </tr>
@@ -613,27 +613,27 @@
 <td align="right">85</td>
 <td><img src="https://github.com/SmileyChris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SmileyChris/easy-thumbnails"><b>SmileyChris/easy-thumbnails</b></a><br><sub>Easy thumbnails for Django</sub></td>
 <td align="right"><b>1,408</b></td>
-<td align="right">325</td>
+<td align="right">324</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/midarrlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/midarrlabs/midarr-server"><b>midarrlabs/midarr-server</b></a><br><sub>🔥Midarr, the minimal lightweight media server.</sub></td>
 <td align="right"><b>1,404</b></td>
-<td align="right">44</td>
+<td align="right">40</td>
 <td>Elixir</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/liamcottle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liamcottle/reticulum-meshchat"><b>liamcottle/reticulum-meshchat</b></a><br><sub>A simple mesh network communications app powered by the Reticulum Network Stack.</sub></td>
-<td align="right"><b>1,342</b></td>
+<td align="right"><b>1,343</b></td>
 <td align="right">178</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/BigBadaboom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BigBadaboom/androidsvg"><b>BigBadaboom/androidsvg</b></a><br><sub>SVG rendering library for Android</sub></td>
-<td align="right"><b>1,323</b></td>
+<td align="right"><b>1,324</b></td>
 <td align="right">254</td>
 <td>HTML</td>
 </tr>
@@ -654,7 +654,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/hadynz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadynz/obsidian-kindle-plugin"><b>hadynz/obsidian-kindle-plugin</b></a><br><sub>Sync your Kindle notes and highlights directly into your Obsidian vault</sub></td>
-<td align="right"><b>1,305</b></td>
+<td align="right"><b>1,306</b></td>
 <td align="right">102</td>
 <td>TypeScript</td>
 </tr>
@@ -668,35 +668,35 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/jaedb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaedb/Iris"><b>jaedb/Iris</b></a><br><sub>Discover, explore and manage your music library across multiple sources with this beautiful web-based interface. Iris i…</sub></td>
-<td align="right"><b>1,239</b></td>
+<td align="right"><b>1,240</b></td>
 <td align="right">155</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/sl1pm4t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sl1pm4t/k2tf"><b>sl1pm4t/k2tf</b></a><br><sub>Kubernetes YAML to Terraform HCL converter</sub></td>
-<td align="right"><b>1,231</b></td>
+<td align="right"><b>1,232</b></td>
 <td align="right">109</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/aizhimou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aizhimou/pigeon-pod"><b>aizhimou/pigeon-pod</b></a><br><sub>Listen to YouTube &amp; Bilibili. Anywhere.</sub></td>
-<td align="right"><b>1,219</b></td>
+<td align="right"><b>1,221</b></td>
 <td align="right">107</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/yo-WASSUP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yo-WASSUP/Good-Badminton"><b>yo-WASSUP/Good-Badminton</b></a><br><sub>🏸 AI Badminton Hawk-Eye System</sub></td>
-<td align="right"><b>1,208</b></td>
+<td align="right"><b>1,214</b></td>
 <td align="right">309</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/wseagar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wseagar/eight-dollars"><b>wseagar/eight-dollars</b></a><br><sub>A browser extension that shows twitter blue vs real verified users</sub></td>
-<td align="right"><b>1,182</b></td>
+<td align="right"><b>1,181</b></td>
 <td align="right">64</td>
 <td>JavaScript</td>
 </tr>

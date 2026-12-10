@@ -5,10 +5,10 @@
 "country": {"code":"UM","name":"U.S. Outlying Islands","slug":"u-s-outlying-islands"},
 "status": "building",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":19,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":17,"terms":29,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":19,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":20,"terms":29,"unresolved":0},"exhaustive":false},
 "repositories": [],
-"contentHash": "d417d85eeac26b71",
-"updatedAt": "2026-12-07T12:11:36.172Z",
+"contentHash": "847abc01053b207c",
+"updatedAt": "2026-12-10T18:45:10.550Z",
 "verifiedOn": null,
-"generatedAt": "2026-12-07T12:11:36.172Z"
+"generatedAt": "2026-12-10T18:45:10.550Z"
 }

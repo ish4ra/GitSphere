@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 07 Dec 2026 | <a href="../data/TT.json">JSON</a> |
+| 🟡 Provisional | **39** | 08 Dec 2026 | <a href="../data/TT.json">JSON</a> |
 
 </div>
 
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/creativenull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creativenull/efmls-configs-nvim"><b>creativenull/efmls-configs-nvim</b></a><br><sub>An unofficial collection of linters and formatters configured for efm-langserver for neovim.</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>317</b></td>
 <td align="right">51</td>
 <td>Lua</td>
 </tr>
@@ -287,6 +287,13 @@
 <td align="right">14</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-plugins"><b>triniwiz/nativescript-plugins</b></a></td>
+<td align="right"><b>85</b></td>
+<td align="right">57</td>
+<td>C</td>
+</tr>
 </tbody>
 </table>
 
@@ -295,9 +302,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 86 stars; 38 attributed candidates are tracked.
-- 9 multi-repository owners are queued for expansion.
-- **Location discovery:** term 9 of 46 in round 1.
+- **Cutoff:** the last listed repository has 85 stars; 39 attributed candidates are tracked.
+- 7 multi-repository owners are queued for expansion.
+- **Location discovery:** term 12 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

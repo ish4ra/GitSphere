@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **407** | 02 Dec 2026 | <a href="../../data/developers/CI.json">JSON</a> |
+| 🟡 Provisional | **407** | 03 Dec 2026 | <a href="../../data/developers/CI.json">JSON</a> |
 
 </div>
 
@@ -256,7 +256,7 @@
 <td align="right">34</td>
 <td><a href="https://github.com/sovmulax"><img src="https://avatars.githubusercontent.com/u/59442525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sovmulax"><b>Geoffroy Evane</b></a><br><sub>&#64;sovmulax</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
@@ -856,45 +856,45 @@
 </tr>
 <tr>
 <td align="right">120</td>
+<td><a href="https://github.com/AlMoustapha01"><img src="https://avatars.githubusercontent.com/u/48105863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlMoustapha01"><b>Al Moustapha</b></a><br><sub>&#64;AlMoustapha01</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">56</td>
+<td><sub>Cocody, Abidjan, Côte d&#39;Ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">121</td>
 <td><a href="https://github.com/Youngyz1"><img src="https://avatars.githubusercontent.com/u/226617539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Youngyz1"><b>Godwill</b></a><br><sub>&#64;Youngyz1</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">32</td>
 <td><sub>Abidjan Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">122</td>
 <td><a href="https://github.com/YannCotan"><img src="https://avatars.githubusercontent.com/u/91606670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YannCotan"><b>YannCotan</b></a><br><sub>&#64;YannCotan</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">9</td>
 <td><sub>Abidjan Côte d&#39;ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><a href="https://github.com/Angy-Carte"><img src="https://avatars.githubusercontent.com/u/11198720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Angy-Carte"><b>4-4°2°pŗθđųc†įÖή®</b></a><br><sub>&#64;Angy-Carte</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td><sub>Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">123</td>
+<td align="right">124</td>
 <td><a href="https://github.com/iskode"><img src="https://avatars.githubusercontent.com/u/4013555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iskode"><b>Ismaël Koné</b></a><br><sub>&#64;iskode</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">64</td>
 <td><sub>Yamoussoukro, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">124</td>
+<td align="right">125</td>
 <td><a href="https://github.com/gbelecedric"><img src="https://avatars.githubusercontent.com/u/47278122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gbelecedric"><b>CEDRIC EMMANUEL GBELE</b></a><br><sub>&#64;gbelecedric</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">62</td>
 <td><sub>Abidjan , Côte D&#39;Ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">125</td>
-<td><a href="https://github.com/AlMoustapha01"><img src="https://avatars.githubusercontent.com/u/48105863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlMoustapha01"><b>Al Moustapha</b></a><br><sub>&#64;AlMoustapha01</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">56</td>
-<td><sub>Cocody, Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">126</td>

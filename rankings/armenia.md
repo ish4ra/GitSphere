@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/AM.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/AM.json">JSON</a> |
 
 </div>
 
@@ -129,15 +129,15 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/khanamiryan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khanamiryan/php-qrcode-detector-decoder"><b>khanamiryan/php-qrcode-detector-decoder</b></a><br><sub>This is a PHP library to detect and decode QR-codes. This is first and only QR code reader that works without extension…</sub></td>
-<td align="right"><b>1,414</b></td>
+<td align="right"><b>1,413</b></td>
 <td align="right">321</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/m0n0x41d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m0n0x41d/haft"><b>m0n0x41d/haft</b></a><br><sub>Engineering decisions engine that know when they&#39;re stale. Frame, compare, decide — with evidence decay and parity enfo…</sub></td>
-<td align="right"><b>1,402</b></td>
-<td align="right">104</td>
+<td align="right"><b>1,404</b></td>
+<td align="right">103</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -157,22 +157,22 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/shahen94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahen94/react-native-video-processing"><b>shahen94/react-native-video-processing</b></a><br><sub>Native Video editing/trimming/compressing :movie&#95;camera: library for React-Native</sub></td>
-<td align="right"><b>1,291</b></td>
-<td align="right">320</td>
+<td align="right"><b>1,292</b></td>
+<td align="right">321</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/unum-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unum-cloud/UForm"><b>unum-cloud/UForm</b></a><br><sub>Distributed training &amp; inference for multimodal perception: shared embeddings across text, images, video, audio, code &amp;…</sub></td>
-<td align="right"><b>1,261</b></td>
+<td align="right"><b>1,262</b></td>
 <td align="right">77</td>
 <td>Cuda</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/hyperionaidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyperionaidev/smolmaxxing"><b>hyperionaidev/smolmaxxing</b></a><br><sub>maxxing the ability to run different LLMs on the smallest devices possible</sub></td>
-<td align="right"><b>1,225</b></td>
-<td align="right">88</td>
+<td><img src="https://github.com/hyperionaidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyperionaidev/smolmaxxing"><b>hyperionaidev/smolmaxxing</b></a><br><sub>custom llama.cpp for maxxing the ability to run different LLMs on the smallest devices possible</sub></td>
+<td align="right"><b>1,236</b></td>
+<td align="right">90</td>
 <td>C</td>
 </tr>
 <tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/JaneySprings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JaneySprings/DotRush"><b>JaneySprings/DotRush</b></a><br><sub>Lightweight C# development environment for VSCode</sub></td>
-<td align="right"><b>795</b></td>
+<td align="right"><b>797</b></td>
 <td align="right">37</td>
 <td>C#</td>
 </tr>
@@ -443,23 +443,23 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/robertlevonyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlevonyan/camerax-demo"><b>robertlevonyan/camerax-demo</b></a><br><sub>A sample camera app with CameraX API from Android Jetpack</sub></td>
-<td align="right"><b>378</b></td>
-<td align="right">97</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><img src="https://github.com/Kaaveh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kaaveh/ComposeNews"><b>Kaaveh/ComposeNews</b></a><br><sub>A playground about best practices, using updated libraries and solutions in the Android world!</sub></td>
 <td align="right"><b>378</b></td>
 <td align="right">62</td>
 <td>Kotlin</td>
 </tr>
 <tr>
+<td align="right">62</td>
+<td><img src="https://github.com/robertlevonyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlevonyan/camerax-demo"><b>robertlevonyan/camerax-demo</b></a><br><sub>A sample camera app with CameraX API from Android Jetpack</sub></td>
+<td align="right"><b>377</b></td>
+<td align="right">97</td>
+<td>Kotlin</td>
+</tr>
+<tr>
 <td align="right">63</td>
 <td><img src="https://github.com/JaneySprings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JaneySprings/DotNet.Meteor"><b>JaneySprings/DotNet.Meteor</b></a><br><sub>A VSCode extension that can run and debug .NET MAUI apps</sub></td>
 <td align="right"><b>374</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -472,7 +472,7 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/vsdudakov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vsdudakov/fastadmin"><b>vsdudakov/fastadmin</b></a><br><sub>Easy-to-use admin dashboard (admin panel) for FastAPI, Flask and Django, inspired by Django Admin. Works with Tortoise…</sub></td>
-<td align="right"><b>341</b></td>
+<td align="right"><b>342</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>

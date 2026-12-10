@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/KZ.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/KZ.json">JSON</a> |
 
 </div>
 
@@ -129,8 +129,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Marker284.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marker284/yandex-station-extended"><b>Marker284/yandex-station-extended</b></a></td>
-<td align="right"><b>1,240</b></td>
-<td align="right">170</td>
+<td align="right"><b>1,256</b></td>
+<td align="right">174</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -142,36 +142,36 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><img src="https://github.com/millida.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/millida/launcher"><b>millida/launcher</b></a><br><sub>Minecraft launcher for Windows, macOS and Linux: Modrinth and CurseForge mods, Forge/Fabric/Quilt/NeoForge, automatic J…</sub></td>
+<td align="right"><b>1,101</b></td>
+<td align="right">36</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-mvvm"><b>icerockdev/moko-mvvm</b></a><br><sub>Model-View-ViewModel architecture components for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
 <td align="right"><b>1,092</b></td>
 <td align="right">97</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/chrlauncher"><b>henrypp/chrlauncher</b></a><br><sub>Small and very fast portable launcher and updater for Chromium.</sub></td>
-<td align="right"><b>1,064</b></td>
+<td align="right"><b>1,067</b></td>
 <td align="right">89</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">20</td>
-<td><img src="https://github.com/millida.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/millida/launcher"><b>millida/launcher</b></a><br><sub>Minecraft launcher for Windows, macOS and Linux: Modrinth and CurseForge mods, Forge/Fabric/Quilt/NeoForge, automatic J…</sub></td>
-<td align="right"><b>1,054</b></td>
-<td align="right">36</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">21</td>
 <td><img src="https://github.com/aitemr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aitemr/awesome-git-hooks"><b>aitemr/awesome-git-hooks</b></a><br><sub>😎 A collection of awesome Git Hooks</sub></td>
-<td align="right"><b>987</b></td>
-<td align="right">72</td>
+<td align="right"><b>989</b></td>
+<td align="right">70</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/QymIs-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QymIs-Tech/QymCAD"><b>QymIs-Tech/QymCAD</b></a><br><sub>Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)</sub></td>
-<td align="right"><b>965</b></td>
+<td align="right"><b>973</b></td>
 <td align="right">75</td>
 <td>Rust</td>
 </tr>
@@ -367,23 +367,23 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/creewick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creewick/uWidgets"><b>creewick/uWidgets</b></a><br><sub>Standalone .NET application with a variety of customizable widgets</sub></td>
-<td align="right"><b>400</b></td>
+<td align="right"><b>399</b></td>
 <td align="right">33</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">51</td>
+<td><img src="https://github.com/ViaAnthroposBenevolentia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViaAnthroposBenevolentia/gemini-2-live-api-demo"><b>ViaAnthroposBenevolentia/gemini-2-live-api-demo</b></a><br><sub>Vanilla JS web interface for Gemini 2.0 flash-exp Multimodal API with text, audio, camera, screen inputs and audio resp…</sub></td>
+<td align="right"><b>390</b></td>
+<td align="right">158</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><img src="https://github.com/mixdesign.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mixdesign/AAShareBubbles"><b>mixdesign/AAShareBubbles</b></a><br><sub>Animated Social share buttons control for iOS</sub></td>
 <td align="right"><b>390</b></td>
 <td align="right">79</td>
 <td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><img src="https://github.com/ViaAnthroposBenevolentia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViaAnthroposBenevolentia/gemini-2-live-api-demo"><b>ViaAnthroposBenevolentia/gemini-2-live-api-demo</b></a><br><sub>Vanilla JS web interface for Gemini 2.0 flash-exp Multimodal API with text, audio, camera, screen inputs and audio resp…</sub></td>
-<td align="right"><b>389</b></td>
-<td align="right">158</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -401,17 +401,17 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><img src="https://github.com/ninsent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ninsent/Ore-UI-theme-pack"><b>ninsent/Ore-UI-theme-pack</b></a><br><sub>Minecraft Bedrock inspired Ore UI theme for Prism Launcher.</sub></td>
+<td align="right"><b>337</b></td>
+<td align="right">1</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/Hexlet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexlet/patterns"><b>Hexlet/patterns</b></a><br><sub>Language agnostic patterns description</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">55</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><img src="https://github.com/ninsent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ninsent/Ore-UI-theme-pack"><b>ninsent/Ore-UI-theme-pack</b></a><br><sub>Minecraft Bedrock inspired Ore UI theme for Prism Launcher.</sub></td>
-<td align="right"><b>332</b></td>
-<td align="right">1</td>
-<td>CSS</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -429,17 +429,17 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/kolesa-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kolesa-team/go-webp"><b>kolesa-team/go-webp</b></a><br><sub>Native Go WebP encoder and decoder: pure Go, no cgo, no libwebp. Lossy, lossless and alpha, with SIMD on amd64 and arm6…</sub></td>
+<td align="right"><b>321</b></td>
+<td align="right">37</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/sidigi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sidigi/bitrix-info"><b>sidigi/bitrix-info</b></a> <sub>archived</sub><br><sub>Информация о системе</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">88</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><img src="https://github.com/kolesa-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kolesa-team/go-webp"><b>kolesa-team/go-webp</b></a><br><sub>Native Go WebP encoder and decoder: pure Go, no cgo, no libwebp. Lossy, lossless and alpha, with SIMD on amd64 and arm6…</sub></td>
-<td align="right"><b>320</b></td>
-<td align="right">37</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -688,16 +688,16 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-media"><b>icerockdev/moko-media</b></a><br><sub>Media selection &amp; presenting for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
+<td><img src="https://github.com/solrudev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/solrudev/Ackpine"><b>solrudev/Ackpine</b></a><br><sub>Android package installer toolkit</sub></td>
 <td align="right"><b>190</b></td>
-<td align="right">15</td>
+<td align="right">17</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/solrudev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/solrudev/Ackpine"><b>solrudev/Ackpine</b></a><br><sub>Android package installer toolkit</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">17</td>
+<td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-media"><b>icerockdev/moko-media</b></a><br><sub>Media selection &amp; presenting for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">15</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -709,17 +709,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/KickNext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KickNext/morphnext"><b>KickNext/morphnext</b></a><br><sub>Interruptible vector icon morphing for Flutter.</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">6</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/d2r2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d2r2/go-i2c"><b>d2r2/go-i2c</b></a><br><sub>Implementation of I2C-bus written in Golang. Forked from davecheney/i2c.</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">58</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/KickNext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KickNext/morphnext"><b>KickNext/morphnext</b></a><br><sub>Interruptible vector icon morphing for Flutter.</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">6</td>
-<td>Dart</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 185 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 186 stars; 150 attributed candidates are tracked.
 - 87 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

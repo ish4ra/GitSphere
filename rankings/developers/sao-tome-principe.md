@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 02 Dec 2026 | <a href="../../data/developers/ST.json">JSON</a> |
+| 🟡 Provisional | **21** | 03 Dec 2026 | <a href="../../data/developers/ST.json">JSON</a> |
 
 </div>
 
@@ -177,7 +177,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 21 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 18 of 33 in round 1.
+- **Location discovery:** term 21 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **54** | 07 Dec 2026 | <a href="../data/GH.json">JSON</a> |
+| 🟡 Provisional | **54** | 08 Dec 2026 | <a href="../data/GH.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Williano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Williano/Final-Senior-Year-Project-"><b>Williano/Final-Senior-Year-Project-</b></a><br><sub>My College Final(Senior) Year Project</sub></td>
-<td align="right"><b>340</b></td>
+<td align="right"><b>341</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/iamEtornam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamEtornam/Tasky-Mobile-App"><b>iamEtornam/Tasky-Mobile-App</b></a><br><sub>A task manager built with Flutter, Serverless, Postgres, Firebase</sub></td>
-<td align="right"><b>301</b></td>
+<td align="right"><b>302</b></td>
 <td align="right">61</td>
 <td>Dart</td>
 </tr>
@@ -172,7 +172,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/Williano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Williano/django-bona-blog"><b>Williano/django-bona-blog</b></a><br><sub>A Django blog app with features of a standard blogging platform.</sub></td>
 <td align="right"><b>175</b></td>
-<td align="right">56</td>
+<td align="right">55</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -284,7 +284,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/bamtak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bamtak/machine-learning-implemetation-python"><b>bamtak/machine-learning-implemetation-python</b></a><br><sub>Basic Machine Learning implementation with python</sub></td>
 <td align="right"><b>106</b></td>
-<td align="right">57</td>
+<td align="right">56</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

@@ -6,9 +6,9 @@
 "terms": {"count":54,"fingerprint":"54:b9ca21fd"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Kosovo","kind":"users","queue":[{"metric":[0,381],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:25:22.697Z","stats":{"splits":18,"leaves":18,"pages":18}},
+"active": {"term":"Kosovo","kind":"users","queue":[{"metric":[0,47],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:25:22.697Z","stats":{"splits":21,"leaves":21,"pages":21}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":36,"pages":18,"accounts":3},
+"stats": {"requests":42,"pages":21,"accounts":23},
 "updatedAt": "2026-11-24T21:25:22.697Z"
 }

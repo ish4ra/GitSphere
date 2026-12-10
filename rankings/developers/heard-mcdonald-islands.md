@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **13** | 02 Dec 2026 | <a href="../../data/developers/HM.json">JSON</a> |
+| 🟢 Published | **13** | 06 Dec 2026 | <a href="../../data/developers/HM.json">JSON</a> |
 
 </div>
 

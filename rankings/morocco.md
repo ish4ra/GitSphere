@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/MA.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/MA.json">JSON</a> |
 
 </div>
 
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/chaqchase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chaqchase/lla"><b>chaqchase/lla</b></a><br><sub>blazing fast &#96;ls&#96; replacement with superpowers</sub></td>
-<td align="right"><b>1,237</b></td>
+<td align="right"><b>1,238</b></td>
 <td align="right">26</td>
 <td>Rust</td>
 </tr>
@@ -115,28 +115,28 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/devaslanphp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devaslanphp/project-management"><b>devaslanphp/project-management</b></a><br><sub>An open source Project management tool based on Laravel and Filament</sub></td>
-<td align="right"><b>1,096</b></td>
+<td align="right"><b>1,097</b></td>
 <td align="right">335</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Akramz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow"><b>Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow</b></a><br><sub>Notes &amp; exercise solutions of Part I from the book: &quot;Hands-On ML with Scikit-Learn, Keras &amp; TensorFlow: Concepts, Tools…</sub></td>
-<td align="right"><b>1,083</b></td>
+<td align="right"><b>1,084</b></td>
 <td align="right">423</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/FilelessPELoader"><b>SaadAhla/FilelessPELoader</b></a><br><sub>Loading Remote AES Encrypted PE in memory , Decrypted it and run it</sub></td>
-<td align="right"><b>1,045</b></td>
-<td align="right">194</td>
+<td align="right"><b>1,046</b></td>
+<td align="right">195</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/meel-hd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meel-hd/lofi-engine"><b>meel-hd/lofi-engine</b></a><br><sub>Generate LoFi music on the go, offline and locally.</sub></td>
-<td align="right"><b>1,034</b></td>
+<td align="right"><b>1,036</b></td>
 <td align="right">94</td>
 <td>Svelte</td>
 </tr>
@@ -157,21 +157,21 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/yassinebridi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassinebridi/serpl"><b>yassinebridi/serpl</b></a><br><sub>A simple terminal UI for search and replace, ala VS Code.</sub></td>
-<td align="right"><b>866</b></td>
+<td align="right"><b>867</b></td>
 <td align="right">15</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/chadi0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chadi0x/TheBigBrother"><b>chadi0x/TheBigBrother</b></a><br><sub>The Big Brother is a weaponized OSINT platform featuring username enumeration (473+ platforms), quad-vector visual inte…</sub></td>
-<td align="right"><b>796</b></td>
-<td align="right">118</td>
+<td align="right"><b>798</b></td>
+<td align="right">119</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/medyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyo/hackertab.dev"><b>medyo/hackertab.dev</b></a><br><sub>A Chrome 🌐 &amp; Firefox 🦊 extension to discover the latest developer news and tools in one tab!</sub></td>
-<td align="right"><b>780</b></td>
+<td align="right"><b>779</b></td>
 <td align="right">90</td>
 <td>TypeScript</td>
 </tr>
@@ -340,7 +340,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/AnasImloul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnasImloul/Leetcode-Solutions"><b>AnasImloul/Leetcode-Solutions</b></a><br><sub>A repository with over 7000 solutions to more than 1800 Leetcode problems written in C++, Python, Java, Javascript, Rus…</sub></td>
 <td align="right"><b>406</b></td>
-<td align="right">123</td>
+<td align="right">122</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -359,29 +359,29 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/hakivvi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hakivvi/CVE-2022-29464"><b>hakivvi/CVE-2022-29464</b></a><br><sub>WSO2 RCE (CVE-2022-29464) exploit and writeup.</sub></td>
-<td align="right"><b>378</b></td>
-<td align="right">83</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><img src="https://github.com/Santofer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Santofer/Remindian"><b>Santofer/Remindian</b></a><br><sub>Sync Obsidian Tasks or TaskNotes with Apple Reminders or Things 3 — two-way sync, surgical edits, tag mapping, menu-bar…</sub></td>
 <td align="right"><b>378</b></td>
 <td align="right">26</td>
 <td>Swift</td>
 </tr>
 <tr>
+<td align="right">50</td>
+<td><img src="https://github.com/hakivvi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hakivvi/CVE-2022-29464"><b>hakivvi/CVE-2022-29464</b></a><br><sub>WSO2 RCE (CVE-2022-29464) exploit and writeup.</sub></td>
+<td align="right"><b>377</b></td>
+<td align="right">83</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">51</td>
 <td><img src="https://github.com/php-flasher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/php-flasher/php-flasher"><b>php-flasher/php-flasher</b></a><br><sub>The main repository for PHPFlasher, a PHP library that makes it easy to add customizable notification messages to your…</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>376</b></td>
 <td align="right">22</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/xM0kht4r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xM0kht4r/VEN0m-Ransomware"><b>xM0kht4r/VEN0m-Ransomware</b></a><br><sub>Fully undetectable and evasive ransomware written in Rust, leveraging a BYOVD technique to disable AV/EDR solutions on…</sub></td>
-<td align="right"><b>375</b></td>
+<td align="right"><b>374</b></td>
 <td align="right">94</td>
 <td>Rust</td>
 </tr>
@@ -409,7 +409,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/khaouitiabdelhakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khaouitiabdelhakim/Gmail-Creation-Automation-Python"><b>khaouitiabdelhakim/Gmail-Creation-Automation-Python</b></a><br><sub>This script allows you to automate the creation of Gmail accounts using the Selenium automation framework with the Chro…</sub></td>
-<td align="right"><b>352</b></td>
+<td align="right"><b>354</b></td>
 <td align="right">103</td>
 <td>Python</td>
 </tr>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ZOUHAIRFGRA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZOUHAIRFGRA/100-Project-Ideas-for-Full-Stack-Developers"><b>ZOUHAIRFGRA/100-Project-Ideas-for-Full-Stack-Developers</b></a><br><sub>Welcome to the &quot;100 Project Ideas for Full Stack Developers&quot; repository. This project was created with the aim of provi…</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>329</b></td>
 <td align="right">37</td>
 <td>—</td>
 </tr>
@@ -451,57 +451,57 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/MaherAzzouzi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaherAzzouzi/CVE-2022-37706-LPE-exploit"><b>MaherAzzouzi/CVE-2022-37706-LPE-exploit</b></a><br><sub>A reliable exploit + write-up to elevate privileges to root. (Tested on Ubuntu 22.04)</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">41</td>
+<td align="right"><b>321</b></td>
+<td align="right">40</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/Mohammedcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohammedcha/gplay-scraper"><b>Mohammedcha/gplay-scraper</b></a><br><sub>GPlay Scraper is a powerful Python Google Play scraper library for extracting comprehensive app data from the Google Pl…</sub></td>
-<td align="right"><b>316</b></td>
+<td align="right"><b>315</b></td>
 <td align="right">34</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/xM0kht4r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xM0kht4r/AV-EDR-Killer"><b>xM0kht4r/AV-EDR-Killer</b></a><br><sub>AV/EDR processes termination by exploiting a vulnerable driver (BYOVD)</sub></td>
-<td align="right"><b>310</b></td>
+<td align="right"><b>311</b></td>
 <td align="right">55</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/UnhookingPatch"><b>SaadAhla/UnhookingPatch</b></a><br><sub>Bypass EDR Hooks by patching NT API stub, and resolving SSNs and syscall instructions at runtime</sub></td>
+<td align="right"><b>309</b></td>
+<td align="right">50</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/netdur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netdur/llama_cpp_dart"><b>netdur/llama&#95;cpp&#95;dart</b></a><br><sub>dart binding for llama.cpp</sub></td>
 <td align="right"><b>308</b></td>
 <td align="right">74</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">66</td>
-<td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/UnhookingPatch"><b>SaadAhla/UnhookingPatch</b></a><br><sub>Bypass EDR Hooks by patching NT API stub, and resolving SSNs and syscall instructions at runtime</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">50</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">67</td>
 <td><img src="https://github.com/sheafui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheafui/components"><b>sheafui/components</b></a><br><sub>Open source Blade components with Alpine.js and Livewire support for Laravel applications. Install directly into your c…</sub></td>
 <td align="right"><b>307</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td>Blade</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/NTDLLReflection"><b>SaadAhla/NTDLLReflection</b></a><br><sub>Bypass Userland EDR hooks by Loading Reflective Ntdll in memory from a remote server based on Windows ReleaseID to avoi…</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>306</b></td>
 <td align="right">45</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/ImadSaddik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ImadSaddik/Train_Your_Language_Model_Course"><b>ImadSaddik/Train&#95;Your&#95;Language&#95;Model&#95;Course</b></a><br><sub>Train a language model to chat like you using your personal conversations from WhatsApp, Telegram, Signal, or other pla…</sub></td>
-<td align="right"><b>297</b></td>
-<td align="right">161</td>
+<td align="right"><b>299</b></td>
+<td align="right">162</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -702,24 +702,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/DahSidiAbdallah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DahSidiAbdallah/ConkerBFDReloaded"><b>DahSidiAbdallah/ConkerBFDReloaded</b></a><br><sub>Conker&#39;s Bad Fur Day running natively on PC: an N64 recompilation with a Classic mode true to the N64 and a Modern mode…</sub></td>
+<td align="right"><b>214</b></td>
+<td align="right">14</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/PE-Obfuscator"><b>SaadAhla/PE-Obfuscator</b></a><br><sub>PE obfuscator with Evasion in mind</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">41</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/abdoxfox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdoxfox/HTTP-CUSTOM-HEADERS-VPN"><b>abdoxfox/HTTP-CUSTOM-HEADERS-VPN</b></a><br><sub>http ssl ssh tunneling vpn for android and linux devices</sub></td>
 <td align="right"><b>210</b></td>
 <td align="right">117</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/khaouitiabdelhakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khaouitiabdelhakim/Microsoft-Office-With-Activation-For-Lifetime"><b>khaouitiabdelhakim/Microsoft-Office-With-Activation-For-Lifetime</b></a><br><sub>Microsoft Office Installation and Activation</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">45</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 209 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 210 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

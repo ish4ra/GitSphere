@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 07 Dec 2026 | <a href="../data/LA.json">JSON</a> |
+| 🟡 Provisional | **1** | 10 Dec 2026 | <a href="../data/LA.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/opensoldat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opensoldat/opensoldat"><b>opensoldat/opensoldat</b></a><br><sub>OpenSoldat is a unique 2D (side-view) multiplayer action game</sub></td>
-<td align="right"><b>1,470</b></td>
-<td align="right">98</td>
+<td align="right"><b>1,472</b></td>
+<td align="right">99</td>
 <td>Pascal</td>
 </tr>
 </tbody>
@@ -36,8 +36,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,470 stars; 1 attributed candidates are tracked.
-- 72 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 1,472 stars; 1 attributed candidates are tracked.
+- 71 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

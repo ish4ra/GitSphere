@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/KE.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/KE.json">JSON</a> |
 
 </div>
 
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/SPACE-MD"><b>Dark-Xploit/SPACE-MD</b></a> <sub>archived</sub></td>
 <td align="right"><b>1,101</b></td>
-<td align="right">2,454</td>
+<td align="right">2,453</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Bananz0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bananz0/GalaxyBookEnabler"><b>Bananz0/GalaxyBookEnabler</b></a><br><sub>Enable Samsung Galaxy Book features (Quick Share, Multi Control, Samsung Notes, Galaxy Buds) on any Windows PC. Intelli…</sub></td>
-<td align="right"><b>782</b></td>
+<td align="right"><b>788</b></td>
 <td align="right">55</td>
 <td>PowerShell</td>
 </tr>
@@ -283,14 +283,14 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/vet-management-system"><b>JohnMwendwa/vet-management-system</b></a><br><sub>This is an admin dashboard built for managing hospital/vet services</sub></td>
-<td align="right"><b>369</b></td>
+<td align="right"><b>370</b></td>
 <td align="right">47</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/maxwellito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxwellito/vivus-instant"><b>maxwellito/vivus-instant</b></a><br><sub>Single page app to create independent stroke animated SVGs</sub></td>
-<td align="right"><b>350</b></td>
+<td align="right"><b>351</b></td>
 <td align="right">47</td>
 <td>JavaScript</td>
 </tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/free-ai-resources"><b>JohnMwendwa/free-ai-resources</b></a><br><sub>A curated collection of free, high-quality resources for learning about AI, including ML, deep learning, generative AI,…</sub></td>
-<td align="right"><b>329</b></td>
+<td align="right"><b>330</b></td>
 <td align="right">21</td>
 <td>—</td>
 </tr>
@@ -354,7 +354,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/CHEGEBB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CHEGEBB/IMEI-TRACKER"><b>CHEGEBB/IMEI-TRACKER</b></a></td>
 <td align="right"><b>305</b></td>
-<td align="right">186</td>
+<td align="right">187</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -611,17 +611,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/Raccoon254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raccoon254/Aviator-Automated-Betika-Bot"><b>Raccoon254/Aviator-Automated-Betika-Bot</b></a><br><sub>Automated Aviator Betting Bot for Betika, Spribe &amp; Other Aviator-style sites &#124; Node.js + Puppeteer &#124; Smart bankroll &amp; M…</sub></td>
+<td align="right"><b>204</b></td>
+<td align="right">167</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/kelvinndmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kelvinndmo/ke-accountability"><b>kelvinndmo/ke-accountability</b></a><br><sub>Public tallying system, by developers for the people</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">57</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/Raccoon254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raccoon254/Aviator-Automated-Betika-Bot"><b>Raccoon254/Aviator-Automated-Betika-Bot</b></a><br><sub>Automated Aviator Betting Bot for Betika, Spribe &amp; Other Aviator-style sites &#124; Node.js + Puppeteer &#124; Smart bankroll &amp; M…</sub></td>
-<td align="right"><b>200</b></td>
-<td align="right">165</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -634,7 +634,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/safaricom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/safaricom/mpesa-php-sdk"><b>safaricom/mpesa-php-sdk</b></a><br><sub>A PHP sdk for the new Mpesa RESTful APIs</sub></td>
 <td align="right"><b>198</b></td>
-<td align="right">237</td>
+<td align="right">238</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -647,7 +647,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/st3v3nmw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/st3v3nmw/awesome-django-performance"><b>st3v3nmw/awesome-django-performance</b></a> <sub>archived</sub><br><sub>A curated list of libraries, tools, blog articles, and books to help profile and optimize your Django project</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
@@ -703,7 +703,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/fbiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fbiego/chronos-esp32"><b>fbiego/chronos-esp32</b></a><br><sub>A library for ESP32 to interface with Chronos app over BLE</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">41</td>
 <td>C++</td>
 </tr>

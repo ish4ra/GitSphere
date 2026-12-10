@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **404** | 02 Dec 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
+| 🟡 Provisional | **404** | 03 Dec 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
 
 </div>
 
@@ -73,23 +73,23 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/arnaldo-tomo"><img src="https://avatars.githubusercontent.com/u/73796385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnaldo-tomo"><b>Arnaldo tomo</b></a><br><sub>&#64;arnaldo-tomo</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">137</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/jose-bone"><img src="https://avatars.githubusercontent.com/u/79787418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jose-bone"><b>José Boné</b></a><br><sub>&#64;jose-bone</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">52</td>
+<td><sub>Quelimane, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/JefferMarcelino"><img src="https://avatars.githubusercontent.com/u/77571208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JefferMarcelino"><b>Jeffer Marcelino</b></a><br><sub>&#64;JefferMarcelino</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">100</td>
 <td><sub>Mozambique, Maputo</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/jose-bone"><img src="https://avatars.githubusercontent.com/u/79787418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jose-bone"><b>José Boné</b></a><br><sub>&#64;jose-bone</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">52</td>
-<td><sub>Quelimane, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -527,24 +527,24 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/KevenGoncalves"><img src="https://avatars.githubusercontent.com/u/80492657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevenGoncalves"><b>Keven Gonçalves</b></a><br><sub>&#64;KevenGoncalves</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">84</td>
+<td><sub>Beira, Sofala, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/Keviin725"><img src="https://avatars.githubusercontent.com/u/72518473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Keviin725"><b>Kevin Machava</b></a><br><sub>&#64;Keviin725</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">23</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/RichaldoElias"><img src="https://avatars.githubusercontent.com/u/33977992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichaldoElias"><b>Richaldo Elias</b></a><br><sub>&#64;RichaldoElias</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">4</td>
 <td><sub>Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/KevenGoncalves"><img src="https://avatars.githubusercontent.com/u/80492657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevenGoncalves"><b>Keven Gonçalves</b></a><br><sub>&#64;KevenGoncalves</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">84</td>
-<td><sub>Beira, Sofala, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>

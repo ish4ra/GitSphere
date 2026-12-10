@@ -23,7 +23,7 @@
   {"rank":14,"id":"U_kgDOEB19Ig","login":"uchahidi-arch","name":"U-DATA","url":"https://github.com/uchahidi-arch","avatarUrl":"https://avatars.githubusercontent.com/u/270368034?s=80&v=4","followers":0,"publicRepos":9,"location":"Comores","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-03"},
   {"rank":15,"id":"U_kgDOCbCaQQ","login":"AnkidineIbrahim","name":"Ankidine Ibrahim","url":"https://github.com/AnkidineIbrahim","avatarUrl":"https://avatars.githubusercontent.com/u/162568769?s=80&v=4","followers":0,"publicRepos":6,"location":"Mouzdalifa, Moindzaza Mboini, Grande Comore, Comores","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-07"},
   {"rank":16,"id":"U_kgDOCurXWQ","login":"darklightkffe","name":null,"url":"https://github.com/darklightkffe","avatarUrl":"https://avatars.githubusercontent.com/u/183162713?s=80&v=4","followers":0,"publicRepos":6,"location":"Comoros (KM)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-10"},
-  {"rank":17,"id":"U_kgDOCuwmEg","login":"bossmarksman","name":null,"url":"https://github.com/bossmarksman","avatarUrl":"https://avatars.githubusercontent.com/u/183248402?s=80&v=4","followers":0,"publicRepos":5,"location":"Comoros (KM)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-02"},
+  {"rank":17,"id":"U_kgDOCuwmEg","login":"bossmarksman","name":null,"url":"https://github.com/bossmarksman","avatarUrl":"https://avatars.githubusercontent.com/u/183248402?s=80&v=4","followers":0,"publicRepos":5,"location":"Comoros (KM)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-10"},
   {"rank":18,"id":"U_kgDOEZjkmQ","login":"fazad-colab","name":"Fazad Nassur","url":"https://github.com/fazad-colab","avatarUrl":"https://avatars.githubusercontent.com/u/295232665?s=80&v=4","followers":0,"publicRepos":5,"location":"Miringoni Moheli Comores","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-09"},
   {"rank":19,"id":"U_kgDOCuDRAQ","login":"saroumaia","name":"Asmahani Saroumaia","url":"https://github.com/saroumaia","avatarUrl":"https://avatars.githubusercontent.com/u/182505729?s=80&v=4","followers":0,"publicRepos":5,"location":"Comores","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
   {"rank":20,"id":"MDQ6VXNlcjY3NzQ3NDky","login":"abdallahsoulaimana","name":"Abdallah Soulaimana","url":"https://github.com/abdallahsoulaimana","avatarUrl":"https://avatars.githubusercontent.com/u/67747492?s=80&v=4","followers":0,"publicRepos":4,"location":"Comores","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06"},
@@ -60,8 +60,8 @@
   {"rank":51,"id":"MDQ6VXNlcjYzMzAxMjU=","login":"kaderb","name":"Kader Irchad Barry","url":"https://github.com/kaderb","avatarUrl":"https://avatars.githubusercontent.com/u/6330125?s=80&v=4","followers":0,"publicRepos":0,"location":"Moroni, Comoros Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-06"},
   {"rank":52,"id":"U_kgDOEOObgg","login":"NovaKom-startup","name":"NovaKom","url":"https://github.com/NovaKom-startup","avatarUrl":"https://avatars.githubusercontent.com/u/283351938?s=80&v=4","followers":0,"publicRepos":0,"location":"Moroni, Comores","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "162179da57c4e6ef",
-"updatedAt": "2026-12-10T03:40:45.459Z",
-"verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-10T03:40:45.459Z"
+"contentHash": "6b1fd416e4ce16d0",
+"updatedAt": "2026-12-10T18:45:10.550Z",
+"verifiedOn": "2026-12-03",
+"generatedAt": "2026-12-10T18:45:10.550Z"
 }

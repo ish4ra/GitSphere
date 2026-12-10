@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **87** | 22 Nov 2026 | <a href="../../data/contributors/SS.json">JSON</a> |
+| 🟠 Stale | **88** | 22 Nov 2026 | <a href="../../data/contributors/SS.json">JSON</a> |
 
 </div>
 
@@ -763,7 +763,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/MALIK5656-SYS"><img src="https://avatars.githubusercontent.com/u/182250783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MALIK5656-SYS"><b>MISH DE MAX</b></a><br><sub>&#64;MALIK5656-SYS · 0 followers</sub></td>
+<td><a href="https://github.com/methcushite"><img src="https://avatars.githubusercontent.com/u/194191679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/methcushite"><b>Methcushite</b></a><br><sub>&#64;methcushite · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -772,6 +772,15 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><a href="https://github.com/MALIK5656-SYS"><img src="https://avatars.githubusercontent.com/u/182250783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MALIK5656-SYS"><b>MISH DE MAX</b></a><br><sub>&#64;MALIK5656-SYS · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><a href="https://github.com/KdavidGap"><img src="https://avatars.githubusercontent.com/u/97264655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KdavidGap"><b>David Gap</b></a><br><sub>&#64;KdavidGap · 3 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -780,7 +789,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/OchudhoCham"><img src="https://avatars.githubusercontent.com/u/91796587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OchudhoCham"><b>Ochudho Cham</b></a><br><sub>&#64;OchudhoCham · 59 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -789,7 +798,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/wellawet"><img src="https://avatars.githubusercontent.com/u/37884745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wellawet"><b>Wella Awet</b></a><br><sub>&#64;wellawet · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -798,7 +807,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/NhialMawien"><img src="https://avatars.githubusercontent.com/u/196479226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NhialMawien"><b>Nhial Mawien</b></a><br><sub>&#64;NhialMawien · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -813,7 +822,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 145 of 373 discovered developers (228 awaiting measurement).
+- **Measured:** 147 of 373 discovered developers (226 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 16 of 47 in round 1.

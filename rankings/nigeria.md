@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/NG.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/NG.json">JSON</a> |
 
 </div>
 
@@ -130,20 +130,20 @@
 <td align="right">16</td>
 <td><img src="https://github.com/appcypher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appcypher/awesome-wasm-runtimes"><b>appcypher/awesome-wasm-runtimes</b></a><br><sub>A list of webassemby runtimes</sub></td>
 <td align="right"><b>1,565</b></td>
-<td align="right">91</td>
+<td align="right">93</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/damms005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damms005/devdb-vscode"><b>damms005/devdb-vscode</b></a><br><sub>A zero-config VS Code database extension with affordances to aid development and debugging.</sub></td>
-<td align="right"><b>1,463</b></td>
+<td align="right"><b>1,466</b></td>
 <td align="right">40</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/tennc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tennc/fuzzdb"><b>tennc/fuzzdb</b></a><br><sub>Dictionary of attack patterns and primitives for black-box application fault injection and resource discovery.</sub></td>
-<td align="right"><b>1,395</b></td>
+<td align="right"><b>1,393</b></td>
 <td align="right">615</td>
 <td>HTML</td>
 </tr>
@@ -151,14 +151,14 @@
 <td align="right">19</td>
 <td><img src="https://github.com/FeezyHendrix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FeezyHendrix/Insta-mass-account-creator"><b>FeezyHendrix/Insta-mass-account-creator</b></a> <sub>archived</sub><br><sub>Instagram Account Creator 2024 - Not Maintained</sub></td>
 <td align="right"><b>1,198</b></td>
-<td align="right">368</td>
+<td align="right">367</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/goodnesskay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goodnesskay/Laravel-Open-Source-Projects"><b>goodnesskay/Laravel-Open-Source-Projects</b></a><br><sub>A Web Artisan list of categorized OPEN SOURCE PROJECTS built with Laravel PHP Framework.</sub></td>
-<td align="right"><b>1,172</b></td>
-<td align="right">376</td>
+<td align="right"><b>1,170</b></td>
+<td align="right">377</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -178,15 +178,15 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/sirrobot01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sirrobot01/decypharr"><b>sirrobot01/decypharr</b></a><br><sub>Media gateway for Debrid &amp; Usenet.</sub></td>
-<td align="right"><b>951</b></td>
+<td align="right"><b>952</b></td>
 <td align="right">158</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/eyeke04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyeke04/Books"><b>eyeke04/Books</b></a></td>
-<td align="right"><b>947</b></td>
-<td align="right">196</td>
+<td align="right"><b>951</b></td>
+<td align="right">197</td>
 <td>—</td>
 </tr>
 <tr>
@@ -373,30 +373,30 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/dhatGuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhatGuy/PERN-Store"><b>dhatGuy/PERN-Store</b></a><br><sub>A full-stack e-commerce project built with Postgres, Express, React and Node.</sub></td>
-<td align="right"><b>356</b></td>
-<td align="right">136</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><img src="https://github.com/Temitayo-spec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Temitayo-spec/Raft-Landing-Page"><b>Temitayo-spec/Raft-Landing-Page</b></a><br><sub>A landing page built with, Next.js, Styled-Components, GSAP and Framer-Motion 😎✨</sub></td>
 <td align="right"><b>355</b></td>
 <td align="right">59</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><img src="https://github.com/DavidCyrilTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidCyrilTech/Anita-V5"><b>DavidCyrilTech/Anita-V5</b></a><br><sub>Powered by David Cyril Tech</sub></td>
 <td align="right"><b>354</b></td>
-<td align="right">1,006</td>
+<td align="right">1,007</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/dhatGuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhatGuy/PERN-Store"><b>dhatGuy/PERN-Store</b></a><br><sub>A full-stack e-commerce project built with Postgres, Express, React and Node.</sub></td>
+<td align="right"><b>354</b></td>
+<td align="right">135</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/Godofbrowser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Godofbrowser/vuejs-dialog"><b>Godofbrowser/vuejs-dialog</b></a><br><sub>A lightweight, promise based alert, prompt and confirm dialog</sub></td>
 <td align="right"><b>346</b></td>
-<td align="right">101</td>
+<td align="right">102</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -410,7 +410,7 @@
 <td align="right">56</td>
 <td><img src="https://github.com/nkowaokwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nkowaokwu/igbo_api"><b>nkowaokwu/igbo&#95;api</b></a><br><sub>An API exposing Igbo words, definitions, and more</sub></td>
 <td align="right"><b>336</b></td>
-<td align="right">143</td>
+<td align="right">144</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -437,8 +437,8 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/steinathan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/steinathan/reelsmaker"><b>steinathan/reelsmaker</b></a><br><sub>ReelsMaker is a Python-based/streamlit application designed to create captivating faceless videos for social media plat…</sub></td>
-<td align="right"><b>303</b></td>
-<td align="right">67</td>
+<td align="right"><b>304</b></td>
+<td align="right">66</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -457,17 +457,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/gazuntype.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gazuntype/graphQL-client-unity"><b>gazuntype/graphQL-client-unity</b></a><br><sub>This repository houses a unitypackage that can be included in your Unity Project to enable it communicate with a graphQ…</sub></td>
+<td align="right"><b>295</b></td>
+<td align="right">50</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/coderatio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coderatio/phpconsole"><b>coderatio/phpconsole</b></a><br><sub>An elegant PHP code writer, reader and executor.</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">15</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><img src="https://github.com/gazuntype.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gazuntype/graphQL-client-unity"><b>gazuntype/graphQL-client-unity</b></a><br><sub>This repository houses a unitypackage that can be included in your Unity Project to enable it communicate with a graphQ…</sub></td>
-<td align="right"><b>294</b></td>
-<td align="right">50</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -640,23 +640,23 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/AlienUI-Org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlienUI-Org/AlienUI"><b>AlienUI-Org/AlienUI</b></a><br><sub>A lightweight open-source UI component library that provides free Nativewind UI components for react native mobile apps.</sub></td>
-<td align="right"><b>201</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/cicerothoma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cicerothoma/memhogs-android"><b>cicerothoma/memhogs-android</b></a><br><sub>Which apps are eating your phone&#39;s memory. Per-app breakdown via Shizuku, helpers grouped under the app that owns them.</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">4</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/domains-lookup"><b>xt42io/domains-lookup</b></a></td>
 <td align="right"><b>200</b></td>
 <td align="right">34</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/cicerothoma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cicerothoma/memhogs-android"><b>cicerothoma/memhogs-android</b></a><br><sub>Which apps are eating your phone&#39;s memory. Per-app breakdown via Shizuku, helpers grouped under the app that owns them.</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">4</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">92</td>

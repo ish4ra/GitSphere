@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/BY.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/BY.json">JSON</a> |
 
 </div>
 
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/androidbroadcast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/androidbroadcast/ViewBindingPropertyDelegate"><b>androidbroadcast/ViewBindingPropertyDelegate</b></a><br><sub>Make work with Android View Binding simpler</sub></td>
-<td align="right"><b>1,463</b></td>
+<td align="right"><b>1,461</b></td>
 <td align="right">98</td>
 <td>Kotlin</td>
 </tr>
@@ -143,22 +143,22 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Stiffstream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stiffstream/restinio"><b>Stiffstream/restinio</b></a><br><sub>Cross-platform, efficient, customizable, and robust asynchronous HTTP(S)/WebSocket server C++ library with the right ba…</sub></td>
-<td align="right"><b>1,317</b></td>
-<td align="right">117</td>
+<td align="right"><b>1,318</b></td>
+<td align="right">118</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/ptrofimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ptrofimov/beanstalk_console"><b>ptrofimov/beanstalk&#95;console</b></a><br><sub>Admin console for Beanstalk queue server</sub></td>
-<td align="right"><b>1,267</b></td>
+<td align="right"><b>1,268</b></td>
 <td align="right">212</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Duff89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Duff89/parser_avito"><b>Duff89/parser&#95;avito</b></a><br><sub>Avito Parser —бесплатный парсер для автоматического мониторинга новых объявлений Avito и\или выгрузки объявлений в файл</sub></td>
-<td align="right"><b>846</b></td>
-<td align="right">212</td>
+<td align="right"><b>850</b></td>
+<td align="right">210</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -291,14 +291,14 @@
 <td align="right">39</td>
 <td><img src="https://github.com/basiliscos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/basiliscos/cpp-rotor"><b>basiliscos/cpp-rotor</b></a><br><sub>Event loop friendly C++ actor micro-framework, supervisable</sub></td>
 <td align="right"><b>393</b></td>
-<td align="right">36</td>
+<td align="right">37</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/Python-100-days"><b>BEPb/Python-100-days</b></a><br><sub>Изучи питон / python за 100 дней</sub></td>
-<td align="right"><b>391</b></td>
-<td align="right">61</td>
+<td align="right"><b>392</b></td>
+<td align="right">60</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/Briclyaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Briclyaz/NLSound"><b>Briclyaz/NLSound</b></a><br><sub>System-level Android audio enhancement module for Magisk, KernelSU &amp; APatch. Removes DSP limiters, unlocks 4Hz sub-bass…</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>357</b></td>
 <td align="right">10</td>
 <td>Shell</td>
 </tr>
@@ -340,7 +340,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/cyneprepou4uk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly"><b>cyneprepou4uk/NES-Games-Disassembly</b></a><br><sub>Source code of some NES games</sub></td>
 <td align="right"><b>320</b></td>
-<td align="right">47</td>
+<td align="right">46</td>
 <td>Assembly</td>
 </tr>
 <tr>
@@ -499,38 +499,38 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/unspok3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unspok3n/ableton-patcher"><b>unspok3n/ableton-patcher</b></a><br><sub>Customizable license key patcher &amp; keygen for Ableton Live with an auto installation search</sub></td>
+<td align="right"><b>205</b></td>
+<td align="right">25</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/barbushin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barbushin/javascript-errors-notifier"><b>barbushin/javascript-errors-notifier</b></a><br><sub>Google Chrome and Firefox extension that notifies about JavaScritp errors by icon in address bar &amp; popups</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">56</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/svishnevsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/svishnevsky/PDFtoPrinter"><b>svishnevsky/PDFtoPrinter</b></a><br><sub>.Net Wrapper over PDFtoPrinter util allows to print PDF files.</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">43</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/gojuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gojuno/swarmer"><b>gojuno/swarmer</b></a> <sub>archived</sub><br><sub>Reactive tool to create and start multiple Android Emulators in parallel.</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">17</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Cooler2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cooler2/ApusGameEngine"><b>Cooler2/ApusGameEngine</b></a><br><sub>An open source Delphi/Pascal game engine</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">33</td>
 <td>Pascal</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/unspok3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unspok3n/ableton-patcher"><b>unspok3n/ableton-patcher</b></a><br><sub>Customizable license key patcher &amp; keygen for Ableton Live with an auto installation search</sub></td>
-<td align="right"><b>201</b></td>
-<td align="right">25</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -542,7 +542,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/EldarMuradau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EldarMuradau/EraEngine"><b>EldarMuradau/EraEngine</b></a><br><sub>Open source C++ 3D game engine</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">17</td>
 <td>C++</td>
 </tr>
@@ -556,7 +556,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/Nice3point.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nice3point/RevitToolkit"><b>Nice3point/RevitToolkit</b></a><br><sub>Toolkit for Revit plugin development</sub></td>
-<td align="right"><b>187</b></td>
+<td align="right"><b>188</b></td>
 <td align="right">30</td>
 <td>C#</td>
 </tr>
@@ -570,15 +570,15 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/therepanic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/therepanic/openleetcode"><b>therepanic/openleetcode</b></a><br><sub>we have democratized the LeetCode tests</sub></td>
-<td align="right"><b>180</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">6</td>
 <td>Haskell</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/DmitryScaletta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DmitryScaletta/twitch-dlp"><b>DmitryScaletta/twitch-dlp</b></a><br><sub>Download any Twitch VODs from the start during a live broadcast</sub></td>
-<td align="right"><b>176</b></td>
-<td align="right">11</td>
+<td align="right"><b>175</b></td>
+<td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>

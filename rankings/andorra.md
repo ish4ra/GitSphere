@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 07 Dec 2026 | <a href="../data/AD.json">JSON</a> |
+| 🟡 Provisional | **34** | 08 Dec 2026 | <a href="../data/AD.json">JSON</a> |
 
 </div>
 
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><img src="https://github.com/jorge07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jorge07/symfony-7-es-cqrs-boilerplate"><b>jorge07/symfony-7-es-cqrs-boilerplate</b></a><br><sub>Symfony 7 DDD ES CQRS backend boilerplate.</sub></td>
 <td align="right"><b>1,084</b></td>
-<td align="right">186</td>
+<td align="right">187</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/niwinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niwinz/django-jinja"><b>niwinz/django-jinja</b></a><br><sub>Simple and nonobstructive jinja2 integration with Django.</sub></td>
-<td align="right"><b>366</b></td>
+<td align="right"><b>367</b></td>
 <td align="right">103</td>
 <td>Python</td>
 </tr>
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot"><b>Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot</b></a><br><sub>Source code to generate the &quot;Hands-on Elixir &amp; OTP: Cryptocurrency trading bot&quot; book</sub></td>
 <td align="right"><b>302</b></td>
-<td align="right">46</td>
+<td align="right">47</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -269,7 +269,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 85 stars; 34 attributed candidates are tracked.
 - 15 multi-repository owners are queued for expansion.
-- **Location discovery:** term 15 of 23 in round 1.
+- **Location discovery:** term 17 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

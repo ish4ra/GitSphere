@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **37** | 07 Dec 2026 | <a href="../data/CM.json">JSON</a> |
+| 🟡 Provisional | **38** | 08 Dec 2026 | <a href="../data/CM.json">JSON</a> |
 
 </div>
 
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/tcgdex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tcgdex/cards-database"><b>tcgdex/cards-database</b></a><br><sub>Pokémon Trading Card Game Card (TCG) Database for the TCGdex API. ⭐ Leave a star if the project interest you !</sub></td>
-<td align="right"><b>1,226</b></td>
-<td align="right">257</td>
+<td align="right"><b>1,229</b></td>
+<td align="right">259</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -80,14 +80,14 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/djantche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djantche/site-du-zero-old-pdf"><b>djantche/site-du-zero-old-pdf</b></a><br><sub>La bibliothèque du Site du Zéro : les 431 anciens tutoriels PDF (OpenClassrooms), à rechercher et télécharger en ligne.</sub></td>
-<td align="right"><b>371</b></td>
+<td align="right"><b>372</b></td>
 <td align="right">195</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/landing-pages"><b>ln-dev7/landing-pages</b></a><br><sub>Open-source landing pages with a personality of their own.</sub></td>
-<td align="right"><b>364</b></td>
+<td align="right"><b>365</b></td>
 <td align="right">64</td>
 <td>TypeScript</td>
 </tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/icons-animated"><b>ln-dev7/icons-animated</b></a><br><sub>Meticulously crafted animated icons - based on lucide-animated.com</sub></td>
-<td align="right"><b>166</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
@@ -280,6 +280,13 @@
 <td align="right">28</td>
 <td>C</td>
 </tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/SherlockHolmes2045.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SherlockHolmes2045/fanga"><b>SherlockHolmes2045/fanga</b></a><br><sub>A manga reader and downloader made with flutter</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">11</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -288,7 +295,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 87 stars; 37 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 85 stars; 38 attributed candidates are tracked.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

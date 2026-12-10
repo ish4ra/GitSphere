@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **61** | 07 Dec 2026 | <a href="../data/DO.json">JSON</a> |
+| 🟡 Provisional | **63** | 08 Dec 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/KevRojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevRojo/Dulus"><b>KevRojo/Dulus</b></a><br><sub>Dulus AI — More autonomy. Less AI spend. An agentic AI built to save you money, with persistent memory, multi-agent Rou…</sub></td>
-<td align="right"><b>2,393</b></td>
+<td align="right"><b>2,390</b></td>
 <td align="right">18</td>
 <td>Python</td>
 </tr>
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/javisperez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/javisperez/tailwindcolorshades"><b>javisperez/tailwindcolorshades</b></a><br><sub>Color shades generator for TailwindCSS - https://javisperez.github.io/tailwindcolorshades</sub></td>
-<td align="right"><b>764</b></td>
+<td align="right"><b>765</b></td>
 <td align="right">59</td>
 <td>Vue</td>
 </tr>
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/wilmerterrero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wilmerterrero/Avatartion"><b>wilmerterrero/Avatartion</b></a><br><sub>Notion-style avatar generator</sub></td>
 <td align="right"><b>371</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/tiramisulabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiramisulabs/seyfert"><b>tiramisulabs/seyfert</b></a><br><sub>🧙♂️ TypeScript framework for Discord bots: typed commands, configurable cache, sharding across workers and plugins. No…</sub></td>
-<td align="right"><b>336</b></td>
+<td align="right"><b>337</b></td>
 <td align="right">50</td>
 <td>TypeScript</td>
 </tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/dualra1n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dualra1n/dualra1n"><b>dualra1n/dualra1n</b></a> <sub>archived</sub><br><sub>Dualboot ios 15 and 14 iDevices to 15-13.6</sub></td>
-<td align="right"><b>299</b></td>
+<td align="right"><b>298</b></td>
 <td align="right">43</td>
 <td>Shell</td>
 </tr>
@@ -227,14 +227,14 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/rdelrosario.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdelrosario/xamarin-plugins"><b>rdelrosario/xamarin-plugins</b></a><br><sub>Cross platform Xamarin &amp; Windows plugins for PCLs</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>176</b></td>
 <td align="right">155</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/piXelicidio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piXelicidio/locas-ants"><b>piXelicidio/locas-ants</b></a><br><sub>A modern Lua+Löve2D remake of my Ant Colony Simulation</sub></td>
-<td align="right"><b>168</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">25</td>
 <td>Lua</td>
 </tr>
@@ -448,6 +448,20 @@
 <td align="right">42</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/lab-cosmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lab-cosmo/torch-pme"><b>lab-cosmo/torch-pme</b></a><br><sub>Particle-mesh based calculations of long-range interactions in PyTorch</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">17</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/ws-garcia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ws-garcia/VBA-CSV-interface"><b>ws-garcia/VBA-CSV-interface</b></a><br><sub>The power you need to cleanse, filter, sort, reshape, manage and analyze data from CSV files.</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">9</td>
+<td>VBA</td>
+</tr>
 </tbody>
 </table>
 
@@ -456,7 +470,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 86 stars; 61 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 84 stars; 63 attributed candidates are tracked.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

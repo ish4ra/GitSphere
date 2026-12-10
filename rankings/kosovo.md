@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 07 Dec 2026 | <a href="../data/XK.json">JSON</a> |
+| 🟡 Provisional | **21** | 08 Dec 2026 | <a href="../data/XK.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/arddluma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arddluma/awesome-list-rpc-nodes-providers"><b>arddluma/awesome-list-rpc-nodes-providers</b></a><br><sub>A curated list of awesome Node providers and public RPC endpoints for Ethereum, BSC, Gnosis (xDAI), Fantom, Avalanche,…</sub></td>
-<td align="right"><b>916</b></td>
-<td align="right">245</td>
+<td align="right"><b>917</b></td>
+<td align="right">246</td>
 <td>—</td>
 </tr>
 <tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/floriankunushevci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/floriankunushevci/rang3r"><b>floriankunushevci/rang3r</b></a><br><sub>rang3r &#124; Multi Thread IP + Port Scanner</sub></td>
-<td align="right"><b>142</b></td>
+<td align="right"><b>143</b></td>
 <td align="right">32</td>
 <td>Python</td>
 </tr>
@@ -137,7 +137,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/gentritabazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gentritabazi/laravel-api-starter"><b>gentritabazi/laravel-api-starter</b></a><br><sub>⭐️ Build APIs You Won&#39;t Hate In Laravel.</sub></td>
 <td align="right"><b>100</b></td>
-<td align="right">21</td>
+<td align="right">20</td>
 <td>PHP</td>
 </tr>
 <tr>

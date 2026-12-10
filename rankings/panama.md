@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 07 Dec 2026 | <a href="../data/PA.json">JSON</a> |
+| 🟡 Provisional | **19** | 08 Dec 2026 | <a href="../data/PA.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Oil3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oil3/QLCodec"><b>Oil3/QLCodec</b></a><br><sub>Quick Look Previewer extension to &#39;quicklook-play&#39; every video and audio formats not natively supported by macOS.</sub></td>
-<td align="right"><b>190</b></td>
+<td align="right"><b>191</b></td>
 <td align="right">2</td>
 <td>Swift</td>
 </tr>

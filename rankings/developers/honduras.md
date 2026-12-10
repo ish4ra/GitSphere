@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **400** | 02 Dec 2026 | <a href="../../data/developers/HN.json">JSON</a> |
+| 🟡 Provisional | **400** | 03 Dec 2026 | <a href="../../data/developers/HN.json">JSON</a> |
 
 </div>
 
@@ -242,7 +242,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/JoseGaldamez"><img src="https://avatars.githubusercontent.com/u/32886832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoseGaldamez"><b>José Galdámez</b></a><br><sub>&#64;JoseGaldamez</sub></td>
 <td align="right"><b>41</b></td>
-<td align="right">125</td>
+<td align="right">126</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
@@ -716,17 +716,17 @@
 </tr>
 <tr>
 <td align="right">100</td>
+<td><a href="https://github.com/josueroque"><img src="https://avatars.githubusercontent.com/u/51852325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josueroque"><b>Josué Roque</b></a><br><sub>&#64;josueroque</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">30</td>
+<td><sub>Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">101</td>
 <td><a href="https://github.com/DarielGallegos"><img src="https://avatars.githubusercontent.com/u/72927786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarielGallegos"><b>Joan Dariel Sánchez Gallegos</b></a><br><sub>&#64;DarielGallegos</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">29</td>
 <td><sub>Honduras/San Pedro Sula</sub></td>
-</tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/josueroque"><img src="https://avatars.githubusercontent.com/u/51852325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josueroque"><b>Josué Roque</b></a><br><sub>&#64;josueroque</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">29</td>
-<td><sub>Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">102</td>

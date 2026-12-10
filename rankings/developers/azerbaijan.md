@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **492** | 02 Dec 2026 | <a href="../../data/developers/AZ.json">JSON</a> |
+| 🟡 Provisional | **492** | 03 Dec 2026 | <a href="../../data/developers/AZ.json">JSON</a> |
 
 </div>
 
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/quantferox"><img src="https://avatars.githubusercontent.com/u/280979109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quantferox"><b>Murad Gazymagomedov</b></a><br><sub>&#64;quantferox</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">28</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
@@ -772,38 +772,38 @@
 </tr>
 <tr>
 <td align="right">108</td>
-<td><a href="https://github.com/Theyka"><img src="https://avatars.githubusercontent.com/u/34212813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theyka"><b>Theyka</b></a><br><sub>&#64;Theyka</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">7</td>
-<td><sub>Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">109</td>
 <td><a href="https://github.com/huseynahmadov"><img src="https://avatars.githubusercontent.com/u/79858908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseynahmadov"><b>Huseyn Ahmadov</b></a><br><sub>&#64;huseynahmadov</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">47</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
 <tr>
-<td align="right">110</td>
+<td align="right">109</td>
 <td><a href="https://github.com/rasadov"><img src="https://avatars.githubusercontent.com/u/127891192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rasadov"><b>Rauf Asadov</b></a><br><sub>&#64;rasadov</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">36</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">110</td>
 <td><a href="https://github.com/tivole"><img src="https://avatars.githubusercontent.com/u/45293435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tivole"><b>Kamran Asgarov</b></a><br><sub>&#64;tivole</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">30</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
 <tr>
-<td align="right">112</td>
+<td align="right">111</td>
 <td><a href="https://github.com/Ceyhun1999"><img src="https://avatars.githubusercontent.com/u/100986302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ceyhun1999"><b>Jeyhun Rzayev</b></a><br><sub>&#64;Ceyhun1999</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">24</td>
 <td><sub>Baku, Azerbaijan</sub></td>
+</tr>
+<tr>
+<td align="right">112</td>
+<td><a href="https://github.com/Theyka"><img src="https://avatars.githubusercontent.com/u/34212813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theyka"><b>Theyka</b></a><br><sub>&#64;Theyka</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">7</td>
+<td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">113</td>
@@ -858,7 +858,7 @@
 <td align="right">120</td>
 <td><a href="https://github.com/AliAghayev132"><img src="https://avatars.githubusercontent.com/u/93966817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliAghayev132"><b>Ali Aghayev</b></a><br><sub>&#64;AliAghayev132</sub></td>
 <td align="right"><b>70</b></td>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
 <tr>
@@ -976,7 +976,7 @@
 <tr>
 <td align="right">137</td>
 <td><a href="https://github.com/azerioid"><img src="https://avatars.githubusercontent.com/u/11956776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azerioid"><b>Ramil</b></a><br><sub>&#64;azerioid</sub></td>
-<td align="right"><b>23</b></td>
+<td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td><sub>Baku</sub></td>
 </tr>

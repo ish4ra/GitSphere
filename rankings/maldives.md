@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 07 Dec 2026 | <a href="../data/MV.json">JSON</a> |
+| 🟡 Provisional | **9** | 09 Dec 2026 | <a href="../data/MV.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/Raais.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raais/ImStudio"><b>Raais/ImStudio</b></a><br><sub>GUI layout designer for Dear ImGui</sub></td>
-<td align="right"><b>931</b></td>
+<td align="right"><b>932</b></td>
 <td align="right">81</td>
 <td>C++</td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/athphane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/athphane/userbot"><b>athphane/userbot</b></a><br><sub>Telegram Userbot built with Pyrogram</sub></td>
-<td align="right"><b>188</b></td>
+<td align="right"><b>189</b></td>
 <td align="right">117</td>
 <td>Python</td>
 </tr>

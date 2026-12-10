@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **111** | 22 Nov 2026 | <a href="../../data/contributors/HN.json">JSON</a> |
+| 🟠 Stale | **112** | 22 Nov 2026 | <a href="../../data/contributors/HN.json">JSON</a> |
 
 </div>
 
@@ -988,6 +988,15 @@
 </tr>
 <tr>
 <td align="right">108</td>
+<td><a href="https://github.com/valc93"><img src="https://avatars.githubusercontent.com/u/728229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valc93"><b>Victor A. Lacayo</b></a><br><sub>&#64;valc93 · 2 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">109</td>
 <td><a href="https://github.com/JairoRaudales"><img src="https://avatars.githubusercontent.com/u/124470232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JairoRaudales"><b>JR014</b></a><br><sub>&#64;JairoRaudales · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -996,7 +1005,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">109</td>
+<td align="right">110</td>
 <td><a href="https://github.com/AdenierOsorto"><img src="https://avatars.githubusercontent.com/u/43791566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdenierOsorto"><b>Adenier Osorto</b></a><br><sub>&#64;AdenierOsorto · 3 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -1005,7 +1014,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">110</td>
+<td align="right">111</td>
 <td><a href="https://github.com/Heryweik"><img src="https://avatars.githubusercontent.com/u/57982979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Heryweik"><b>Yhonny Aplicano</b></a><br><sub>&#64;Heryweik · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -1014,7 +1023,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><a href="https://github.com/DarielGallegos"><img src="https://avatars.githubusercontent.com/u/72927786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarielGallegos"><b>Joan Dariel Sánchez Gallegos</b></a><br><sub>&#64;DarielGallegos · 3 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1029,7 +1038,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 160 of 400 discovered developers (240 awaiting measurement).
+- **Measured:** 162 of 400 discovered developers (238 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 111 in round 1.

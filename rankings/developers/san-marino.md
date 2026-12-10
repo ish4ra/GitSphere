@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **129** | 02 Dec 2026 | <a href="../../data/developers/SM.json">JSON</a> |
+| 🟡 Provisional | **129** | 03 Dec 2026 | <a href="../../data/developers/SM.json">JSON</a> |
 
 </div>
 
@@ -338,14 +338,14 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/thomasrenzini"><img src="https://avatars.githubusercontent.com/u/182883989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasrenzini"><b>Thomas Renzini</b></a><br><sub>&#64;thomasrenzini</sub></td>
+<td><a href="https://github.com/aleronci28"><img src="https://avatars.githubusercontent.com/u/133057253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleronci28"><b>Alessandro Ronci</b></a><br><sub>&#64;aleronci28</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">3</td>
+<td align="right">2</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/aleronci28"><img src="https://avatars.githubusercontent.com/u/133057253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleronci28"><b>Alessandro Ronci</b></a><br><sub>&#64;aleronci28</sub></td>
+<td><a href="https://github.com/thomasrenzini"><img src="https://avatars.githubusercontent.com/u/182883989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasrenzini"><b>Thomas Renzini</b></a><br><sub>&#64;thomasrenzini</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>San Marino</sub></td>

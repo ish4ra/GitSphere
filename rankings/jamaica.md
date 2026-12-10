@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **49** | 07 Dec 2026 | <a href="../data/JM.json">JSON</a> |
+| 🟡 Provisional | **49** | 08 Dec 2026 | <a href="../data/JM.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/njbrown.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njbrown/texturelab"><b>njbrown/texturelab</b></a><br><sub>Free, Cross-Platform, GPU-Accelerated Procedural Texture Generator</sub></td>
-<td align="right"><b>817</b></td>
+<td align="right"><b>818</b></td>
 <td align="right">48</td>
 <td>C++</td>
 </tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/Godot-Volumetrics-Plugin"><b>SIsilicon/Godot-Volumetrics-Plugin</b></a></td>
-<td align="right"><b>357</b></td>
+<td align="right"><b>358</b></td>
 <td align="right">15</td>
 <td>GDScript</td>
 </tr>

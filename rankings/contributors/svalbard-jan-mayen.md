@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **28** | 02 Dec 2026 | <a href="../../data/contributors/SJ.json">JSON</a> |
+| 🟢 Published | **28** | 03 Dec 2026 | <a href="../../data/contributors/SJ.json">JSON</a> |
 
 </div>
 
@@ -161,7 +161,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/jakubcech"><img src="https://avatars.githubusercontent.com/u/3016965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jakubcech"><b>Jakub Cech</b></a><br><sub>&#64;jakubcech · 34 followers</sub></td>
-<td align="right"><b>16</b></td>
+<td align="right"><b>15</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">8</td>

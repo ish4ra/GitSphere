@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **609** | 02 Dec 2026 | <a href="../../data/developers/LA.json">JSON</a> |
+| 🟡 Provisional | **609** | 03 Dec 2026 | <a href="../../data/developers/LA.json">JSON</a> |
 
 </div>
 
@@ -93,24 +93,24 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/huevangxp"><img src="https://avatars.githubusercontent.com/u/58817289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huevangxp"><b>Hue Vang</b></a><br><sub>&#64;huevangxp</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">171</td>
-<td><sub>laos</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/Tedev555"><img src="https://avatars.githubusercontent.com/u/10378565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tedev555"><b>Thanongsine Chanthakham</b></a><br><sub>&#64;Tedev555</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">137</td>
 <td><sub>Vientiane, Laos</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/dhecaptain"><img src="https://avatars.githubusercontent.com/u/133240337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhecaptain"><b>David Wambua</b></a><br><sub>&#64;dhecaptain</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">70</td>
 <td><sub>Laos</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/huevangxp"><img src="https://avatars.githubusercontent.com/u/58817289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huevangxp"><b>Hue Vang</b></a><br><sub>&#64;huevangxp</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">171</td>
+<td><sub>laos</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>

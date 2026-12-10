@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **884** | 02 Dec 2026 | <a href="../../data/developers/MV.json">JSON</a> |
+| 🟡 Provisional | **884** | 03 Dec 2026 | <a href="../../data/developers/MV.json">JSON</a> |
 
 </div>
 
@@ -73,8 +73,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/fauzaanu"><img src="https://avatars.githubusercontent.com/u/86226565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fauzaanu"><b>Fauzaan Gasim</b></a><br><sub>&#64;fauzaanu</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">247</td>
+<td align="right"><b>83</b></td>
+<td align="right">248</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -128,30 +128,30 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/xahiru"><img src="https://avatars.githubusercontent.com/u/766198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xahiru"><b>Ahmed Zahir</b></a><br><sub>&#64;xahiru</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">381</td>
+<td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/Adamwaheed"><img src="https://avatars.githubusercontent.com/u/677368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adamwaheed"><b>Adam</b></a><br><sub>&#64;Adamwaheed</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">101</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/muhannad0"><img src="https://avatars.githubusercontent.com/u/7235837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhannad0"><b>Monde</b></a><br><sub>&#64;muhannad0</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">20</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/mohamed-azhar"><img src="https://avatars.githubusercontent.com/u/17266828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamed-azhar"><b>Mohamed Azhar</b></a><br><sub>&#64;mohamed-azhar</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">13</td>
-<td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/xahiru"><img src="https://avatars.githubusercontent.com/u/766198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xahiru"><b>Ahmed Zahir</b></a><br><sub>&#64;xahiru</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">380</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>

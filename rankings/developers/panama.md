@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **407** | 02 Dec 2026 | <a href="../../data/developers/PA.json">JSON</a> |
+| 🟡 Provisional | **407** | 03 Dec 2026 | <a href="../../data/developers/PA.json">JSON</a> |
 
 </div>
 
@@ -709,325 +709,325 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/GP-schacht"><img src="https://avatars.githubusercontent.com/u/118639778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GP-schacht"><b>Gael</b></a><br><sub>&#64;GP-schacht</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">12</td>
-<td><sub>Panama</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/luisfsolano"><img src="https://avatars.githubusercontent.com/u/24984977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisfsolano"><b>Luis Fernando Solano Calderon</b></a><br><sub>&#64;luisfsolano</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">12</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">100</td>
 <td><a href="https://github.com/midnight-baker"><img src="https://avatars.githubusercontent.com/u/124546107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/midnight-baker"><b>Ambar Castillo</b></a><br><sub>&#64;midnight-baker</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">11</td>
 <td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">101</td>
 <td><a href="https://github.com/asosa16"><img src="https://avatars.githubusercontent.com/u/3596197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asosa16"><b>Alvaro Sosa</b></a><br><sub>&#64;asosa16</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">10</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">102</td>
 <td><a href="https://github.com/dioris-moreno"><img src="https://avatars.githubusercontent.com/u/7681801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dioris-moreno"><b>Dioris Moreno</b></a><br><sub>&#64;dioris-moreno</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">10</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">103</td>
 <td><a href="https://github.com/Kronekuto507"><img src="https://avatars.githubusercontent.com/u/101232849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kronekuto507"><b>A.C</b></a><br><sub>&#64;Kronekuto507</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">10</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">104</td>
 <td><a href="https://github.com/kieviceb"><img src="https://avatars.githubusercontent.com/u/173707213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kieviceb"><b>kieviceb</b></a><br><sub>&#64;kieviceb</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">9</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">106</td>
+<td align="right">105</td>
 <td><a href="https://github.com/AnellSkill"><img src="https://avatars.githubusercontent.com/u/145738443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnellSkill"><b>Anell</b></a><br><sub>&#64;AnellSkill</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">8</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">107</td>
+<td align="right">106</td>
 <td><a href="https://github.com/lfloresbatista"><img src="https://avatars.githubusercontent.com/u/97482694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lfloresbatista"><b>Luis Flores</b></a><br><sub>&#64;lfloresbatista</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">7</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">108</td>
+<td align="right">107</td>
 <td><a href="https://github.com/doriana2"><img src="https://avatars.githubusercontent.com/u/137219865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doriana2"><b>Lorena</b></a><br><sub>&#64;doriana2</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">109</td>
+<td align="right">108</td>
 <td><a href="https://github.com/ituPhi"><img src="https://avatars.githubusercontent.com/u/138303797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ituPhi"><b>Juan Iturbe</b></a><br><sub>&#64;ituPhi</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
 <td><sub>Panama City, Panama.</sub></td>
 </tr>
 <tr>
-<td align="right">110</td>
+<td align="right">109</td>
 <td><a href="https://github.com/solracarias"><img src="https://avatars.githubusercontent.com/u/63071673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solracarias"><b>Carlos</b></a><br><sub>&#64;solracarias</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">110</td>
 <td><a href="https://github.com/atomikigai"><img src="https://avatars.githubusercontent.com/u/30026273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atomikigai"><b>Jostick Quiel</b></a><br><sub>&#64;atomikigai</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">5</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">112</td>
+<td align="right">111</td>
 <td><a href="https://github.com/carios23"><img src="https://avatars.githubusercontent.com/u/9803327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carios23"><b>Christian Rios</b></a><br><sub>&#64;carios23</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">5</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">113</td>
+<td align="right">112</td>
 <td><a href="https://github.com/ahmedalonsoi"><img src="https://avatars.githubusercontent.com/u/177805527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedalonsoi"><b>Ahmed Alonso</b></a><br><sub>&#64;ahmedalonsoi</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">114</td>
+<td align="right">113</td>
 <td><a href="https://github.com/alexsosa2000"><img src="https://avatars.githubusercontent.com/u/3970584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexsosa2000"><b>Alejandro A Sosa</b></a><br><sub>&#64;alexsosa2000</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">115</td>
+<td align="right">114</td>
 <td><a href="https://github.com/juliocw18"><img src="https://avatars.githubusercontent.com/u/71946172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliocw18"><b>Julio Chen</b></a><br><sub>&#64;juliocw18</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
-<td align="right">116</td>
+<td align="right">115</td>
 <td><a href="https://github.com/shaggyrd"><img src="https://avatars.githubusercontent.com/u/283400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaggyrd"><b>Roberto Duran</b></a><br><sub>&#64;shaggyrd</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td><sub>Panama/Panama</sub></td>
 </tr>
 <tr>
-<td align="right">117</td>
+<td align="right">116</td>
 <td><a href="https://github.com/Victor-Dona"><img src="https://avatars.githubusercontent.com/u/158128371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Victor-Dona"><b>Victor Dona</b></a><br><sub>&#64;Victor-Dona</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">118</td>
+<td align="right">117</td>
 <td><a href="https://github.com/ahmedraza88a"><img src="https://avatars.githubusercontent.com/u/173978893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedraza88a"><b>Alfredo Zhu</b></a><br><sub>&#64;ahmedraza88a</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">119</td>
+<td align="right">118</td>
 <td><a href="https://github.com/Madssimo"><img src="https://avatars.githubusercontent.com/u/44342290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Madssimo"><b>Giancarlo Araujo De Pace</b></a><br><sub>&#64;Madssimo</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">120</td>
+<td align="right">119</td>
 <td><a href="https://github.com/mitchellchris1"><img src="https://avatars.githubusercontent.com/u/9160049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitchellchris1"><b>Christopher Mitchell</b></a><br><sub>&#64;mitchellchris1</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">120</td>
 <td><a href="https://github.com/amuggia"><img src="https://avatars.githubusercontent.com/u/65416765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amuggia"><b>Alessandro Muggia</b></a><br><sub>&#64;amuggia</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">121</td>
 <td><a href="https://github.com/landerlezcano"><img src="https://avatars.githubusercontent.com/u/39094996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/landerlezcano"><b>landerlezcano</b></a><br><sub>&#64;landerlezcano</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">116</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">123</td>
+<td align="right">122</td>
 <td><a href="https://github.com/ckomalram"><img src="https://avatars.githubusercontent.com/u/70922772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ckomalram"><b>K.arlyle</b></a><br><sub>&#64;ckomalram</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">59</td>
 <td><sub>PANAMA</sub></td>
 </tr>
 <tr>
-<td align="right">124</td>
+<td align="right">123</td>
 <td><a href="https://github.com/Takata21"><img src="https://avatars.githubusercontent.com/u/54631891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Takata21"><b>Manuel Takata</b></a><br><sub>&#64;Takata21</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">56</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">125</td>
+<td align="right">124</td>
 <td><a href="https://github.com/Juanleonel03"><img src="https://avatars.githubusercontent.com/u/96208076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juanleonel03"><b>Juan Leonel</b></a><br><sub>&#64;Juanleonel03</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">42</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">126</td>
+<td align="right">125</td>
 <td><a href="https://github.com/egmsystems"><img src="https://avatars.githubusercontent.com/u/3238522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egmsystems"><b>Edgar Gonzalez</b></a><br><sub>&#64;egmsystems</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">39</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">127</td>
+<td align="right">126</td>
 <td><a href="https://github.com/don-ferris"><img src="https://avatars.githubusercontent.com/u/109878120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/don-ferris"><b>Donnie Ferris</b></a><br><sub>&#64;don-ferris</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">38</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">128</td>
+<td align="right">127</td>
 <td><a href="https://github.com/notSoEliel"><img src="https://avatars.githubusercontent.com/u/73372783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/notSoEliel"><b>Eliel García</b></a><br><sub>&#64;notSoEliel</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">32</td>
 <td><sub>Panama City, Panama, Panama</sub></td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">128</td>
 <td><a href="https://github.com/juanrdlo"><img src="https://avatars.githubusercontent.com/u/48454427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanrdlo"><b>Juan R. De Leon O.</b></a><br><sub>&#64;juanrdlo</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">27</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">130</td>
+<td align="right">129</td>
 <td><a href="https://github.com/Axel9994"><img src="https://avatars.githubusercontent.com/u/6643313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Axel9994"><b>Axel Aleman</b></a><br><sub>&#64;Axel9994</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">26</td>
 <td><sub>Ciudad de Panama</sub></td>
 </tr>
 <tr>
-<td align="right">131</td>
+<td align="right">130</td>
 <td><a href="https://github.com/jfcoronado"><img src="https://avatars.githubusercontent.com/u/42303459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jfcoronado"><b>Jose Felix Coronado</b></a><br><sub>&#64;jfcoronado</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">26</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">132</td>
+<td align="right">131</td>
 <td><a href="https://github.com/elmerjaen"><img src="https://avatars.githubusercontent.com/u/86205348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmerjaen"><b>Elmer Jaén</b></a><br><sub>&#64;elmerjaen</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">24</td>
 <td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
-<td align="right">133</td>
+<td align="right">132</td>
 <td><a href="https://github.com/Dreycko"><img src="https://avatars.githubusercontent.com/u/3641024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dreycko"><b>Edwin Toribio</b></a><br><sub>&#64;Dreycko</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">23</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">134</td>
+<td align="right">133</td>
 <td><a href="https://github.com/rolmos1990"><img src="https://avatars.githubusercontent.com/u/20683623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rolmos1990"><b>Ramon Olmos</b></a><br><sub>&#64;rolmos1990</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">21</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">135</td>
+<td align="right">134</td>
 <td><a href="https://github.com/ruben-cxtx"><img src="https://avatars.githubusercontent.com/u/71348561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruben-cxtx"><b>Rubén Juárez</b></a><br><sub>&#64;ruben-cxtx</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">20</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">136</td>
+<td align="right">135</td>
 <td><a href="https://github.com/gabriel-del13"><img src="https://avatars.githubusercontent.com/u/70821695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabriel-del13"><b>Gabriel</b></a><br><sub>&#64;gabriel-del13</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">19</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">137</td>
+<td align="right">136</td>
 <td><a href="https://github.com/mcorkidi"><img src="https://avatars.githubusercontent.com/u/49004694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcorkidi"><b>Moises Corkidi</b></a><br><sub>&#64;mcorkidi</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">19</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">138</td>
+<td align="right">137</td>
 <td><a href="https://github.com/AbdielP"><img src="https://avatars.githubusercontent.com/u/60860410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdielP"><b>Abdiel Pinzón Carrera</b></a><br><sub>&#64;AbdielP</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">18</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">139</td>
+<td align="right">138</td>
 <td><a href="https://github.com/cdelgadobusot"><img src="https://avatars.githubusercontent.com/u/190531118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdelgadobusot"><b>Carlos Delgado</b></a><br><sub>&#64;cdelgadobusot</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">16</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">140</td>
+<td align="right">139</td>
 <td><a href="https://github.com/MxguelS"><img src="https://avatars.githubusercontent.com/u/133887570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MxguelS"><b>dsMiguel</b></a><br><sub>&#64;MxguelS</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">16</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">141</td>
+<td align="right">140</td>
 <td><a href="https://github.com/AbelardoCarcamo"><img src="https://avatars.githubusercontent.com/u/164315712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbelardoCarcamo"><b>Abelardo Carcamo</b></a><br><sub>&#64;AbelardoCarcamo</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">15</td>
 <td><sub>Panama city, Panama.</sub></td>
 </tr>
 <tr>
-<td align="right">142</td>
+<td align="right">141</td>
 <td><a href="https://github.com/devCluna"><img src="https://avatars.githubusercontent.com/u/39814718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devCluna"><b>Cristhian A Luna</b></a><br><sub>&#64;devCluna</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">15</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">143</td>
+<td align="right">142</td>
 <td><a href="https://github.com/javiersantossanchez"><img src="https://avatars.githubusercontent.com/u/6050243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javiersantossanchez"><b>Javier David Santos Sanchez</b></a><br><sub>&#64;javiersantossanchez</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">15</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">144</td>
+<td align="right">143</td>
 <td><a href="https://github.com/jse-avl"><img src="https://avatars.githubusercontent.com/u/178241068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jse-avl"><b>Jose Avila</b></a><br><sub>&#64;jse-avl</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
 <td><sub>Panama city, Panama</sub></td>
+</tr>
+<tr>
+<td align="right">144</td>
+<td><a href="https://github.com/GP-schacht"><img src="https://avatars.githubusercontent.com/u/118639778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GP-schacht"><b>Gael</b></a><br><sub>&#64;GP-schacht</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">13</td>
+<td><sub>Panama</sub></td>
 </tr>
 <tr>
 <td align="right">145</td>

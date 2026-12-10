@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **592** | 02 Dec 2026 | <a href="../../data/developers/BI.json">JSON</a> |
+| 🟡 Provisional | **592** | 03 Dec 2026 | <a href="../../data/developers/BI.json">JSON</a> |
 
 </div>
 
@@ -823,7 +823,7 @@
 <td align="right">115</td>
 <td><a href="https://github.com/yvartpro"><img src="https://avatars.githubusercontent.com/u/176985172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvartpro"><b>Nshemezimana Yves</b></a><br><sub>&#64;yvartpro</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><sub>Bujumbura,Burundi</sub></td>
 </tr>
 <tr>
@@ -1262,17 +1262,17 @@
 </tr>
 <tr>
 <td align="right">178</td>
+<td><a href="https://github.com/mercyplaisir"><img src="https://avatars.githubusercontent.com/u/77920264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mercyplaisir"><b>Mercy Plaisir</b></a><br><sub>&#64;mercyplaisir</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">24</td>
+<td><sub>Burundi</sub></td>
+</tr>
+<tr>
+<td align="right">179</td>
 <td><a href="https://github.com/JacobsNG19"><img src="https://avatars.githubusercontent.com/u/252341659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JacobsNG19"><b>Jacob NGANDU Toussaint</b></a><br><sub>&#64;JacobsNG19</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">23</td>
 <td><sub>Burundi, Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">179</td>
-<td><a href="https://github.com/mercyplaisir"><img src="https://avatars.githubusercontent.com/u/77920264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mercyplaisir"><b>Mercy Plaisir</b></a><br><sub>&#64;mercyplaisir</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">23</td>
-<td><sub>Burundi</sub></td>
 </tr>
 <tr>
 <td align="right">180</td>

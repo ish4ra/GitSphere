@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **80** | 02 Dec 2026 | <a href="../../data/developers/VU.json">JSON</a> |
+| 🟡 Provisional | **80** | 05 Dec 2026 | <a href="../../data/developers/VU.json">JSON</a> |
 
 </div>
 
@@ -184,17 +184,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/52158278"><img src="https://avatars.githubusercontent.com/u/37860012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/52158278"><b>Barrett Mayert</b></a><br><sub>&#64;52158278</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">6</td>
+<td><sub>12161 ,Dale Flat ,South Terri ,Indiana ,Vanuatu</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/SolaFide"><img src="https://avatars.githubusercontent.com/u/3750351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SolaFide"><b>Michael Smith</b></a><br><sub>&#64;SolaFide</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Vanuatu</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/52158278"><img src="https://avatars.githubusercontent.com/u/37860012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/52158278"><b>Barrett Mayert</b></a><br><sub>&#64;52158278</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>12161 ,Dale Flat ,South Terri ,Indiana ,Vanuatu</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -590,7 +590,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 80 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 17 of 21 in round 1.
+- **Location discovery:** term 2 of 22 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

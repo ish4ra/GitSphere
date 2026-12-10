@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/RS.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/RS.json">JSON</a> |
 
 </div>
 
@@ -213,22 +213,22 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/xelaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xelaj/mtproto"><b>xelaj/mtproto</b></a><br><sub>🦋 Full-native go implementation of Telegram API</sub></td>
-<td align="right"><b>1,348</b></td>
+<td align="right"><b>1,349</b></td>
 <td align="right">134</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/volotat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/volotat/mini-AGI"><b>volotat/mini-AGI</b></a><br><sub>Continual learning model trained from scratch on 8GB VRAM laptop with batch-1 stream of data.</sub></td>
-<td align="right"><b>1,329</b></td>
-<td align="right">204</td>
+<td align="right"><b>1,334</b></td>
+<td align="right">205</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/AlexeyBelezeko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexeyBelezeko/TBIconTransitionKit"><b>AlexeyBelezeko/TBIconTransitionKit</b></a><br><sub>TBIconTransitionKit is an easy to use icon transition kit that allows to smoothly change from one shape to another.</sub></td>
 <td align="right"><b>1,232</b></td>
-<td align="right">146</td>
+<td align="right">147</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -241,21 +241,21 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/whaleyxbt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whaleyxbt/claude-motion"><b>whaleyxbt/claude-motion</b></a><br><sub>A motion design toolkit for coding agents.</sub></td>
-<td align="right"><b>1,121</b></td>
-<td align="right">147</td>
+<td align="right"><b>1,134</b></td>
+<td align="right">148</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/wg-obfuscator"><b>ClusterM/wg-obfuscator</b></a><br><sub>WireGuard Obfuscator - simple obfuscator for WireGuard. Useful if your ISP/government blocks WireGuard traffic.</sub></td>
-<td align="right"><b>1,090</b></td>
+<td align="right"><b>1,088</b></td>
 <td align="right">72</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/dreikanter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreikanter/sublime-bookmarks"><b>dreikanter/sublime-bookmarks</b></a><br><sub>Sublime Text essential plugins and resources</sub></td>
-<td align="right"><b>1,076</b></td>
+<td align="right"><b>1,079</b></td>
 <td align="right">70</td>
 <td>—</td>
 </tr>
@@ -268,17 +268,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/tadija.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tadija/AEXML"><b>tadija/AEXML</b></a><br><sub>Swift minion for simple and lightweight XML parsing</sub></td>
-<td align="right"><b>1,038</b></td>
-<td align="right">202</td>
-<td>Swift</td>
+<td><img src="https://github.com/filiparag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filiparag/wikiman"><b>filiparag/wikiman</b></a><br><sub>Wikiman is a universal offline documentation search engine for manual pages, tldr-pages, ArchWiki, Gentoo Wiki, DevDocs…</sub></td>
+<td align="right"><b>1,040</b></td>
+<td align="right">27</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/filiparag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filiparag/wikiman"><b>filiparag/wikiman</b></a><br><sub>Wikiman is a universal offline documentation search engine for manual pages, tldr-pages, ArchWiki, Gentoo Wiki, DevDocs…</sub></td>
-<td align="right"><b>1,038</b></td>
-<td align="right">27</td>
-<td>Shell</td>
+<td><img src="https://github.com/tadija.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tadija/AEXML"><b>tadija/AEXML</b></a><br><sub>Swift minion for simple and lightweight XML parsing</sub></td>
+<td align="right"><b>1,039</b></td>
+<td align="right">202</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Wlada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wlada/vue-carousel-3d"><b>Wlada/vue-carousel-3d</b></a><br><sub>Vue Carousel 3D - Beautiful, flexible and touch supported 3D Carousel for Vue.js</sub></td>
-<td align="right"><b>976</b></td>
+<td align="right"><b>975</b></td>
 <td align="right">204</td>
 <td>Vue</td>
 </tr>
@@ -304,21 +304,21 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/petrovicstefanrs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/petrovicstefanrs/30_seconds_of_knowledge"><b>petrovicstefanrs/30&#95;seconds&#95;of&#95;knowledge</b></a><br><sub>Google Chrome Extension that lets you gain new developer skills, every time you open a New Tab.</sub></td>
-<td align="right"><b>964</b></td>
+<td align="right"><b>963</b></td>
 <td align="right">119</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/StefanTheCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StefanTheCode/dotnet_interview_questions"><b>StefanTheCode/dotnet&#95;interview&#95;questions</b></a></td>
-<td align="right"><b>960</b></td>
+<td align="right"><b>961</b></td>
 <td align="right">275</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/kutovoys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kutovoys/xray-checker"><b>kutovoys/xray-checker</b></a><br><sub>Xray Checker: A Prometheus exporter for monitoring Xray proxies</sub></td>
-<td align="right"><b>953</b></td>
+<td align="right"><b>952</b></td>
 <td align="right">101</td>
 <td>Go</td>
 </tr>
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/namishh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namishh/crystal"><b>namishh/crystal</b></a><br><sub>nix dotfiles for chilly people</sub></td>
-<td align="right"><b>891</b></td>
+<td align="right"><b>894</b></td>
 <td align="right">21</td>
 <td>Nix</td>
 </tr>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/YuriSizov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YuriSizov/boscaceoil-blue"><b>YuriSizov/boscaceoil-blue</b></a><br><sub>A beginner-friendly music making app.</sub></td>
-<td align="right"><b>847</b></td>
+<td align="right"><b>848</b></td>
 <td align="right">43</td>
 <td>GDScript</td>
 </tr>
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/gemini-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gemini-testing/looks-same"><b>gemini-testing/looks-same</b></a><br><sub>Node.js library for comparing images</sub></td>
-<td align="right"><b>827</b></td>
+<td align="right"><b>826</b></td>
 <td align="right">55</td>
 <td>JavaScript</td>
 </tr>
@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/kristijanhusak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kristijanhusak/vim-dadbod-completion"><b>kristijanhusak/vim-dadbod-completion</b></a><br><sub>Database autocompletion powered by https://github.com/tpope/vim-dadbod</sub></td>
-<td align="right"><b>803</b></td>
+<td align="right"><b>802</b></td>
 <td align="right">43</td>
 <td>Vim Script</td>
 </tr>
@@ -396,7 +396,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/stefanpejcic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanpejcic/OpenPanel"><b>stefanpejcic/OpenPanel</b></a><br><sub>Open source web hosting control panel built around containers ✌️</sub></td>
 <td align="right"><b>788</b></td>
-<td align="right">117</td>
+<td align="right">118</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -409,14 +409,14 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/mr-fatalyst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-fatalyst/oxyde"><b>mr-fatalyst/oxyde</b></a><br><sub>Oxyde ORM is a type-safe, Pydantic-centric asynchronous ORM with a high-performance Rust core designed for clarity, spe…</sub></td>
-<td align="right"><b>783</b></td>
+<td align="right"><b>784</b></td>
 <td align="right">17</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/nemanja-m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nemanja-m/gaps"><b>nemanja-m/gaps</b></a><br><sub>A Genetic Algorithm-Based Solver for Jigsaw Puzzles :cyclone:</sub></td>
-<td align="right"><b>769</b></td>
+<td align="right"><b>768</b></td>
 <td align="right">110</td>
 <td>Python</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 02 Dec 2026 | <a href="../../data/developers/OM.json">JSON</a> |
+| 🟡 Provisional | **401** | 03 Dec 2026 | <a href="../../data/developers/OM.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/shihabal3amri"><img src="https://avatars.githubusercontent.com/u/42039842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shihabal3amri"><b>Shihab</b></a><br><sub>&#64;shihabal3amri</sub></td>
-<td align="right"><b>730</b></td>
+<td align="right"><b>731</b></td>
 <td align="right">17</td>
 <td><sub>Oman</sub></td>
 </tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/RanjbarAli"><img src="https://avatars.githubusercontent.com/u/56151133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RanjbarAli"><b>Ali Ranjbar Jelodar</b></a><br><sub>&#64;RanjbarAli</sub></td>
-<td align="right"><b>191</b></td>
+<td align="right"><b>192</b></td>
 <td align="right">14</td>
 <td><sub>Oman, Muscat</sub></td>
 </tr>
@@ -527,24 +527,24 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/ArabianDeveloper"><img src="https://avatars.githubusercontent.com/u/99580230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArabianDeveloper"><b>Arabian Developer</b></a><br><sub>&#64;ArabianDeveloper</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">25</td>
+<td><sub>Oman</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/A01bidShad37man99455"><img src="https://avatars.githubusercontent.com/u/127146839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A01bidShad37man99455"><b>Md. Shadman Abid</b></a><br><sub>&#64;A01bidShad37man99455</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">8</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/AyahTech"><img src="https://avatars.githubusercontent.com/u/142994114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AyahTech"><b>Ayah Al Shanfari</b></a><br><sub>&#64;AyahTech</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td><sub>Muscat, Oman.</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/ArabianDeveloper"><img src="https://avatars.githubusercontent.com/u/99580230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArabianDeveloper"><b>Arabian Developer</b></a><br><sub>&#64;ArabianDeveloper</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">25</td>
-<td><sub>Oman</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **554** | 02 Dec 2026 | <a href="../../data/developers/IS.json">JSON</a> |
+| 🟡 Provisional | **554** | 03 Dec 2026 | <a href="../../data/developers/IS.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/jh3y"><img src="https://avatars.githubusercontent.com/u/842246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jh3y"><b>Jhey Tompkins</b></a><br><sub>&#64;jh3y</sub></td>
-<td align="right"><b>3,460</b></td>
+<td align="right"><b>3,461</b></td>
 <td align="right">145</td>
 <td><sub>Null Island</sub></td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/craigcitro"><img src="https://avatars.githubusercontent.com/u/468559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craigcitro"><b>Craig Citro</b></a><br><sub>&#64;craigcitro</sub></td>
-<td align="right"><b>788</b></td>
+<td align="right"><b>789</b></td>
 <td align="right">82</td>
 <td><sub>Lopez Island, WA</sub></td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/phunterlau"><img src="https://avatars.githubusercontent.com/u/1690881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phunterlau"><b>Hongliang Liu</b></a><br><sub>&#64;phunterlau</sub></td>
-<td align="right"><b>594</b></td>
+<td align="right"><b>595</b></td>
 <td align="right">71</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -345,29 +345,29 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/xooshi"><img src="https://avatars.githubusercontent.com/u/254213510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xooshi"><b>Xyl ‹𝟹</b></a><br><sub>&#64;xooshi</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">1</td>
+<td><sub>⤷ Always at 𝙃𝙮𝙫 area! Occasionally at 𝙝𝙖𝙧…</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/seth-brown"><img src="https://avatars.githubusercontent.com/u/752173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seth-brown"><b>Seth Brown</b></a><br><sub>&#64;seth-brown</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">10</td>
 <td><sub>Null Island</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/omg-xtao"><img src="https://avatars.githubusercontent.com/u/100690902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omg-xtao"><b>omg-xtao</b></a><br><sub>&#64;omg-xtao</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">77</td>
 <td><sub>Island</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
-<td><a href="https://github.com/xooshi"><img src="https://avatars.githubusercontent.com/u/254213510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xooshi"><b>Xyl ‹𝟹</b></a><br><sub>&#64;xooshi</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">1</td>
-<td><sub>⤷ Always at 𝙃𝙮𝙫 area! Occasionally at 𝙝𝙖𝙧…</sub></td>
-</tr>
-<tr>
 <td align="right">50</td>
 <td><a href="https://github.com/LooIsSleeping"><img src="https://avatars.githubusercontent.com/u/261083356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LooIsSleeping"><b>Half Asleep Loo</b></a><br><sub>&#64;LooIsSleeping</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>180</b></td>
 <td align="right">1</td>
 <td><sub>Bakery, Library, Island, literally anywhere els…</sub></td>
 </tr>
@@ -786,24 +786,24 @@
 </tr>
 <tr>
 <td align="right">110</td>
+<td><a href="https://github.com/flother"><img src="https://avatars.githubusercontent.com/u/48392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flother"><b>Matt Riggott</b></a><br><sub>&#64;flother</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">45</td>
+<td><sub>Reykjavík, Iceland</sub></td>
+</tr>
+<tr>
+<td align="right">111</td>
 <td><a href="https://github.com/borgar"><img src="https://avatars.githubusercontent.com/u/21862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borgar"><b>Borgar</b></a><br><sub>&#64;borgar</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">43</td>
 <td><sub>Reykjavik, Iceland</sub></td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><a href="https://github.com/rthor"><img src="https://avatars.githubusercontent.com/u/1608329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rthor"><b>Ragnar Þór Valgeirsson</b></a><br><sub>&#64;rthor</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">83</td>
 <td><sub>Reykjavik, Iceland</sub></td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/flother"><img src="https://avatars.githubusercontent.com/u/48392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flother"><b>Matt Riggott</b></a><br><sub>&#64;flother</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">45</td>
-<td><sub>Reykjavík, Iceland</sub></td>
 </tr>
 <tr>
 <td align="right">113</td>
@@ -1024,24 +1024,24 @@
 </tr>
 <tr>
 <td align="right">144</td>
-<td><a href="https://github.com/Nader-Sl"><img src="https://avatars.githubusercontent.com/u/157133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nader-Sl"><b>Dev Ned</b></a><br><sub>&#64;Nader-Sl</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">0</td>
-<td><sub>Remote Island</sub></td>
-</tr>
-<tr>
-<td align="right">145</td>
 <td><a href="https://github.com/yarapolana"><img src="https://avatars.githubusercontent.com/u/19730118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yarapolana"><b>Yara Polana</b></a><br><sub>&#64;yarapolana</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">47</td>
 <td><sub>Iceland</sub></td>
 </tr>
 <tr>
-<td align="right">146</td>
+<td align="right">145</td>
 <td><a href="https://github.com/davidhalldor"><img src="https://avatars.githubusercontent.com/u/20148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidhalldor"><b>Davíð Halldór Lúðvíksson</b></a><br><sub>&#64;davidhalldor</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">14</td>
 <td><sub>Iceland</sub></td>
+</tr>
+<tr>
+<td align="right">146</td>
+<td><a href="https://github.com/Nader-Sl"><img src="https://avatars.githubusercontent.com/u/157133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nader-Sl"><b>Dev Ned</b></a><br><sub>&#64;Nader-Sl</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">0</td>
+<td><sub>Remote Island</sub></td>
 </tr>
 <tr>
 <td align="right">147</td>
@@ -1131,7 +1131,7 @@
 <td align="right">159</td>
 <td><a href="https://github.com/Busindre"><img src="https://avatars.githubusercontent.com/u/1475543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Busindre"><b>Busindre</b></a><br><sub>&#64;Busindre</sub></td>
 <td align="right"><b>43</b></td>
-<td align="right">0</td>
+<td align="right">42</td>
 <td><sub>Mêlée Island</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -123,20 +123,20 @@
 <td align="right">15</td>
 <td><img src="https://github.com/devaige.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devaige/MultiThreadDownloader"><b>devaige/MultiThreadDownloader</b></a><br><sub>Light weight and simple Multi-Thread Downloader for Android</sub></td>
 <td align="right"><b>1,016</b></td>
-<td align="right">274</td>
+<td align="right">273</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/marcelo-earth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcelo-earth/generative-manim"><b>marcelo-earth/generative-manim</b></a><br><sub>🎨 GPT for video generation ⚡️</sub></td>
-<td align="right"><b>947</b></td>
+<td align="right"><b>948</b></td>
 <td align="right">141</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/MineiToshio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MineiToshio/CursosPlatzi"><b>MineiToshio/CursosPlatzi</b></a><br><sub>Guía de resumen de los cursos de Platzi</sub></td>
-<td align="right"><b>943</b></td>
+<td align="right"><b>942</b></td>
 <td align="right">578</td>
 <td>HTML</td>
 </tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/WhatsOSINT"><b>HackUnderway/WhatsOSINT</b></a><br><sub>View data of a WhatsApp number, including its status, photo, etc. 🕵🏽♂️</sub></td>
-<td align="right"><b>379</b></td>
+<td align="right"><b>380</b></td>
 <td align="right">77</td>
 <td>Python</td>
 </tr>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/diffbandit.nvim"><b>CoreyKaylor/diffbandit.nvim</b></a><br><sub>A Neovim diff viewer that preserves each document’s natural shape and line numbers, using connector gutters to map chan…</sub></td>
-<td align="right"><b>361</b></td>
+<td align="right"><b>363</b></td>
 <td align="right">10</td>
 <td>Lua</td>
 </tr>
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/rodyuzuriaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodyuzuriaga/Get-full-version-of-StarUML-7.0.0-Pro-Remove-Watermark"><b>rodyuzuriaga/Get-full-version-of-StarUML-7.0.0-Pro-Remove-Watermark</b></a><br><sub>StarUML Full License &amp; Exporting Diagrams in High Resolution</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">31</td>
 <td>JavaScript</td>
 </tr>
@@ -360,14 +360,14 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/Ender-Wang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ender-Wang/EdgeMark"><b>Ender-Wang/EdgeMark</b></a><br><sub>A native macOS side-panel Markdown notes app. Always one edge away.</sub></td>
-<td align="right"><b>298</b></td>
+<td align="right"><b>297</b></td>
 <td align="right">30</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/CodigoCristo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodigoCristo/sublimepatch"><b>CodigoCristo/sublimepatch</b></a><br><sub>Crack para Sublime Text y Merge</sub></td>
-<td align="right"><b>294</b></td>
+<td align="right"><b>293</b></td>
 <td align="right">71</td>
 <td>C</td>
 </tr>
@@ -563,14 +563,14 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/noriaku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noriaku/FirefoxMonolite"><b>noriaku/FirefoxMonolite</b></a><br><sub>Minimal theme &amp; startpage for geek people. Monochromatic &amp; pastel colors. Keyboard centered.</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">9</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/carlosal1015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlosal1015/Books"><b>carlosal1015/Books</b></a><br><sub>Math &amp; Physics Books</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">54</td>
 <td>—</td>
 </tr>
@@ -578,7 +578,7 @@
 <td align="right">80</td>
 <td><img src="https://github.com/erickdc7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erickdc7/coffee-shop-website-design"><b>erickdc7/coffee-shop-website-design</b></a><br><sub>Coffee Shop Website</sub></td>
 <td align="right"><b>172</b></td>
-<td align="right">121</td>
+<td align="right">120</td>
 <td>HTML</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **395** | 02 Dec 2026 | <a href="../../data/developers/AQ.json">JSON</a> |
+| 🟡 Provisional | **395** | 03 Dec 2026 | <a href="../../data/developers/AQ.json">JSON</a> |
 
 </div>
 
@@ -732,7 +732,7 @@
 <td align="right">102</td>
 <td><a href="https://github.com/sentiensilencx"><img src="https://avatars.githubusercontent.com/u/136909709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sentiensilencx"><b>hazel</b></a><br><sub>&#64;sentiensilencx</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">33</td>
+<td align="right">35</td>
 <td><sub>Earth, Antarctica</sub></td>
 </tr>
 <tr>

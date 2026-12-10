@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 07 Dec 2026 | <a href="../data/RW.json">JSON</a> |
+| 🟡 Provisional | **16** | 08 Dec 2026 | <a href="../data/RW.json">JSON</a> |
 
 </div>
 
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><img src="https://github.com/vixalien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vixalien/muzika"><b>vixalien/muzika</b></a> <sub>archived</sub><br><sub>Elegant music streaming app</sub></td>
 <td align="right"><b>316</b></td>
-<td align="right">17</td>
+<td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -126,6 +126,13 @@
 <td align="right">4</td>
 <td>Kotlin</td>
 </tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/onboarding-app"><b>david-legend/onboarding-app</b></a><br><sub>A beautifully crafted app that takes you through an onboarding experience</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">28</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -134,7 +141,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 95 stars; 15 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 84 stars; 16 attributed candidates are tracked.
 - 26 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

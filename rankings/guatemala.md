@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 07 Dec 2026 | <a href="../data/GT.json">JSON</a> |
+| 🟡 Provisional | **27** | 08 Dec 2026 | <a href="../data/GT.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/josejuanqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejuanqm/docky"><b>josejuanqm/docky</b></a><br><sub>Docky is a Dock replacement for macOS that elegantly replaces the system one. It brings the Dock back into reach: quiet…</sub></td>
-<td align="right"><b>1,448</b></td>
+<td align="right"><b>1,450</b></td>
 <td align="right">88</td>
 <td>Swift</td>
 </tr>
@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/pywal16"><b>eylles/pywal16</b></a><br><sub>16 colors fork of pywal</sub></td>
 <td align="right"><b>836</b></td>
-<td align="right">54</td>
+<td align="right">53</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/wuelnerdotexe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wuelnerdotexe/vim-enfocado"><b>wuelnerdotexe/vim-enfocado</b></a><br><sub>How themes should be.</sub></td>
-<td align="right"><b>368</b></td>
+<td align="right"><b>367</b></td>
 <td align="right">13</td>
 <td>Vim Script</td>
 </tr>
@@ -219,7 +219,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 90 stars; 27 attributed candidates are tracked.
-- 39 multi-repository owners are queued for expansion.
+- 35 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

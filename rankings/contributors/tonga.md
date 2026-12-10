@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **40** | 28 Nov 2026 | <a href="../../data/contributors/TO.json">JSON</a> |
+| 🟡 Provisional | **39** | 30 Nov 2026 | <a href="../../data/contributors/TO.json">JSON</a> |
 
 </div>
 
@@ -322,15 +322,6 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/Lucas-Raymondi"><img src="https://avatars.githubusercontent.com/u/162911188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lucas-Raymondi"><b>Lucas Raymondi</b></a><br><sub>&#64;Lucas-Raymondi · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/mafileoj"><img src="https://avatars.githubusercontent.com/u/308177955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mafileoj"><b>Joseph Mafileo</b></a><br><sub>&#64;mafileoj · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -339,7 +330,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/manopeppa07"><img src="https://avatars.githubusercontent.com/u/315990420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manopeppa07"><b>Mano Peppa</b></a><br><sub>&#64;manopeppa07 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -348,7 +339,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/marcodelinooo-spec"><img src="https://avatars.githubusercontent.com/u/280897878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcodelinooo-spec"><b>mzl</b></a><br><sub>&#64;marcodelinooo-spec · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -357,7 +348,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/trojan920"><img src="https://avatars.githubusercontent.com/u/297289875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trojan920"><b>t204</b></a><br><sub>&#64;trojan920 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -366,7 +357,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/vibearticles"><img src="https://avatars.githubusercontent.com/u/318354106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vibearticles"><b>VibeArticles</b></a><br><sub>&#64;vibearticles · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -375,7 +366,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/viki617"><img src="https://avatars.githubusercontent.com/u/297436369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viki617"><b>Viki</b></a><br><sub>&#64;viki617 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -393,7 +384,7 @@
 - **Measured:** 116 of 116 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 16 of 29 in round 1.
+- **Location discovery:** term 19 of 29 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

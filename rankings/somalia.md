@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 07 Dec 2026 | <a href="../data/SO.json">JSON</a> |
+| 🟡 Provisional | **13** | 08 Dec 2026 | <a href="../data/SO.json">JSON</a> |
 
 </div>
 
@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/somastllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somastllc/apr-python-for-everyone-bootcamp"><b>somastllc/apr-python-for-everyone-bootcamp</b></a><br><sub>Python for Everyone Bootcamp. (Apr - 2026)</sub></td>
 <td align="right"><b>194</b></td>
-<td align="right">127</td>
+<td align="right">126</td>
 <td>Python</td>
 </tr>
 <tr>

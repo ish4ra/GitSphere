@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 07 Dec 2026 | <a href="../data/MU.json">JSON</a> |
+| 🟡 Provisional | **28** | 08 Dec 2026 | <a href="../data/MU.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/rahul-thakoor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahul-thakoor/balena-rpiplay"><b>rahul-thakoor/balena-rpiplay</b></a><br><sub>Turn a Raspberry Pi into an Airplay server using RPiPlay to enable screen mirroring on tvs, monitors and projectors.</sub></td>
-<td align="right"><b>1,425</b></td>
+<td align="right"><b>1,424</b></td>
 <td align="right">53</td>
 <td>Shell</td>
 </tr>
@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/giriss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giriss/comfy-image-saver"><b>giriss/comfy-image-saver</b></a><br><sub>All the tools you need to save images with their generation metadata on ComfyUI. Compatible with Civitai &amp; Prompthero g…</sub></td>
-<td align="right"><b>347</b></td>
-<td align="right">80</td>
+<td align="right"><b>348</b></td>
+<td align="right">81</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../data/HU.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/HU.json">JSON</a> |
 
 </div>
 
@@ -248,8 +248,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Gargaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gargaj/Bonzomatic"><b>Gargaj/Bonzomatic</b></a><br><sub>Live shader coding tool and Shader Showdown workhorse</sub></td>
-<td align="right"><b>1,509</b></td>
-<td align="right">121</td>
+<td align="right"><b>1,511</b></td>
+<td align="right">122</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -269,8 +269,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/szenergy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szenergy/awesome-lidar"><b>szenergy/awesome-lidar</b></a><br><sub>😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud…</sub></td>
-<td align="right"><b>1,383</b></td>
-<td align="right">145</td>
+<td align="right"><b>1,386</b></td>
+<td align="right">146</td>
 <td>—</td>
 </tr>
 <tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/NagyD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NagyD/SDLPoP"><b>NagyD/SDLPoP</b></a><br><sub>An open-source port of Prince of Persia, based on the disassembly of the DOS version.</sub></td>
-<td align="right"><b>1,329</b></td>
+<td align="right"><b>1,331</b></td>
 <td align="right">183</td>
 <td>C</td>
 </tr>
@@ -304,14 +304,14 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/milgra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milgra/macmediakeyforwarder"><b>milgra/macmediakeyforwarder</b></a><br><sub>Media Key Forwarder for iTunes and Spotify</sub></td>
-<td align="right"><b>1,284</b></td>
+<td align="right"><b>1,285</b></td>
 <td align="right">108</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/gimlet-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gimlet-io/capacitor"><b>gimlet-io/capacitor</b></a><br><sub>A general purpose UI for FluxCD.</sub></td>
-<td align="right"><b>1,204</b></td>
+<td align="right"><b>1,203</b></td>
 <td align="right">47</td>
 <td>TypeScript</td>
 </tr>
@@ -325,8 +325,8 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/foxssake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxssake/netfox"><b>foxssake/netfox</b></a><br><sub>Addons for building multiplayer games with Godot</sub></td>
-<td align="right"><b>1,145</b></td>
-<td align="right">99</td>
+<td align="right"><b>1,152</b></td>
+<td align="right">100</td>
 <td>GDScript</td>
 </tr>
 <tr>
@@ -353,8 +353,8 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/GarethManning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GarethManning/education-agent-skills"><b>GarethManning/education-agent-skills</b></a><br><sub>Evidence-based teaching &amp; curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigr…</sub></td>
-<td align="right"><b>1,106</b></td>
-<td align="right">153</td>
+<td align="right"><b>1,126</b></td>
+<td align="right">154</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -374,8 +374,8 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/astal"><b>Aylur/astal</b></a><br><sub>Building blocks for creating custom desktop shells</sub></td>
-<td align="right"><b>1,012</b></td>
-<td align="right">108</td>
+<td align="right"><b>1,013</b></td>
+<td align="right">109</td>
 <td>Vala</td>
 </tr>
 <tr>
@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/soyersoyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyersoyer/cameractrls"><b>soyersoyer/cameractrls</b></a><br><sub>Camera controls for Linux</sub></td>
-<td align="right"><b>966</b></td>
+<td align="right"><b>968</b></td>
 <td align="right">54</td>
 <td>Python</td>
 </tr>
@@ -409,14 +409,14 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/janosmiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janosmiko/lfk"><b>janosmiko/lfk</b></a><br><sub>⚡ LFK is a lightning-fast, keyboard-focused, yazi-inspired terminal user interface for navigating and managing Kubernet…</sub></td>
-<td align="right"><b>947</b></td>
+<td align="right"><b>949</b></td>
 <td align="right">42</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/fitbit-grafana"><b>arpanghosh8453/fitbit-grafana</b></a><br><sub>A script to fetch data from Fitbit servers using their API and store the data in a local influxdb database and visualiz…</sub></td>
-<td align="right"><b>931</b></td>
+<td align="right"><b>932</b></td>
 <td align="right">84</td>
 <td>Python</td>
 </tr>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/nxrighthere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nxrighthere/ENet-CSharp"><b>nxrighthere/ENet-CSharp</b></a><br><sub>Reliable UDP networking library</sub></td>
-<td align="right"><b>912</b></td>
+<td align="right"><b>913</b></td>
 <td align="right">137</td>
 <td>C</td>
 </tr>
@@ -438,14 +438,14 @@
 <td align="right">60</td>
 <td><img src="https://github.com/bitrise-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitrise-io/bitrise"><b>bitrise-io/bitrise</b></a><br><sub>Bitrise runner CLI - run your automations on your Mac or Linux machine -</sub></td>
 <td align="right"><b>904</b></td>
-<td align="right">134</td>
+<td align="right">133</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/everit-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/everit-org/json-schema"><b>everit-org/json-schema</b></a><br><sub>JSON Schema validator for java, based on the org.json API</sub></td>
-<td align="right"><b>897</b></td>
-<td align="right">279</td>
+<td align="right"><b>898</b></td>
+<td align="right">280</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -457,29 +457,29 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/rdbende.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdbende/Azure-ttk-theme"><b>rdbende/Azure-ttk-theme</b></a><br><sub>A stunning modern theme for ttk inspired by Fluent Design 💠</sub></td>
-<td align="right"><b>852</b></td>
-<td align="right">142</td>
-<td>Tcl</td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><img src="https://github.com/xobotyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xobotyi/react-scrollbars-custom"><b>xobotyi/react-scrollbars-custom</b></a> <sub>archived</sub><br><sub>The best React custom scrollbars component</sub></td>
 <td align="right"><b>852</b></td>
 <td align="right">72</td>
 <td>TypeScript</td>
 </tr>
 <tr>
+<td align="right">64</td>
+<td><img src="https://github.com/rdbende.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdbende/Azure-ttk-theme"><b>rdbende/Azure-ttk-theme</b></a><br><sub>A stunning modern theme for ttk inspired by Fluent Design 💠</sub></td>
+<td align="right"><b>851</b></td>
+<td align="right">141</td>
+<td>Tcl</td>
+</tr>
+<tr>
 <td align="right">65</td>
 <td><img src="https://github.com/theevilbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theevilbit/injection"><b>theevilbit/injection</b></a></td>
-<td align="right"><b>832</b></td>
+<td align="right"><b>831</b></td>
 <td align="right">200</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/hidasib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hidasib/GRU4Rec"><b>hidasib/GRU4Rec</b></a><br><sub>GRU4Rec is the original Theano implementation of the algorithm in &quot;Session-based Recommendations with Recurrent Neural…</sub></td>
-<td align="right"><b>819</b></td>
+<td align="right"><b>820</b></td>
 <td align="right">226</td>
 <td>Python</td>
 </tr>
@@ -494,7 +494,7 @@
 <td align="right">68</td>
 <td><img src="https://github.com/gulyasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gulyasm/jsonui"><b>gulyasm/jsonui</b></a> <sub>archived</sub><br><sub>jsonui is an interactive JSON explorer on your command line</sub></td>
 <td align="right"><b>805</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -513,24 +513,24 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/omnetpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omnetpp/omnetpp"><b>omnetpp/omnetpp</b></a><br><sub>OMNeT++ Discrete Event Simulator</sub></td>
+<td align="right"><b>775</b></td>
+<td align="right">179</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/raszi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raszi/node-tmp"><b>raszi/node-tmp</b></a><br><sub>Temporary file and directory creator for node.js</sub></td>
-<td align="right"><b>776</b></td>
+<td align="right"><b>775</b></td>
 <td align="right">105</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/UltimateHackingKeyboard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UltimateHackingKeyboard/agent"><b>UltimateHackingKeyboard/agent</b></a><br><sub>Ultimate Hacking Keyboard configurator</sub></td>
 <td align="right"><b>775</b></td>
-<td align="right">99</td>
+<td align="right">100</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/omnetpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omnetpp/omnetpp"><b>omnetpp/omnetpp</b></a><br><sub>OMNeT++ Discrete Event Simulator</sub></td>
-<td align="right"><b>774</b></td>
-<td align="right">179</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">74</td>

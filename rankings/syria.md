@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | 07 Dec 2026 | <a href="../data/SY.json">JSON</a> |
+| 🟡 Provisional | **29** | 08 Dec 2026 | <a href="../data/SY.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/glaucuslinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glaucuslinux/glaucus"><b>glaucuslinux/glaucus</b></a><br><sub>An opinionated Linux® distribution based on musl libc and toybox</sub></td>
-<td align="right"><b>353</b></td>
+<td align="right"><b>354</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/osamaalek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osamaalek/Kiosk-Launcher"><b>osamaalek/Kiosk-Launcher</b></a><br><sub>Kiosk Launcher for android devices</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">45</td>
 <td>Kotlin</td>
 </tr>
@@ -175,6 +175,55 @@
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/Hamza-Rashed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hamza-Rashed/Base-Script-Node-js"><b>Hamza-Rashed/Base-Script-Node-js</b></a></td>
+<td align="right"><b>84</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/Hamza-Rashed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hamza-Rashed/MERN-Stack-Project"><b>Hamza-Rashed/MERN-Stack-Project</b></a></td>
+<td align="right"><b>84</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/Hamza-Rashed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hamza-Rashed/TodoList-TypeScript-Vite"><b>Hamza-Rashed/TodoList-TypeScript-Vite</b></a></td>
+<td align="right"><b>84</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/YamanQD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YamanQD/AntWare"><b>YamanQD/AntWare</b></a><br><sub>FPS Game built from scratch using C++ and OpenGL.</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">4</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/Hamza-Rashed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hamza-Rashed/OnlineExaminer"><b>Hamza-Rashed/OnlineExaminer</b></a></td>
+<td align="right"><b>83</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/Hamza-Rashed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hamza-Rashed/Pivot-Table-Node-js"><b>Hamza-Rashed/Pivot-Table-Node-js</b></a></td>
+<td align="right"><b>83</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/Hamza-Rashed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hamza-Rashed/React-Typescript-Vite"><b>Hamza-Rashed/React-Typescript-Vite</b></a></td>
+<td align="right"><b>83</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -183,8 +232,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 86 stars; 22 attributed candidates are tracked.
-- 36 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 83 stars; 29 attributed candidates are tracked.
+- 34 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

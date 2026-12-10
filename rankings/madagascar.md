@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 07 Dec 2026 | <a href="../data/MG.json">JSON</a> |
+| 🟡 Provisional | **17** | 08 Dec 2026 | <a href="../data/MG.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/iTeam-S.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTeam-S/Ampalibe"><b>iTeam-S/Ampalibe</b></a><br><sub>Ampalibe is a lightweight Python framework for building Facebook Messenger bots faster. It provides a new concept, it m…</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
@@ -126,6 +126,20 @@
 <td align="right">41</td>
 <td>Jupyter Notebook</td>
 </tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/dahromy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dahromy/symfony-hexagonal-architecture"><b>dahromy/symfony-hexagonal-architecture</b></a><br><sub>Example of a Symfony application using Domain-Driven Design (DDD) and Test Driver Development (TDD) principes keeping t…</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">18</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/Abdoul-sudo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdoul-sudo/worklog"><b>Abdoul-sudo/worklog</b></a><br><sub>A Claude Code mod that tracks time, tokens and API cost per project. It also shows when your prompt cache goes cold and…</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -134,7 +148,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 98 stars; 15 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 83 stars; 17 attributed candidates are tracked.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

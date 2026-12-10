@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 06 Dec 2026 | <a href="../data/CU.json">JSON</a> |
+| 🟡 Provisional | **12** | 08 Dec 2026 | <a href="../data/CU.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/GamerHack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GamerHack/GamerHack.github.io"><b>GamerHack/GamerHack.github.io</b></a><br><sub>PS4 Jailbreak for all exploitable firmwares</sub></td>
-<td align="right"><b>321</b></td>
-<td align="right">248</td>
+<td align="right"><b>323</b></td>
+<td align="right">253</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -98,6 +98,13 @@
 <td align="right">37</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/gsirettito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsirettito/frp_bypass"><b>gsirettito/frp&#95;bypass</b></a><br><sub>FRP bypass links</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">15</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -106,7 +113,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 86 stars; 11 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 84 stars; 12 attributed candidates are tracked.
 - **Location discovery:** term 0 of 90 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

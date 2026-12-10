@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 07 Dec 2026 | <a href="../data/OM.json">JSON</a> |
+| 🟡 Provisional | **19** | 08 Dec 2026 | <a href="../data/OM.json">JSON</a> |
 
 </div>
 
@@ -74,14 +74,14 @@
 <td align="right">8</td>
 <td><img src="https://github.com/Aslemammad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aslemammad/vitext"><b>Aslemammad/vitext</b></a> <sub>archived</sub><br><sub>The Next.js like React framework for better User &amp; Developer experience!</sub></td>
 <td align="right"><b>390</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/shihabal3amri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc"><b>shihabal3amri/tekken-tag-tournament-2-pc</b></a><br><sub>Native Windows port of Tekken Tag Tournament 2 (Xbox 360) by static recompilation. Not an emulator. Ships no game data…</sub></td>
-<td align="right"><b>310</b></td>
-<td align="right">31</td>
+<td align="right"><b>313</b></td>
+<td align="right">32</td>
 <td>C++</td>
 </tr>
 <tr>

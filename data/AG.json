@@ -5,12 +5,12 @@
 "country": {"code":"AG","name":"Antigua & Barbuda","slug":"antigua-barbuda"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":571,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":45,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":20,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":571,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":44,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":20,"terms":34,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNzU4Nzk5NTY=","name":"diktat","nameWithOwner":"saveourtool/diktat","url":"https://github.com/saveourtool/diktat","description":"Strict coding standard for Kotlin and a custom set of rules for detecting code smells, code style issues and bugs","stars":571,"forks":40,"primaryLanguage":"Kotlin","license":{"spdxId":"MIT"},"createdAt":"2020-06-29T17:14:54Z","pushedAt":"2026-06-03T09:05:01Z","archived":false,"owner":{"login":"saveourtool","name":"Save Our Tool!","type":"Organization","url":"https://github.com/saveourtool","location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"}
 ],
-"contentHash": "bb4ff15c7b9f65cb",
-"updatedAt": "2026-12-08T02:38:46.782Z",
+"contentHash": "bb0016251144bc12",
+"updatedAt": "2026-12-10T18:45:10.550Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-08T02:38:46.782Z"
+"generatedAt": "2026-12-10T18:45:10.550Z"
 }

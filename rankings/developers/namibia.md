@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 02 Dec 2026 | <a href="../../data/developers/NA.json">JSON</a> |
+| 🟡 Provisional | **401** | 03 Dec 2026 | <a href="../../data/developers/NA.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><a href="https://github.com/dolotech"><img src="https://avatars.githubusercontent.com/u/1314793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dolotech"><b>photo</b></a><br><sub>&#64;dolotech</sub></td>
 <td align="right"><b>185</b></td>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><sub>photo</sub></td>
 </tr>
 <tr>
@@ -569,87 +569,87 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/Jason-Mendes"><img src="https://avatars.githubusercontent.com/u/67435959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jason-Mendes"><b>Jason-Mendes</b></a><br><sub>&#64;Jason-Mendes</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">24</td>
-<td><sub>Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/frans-nekongo"><img src="https://avatars.githubusercontent.com/u/83214738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frans-nekongo"><b>frans nekongo</b></a><br><sub>&#64;frans-nekongo</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">23</td>
 <td><sub>namibia,Africa</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/BlokXtech"><img src="https://avatars.githubusercontent.com/u/222630294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlokXtech"><b>khaikonda</b></a><br><sub>&#64;BlokXtech</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">22</td>
 <td><sub>Namibia, Windhoek</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/fkamushipu"><img src="https://avatars.githubusercontent.com/u/52912743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fkamushipu"><b>Feni Kamushipu</b></a><br><sub>&#64;fkamushipu</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">17</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/kudasav"><img src="https://avatars.githubusercontent.com/u/35848344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kudasav"><b>Kuda Savanhu</b></a><br><sub>&#64;kudasav</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">12</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/antonlungameni"><img src="https://avatars.githubusercontent.com/u/18005956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonlungameni"><b>Anton Lungameni</b></a><br><sub>&#64;antonlungameni</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">9</td>
 <td><sub>Namibia Windhoek</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Kandoza"><img src="https://avatars.githubusercontent.com/u/10810763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kandoza"><b>Paulus M Shituna</b></a><br><sub>&#64;Kandoza</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">9</td>
 <td><sub>Namibia-Windhoek</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/heibad"><img src="https://avatars.githubusercontent.com/u/26081573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heibad"><b>Heinrich Badenhorst</b></a><br><sub>&#64;heibad</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">44</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/Blackjuiceplug"><img src="https://avatars.githubusercontent.com/u/175978464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blackjuiceplug"><b>Mundjele Felix</b></a><br><sub>&#64;Blackjuiceplug</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">31</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/EliphasA"><img src="https://avatars.githubusercontent.com/u/52297511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EliphasA"><b>Elifas Andreas</b></a><br><sub>&#64;EliphasA</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">30</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/TylerByte666"><img src="https://avatars.githubusercontent.com/u/36434823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TylerByte666"><b>TylerByte</b></a><br><sub>&#64;TylerByte666</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">27</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/ThomasShikalepo"><img src="https://avatars.githubusercontent.com/u/137569260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThomasShikalepo"><b>Thomas shikalepo</b></a><br><sub>&#64;ThomasShikalepo</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">25</td>
 <td><sub>Windhoek, Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/Jason-Mendes"><img src="https://avatars.githubusercontent.com/u/67435959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jason-Mendes"><b>Jason-Mendes</b></a><br><sub>&#64;Jason-Mendes</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">24</td>
+<td><sub>Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>

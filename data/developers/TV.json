@@ -5,7 +5,7 @@
 "country": {"code":"TV","name":"Tuvalu","slug":"tuvalu"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":25,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":21,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":25,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":21,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQyMTI0Njc=","login":"enaros","name":"Emiliano","url":"https://github.com/enaros","avatarUrl":"https://avatars.githubusercontent.com/u/4212467?s=80&v=4","followers":20,"publicRepos":55,"location":"Tuvalu","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
   {"rank":2,"id":"MDQ6VXNlcjQ0NjkzOTg=","login":"xubeiyan","name":"xubeiyan","url":"https://github.com/xubeiyan","avatarUrl":"https://avatars.githubusercontent.com/u/4469398?s=80&v=4","followers":20,"publicRepos":35,"location":"Chenhai, Tuvalu(图瓦卢，辰海市)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
@@ -18,7 +18,7 @@
   {"rank":9,"id":"U_kgDODTv_bQ","login":"temapr0","name":null,"url":"https://github.com/temapr0","avatarUrl":"https://avatars.githubusercontent.com/u/222035821?s=80&v=4","followers":1,"publicRepos":1,"location":"Tuvalu","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
   {"rank":10,"id":"U_kgDOE6CJVw","login":"Thomas-Epitech","name":"Thomas Epitouch","url":"https://github.com/Thomas-Epitech","avatarUrl":"https://avatars.githubusercontent.com/u/329288023?s=80&v=4","followers":1,"publicRepos":0,"location":"Te Auala O Tuvalu, Vaiaku, Tuvalu","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-05"},
   {"rank":11,"id":"MDQ6VXNlcjcwMzQzMTQ5","login":"yorkwang99","name":"York Freiherr von Wangenheim","url":"https://github.com/yorkwang99","avatarUrl":"https://avatars.githubusercontent.com/u/70343149?s=80&v=4","followers":1,"publicRepos":0,"location":"Tuvalu","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-05"},
-  {"rank":12,"id":"U_kgDOCt_0ZA","login":"weltkindpoka","name":null,"url":"https://github.com/weltkindpoka","avatarUrl":"https://avatars.githubusercontent.com/u/182449252?s=80&v=4","followers":0,"publicRepos":6,"location":"Tuvalu (TV)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-02"},
+  {"rank":12,"id":"U_kgDOCt_0ZA","login":"weltkindpoka","name":null,"url":"https://github.com/weltkindpoka","avatarUrl":"https://avatars.githubusercontent.com/u/182449252?s=80&v=4","followers":0,"publicRepos":6,"location":"Tuvalu (TV)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-10"},
   {"rank":13,"id":"U_kgDOCu0a0Q","login":"gnomegirmest","name":null,"url":"https://github.com/gnomegirmest","avatarUrl":"https://avatars.githubusercontent.com/u/183311057?s=80&v=4","followers":0,"publicRepos":5,"location":"Tuvalu (TV)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-03"},
   {"rank":14,"id":"MDQ6VXNlcjQ1MTY5Mjc4","login":"qaZmlP0111100","name":"B0n1ry","url":"https://github.com/qaZmlP0111100","avatarUrl":"https://avatars.githubusercontent.com/u/45169278?s=80&v=4","followers":0,"publicRepos":4,"location":"Tuvalu","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-03"},
   {"rank":15,"id":"U_kgDOCuw4eQ","login":"ringfighting","name":null,"url":"https://github.com/ringfighting","avatarUrl":"https://avatars.githubusercontent.com/u/183253113?s=80&v=4","followers":0,"publicRepos":4,"location":"Tuvalu (TV)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-03"},
@@ -33,8 +33,8 @@
   {"rank":24,"id":"U_kgDOD2_rHg","login":"openjuno","name":"juno","url":"https://github.com/openjuno","avatarUrl":"https://avatars.githubusercontent.com/u/258992926?s=80&v=4","followers":0,"publicRepos":0,"location":"Funafuti, Tuvalu","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-05"},
   {"rank":25,"id":"MDQ6VXNlcjUwMDMxNDM1","login":"Peachsr","name":null,"url":"https://github.com/Peachsr","avatarUrl":"https://avatars.githubusercontent.com/u/50031435?s=80&v=4","followers":0,"publicRepos":0,"location":"Tuvalu","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "66abe1e30f10d2c6",
-"updatedAt": "2026-12-10T03:40:45.459Z",
-"verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-10T03:40:45.459Z"
+"contentHash": "5924049de189344c",
+"updatedAt": "2026-12-10T18:45:10.550Z",
+"verifiedOn": "2026-12-03",
+"generatedAt": "2026-12-10T18:45:10.550Z"
 }

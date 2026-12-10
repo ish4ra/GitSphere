@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **94** | 07 Dec 2026 | <a href="../data/CR.json">JSON</a> |
+| 🟡 Provisional | **98** | 08 Dec 2026 | <a href="../data/CR.json">JSON</a> |
 
 </div>
 
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Arikatsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arikatsu/WutheringWaves_Data"><b>Arikatsu/WutheringWaves&#95;Data</b></a><br><sub>A repository containing datamined data for the game Wuthering Waves</sub></td>
-<td align="right"><b>358</b></td>
+<td align="right"><b>359</b></td>
 <td align="right">39</td>
 <td>—</td>
 </tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/clean-course"><b>Klerith/clean-course</b></a><br><sub>Repositorio del proyecto de Clean &amp; SOLID - Curso</sub></td>
-<td align="right"><b>173</b></td>
+<td align="right"><b>174</b></td>
 <td align="right">921</td>
 <td>HTML</td>
 </tr>
@@ -522,7 +522,7 @@
 <td align="right">72</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/nest-teslo-shop"><b>Klerith/nest-teslo-shop</b></a><br><sub>Repositorio del proyecto de TesloShop de mi curso de NestJS</sub></td>
 <td align="right"><b>99</b></td>
-<td align="right">145</td>
+<td align="right">146</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -679,6 +679,34 @@
 <td align="right">0</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/databus-admin"><b>simovilab/databus-admin</b></a><br><sub>Web-based administrative dashboard for transit operators to manage GTFS datasets and configure real-time feeds</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/infobus-admin"><b>simovilab/infobus-admin</b></a><br><sub>Administrative interface for managing passenger information services and controlling content distribution across multip…</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/pencelab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pencelab/CollapsingToolbarInCompose"><b>pencelab/CollapsingToolbarInCompose</b></a><br><sub>A Coordinator Layout-like component in Jetpack Compose.</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">11</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/edurojasr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edurojasr/Windows-Terminal-Night-Owl-Theme"><b>edurojasr/Windows-Terminal-Night-Owl-Theme</b></a><br><sub>Color schemes inspired by the Night Owl theme for VS Code by Sarah Drasner for Windows Terminal</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">8</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -687,7 +715,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 86 stars; 94 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 83 stars; 98 attributed candidates are tracked.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

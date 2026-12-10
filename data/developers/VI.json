@@ -5,7 +5,7 @@
 "country": {"code":"VI","name":"U.S. Virgin Islands","slug":"u-s-virgin-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":38,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":17,"terms":24,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":38,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":20,"terms":24,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOB5W3tw","login":"Rotgarg","name":"rotgang","url":"https://github.com/Rotgarg","avatarUrl":"https://avatars.githubusercontent.com/u/127252407?s=80&v=4","followers":14,"publicRepos":3,"location":"Little Saint James, U.S. Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08"},
   {"rank":2,"id":"MDQ6VXNlcjg4ODkxNzY0","login":"CousinRicky","name":"Richard Callwood III","url":"https://github.com/CousinRicky","avatarUrl":"https://avatars.githubusercontent.com/u/88891764?s=80&v=4","followers":4,"publicRepos":33,"location":"St. Thomas, U.S. Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06"},
@@ -20,7 +20,7 @@
   {"rank":11,"id":"U_kgDOByjoBQ","login":"snurse91","name":"Sharifa Nurse","url":"https://github.com/snurse91","avatarUrl":"https://avatars.githubusercontent.com/u/120121349?s=80&v=4","followers":1,"publicRepos":17,"location":"United States Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06"},
   {"rank":12,"id":"MDQ6VXNlcjIyNDIwMzA5","login":"GrND-CNYON","name":"Choukri N.","url":"https://github.com/GrND-CNYON","avatarUrl":"https://avatars.githubusercontent.com/u/22420309?s=80&v=4","followers":1,"publicRepos":6,"location":"United States Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06"},
   {"rank":13,"id":"MDQ6VXNlcjY5NDAxOTc3","login":"0catx","name":"The Cat","url":"https://github.com/0catx","avatarUrl":"https://avatars.githubusercontent.com/u/69401977?s=80&v=4","followers":1,"publicRepos":2,"location":"Northside","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-08"},
-  {"rank":14,"id":"U_kgDODFb32Q","login":"Kareema007799","name":"Kareema S. Smith","url":"https://github.com/Kareema007799","avatarUrl":"https://avatars.githubusercontent.com/u/207026137?s=80&v=4","followers":1,"publicRepos":2,"location":"Christiansted, VI","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-02"},
+  {"rank":14,"id":"U_kgDODFb32Q","login":"Kareema007799","name":"Kareema S. Smith","url":"https://github.com/Kareema007799","avatarUrl":"https://avatars.githubusercontent.com/u/207026137?s=80&v=4","followers":1,"publicRepos":2,"location":"Christiansted, VI","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-10"},
   {"rank":15,"id":"MDQ6VXNlcjI1ODAyMzc0","login":"Ciprher","name":null,"url":"https://github.com/Ciprher","avatarUrl":"https://avatars.githubusercontent.com/u/25802374?s=80&v=4","followers":1,"publicRepos":1,"location":"St.Thomas, United States Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06"},
   {"rank":16,"id":"U_kgDOD0XE0Q","login":"thesteinagen","name":"Jeffrey Epstein","url":"https://github.com/thesteinagen","avatarUrl":"https://avatars.githubusercontent.com/u/256230609?s=80&v=4","followers":1,"publicRepos":1,"location":"Little Saint James, U.S. Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
   {"rank":17,"id":"MDQ6VXNlcjU1NDY3MTgx","login":"Braeden2467","name":"Braeden Clark","url":"https://github.com/Braeden2467","avatarUrl":"https://avatars.githubusercontent.com/u/55467181?s=80&v=4","followers":1,"publicRepos":0,"location":"U.S. Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
@@ -46,8 +46,8 @@
   {"rank":37,"id":"U_kgDOBk-Cnw","login":"SHEAZIER","name":null,"url":"https://github.com/SHEAZIER","avatarUrl":"https://avatars.githubusercontent.com/u/105874079?s=80&v=4","followers":0,"publicRepos":0,"location":"St. Thomas, U.S. Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-05"},
   {"rank":38,"id":"U_kgDOBfl7Zg","login":"TropicalTreasure","name":"Tropical Treasure Hunt","url":"https://github.com/TropicalTreasure","avatarUrl":"https://avatars.githubusercontent.com/u/100236134?s=80&v=4","followers":0,"publicRepos":0,"location":"St. Thomas, U.S. Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "0340b2c35ee9fbe2",
-"updatedAt": "2026-12-10T03:40:45.459Z",
-"verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-10T03:40:45.459Z"
+"contentHash": "4ae099c8bda08bde",
+"updatedAt": "2026-12-10T18:45:10.550Z",
+"verifiedOn": "2026-12-03",
+"generatedAt": "2026-12-10T18:45:10.550Z"
 }

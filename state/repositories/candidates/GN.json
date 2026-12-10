@@ -3,6 +3,6 @@
 "country": {"code":"GN","name":"Guinea","slug":"guinea"},
 "count": 1,
 "repositories": [
-  {"id":"MDEwOlJlcG9zaXRvcnkzNTQwNDA0MDA=","name":"sitatec/Taluxi-Open-Source","stars":100,"forks":49,"language":"Dart","license":"GPL-3.0","description":"Open source uber-like apps (passenger/driver) built with Flutter","archived":false,"createdAt":"2021-04-02T14:18:38Z","pushedAt":"2024-06-16T20:10:00Z","owner":{"id":"MDQ6VXNlcjYyNjIyNTA5","login":"sitatec","type":"User","name":"Sita Bérété","location":"Conakry, Guinea"},"attribution":{"code":"GN","confidence":"high","evidence":"explicit-country-with-place"},"seenAt":"2026-12-07T11:39:02.479Z","verifiedAt":"2026-12-07T11:39:02.479Z","cycle":1}
+  {"id":"MDEwOlJlcG9zaXRvcnkzNTQwNDA0MDA=","name":"sitatec/Taluxi-Open-Source","stars":100,"forks":49,"language":"Dart","license":"GPL-3.0","description":"Open source uber-like apps (passenger/driver) built with Flutter","archived":false,"createdAt":"2021-04-02T14:18:38Z","pushedAt":"2024-06-16T20:10:00Z","owner":{"id":"MDQ6VXNlcjYyNjIyNTA5","login":"sitatec","type":"User","name":"Sita Bérété","location":"Conakry, Guinea"},"attribution":{"code":"GN","confidence":"high","evidence":"explicit-country-with-place"},"seenAt":"2026-12-10T18:33:39.079Z","verifiedAt":"2026-12-10T18:33:39.079Z","cycle":1,"revalidatedAt":"2026-12-10T18:33:39.079Z"}
 ]
 }

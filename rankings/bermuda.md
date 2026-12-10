@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 07 Dec 2026 | <a href="../data/BM.json">JSON</a> |
+| 🟡 Provisional | **16** | 08 Dec 2026 | <a href="../data/BM.json">JSON</a> |
 
 </div>
 
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/ika"><b>DesktopECHO/ika</b></a><br><sub>Android 16 Desktop/TV with GPU acceleration for x86-64 and Apple Silicon. Ika-build creates a LineageOS VM from source…</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">7</td>
 <td>C++</td>
 </tr>
@@ -107,17 +107,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/trixie.apk"><b>DesktopECHO/trixie.apk</b></a><br><sub>Debian 13 (Trixie) Server/Desktop container for rooted Android 5.0+ devices</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">5</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><img src="https://github.com/nvelden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvelden/geneviewer"><b>nvelden/geneviewer</b></a><br><sub>An R package designed for drawing gene arrow maps</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">6</td>
 <td>R</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/trixie.apk"><b>DesktopECHO/trixie.apk</b></a><br><sub>Debian 13 (Trixie) Server/Desktop container for rooted Android 5.0+ devices</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">5</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -125,6 +125,13 @@
 <td align="right"><b>90</b></td>
 <td align="right">31</td>
 <td>Ruby</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/augustoproiete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augustoproiete/EmptyLicensesLicx"><b>augustoproiete/EmptyLicensesLicx</b></a><br><sub>Easy continuous integration of apps using third-party controls that rely on licenses.licx files</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">19</td>
+<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -134,8 +141,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 90 stars; 15 attributed candidates are tracked.
-- 80 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 85 stars; 16 attributed candidates are tracked.
+- 78 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

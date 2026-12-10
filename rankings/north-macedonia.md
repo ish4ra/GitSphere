@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 07 Dec 2026 | <a href="../data/MK.json">JSON</a> |
+| 🟡 Provisional | **34** | 08 Dec 2026 | <a href="../data/MK.json">JSON</a> |
 
 </div>
 
@@ -102,7 +102,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/ZoranPandovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZoranPandovski/awesome-testing-tools"><b>ZoranPandovski/awesome-testing-tools</b></a><br><sub>A curated collection of the best software testing tools for QA, automation, accessibility, performance, API, security,…</sub></td>
 <td align="right"><b>389</b></td>
-<td align="right">241</td>
+<td align="right">243</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/fikisipi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fikisipi/elkai"><b>fikisipi/elkai</b></a><br><sub>elkai is a Python library for approx. solving travelling salesman problems (TSP) based on LKH 3</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>201</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/ZoranPandovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZoranPandovski/BookingScraper"><b>ZoranPandovski/BookingScraper</b></a><br><sub>:earth&#95;americas: :hotel: Scrape Booking.com :hotel: :earth&#95;americas:</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">53</td>
 <td>Python</td>
 </tr>
@@ -252,6 +252,13 @@
 <td align="right">53</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/MTrajK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MTrajK/virus-spreading"><b>MTrajK/virus-spreading</b></a><br><sub>Simple virus spreading simulation tool made with plain/vanilla JavaScript</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">15</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -260,8 +267,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 100 stars; 33 attributed candidates are tracked.
-- 10 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 84 stars; 34 attributed candidates are tracked.
+- 6 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **473** | 02 Dec 2026 | <a href="../../data/developers/JO.json">JSON</a> |
+| 🟡 Provisional | **473** | 03 Dec 2026 | <a href="../../data/developers/JO.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/AliOsm"><img src="https://avatars.githubusercontent.com/u/7662492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliOsm"><b>Ali Hamdi Ali Fadel</b></a><br><sub>&#64;AliOsm</sub></td>
-<td align="right"><b>451</b></td>
+<td align="right"><b>452</b></td>
 <td align="right">84</td>
 <td><sub>Amman - Jordan</sub></td>
 </tr>
@@ -135,16 +135,16 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/omar-dulaimi"><img src="https://avatars.githubusercontent.com/u/11743389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omar-dulaimi"><b>Omar Dulaimi</b></a><br><sub>&#64;omar-dulaimi</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">173</td>
+<td><a href="https://github.com/Eng-Mohamed-Elsayed"><img src="https://avatars.githubusercontent.com/u/67856481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-Mohamed-Elsayed"><b>Eng-Mohamed Elsayed</b></a><br><sub>&#64;Eng-Mohamed-Elsayed</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">22</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/Eng-Mohamed-Elsayed"><img src="https://avatars.githubusercontent.com/u/67856481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-Mohamed-Elsayed"><b>Eng-Mohamed Elsayed</b></a><br><sub>&#64;Eng-Mohamed-Elsayed</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">22</td>
+<td><a href="https://github.com/omar-dulaimi"><img src="https://avatars.githubusercontent.com/u/11743389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omar-dulaimi"><b>Omar Dulaimi</b></a><br><sub>&#64;omar-dulaimi</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">173</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>

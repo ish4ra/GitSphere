@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **712** | 02 Dec 2026 | <a href="../../data/developers/BF.json">JSON</a> |
+| 🟡 Provisional | **712** | 03 Dec 2026 | <a href="../../data/developers/BF.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/Will-create"><img src="https://avatars.githubusercontent.com/u/58294883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Will-create"><b>Louis Bertson</b></a><br><sub>&#64;Will-create</sub></td>
-<td align="right"><b>176</b></td>
+<td align="right"><b>177</b></td>
 <td align="right">120</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
@@ -1486,31 +1486,31 @@
 </tr>
 <tr>
 <td align="right">210</td>
+<td><a href="https://github.com/NANA-MARC"><img src="https://avatars.githubusercontent.com/u/238478146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NANA-MARC"><b>NANA MARC</b></a><br><sub>&#64;NANA-MARC</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">14</td>
+<td><sub>Burkina faso</sub></td>
+</tr>
+<tr>
+<td align="right">211</td>
 <td><a href="https://github.com/outis62"><img src="https://avatars.githubusercontent.com/u/91127726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/outis62"><b>Boureima ZABRE</b></a><br><sub>&#64;outis62</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">211</td>
+<td align="right">212</td>
 <td><a href="https://github.com/soufianebella"><img src="https://avatars.githubusercontent.com/u/114931543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soufianebella"><b>Soufiane BELLA</b></a><br><sub>&#64;soufianebella</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">212</td>
+<td align="right">213</td>
 <td><a href="https://github.com/christopharus"><img src="https://avatars.githubusercontent.com/u/47279703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christopharus"><b>Tsuna</b></a><br><sub>&#64;christopharus</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">13</td>
 <td><sub>Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">213</td>
-<td><a href="https://github.com/NANA-MARC"><img src="https://avatars.githubusercontent.com/u/238478146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NANA-MARC"><b>NANA MARC</b></a><br><sub>&#64;NANA-MARC</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">13</td>
-<td><sub>Burkina faso</sub></td>
 </tr>
 <tr>
 <td align="right">214</td>

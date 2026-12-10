@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 07 Dec 2026 | <a href="../data/GI.json">JSON</a> |
+| 🟡 Provisional | **33** | 08 Dec 2026 | <a href="../data/GI.json">JSON</a> |
 
 </div>
 
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/python-Levenshtein"><b>miohtama/python-Levenshtein</b></a><br><sub>The Levenshtein Python C extension module contains functions for fast computation of Levenshtein distance and string si…</sub></td>
-<td align="right"><b>392</b></td>
+<td align="right"><b>393</b></td>
 <td align="right">222</td>
 <td>C</td>
 </tr>
@@ -128,17 +128,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/ivpn.net"><b>ivpn/ivpn.net</b></a><br><sub>Official IVPN Website</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">48</td>
+<td>Vue</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/hpos-config"><b>Holo-Host/hpos-config</b></a><br><sub>HoloPortOS config initialization and management</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/ivpn.net"><b>ivpn/ivpn.net</b></a><br><sub>Official IVPN Website</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">48</td>
-<td>Vue</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -245,6 +245,13 @@
 <td align="right">25</td>
 <td>TeX</td>
 </tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/mailx"><b>ivpn/mailx</b></a><br><sub>Audited, Open-Source Email Aliasing Service</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">5</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -253,7 +260,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 91 stars; 32 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 83 stars; 33 attributed candidates are tracked.
 - 97 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 09 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

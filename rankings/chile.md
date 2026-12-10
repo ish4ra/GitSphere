@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 07 Dec 2026 | <a href="../data/CL.json">JSON</a> |
+| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/CL.json">JSON</a> |
 
 </div>
 
@@ -80,15 +80,15 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Mjrovai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mjrovai/OpenCV-Face-Recognition"><b>Mjrovai/OpenCV-Face-Recognition</b></a><br><sub>Real-time face recognition project with OpenCV and Python</sub></td>
-<td align="right"><b>1,353</b></td>
+<td align="right"><b>1,352</b></td>
 <td align="right">1,011</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/alexeyw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexeyw/lot-map"><b>alexeyw/lot-map</b></a><br><sub>Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks,…</sub></td>
-<td align="right"><b>1,269</b></td>
-<td align="right">137</td>
+<td align="right"><b>1,286</b></td>
+<td align="right">138</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -116,14 +116,14 @@
 <td align="right">14</td>
 <td><img src="https://github.com/michelson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michelson/lazy_high_charts"><b>michelson/lazy&#95;high&#95;charts</b></a><br><sub>Make highcharts a la ruby , works in rails 5.X / 4.X / 3.X, and other ruby web frameworks</sub></td>
 <td align="right"><b>1,043</b></td>
-<td align="right">237</td>
+<td align="right">236</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/juanbrujo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanbrujo/listado-apis-publicas-en-chile"><b>juanbrujo/listado-apis-publicas-en-chile</b></a><br><sub>Listado de API&#39;s Públicas para distintos tipos de servicios digitales nacionales</sub></td>
-<td align="right"><b>1,035</b></td>
-<td align="right">192</td>
+<td align="right"><b>1,036</b></td>
+<td align="right">193</td>
 <td>—</td>
 </tr>
 <tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/chevereto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chevereto/chevereto"><b>chevereto/chevereto</b></a><br><sub>The mature, battle-tested, high-end, OG self-hosted image and video hosting solution trusted since 2007. Build your own…</sub></td>
-<td align="right"><b>1,022</b></td>
+<td align="right"><b>1,024</b></td>
 <td align="right">91</td>
 <td>PHP</td>
 </tr>
@@ -150,15 +150,15 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/ofou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ofou/graham-essays"><b>ofou/graham-essays</b></a><br><sub>📚 Download the full collection of Paul Graham essays in EPUB, PDF &amp; Markdown for easy reading.</sub></td>
-<td align="right"><b>999</b></td>
+<td align="right"><b>1,000</b></td>
 <td align="right">63</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ramaureirac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramaureirac/godot-tactical-rpg"><b>ramaureirac/godot-tactical-rpg</b></a><br><sub>A tactical role-playing game demo for the Godot Engine</sub></td>
-<td align="right"><b>988</b></td>
-<td align="right">119</td>
+<td align="right"><b>989</b></td>
+<td align="right">120</td>
 <td>GDScript</td>
 </tr>
 <tr>
@@ -206,15 +206,15 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/hollowstrawberry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hollowstrawberry/kohya-colab"><b>hollowstrawberry/kohya-colab</b></a><br><sub>Accessible Google Colab notebooks for Stable Diffusion Lora training, based on the work of kohya-ss and Linaqruf</sub></td>
-<td align="right"><b>823</b></td>
+<td align="right"><b>822</b></td>
 <td align="right">140</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/jsgrrchg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsgrrchg/NeverWrite"><b>jsgrrchg/NeverWrite</b></a><br><sub>Your ultimate agentic markdown workspace</sub></td>
-<td align="right"><b>810</b></td>
-<td align="right">75</td>
+<td align="right"><b>812</b></td>
+<td align="right">76</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -493,7 +493,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/oxfist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oxfist/night-owl.nvim"><b>oxfist/night-owl.nvim</b></a><br><sub>🦉 🌌 Night Owl colorscheme implementation for Neovim with support for Treesitter and semantic tokens</sub></td>
-<td align="right"><b>352</b></td>
+<td align="right"><b>353</b></td>
 <td align="right">32</td>
 <td>Lua</td>
 </tr>
@@ -507,15 +507,15 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/ColdGrub1384.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColdGrub1384/LibTerm-Packages"><b>ColdGrub1384/LibTerm-Packages</b></a><br><sub>A repo where put Python scripts installable in LibTerm</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">87</td>
+<td align="right"><b>347</b></td>
+<td align="right">88</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/Mjrovai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mjrovai/XIAO-ESP32S3-Sense"><b>Mjrovai/XIAO-ESP32S3-Sense</b></a><br><sub>Seeed Studio XIAO ESP32S3 Sense integrates a camera sensor, digital microphone, and SD card support. Combining embedded…</sub></td>
 <td align="right"><b>345</b></td>
-<td align="right">59</td>
+<td align="right">61</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -549,8 +549,8 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/misobadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misobadev/neostation-frontend"><b>misobadev/neostation-frontend</b></a><br><sub>The Multiplatform Emulation Frontend.</sub></td>
-<td align="right"><b>324</b></td>
-<td align="right">53</td>
+<td align="right"><b>334</b></td>
+<td align="right">57</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -570,23 +570,23 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/grisuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grisuno/LazyOwn"><b>grisuno/LazyOwn</b></a><br><sub>837 CLI commands. Multi-operator C2. 153 MCP tools for AI agents. The First OSS C2 with Linux native c BOF support + bu…</sub></td>
-<td align="right"><b>309</b></td>
-<td align="right">66</td>
+<td align="right"><b>310</b></td>
+<td align="right">67</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/maria-rcks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maria-rcks/dinorip"><b>maria-rcks/dinorip</b></a><br><sub>Free &amp; Open Source Texture Ripper</sub></td>
+<td align="right"><b>310</b></td>
+<td align="right">11</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/gepd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gepd/Deviot"><b>gepd/Deviot</b></a><br><sub>Sublime Text plugin for IoT development based in PlatformIO ecosystem (Arduino IDE)</sub></td>
 <td align="right"><b>309</b></td>
 <td align="right">58</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/maria-rcks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maria-rcks/dinorip"><b>maria-rcks/dinorip</b></a><br><sub>Free &amp; Open Source Texture Ripper</sub></td>
-<td align="right"><b>309</b></td>
-<td align="right">11</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">82</td>
