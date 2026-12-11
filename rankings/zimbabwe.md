@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 08 Dec 2026 | <a href="../data/ZW.json">JSON</a> |
+| 🟡 Provisional | **21** | 08 Dec 2026 | <a href="../data/ZW.json">JSON</a> |
 
 </div>
 
@@ -32,14 +32,14 @@
 <td align="right">2</td>
 <td><img src="https://github.com/mrxdking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrxdking/star-xd"><b>mrxdking/star-xd</b></a><br><sub>✨ Star XD - Advanced WhatsApp bot with AI features, media tools, and group management. Built on Baileys by Malvin King.</sub></td>
 <td align="right"><b>630</b></td>
-<td align="right">1,391</td>
+<td align="right">1,390</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/AyuGram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AyuGram/AyuGramDocs"><b>AyuGram/AyuGramDocs</b></a><br><sub>Simple documentation. Powered by retype.</sub></td>
-<td align="right"><b>279</b></td>
-<td align="right">43</td>
+<td align="right"><b>283</b></td>
+<td align="right">44</td>
 <td>—</td>
 </tr>
 <tr>
@@ -161,6 +161,13 @@
 <td align="right">239</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/grapesjs-component-code-editor"><b>Ju99ernaut/grapesjs-component-code-editor</b></a><br><sub>Code editor for grapesjs</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">25</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -169,7 +176,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 86 stars; 20 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 81 stars; 21 attributed candidates are tracked.
 - 4 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

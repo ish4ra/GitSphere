@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/PK.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/PK.json">JSON</a> |
 
 </div>
 
@@ -597,31 +597,31 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/thsnkhn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thsnkhn/harbor"><b>thsnkhn/harbor</b></a><br><sub>Beautiful native macOS download manager for direct links, magnets, and torrents.</sub></td>
+<td align="right"><b>823</b></td>
+<td align="right">34</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/wajahatkarim3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wajahatkarim3/EasyFlipViewPager"><b>wajahatkarim3/EasyFlipViewPager</b></a><br><sub>📖 The library for creating book and card flip animations in ViewPager in Android</sub></td>
 <td align="right"><b>820</b></td>
 <td align="right">98</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/train-deepseek-r1"><b>FareedKhan-dev/train-deepseek-r1</b></a><br><sub>Building DeepSeek R1 from Scratch</sub></td>
 <td align="right"><b>813</b></td>
 <td align="right">136</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/1hanzla100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1hanzla100/developer-portfolio"><b>1hanzla100/developer-portfolio</b></a> <sub>archived</sub><br><sub>Software Developer Portfolio Template built with react.js and next.js bootstrap that helps you showcase your work and s…</sub></td>
 <td align="right"><b>808</b></td>
 <td align="right">482</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/thsnkhn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thsnkhn/harbor"><b>thsnkhn/harbor</b></a><br><sub>Beautiful native macOS download manager for direct links, magnets, and torrents.</sub></td>
-<td align="right"><b>798</b></td>
-<td align="right">33</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -647,14 +647,14 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/rehmatworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rehmatworks/gplaydl"><b>rehmatworks/gplaydl</b></a><br><sub>Command Line Google Play APK downloader. Download APK files to your PC directly from Google Play Store.</sub></td>
-<td align="right"><b>716</b></td>
-<td align="right">83</td>
+<td align="right"><b>720</b></td>
+<td align="right">84</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/mahrtayyab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahrtayyab/tweety"><b>mahrtayyab/tweety</b></a><br><sub>Twitter Scraper</sub></td>
-<td align="right"><b>675</b></td>
+<td align="right"><b>674</b></td>
 <td align="right">98</td>
 <td>Python</td>
 </tr>
@@ -696,15 +696,15 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/Razee4315.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Razee4315/Paperling"><b>Razee4315/Paperling</b></a><br><sub>A minimal, distraction-free markdown editor built with Tauri, React, and TypeScript</sub></td>
-<td align="right"><b>606</b></td>
+<td align="right"><b>609</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/Shahrayar123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shahrayar123/Python-Projects"><b>Shahrayar123/Python-Projects</b></a><br><sub>A comprehensive list of Python projects</sub></td>
-<td align="right"><b>597</b></td>
-<td align="right">441</td>
+<td align="right"><b>598</b></td>
+<td align="right">443</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -717,7 +717,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/claude-code-hooks"><b>shanraisshan/claude-code-hooks</b></a><br><sub>claude code hooks - adding voice on each hook</sub></td>
-<td align="right"><b>576</b></td>
+<td align="right"><b>577</b></td>
 <td align="right">62</td>
 <td>HTML</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 576 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 577 stars; 150 attributed candidates are tracked.
 - 121 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

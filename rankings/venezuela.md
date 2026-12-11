@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **62** | 08 Dec 2026 | <a href="../data/VE.json">JSON</a> |
+| 🟡 Provisional | **63** | 08 Dec 2026 | <a href="../data/VE.json">JSON</a> |
 
 </div>
 
@@ -66,15 +66,15 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/maxsteeel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxsteeel/nomount"><b>maxsteeel/nomount</b></a><br><sub>NoMount is a VFS (Virtual File System) path redirection framework for Android kernels.</sub></td>
-<td align="right"><b>805</b></td>
-<td align="right">102</td>
+<td align="right"><b>822</b></td>
+<td align="right">105</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mardous.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mardous/BoomingMusic"><b>mardous/BoomingMusic</b></a><br><sub>Clean, fast, and Material-driven Android music player with powerful features.</sub></td>
-<td align="right"><b>647</b></td>
-<td align="right">66</td>
+<td align="right"><b>653</b></td>
+<td align="right">68</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -121,17 +121,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><img src="https://github.com/engeldlgado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/engeldlgado/toshllm"><b>engeldlgado/toshllm</b></a><br><sub>Run large language models locally on Intel Macs with AMD GPUs - native macOS app with Metal acceleration</sub></td>
+<td align="right"><b>302</b></td>
+<td align="right">32</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><img src="https://github.com/lusaxweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusaxweb/vuenut"><b>lusaxweb/vuenut</b></a><br><sub>⚙️ Developer tools for vue js (Vuex)</sub></td>
 <td align="right"><b>298</b></td>
 <td align="right">19</td>
 <td>Vue</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><img src="https://github.com/engeldlgado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/engeldlgado/toshllm"><b>engeldlgado/toshllm</b></a><br><sub>Run large language models locally on Intel Macs with AMD GPUs - native macOS app with Metal acceleration</sub></td>
-<td align="right"><b>295</b></td>
-<td align="right">32</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/Gabominated.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabominated/PCSX2"><b>Gabominated/PCSX2</b></a><br><sub>Compilation of 50/60 FPS, widescreen and improvement patches for PCSX2 and ARMSX2 emulator</sub></td>
-<td align="right"><b>163</b></td>
+<td align="right"><b>165</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/andersonjoseph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andersonjoseph/jailed-agents"><b>andersonjoseph/jailed-agents</b></a><br><sub>Secure Nix sandbox for LLM agents</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">14</td>
 <td>Nix</td>
 </tr>
@@ -455,6 +455,13 @@
 <td align="right">15</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/gantoreno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gantoreno/macfetch"><b>gantoreno/macfetch</b></a><br><sub>🍎 A macOS Neofetch alternative written in Rust</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">5</td>
+<td>Rust</td>
+</tr>
 </tbody>
 </table>
 
@@ -463,7 +470,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 83 stars; 62 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 81 stars; 63 attributed candidates are tracked.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

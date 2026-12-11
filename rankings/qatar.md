@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/Samimust.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samimust/predictive-maintenance"><b>Samimust/predictive-maintenance</b></a><br><sub>Data Wrangling, EDA, Feature Engineering, Model Selection, Regression, Binary and Multi-class Classification (Python, s…</sub></td>
 <td align="right"><b>291</b></td>
-<td align="right">158</td>
+<td align="right">157</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/ath-quarto"><b>andrewheiss/ath-quarto</b></a><br><sub>Code and content for andrewheiss.com</sub></td>
-<td align="right"><b>161</b></td>
+<td align="right"><b>162</b></td>
 <td align="right">23</td>
 <td>HTML</td>
 </tr>

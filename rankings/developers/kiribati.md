@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **39** | 03 Dec 2026 | <a href="../../data/developers/KI.json">JSON</a> |
+| 🟡 Provisional | **39** | 04 Dec 2026 | <a href="../../data/developers/KI.json">JSON</a> |
 
 </div>
 
@@ -44,17 +44,17 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/xcctsu"><img src="https://avatars.githubusercontent.com/u/98788201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcctsu"><b>Artem</b></a><br><sub>&#64;xcctsu</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">3</td>
+<td><sub>London, Kiribati</sub></td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/hola2005kaikai"><img src="https://avatars.githubusercontent.com/u/194194982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hola2005kaikai"><b>Kaieata Ioane</b></a><br><sub>&#64;hola2005kaikai</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">10</td>
 <td><sub>Kiribati, Tarawa</sub></td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/xcctsu"><img src="https://avatars.githubusercontent.com/u/98788201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcctsu"><b>Artem</b></a><br><sub>&#64;xcctsu</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>London, Kiribati</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **75** | 22 Nov 2026 | <a href="../../data/contributors/MQ.json">JSON</a> |
+| 🟠 Stale | **76** | 22 Nov 2026 | <a href="../../data/contributors/MQ.json">JSON</a> |
 
 </div>
 
@@ -698,6 +698,15 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/kimilenerand"><img src="https://avatars.githubusercontent.com/u/256429561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kimilenerand"><b>Kimi LÉNÉRAND</b></a><br><sub>&#64;kimilenerand · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
 </tbody>
 </table>
 
@@ -705,7 +714,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 155 of 180 discovered developers (25 awaiting measurement).
+- **Measured:** 158 of 180 discovered developers (22 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 19 of 23 in round 1.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 08 Dec 2026 | <a href="../data/NI.json">JSON</a> |
+| 🟡 Provisional | **11** | 10 Dec 2026 | <a href="../data/NI.json">JSON</a> |
 
 </div>
 
@@ -65,17 +65,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><img src="https://github.com/dannygaray60.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dannygaray60/toziuha-night-oota"><b>dannygaray60/toziuha-night-oota</b></a> <sub>archived</sub><br><sub>Opensource Metroidvania inspired on Castlevania Order of Ecclesia</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">34</td>
+<td>GDScript</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><img src="https://github.com/Crdzbird.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Crdzbird/floaty_chathead"><b>Crdzbird/floaty&#95;chathead</b></a><br><sub>Flutter Plugin to create your own floating chathead</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><img src="https://github.com/dannygaray60.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dannygaray60/toziuha-night-oota"><b>dannygaray60/toziuha-night-oota</b></a> <sub>archived</sub><br><sub>Opensource Metroidvania inspired on Castlevania Order of Ecclesia</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">34</td>
-<td>GDScript</td>
 </tr>
 <tr>
 <td align="right">9</td>

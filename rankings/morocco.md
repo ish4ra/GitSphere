@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/MA.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/MA.json">JSON</a> |
 
 </div>
 
@@ -186,7 +186,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/geeksblabla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geeksblabla/awesome-morocco"><b>geeksblabla/awesome-morocco</b></a><br><sub>👩💻 🇲🇦List of awesome Moroccan things for developers 🇲🇦👨🏻💻</sub></td>
 <td align="right"><b>756</b></td>
-<td align="right">175</td>
+<td align="right">174</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -534,17 +534,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/yjose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yjose/input-otp-native"><b>yjose/input-otp-native</b></a><br><sub>🔐 OTP input for React Native/Expo App: unstyled, copy-paste examples, fully tested</sub></td>
+<td align="right"><b>287</b></td>
+<td align="right">16</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/amjarmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amjarmed/Awesome-AnyType-Resources"><b>amjarmed/Awesome-AnyType-Resources</b></a><br><sub>🎉 A curated collection of useful links, tutorials, and resources for the AnyType app – a knowledge management and orga…</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">13</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/yjose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yjose/input-otp-native"><b>yjose/input-otp-native</b></a><br><sub>🔐 OTP input for React Native/Expo App: unstyled, copy-paste examples, fully tested</sub></td>
-<td align="right"><b>286</b></td>
-<td align="right">16</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">76</td>

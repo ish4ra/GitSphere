@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/CY.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/CY.json">JSON</a> |
 
 </div>
 
@@ -291,7 +291,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/stachenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stachenov/quazip"><b>stachenov/quazip</b></a><br><sub>Qt/C++ wrapper over minizip</sub></td>
 <td align="right"><b>702</b></td>
-<td align="right">251</td>
+<td align="right">252</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/v4rl-ucy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/v4rl-ucy/ccm_slam"><b>v4rl-ucy/ccm&#95;slam</b></a><br><sub>CCM-SLAM: Robust and Efficient Centralized Collaborative Monocular SLAM for Robotic Teams</sub></td>
-<td align="right"><b>646</b></td>
+<td align="right"><b>647</b></td>
 <td align="right">111</td>
 <td>C++</td>
 </tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/qsecure-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qsecure-labs/overlord"><b>qsecure-labs/overlord</b></a><br><sub>Overlord - Red Teaming Infrastructure Automation</sub></td>
-<td align="right"><b>639</b></td>
+<td align="right"><b>638</b></td>
 <td align="right">78</td>
 <td>Python</td>
 </tr>
@@ -345,38 +345,38 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/opencobra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opencobra/cobrapy"><b>opencobra/cobrapy</b></a><br><sub>COBRApy is a package for constraint-based modeling of metabolic networks.</sub></td>
-<td align="right"><b>602</b></td>
-<td align="right">249</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/ef-themes"><b>protesilaos/ef-themes</b></a><br><sub>Colourful and legible themes for GNU Emacs</sub></td>
-<td align="right"><b>602</b></td>
+<td align="right"><b>605</b></td>
 <td align="right">34</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
+<td align="right">48</td>
+<td><img src="https://github.com/opencobra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opencobra/cobrapy"><b>opencobra/cobrapy</b></a><br><sub>COBRApy is a package for constraint-based modeling of metabolic networks.</sub></td>
+<td align="right"><b>603</b></td>
+<td align="right">251</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">49</td>
 <td><img src="https://github.com/dgutov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dgutov/robe"><b>dgutov/robe</b></a><br><sub>Code navigation, documentation lookup and completion for Ruby</sub></td>
-<td align="right"><b>587</b></td>
+<td align="right"><b>588</b></td>
 <td align="right">38</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/zakirullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirullin/tiny-compiler"><b>zakirullin/tiny-compiler</b></a><br><sub>A tiny compiler for a language featuring LL(2) grammar. With Lexer, Parser, ASM-like codegen and VM. Complex enough to…</sub></td>
-<td align="right"><b>580</b></td>
-<td align="right">44</td>
-<td>C</td>
+<td><img src="https://github.com/semver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semver/semver.org"><b>semver/semver.org</b></a><br><sub>Semantic Versioning spec and website</sub></td>
+<td align="right"><b>579</b></td>
+<td align="right">318</td>
+<td>SCSS</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/semver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semver/semver.org"><b>semver/semver.org</b></a><br><sub>Semantic Versioning spec and website</sub></td>
+<td><img src="https://github.com/zakirullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirullin/tiny-compiler"><b>zakirullin/tiny-compiler</b></a><br><sub>A tiny compiler for a language featuring LL(2) grammar. With Lexer, Parser, ASM-like codegen and VM. Complex enough to…</sub></td>
 <td align="right"><b>579</b></td>
-<td align="right">319</td>
-<td>SCSS</td>
+<td align="right">44</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">52</td>

@@ -1,8 +1,9 @@
 {
 "schemaVersion": 3,
 "country": {"code":"MW","name":"Malawi","slug":"malawi"},
-"count": 1,
+"count": 2,
 "repositories": [
-  {"id":"MDEwOlJlcG9zaXRvcnkyNDcyMzg2MDI=","name":"ngomile/anigrab","stars":133,"forks":24,"language":"JavaScript","license":"Unlicense","description":"Anime downloader that is fast and efficient","archived":false,"createdAt":"2020-03-14T08:21:05Z","pushedAt":"2025-02-17T07:08:16Z","owner":{"id":"MDQ6VXNlcjM5MTQ1MTI4","login":"ngomile","type":"User","name":"Noel Gomile","location":"Malawi"},"attribution":{"code":"MW","confidence":"high","evidence":"explicit-country"},"seenAt":"2026-12-08T02:26:38.555Z","verifiedAt":"2026-12-08T02:26:38.555Z","cycle":1,"revalidatedAt":"2026-12-08T02:26:38.555Z"}
+  {"id":"MDEwOlJlcG9zaXRvcnkyNDcyMzg2MDI=","name":"ngomile/anigrab","stars":134,"forks":24,"language":"JavaScript","license":"Unlicense","description":"Anime downloader that is fast and efficient","archived":false,"createdAt":"2020-03-14T08:21:05Z","pushedAt":"2025-02-17T07:08:16Z","owner":{"id":"MDQ6VXNlcjM5MTQ1MTI4","login":"ngomile","type":"User","name":"Noel Gomile","location":"Malawi"},"attribution":{"code":"MW","confidence":"high","evidence":"explicit-country"},"seenAt":"2026-12-11T09:44:45.072Z","verifiedAt":"2026-12-11T09:44:45.072Z","cycle":1,"revalidatedAt":"2026-12-11T09:44:45.072Z"},
+  {"id":"MDEwOlJlcG9zaXRvcnkxMTI2MjgzODg=","name":"creditdatamw/zerocell","stars":83,"forks":26,"language":"Java","license":"Apache-2.0","description":"Simple, efficient Excel to POJO library for Java","archived":false,"createdAt":"2017-11-30T15:35:00Z","pushedAt":"2024-12-12T12:31:05Z","owner":{"id":"MDEyOk9yZ2FuaXphdGlvbjExODg0NDA0","login":"creditdatamw","type":"Organization","name":"Credit Data CRB","location":"Blantyre, Malawi"},"attribution":{"code":"MW","confidence":"high","evidence":"explicit-country-with-place"},"seenAt":"2026-12-11T09:13:33.013Z","verifiedAt":"2026-12-11T09:13:33.013Z","cycle":1}
 ]
 }

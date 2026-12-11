@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 08 Dec 2026 | <a href="../data/CW.json">JSON</a> |
+| 🟡 Provisional | **4** | 09 Dec 2026 | <a href="../data/CW.json">JSON</a> |
 
 </div>
 

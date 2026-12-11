@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 08 Dec 2026 | <a href="../data/PF.json">JSON</a> |
+| 🟡 Provisional | **4** | 10 Dec 2026 | <a href="../data/PF.json">JSON</a> |
 
 </div>
 

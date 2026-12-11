@@ -160,7 +160,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/nick-vermeulen"><img src="https://avatars.githubusercontent.com/u/26499619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nick-vermeulen"><b>Nick</b></a><br><sub>&#64;nick-vermeulen · 3 followers</sub></td>
+<td><a href="https://github.com/nick-vermeulen"><img src="https://avatars.githubusercontent.com/u/26499619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nick-vermeulen"><b>Nick</b></a><br><sub>&#64;nick-vermeulen · 5 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">15</td>
 <td align="right">4</td>

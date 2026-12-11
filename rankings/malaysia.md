@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/MY.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/MY.json">JSON</a> |
 
 </div>
 
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/AnLinux-Adfree"><b>EXALAB/AnLinux-Adfree</b></a><br><sub>AnLinux, Ad free version.</sub></td>
-<td align="right"><b>633</b></td>
+<td align="right"><b>634</b></td>
 <td align="right">61</td>
 <td>Java</td>
 </tr>
@@ -326,7 +326,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/heiswayi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heiswayi/thinkspace"><b>heiswayi/thinkspace</b></a><br><sub>Just another minimalist Jekyll theme which designed for technical writing blog.</sub></td>
 <td align="right"><b>591</b></td>
-<td align="right">341</td>
+<td align="right">340</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/Amjad50.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Amjad50/plastic"><b>Amjad50/plastic</b></a><br><sub>NES emulator in rust with egui and TUI</sub></td>
-<td align="right"><b>588</b></td>
+<td align="right"><b>589</b></td>
 <td align="right">18</td>
 <td>Rust</td>
 </tr>
@@ -576,24 +576,24 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS5PKGTool"><b>pearlxcore/PS5PKGTool</b></a><br><sub>A Windows app for managing your PS5 dump and image collection, reading PS5 packages, and building or converting images.</sub></td>
+<td align="right"><b>314</b></td>
+<td align="right">30</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/xiesuichao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiesuichao/KLineView"><b>xiesuichao/KLineView</b></a><br><sub>Android股票走势图K线控件</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">72</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/AzimsTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzimsTech/Android_Hacking"><b>AzimsTech/Android&#95;Hacking</b></a><br><sub>All things Android &#124; Happy New Year 🎉 2026️⃣</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">46</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS5PKGTool"><b>pearlxcore/PS5PKGTool</b></a><br><sub>A Windows app for managing your PS5 dump and image collection, reading PS5 packages, and building or converting images.</sub></td>
-<td align="right"><b>313</b></td>
-<td align="right">30</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -640,7 +640,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/drshahizan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drshahizan/software-engineering"><b>drshahizan/software-engineering</b></a><br><sub>This course is designed to give students an introduction to an engineering approach in the development of high-quality…</sub></td>
-<td align="right"><b>288</b></td>
+<td align="right"><b>289</b></td>
 <td align="right">83</td>
 <td>HTML</td>
 </tr>
@@ -690,14 +690,14 @@
 <td align="right">96</td>
 <td><img src="https://github.com/orchestral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orchestral/testbench-core"><b>orchestral/testbench-core</b></a><br><sub>The Testing Framework for Laravel Development</sub></td>
 <td align="right"><b>273</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/eman1000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eman1000/TaxiApp"><b>eman1000/TaxiApp</b></a></td>
 <td align="right"><b>271</b></td>
-<td align="right">217</td>
+<td align="right">216</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -716,10 +716,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/katiehuangx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/katiehuangx/Portfolio-Guide"><b>katiehuangx/Portfolio-Guide</b></a><br><sub>A guide and summary to my projects and case studies.</sub></td>
-<td align="right"><b>268</b></td>
-<td align="right">100</td>
-<td>—</td>
+<td><img src="https://github.com/l33tdawg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l33tdawg/sage"><b>l33tdawg/sage</b></a><br><sub>(S)AGE - (Sovereign) Agent Governed Experience</sub></td>
+<td align="right"><b>269</b></td>
+<td align="right">30</td>
+<td>Go</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 268 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 269 stars; 150 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

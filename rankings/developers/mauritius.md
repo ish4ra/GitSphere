@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **407** | 03 Dec 2026 | <a href="../../data/developers/MU.json">JSON</a> |
+| 🟡 Provisional | **407** | 04 Dec 2026 | <a href="../../data/developers/MU.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Abdur-rahmaanJ"><img src="https://avatars.githubusercontent.com/u/22630684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdur-rahmaanJ"><b>Abdur-Rahmaan Janhangeer</b></a><br><sub>&#64;Abdur-rahmaanJ</sub></td>
-<td align="right"><b>723</b></td>
+<td align="right"><b>726</b></td>
 <td align="right">455</td>
 <td><sub>Mauritius</sub></td>
 </tr>

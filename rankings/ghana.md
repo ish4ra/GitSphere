@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/kossisoroyce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kossisoroyce/timber"><b>kossisoroyce/timber</b></a><br><sub>Ollama for classical ML models. AOT compiler that turns XGBoost, LightGBM, scikit-learn, CatBoost &amp; ONNX models into na…</sub></td>
-<td align="right"><b>692</b></td>
+<td align="right"><b>693</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Ahurein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahurein/rein_player"><b>Ahurein/rein&#95;player</b></a><br><sub>A fast and intuitive video player with a clean UI, inspired by PotPlayer, designed for Linux and macOS.</sub></td>
-<td align="right"><b>280</b></td>
-<td align="right">16</td>
+<td align="right"><b>286</b></td>
+<td align="right">17</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -318,15 +318,15 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/Tech-Watt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tech-Watt/YOUTUBE-TUTORIAL-CODES"><b>Tech-Watt/YOUTUBE-TUTORIAL-CODES</b></a><br><sub>How to Use the Repository You can browse the code for each playlist and episode by navigating to the corresponding fold…</sub></td>
-<td align="right"><b>97</b></td>
+<td align="right"><b>98</b></td>
 <td align="right">47</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/mesrenyamedogbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesrenyamedogbe/made-in-ghana"><b>mesrenyamedogbe/made-in-ghana</b></a><br><sub>A curated awesome list of tech folks, resources, communities and more by Ghanaians.</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">39</td>
+<td align="right"><b>98</b></td>
+<td align="right">38</td>
 <td>—</td>
 </tr>
 <tr>

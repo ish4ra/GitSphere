@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 03 Dec 2026 | <a href="../../data/developers/GN.json">JSON</a> |
+| 🟡 Provisional | **399** | 04 Dec 2026 | <a href="../../data/developers/GN.json">JSON</a> |
 
 </div>
 
@@ -641,7 +641,7 @@
 <td align="right">89</td>
 <td><a href="https://github.com/ftd6435"><img src="https://avatars.githubusercontent.com/u/89343482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ftd6435"><b>Pathé PK Diallo</b></a><br><sub>&#64;ftd6435</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><sub>Guinea</sub></td>
 </tr>
 <tr>

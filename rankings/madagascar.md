@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/fetrarij.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fetrarij/ngx-daterangepicker-material"><b>fetrarij/ngx-daterangepicker-material</b></a><br><sub>Date range picker for Angular 16-22. Predefined ranges, time picker, Material look. Works with standalone, SSR and zone…</sub></td>
-<td align="right"><b>253</b></td>
+<td align="right"><b>252</b></td>
 <td align="right">256</td>
 <td>TypeScript</td>
 </tr>

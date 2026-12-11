@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 08 Dec 2026 | <a href="../data/MC.json">JSON</a> |
+| 🟡 Provisional | **7** | 10 Dec 2026 | <a href="../data/MC.json">JSON</a> |
 
 </div>
 
@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/mortii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mortii/anki-morphs"><b>mortii/anki-morphs</b></a> <sub>archived</sub><br><sub>A MorphMan fork rebuilt from the ground up with a focus on simplicity, performance, and a codebase with minimal technic…</sub></td>
 <td align="right"><b>131</b></td>
-<td align="right">25</td>
+<td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>

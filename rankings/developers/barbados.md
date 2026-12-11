@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **367** | 03 Dec 2026 | <a href="../../data/developers/BB.json">JSON</a> |
+| 🟡 Provisional | **367** | 04 Dec 2026 | <a href="../../data/developers/BB.json">JSON</a> |
 
 </div>
 
@@ -1024,44 +1024,44 @@
 </tr>
 <tr>
 <td align="right">144</td>
+<td><a href="https://github.com/selbourne-web"><img src="https://avatars.githubusercontent.com/u/263088014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selbourne-web"><b>Scott G</b></a><br><sub>&#64;selbourne-web</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">15</td>
+<td><sub>Barbados</sub></td>
+</tr>
+<tr>
+<td align="right">145</td>
 <td><a href="https://github.com/amelia188"><img src="https://avatars.githubusercontent.com/u/36157150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amelia188"><b>Amelia</b></a><br><sub>&#64;amelia188</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">145</td>
+<td align="right">146</td>
 <td><a href="https://github.com/dreameromari"><img src="https://avatars.githubusercontent.com/u/57040250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dreameromari"><b>Damar</b></a><br><sub>&#64;dreameromari</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">146</td>
+<td align="right">147</td>
 <td><a href="https://github.com/Ogdirdy"><img src="https://avatars.githubusercontent.com/u/105475768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ogdirdy"><b>Deron Barker</b></a><br><sub>&#64;Ogdirdy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">147</td>
+<td align="right">148</td>
 <td><a href="https://github.com/badtothebone430"><img src="https://avatars.githubusercontent.com/u/193335288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badtothebone430"><b>Loki Clarke</b></a><br><sub>&#64;badtothebone430</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">148</td>
+<td align="right">149</td>
 <td><a href="https://github.com/HubHermit"><img src="https://avatars.githubusercontent.com/u/47014505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HubHermit"><b>HubHermit</b></a><br><sub>&#64;HubHermit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">149</td>
-<td><a href="https://github.com/selbourne-web"><img src="https://avatars.githubusercontent.com/u/263088014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selbourne-web"><b>Scott G</b></a><br><sub>&#64;selbourne-web</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">12</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
@@ -2599,7 +2599,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 367 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 17 of 20 in round 1.
+- **Location discovery:** term 20 of 20 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

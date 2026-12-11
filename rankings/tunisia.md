@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ahmedmani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedmani/pairipfix"><b>ahmedmani/pairipfix</b></a><br><sub>A simple LSPosed module to bypass signature checks for apks installed from outside google play</sub></td>
-<td align="right"><b>732</b></td>
+<td align="right"><b>739</b></td>
 <td align="right">56</td>
 <td>Java</td>
 </tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/hamedbaatour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hamedbaatour/minimus"><b>hamedbaatour/minimus</b></a><br><sub>🌦️ A fully featured production ready Angular weather app (tutorial)</sub></td>
-<td align="right"><b>629</b></td>
+<td align="right"><b>630</b></td>
 <td align="right">327</td>
 <td>HTML</td>
 </tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/BetterViewer"><b>Ademking/BetterViewer</b></a><br><sub>A fast image viewer and editor for your browser and desktop</sub></td>
-<td align="right"><b>586</b></td>
+<td align="right"><b>588</b></td>
 <td align="right">32</td>
 <td>TypeScript</td>
 </tr>
@@ -297,7 +297,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/Loukious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loukious/TikTokStreamKeyGenerator"><b>Loukious/TikTokStreamKeyGenerator</b></a><br><sub>TikTok Live Stream Key Generator for OBS Studio</sub></td>
-<td align="right"><b>298</b></td>
+<td align="right"><b>299</b></td>
 <td align="right">76</td>
 <td>Python</td>
 </tr>
@@ -457,171 +457,171 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/node-api-postgres"><b>JawherKl/node-api-postgres</b></a><br><sub>This is a modern RESTful API built with Node.js and Express, designed to interact with a PostgreSQL database.</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">46</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/use-nemo"><b>Ademking/use-nemo</b></a><br><sub>Custom React directives</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/quasar"><b>Cyb0r9/quasar</b></a><br><sub>Quasar : An Information Gathering Framework For Lazy Penetration Testers</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">48</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/Card-Game-Animation"><b>MohamedRejeb/Card-Game-Animation</b></a><br><sub>Sample card game app made using Jetpack Compose. Contains some complex animations.</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">12</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/mn-youssef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mn-youssef/state-municipality-tunisia"><b>mn-youssef/state-municipality-tunisia</b></a></td>
 <td align="right"><b>163</b></td>
 <td align="right">55</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/turbopape.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turbopape/postagga"><b>turbopape/postagga</b></a><br><sub>A Library to parse natural language in pure Clojure and ClojureScript</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">15</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/thevpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thevpc/nuts"><b>thevpc/nuts</b></a><br><sub>Nuts Java Package Manager</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">7</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/medyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyas/flutter_qiblah"><b>medyas/flutter&#95;qiblah</b></a><br><sub>Flutter Qiblah is a plugin that allows you to display Qiblah direction in you app with support for both Android and iOS.</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">107</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/how"><b>Ademking/how</b></a><br><sub>Terminal assistant generating accurate shell commands</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/youssefbrr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youssefbrr/self-hosted-runner"><b>youssefbrr/self-hosted-runner</b></a><br><sub>Dockerized solution for setting up a self-hosted GitHub Actions runner. Easily deploy and scale your runners using Dock…</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">53</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/abdennour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdennour/certified-kubernetes-security-specialist"><b>abdennour/certified-kubernetes-security-specialist</b></a><br><sub>References for CKS Exam Objectives - Certified Kubernetes Security Specialist</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">61</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/flutter_overlay_window"><b>X-SLAYER/flutter&#95;overlay&#95;window</b></a><br><sub>Flutter plugin for displaying flutter app over other apps on the screen</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">200</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/turbopape.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turbopape/scheje"><b>turbopape/scheje</b></a><br><sub>A little scheme implementation on top of Clojure</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">11</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/mal1k-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mal1k-me/bunny-cdn-drm-video-dl"><b>mal1k-me/bunny-cdn-drm-video-dl</b></a> <sub>archived</sub><br><sub>A Python tool to download Bunny CDN&#39;s &quot;DRM&quot; videos using yt-dlp</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">42</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/blaiti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blaiti/Wallety"><b>blaiti/Wallety</b></a><br><sub>Wallety is a budget tracker for personal finance and budget planning.</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">29</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/mohamedHassanKa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamedHassanKa/ProductAppCourse"><b>mohamedHassanKa/ProductAppCourse</b></a><br><sub>Flutter — Firebase FireStore CRUD Operations Using Provider</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">49</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/medahmedkrichen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medahmedkrichen/ViDubb"><b>medahmedkrichen/ViDubb</b></a><br><sub>AI Video dubbing / dubber / Video dubbing / AI dubbing AI 視訊配音</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">39</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/salvia-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salvia-kit/svelte-dashboards"><b>salvia-kit/svelte-dashboards</b></a><br><sub>Salvia-kit Svelte dashboards templates</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">22</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/mn-youssef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mn-youssef/tn-municipality-api"><b>mn-youssef/tn-municipality-api</b></a></td>
 <td align="right"><b>141</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/koukicons_flutter"><b>Ademking/koukicons&#95;flutter</b></a><br><sub>🍪 Colorful Icons for your Flutter App</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">27</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/salvia-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salvia-kit/next-dashboards"><b>salvia-kit/next-dashboards</b></a><br><sub>Salvia-kit Next.js dashboards templates</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">41</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/MakerLabTunisia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MakerLabTunisia/CARVER_X5"><b>MakerLabTunisia/CARVER&#95;X5</b></a><br><sub>CARVER X5 is an OpenSourceHarware 5 Axis CNC Carving Machine - by MakerLabTunisia</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">36</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/FirasLatrech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FirasLatrech/reqlog"><b>FirasLatrech/reqlog</b></a></td>
 <td align="right"><b>137</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/svdwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/svdwi/OSWE-Labs-Poc"><b>svdwi/OSWE-Labs-Poc</b></a><br><sub>Dockerized labs For Web Expert (OSWE) certification. Preparation for coming AWAE Training ...</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">27</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/node-api-postgres"><b>JawherKl/node-api-postgres</b></a><br><sub>This is a modern RESTful API built with Node.js and Express, designed to interact with a PostgreSQL database.</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">41</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">87</td>

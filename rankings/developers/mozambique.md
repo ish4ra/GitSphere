@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **404** | 03 Dec 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
+| 🟡 Provisional | **404** | 04 Dec 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
 
 </div>
 
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/kelven939"><img src="https://avatars.githubusercontent.com/u/112175768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kelven939"><b>Kelven Bruno Carlos Lopes Bulha (KB)</b></a><br><sub>&#64;kelven939</sub></td>
-<td align="right"><b>163</b></td>
+<td align="right"><b>166</b></td>
 <td align="right">43</td>
 <td><sub>Beira, Sofala, Mozambique</sub></td>
 </tr>
@@ -478,17 +478,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/Edsonjorgef1"><img src="https://avatars.githubusercontent.com/u/22245869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edsonjorgef1"><b>Edson Jorge Francisco</b></a><br><sub>&#64;Edsonjorgef1</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">201</td>
-<td><sub>Mozambique, Sofala, Beira</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/mundinho340"><img src="https://avatars.githubusercontent.com/u/72931424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mundinho340"><b>Raimundo Chigarisso</b></a><br><sub>&#64;mundinho340</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">47</td>
 <td><sub>maputo, mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/Edsonjorgef1"><img src="https://avatars.githubusercontent.com/u/22245869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edsonjorgef1"><b>Edson Jorge Francisco</b></a><br><sub>&#64;Edsonjorgef1</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">201</td>
+<td><sub>Mozambique, Sofala, Beira</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -527,17 +527,17 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/Keviin725"><img src="https://avatars.githubusercontent.com/u/72518473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Keviin725"><b>Kevin Machava</b></a><br><sub>&#64;Keviin725</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">23</td>
+<td><sub>Maputo, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/KevenGoncalves"><img src="https://avatars.githubusercontent.com/u/80492657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevenGoncalves"><b>Keven Gonçalves</b></a><br><sub>&#64;KevenGoncalves</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">84</td>
 <td><sub>Beira, Sofala, Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/Keviin725"><img src="https://avatars.githubusercontent.com/u/72518473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Keviin725"><b>Kevin Machava</b></a><br><sub>&#64;Keviin725</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">23</td>
-<td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -597,42 +597,42 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/OSVALDOJEQUE"><img src="https://avatars.githubusercontent.com/u/44497540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OSVALDOJEQUE"><b>Osvaldo Jeque</b></a><br><sub>&#64;OSVALDOJEQUE</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">6</td>
-<td><sub>Maputo, Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/Eleuterio258"><img src="https://avatars.githubusercontent.com/u/7691358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eleuterio258"><b>Eleuterio Fulaho Notico</b></a><br><sub>&#64;Eleuterio258</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">177</td>
 <td><sub>Mozambique, Maputo</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/allanShady"><img src="https://avatars.githubusercontent.com/u/18285082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allanShady"><b>Allan Camilo</b></a><br><sub>&#64;allanShady</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">100</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/ctivir"><img src="https://avatars.githubusercontent.com/u/14822477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ctivir"><b>&#64;jaguar</b></a><br><sub>&#64;ctivir</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">65</td>
 <td><sub>Matola, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/BelmiroMungoi"><img src="https://avatars.githubusercontent.com/u/56709665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BelmiroMungoi"><b>Belmiro Mungoi</b></a><br><sub>&#64;BelmiroMungoi</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">37</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/mohammadfaizalabdul"><img src="https://avatars.githubusercontent.com/u/97970232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammadfaizalabdul"><b>Mohammad Madjide</b></a><br><sub>&#64;mohammadfaizalabdul</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">6</td>
+<td><sub>Maputo, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/OSVALDOJEQUE"><img src="https://avatars.githubusercontent.com/u/44497540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OSVALDOJEQUE"><b>Osvaldo Jeque</b></a><br><sub>&#64;OSVALDOJEQUE</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">6</td>
 <td><sub>Maputo, Mozambique</sub></td>
@@ -690,7 +690,7 @@
 <td align="right">96</td>
 <td><a href="https://github.com/CesarinoNhabangue"><img src="https://avatars.githubusercontent.com/u/145037953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CesarinoNhabangue"><b>Cesarino Teodoro Nhabangue Júnior</b></a><br><sub>&#64;CesarinoNhabangue</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
@@ -737,17 +737,17 @@
 </tr>
 <tr>
 <td align="right">103</td>
-<td><a href="https://github.com/antonio-macave"><img src="https://avatars.githubusercontent.com/u/18216969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonio-macave"><b>António Macave</b></a><br><sub>&#64;antonio-macave</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">11</td>
-<td><sub>Maputo, Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">104</td>
 <td><a href="https://github.com/AnisioMandlate"><img src="https://avatars.githubusercontent.com/u/48864686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnisioMandlate"><b>Anisio Mandlate</b></a><br><sub>&#64;AnisioMandlate</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">9</td>
 <td><sub>Maputo, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">104</td>
+<td><a href="https://github.com/AloneBasilio"><img src="https://avatars.githubusercontent.com/u/95770422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AloneBasilio"><b>Alone Basilio</b></a><br><sub>&#64;AloneBasilio</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">13</td>
+<td><sub>Mozambique, Maputo</sub></td>
 </tr>
 <tr>
 <td align="right">105</td>
@@ -758,66 +758,66 @@
 </tr>
 <tr>
 <td align="right">106</td>
+<td><a href="https://github.com/antonio-macave"><img src="https://avatars.githubusercontent.com/u/18216969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonio-macave"><b>António Macave</b></a><br><sub>&#64;antonio-macave</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">11</td>
+<td><sub>Maputo, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">107</td>
 <td><a href="https://github.com/fausto-machava"><img src="https://avatars.githubusercontent.com/u/54272000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fausto-machava"><b>Fausto Machava</b></a><br><sub>&#64;fausto-machava</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">45</td>
 <td><sub>Maputo - Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><a href="https://github.com/allen-21"><img src="https://avatars.githubusercontent.com/u/77080274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allen-21"><b>Anibal Valter Muchanga</b></a><br><sub>&#64;allen-21</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">25</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">108</td>
+<td align="right">109</td>
 <td><a href="https://github.com/miltonmaleiane"><img src="https://avatars.githubusercontent.com/u/52857132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miltonmaleiane"><b>Milton Maleiane Júnior</b></a><br><sub>&#64;miltonmaleiane</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">15</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">109</td>
+<td align="right">110</td>
 <td><a href="https://github.com/Mario-mutondo"><img src="https://avatars.githubusercontent.com/u/74879760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mario-mutondo"><b>Mário Mutondo</b></a><br><sub>&#64;Mario-mutondo</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">6</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">110</td>
+<td align="right">111</td>
 <td><a href="https://github.com/6kenji"><img src="https://avatars.githubusercontent.com/u/88678823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/6kenji"><b>Khalidy Ibraimo Safar</b></a><br><sub>&#64;6kenji</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">9</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><a href="https://github.com/KainNhantumbo"><img src="https://avatars.githubusercontent.com/u/94811573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KainNhantumbo"><b>Ubelloch</b></a><br><sub>&#64;KainNhantumbo</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">48</td>
 <td><sub>Mozambique, Maputo</sub></td>
 </tr>
 <tr>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><a href="https://github.com/edsontomas54"><img src="https://avatars.githubusercontent.com/u/75451793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edsontomas54"><b>Edson Tomas</b></a><br><sub>&#64;edsontomas54</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">27</td>
 <td><sub>Mozambique, Maputo</sub></td>
 </tr>
 <tr>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><a href="https://github.com/FilipeMangue"><img src="https://avatars.githubusercontent.com/u/43821186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FilipeMangue"><b>Filipe Mangue</b></a><br><sub>&#64;FilipeMangue</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">14</td>
 <td><sub>Maputo, Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/AloneBasilio"><img src="https://avatars.githubusercontent.com/u/95770422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AloneBasilio"><b>Alone Basilio</b></a><br><sub>&#64;AloneBasilio</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">13</td>
-<td><sub>Mozambique, Maputo</sub></td>
 </tr>
 <tr>
 <td align="right">115</td>
@@ -1019,43 +1019,43 @@
 <td align="right">143</td>
 <td><a href="https://github.com/Delson24"><img src="https://avatars.githubusercontent.com/u/226465610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Delson24"><b>Delson Mafumo</b></a><br><sub>&#64;Delson24</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><sub>Mozambique, Maputo</sub></td>
 </tr>
 <tr>
 <td align="right">144</td>
+<td><a href="https://github.com/nelsonluismussa"><img src="https://avatars.githubusercontent.com/u/74419469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nelsonluismussa"><b>Nelson L.Mussa</b></a><br><sub>&#64;nelsonluismussa</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">13</td>
+<td><sub>Mozambique/Nampula</sub></td>
+</tr>
+<tr>
+<td align="right">145</td>
 <td><a href="https://github.com/anselmonhamage"><img src="https://avatars.githubusercontent.com/u/161167335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anselmonhamage"><b>Anselmo Nhamage</b></a><br><sub>&#64;anselmonhamage</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">8</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">145</td>
+<td align="right">146</td>
 <td><a href="https://github.com/nakatsinho"><img src="https://avatars.githubusercontent.com/u/54830544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nakatsinho"><b>Kelton M. Cumbe</b></a><br><sub>&#64;nakatsinho</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">54</td>
 <td><sub>Maputo - Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">146</td>
+<td align="right">147</td>
 <td><a href="https://github.com/felizardochirindja"><img src="https://avatars.githubusercontent.com/u/81972253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felizardochirindja"><b>Felizardo Chirindja</b></a><br><sub>&#64;felizardochirindja</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">42</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">147</td>
+<td align="right">148</td>
 <td><a href="https://github.com/hidelgionovela"><img src="https://avatars.githubusercontent.com/u/89780156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hidelgionovela"><b>Hidélgio9La</b></a><br><sub>&#64;hidelgionovela</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">34</td>
 <td><sub>Maputo, Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">148</td>
-<td><a href="https://github.com/nelsonluismussa"><img src="https://avatars.githubusercontent.com/u/74419469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nelsonluismussa"><b>Nelson L.Mussa</b></a><br><sub>&#64;nelsonluismussa</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">13</td>
-<td><sub>Mozambique/Nampula</sub></td>
 </tr>
 <tr>
 <td align="right">149</td>
@@ -1075,7 +1075,7 @@
 <td align="right">151</td>
 <td><a href="https://github.com/restenPiz"><img src="https://avatars.githubusercontent.com/u/99766054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/restenPiz"><b>Mauro Peniel</b></a><br><sub>&#64;restenPiz</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><sub>Beira, Mozambique</sub></td>
 </tr>
 <tr>
@@ -1115,38 +1115,38 @@
 </tr>
 <tr>
 <td align="right">157</td>
-<td><a href="https://github.com/Devmassalane08"><img src="https://avatars.githubusercontent.com/u/95737858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Devmassalane08"><b>Fernão Massalane</b></a><br><sub>&#64;Devmassalane08</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">9</td>
-<td><sub>Mozambique - Maputo city</sub></td>
-</tr>
-<tr>
-<td align="right">158</td>
 <td><a href="https://github.com/GildoParuque"><img src="https://avatars.githubusercontent.com/u/76938257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GildoParuque"><b>Gildo Ernesto Paruque</b></a><br><sub>&#64;GildoParuque</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">28</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">159</td>
+<td align="right">158</td>
 <td><a href="https://github.com/Eddy-Nhabinde"><img src="https://avatars.githubusercontent.com/u/91953966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eddy-Nhabinde"><b>Edmilson Nhabinde</b></a><br><sub>&#64;Eddy-Nhabinde</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">21</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">160</td>
+<td align="right">159</td>
 <td><a href="https://github.com/NaumTinga"><img src="https://avatars.githubusercontent.com/u/53570550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NaumTinga"><b>Naum Tinga</b></a><br><sub>&#64;NaumTinga</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">20</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">161</td>
+<td align="right">160</td>
 <td><a href="https://github.com/MarcosHigildo-hub"><img src="https://avatars.githubusercontent.com/u/217387331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcosHigildo-hub"><b>Marcos Higildo</b></a><br><sub>&#64;MarcosHigildo-hub</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">16</td>
 <td><sub>Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">161</td>
+<td><a href="https://github.com/Devmassalane08"><img src="https://avatars.githubusercontent.com/u/95737858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Devmassalane08"><b>Fernão Massalane</b></a><br><sub>&#64;Devmassalane08</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">9</td>
+<td><sub>Mozambique - Maputo city</sub></td>
 </tr>
 <tr>
 <td align="right">162</td>
@@ -1390,7 +1390,7 @@
 <td align="right">196</td>
 <td><a href="https://github.com/EufrasioJoao"><img src="https://avatars.githubusercontent.com/u/93527357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EufrasioJoao"><b>Eufrásio Jaime</b></a><br><sub>&#64;EufrasioJoao</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
@@ -1801,17 +1801,17 @@
 </tr>
 <tr>
 <td align="right">255</td>
+<td><a href="https://github.com/DinisM02"><img src="https://avatars.githubusercontent.com/u/88609678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DinisM02"><b>Dinis Matavele</b></a><br><sub>&#64;DinisM02</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">15</td>
+<td><sub>Maputo, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">256</td>
 <td><a href="https://github.com/Joao-Roberto13"><img src="https://avatars.githubusercontent.com/u/102825372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joao-Roberto13"><b>Joao-Roberto13</b></a><br><sub>&#64;Joao-Roberto13</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">15</td>
 <td><sub>Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">256</td>
-<td><a href="https://github.com/DinisM02"><img src="https://avatars.githubusercontent.com/u/88609678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DinisM02"><b>Dinis Matavele</b></a><br><sub>&#64;DinisM02</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">14</td>
-<td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">257</td>
@@ -2111,7 +2111,7 @@
 <td align="right">299</td>
 <td><a href="https://github.com/EstandarMustaq"><img src="https://avatars.githubusercontent.com/u/143508382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EstandarMustaq"><b>Estandar</b></a><br><sub>&#64;EstandarMustaq</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
@@ -2130,17 +2130,17 @@
 </tr>
 <tr>
 <td align="right">302</td>
+<td><a href="https://github.com/Lenox8"><img src="https://avatars.githubusercontent.com/u/168176002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lenox8"><b>Lenox</b></a><br><sub>&#64;Lenox8</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">20</td>
+<td><sub>Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">303</td>
 <td><a href="https://github.com/victorlanga348"><img src="https://avatars.githubusercontent.com/u/216043703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victorlanga348"><b>Victor Langa</b></a><br><sub>&#64;victorlanga348</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">20</td>
 <td><sub>Maputo, Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">303</td>
-<td><a href="https://github.com/Lenox8"><img src="https://avatars.githubusercontent.com/u/168176002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lenox8"><b>Lenox</b></a><br><sub>&#64;Lenox8</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">19</td>
-<td><sub>Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">304</td>
@@ -2249,24 +2249,24 @@
 </tr>
 <tr>
 <td align="right">319</td>
-<td><a href="https://github.com/ClesioAbner"><img src="https://avatars.githubusercontent.com/u/179208196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ClesioAbner"><b>Clesio Abner</b></a><br><sub>&#64;ClesioAbner</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td><sub>Maouto,Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">320</td>
 <td><a href="https://github.com/6Kazer"><img src="https://avatars.githubusercontent.com/u/168561592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/6Kazer"><b>Eros Kaioh</b></a><br><sub>&#64;6Kazer</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">321</td>
+<td align="right">320</td>
 <td><a href="https://github.com/aquelegajodotchunga"><img src="https://avatars.githubusercontent.com/u/66444571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aquelegajodotchunga"><b>Maxwell Eduardo Rayce</b></a><br><sub>&#64;aquelegajodotchunga</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Beira, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">321</td>
+<td><a href="https://github.com/ClesioAbner"><img src="https://avatars.githubusercontent.com/u/179208196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ClesioAbner"><b>Clesio Abner</b></a><br><sub>&#64;ClesioAbner</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">5</td>
+<td><sub>Maouto,Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">322</td>
@@ -2412,7 +2412,7 @@
 <td align="right">342</td>
 <td><a href="https://github.com/Jose-Macondzo"><img src="https://avatars.githubusercontent.com/u/222790146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jose-Macondzo"><b>José Albino Macondzo</b></a><br><sub>&#64;Jose-Macondzo</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">2</td>
+<td align="right">3</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
@@ -2599,140 +2599,140 @@
 </tr>
 <tr>
 <td align="right">369</td>
-<td><a href="https://github.com/felizardolmatola"><img src="https://avatars.githubusercontent.com/u/301416196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felizardolmatola"><b>felizardomatola</b></a><br><sub>&#64;felizardolmatola</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">370</td>
 <td><a href="https://github.com/florencionhassengo"><img src="https://avatars.githubusercontent.com/u/201960128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florencionhassengo"><b>Florencio Nhassengo</b></a><br><sub>&#64;florencionhassengo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">371</td>
+<td align="right">370</td>
 <td><a href="https://github.com/arsenio123"><img src="https://avatars.githubusercontent.com/u/12953154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsenio123"><b>Arsenio Jeronimo Malagueta</b></a><br><sub>&#64;arsenio123</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">372</td>
+<td align="right">371</td>
 <td><a href="https://github.com/eliasfcossa567"><img src="https://avatars.githubusercontent.com/u/184945215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliasfcossa567"><b>Elias F. Cossa Jr</b></a><br><sub>&#64;eliasfcossa567</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">373</td>
+<td align="right">372</td>
 <td><a href="https://github.com/frankdamii"><img src="https://avatars.githubusercontent.com/u/110171878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frankdamii"><b>Francisco Severino Engonga</b></a><br><sub>&#64;frankdamii</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">374</td>
+<td align="right">373</td>
 <td><a href="https://github.com/ignelpc"><img src="https://avatars.githubusercontent.com/u/68736927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ignelpc"><b>Ignel Constantino</b></a><br><sub>&#64;ignelpc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Beira, Sofala - Mozambique.</sub></td>
 </tr>
 <tr>
-<td align="right">375</td>
+<td align="right">374</td>
 <td><a href="https://github.com/lazarothehuman"><img src="https://avatars.githubusercontent.com/u/32665277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazarothehuman"><b>Lazaro Sebastiao Mathe Junior</b></a><br><sub>&#64;lazarothehuman</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">376</td>
+<td align="right">375</td>
 <td><a href="https://github.com/arlindotech"><img src="https://avatars.githubusercontent.com/u/284411574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arlindotech"><b>Arlindo Mucamuene</b></a><br><sub>&#64;arlindotech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Nampula, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">377</td>
+<td align="right">376</td>
 <td><a href="https://github.com/DIONISIOPRO"><img src="https://avatars.githubusercontent.com/u/78818106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DIONISIOPRO"><b>DIONISIOPRO</b></a><br><sub>&#64;DIONISIOPRO</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">378</td>
+<td align="right">377</td>
 <td><a href="https://github.com/edson-novela"><img src="https://avatars.githubusercontent.com/u/40247233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edson-novela"><b>Edson Novela</b></a><br><sub>&#64;edson-novela</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">379</td>
+<td align="right">378</td>
 <td><a href="https://github.com/esperancapinoca"><img src="https://avatars.githubusercontent.com/u/204453682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esperancapinoca"><b>Esperanca Pinoca</b></a><br><sub>&#64;esperancapinoca</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Mozambique, Maputo</sub></td>
 </tr>
 <tr>
-<td align="right">380</td>
+<td align="right">379</td>
 <td><a href="https://github.com/izildomulima"><img src="https://avatars.githubusercontent.com/u/117731980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izildomulima"><b>IZILDO MULIMA</b></a><br><sub>&#64;izildomulima</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>MABOTE, INHAMBANE, MOÇAMBIQUE</sub></td>
 </tr>
 <tr>
-<td align="right">381</td>
+<td align="right">380</td>
 <td><a href="https://github.com/Jossaral"><img src="https://avatars.githubusercontent.com/u/176911659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jossaral"><b>Jossara</b></a><br><sub>&#64;Jossaral</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">382</td>
+<td align="right">381</td>
 <td><a href="https://github.com/AMUCAMUENE2023"><img src="https://avatars.githubusercontent.com/u/188710798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AMUCAMUENE2023"><b>Arlindo M. J. Mucamuene</b></a><br><sub>&#64;AMUCAMUENE2023</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">383</td>
+<td align="right">382</td>
 <td><a href="https://github.com/Eccleston00"><img src="https://avatars.githubusercontent.com/u/209497435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eccleston00"><b>Eccleston macuiane</b></a><br><sub>&#64;Eccleston00</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">384</td>
+<td align="right">383</td>
 <td><a href="https://github.com/ElisioMassango"><img src="https://avatars.githubusercontent.com/u/78858499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElisioMassango"><b>Elisio Massango</b></a><br><sub>&#64;ElisioMassango</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Maputo,Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">385</td>
+<td align="right">384</td>
 <td><a href="https://github.com/innovaanpl-commits"><img src="https://avatars.githubusercontent.com/u/277979036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innovaanpl-commits"><b>Eliezer Garcia Avelino</b></a><br><sub>&#64;innovaanpl-commits</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">386</td>
+<td align="right">385</td>
 <td><a href="https://github.com/Alvaro-Massingue"><img src="https://avatars.githubusercontent.com/u/163403305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alvaro-Massingue"><b>Alvaro Massingue</b></a><br><sub>&#64;Alvaro-Massingue</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Maputo-Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">387</td>
+<td align="right">386</td>
 <td><a href="https://github.com/amademarquessabite0-cmyk"><img src="https://avatars.githubusercontent.com/u/258467608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amademarquessabite0-cmyk"><b>Chuilyrics</b></a><br><sub>&#64;amademarquessabite0-cmyk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Pemba-Cabo Delgado- Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">388</td>
+<td align="right">387</td>
 <td><a href="https://github.com/AnacletoGit"><img src="https://avatars.githubusercontent.com/u/20360517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnacletoGit"><b>Anacleto Machava</b></a><br><sub>&#64;AnacletoGit</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">388</td>
+<td><a href="https://github.com/felizardolmatola"><img src="https://avatars.githubusercontent.com/u/301416196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felizardolmatola"><b>felizardomatola</b></a><br><sub>&#64;felizardolmatola</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Mozambique</sub></td>

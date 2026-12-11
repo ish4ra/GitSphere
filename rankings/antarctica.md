@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/main"><b>ublue-os/main</b></a><br><sub>OCI base images of Fedora with batteries included</sub></td>
-<td align="right"><b>707</b></td>
+<td align="right"><b>708</b></td>
 <td align="right">87</td>
 <td>Just</td>
 </tr>
@@ -165,7 +165,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/ucore"><b>ublue-os/ucore</b></a><br><sub>An OCI base image of Fedora CoreOS with batteries included</sub></td>
 <td align="right"><b>705</b></td>
-<td align="right">64</td>
+<td align="right">63</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -317,29 +317,29 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/BlueMystical.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlueMystical/EDHM_UI"><b>BlueMystical/EDHM&#95;UI</b></a><br><sub>User Interface for EDHM mod (Elite Dangerous)</sub></td>
+<td align="right"><b>289</b></td>
+<td align="right">25</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/AutoBuildMarlin"><b>MarlinFirmware/AutoBuildMarlin</b></a><br><sub>Visual Studio Code extension to more easily build Marlin Firmware</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">70</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><img src="https://github.com/BlueMystical.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlueMystical/EDHM_UI"><b>BlueMystical/EDHM&#95;UI</b></a><br><sub>User Interface for EDHM mod (Elite Dangerous)</sub></td>
-<td align="right"><b>284</b></td>
-<td align="right">25</td>
-<td>C#</td>
-</tr>
-<tr>
 <td align="right">45</td>
 <td><img src="https://github.com/thongtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thongtech/go-legacy-win7"><b>thongtech/go-legacy-win7</b></a><br><sub>Go programming language with Windows 7/8/8.1, early Windows 10 and Server 2008 R2/2012/2012 R2/2016/2019 support, plus…</sub></td>
-<td align="right"><b>280</b></td>
+<td align="right"><b>284</b></td>
 <td align="right">32</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/TheProjectLumina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheProjectLumina/LuminaClient"><b>TheProjectLumina/LuminaClient</b></a><br><sub>Lumina Client For Android With Cross Platform Proxy Support</sub></td>
-<td align="right"><b>266</b></td>
+<td align="right"><b>267</b></td>
 <td align="right">77</td>
 <td>C++</td>
 </tr>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/boxkit"><b>ublue-os/boxkit</b></a><br><sub>Build your own custom OCI distrobox container</sub></td>
-<td align="right"><b>255</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">106</td>
 <td>Shell</td>
 </tr>
@@ -556,8 +556,8 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Anivexa-API"><b>walterwhite-69/Anivexa-API</b></a><br><sub>Anime streaming aggregator API — episodes &amp; stream links from multiple providers via a single AniList ID.</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">192</td>
+<td align="right"><b>142</b></td>
+<td align="right">196</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -598,8 +598,8 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/projectbluefin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/projectbluefin/finpilot"><b>projectbluefin/finpilot</b></a><br><sub>Build your own custom Bluefin</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">29</td>
+<td align="right"><b>131</b></td>
+<td align="right">28</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -729,7 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 107 stars; 120 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 107 stars; 121 attributed candidates are tracked.
+- 1 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

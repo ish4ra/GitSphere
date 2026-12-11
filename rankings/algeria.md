@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/SamBelkacem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamBelkacem/AI-ML-cheatsheets"><b>SamBelkacem/AI-ML-cheatsheets</b></a><br><sub>Cheatsheets for AI and Machine Learning</sub></td>
-<td align="right"><b>741</b></td>
+<td align="right"><b>742</b></td>
 <td align="right">245</td>
 <td>—</td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/YasserNull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserNull/shappky"><b>YasserNull/shappky</b></a><br><sub>A simple app to boost performance by stopping background apps, relying on Root/Shizuku permissions.</sub></td>
-<td align="right"><b>673</b></td>
+<td align="right"><b>677</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
@@ -291,21 +291,21 @@
 <td align="right">39</td>
 <td><img src="https://github.com/syvixor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syvixor/skills-icons"><b>syvixor/skills-icons</b></a><br><sub>showcase skills in projects or profiles effortlessly.</sub></td>
 <td align="right"><b>286</b></td>
-<td align="right">44</td>
+<td align="right">43</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/langgraph-email-automation"><b>kaymen99/langgraph-email-automation</b></a><br><sub>Multi AI agents for customer support email automation built with Langchain &amp; Langgraph</sub></td>
-<td align="right"><b>283</b></td>
+<td align="right"><b>284</b></td>
 <td align="right">78</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/skuza-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skuza-oss/downhill-revived"><b>skuza-oss/downhill-revived</b></a><br><sub>A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.</sub></td>
-<td align="right"><b>273</b></td>
-<td align="right">42</td>
+<td align="right"><b>280</b></td>
+<td align="right">43</td>
 <td>C</td>
 </tr>
 <tr>
@@ -613,7 +613,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/Adel-Qusay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adel-Qusay/Codeigniter-4-CRUD-generator"><b>Adel-Qusay/Codeigniter-4-CRUD-generator</b></a><br><sub>ADEL CCG is an easy open-source intuitive web app to create AdminLTE4 -Bootstrap 5- dashboards with CRUD operations in…</sub></td>
 <td align="right"><b>132</b></td>
-<td align="right">85</td>
+<td align="right">86</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 113 stars; 147 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 113 stars; 150 attributed candidates are tracked.
 - 75 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

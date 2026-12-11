@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **149** | 03 Dec 2026 | <a href="../../data/developers/GG.json">JSON</a> |
+| 🟡 Provisional | **149** | 04 Dec 2026 | <a href="../../data/developers/GG.json">JSON</a> |
 
 </div>
 
@@ -121,37 +121,37 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/nick-vermeulen"><img src="https://avatars.githubusercontent.com/u/26499619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nick-vermeulen"><b>Nick</b></a><br><sub>&#64;nick-vermeulen</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">16</td>
+<td><sub>Guernsey</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/Matthew-Collins"><img src="https://avatars.githubusercontent.com/u/15720355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matthew-Collins"><b>Matthew Collins</b></a><br><sub>&#64;Matthew-Collins</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">31</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/atdeJimmyG"><img src="https://avatars.githubusercontent.com/u/56130480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atdeJimmyG"><b>atdeJimmyG</b></a><br><sub>&#64;atdeJimmyG</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">19</td>
 <td><sub>Falmouth/Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/Mira-Al"><img src="https://avatars.githubusercontent.com/u/95829699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mira-Al"><b>Mira</b></a><br><sub>&#64;Mira-Al</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td><sub>Guernesey</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/gilbertbw"><img src="https://avatars.githubusercontent.com/u/2099292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gilbertbw"><b>Gilbert Bishop-White</b></a><br><sub>&#64;gilbertbw</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">48</td>
-<td><sub>Guernsey</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/nick-vermeulen"><img src="https://avatars.githubusercontent.com/u/26499619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nick-vermeulen"><b>Nick</b></a><br><sub>&#64;nick-vermeulen</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">16</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>

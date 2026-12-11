@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/BY.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/BY.json">JSON</a> |
 
 </div>
 
@@ -178,8 +178,8 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/jackson-storm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackson-storm/DynamicNotch"><b>jackson-storm/DynamicNotch</b></a><br><sub>The native Dynamic Island and notch experience for macOS.</sub></td>
-<td align="right"><b>720</b></td>
-<td align="right">63</td>
+<td align="right"><b>725</b></td>
+<td align="right">64</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -206,15 +206,15 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Mixaill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mixaill/FakePDB"><b>Mixaill/FakePDB</b></a><br><sub>Tool for PDB generation from IDA Pro database</sub></td>
-<td align="right"><b>658</b></td>
+<td align="right"><b>659</b></td>
 <td align="right">98</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Stiffstream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stiffstream/sobjectizer"><b>Stiffstream/sobjectizer</b></a><br><sub>An implementation of Actor, Publish-Subscribe, and CSP models in one rather small C++ framework. With performance, qual…</sub></td>
-<td align="right"><b>628</b></td>
-<td align="right">60</td>
+<td align="right"><b>629</b></td>
+<td align="right">61</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/unspok3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unspok3n/beatportdl"><b>unspok3n/beatportdl</b></a><br><sub>Beatport &amp; Beatsource downloader (FLAC, AAC)</sub></td>
-<td align="right"><b>279</b></td>
+<td align="right"><b>281</b></td>
 <td align="right">65</td>
 <td>Go</td>
 </tr>
@@ -375,7 +375,7 @@
 <td align="right">51</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/github-contributions"><b>BEPb/github-contributions</b></a><br><sub>If you want to beautify your GitHub activity history</sub></td>
 <td align="right"><b>274</b></td>
-<td align="right">33</td>
+<td align="right">34</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/Lolendor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lolendor/LBox"><b>Lolendor/LBox</b></a><br><sub>A native iOS repository manager and downloader offering seamless integration with LiveContainer. Browse public sources,…</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>259</b></td>
 <td align="right">20</td>
 <td>Swift</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
-- 79 multi-repository owners are queued for expansion.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

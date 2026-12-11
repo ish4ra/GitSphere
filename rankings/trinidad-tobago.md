@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **39** | 08 Dec 2026 | <a href="../data/TT.json">JSON</a> |
+| 🟡 Provisional | **41** | 08 Dec 2026 | <a href="../data/TT.json">JSON</a> |
 
 </div>
 
@@ -81,7 +81,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/inket.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inket/Autoclick"><b>inket/Autoclick</b></a> <sub>archived</sub><br><sub>A simple Mac app that simulates mouse clicks</sub></td>
 <td align="right"><b>619</b></td>
-<td align="right">361</td>
+<td align="right">362</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/pitot"><b>labstack/pitot</b></a><br><sub>Single-binary observability platform. Ingest OTLP, store as Parquet, query with DuckDB.</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>173</b></td>
 <td align="right">3</td>
 <td>Go</td>
 </tr>
@@ -294,6 +294,20 @@
 <td align="right">57</td>
 <td>C</td>
 </tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/callmenick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmenick/Custom-Context-Menu"><b>callmenick/Custom-Context-Menu</b></a><br><sub>Code and test application for creating a custom context menu.</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">40</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/inket.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inket/FullDiskAccess"><b>inket/FullDiskAccess</b></a><br><sub>Swift package for querying and prompting for Full Disk Access on macOS 10.14+</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">6</td>
+<td>Swift</td>
+</tr>
 </tbody>
 </table>
 
@@ -302,7 +316,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 85 stars; 39 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 81 stars; 41 attributed candidates are tracked.
 - 7 multi-repository owners are queued for expansion.
 - **Location discovery:** term 12 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

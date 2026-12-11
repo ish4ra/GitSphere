@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/SA.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/SA.json">JSON</a> |
 
 </div>
 
@@ -339,14 +339,14 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/Mosaibah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mosaibah/oreilly-ingest"><b>Mosaibah/oreilly-ingest</b></a><br><sub>Oreilly Downloader (PDF, EPUB, Markdown, JSON, Text)</sub></td>
-<td align="right"><b>298</b></td>
+<td align="right"><b>301</b></td>
 <td align="right">71</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/drmakerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drmakerr/DrPasswords"><b>drmakerr/DrPasswords</b></a><br><sub>Open-source physical password manager built with ESP32-S3 with HID typing and TOTP support.</sub></td>
-<td align="right"><b>294</b></td>
+<td align="right"><b>295</b></td>
 <td align="right">48</td>
 <td>C++</td>
 </tr>
@@ -381,7 +381,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/rn0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rn0x/altaqwaa-desktop"><b>rn0x/altaqwaa-desktop</b></a><br><sub>التقوى &#124; تطبيق إسلامي لسطح المكتب يعمل على انظمة التشغيل ويندوز ولينكس</sub></td>
-<td align="right"><b>278</b></td>
+<td align="right"><b>279</b></td>
 <td align="right">34</td>
 <td>JavaScript</td>
 </tr>
@@ -409,7 +409,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/alhazmy13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alhazmy13/MediaPicker"><b>alhazmy13/MediaPicker</b></a> <sub>archived</sub><br><sub>Media Picker is an Android Libary that lets you to select multiple images or video</sub></td>
-<td align="right"><b>269</b></td>
+<td align="right"><b>268</b></td>
 <td align="right">84</td>
 <td>Java</td>
 </tr>

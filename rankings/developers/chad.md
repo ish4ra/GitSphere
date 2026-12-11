@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **286** | 03 Dec 2026 | <a href="../../data/developers/TD.json">JSON</a> |
+| 🟡 Provisional | **286** | 04 Dec 2026 | <a href="../../data/developers/TD.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Kakaymi10"><img src="https://avatars.githubusercontent.com/u/109428479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kakaymi10"><b>Moussa</b></a><br><sub>&#64;Kakaymi10</sub></td>
-<td align="right"><b>57</b></td>
+<td align="right"><b>58</b></td>
 <td align="right">108</td>
 <td><sub>NDjamena, Chad</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **534** | 03 Dec 2026 | <a href="../../data/developers/MO.json">JSON</a> |
+| 🟡 Provisional | **534** | 04 Dec 2026 | <a href="../../data/developers/MO.json">JSON</a> |
 
 </div>
 
@@ -268,17 +268,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/jarvisaoieong"><img src="https://avatars.githubusercontent.com/u/195635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jarvisaoieong"><b>Jarvis Ao Ieong</b></a><br><sub>&#64;jarvisaoieong</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">92</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/lyz05"><img src="https://avatars.githubusercontent.com/u/11796777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lyz05"><b>Yuanzhe Liu</b></a><br><sub>&#64;lyz05</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">23</td>
 <td><sub>Macao</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/jarvisaoieong"><img src="https://avatars.githubusercontent.com/u/195635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jarvisaoieong"><b>Jarvis Ao Ieong</b></a><br><sub>&#64;jarvisaoieong</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">92</td>
+<td><sub>Macau</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>

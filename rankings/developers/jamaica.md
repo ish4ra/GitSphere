@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **417** | 03 Dec 2026 | <a href="../../data/developers/JM.json">JSON</a> |
+| 🟡 Provisional | **417** | 04 Dec 2026 | <a href="../../data/developers/JM.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/HotCakeX"><img src="https://avatars.githubusercontent.com/u/118815227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HotCakeX"><b>Violet Hansen</b></a><br><sub>&#64;HotCakeX</sub></td>
-<td align="right"><b>1,257</b></td>
+<td align="right"><b>1,258</b></td>
 <td align="right">8</td>
 <td><sub>Silent Hill</sub></td>
 </tr>
@@ -352,17 +352,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/rdwayne876"><img src="https://avatars.githubusercontent.com/u/63379431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rdwayne876"><b>Dwayne Robinson</b></a><br><sub>&#64;rdwayne876</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">46</td>
+<td><sub>Kingston, Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/kareypowell"><img src="https://avatars.githubusercontent.com/u/1640789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kareypowell"><b>Karey H. Powell</b></a><br><sub>&#64;kareypowell</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">54</td>
 <td><sub>Manchester, Jamaica</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/rdwayne876"><img src="https://avatars.githubusercontent.com/u/63379431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rdwayne876"><b>Dwayne Robinson</b></a><br><sub>&#64;rdwayne876</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">46</td>
-<td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -550,7 +550,7 @@
 <td align="right">76</td>
 <td><a href="https://github.com/JamarTG"><img src="https://avatars.githubusercontent.com/u/71823011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamarTG"><b>The Biscuit</b></a><br><sub>&#64;JamarTG</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>

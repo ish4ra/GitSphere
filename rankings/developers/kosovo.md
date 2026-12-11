@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **403** | 03 Dec 2026 | <a href="../../data/developers/XK.json">JSON</a> |
+| 🟡 Provisional | **403** | 04 Dec 2026 | <a href="../../data/developers/XK.json">JSON</a> |
 
 </div>
 
@@ -186,7 +186,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/GzimAsani"><img src="https://avatars.githubusercontent.com/u/62705947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GzimAsani"><b>Gzim Asani</b></a><br><sub>&#64;GzimAsani</sub></td>
 <td align="right"><b>47</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><sub>Pristina, Kosovo</sub></td>
 </tr>
 <tr>

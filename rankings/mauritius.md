@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **28** | 08 Dec 2026 | <a href="../data/MU.json">JSON</a> |
+| 🟡 Provisional | **28** | 09 Dec 2026 | <a href="../data/MU.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/Cybersecurity-Roadmap"><b>thatstraw/Cybersecurity-Roadmap</b></a></td>
-<td align="right"><b>740</b></td>
-<td align="right">67</td>
+<td align="right"><b>738</b></td>
+<td align="right">66</td>
 <td>—</td>
 </tr>
 <tr>
@@ -81,7 +81,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-FLOAT"><b>yuvraj108c/ComfyUI-FLOAT</b></a><br><sub>Generative Motion Latent Flow Matching for Audio-driven Talking Portrait</sub></td>
 <td align="right"><b>274</b></td>
-<td align="right">35</td>
+<td align="right">34</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -93,17 +93,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/eznix86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eznix86/docker-registry-ui"><b>eznix86/docker-registry-ui</b></a><br><sub>Yet another docker registry UI</sub></td>
+<td align="right"><b>252</b></td>
+<td align="right">13</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-Upscaler-Tensorrt"><b>yuvraj108c/ComfyUI-Upscaler-Tensorrt</b></a><br><sub>2-4x faster ComfyUI Image Upscaling using Tensorrt ⚡</sub></td>
 <td align="right"><b>251</b></td>
 <td align="right">47</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><img src="https://github.com/eznix86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eznix86/docker-registry-ui"><b>eznix86/docker-registry-ui</b></a><br><sub>Yet another docker registry UI</sub></td>
-<td align="right"><b>251</b></td>
-<td align="right">13</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -151,7 +151,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/Linux-Commands-A-Z"><b>thatstraw/Linux-Commands-A-Z</b></a><br><sub>Every Linux Command I know A-Z</sub></td>
 <td align="right"><b>162</b></td>
-<td align="right">27</td>
+<td align="right">26</td>
 <td>—</td>
 </tr>
 <tr>

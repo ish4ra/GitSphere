@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **77** | 08 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **81** | 08 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/visual-skills"><b>smixs/visual-skills</b></a><br><sub>AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance…</sub></td>
-<td align="right"><b>849</b></td>
-<td align="right">102</td>
+<td align="right"><b>879</b></td>
+<td align="right">104</td>
 <td>—</td>
 </tr>
 <tr>
@@ -87,8 +87,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ramziddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramziddin/solid-skills"><b>ramziddin/solid-skills</b></a><br><sub>AI agent skill for writing senior-engineer quality code through SOLID principles, TDD, and clean architecture</sub></td>
-<td align="right"><b>652</b></td>
-<td align="right">77</td>
+<td align="right"><b>654</b></td>
+<td align="right">76</td>
 <td>—</td>
 </tr>
 <tr>
@@ -186,7 +186,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/MaxFour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaxFour/Music-Player"><b>MaxFour/Music-Player</b></a><br><sub>Lightweight and Material designed Music Player</sub></td>
 <td align="right"><b>280</b></td>
-<td align="right">70</td>
+<td align="right">71</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -303,17 +303,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><img src="https://github.com/ismoiloffS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoiloffS/EzSolver"><b>ismoiloffS/EzSolver</b></a><br><sub>Cloudflare Turnstile solver &amp; bypass — Python, real Chrome browser, no paid APIs. Local HTTP API service included. Auto…</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">39</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/bexgboost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bexgboost/tricking-data-science"><b>bexgboost/tricking-data-science</b></a><br><sub>A book of subtle code tricks and gem resources for all things data, machine learning and deep learning.</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">29</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/ismoiloffS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoiloffS/EzSolver"><b>ismoiloffS/EzSolver</b></a><br><sub>Cloudflare Turnstile solver &amp; bypass — Python, real Chrome browser, no paid APIs. Local HTTP API service included. Auto…</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">38</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -346,7 +346,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/Acadbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Acadbek/lumabar"><b>Acadbek/lumabar</b></a><br><sub>lumabar: a taskbar alternative for Windows 11 and 10. One live widget dock with your apps and 100+ widgets, including A…</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
@@ -375,7 +375,7 @@
 <td align="right">51</td>
 <td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/arch-dotfiles"><b>Andrey0189/arch-dotfiles</b></a><br><sub>A collection of my personal dotfiles for a consistent and beautiful Ayu-themed experience on Arch Linux with the Niri c…</sub></td>
 <td align="right"><b>140</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -560,6 +560,34 @@
 <td align="right">5</td>
 <td>Kotlin</td>
 </tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/olimsaidov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olimsaidov/pixeden-stroke-7-icon"><b>olimsaidov/pixeden-stroke-7-icon</b></a><br><sub>A series of iOS 7 inspired vector icons in a custom &#64;font-face icon font that can be styled dynamically using CSS.</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">36</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/autograph"><b>smixs/autograph</b></a><br><sub>Schema-as-code memory for AI agents in Obsidian: typed cards, entity dedup, link repair, update-in-place, and Ebbinghau…</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">6</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/XusinboyBekchanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XusinboyBekchanov/MyFbFramework"><b>XusinboyBekchanov/MyFbFramework</b></a><br><sub>My FreeBasic Framework</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">24</td>
+<td>FreeBASIC</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/usmonaliyev99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usmonaliyev99/laravel-simple-rabbitmq"><b>usmonaliyev99/laravel-simple-rabbitmq</b></a><br><sub>This package provides simple usage of rabbitmq.</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">8</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -568,7 +596,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 85 stars; 77 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 81 stars; 81 attributed candidates are tracked.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

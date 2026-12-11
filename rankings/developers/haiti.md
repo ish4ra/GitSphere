@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **678** | 03 Dec 2026 | <a href="../../data/developers/HT.json">JSON</a> |
+| 🟡 Provisional | **678** | 04 Dec 2026 | <a href="../../data/developers/HT.json">JSON</a> |
 
 </div>
 
@@ -338,52 +338,52 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/beaucicotduchelinfresnel"><img src="https://avatars.githubusercontent.com/u/142334174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beaucicotduchelinfresnel"><b>Beaucicot Duchelin Fresnel</b></a><br><sub>&#64;beaucicotduchelinfresnel</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">28</td>
-<td><sub>Port-au-Prince, Haiti</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/crypthomax"><img src="https://avatars.githubusercontent.com/u/45676101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crypthomax"><b>crypthomax</b></a><br><sub>&#64;crypthomax</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/tichif"><img src="https://avatars.githubusercontent.com/u/44842859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tichif"><b>Dalzon Charles-Hébert</b></a><br><sub>&#64;tichif</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">111</td>
 <td><sub>Port-au-Prince,Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/roodjinocherilus"><img src="https://avatars.githubusercontent.com/u/24461671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roodjinocherilus"><b>Roodjino Cherilus</b></a><br><sub>&#64;roodjinocherilus</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">57</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/ycazeau"><img src="https://avatars.githubusercontent.com/u/37384232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ycazeau"><b>Yves Ronaldo CAZEAU</b></a><br><sub>&#64;ycazeau</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">32</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/mama00"><img src="https://avatars.githubusercontent.com/u/39074101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mama00"><b>Marceus jethro</b></a><br><sub>&#64;mama00</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">31</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/MarvelAmazon"><img src="https://avatars.githubusercontent.com/u/45379329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarvelAmazon"><b>Yvel Marcelin</b></a><br><sub>&#64;MarvelAmazon</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">29</td>
 <td><sub>Haiti</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/beaucicotduchelinfresnel"><img src="https://avatars.githubusercontent.com/u/142334174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beaucicotduchelinfresnel"><b>Beaucicot Duchelin Fresnel</b></a><br><sub>&#64;beaucicotduchelinfresnel</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">28</td>
+<td><sub>Port-au-Prince, Haiti</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>

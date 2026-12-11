@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **399** | 03 Dec 2026 | <a href="../../data/developers/TJ.json">JSON</a> |
+| 🟡 Provisional | **399** | 04 Dec 2026 | <a href="../../data/developers/TJ.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/abdullokhonz"><img src="https://avatars.githubusercontent.com/u/153506949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullokhonz"><b>Abdullokhon Ghaibulloev</b></a><br><sub>&#64;abdullokhonz</sub></td>
-<td align="right"><b>421</b></td>
+<td align="right"><b>420</b></td>
 <td align="right">23</td>
 <td><sub>Khujand, Tajikistan</sub></td>
 </tr>
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/jahongirholmatov"><img src="https://avatars.githubusercontent.com/u/285441133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jahongirholmatov"><b>Jahongir</b></a><br><sub>&#64;jahongirholmatov</sub></td>
-<td align="right"><b>175</b></td>
+<td align="right"><b>176</b></td>
 <td align="right">4</td>
 <td><sub>Khujand, Tajikistan</sub></td>
 </tr>
@@ -935,7 +935,7 @@
 <td align="right">131</td>
 <td><a href="https://github.com/Aiyom"><img src="https://avatars.githubusercontent.com/u/43129950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aiyom"><b>Aiyom</b></a><br><sub>&#64;Aiyom</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><sub>Tajikistan</sub></td>
 </tr>
 <tr>

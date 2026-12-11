@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **37** | 03 Dec 2026 | <a href="../../data/contributors/CW.json">JSON</a> |
+| 🟢 Published | **37** | 04 Dec 2026 | <a href="../../data/contributors/CW.json">JSON</a> |
 
 </div>
 
@@ -89,11 +89,11 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/schroef"><img src="https://avatars.githubusercontent.com/u/6923008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schroef"><b>schroef</b></a><br><sub>&#64;schroef · 67 followers</sub></td>
-<td align="right"><b>41</b></td>
+<td align="right"><b>40</b></td>
 <td align="right">19</td>
 <td align="right">1</td>
 <td align="right">0</td>
-<td align="right">20</td>
+<td align="right">19</td>
 </tr>
 <tr>
 <td align="right">9</td>

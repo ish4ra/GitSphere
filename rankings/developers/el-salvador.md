@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **463** | 03 Dec 2026 | <a href="../../data/developers/SV.json">JSON</a> |
+| 🟡 Provisional | **463** | 04 Dec 2026 | <a href="../../data/developers/SV.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/huytd"><img src="https://avatars.githubusercontent.com/u/613943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huytd"><b>Huy</b></a><br><sub>&#64;huytd</sub></td>
-<td align="right"><b>1,889</b></td>
+<td align="right"><b>1,890</b></td>
 <td align="right">441</td>
 <td><sub>California, US</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <td align="right">29</td>
 <td><a href="https://github.com/grempe"><img src="https://avatars.githubusercontent.com/u/117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grempe"><b>Glenn Rempe</b></a><br><sub>&#64;grempe</sub></td>
 <td align="right"><b>171</b></td>
-<td align="right">61</td>
+<td align="right">64</td>
 <td><sub>Virginia, US</sub></td>
 </tr>
 <tr>

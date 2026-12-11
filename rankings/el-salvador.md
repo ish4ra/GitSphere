@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/huytd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huytd/goxkey"><b>huytd/goxkey</b></a><br><sub>Bộ gõ tiếng Việt không có chức năng gì ngoài gõ tiếng Việt...</sub></td>
-<td align="right"><b>278</b></td>
+<td align="right"><b>279</b></td>
 <td align="right">35</td>
 <td>Rust</td>
 </tr>
@@ -625,24 +625,24 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/vitosans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitosans/rail"><b>vitosans/rail</b></a><br><sub>A modern terminal mail client for Gmail and Microsoft 365, with an MCP server for AI agents</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">9</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/xposed_module_loader"><b>WindySha/xposed&#95;module&#95;loader</b></a><br><sub>This is a library that can load installed xposed modules and load xposed modules by file path. And native libraries in…</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">53</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/bypassHiddenApiRestriction"><b>WindySha/bypassHiddenApiRestriction</b></a><br><sub>This is a library that can bypass the hidden api restriction on Android 9-12.</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">32</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/vitosans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitosans/rail"><b>vitosans/rail</b></a><br><sub>A modern terminal mail client for Gmail and Microsoft 365, with an MCP server for AI agents</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">9</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 119 stars; 147 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 119 stars; 148 attributed candidates are tracked.
 - 79 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

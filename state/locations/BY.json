@@ -6,9 +6,9 @@
 "terms": {"count":159,"fingerprint":"159:26efe37e"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Belarus","kind":"users","queue":[{"metric":[48,95],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,47],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:53:26.126Z","stats":{"splits":21,"leaves":20,"pages":21}},
+"active": {"term":"Belarus","kind":"users","queue":[{"metric":[12,23],"created":null,"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:53:26.126Z","stats":{"splits":23,"leaves":22,"pages":25}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":42,"pages":21,"accounts":94},
+"stats": {"requests":48,"pages":25,"accounts":255},
 "updatedAt": "2026-11-22T10:53:26.126Z"
 }

@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/ios-app"><b>ivpn/ios-app</b></a><br><sub>Official IVPN iOS app</sub></td>
 <td align="right"><b>578</b></td>
-<td align="right">114</td>
+<td align="right">115</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/conditional-tokens-market-makers"><b>gnosis/conditional-tokens-market-makers</b></a><br><sub>Automated Market Maker (AMM) smart contracts for Conditional Tokens Markets.</sub></td>
-<td align="right"><b>135</b></td>
+<td align="right"><b>136</b></td>
 <td align="right">58</td>
 <td>JavaScript</td>
 </tr>

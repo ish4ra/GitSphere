@@ -102,7 +102,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/PavelDoGreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PavelDoGreat/Unity-Android-Live-Wallpaper"><b>PavelDoGreat/Unity-Android-Live-Wallpaper</b></a><br><sub>Run your Unity game as live wallpaper on Android</sub></td>
 <td align="right"><b>257</b></td>
-<td align="right">64</td>
+<td align="right">63</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -149,17 +149,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/skyvanguard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skyvanguard/awesome-ai-pentesting"><b>skyvanguard/awesome-ai-pentesting</b></a><br><sub>A curated list of AI-powered pentesting tools, frameworks, MCP servers, and resources for autonomous cybersecurity oper…</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">38</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/replay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/replay/ngx_http_consistent_hash"><b>replay/ngx&#95;http&#95;consistent&#95;hash</b></a><br><sub>a module which enables the nginx to use the same consistent hashing distribution for memcache servers as the php memcac…</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">77</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><img src="https://github.com/skyvanguard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skyvanguard/awesome-ai-pentesting"><b>skyvanguard/awesome-ai-pentesting</b></a><br><sub>A curated list of AI-powered pentesting tools, frameworks, MCP servers, and resources for autonomous cybersecurity oper…</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">36</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>

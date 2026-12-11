@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/GE.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/GE.json">JSON</a> |
 
 </div>
 
@@ -171,8 +171,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/DuckDB.NET"><b>Giorgi/DuckDB.NET</b></a><br><sub>Bindings and ADO.NET Provider for DuckDB</sub></td>
-<td align="right"><b>734</b></td>
-<td align="right">97</td>
+<td align="right"><b>736</b></td>
+<td align="right">99</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -180,7 +180,7 @@
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/EFCore.Visualizer"><b>Giorgi/EFCore.Visualizer</b></a><br><sub>Entity Framework Core queries debugger visualizer for Visual Studio, VS Code, Rider and LINQPad.</sub></td>
 <td align="right"><b>703</b></td>
 <td align="right">23</td>
-<td>Kotlin</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/RtlZeroMemory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RtlZeroMemory/Rezi"><b>RtlZeroMemory/Rezi</b></a><br><sub>Build TypeScript TUI backed by fast native rendering engine</sub></td>
-<td align="right"><b>676</b></td>
+<td align="right"><b>675</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
@@ -220,14 +220,14 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/Nikita-Filonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nikita-Filonov/ai-review"><b>Nikita-Filonov/ai-review</b></a><br><sub>🚀 AI-powered code review tool for GitHub, GitLab, Bitbucket Cloud, Bitbucket Server, Azure DevOps and Gitea — built wi…</sub></td>
-<td align="right"><b>622</b></td>
-<td align="right">105</td>
+<td align="right"><b>624</b></td>
+<td align="right">107</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/Talkify"><b>tornikegomareli/Talkify</b></a><br><sub>Lightning-fast, free, local first voice dictation for macOS with on-device transcription</sub></td>
-<td align="right"><b>601</b></td>
+<td align="right"><b>603</b></td>
 <td align="right">41</td>
 <td>Swift</td>
 </tr>
@@ -248,8 +248,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/h-mdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-mdm/hmdm-server"><b>h-mdm/hmdm-server</b></a><br><sub>Mobile Device Management System for Android: web control panel. Manage Android devices, install and update apps, get de…</sub></td>
-<td align="right"><b>574</b></td>
-<td align="right">276</td>
+<td align="right"><b>575</b></td>
+<td align="right">275</td>
 <td>Java</td>
 </tr>
 <tr>

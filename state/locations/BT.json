@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:52:56.038Z",
 "terms": {"count":38,"fingerprint":"38:47a09dc4"},
-"termIndex": 15,
+"termIndex": 17,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Thimphu","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-11T09:32:30.725Z","stats":{"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":42,"pages":42,"accounts":693},
-"updatedAt": "2026-12-08T02:16:01.336Z"
+"stats": {"requests":48,"pages":48,"accounts":803},
+"updatedAt": "2026-12-11T09:32:30.725Z"
 }

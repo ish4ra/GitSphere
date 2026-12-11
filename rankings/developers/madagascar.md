@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **436** | 03 Dec 2026 | <a href="../../data/developers/MG.json">JSON</a> |
+| 🟡 Provisional | **436** | 04 Dec 2026 | <a href="../../data/developers/MG.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/KiadyNirina"><img src="https://avatars.githubusercontent.com/u/162699528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KiadyNirina"><b>Kiady Nirina</b></a><br><sub>&#64;KiadyNirina</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">15</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
@@ -2172,24 +2172,24 @@
 </tr>
 <tr>
 <td align="right">308</td>
+<td><a href="https://github.com/andryfotsiny"><img src="https://avatars.githubusercontent.com/u/102893155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andryfotsiny"><b>Jean Michel Andrianantenaina</b></a><br><sub>&#64;andryfotsiny</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">31</td>
+<td><sub>Lot 503a1/3710 Ampitakey Fianarantsoa Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">309</td>
 <td><a href="https://github.com/FHJBC"><img src="https://avatars.githubusercontent.com/u/52218384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FHJBC"><b>Bosco</b></a><br><sub>&#64;FHJBC</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">31</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">309</td>
+<td align="right">310</td>
 <td><a href="https://github.com/Andry-Heritiana"><img src="https://avatars.githubusercontent.com/u/57210882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andry-Heritiana"><b>RANDRIATAHINA Andry Heritiana</b></a><br><sub>&#64;Andry-Heritiana</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">30</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">310</td>
-<td><a href="https://github.com/andryfotsiny"><img src="https://avatars.githubusercontent.com/u/102893155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andryfotsiny"><b>Jean Michel Andrianantenaina</b></a><br><sub>&#64;andryfotsiny</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">30</td>
-<td><sub>Lot 503a1/3710 Ampitakey Fianarantsoa Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">311</td>

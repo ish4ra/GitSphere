@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **400** | 03 Dec 2026 | <a href="../../data/developers/HN.json">JSON</a> |
+| 🟡 Provisional | **400** | 04 Dec 2026 | <a href="../../data/developers/HN.json">JSON</a> |
 
 </div>
 
@@ -247,38 +247,38 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/kosail"><img src="https://avatars.githubusercontent.com/u/96837404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kosail"><b>kosail</b></a><br><sub>&#64;kosail</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">26</td>
+<td><sub>Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/TiffMonique"><img src="https://avatars.githubusercontent.com/u/70666921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TiffMonique"><b>Monique Matamoros</b></a><br><sub>&#64;TiffMonique</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">49</td>
 <td><sub>Tegucigalpa, Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/RonyVidaur"><img src="https://avatars.githubusercontent.com/u/10663167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RonyVidaur"><b>Rony Vidaur</b></a><br><sub>&#64;RonyVidaur</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">123</td>
 <td><sub>Valle de Ángeles, Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
-<td><a href="https://github.com/Vicra"><img src="https://avatars.githubusercontent.com/u/5639412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vicra"><b>Victor Ramirez</b></a><br><sub>&#64;Vicra</sub></td>
-<td align="right"><b>39</b></td>
 <td align="right">36</td>
-<td><sub>San Pedro Sula, Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/kosail"><img src="https://avatars.githubusercontent.com/u/96837404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kosail"><b>kosail</b></a><br><sub>&#64;kosail</sub></td>
+<td><a href="https://github.com/f1lander"><img src="https://avatars.githubusercontent.com/u/5679878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f1lander"><b>ethdax</b></a><br><sub>&#64;f1lander</sub></td>
 <td align="right"><b>39</b></td>
-<td align="right">28</td>
+<td align="right">116</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/f1lander"><img src="https://avatars.githubusercontent.com/u/5679878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f1lander"><b>ethdax</b></a><br><sub>&#64;f1lander</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">114</td>
-<td><sub>Honduras</sub></td>
+<td><a href="https://github.com/Vicra"><img src="https://avatars.githubusercontent.com/u/5639412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vicra"><b>Victor Ramirez</b></a><br><sub>&#64;Vicra</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">36</td>
+<td><sub>San Pedro Sula, Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>

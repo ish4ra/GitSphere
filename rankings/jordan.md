@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **67** | 08 Dec 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **68** | 08 Dec 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/prisma-trpc-generator"><b>omar-dulaimi/prisma-trpc-generator</b></a><br><sub>Prisma 2+ generator to emit fully implemented tRPC routers</sub></td>
-<td align="right"><b>739</b></td>
+<td align="right"><b>740</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/SaifAqqad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaifAqqad/AHK_MicMute"><b>SaifAqqad/AHK&#95;MicMute</b></a><br><sub>Super simple mic control with all the tweaks you could ever want</sub></td>
-<td align="right"><b>291</b></td>
+<td align="right"><b>290</b></td>
 <td align="right">24</td>
 <td>AutoHotkey</td>
 </tr>
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/AliOsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliOsm/shakkelha"><b>AliOsm/shakkelha</b></a><br><sub>Neural Arabic text diacritization</sub></td>
-<td align="right"><b>99</b></td>
+<td align="right"><b>98</b></td>
 <td align="right">18</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -490,6 +490,13 @@
 <td align="right">22</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/Mutasem-mk4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mutasem-mk4/procscope"><b>Mutasem-mk4/procscope</b></a><br><sub>Zero-overhead eBPF process tracer for Linux malware triage and incident response. Traces syscalls, network, and file ev…</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
 </tbody>
 </table>
 
@@ -498,7 +505,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 84 stars; 67 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 81 stars; 68 attributed candidates are tracked.
 - 19 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

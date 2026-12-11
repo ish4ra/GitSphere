@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl</sub></td>
-<td align="right"><b>3,135</b></td>
+<td align="right"><b>3,147</b></td>
 <td align="right">96</td>
 <td><sub>Tunis</sub></td>
 </tr>
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/mn-youssef"><img src="https://avatars.githubusercontent.com/u/30174428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mn-youssef"><b>mansouri youssef</b></a><br><sub>&#64;mn-youssef</sub></td>
-<td align="right"><b>638</b></td>
+<td align="right"><b>639</b></td>
 <td align="right">91</td>
 <td><sub>tunisia</sub></td>
 </tr>
@@ -570,7 +570,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/Ahmed-Tombari"><img src="https://avatars.githubusercontent.com/u/108124844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmed-Tombari"><b>Ahmed TOMBARI</b></a><br><sub>&#64;Ahmed-Tombari</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">27</td>
 <td><sub>Ariana Ville, Gouvernorat Ariana, Tunisie</sub></td>
 </tr>
@@ -955,7 +955,7 @@
 <tr>
 <td align="right">134</td>
 <td><a href="https://github.com/themamy"><img src="https://avatars.githubusercontent.com/u/61760659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themamy"><b>mamy</b></a><br><sub>&#64;themamy</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">8</td>
 <td><sub>Tataouine</sub></td>
 </tr>
@@ -1017,30 +1017,30 @@
 </tr>
 <tr>
 <td align="right">143</td>
+<td><a href="https://github.com/omarbounawarapy"><img src="https://avatars.githubusercontent.com/u/288121441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarbounawarapy"><b>Omar Bounawara</b></a><br><sub>&#64;omarbounawarapy</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">13</td>
+<td><sub>Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">144</td>
 <td><a href="https://github.com/Hmzbo"><img src="https://avatars.githubusercontent.com/u/62519374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hmzbo"><b>Hamza Boulahia</b></a><br><sub>&#64;Hmzbo</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">33</td>
 <td><sub>Tunisia, Tunis</sub></td>
 </tr>
 <tr>
-<td align="right">144</td>
+<td align="right">145</td>
 <td><a href="https://github.com/Eya-Laouini"><img src="https://avatars.githubusercontent.com/u/102996241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eya-Laouini"><b>Eya Laouini</b></a><br><sub>&#64;Eya-Laouini</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">19</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">145</td>
+<td align="right">146</td>
 <td><a href="https://github.com/blaiti"><img src="https://avatars.githubusercontent.com/u/32510139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blaiti"><b>Skander Blaiti</b></a><br><sub>&#64;blaiti</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">14</td>
-<td><sub>Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">146</td>
-<td><a href="https://github.com/omarbounawarapy"><img src="https://avatars.githubusercontent.com/u/288121441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarbounawarapy"><b>Omar Bounawara</b></a><br><sub>&#64;omarbounawarapy</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">13</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
@@ -1088,7 +1088,7 @@
 <tr>
 <td align="right">153</td>
 <td><a href="https://github.com/Hanene2004"><img src="https://avatars.githubusercontent.com/u/149962455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanene2004"><b>Ghabbara hanene</b></a><br><sub>&#64;Hanene2004</sub></td>
-<td align="right"><b>96</b></td>
+<td align="right"><b>95</b></td>
 <td align="right">34</td>
 <td><sub>Tunisia</sub></td>
 </tr>

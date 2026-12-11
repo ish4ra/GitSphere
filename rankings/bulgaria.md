@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/BG.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/BG.json">JSON</a> |
 
 </div>
 
@@ -654,7 +654,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/irusanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/irusanov/ZenTimings"><b>irusanov/ZenTimings</b></a></td>
-<td align="right"><b>750</b></td>
+<td align="right"><b>754</b></td>
 <td align="right">36</td>
 <td>C#</td>
 </tr>
@@ -675,7 +675,7 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Roobyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Roobyx/awesome-game-design"><b>Roobyx/awesome-game-design</b></a><br><sub>A comprehensive list of Game Design related learning materials, examples and tools.</sub></td>
-<td align="right"><b>729</b></td>
+<td align="right"><b>734</b></td>
 <td align="right">59</td>
 <td>—</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 691 stars; 150 attributed candidates are tracked.
-- 102 multi-repository owners are queued for expansion.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

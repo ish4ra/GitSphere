@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **281** | 03 Dec 2026 | <a href="../../data/developers/GY.json">JSON</a> |
+| 🟡 Provisional | **281** | 04 Dec 2026 | <a href="../../data/developers/GY.json">JSON</a> |
 
 </div>
 

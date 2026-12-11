@@ -5,12 +5,12 @@
 "country": {"code":"BT","name":"Bhutan","slug":"bhutan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":119,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":73,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":38,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":119,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":72,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":17,"terms":38,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzNDIyMjM2Nw==","name":"anon.to","nameWithOwner":"bhutanio/anon.to","url":"https://github.com/bhutanio/anon.to","description":"Anonymous url redirector and shortener","stars":119,"forks":38,"primaryLanguage":"Blade","license":null,"createdAt":"2015-04-19T20:05:23Z","pushedAt":"2026-12-04T16:39:06Z","archived":false,"owner":{"login":"bhutanio","name":"bhutan.io","type":"Organization","url":"https://github.com/bhutanio","location":"Thimphu, Bhutan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-09"}
 ],
-"contentHash": "35b86bf09267441e",
-"updatedAt": "2026-12-10T18:45:10.550Z",
+"contentHash": "a4dcf68625185a53",
+"updatedAt": "2026-12-11T09:55:27.400Z",
 "verifiedOn": "2026-12-09",
-"generatedAt": "2026-12-10T18:45:10.550Z"
+"generatedAt": "2026-12-11T09:55:27.400Z"
 }

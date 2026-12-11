@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/obed-niyomugisha"><img src="https://avatars.githubusercontent.com/u/204957866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obed-niyomugisha"><b>Obed Niyomugisha</b></a><br><sub>&#64;obed-niyomugisha</sub></td>
-<td align="right"><b>166</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">18</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
@@ -683,7 +683,7 @@
 <td align="right">95</td>
 <td><a href="https://github.com/leandre000"><img src="https://avatars.githubusercontent.com/u/147309980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leandre000"><b>Izere Shema Leandre</b></a><br><sub>&#64;leandre000</sub></td>
 <td align="right"><b>88</b></td>
-<td align="right">166</td>
+<td align="right">167</td>
 <td><sub>Kigali,Rwanda</sub></td>
 </tr>
 <tr>
@@ -948,8 +948,8 @@
 <tr>
 <td align="right">133</td>
 <td><a href="https://github.com/davidmunezero"><img src="https://avatars.githubusercontent.com/u/150202375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidmunezero"><b>David Munezero</b></a><br><sub>&#64;davidmunezero</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">8</td>
+<td align="right"><b>3</b></td>
+<td align="right">9</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/EG.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/EG.json">JSON</a> |
 
 </div>
 
@@ -500,7 +500,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/MadryLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadryLab/mnist_challenge"><b>MadryLab/mnist&#95;challenge</b></a><br><sub>A challenge to explore adversarial robustness of neural networks on MNIST.</sub></td>
-<td align="right"><b>760</b></td>
+<td align="right"><b>759</b></td>
 <td align="right">180</td>
 <td>Python</td>
 </tr>
@@ -584,37 +584,37 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/Kamona-WD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kamona-WD/kwd-dashboard"><b>Kamona-WD/kwd-dashboard</b></a><br><sub>Fully responsive dashboard template built with tailwindcss &amp; alpinejs</sub></td>
-<td align="right"><b>697</b></td>
+<td align="right"><b>699</b></td>
 <td align="right">192</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/AhmedElywa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedElywa/prisma-tools"><b>AhmedElywa/prisma-tools</b></a><br><sub>Prisma tools to help you generate CRUD system for GraphQL servers</sub></td>
-<td align="right"><b>696</b></td>
-<td align="right">60</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><img src="https://github.com/dinaashraf20003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dinaashraf20003/Software-Internship-Guide"><b>dinaashraf20003/Software-Internship-Guide</b></a><br><sub>Software Internship Guide for Egyptian Undergraduates</sub></td>
-<td align="right"><b>696</b></td>
+<td align="right"><b>697</b></td>
 <td align="right">21</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/MindPatch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MindPatch/scant3r"><b>MindPatch/scant3r</b></a><br><sub>ScanT3r - Module based Bug Bounty Automation Tool ( use Lotus instead github.com/bugBlocker/lotus )</sub></td>
-<td align="right"><b>686</b></td>
-<td align="right">149</td>
-<td>Rust</td>
+<td align="right">83</td>
+<td><img src="https://github.com/AhmedElywa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedElywa/prisma-tools"><b>AhmedElywa/prisma-tools</b></a><br><sub>Prisma tools to help you generate CRUD system for GraphQL servers</sub></td>
+<td align="right"><b>696</b></td>
+<td align="right">61</td>
+<td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/mabbas007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mabbas007/TagsEditText"><b>mabbas007/TagsEditText</b></a><br><sub>Android EditText for view tags or chips</sub></td>
 <td align="right"><b>686</b></td>
 <td align="right">122</td>
 <td>Java</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/MindPatch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MindPatch/scant3r"><b>MindPatch/scant3r</b></a><br><sub>ScanT3r - Module based Bug Bounty Automation Tool ( use Lotus instead github.com/bugBlocker/lotus )</sub></td>
+<td align="right"><b>685</b></td>
+<td align="right">147</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -647,8 +647,8 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/ywmaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ywmaa/Advanced-Movement-System-Godot"><b>ywmaa/Advanced-Movement-System-Godot</b></a><br><sub>This project is a template for creating advanced Third/First Person movement in GODOT</sub></td>
-<td align="right"><b>629</b></td>
-<td align="right">51</td>
+<td align="right"><b>628</b></td>
+<td align="right">50</td>
 <td>GDScript</td>
 </tr>
 <tr>
@@ -703,7 +703,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/a7medev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a7medev/react-native-ml-kit"><b>a7medev/react-native-ml-kit</b></a><br><sub>React Native On-Device Machine Learning w/ Google ML Kit</sub></td>
-<td align="right"><b>587</b></td>
+<td align="right"><b>588</b></td>
 <td align="right">87</td>
 <td>Java</td>
 </tr>

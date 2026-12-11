@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **416** | 03 Dec 2026 | <a href="../../data/developers/SY.json">JSON</a> |
+| 🟡 Provisional | **416** | 04 Dec 2026 | <a href="../../data/developers/SY.json">JSON</a> |
 
 </div>
 
@@ -416,7 +416,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/yaser01"><img src="https://avatars.githubusercontent.com/u/52576632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaser01"><b>Yasser Milato</b></a><br><sub>&#64;yaser01</sub></td>
-<td align="right"><b>34</b></td>
+<td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td><sub>Syria</sub></td>
 </tr>

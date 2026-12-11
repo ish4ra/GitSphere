@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/NG.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/NG.json">JSON</a> |
 
 </div>
 
@@ -213,8 +213,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/davidakpele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidakpele/wifi-densepose"><b>davidakpele/wifi-densepose</b></a><br><sub>Production-ready implementation of InvisPose - a revolutionary WiFi-based dense human pose estimation system that enabl…</sub></td>
-<td align="right"><b>723</b></td>
-<td align="right">215</td>
+<td align="right"><b>728</b></td>
+<td align="right">216</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/CommunityPro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CommunityPro/portfolio-html"><b>CommunityPro/portfolio-html</b></a><br><sub>🌍 Open source portfolio template built with plain Html, CSS and JavaScript for developers to create their portfolio we…</sub></td>
-<td align="right"><b>672</b></td>
+<td align="right"><b>673</b></td>
 <td align="right">301</td>
 <td>HTML</td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/thecodearcher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodearcher/limen"><b>thecodearcher/limen</b></a><br><sub>Modern, composable authentication for Go</sub></td>
-<td align="right"><b>598</b></td>
+<td align="right"><b>600</b></td>
 <td align="right">29</td>
 <td>Go</td>
 </tr>
@@ -256,7 +256,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/DavidCyrilTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidCyrilTech/Anita-V4"><b>DavidCyrilTech/Anita-V4</b></a><br><sub>Powered by David Cyril Tech</sub></td>
 <td align="right"><b>586</b></td>
-<td align="right">1,799</td>
+<td align="right">1,798</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -479,7 +479,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/Xor-el.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xor-el/HashLib4Pascal"><b>Xor-el/HashLib4Pascal</b></a><br><sub>Hashing for Modern Object Pascal</sub></td>
-<td align="right"><b>274</b></td>
+<td align="right"><b>275</b></td>
 <td align="right">93</td>
 <td>Assembly</td>
 </tr>
@@ -500,7 +500,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/stephenjude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenjude/laravel-wallet"><b>stephenjude/laravel-wallet</b></a><br><sub>A simple wallet implementation for Laravel.</sub></td>
-<td align="right"><b>266</b></td>
+<td align="right"><b>265</b></td>
 <td align="right">24</td>
 <td>PHP</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 170 stars; 150 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

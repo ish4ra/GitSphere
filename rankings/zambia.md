@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 08 Dec 2026 | <a href="../data/ZM.json">JSON</a> |
+| 🟡 Provisional | **8** | 10 Dec 2026 | <a href="../data/ZM.json">JSON</a> |
 
 </div>
 
@@ -70,6 +70,13 @@
 <td align="right">18</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">8</td>
+<td><img src="https://github.com/ritchiemwewa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ritchiemwewa/thelordseye"><b>ritchiemwewa/thelordseye</b></a> <sub>archived</sub><br><sub>thelordseye searches and returns detailed information about devices that are directly connected to the internet &#91;IoT&#93; (…</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">10</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -78,7 +85,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 103 stars; 7 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 81 stars; 8 attributed candidates are tracked.
 - **Location discovery:** term 0 of 83 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

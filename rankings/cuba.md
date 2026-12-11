@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 08 Dec 2026 | <a href="../data/CU.json">JSON</a> |
+| 🟡 Provisional | **12** | 09 Dec 2026 | <a href="../data/CU.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/swl-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swl-x/MystiQ"><b>swl-x/MystiQ</b></a><br><sub>Qt5/C++ FFmpeg Media Converter</sub></td>
-<td align="right"><b>595</b></td>
+<td align="right"><b>596</b></td>
 <td align="right">82</td>
 <td>C++</td>
 </tr>

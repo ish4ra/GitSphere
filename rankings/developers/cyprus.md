@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **551** | 03 Dec 2026 | <a href="../../data/developers/CY.json">JSON</a> |
+| 🟡 Provisional | **551** | 04 Dec 2026 | <a href="../../data/developers/CY.json">JSON</a> |
 
 </div>
 
@@ -284,7 +284,7 @@
 <td align="right">38</td>
 <td><a href="https://github.com/soarez"><img src="https://avatars.githubusercontent.com/u/1357510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soarez"><b>Igor Soarez</b></a><br><sub>&#64;soarez</sub></td>
 <td align="right"><b>170</b></td>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
@@ -305,7 +305,7 @@
 <td align="right">41</td>
 <td><a href="https://github.com/BhashkarFulara369"><img src="https://avatars.githubusercontent.com/u/89032019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BhashkarFulara369"><b>Bhashkar Fulara</b></a><br><sub>&#64;BhashkarFulara369</sub></td>
 <td align="right"><b>165</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><sub>Terra</sub></td>
 </tr>
 <tr>

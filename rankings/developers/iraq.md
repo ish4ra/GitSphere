@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **458** | 03 Dec 2026 | <a href="../../data/developers/IQ.json">JSON</a> |
+| 🟡 Provisional | **458** | 04 Dec 2026 | <a href="../../data/developers/IQ.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Ha3MrX"><img src="https://avatars.githubusercontent.com/u/33704360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ha3MrX"><b>Ha3MrX</b></a><br><sub>&#64;Ha3MrX</sub></td>
-<td align="right"><b>2,086</b></td>
+<td align="right"><b>2,087</b></td>
 <td align="right">14</td>
 <td><sub>Iraq</sub></td>
 </tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Azad77"><img src="https://avatars.githubusercontent.com/u/31017704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azad77"><b>Dr Azad Rasul</b></a><br><sub>&#64;Azad77</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>173</b></td>
 <td align="right">55</td>
 <td><sub>Soran, Kurdistan Region, Iraq</sub></td>
 </tr>
@@ -450,17 +450,17 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/alexcorvi"><img src="https://avatars.githubusercontent.com/u/12078588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexcorvi"><b>Ali A. Saleem</b></a><br><sub>&#64;alexcorvi</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">0</td>
-<td><sub>Mosul</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/MouamleH"><img src="https://avatars.githubusercontent.com/u/31666226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MouamleH"><b>Mouamle</b></a><br><sub>&#64;MouamleH</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">25</td>
 <td><sub>Baghdad, Iraq</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><a href="https://github.com/alexcorvi"><img src="https://avatars.githubusercontent.com/u/12078588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexcorvi"><b>Ali A. Saleem</b></a><br><sub>&#64;alexcorvi</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">0</td>
+<td><sub>Mosul</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -695,31 +695,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/huseinst2004-dev"><img src="https://avatars.githubusercontent.com/u/352169248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseinst2004-dev"><b>Hussein A. Al-hilaly</b></a><br><sub>&#64;huseinst2004-dev</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">41</td>
+<td><sub>Iraq</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/ayasalam0"><img src="https://avatars.githubusercontent.com/u/49252252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayasalam0"><b>Aya S. Mohammad</b></a><br><sub>&#64;ayasalam0</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">15</td>
 <td><sub>Baghdad , Iraq</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/ZainabAlnajjar"><img src="https://avatars.githubusercontent.com/u/157504076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZainabAlnajjar"><b>Zainab Alnajjar</b></a><br><sub>&#64;ZainabAlnajjar</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">104</td>
 <td><sub>Basra, Iraq</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/ShiroYaksha90"><img src="https://avatars.githubusercontent.com/u/30289772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShiroYaksha90"><b>Basim Aljazaeri</b></a><br><sub>&#64;ShiroYaksha90</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">78</td>
 <td><sub>Baghdad, Iraq</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/huseinst2004-dev"><img src="https://avatars.githubusercontent.com/u/352169248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseinst2004-dev"><b>Hussein A. Al-hilaly</b></a><br><sub>&#64;huseinst2004-dev</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">36</td>
-<td><sub>Iraq</sub></td>
 </tr>
 <tr>
 <td align="right">101</td>

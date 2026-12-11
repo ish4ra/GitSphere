@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 08 Dec 2026 | <a href="../data/CD.json">JSON</a> |
+| 🟡 Provisional | **12** | 09 Dec 2026 | <a href="../data/CD.json">JSON</a> |
 
 </div>
 
@@ -98,6 +98,13 @@
 <td align="right">3</td>
 <td>TeX</td>
 </tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/yveskalume.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yveskalume/gemini-chat"><b>yveskalume/gemini-chat</b></a><br><sub>a sample project using Gemini, the Google&#39;s latest family of large language models.</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">12</td>
+<td>Kotlin</td>
+</tr>
 </tbody>
 </table>
 
@@ -106,8 +113,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 97 stars; 11 attributed candidates are tracked.
-- **Location discovery:** term 4 of 112 in round 1.
+- **Cutoff:** the last listed repository has 82 stars; 12 attributed candidates are tracked.
+- **Location discovery:** term 7 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

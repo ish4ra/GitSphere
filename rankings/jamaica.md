@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **49** | 08 Dec 2026 | <a href="../data/JM.json">JSON</a> |
+| 🟡 Provisional | **50** | 08 Dec 2026 | <a href="../data/JM.json">JSON</a> |
 
 </div>
 
@@ -364,6 +364,13 @@
 <td align="right">9</td>
 <td>GDScript</td>
 </tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/HotCakeX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HotCakeX/Privacy-Anonymity-Compartmentalization"><b>HotCakeX/Privacy-Anonymity-Compartmentalization</b></a><br><sub>This GitHub repository explores the topics of privacy, anonymity and compartmentalization. These concepts are interrela…</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">9</td>
+<td>PowerShell</td>
+</tr>
 </tbody>
 </table>
 
@@ -372,7 +379,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 88 stars; 49 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 81 stars; 50 attributed candidates are tracked.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **28** | 03 Dec 2026 | <a href="../../data/contributors/SJ.json">JSON</a> |
+| 🟢 Published | **28** | 04 Dec 2026 | <a href="../../data/contributors/SJ.json">JSON</a> |
 
 </div>
 
@@ -70,21 +70,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/bearavax"><img src="https://avatars.githubusercontent.com/u/79617465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bearavax"><b>bear</b></a><br><sub>&#64;bearavax · 10 followers</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">107</td>
-<td align="right">17</td>
-<td align="right">0</td>
-<td align="right">7</td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/SimplyHero-dev"><img src="https://avatars.githubusercontent.com/u/192004276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimplyHero-dev"><b>SimplyHero-dev</b></a><br><sub>&#64;SimplyHero-dev · 2 followers</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">86</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/bearavax"><img src="https://avatars.githubusercontent.com/u/79617465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bearavax"><b>bear</b></a><br><sub>&#64;bearavax · 10 followers</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">56</td>
+<td align="right">14</td>
+<td align="right">0</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">8</td>

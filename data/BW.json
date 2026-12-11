@@ -5,14 +5,14 @@
 "country": {"code":"BW","name":"Botswana","slug":"botswana"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":93,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":40,"candidates":3,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":118,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":93,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":41,"candidates":3,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":118,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQ9w05Q","name":"shimmer-from-structure","nameWithOwner":"darula-hpp/shimmer-from-structure","url":"https://github.com/darula-hpp/shimmer-from-structure","description":"A structure-aware skeleton loader that mirrors your rendered UI at runtime. Zero layout duplication. Built for modern frameworks.","stars":1140,"forks":20,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-01-20T18:59:27Z","pushedAt":"2026-10-04T19:57:33Z","archived":false,"owner":{"login":"darula-hpp","name":"Olebogeng Mbedzi","type":"User","url":"https://github.com/darula-hpp","location":"Gaborone","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-10"},
   {"rank":2,"id":"R_kgDOSBw5Gg","name":"uigen","nameWithOwner":"darula-hpp/uigen","url":"https://github.com/darula-hpp/uigen","description":"Runtime-rendered UI for web, IoT, and embedded systems. Zero codegen","stars":94,"forks":3,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-04-13T19:59:03Z","pushedAt":"2026-10-04T20:23:06Z","archived":false,"owner":{"login":"darula-hpp","name":"Olebogeng Mbedzi","type":"User","url":"https://github.com/darula-hpp","location":"Gaborone","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-08"},
   {"rank":3,"id":"R_kgDOJkLPrQ","name":"alx_test_suite","nameWithOwner":"Fuzzworth/alx_test_suite","url":"https://github.com/Fuzzworth/alx_test_suite","description":"ALX TEST SUITE","stars":93,"forks":44,"primaryLanguage":"Shell","license":{"spdxId":"GPL-3.0"},"createdAt":"2023-05-17T12:30:06Z","pushedAt":"2023-11-17T23:04:14Z","archived":false,"owner":{"login":"Fuzzworth","name":"Nyangasi Mhozya","type":"User","url":"https://github.com/Fuzzworth","location":"Botswana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"}
 ],
-"contentHash": "7cf52618fc5a95a3",
-"updatedAt": "2026-12-10T18:45:10.550Z",
+"contentHash": "270f794fd8aff832",
+"updatedAt": "2026-12-11T09:55:27.400Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-10T18:45:10.550Z"
+"generatedAt": "2026-12-11T09:55:27.400Z"
 }

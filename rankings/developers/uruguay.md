@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **515** | 03 Dec 2026 | <a href="../../data/developers/UY.json">JSON</a> |
+| 🟡 Provisional | **515** | 04 Dec 2026 | <a href="../../data/developers/UY.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/spastorino"><img src="https://avatars.githubusercontent.com/u/52642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spastorino"><b>Santiago Pastorino</b></a><br><sub>&#64;spastorino</sub></td>
-<td align="right"><b>1,151</b></td>
+<td align="right"><b>1,150</b></td>
 <td align="right">113</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>

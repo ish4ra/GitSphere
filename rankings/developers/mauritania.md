@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **365** | 03 Dec 2026 | <a href="../../data/developers/MR.json">JSON</a> |
+| 🟡 Provisional | **365** | 04 Dec 2026 | <a href="../../data/developers/MR.json">JSON</a> |
 
 </div>
 
@@ -1990,52 +1990,52 @@
 </tr>
 <tr>
 <td align="right">282</td>
+<td><a href="https://github.com/Med-Abdellahi-07"><img src="https://avatars.githubusercontent.com/u/240247928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Med-Abdellahi-07"><b>Mohamed Abdellahi</b></a><br><sub>&#64;Med-Abdellahi-07</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">8</td>
+<td><sub>Nouadhibou, Mauritania</sub></td>
+</tr>
+<tr>
+<td align="right">283</td>
 <td><a href="https://github.com/Amanetoullah"><img src="https://avatars.githubusercontent.com/u/208378409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amanetoullah"><b>Amanetoullah</b></a><br><sub>&#64;Amanetoullah</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">283</td>
+<td align="right">284</td>
 <td><a href="https://github.com/cheibe4"><img src="https://avatars.githubusercontent.com/u/231088865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cheibe4"><b>cheibe4</b></a><br><sub>&#64;cheibe4</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">284</td>
+<td align="right">285</td>
 <td><a href="https://github.com/danabja-spec"><img src="https://avatars.githubusercontent.com/u/289830868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danabja-spec"><b>محمد عبد</b></a><br><sub>&#64;danabja-spec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>موريتانيا</sub></td>
 </tr>
 <tr>
-<td align="right">285</td>
+<td align="right">286</td>
 <td><a href="https://github.com/DembaAD"><img src="https://avatars.githubusercontent.com/u/86535271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DembaAD"><b>Demba A. DIENG</b></a><br><sub>&#64;DembaAD</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Nouakchott, Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">286</td>
+<td align="right">287</td>
 <td><a href="https://github.com/Chico-geo"><img src="https://avatars.githubusercontent.com/u/227071438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chico-geo"><b>Cheikh Gaoussou</b></a><br><sub>&#64;Chico-geo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Mauritanie</sub></td>
 </tr>
 <tr>
-<td align="right">287</td>
+<td align="right">288</td>
 <td><a href="https://github.com/endguypieploxomne"><img src="https://avatars.githubusercontent.com/u/183199787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/endguypieploxomne"><b>endguypieploxomne</b></a><br><sub>&#64;endguypieploxomne</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Mauritania (MR)</sub></td>
-</tr>
-<tr>
-<td align="right">288</td>
-<td><a href="https://github.com/Med-Abdellahi-07"><img src="https://avatars.githubusercontent.com/u/240247928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Med-Abdellahi-07"><b>Mohamed Abdellahi</b></a><br><sub>&#64;Med-Abdellahi-07</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Nouadhibou, Mauritania</sub></td>
 </tr>
 <tr>
 <td align="right">289</td>

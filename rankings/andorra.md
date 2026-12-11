@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 08 Dec 2026 | <a href="../data/AD.json">JSON</a> |
+| 🟡 Provisional | **34** | 09 Dec 2026 | <a href="../data/AD.json">JSON</a> |
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/rsc-harness"><b>ericrisco/rsc-harness</b></a><br><sub>Your agent invents things because it has no memory, and can&#39;t touch your database because it has no arms. rsc is the me…</sub></td>
-<td align="right"><b>718</b></td>
-<td align="right">99</td>
+<td align="right"><b>722</b></td>
+<td align="right">102</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/unicorn.js"><b>AlexAltea/unicorn.js</b></a><br><sub>Unicorn CPU emulator framework port for JavaScript</sub></td>
-<td align="right"><b>607</b></td>
+<td align="right"><b>608</b></td>
 <td align="right">45</td>
 <td>JavaScript</td>
 </tr>
@@ -114,17 +114,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus"><b>Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus</b></a><br><sub>Notes on enabling GPU-to-GPU (p2p) data exchange</sub></td>
+<td align="right"><b>296</b></td>
+<td align="right">37</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><img src="https://github.com/facundomedica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundomedica/fast_qr_reader_view"><b>facundomedica/fast&#95;qr&#95;reader&#95;view</b></a><br><sub>A Fast QR Reader widget for Flutter. For both Android and iOS</sub></td>
 <td align="right"><b>294</b></td>
 <td align="right">157</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus"><b>Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus</b></a><br><sub>Notes on enabling GPU-to-GPU (p2p) data exchange</sub></td>
-<td align="right"><b>294</b></td>
-<td align="right">38</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>

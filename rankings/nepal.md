@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/NP.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/NP.json">JSON</a> |
 
 </div>
 
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ghimiresunil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing"><b>ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing</b></a><br><sub>LLM-PowerHouse: Unleash LLMs&#39; potential through curated tutorials, best practices, and ready-to-use code for custom tra…</sub></td>
-<td align="right"><b>734</b></td>
+<td align="right"><b>735</b></td>
 <td align="right">126</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -150,21 +150,21 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/ThinamXx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThinamXx/300Days__MachineLearningDeepLearning"><b>ThinamXx/300Days&#95;&#95;MachineLearningDeepLearning</b></a><br><sub>I am sharing my Journey of 300DaysOfData in Machine Learning and Deep Learning.</sub></td>
-<td align="right"><b>596</b></td>
+<td align="right"><b>598</b></td>
 <td align="right">169</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Saran-pariyar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saran-pariyar/100_Days_Of_Frontend_Interview_Questions"><b>Saran-pariyar/100&#95;Days&#95;Of&#95;Frontend&#95;Interview&#95;Questions</b></a><br><sub>500 HTML, CSS, JavaScript, ReactJS &amp; Typescript Interview Questions.</sub></td>
-<td align="right"><b>593</b></td>
+<td align="right"><b>592</b></td>
 <td align="right">107</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/Dovakiin0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dovakiin0/Kitsune"><b>Dovakiin0/Kitsune</b></a><br><sub>Stream anime with no Ads</sub></td>
-<td align="right"><b>589</b></td>
+<td align="right"><b>590</b></td>
 <td align="right">247</td>
 <td>TypeScript</td>
 </tr>
@@ -380,23 +380,23 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/SajidAnTechie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SajidAnTechie/ShopPoint"><b>SajidAnTechie/ShopPoint</b></a><br><sub>:loudspeaker: A mern stack e-commerce app</sub></td>
+<td align="right"><b>289</b></td>
+<td align="right">93</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/mesaugat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesaugat/express-api-es6-starter"><b>mesaugat/express-api-es6-starter</b></a> <sub>archived</sub><br><sub>Build APIs with Express.js in no time using ES6/ES7/ESNext goodness.</sub></td>
 <td align="right"><b>289</b></td>
 <td align="right">87</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
-<td><img src="https://github.com/SajidAnTechie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SajidAnTechie/ShopPoint"><b>SajidAnTechie/ShopPoint</b></a><br><sub>:loudspeaker: A mern stack e-commerce app</sub></td>
-<td align="right"><b>288</b></td>
-<td align="right">93</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">54</td>
 <td><img src="https://github.com/bimsina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bimsina/wallpaper"><b>bimsina/wallpaper</b></a><br><sub>Wallpaper App made with Flutter with Dynamic Theming.</sub></td>
 <td align="right"><b>287</b></td>
-<td align="right">83</td>
+<td align="right">84</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -438,7 +438,7 @@
 <td align="right">60</td>
 <td><img src="https://github.com/programiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/programiz/python-course"><b>programiz/python-course</b></a></td>
 <td align="right"><b>253</b></td>
-<td align="right">188</td>
+<td align="right">187</td>
 <td>—</td>
 </tr>
 <tr>
@@ -689,8 +689,8 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/TimilsinaBimal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimilsinaBimal/Watchly"><b>TimilsinaBimal/Watchly</b></a><br><sub>Stremio and Nuvio addon for movie and series recommendation</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">34</td>
+<td align="right"><b>163</b></td>
+<td align="right">35</td>
 <td>Python</td>
 </tr>
 <tr>

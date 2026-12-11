@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **449** | 03 Dec 2026 | <a href="../../data/developers/DO.json">JSON</a> |
+| 🟡 Provisional | **449** | 04 Dec 2026 | <a href="../../data/developers/DO.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/alanhamlett"><img src="https://avatars.githubusercontent.com/u/522344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alanhamlett"><b>Alan Hamlett</b></a><br><sub>&#64;alanhamlett</sub></td>
-<td align="right"><b>5,137</b></td>
+<td align="right"><b>5,139</b></td>
 <td align="right">123</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
@@ -604,17 +604,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/mataHash"><img src="https://avatars.githubusercontent.com/u/173734827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mataHash"><b>Jorysniel Mata Núñez</b></a><br><sub>&#64;mataHash</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">15</td>
-<td><sub>Dominican republic</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/difo23"><img src="https://avatars.githubusercontent.com/u/6710444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/difo23"><b>Lizandro</b></a><br><sub>&#64;difo23</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">262</td>
 <td><sub>Dominican Republic</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/mataHash"><img src="https://avatars.githubusercontent.com/u/173734827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mataHash"><b>Jorysniel Mata Núñez</b></a><br><sub>&#64;mataHash</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">15</td>
+<td><sub>Dominican republic</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -2018,35 +2018,35 @@
 </tr>
 <tr>
 <td align="right">286</td>
-<td><a href="https://github.com/AlvaGonz"><img src="https://avatars.githubusercontent.com/u/93092371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlvaGonz"><b>Adrian Alvarez Gonzalez</b></a><br><sub>&#64;AlvaGonz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">22</td>
-<td><sub>Dominican Republic</sub></td>
-</tr>
-<tr>
-<td align="right">287</td>
 <td><a href="https://github.com/escarllet"><img src="https://avatars.githubusercontent.com/u/65832957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/escarllet"><b>Escarllet Suriel Valdez</b></a><br><sub>&#64;escarllet</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">22</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">288</td>
+<td align="right">287</td>
 <td><a href="https://github.com/jonathanrdgracia"><img src="https://avatars.githubusercontent.com/u/10022456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathanrdgracia"><b>Jonathan Rodriguez</b></a><br><sub>&#64;jonathanrdgracia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">22</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">289</td>
+<td align="right">288</td>
 <td><a href="https://github.com/MarioMahir"><img src="https://avatars.githubusercontent.com/u/142932859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarioMahir"><b>Mario Alejandro Sabala Encarnación</b></a><br><sub>&#64;MarioMahir</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">22</td>
 <td><sub>Santo Domingo, Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">290</td>
+<td align="right">289</td>
 <td><a href="https://github.com/1Angel"><img src="https://avatars.githubusercontent.com/u/67086889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1Angel"><b>Angel Abreu</b></a><br><sub>&#64;1Angel</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">21</td>
+<td><sub>Dominican Republic</sub></td>
+</tr>
+<tr>
+<td align="right">290</td>
+<td><a href="https://github.com/AlvaGonz"><img src="https://avatars.githubusercontent.com/u/93092371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlvaGonz"><b>Adrian Alvarez Gonzalez</b></a><br><sub>&#64;AlvaGonz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">21</td>
 <td><sub>Dominican Republic</sub></td>

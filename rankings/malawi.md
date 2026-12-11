@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 08 Dec 2026 | <a href="../data/MW.json">JSON</a> |
+| 🟡 Provisional | **2** | 11 Dec 2026 | <a href="../data/MW.json">JSON</a> |
 
 </div>
 
@@ -24,9 +24,16 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/ngomile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ngomile/anigrab"><b>ngomile/anigrab</b></a><br><sub>Anime downloader that is fast and efficient</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">24</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td><img src="https://github.com/creditdatamw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creditdatamw/zerocell"><b>creditdatamw/zerocell</b></a><br><sub>Simple, efficient Excel to POJO library for Java</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">26</td>
+<td>Java</td>
 </tr>
 </tbody>
 </table>
@@ -36,7 +43,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 133 stars; 1 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 83 stars; 2 attributed candidates are tracked.
 - **Location discovery:** term 0 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

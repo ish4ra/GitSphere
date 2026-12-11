@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/AR.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/AR.json">JSON</a> |
 
 </div>
 
@@ -682,7 +682,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/fedecaccia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fedecaccia/avellaneda-stoikov"><b>fedecaccia/avellaneda-stoikov</b></a><br><sub>Avellaneda-Stoikov HFT market making algorithm implementation</sub></td>
-<td align="right"><b>742</b></td>
+<td align="right"><b>743</b></td>
 <td align="right">179</td>
 <td>Python</td>
 </tr>
@@ -702,17 +702,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/bogkonstantin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bogkonstantin/android_income_sms_gateway_webhook"><b>bogkonstantin/android&#95;income&#95;sms&#95;gateway&#95;webhook</b></a><br><sub>Simple Android incoming SMS to URL forwarder</sub></td>
+<td align="right"><b>719</b></td>
+<td align="right">202</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/valpackett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valpackett/httpotion"><b>valpackett/httpotion</b></a><br><sub>&#91;Deprecated because ibrowse is not maintained&#93; HTTP client for Elixir (use Tesla please)</sub></td>
 <td align="right"><b>719</b></td>
 <td align="right">99</td>
 <td>Elixir</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/bogkonstantin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bogkonstantin/android_income_sms_gateway_webhook"><b>bogkonstantin/android&#95;income&#95;sms&#95;gateway&#95;webhook</b></a><br><sub>Simple Android incoming SMS to URL forwarder</sub></td>
-<td align="right"><b>717</b></td>
-<td align="right">202</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 707 stars; 150 attributed candidates are tracked.
-- 108 multi-repository owners are queued for expansion.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 03 Dec 2026 | <a href="../../data/contributors/ER.json">JSON</a> |
+| 🟡 Provisional | **6** | 06 Dec 2026 | <a href="../../data/contributors/ER.json">JSON</a> |
 
 </div>
 
@@ -52,18 +52,18 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/maryosu"><img src="https://avatars.githubusercontent.com/u/240302810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maryosu"><b>Mary</b></a><br><sub>&#64;maryosu · 0 followers</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">18</td>
+<td><a href="https://github.com/SiemMeb"><img src="https://avatars.githubusercontent.com/u/322962789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiemMeb"><b>Siem Mebrahtu</b></a><br><sub>&#64;SiemMeb · 0 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/SiemMeb"><img src="https://avatars.githubusercontent.com/u/322962789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiemMeb"><b>Siem Mebrahtu</b></a><br><sub>&#64;SiemMeb · 0 followers</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">10</td>
+<td><a href="https://github.com/maryosu"><img src="https://avatars.githubusercontent.com/u/240302810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maryosu"><b>Mary</b></a><br><sub>&#64;maryosu · 0 followers</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

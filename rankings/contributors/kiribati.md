@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 03 Dec 2026 | <a href="../../data/contributors/KI.json">JSON</a> |
+| 🟡 Provisional | **16** | 04 Dec 2026 | <a href="../../data/contributors/KI.json">JSON</a> |
 
 </div>
 
@@ -62,8 +62,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/oricci27184"><img src="https://avatars.githubusercontent.com/u/330816456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oricci27184"><b>Amelia</b></a><br><sub>&#64;oricci27184 · 0 followers</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">11</td>
+<td align="right"><b>18</b></td>
+<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -106,7 +106,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/xcctsu"><img src="https://avatars.githubusercontent.com/u/98788201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcctsu"><b>Artem</b></a><br><sub>&#64;xcctsu · 1 followers</sub></td>
+<td><a href="https://github.com/xcctsu"><img src="https://avatars.githubusercontent.com/u/98788201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcctsu"><b>Artem</b></a><br><sub>&#64;xcctsu · 2 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td align="right">0</td>

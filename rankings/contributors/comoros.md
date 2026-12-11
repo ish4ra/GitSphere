@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 03 Dec 2026 | <a href="../../data/contributors/KM.json">JSON</a> |
+| 🟡 Provisional | **24** | 04 Dec 2026 | <a href="../../data/contributors/KM.json">JSON</a> |
 
 </div>
 
@@ -34,9 +34,9 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/soirfaneabdallah"><img src="https://avatars.githubusercontent.com/u/204439368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soirfaneabdallah"><b>SOIRFANE Abdallah Houmad</b></a><br><sub>&#64;soirfaneabdallah · 0 followers</sub></td>
-<td align="right"><b>216</b></td>
-<td align="right">196</td>
+<td><a href="https://github.com/soirfaneabdallah"><img src="https://avatars.githubusercontent.com/u/204439368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soirfaneabdallah"><b>Abdallah Houmad SOIRFANE</b></a><br><sub>&#64;soirfaneabdallah · 0 followers</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">206</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -44,23 +44,14 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/azad-YM"><img src="https://avatars.githubusercontent.com/u/72213526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azad-YM"><b>Abdoul-wahid</b></a><br><sub>&#64;azad-YM · 5 followers</sub></td>
-<td align="right"><b>193</b></td>
-<td align="right">189</td>
+<td align="right"><b>189</b></td>
+<td align="right">185</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/uchahidi-arch"><img src="https://avatars.githubusercontent.com/u/270368034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uchahidi-arch"><b>U-DATA</b></a><br><sub>&#64;uchahidi-arch · 0 followers</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">98</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">5</td>
 <td><a href="https://github.com/slashedk"><img src="https://avatars.githubusercontent.com/u/106795603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slashedk"><b>katchan</b></a><br><sub>&#64;slashedk · 3 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">71</td>
@@ -69,7 +60,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">5</td>
 <td><a href="https://github.com/azzhyinc-cloud"><img src="https://avatars.githubusercontent.com/u/252213684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azzhyinc-cloud"><b>AZZHY SAS</b></a><br><sub>&#64;azzhyinc-cloud · 0 followers</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">69</td>
@@ -78,7 +69,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><a href="https://github.com/yvssineyh269"><img src="https://avatars.githubusercontent.com/u/125316345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvssineyh269"><b>Yassine YH</b></a><br><sub>&#64;yvssineyh269 · 2 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">51</td>
@@ -87,7 +78,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><a href="https://github.com/AnkidineIbrahim"><img src="https://avatars.githubusercontent.com/u/162568769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnkidineIbrahim"><b>Ankidine Ibrahim</b></a><br><sub>&#64;AnkidineIbrahim · 0 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">43</td>
@@ -96,7 +87,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><a href="https://github.com/sarredrissa-dev"><img src="https://avatars.githubusercontent.com/u/258446367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarredrissa-dev"><b>Edrissa Sarr</b></a><br><sub>&#64;sarredrissa-dev · 0 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">27</td>
@@ -105,10 +96,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/horizoninfojeune-ux"><img src="https://avatars.githubusercontent.com/u/314706075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/horizoninfojeune-ux"><b>ISMAËL ABDOU</b></a><br><sub>&#64;horizoninfojeune-ux · 0 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">23</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/uchahidi-arch"><img src="https://avatars.githubusercontent.com/u/270368034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uchahidi-arch"><b>U-DATA</b></a><br><sub>&#64;uchahidi-arch · 0 followers</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

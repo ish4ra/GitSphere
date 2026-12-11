@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **98** | 08 Dec 2026 | <a href="../data/CR.json">JSON</a> |
+| 🟡 Provisional | **100** | 08 Dec 2026 | <a href="../data/CR.json">JSON</a> |
 
 </div>
 
@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/crsolver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crsolver/claude-pxl"><b>crsolver/claude-pxl</b></a></td>
-<td align="right"><b>771</b></td>
-<td align="right">102</td>
+<td align="right"><b>780</b></td>
+<td align="right">101</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/mas-talento"><b>Klerith/mas-talento</b></a><br><sub>Repositorio con las hojas de atajo y presentaciones de mis cursos</sub></td>
-<td align="right"><b>752</b></td>
+<td align="right"><b>753</b></td>
 <td align="right">206</td>
 <td>JavaScript</td>
 </tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/skylartaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skylartaylor/gbos-vm"><b>skylartaylor/gbos-vm</b></a><br><sub>Run Googlebook OS in a GPU-accelerated VM on Apple Silicon Macs</sub></td>
-<td align="right"><b>275</b></td>
+<td align="right"><b>277</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
@@ -312,29 +312,29 @@
 <td align="right">42</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/legion-del-mal"><b>Klerith/legion-del-mal</b></a><br><sub>Un repositorio para conquistar el mundo</sub></td>
 <td align="right"><b>138</b></td>
-<td align="right">5,229</td>
+<td align="right">5,226</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/rbadillap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rbadillap/pastecn"><b>rbadillap/pastecn</b></a><br><sub>pastebin + shadcn = pastecn. Paste your code and get a shadcn-compatible registry URL instantly.</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">6</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><img src="https://github.com/CodingAleCR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodingAleCR/http_interceptor"><b>CodingAleCR/http&#95;interceptor</b></a><br><sub>A lightweight, simple plugin that allows you to intercept request and response objects and modify them if desired.</sub></td>
 <td align="right"><b>137</b></td>
-<td align="right">70</td>
+<td align="right">69</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><img src="https://github.com/rylexr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rylexr/android-show-hide-toolbar"><b>rylexr/android-show-hide-toolbar</b></a></td>
 <td align="right"><b>137</b></td>
 <td align="right">25</td>
 <td>Java</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/rbadillap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rbadillap/pastecn"><b>rbadillap/pastecn</b></a><br><sub>pastebin + shadcn = pastecn. Paste your code and get a shadcn-compatible registry URL instantly.</sub></td>
+<td align="right"><b>137</b></td>
+<td align="right">6</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -346,8 +346,8 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/vscode-course"><b>Klerith/vscode-course</b></a><br><sub>Este es el repositorio para el curso de VSCode</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">100</td>
+<td align="right"><b>131</b></td>
+<td align="right">101</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -707,6 +707,20 @@
 <td align="right">8</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/michaelhidalgo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelhidalgo/attack-to-elk"><b>michaelhidalgo/attack-to-elk</b></a><br><sub>This program exports MITRE ATT&amp;CK framework in ELK dashboard</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">36</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/davidacm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidacm/NVDA-IBMTTS-Driver"><b>davidacm/NVDA-IBMTTS-Driver</b></a><br><sub>This project is aimed at developing and maintaining the NVDA IBMTTS driver. IBMTTS is a synthesizer similar to Eloquenc…</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">31</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -715,7 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 83 stars; 98 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 81 stars; 101 attributed candidates are tracked.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"BR","name":"Brazil","slug":"brazil"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":3356,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":116,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":156,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":3356,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":111,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":156,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMTU0MDc1OQ==","name":"awesome-go","nameWithOwner":"avelino/awesome-go","url":"https://github.com/avelino/awesome-go","description":"A curated list of awesome Go frameworks, libraries and software","stars":198484,"forks":13916,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2014-07-06T13:42:15Z","pushedAt":"2026-12-08T11:17:55Z","archived":false,"owner":{"login":"avelino","name":"Avelino","type":"User","url":"https://github.com/avelino","location":"Brazil","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-09"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMTcwMDY5OQ==","name":"awesome-ios","nameWithOwner":"vsouza/awesome-ios","url":"https://github.com/vsouza/awesome-ios","description":"A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects","stars":54249,"forks":7033,"primaryLanguage":"Swift","license":{"spdxId":"MIT"},"createdAt":"2014-07-10T16:03:45Z","pushedAt":"2026-08-27T19:34:29Z","archived":false,"owner":{"login":"vsouza","name":"Vinicius Souza","type":"User","url":"https://github.com/vsouza","location":"Brazil","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-09"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyMjM3OTY5ODI=","name":"matcaps","nameWithOwner":"nidorx/matcaps","url":"https://github.com/nidorx/matcaps","description":"Huge library of matcap PNG textures organized by color","stars":3417,"forks":287,"primaryLanguage":"JavaScript","license":null,"createdAt":"2019-11-24T19:19:40Z","pushedAt":"2025-10-13T20:11:43Z","archived":false,"owner":{"login":"nidorx","name":"Alex Rodin","type":"User","url":"https://github.com/nidorx","location":"SP, Brazil","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-10"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk4NDg3NTQxNw==","name":"node-api-boilerplate","nameWithOwner":"talyssonoc/node-api-boilerplate","url":"https://github.com/talyssonoc/node-api-boilerplate","description":"DDD/Clean Architecture inspired boilerplate for Node web APIs","stars":3356,"forks":526,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2017-03-13T21:16:09Z","pushedAt":"2023-03-04T04:02:18Z","archived":false,"owner":{"login":"talyssonoc","name":"Talysson de Oliveira Cassiano","type":"User","url":"https://github.com/talyssonoc","location":"Brazil","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"}
 ],
-"contentHash": "70d9b61b358e087b",
-"updatedAt": "2026-12-10T03:40:45.459Z",
+"contentHash": "a01fb1b07ecf81a3",
+"updatedAt": "2026-12-11T09:55:27.400Z",
 "verifiedOn": "2026-12-09",
-"generatedAt": "2026-12-10T03:40:45.459Z"
+"generatedAt": "2026-12-11T09:55:27.400Z"
 }

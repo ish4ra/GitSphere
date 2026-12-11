@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **43** | 08 Dec 2026 | <a href="../data/ET.json">JSON</a> |
+| 🟡 Provisional | **45** | 08 Dec 2026 | <a href="../data/ET.json">JSON</a> |
 
 </div>
 
@@ -59,14 +59,14 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/SkyCascade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SkyCascade/SkyLearn"><b>SkyCascade/SkyLearn</b></a><br><sub>The world’s lightweight learning management system. Using django web framework. Basic staff like course add and drop, g…</sub></td>
-<td align="right"><b>669</b></td>
+<td align="right"><b>670</b></td>
 <td align="right">218</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Eul45.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eul45/omni-search"><b>Eul45/omni-search</b></a><br><sub>High-performance Windows file search + duplicate finder using NTFS USN/MFT, with Android LAN sync. Built with Tauri, Ru…</sub></td>
-<td align="right"><b>619</b></td>
+<td align="right"><b>620</b></td>
 <td align="right">50</td>
 <td>Kotlin</td>
 </tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/yohannesgk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yohannesgk/blacksmith"><b>yohannesgk/blacksmith</b></a><br><sub>BlacksmithAI is an OPEN-SOURCE advanced penetration testing framework that leverages multiple AI agents to automate sec…</sub></td>
-<td align="right"><b>271</b></td>
+<td align="right"><b>272</b></td>
 <td align="right">49</td>
 <td>TypeScript</td>
 </tr>
@@ -322,6 +322,20 @@
 <td align="right">21</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Single-Product-Page-UI"><b>devefy/Flutter-Single-Product-Page-UI</b></a><br><sub>Flutter - Single Product Page UI Challenge</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">29</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/Robel-Y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Robel-Y/Mac-OS-Sonoma-Installation"><b>Robel-Y/Mac-OS-Sonoma-Installation</b></a><br><sub>This project documents the installation and configuration of macOS Sonoma on non-Apple hardware using VMware. It includ…</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
 </tbody>
 </table>
 
@@ -330,7 +344,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 86 stars; 43 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 82 stars; 45 attributed candidates are tracked.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

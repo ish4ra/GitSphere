@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/UY.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/UY.json">JSON</a> |
 
 </div>
 
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/git-artes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/git-artes/gr-tempest"><b>git-artes/gr-tempest</b></a><br><sub>An implementation of TEMPEST en GNU Radio</sub></td>
-<td align="right"><b>662</b></td>
+<td align="right"><b>663</b></td>
 <td align="right">73</td>
 <td>C++</td>
 </tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/ignaciogarcia-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciogarcia-dev/walty"><b>ignaciogarcia-dev/walty</b></a><br><sub>On-chain crypto payment platform for individuals and businesses.</sub></td>
-<td align="right"><b>299</b></td>
+<td align="right"><b>301</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
@@ -347,7 +347,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/san650.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/san650/ember-cli-page-object"><b>san650/ember-cli-page-object</b></a><br><sub>This ember-cli addon eases the construction of page objects on your acceptance and integration tests</sub></td>
 <td align="right"><b>275</b></td>
-<td align="right">91</td>
+<td align="right">90</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -662,7 +662,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/pln-fing-udelar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pln-fing-udelar/fast-krippendorff"><b>pln-fing-udelar/fast-krippendorff</b></a><br><sub>Fast computation of Krippendorff&#39;s alpha agreement measure in Python.</sub></td>
 <td align="right"><b>162</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 08 Dec 2026 | <a href="../data/CV.json">JSON</a> |
+| 🟡 Provisional | **30** | 08 Dec 2026 | <a href="../data/CV.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/arthurhenrique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arthurhenrique/cookiecutter-fastapi"><b>arthurhenrique/cookiecutter-fastapi</b></a><br><sub>Cookiecutter template for FastAPI projects using: Machine Learning, uv, Github Actions and Pytests</sub></td>
-<td align="right"><b>712</b></td>
-<td align="right">75</td>
+<td align="right"><b>713</b></td>
+<td align="right">76</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/freizl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/freizl/hoauth2"><b>freizl/hoauth2</b></a><br><sub>Haskell oauth2 binding</sub></td>
 <td align="right"><b>136</b></td>
-<td align="right">59</td>
+<td align="right">60</td>
 <td>Haskell</td>
 </tr>
 <tr>
@@ -210,6 +210,27 @@
 <td align="right">7</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/bmarini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bmarini/jchess"><b>bmarini/jchess</b></a><br><sub>A jQuery-based javascript library for parsing and displaying chess games.</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">23</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/ataber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ataber/mesh-simplify"><b>ataber/mesh-simplify</b></a><br><sub>Surface Simplification via Quadric Error Metrics</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">11</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/oskitone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oskitone/hardware_hustle"><b>oskitone/hardware&#95;hustle</b></a><br><sub>A tabletop, roll-and-write resource management game about sustainably running a small hardware business</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">2</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -218,7 +239,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 84 stars; 27 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 81 stars; 30 attributed candidates are tracked.
 - 70 multi-repository owners are queued for expansion.
 - **Location discovery:** term 17 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

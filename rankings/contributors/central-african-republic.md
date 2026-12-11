@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 03 Dec 2026 | <a href="../../data/contributors/CF.json">JSON</a> |
+| 🟡 Provisional | **12** | 06 Dec 2026 | <a href="../../data/contributors/CF.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>03 Dec 2025</b> to <b>03 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>11 Dec 2025</b> to <b>11 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,8 +26,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/xusenlin"><img src="https://avatars.githubusercontent.com/u/14531906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xusenlin"><b>Selwyn</b></a><br><sub>&#64;xusenlin · 131 followers</sub></td>
-<td align="right"><b>595</b></td>
-<td align="right">557</td>
+<td align="right"><b>600</b></td>
+<td align="right">562</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">4</td>
@@ -141,7 +141,7 @@
 - **Measured:** 33 of 33 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 21 of 59 in round 1.
+- **Location discovery:** term 24 of 59 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

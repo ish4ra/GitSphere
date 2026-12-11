@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **18** | 03 Dec 2026 | <a href="../../data/developers/FK.json">JSON</a> |
+| 🟢 Published | **18** | 06 Dec 2026 | <a href="../../data/developers/FK.json">JSON</a> |
 
 </div>
 

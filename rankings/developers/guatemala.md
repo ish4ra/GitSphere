@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **437** | 03 Dec 2026 | <a href="../../data/developers/GT.json">JSON</a> |
+| 🟡 Provisional | **437** | 04 Dec 2026 | <a href="../../data/developers/GT.json">JSON</a> |
 
 </div>
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/PieroCastillo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PieroCastillo/Aura.UI"><b>PieroCastillo/Aura.UI</b></a><br><sub>A Library with a lot of Controls for AvaloniaUI</sub></td>
-<td align="right"><b>725</b></td>
+<td align="right"><b>723</b></td>
 <td align="right">52</td>
 <td>C#</td>
 </tr>
@@ -185,8 +185,8 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/DeluxeAlonso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeluxeAlonso/UpcomingMovies"><b>DeluxeAlonso/UpcomingMovies</b></a><br><sub>Movies app written in Swift 5 using the TMDb API and demonstrating Clean Architecture, Dependency Injection, MVVM and C…</sub></td>
-<td align="right"><b>595</b></td>
-<td align="right">69</td>
+<td align="right"><b>600</b></td>
+<td align="right">70</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -282,31 +282,31 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 27-billion-parameter AI running on a PS4. Offline.</sub></td>
+<td align="right"><b>398</b></td>
+<td align="right">52</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/sashirestela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sashirestela/simple-openai"><b>sashirestela/simple-openai</b></a><br><sub>A Java library to use the OpenAI Api in the simplest possible way.</sub></td>
 <td align="right"><b>381</b></td>
 <td align="right">55</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/WhatsOSINT"><b>HackUnderway/WhatsOSINT</b></a><br><sub>View data of a WhatsApp number, including its status, photo, etc. 🕵🏽♂️</sub></td>
 <td align="right"><b>380</b></td>
 <td align="right">77</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/aleckrh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aleckrh/laravel-sb-admin-2"><b>aleckrh/laravel-sb-admin-2</b></a><br><sub>⚡ Laravel 13, 12, 11, 10, 9, 8 + SB Admin 2</sub></td>
 <td align="right"><b>378</b></td>
 <td align="right">127</td>
 <td>Blade</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 27-billion-parameter AI running on a PS4. Offline.</sub></td>
-<td align="right"><b>364</b></td>
-<td align="right">48</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/Pablituuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pablituuu/react-video-editor"><b>Pablituuu/react-video-editor</b></a><br><sub>Online video editor alternative to canva and capcut. React video editor.</sub></td>
-<td align="right"><b>251</b></td>
+<td align="right"><b>253</b></td>
 <td align="right">60</td>
 <td>TypeScript</td>
 </tr>
@@ -695,17 +695,17 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/whatslookup"><b>HackUnderway/whatslookup</b></a><br><sub>Herramienta de OSINT para WhatsApp que permite obtener fotos de perfil, ver cuentas Business, consultar estado e inform…</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">34</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/bjrmatos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bjrmatos/electron-workers"><b>bjrmatos/electron-workers</b></a><br><sub>Run electron scripts in managed workers :rocket:</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/whatslookup"><b>HackUnderway/whatslookup</b></a><br><sub>Herramienta de OSINT para WhatsApp que permite obtener fotos de perfil, ver cuentas Business, consultar estado e inform…</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">34</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>

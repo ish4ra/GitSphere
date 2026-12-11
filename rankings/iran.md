@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/IR.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/IR.json">JSON</a> |
 
 </div>
 
@@ -234,14 +234,14 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/niyumard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niyumard/Doom-Emacs-Cheat-Sheet"><b>niyumard/Doom-Emacs-Cheat-Sheet</b></a><br><sub>This is a cheat sheet for doom emacs, mostly from the guides I see online.</sub></td>
-<td align="right"><b>748</b></td>
+<td align="right"><b>751</b></td>
 <td align="right">71</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/MatinGhanbari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatinGhanbari/v2ray-configs"><b>MatinGhanbari/v2ray-configs</b></a><br><sub>♾️ Free V2ray Configs, Updating Every 15 minutes.</sub></td>
-<td align="right"><b>726</b></td>
+<td align="right"><b>727</b></td>
 <td align="right">86</td>
 <td>HTML</td>
 </tr>
@@ -256,7 +256,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/kavaan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kavaan/clean-architecture-solution-template"><b>kavaan/clean-architecture-solution-template</b></a><br><sub>You don&#39;t always need to start over; consider utilizing the existing infrastructure!</sub></td>
 <td align="right"><b>687</b></td>
-<td align="right">129</td>
+<td align="right">130</td>
 <td>—</td>
 </tr>
 <tr>
@@ -277,14 +277,14 @@
 <td align="right">37</td>
 <td><img src="https://github.com/thisisnabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thisisnabi/Blogger"><b>thisisnabi/Blogger</b></a><br><sub>Clean Architecture, CQRS, and DDD Implementation by ASP.NET Core Blog problem domain.</sub></td>
 <td align="right"><b>632</b></td>
-<td align="right">155</td>
+<td align="right">153</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/icubaby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icubaby/SideRail"><b>icubaby/SideRail</b></a><br><sub>Bold control panel for your server, one-click deploy on Railway</sub></td>
-<td align="right"><b>603</b></td>
-<td align="right">1,593</td>
+<td align="right"><b>604</b></td>
+<td align="right">1,595</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -312,7 +312,7 @@
 <td align="right">42</td>
 <td><img src="https://github.com/irbigdata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/irbigdata/data-dockerfiles"><b>irbigdata/data-dockerfiles</b></a><br><sub>a curated list of docker-compose files prepared for testing data engineering tools, databases and open source libraries.</sub></td>
 <td align="right"><b>581</b></td>
-<td align="right">58</td>
+<td align="right">59</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

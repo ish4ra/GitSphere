@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **82** | 08 Dec 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **83** | 08 Dec 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -179,7 +179,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/CarlBugeja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CarlBugeja/Open-Reflow"><b>CarlBugeja/Open-Reflow</b></a><br><sub>A controller for self-reflowing PCBs</sub></td>
 <td align="right"><b>271</b></td>
-<td align="right">36</td>
+<td align="right">35</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -416,7 +416,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/terranc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terranc/claude-telegram-bot-bridge"><b>terranc/claude-telegram-bot-bridge</b></a><br><sub>A lightweight Telegram bot that bridges Claude Code to any local folder, with autostart support for remote mobile devel…</sub></td>
-<td align="right"><b>138</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
@@ -595,6 +595,13 @@
 <td align="right">3</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/olljanat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olljanat/csi-plugins-for-docker-swarm"><b>olljanat/csi-plugins-for-docker-swarm</b></a></td>
+<td align="right"><b>81</b></td>
+<td align="right">13</td>
+<td>Shell</td>
+</tr>
 </tbody>
 </table>
 
@@ -603,7 +610,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 83 stars; 82 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 81 stars; 83 attributed candidates are tracked.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

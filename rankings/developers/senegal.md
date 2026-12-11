@@ -115,14 +115,14 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/andrewSarr"><img src="https://avatars.githubusercontent.com/u/109352018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewSarr"><b>Andre Sarr</b></a><br><sub>&#64;andrewSarr</sub></td>
-<td align="right"><b>165</b></td>
+<td align="right"><b>166</b></td>
 <td align="right">86</td>
 <td><sub>Dakar</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/khalifabeye"><img src="https://avatars.githubusercontent.com/u/122393408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalifabeye"><b>Khalifa Ababacar BEYE</b></a><br><sub>&#64;khalifabeye</sub></td>
-<td align="right"><b>165</b></td>
+<td align="right"><b>166</b></td>
 <td align="right">49</td>
 <td><sub>Grand Yoff, DK</sub></td>
 </tr>
@@ -1341,7 +1341,7 @@
 <td align="right">189</td>
 <td><a href="https://github.com/jnlandu"><img src="https://avatars.githubusercontent.com/u/160284820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jnlandu"><b>Jeremie Mabiala</b></a><br><sub>&#64;jnlandu</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">67</td>
+<td align="right">75</td>
 <td><sub>Senegal, Dakar</sub></td>
 </tr>
 <tr>

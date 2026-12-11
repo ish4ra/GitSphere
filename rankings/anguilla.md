@@ -14,20 +14,20 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🔵 Building | **0** | — | <a href="../data/AI.json">JSON</a> |
+| ⚪ No attributable results | **0** | — | <a href="../data/AI.json">JSON</a> |
 
 </div>
 
-> Discovery for this country is still running. Results appear here automatically as soon as attributable entries are found and verified.
+> Discovery finished without finding any public GitHub profile whose location attributes unambiguously to this country. GitSphere does not fabricate or guess results.
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Building. 
+- **Status:** No attributable results. 
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has — stars; 0 attributed candidates are tracked.
 - 18 multi-repository owners are queued for expansion.
-- **Location discovery:** term 21 of 22 in round 1.
+- **Location discovery:** round completed 11 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

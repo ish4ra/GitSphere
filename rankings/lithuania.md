@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/LT.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/LT.json">JSON</a> |
 
 </div>
 
@@ -240,17 +240,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/CreativeIT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CreativeIT/material-dashboard-lite"><b>CreativeIT/material-dashboard-lite</b></a><br><sub>A free dashboard template with material design lite</sub></td>
-<td align="right"><b>756</b></td>
-<td align="right">217</td>
-<td>HTML</td>
+<td><img src="https://github.com/espkvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/espkvm/espkvm"><b>espkvm/espkvm</b></a><br><sub>IP-KVM on the ESP32-P4: HDMI capture, USB keyboard and mouse, and a browser console over HTTPS</sub></td>
+<td align="right"><b>762</b></td>
+<td align="right">56</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/espkvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/espkvm/espkvm"><b>espkvm/espkvm</b></a><br><sub>IP-KVM on the ESP32-P4: HDMI capture, USB keyboard and mouse, and a browser console over HTTPS</sub></td>
-<td align="right"><b>753</b></td>
-<td align="right">54</td>
-<td>C</td>
+<td><img src="https://github.com/CreativeIT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CreativeIT/material-dashboard-lite"><b>CreativeIT/material-dashboard-lite</b></a><br><sub>A free dashboard template with material design lite</sub></td>
+<td align="right"><b>756</b></td>
+<td align="right">216</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -289,23 +289,23 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/podo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/podo/awesome-framer"><b>podo/awesome-framer</b></a><br><sub>A curated list of awesome things related to Framer prototyping tool</sub></td>
+<td align="right"><b>622</b></td>
+<td align="right">57</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/Insality.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Insality/druid"><b>Insality/druid</b></a><br><sub>Powerful Defold UI component framework</sub></td>
 <td align="right"><b>621</b></td>
 <td align="right">60</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">40</td>
-<td><img src="https://github.com/podo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/podo/awesome-framer"><b>podo/awesome-framer</b></a><br><sub>A curated list of awesome things related to Framer prototyping tool</sub></td>
-<td align="right"><b>621</b></td>
-<td align="right">53</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">41</td>
 <td><img src="https://github.com/kibertoad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kibertoad/toad-scheduler"><b>kibertoad/toad-scheduler</b></a><br><sub>In-memory Node.js and browser job scheduler</sub></td>
 <td align="right"><b>611</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/if-not-nil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/if-not-nil/revo"><b>if-not-nil/revo</b></a><br><sub>a dynamic language for the joy of programming</sub></td>
-<td align="right"><b>586</b></td>
+<td align="right"><b>587</b></td>
 <td align="right">25</td>
 <td>Zig</td>
 </tr>
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/mkobuolys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkobuolys/flutter-design-challenges"><b>mkobuolys/flutter-design-challenges</b></a><br><sub>Flutter Design Challenges</sub></td>
-<td align="right"><b>574</b></td>
+<td align="right"><b>573</b></td>
 <td align="right">159</td>
 <td>Dart</td>
 </tr>
@@ -569,66 +569,66 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/jvitkauskas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jvitkauskas/m-flasher"><b>jvitkauskas/m-flasher</b></a></td>
+<td align="right"><b>342</b></td>
+<td align="right">14</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/jakutis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jakutis/httpinvoke"><b>jakutis/httpinvoke</b></a><br><sub>A no-dependencies HTTP client library for browsers and Node.js with a promise-based or Node.js-style callback-based API…</sub></td>
 <td align="right"><b>341</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/lekevicius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lekevicius/october30"><b>lekevicius/october30</b></a><br><sub>macOS Screen Saver showing 371 Apple logos from their 2018 iPad event</sub></td>
 <td align="right"><b>341</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/justinas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justinas/nixos-ha-kubernetes"><b>justinas/nixos-ha-kubernetes</b></a><br><sub>Toy highly-available Kubernetes cluster on NixOS</sub></td>
 <td align="right"><b>339</b></td>
 <td align="right">10</td>
 <td>Nix</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/mgedmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mgedmin/profilehooks"><b>mgedmin/profilehooks</b></a><br><sub>Python decorators for profiling/tracing/timing a single function</sub></td>
 <td align="right"><b>338</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/deniz-blue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniz-blue/mcman"><b>deniz-blue/mcman</b></a><br><sub>Powerful Minecraft Server Manager CLI. Easily install jars (server, plugins &amp; mods) and write config files. Docker and…</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">28</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/DarkaOnLine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DarkaOnLine/SwaggerLume"><b>DarkaOnLine/SwaggerLume</b></a><br><sub>Lumen swagger</sub></td>
 <td align="right"><b>330</b></td>
 <td align="right">84</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/rokups.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rokups/hello-vue-django"><b>rokups/hello-vue-django</b></a> <sub>archived</sub><br><sub>vuejs and Django integration with hot code reload. Dont use this, use https://github.com/NdagiStanley/vue-django or htt…</sub></td>
 <td align="right"><b>329</b></td>
 <td align="right">93</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/ivelum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivelum/job"><b>ivelum/job</b></a></td>
 <td align="right"><b>328</b></td>
 <td align="right">31</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/jvitkauskas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jvitkauskas/m-flasher"><b>jvitkauskas/m-flasher</b></a></td>
-<td align="right"><b>326</b></td>
-<td align="right">14</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">88</td>

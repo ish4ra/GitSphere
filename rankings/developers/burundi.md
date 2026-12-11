@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **592** | 03 Dec 2026 | <a href="../../data/developers/BI.json">JSON</a> |
+| 🟡 Provisional | **592** | 04 Dec 2026 | <a href="../../data/developers/BI.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/ArtcalO"><img src="https://avatars.githubusercontent.com/u/44280172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArtcalO"><b>The Lone Wolf</b></a><br><sub>&#64;ArtcalO</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>64</b></td>
 <td align="right">73</td>
 <td><sub>Bujumbura, BURUNDI</sub></td>
 </tr>
@@ -2571,38 +2571,38 @@
 </tr>
 <tr>
 <td align="right">365</td>
+<td><a href="https://github.com/Audaby"><img src="https://avatars.githubusercontent.com/u/211959748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Audaby"><b>Audace Irivuzimana</b></a><br><sub>&#64;Audaby</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">11</td>
+<td><sub>Burundi</sub></td>
+</tr>
+<tr>
+<td align="right">366</td>
 <td><a href="https://github.com/DieudonneManir"><img src="https://avatars.githubusercontent.com/u/72622096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DieudonneManir"><b>Manirambona</b></a><br><sub>&#64;DieudonneManir</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">366</td>
+<td align="right">367</td>
 <td><a href="https://github.com/duduel"><img src="https://avatars.githubusercontent.com/u/39193162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duduel"><b>Eliel Dushime</b></a><br><sub>&#64;duduel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">367</td>
+<td align="right">368</td>
 <td><a href="https://github.com/JohnMikeBukuru"><img src="https://avatars.githubusercontent.com/u/174831977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnMikeBukuru"><b>mnk</b></a><br><sub>&#64;JohnMikeBukuru</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>BUJUMBURA</sub></td>
 </tr>
 <tr>
-<td align="right">368</td>
+<td align="right">369</td>
 <td><a href="https://github.com/mufasa-cybercode"><img src="https://avatars.githubusercontent.com/u/202074541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mufasa-cybercode"><b>Ntwari Joshua</b></a><br><sub>&#64;mufasa-cybercode</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">369</td>
-<td><a href="https://github.com/Audaby"><img src="https://avatars.githubusercontent.com/u/211959748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Audaby"><b>Audace Irivuzimana</b></a><br><sub>&#64;Audaby</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">10</td>
-<td><sub>Burundi</sub></td>
 </tr>
 <tr>
 <td align="right">370</td>
@@ -4174,7 +4174,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 592 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 15 of 33 in round 1.
+- **Location discovery:** term 18 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

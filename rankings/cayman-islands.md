@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **31** | 08 Dec 2026 | <a href="../data/KY.json">JSON</a> |
+| 🟡 Provisional | **32** | 08 Dec 2026 | <a href="../data/KY.json">JSON</a> |
 
 </div>
 
@@ -123,7 +123,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/Abstract-Foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abstract-Foundation/examples"><b>Abstract-Foundation/examples</b></a><br><sub>Cloneable starter templates &amp; example repos to help kickstart your next project on Abstract.</sub></td>
 <td align="right"><b>165</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/guhhhhaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guhhhhaa/wula-scifi"><b>guhhhhaa/wula-scifi</b></a><br><sub>chinese NLP corpus of chinese science fiction, chinese science fiction corpus: Archive of the Ark Plan of Ula Science F…</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">35</td>
 <td>—</td>
 </tr>
@@ -238,6 +238,13 @@
 <td align="right">21</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/quadratic-funding"><b>gitcoinco/quadratic-funding</b></a><br><sub>This is an open source implementation of quadratic funding, a design for philanthropic and publicly-funded seeding, whi…</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">18</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -246,7 +253,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 84 stars; 31 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 82 stars; 32 attributed candidates are tracked.
 - 52 multi-repository owners are queued for expansion.
 - **Location discovery:** term 16 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

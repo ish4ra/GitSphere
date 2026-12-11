@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **112** | 03 Dec 2026 | <a href="../../data/developers/AX.json">JSON</a> |
+| 🟡 Provisional | **113** | 04 Dec 2026 | <a href="../../data/developers/AX.json">JSON</a> |
 
 </div>
 
@@ -800,6 +800,13 @@
 </tr>
 <tr>
 <td align="right">112</td>
+<td><a href="https://github.com/Snisser"><img src="https://avatars.githubusercontent.com/u/112572979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Snisser"><b>William Rosenholm</b></a><br><sub>&#64;Snisser</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Jomala</sub></td>
+</tr>
+<tr>
+<td align="right">113</td>
 <td><a href="https://github.com/TerriToniAX"><img src="https://avatars.githubusercontent.com/u/31062064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TerriToniAX"><b>Toni Brandt</b></a><br><sub>&#64;TerriToniAX</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -813,8 +820,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 112 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 19 of 33 in round 1.
+- Organizations are excluded. 113 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 22 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

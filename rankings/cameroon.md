@@ -52,15 +52,15 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/RMPR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RMPR/atbswp"><b>RMPR/atbswp</b></a><br><sub>A minimalist macro recorder</sub></td>
-<td align="right"><b>752</b></td>
+<td align="right"><b>753</b></td>
 <td align="right">91</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/dekusms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dekusms/DekuSMS-Android"><b>dekusms/DekuSMS-Android</b></a><br><sub>Android SMS app ~ Featuring E2EE, Cloud Forwarding, RMQ integrations</sub></td>
-<td align="right"><b>606</b></td>
-<td align="right">40</td>
+<td align="right"><b>607</b></td>
+<td align="right">41</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -101,8 +101,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/logos-apps"><b>ln-dev7/logos-apps</b></a><br><sub>🎨 A free, open collection of 15,000+ clean SVG logos for apps, tools &amp; tech brands.</sub></td>
-<td align="right"><b>295</b></td>
-<td align="right">32</td>
+<td align="right"><b>297</b></td>
+<td align="right">33</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -149,24 +149,24 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/donaldte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert"><b>donaldte/azure-devops-bootcamp-zero-a-expert</b></a><br><sub>Dépôt pour apprendre Azure à partir de zéro. Ce dépôt couvre l&#39;ensemble des fondamentaux d&#39;Azure requis pour un ingénie…</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">184</td>
+<td>HCL</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/CWSpear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CWSpear/hyperterm-visor"><b>CWSpear/hyperterm-visor</b></a> <sub>archived</sub><br><sub>Open your Hyper terminal from anywhere with a global hotkey.</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/donaldte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donaldte/Formation-Devops"><b>donaldte/Formation-Devops</b></a><br><sub>Formation DevOps DevOps avec Linux, Shell, Git/GitHub, AWS et CI/CD, Jenkins, Terraform, K8s, Ansible, ArgoCD, Projet,…</sub></td>
 <td align="right"><b>163</b></td>
-<td align="right">193</td>
+<td align="right">195</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><img src="https://github.com/donaldte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert"><b>donaldte/azure-devops-bootcamp-zero-a-expert</b></a><br><sub>Dépôt pour apprendre Azure à partir de zéro. Ce dépôt couvre l&#39;ensemble des fondamentaux d&#39;Azure requis pour un ingénie…</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">181</td>
-<td>HCL</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -205,24 +205,24 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/rasengan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rasengan-dev/rasenganjs"><b>rasengan-dev/rasenganjs</b></a><br><sub>Rasengan.js is a full-stack meta-framework for React — SSR, SSG, and a built-in backend, running anywhere from Node.js…</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">9</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/baimamboukar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baimamboukar/voting_system_app"><b>baimamboukar/voting&#95;system&#95;app</b></a><br><sub>E-voting system based on blockchain technology, with ethereum, flutter/dart</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">49</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/CodeBoy722.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeBoy722/ViewPager2_Transformers"><b>CodeBoy722/ViewPager2&#95;Transformers</b></a><br><sub>ViewPager2 transformers and examples for your android projects</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">17</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/rasengan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rasengan-dev/rasenganjs"><b>rasengan-dev/rasenganjs</b></a><br><sub>Rasengan.js is a full-stack meta-framework for React — SSR, SSG, and a built-in backend, running anywhere from Node.js…</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">9</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -296,6 +296,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 85 stars; 38 attributed candidates are tracked.
+- 17 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

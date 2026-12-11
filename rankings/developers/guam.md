@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **180** | 03 Dec 2026 | <a href="../../data/developers/GU.json">JSON</a> |
+| 🟡 Provisional | **180** | 04 Dec 2026 | <a href="../../data/developers/GU.json">JSON</a> |
 
 </div>
 
@@ -576,73 +576,73 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/devilmaycry671"><img src="https://avatars.githubusercontent.com/u/245401436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devilmaycry671"><b>Dante Calvo</b></a><br><sub>&#64;devilmaycry671</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>guam</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/Ej22raptor"><img src="https://avatars.githubusercontent.com/u/19356810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ej22raptor"><b>Edward Delos Santos II</b></a><br><sub>&#64;Ej22raptor</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/guamman28"><img src="https://avatars.githubusercontent.com/u/73055029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guamman28"><b>Cj Reyes</b></a><br><sub>&#64;guamman28</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/hungryfr33lanc3r"><img src="https://avatars.githubusercontent.com/u/19143083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hungryfr33lanc3r"><b>Bo0z3ch3chA</b></a><br><sub>&#64;hungryfr33lanc3r</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/IdolCrasher"><img src="https://avatars.githubusercontent.com/u/1706148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IdolCrasher"><b>Adam Herring</b></a><br><sub>&#64;IdolCrasher</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Santa Rita, Guam</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/rexiekay"><img src="https://avatars.githubusercontent.com/u/20868224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rexiekay"><b>Rexie Kanemoto</b></a><br><sub>&#64;rexiekay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>guam</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/tybarra"><img src="https://avatars.githubusercontent.com/u/8638988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tybarra"><b>Therese Ybarra</b></a><br><sub>&#64;tybarra</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/WXslaughter"><img src="https://avatars.githubusercontent.com/u/61614940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WXslaughter"><b>WXslaughter</b></a><br><sub>&#64;WXslaughter</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/altobismol"><img src="https://avatars.githubusercontent.com/u/6076682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/altobismol"><b>Daniel</b></a><br><sub>&#64;altobismol</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/cdaganon"><img src="https://avatars.githubusercontent.com/u/28652415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdaganon"><b>cdaganon</b></a><br><sub>&#64;cdaganon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guam</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><a href="https://github.com/devilmaycry671"><img src="https://avatars.githubusercontent.com/u/245401436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devilmaycry671"><b>Dante Calvo</b></a><br><sub>&#64;devilmaycry671</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>guam</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>

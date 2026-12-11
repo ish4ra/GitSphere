@@ -233,17 +233,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><img src="https://github.com/mshll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mshll/ghostwriter"><b>mshll/ghostwriter</b></a><br><sub>System-wide, on-device AI autocomplete for macOS</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">11</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><img src="https://github.com/hassanyousufx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hassanyousufx/Simple-Server-and-Chat-Program"><b>hassanyousufx/Simple-Server-and-Chat-Program</b></a><br><sub>A simple socket programming which creates a connection between two terminals on linux.</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">80</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><img src="https://github.com/mshll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mshll/ghostwriter"><b>mshll/ghostwriter</b></a><br><sub>System-wide, on-device AI autocomplete for macOS</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">9</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">33</td>

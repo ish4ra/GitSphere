@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 03 Dec 2026 | <a href="../../data/developers/CU.json">JSON</a> |
+| 🟡 Provisional | **401** | 04 Dec 2026 | <a href="../../data/developers/CU.json">JSON</a> |
 
 </div>
 
@@ -1145,7 +1145,7 @@
 <td align="right">161</td>
 <td><a href="https://github.com/Dantescur"><img src="https://avatars.githubusercontent.com/u/130628231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dantescur"><b>Daniel</b></a><br><sub>&#64;Dantescur</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>

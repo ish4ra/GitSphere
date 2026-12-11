@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/AM.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/AM.json">JSON</a> |
 
 </div>
 
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/suren-atoyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suren-atoyan/react-pwa"><b>suren-atoyan/react-pwa</b></a><br><sub>Starter kit for modern web applications</sub></td>
-<td align="right"><b>717</b></td>
+<td align="right"><b>718</b></td>
 <td align="right">154</td>
 <td>TypeScript</td>
 </tr>
@@ -248,22 +248,22 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/vpashkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vpashkov/awesome-nim"><b>vpashkov/awesome-nim</b></a> <sub>archived</sub><br><sub>A curated list of awesome Nim frameworks, libraries and software. Inspired by other awesome lists.</sub></td>
-<td align="right"><b>652</b></td>
+<td align="right"><b>653</b></td>
 <td align="right">38</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/nerdyslacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nerdyslacker/desktop-web-browsers"><b>nerdyslacker/desktop-web-browsers</b></a><br><sub>Almost full list of all desktop web browsers</sub></td>
-<td align="right"><b>638</b></td>
+<td align="right"><b>640</b></td>
 <td align="right">64</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/dannote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dannote/figma-use"><b>dannote/figma-use</b></a><br><sub>Control Figma from the command line. Full read/write access for AI agents — create shapes, text, components, set styles…</sub></td>
-<td align="right"><b>616</b></td>
-<td align="right">45</td>
+<td align="right"><b>617</b></td>
+<td align="right">47</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/boxfrommars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boxfrommars/rutorika-sortable"><b>boxfrommars/rutorika-sortable</b></a><br><sub>Adds sortable behavior to Laravel Eloquent models</sub></td>
 <td align="right"><b>288</b></td>
-<td align="right">47</td>
+<td align="right">46</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -577,14 +577,14 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/rasjonell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rasjonell/dashbrew"><b>rasjonell/dashbrew</b></a><br><sub>TUI dashboard builder that lets you visualize data from scripts and APIs right in your console</sub></td>
-<td align="right"><b>282</b></td>
+<td align="right"><b>283</b></td>
 <td align="right">8</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/FaceONNX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FaceONNX/FaceONNX"><b>FaceONNX/FaceONNX</b></a><br><sub>Face recognition and analytics library based on deep neural networks and ONNX runtime</sub></td>
-<td align="right"><b>280</b></td>
+<td align="right"><b>279</b></td>
 <td align="right">50</td>
 <td>C#</td>
 </tr>
@@ -612,7 +612,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/infoculture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infoculture/plainrussian"><b>infoculture/plainrussian</b></a><br><sub>Plain Russian Language / Понятный (простой) русский язык.</sub></td>
-<td align="right"><b>255</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">60</td>
 <td>Python</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 228 stars; 150 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

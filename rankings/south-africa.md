@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/ZA.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/ZA.json">JSON</a> |
 
 </div>
 
@@ -240,24 +240,24 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/impossible-os"><b>rizonesoft/impossible-os</b></a><br><sub>A 64-bit operating system built from scratch for modern x86-64 hardware: UEFI boot, a compositing desktop, and a native…</sub></td>
+<td align="right"><b>814</b></td>
+<td align="right">30</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/micah5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micah5/PSone.css"><b>micah5/PSone.css</b></a><br><sub>🎮 PS1 style CSS Framework, inspired by NES.css</sub></td>
 <td align="right"><b>808</b></td>
 <td align="right">35</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/fluffypony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fluffypony/yojam"><b>fluffypony/yojam</b></a><br><sub>open links on macOS in whatever browser, app, or profile you need - whatever yo jam is</sub></td>
 <td align="right"><b>800</b></td>
 <td align="right">409</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/impossible-os"><b>rizonesoft/impossible-os</b></a><br><sub>A 64-bit operating system built from scratch for modern x86-64 hardware: UEFI boot, a compositing desktop, and a native…</sub></td>
-<td align="right"><b>796</b></td>
-<td align="right">30</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -283,14 +283,14 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/mvniekerk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvniekerk/tokio-cron-scheduler"><b>mvniekerk/tokio-cron-scheduler</b></a><br><sub>Schedule tasks on Tokio using cron-like annotation</sub></td>
-<td align="right"><b>745</b></td>
-<td align="right">84</td>
+<td align="right"><b>746</b></td>
+<td align="right">83</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/smarzban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smarzban/herdr-file-viewer"><b>smarzban/herdr-file-viewer</b></a><br><sub>A git-aware, read-only file viewer for herdr. Mouse friendly, keyboard-driven TUI: tree + content pane with diffs, rend…</sub></td>
-<td align="right"><b>734</b></td>
+<td align="right"><b>739</b></td>
 <td align="right">68</td>
 <td>Rust</td>
 </tr>
@@ -374,8 +374,8 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/ZubeidHendricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZubeidHendricks/youtube-mcp-server"><b>ZubeidHendricks/youtube-mcp-server</b></a><br><sub>MCP Server for YouTube API, enabling video management, Shorts creation, and advanced analytics</sub></td>
-<td align="right"><b>618</b></td>
-<td align="right">150</td>
+<td align="right"><b>620</b></td>
+<td align="right">151</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -395,7 +395,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/williamhunter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/williamhunter/topy"><b>williamhunter/topy</b></a><br><sub>Topology Optimization using Python</sub></td>
-<td align="right"><b>583</b></td>
+<td align="right"><b>586</b></td>
 <td align="right">140</td>
 <td>Python</td>
 </tr>

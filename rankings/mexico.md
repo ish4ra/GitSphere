@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/MX.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/MX.json">JSON</a> |
 
 </div>
 
@@ -394,17 +394,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/ivam3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivam3/i-Haklab"><b>ivam3/i-Haklab</b></a><br><sub>i-Haklab is a hacking laboratory for Termux that contains open source tools for pentesting, scan/find vulnerabilities,…</sub></td>
+<td align="right"><b>671</b></td>
+<td align="right">71</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/unosquare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unosquare/raspberryio"><b>unosquare/raspberryio</b></a> <sub>archived</sub><br><sub>The Raspberry Pi&#39;s IO Functionality in an easy-to-use API for Mono/.NET/C#</sub></td>
 <td align="right"><b>669</b></td>
 <td align="right">102</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><img src="https://github.com/ivam3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivam3/i-Haklab"><b>ivam3/i-Haklab</b></a><br><sub>i-Haklab is a hacking laboratory for Termux that contains open source tools for pentesting, scan/find vulnerabilities,…</sub></td>
-<td align="right"><b>669</b></td>
-<td align="right">70</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -416,7 +416,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/plasma-smart-video-wallpaper-reborn"><b>luisbocanegra/plasma-smart-video-wallpaper-reborn</b></a><br><sub>Plasma 6 wallpaper plugin to play videos on your Desktop/Lock Screen.</sub></td>
-<td align="right"><b>648</b></td>
+<td align="right"><b>652</b></td>
 <td align="right">45</td>
 <td>QML</td>
 </tr>
@@ -444,7 +444,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/ONElua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONElua/AutoPlugin2"><b>ONElua/AutoPlugin2</b></a><br><sub>Next AutoPlugin 2</sub></td>
-<td align="right"><b>599</b></td>
+<td align="right"><b>601</b></td>
 <td align="right">53</td>
 <td>Lua</td>
 </tr>
@@ -465,8 +465,8 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/samacs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samacs/simple_html_dom"><b>samacs/simple&#95;html&#95;dom</b></a><br><sub>Just a Simple HTML DOM library fork. (http://simplehtmldom.sourceforge.net/)</sub></td>
-<td align="right"><b>582</b></td>
-<td align="right">522</td>
+<td align="right"><b>581</b></td>
+<td align="right">521</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -479,15 +479,15 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/samboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samboy/MaraDNS"><b>samboy/MaraDNS</b></a><br><sub>MaraDNS: A small open-source DNS server</sub></td>
-<td align="right"><b>575</b></td>
-<td align="right">69</td>
+<td align="right"><b>574</b></td>
+<td align="right">68</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/maquina-app.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maquina-app/rails-mcp-server"><b>maquina-app/rails-mcp-server</b></a> <sub>archived</sub><br><sub>A Ruby gem implementation of a Model Context Protocol (MCP) server for Rails projects. This server allows LLMs (Large L…</sub></td>
 <td align="right"><b>574</b></td>
-<td align="right">37</td>
+<td align="right">36</td>
 <td>Ruby</td>
 </tr>
 <tr>

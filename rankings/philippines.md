@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/PH.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/PH.json">JSON</a> |
 
 </div>
 
@@ -304,21 +304,21 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/Blapples.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blapples/SekaiPop"><b>Blapples/SekaiPop</b></a><br><sub>a project sekai inspired quickshell rice</sub></td>
-<td align="right"><b>760</b></td>
-<td align="right">57</td>
+<td align="right"><b>769</b></td>
+<td align="right">58</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/baudm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baudm/parseq"><b>baudm/parseq</b></a><br><sub>Scene Text Recognition with Permuted Autoregressive Sequence Models (ECCV 2022)</sub></td>
-<td align="right"><b>754</b></td>
+<td align="right"><b>755</b></td>
 <td align="right">162</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/lxsmnsyc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxsmnsyc/seroval"><b>lxsmnsyc/seroval</b></a><br><sub>Stringify JS values</sub></td>
-<td align="right"><b>745</b></td>
+<td align="right"><b>750</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/icedman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icedman/search-light"><b>icedman/search-light</b></a><br><sub>Gnome Extension to bring macOS&#39;s Spotlight functionality</sub></td>
 <td align="right"><b>694</b></td>
-<td align="right">90</td>
+<td align="right">91</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -381,7 +381,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/bailabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bailabs/tailpos"><b>bailabs/tailpos</b></a><br><sub>TailPOS an Offline First Open Source POS for ERPNext</sub></td>
-<td align="right"><b>674</b></td>
+<td align="right"><b>675</b></td>
 <td align="right">251</td>
 <td>JavaScript</td>
 </tr>
@@ -395,7 +395,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/dlsucomet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dlsucomet/MLResources"><b>dlsucomet/MLResources</b></a><br><sub>Repository for Machine Learning resources, frameworks, and projects. Managed by the DLSU Machine Learning Group.</sub></td>
-<td align="right"><b>651</b></td>
+<td align="right"><b>652</b></td>
 <td align="right">268</td>
 <td>—</td>
 </tr>
@@ -403,7 +403,7 @@
 <td align="right">55</td>
 <td><img src="https://github.com/glennraya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glennraya/vscode-settings-json"><b>glennraya/vscode-settings-json</b></a><br><sub>VS Code settings JSON, CSS, and JS files for IDE minimalist.</sub></td>
 <td align="right"><b>647</b></td>
-<td align="right">182</td>
+<td align="right">181</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -437,8 +437,8 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/alvincrisuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvincrisuy/clashX"><b>alvincrisuy/clashX</b></a><br><sub>A rule based shadowsocks proxy with GUI for Mac base on clash.</sub></td>
-<td align="right"><b>600</b></td>
-<td align="right">4,682</td>
+<td align="right"><b>601</b></td>
+<td align="right">4,680</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -458,7 +458,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/accntech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/accntech/shad-ui"><b>accntech/shad-ui</b></a><br><sub>Avalonia-based UI Library inspired by shadcn and Suki UI Library</sub></td>
-<td align="right"><b>586</b></td>
+<td align="right"><b>588</b></td>
 <td align="right">58</td>
 <td>C#</td>
 </tr>

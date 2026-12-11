@@ -232,21 +232,21 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/kavehei-lang"><img src="https://avatars.githubusercontent.com/u/248089967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kavehei-lang"><b>Anastasia - HIKUTINI</b></a><br><sub>&#64;kavehei-lang · 1 followers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">27</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/desvige"><img src="https://avatars.githubusercontent.com/u/8203829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/desvige"><b>Olivier Sallenave</b></a><br><sub>&#64;desvige · 5 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">21</td>
 <td align="right">7</td>
 <td align="right">1</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/kavehei-lang"><img src="https://avatars.githubusercontent.com/u/248089967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kavehei-lang"><b>Anastasia - HIKUTINI</b></a><br><sub>&#64;kavehei-lang · 1 followers</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">25</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">26</td>

@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/shihabal3amri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shihabal3amri/DiAuto"><b>shihabal3amri/DiAuto</b></a><br><sub>Wireless and USB Android Auto receiver for BYD DiLink. No extra phone app or dongle.</sub></td>
-<td align="right"><b>595</b></td>
+<td align="right"><b>599</b></td>
 <td align="right">82</td>
 <td>Kotlin</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/GR.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/GR.json">JSON</a> |
 
 </div>
 
@@ -640,42 +640,42 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/Lovely-Sim-Racing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lovely-Sim-Racing/lovely-dashboard"><b>Lovely-Sim-Racing/lovely-dashboard</b></a><br><sub>A multifunctional feature packed SimHub Dashboard (DDU) and a matching Stream Overlay.</sub></td>
-<td align="right"><b>756</b></td>
+<td align="right"><b>757</b></td>
 <td align="right">52</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/Ilias1988.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ilias1988/Hacking-Cheatsheets"><b>Ilias1988/Hacking-Cheatsheets</b></a><br><sub>A comprehensive collection of penetration testing cheatsheets, guides, and tools.</sub></td>
-<td align="right"><b>752</b></td>
+<td align="right"><b>751</b></td>
 <td align="right">101</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/malwarepad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malwarepad/cavOS"><b>malwarepad/cavOS</b></a><br><sub>💾 Amd64 operating system in C. Trying to make a full OS, with a simple and readable codebase!</sub></td>
-<td align="right"><b>737</b></td>
+<td align="right"><b>739</b></td>
 <td align="right">53</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/abatsakidis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abatsakidis/PDFDeSecure"><b>abatsakidis/PDFDeSecure</b></a><br><sub>An easy-to-use PDF Unlocker. Remove copy-protection from PDF files.</sub></td>
-<td align="right"><b>732</b></td>
+<td align="right"><b>730</b></td>
 <td align="right">68</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/k4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4m4/onioff"><b>k4m4/onioff</b></a><br><sub>🌰 An onion url inspector for inspecting deep web links.</sub></td>
-<td align="right"><b>726</b></td>
+<td align="right"><b>727</b></td>
 <td align="right">130</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/AmmarkoV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmmarkoV/SAM3DBody-cpp"><b>AmmarkoV/SAM3DBody-cpp</b></a><br><sub>Real-time 3D full-body reconstruction from a single camera, Multiperson BVH output, Pure C++ runtime, ONNX + ggml, 70-j…</sub></td>
-<td align="right"><b>726</b></td>
+<td align="right"><b>727</b></td>
 <td align="right">102</td>
 <td>C++</td>
 </tr>
@@ -683,7 +683,7 @@
 <td align="right">95</td>
 <td><img src="https://github.com/OFFTKP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OFFTKP/felix86"><b>OFFTKP/felix86</b></a><br><sub>Run x86 and x86-64 games on RISC‑V Linux</sub></td>
 <td align="right"><b>723</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -709,17 +709,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/makdosx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/makdosx/mip22"><b>makdosx/mip22</b></a><br><sub>:computer: :iphone: mip22 is a advanced phishing tool</sub></td>
-<td align="right"><b>697</b></td>
-<td align="right">142</td>
-<td>Shell</td>
+<td><img src="https://github.com/klipitkas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klipitkas/tunnl.gg"><b>klipitkas/tunnl.gg</b></a><br><sub>A minimal SSH tunneling service. Expose your local apps to the internet with a single command.</sub></td>
+<td align="right"><b>696</b></td>
+<td align="right">52</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/klipitkas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klipitkas/tunnl.gg"><b>klipitkas/tunnl.gg</b></a><br><sub>A minimal SSH tunneling service. Expose your local apps to the internet with a single command.</sub></td>
+<td><img src="https://github.com/makdosx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/makdosx/mip22"><b>makdosx/mip22</b></a><br><sub>:computer: :iphone: mip22 is a advanced phishing tool</sub></td>
 <td align="right"><b>695</b></td>
-<td align="right">52</td>
-<td>Go</td>
+<td align="right">141</td>
+<td>Shell</td>
 </tr>
 </tbody>
 </table>

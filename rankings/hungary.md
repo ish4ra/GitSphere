@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/HU.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/HU.json">JSON</a> |
 
 </div>
 
@@ -577,7 +577,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/RobertoBenjami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobertoBenjami/stm32_graphics_display_drivers"><b>RobertoBenjami/stm32&#95;graphics&#95;display&#95;drivers</b></a><br><sub>STM32 LCD drivers (currently: spi(dma), gpio, fsmc(dma), st7735, st7783, ili9325, ili9328, ili9341, ili9486, ili9488, h…</sub></td>
-<td align="right"><b>703</b></td>
+<td align="right"><b>704</b></td>
 <td align="right">123</td>
 <td>C</td>
 </tr>
@@ -612,8 +612,8 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/xenophobentx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenophobentx/takedawn"><b>xenophobentx/takedawn</b></a><br><sub>Unofficial native PC/handheld port of Burnout 3: Takedown (static recompilation). Bring your own disc.</sub></td>
-<td align="right"><b>692</b></td>
-<td align="right">33</td>
+<td align="right"><b>698</b></td>
+<td align="right">36</td>
 <td>C</td>
 </tr>
 <tr>
@@ -640,14 +640,14 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/mirzemehdi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mirzemehdi/KMPNotifier"><b>mirzemehdi/KMPNotifier</b></a><br><sub>Kotlin Multiplatform Push Notification Library targetting android, iOS, Desktop and Web (JS and Wasm)</sub></td>
-<td align="right"><b>674</b></td>
+<td align="right"><b>675</b></td>
 <td align="right">47</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/omnom"><b>asciimoo/omnom</b></a><br><sub>A web content preservation service</sub></td>
-<td align="right"><b>671</b></td>
+<td align="right"><b>672</b></td>
 <td align="right">41</td>
 <td>Go</td>
 </tr>
@@ -668,7 +668,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/balintkissdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balintkissdev/awesome-dos"><b>balintkissdev/awesome-dos</b></a><br><sub>Curated list of references for development of DOS applications.</sub></td>
-<td align="right"><b>650</b></td>
+<td align="right"><b>651</b></td>
 <td align="right">39</td>
 <td>—</td>
 </tr>
@@ -696,7 +696,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/VoidXH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VoidXH/Cavern"><b>VoidXH/Cavern</b></a><br><sub>Object-based audio engine and codec pack with Dolby Atmos rendering, room correction, HRTF, one-click Unity audio takeo…</sub></td>
-<td align="right"><b>619</b></td>
+<td align="right"><b>621</b></td>
 <td align="right">49</td>
 <td>C#</td>
 </tr>
@@ -704,7 +704,7 @@
 <td align="right">98</td>
 <td><img src="https://github.com/scr34m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scr34m/php-malware-scanner"><b>scr34m/php-malware-scanner</b></a><br><sub>Scans PHP files for malwares and known threats</sub></td>
 <td align="right"><b>609</b></td>
-<td align="right">103</td>
+<td align="right">104</td>
 <td>PHP</td>
 </tr>
 <tr>

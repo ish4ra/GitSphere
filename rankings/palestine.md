@@ -39,13 +39,13 @@
 <td align="right">3</td>
 <td><img src="https://github.com/AbedAlqaderSwedan1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbedAlqaderSwedan1/ASWCrypter"><b>AbedAlqaderSwedan1/ASWCrypter</b></a><br><sub>An Bash&amp;Python Script For Generating Payloads that Bypasses All Antivirus so far &#91;FUD&#93;</sub></td>
 <td align="right"><b>290</b></td>
-<td align="right">84</td>
+<td align="right">83</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/abozanona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abozanona/pacman-contribution-graph"><b>abozanona/pacman-contribution-graph</b></a><br><sub>👻🧱🚀 Turn your GitHub contribution graph into an arcade game SVG animation! Easy to integrate into your profile with…</sub></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>265</b></td>
 <td align="right">94</td>
 <td>TypeScript</td>
 </tr>

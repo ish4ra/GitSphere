@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/KE.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/KE.json">JSON</a> |
 
 </div>
 
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/su-sid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/su-sid/Microsoft-Office-2021"><b>su-sid/Microsoft-Office-2021</b></a><br><sub>Download and Activate Microsoft Office 2021 (Latest) for free. (Legal)</sub></td>
-<td align="right"><b>721</b></td>
+<td align="right"><b>723</b></td>
 <td align="right">414</td>
 <td>—</td>
 </tr>
@@ -149,36 +149,36 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/Dancode-188.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dancode-188/synckit"><b>Dancode-188/synckit</b></a><br><sub>Local-first collaboration SDK for React, Vue, and Svelte. Batteries-included: Rich text, undo/redo, cursors, and presen…</sub></td>
+<td align="right"><b>675</b></td>
+<td align="right">21</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/xtiankisutsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xtiankisutsa/MARA_Framework"><b>xtiankisutsa/MARA&#95;Framework</b></a><br><sub>MARA is a Mobile Application Reverse engineering and Analysis Framework. It is a toolkit that puts together commonly us…</sub></td>
 <td align="right"><b>674</b></td>
 <td align="right">177</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">20</td>
-<td><img src="https://github.com/Dancode-188.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dancode-188/synckit"><b>Dancode-188/synckit</b></a><br><sub>Local-first collaboration SDK for React, Vue, and Svelte. Batteries-included: Rich text, undo/redo, cursors, and presen…</sub></td>
-<td align="right"><b>673</b></td>
-<td align="right">21</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">21</td>
 <td><img src="https://github.com/jama5262.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jama5262/jiffy"><b>jama5262/jiffy</b></a><br><sub>Jiffy is a Flutter (Android, IOS and Web) date time package for parsing, manipulating, querying and formatting dates</sub></td>
 <td align="right"><b>631</b></td>
-<td align="right">137</td>
+<td align="right">138</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/youngflysky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youngflysky/KaoYanZhenTi-PDF"><b>youngflysky/KaoYanZhenTi-PDF</b></a><br><sub>408真题 六级真题 考研数学 考研英语 计算机考研 考研真题</sub></td>
-<td align="right"><b>627</b></td>
+<td align="right"><b>628</b></td>
 <td align="right">57</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/joelkanyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joelkanyi/FocusBloom"><b>joelkanyi/FocusBloom</b></a><br><sub>A Kotlin Multiplatform app that helps users enhance their productivity and time management skills through focused work…</sub></td>
-<td align="right"><b>588</b></td>
+<td align="right"><b>589</b></td>
 <td align="right">74</td>
 <td>Kotlin</td>
 </tr>
@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/Breens-Mbaka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Breens-Mbaka/Jetpack-Compose-Tables"><b>Breens-Mbaka/Jetpack-Compose-Tables</b></a><br><sub>🐝 A Compose UI data table library which allows developers to seamless integrate visually appealing and customizable ta…</sub></td>
+<td><img src="https://github.com/breezybreens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/breezybreens/Jetpack-Compose-Tables"><b>breezybreens/Jetpack-Compose-Tables</b></a><br><sub>🐝 A Compose UI data table library which allows developers to seamless integrate visually appealing and customizable ta…</sub></td>
 <td align="right"><b>276</b></td>
 <td align="right">18</td>
 <td>Kotlin</td>
@@ -472,8 +472,8 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX-Ultra"><b>Dark-Xploit/CypherX-Ultra</b></a><br><sub>Mini Version of CypherX which is very lightweight and has multi-session support</sub></td>
-<td align="right"><b>255</b></td>
-<td align="right">936</td>
+<td align="right"><b>256</b></td>
+<td align="right">937</td>
 <td>JavaScript</td>
 </tr>
 <tr>

@@ -9,11 +9,11 @@
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjc5NzA0MzAy","login":"m3f157O","name":"m3f157O","url":"https://github.com/m3f157O","avatarUrl":"https://avatars.githubusercontent.com/u/79704302?s=80&v=4","followers":17,"publicRepos":26,"location":"Hell's gate","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-10","contributions":{"public":31,"commits":30,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-06T19:00:00Z","windowTo":"2026-12-06T19:00:00Z","measuredOn":"2026-12-06"}},
   {"rank":2,"id":"MDQ6VXNlcjE1Njg1Mzc2","login":"MagicStarTrace","name":"Magic","url":"https://github.com/MagicStarTrace","avatarUrl":"https://avatars.githubusercontent.com/u/15685376?s=80&v=4","followers":6,"publicRepos":22,"location":"0008 ,Mayer Pike ,Port Lesaborough ,Arkansas ,Montserrat","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-07","contributions":{"public":23,"commits":10,"pullRequests":0,"reviews":0,"issues":12,"repositories":1,"windowFrom":"2025-12-07T12:00:00Z","windowTo":"2026-12-07T12:00:00Z","measuredOn":"2026-12-07"}},
-  {"rank":3,"id":"U_kgDOEZ9UtQ","login":"wake-up-sluts","name":"Cosmosnaut","url":"https://github.com/wake-up-sluts","avatarUrl":"https://avatars.githubusercontent.com/u/295654581?s=80&v=4","followers":0,"publicRepos":1,"location":"Montserrat","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-03","contributions":{"public":9,"commits":7,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-03T18:00:00Z","windowTo":"2026-12-03T18:00:00Z","measuredOn":"2026-12-03"}},
+  {"rank":3,"id":"U_kgDOEZ9UtQ","login":"wake-up-sluts","name":"Cosmosnaut","url":"https://github.com/wake-up-sluts","avatarUrl":"https://avatars.githubusercontent.com/u/295654581?s=80&v=4","followers":0,"publicRepos":1,"location":"Montserrat","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-11","contributions":{"public":9,"commits":7,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-11T09:00:00Z","windowTo":"2026-12-11T09:00:00Z","measuredOn":"2026-12-11"}},
   {"rank":4,"id":"MDQ6VXNlcjc4NTA3Mjcw","login":"copcaress","name":"Nikita Copcar","url":"https://github.com/copcaress","avatarUrl":"https://avatars.githubusercontent.com/u/78507270?s=80&v=4","followers":0,"publicRepos":2,"location":"Montserrat","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-10","contributions":{"public":6,"commits":5,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-10T03:00:00Z","windowTo":"2026-12-10T03:00:00Z","measuredOn":"2026-12-10"}}
 ],
-"contentHash": "306ee0d46bf3414f",
-"updatedAt": "2026-12-10T03:40:45.459Z",
-"verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-10T03:40:45.459Z"
+"contentHash": "4e3dd882e7d7175c",
+"updatedAt": "2026-12-11T09:55:27.400Z",
+"verifiedOn": "2026-12-06",
+"generatedAt": "2026-12-11T09:55:27.400Z"
 }

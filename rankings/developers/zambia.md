@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **403** | 03 Dec 2026 | <a href="../../data/developers/ZM.json">JSON</a> |
+| 🟡 Provisional | **403** | 04 Dec 2026 | <a href="../../data/developers/ZM.json">JSON</a> |
 
 </div>
 
@@ -1857,24 +1857,24 @@
 </tr>
 <tr>
 <td align="right">263</td>
+<td><a href="https://github.com/Taongajere"><img src="https://avatars.githubusercontent.com/u/96861126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taongajere"><b>Taonga Jere</b></a><br><sub>&#64;Taongajere</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">16</td>
+<td><sub>Ndola, Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">264</td>
 <td><a href="https://github.com/Unova-CS"><img src="https://avatars.githubusercontent.com/u/74067550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Unova-CS"><b>Unova-CS</b></a><br><sub>&#64;Unova-CS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Lusaka, Zambia.</sub></td>
 </tr>
 <tr>
-<td align="right">264</td>
+<td align="right">265</td>
 <td><a href="https://github.com/Abdul-alt-tech"><img src="https://avatars.githubusercontent.com/u/213130827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdul-alt-tech"><b>Abdul Rahman</b></a><br><sub>&#64;Abdul-alt-tech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">265</td>
-<td><a href="https://github.com/Taongajere"><img src="https://avatars.githubusercontent.com/u/96861126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taongajere"><b>Taonga Jere</b></a><br><sub>&#64;Taongajere</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">15</td>
-<td><sub>Ndola, Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">266</td>

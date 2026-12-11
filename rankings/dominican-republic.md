@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **63** | 08 Dec 2026 | <a href="../data/DO.json">JSON</a> |
+| 🟡 Provisional | **64** | 08 Dec 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
 
@@ -263,7 +263,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/morpheums.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morpheums/Binance.API.Csharp.Client"><b>morpheums/Binance.API.Csharp.Client</b></a><br><sub>C#.NET client for Binance Exchange API.</sub></td>
 <td align="right"><b>140</b></td>
-<td align="right">79</td>
+<td align="right">77</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -462,6 +462,13 @@
 <td align="right">9</td>
 <td>VBA</td>
 </tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/lab-cosmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lab-cosmo/librascal"><b>lab-cosmo/librascal</b></a> <sub>archived</sub><br><sub>A scalable and versatile library to generate representations for atomic-scale learning</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">17</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -470,7 +477,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 84 stars; 63 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 83 stars; 64 attributed candidates are tracked.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

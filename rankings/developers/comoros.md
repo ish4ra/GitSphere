@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **52** | 03 Dec 2026 | <a href="../../data/developers/KM.json">JSON</a> |
+| 🟡 Provisional | **52** | 04 Dec 2026 | <a href="../../data/developers/KM.json">JSON</a> |
 
 </div>
 
@@ -93,9 +93,9 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/soirfaneabdallah"><img src="https://avatars.githubusercontent.com/u/204439368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soirfaneabdallah"><b>SOIRFANE Abdallah Houmad</b></a><br><sub>&#64;soirfaneabdallah</sub></td>
+<td><a href="https://github.com/soirfaneabdallah"><img src="https://avatars.githubusercontent.com/u/204439368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soirfaneabdallah"><b>Abdallah Houmad SOIRFANE</b></a><br><sub>&#64;soirfaneabdallah</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><sub>Comores-Moroni</sub></td>
 </tr>
 <tr>
@@ -114,42 +114,42 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/uchahidi-arch"><img src="https://avatars.githubusercontent.com/u/270368034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uchahidi-arch"><b>U-DATA</b></a><br><sub>&#64;uchahidi-arch</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">9</td>
-<td><sub>Comores</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/AnkidineIbrahim"><img src="https://avatars.githubusercontent.com/u/162568769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnkidineIbrahim"><b>Ankidine Ibrahim</b></a><br><sub>&#64;AnkidineIbrahim</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Mouzdalifa, Moindzaza Mboini, Grande Comore, Co…</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/darklightkffe"><img src="https://avatars.githubusercontent.com/u/183162713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darklightkffe"><b>darklightkffe</b></a><br><sub>&#64;darklightkffe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Comoros (KM)</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/bossmarksman"><img src="https://avatars.githubusercontent.com/u/183248402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bossmarksman"><b>bossmarksman</b></a><br><sub>&#64;bossmarksman</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Comoros (KM)</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/fazad-colab"><img src="https://avatars.githubusercontent.com/u/295232665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fazad-colab"><b>Fazad Nassur</b></a><br><sub>&#64;fazad-colab</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Miringoni Moheli Comores</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/saroumaia"><img src="https://avatars.githubusercontent.com/u/182505729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saroumaia"><b>Asmahani Saroumaia</b></a><br><sub>&#64;saroumaia</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Comores</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/uchahidi-arch"><img src="https://avatars.githubusercontent.com/u/270368034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uchahidi-arch"><b>U-DATA</b></a><br><sub>&#64;uchahidi-arch</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Comores</sub></td>

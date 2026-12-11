@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/EE.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/EE.json">JSON</a> |
 
 </div>
 
@@ -409,8 +409,8 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/AI-Video-Factory"><b>ersinkoc/AI-Video-Factory</b></a><br><sub>AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review;…</sub></td>
-<td align="right"><b>856</b></td>
-<td align="right">128</td>
+<td align="right"><b>858</b></td>
+<td align="right">134</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -472,7 +472,7 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/Braffolk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Braffolk/fable5-world-demo"><b>Braffolk/fable5-world-demo</b></a><br><sub>Laas: 3D world built by Claude Fable 5 to test its capabilities using three.js</sub></td>
-<td align="right"><b>749</b></td>
+<td align="right"><b>750</b></td>
 <td align="right">120</td>
 <td>TypeScript</td>
 </tr>
@@ -500,8 +500,8 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/janesmae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janesmae/awesome-drones"><b>janesmae/awesome-drones</b></a><br><sub>A curated list of Awesome Drones resources</sub></td>
-<td align="right"><b>683</b></td>
-<td align="right">110</td>
+<td align="right"><b>684</b></td>
+<td align="right">111</td>
 <td>—</td>
 </tr>
 <tr>
@@ -570,7 +570,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/taivop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/taivop/joke-dataset"><b>taivop/joke-dataset</b></a> <sub>archived</sub><br><sub>A dataset of 200k English plaintext jokes.</sub></td>
-<td align="right"><b>629</b></td>
+<td align="right"><b>628</b></td>
 <td align="right">120</td>
 <td>Python</td>
 </tr>
@@ -627,7 +627,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/openscoring.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openscoring/openscoring"><b>openscoring/openscoring</b></a><br><sub>REST web service for the true real-time scoring (&lt;1 ms) of Scikit-Learn, R and Apache Spark models</sub></td>
 <td align="right"><b>587</b></td>
-<td align="right">174</td>
+<td align="right">176</td>
 <td>Java</td>
 </tr>
 <tr>

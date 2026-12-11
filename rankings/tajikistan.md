@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 10 Dec 2026 | <a href="../data/TJ.json">JSON</a> |
+| 🟡 Provisional | **2** | 10 Dec 2026 | <a href="../data/TJ.json">JSON</a> |
 
 </div>
 
@@ -28,6 +28,13 @@
 <td align="right">59</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">2</td>
+<td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/Bookkeeping"><b>abdullokhonz/Bookkeeping</b></a><br><sub>📊 Modern full-stack bookkeeping and financial control dashboard built with ASP.NET Core, Blazor, and PostgreSQL.</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">8</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -36,7 +43,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 342 stars; 1 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 81 stars; 2 attributed candidates are tracked.
 - **Location discovery:** term 0 of 97 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

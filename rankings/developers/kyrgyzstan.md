@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **419** | 03 Dec 2026 | <a href="../../data/developers/KG.json">JSON</a> |
+| 🟡 Provisional | **419** | 04 Dec 2026 | <a href="../../data/developers/KG.json">JSON</a> |
 
 </div>
 
@@ -128,17 +128,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/bmamatkadyr"><img src="https://avatars.githubusercontent.com/u/90905002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmamatkadyr"><b>beks</b></a><br><sub>&#64;bmamatkadyr</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">20</td>
+<td><sub>Bishkek</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/NuraiymMamatova"><img src="https://avatars.githubusercontent.com/u/110243235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NuraiymMamatova"><b>Nuraiym</b></a><br><sub>&#64;NuraiymMamatova</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">31</td>
 <td><sub>Kyrgyzstan</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/bmamatkadyr"><img src="https://avatars.githubusercontent.com/u/90905002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmamatkadyr"><b>beks</b></a><br><sub>&#64;bmamatkadyr</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">20</td>
-<td><sub>Bishkek</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>

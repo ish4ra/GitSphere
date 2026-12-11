@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/SI.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/SI.json">JSON</a> |
 
 </div>
 
@@ -276,8 +276,8 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/refaktor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/refaktor/rye"><b>refaktor/rye</b></a><br><sub>Programming and interaction language. Flexible about syntax, strict about state.</sub></td>
-<td align="right"><b>721</b></td>
-<td align="right">33</td>
+<td align="right"><b>723</b></td>
+<td align="right">34</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Jinjinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jinjinov/Hardware.Info"><b>Jinjinov/Hardware.Info</b></a><br><sub>Battery, BIOS, CPU - processor, storage drive, keyboard, RAM - memory, monitor, motherboard, mouse, NIC - network adapt…</sub></td>
-<td align="right"><b>708</b></td>
+<td align="right"><b>709</b></td>
 <td align="right">104</td>
 <td>C#</td>
 </tr>
@@ -332,8 +332,8 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/RedPitaya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedPitaya/RedPitaya"><b>RedPitaya/RedPitaya</b></a><br><sub>Red Pitaya Ecosystem and Applications</sub></td>
-<td align="right"><b>573</b></td>
-<td align="right">652</td>
+<td align="right"><b>574</b></td>
+<td align="right">651</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -515,7 +515,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/dz0ny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dz0ny/klipper-prusa-mk3s"><b>dz0ny/klipper-prusa-mk3s</b></a><br><sub>Structured Klipper config for Prusa MK3s 3D printer</sub></td>
 <td align="right"><b>289</b></td>
-<td align="right">78</td>
+<td align="right">77</td>
 <td>C</td>
 </tr>
 <tr>
@@ -556,7 +556,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/Vaskivskyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vaskivskyi/ha-asusrouter"><b>Vaskivskyi/ha-asusrouter</b></a><br><sub>Monitor and control your AsusWRT-powered router from Home Assistant</sub></td>
-<td align="right"><b>266</b></td>
+<td align="right"><b>268</b></td>
 <td align="right">33</td>
 <td>Python</td>
 </tr>
@@ -577,23 +577,23 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/IRNAS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNAS/ppk2-api-python"><b>IRNAS/ppk2-api-python</b></a><br><sub>Power Profiling Kit 2 unofficial python api.</sub></td>
-<td align="right"><b>260</b></td>
-<td align="right">70</td>
+<td align="right"><b>261</b></td>
+<td align="right">71</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/mitjafelicijan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitjafelicijan/xdgctl"><b>mitjafelicijan/xdgctl</b></a><br><sub>TUI for managing XDG default applications</sub></td>
+<td align="right"><b>260</b></td>
+<td align="right">3</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/inueni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inueni/birdy"><b>inueni/birdy</b></a><br><sub>A super awesome Twitter API client for Python.</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">45</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/mitjafelicijan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitjafelicijan/xdgctl"><b>mitjafelicijan/xdgctl</b></a><br><sub>TUI for managing XDG default applications</sub></td>
-<td align="right"><b>259</b></td>
-<td align="right">3</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">83</td>

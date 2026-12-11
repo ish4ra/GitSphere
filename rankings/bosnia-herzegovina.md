@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **82** | 08 Dec 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **84** | 08 Dec 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -137,7 +137,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/MS-WEB-BN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MS-WEB-BN/h4rpy"><b>MS-WEB-BN/h4rpy</b></a><br><sub>Automated WPA/WPA2 PSK attack tool.</sub></td>
 <td align="right"><b>678</b></td>
-<td align="right">91</td>
+<td align="right">90</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -595,6 +595,20 @@
 <td align="right">12</td>
 <td>Swift</td>
 </tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/komljen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/komljen/ceph-salt"><b>komljen/ceph-salt</b></a><br><sub>Ceph cluster deployment with SaltStack</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">17</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/adnanrahic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanrahic/lambda-mailer"><b>adnanrahic/lambda-mailer</b></a><br><sub>Simple module for receiving an email from a contact form on your website.</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">11</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -603,7 +617,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 84 stars; 82 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 82 stars; 84 attributed candidates are tracked.
+- 1 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

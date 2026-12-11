@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 08 Dec 2026 | <a href="../data/FJ.json">JSON</a> |
+| 🟡 Provisional | **6** | 10 Dec 2026 | <a href="../data/FJ.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/mucsbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mucsbr/ppt-agent-workflow-san"><b>mucsbr/ppt-agent-workflow-san</b></a><br><sub>渐进交互式ppt生成skill</sub></td>
-<td align="right"><b>661</b></td>
+<td align="right"><b>663</b></td>
 <td align="right">68</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/GeekTR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeekTR/PrivacySpace"><b>GeekTR/PrivacySpace</b></a><br><sub>隐秘空间/PrivacySpace</sub></td>
-<td align="right"><b>271</b></td>
+<td align="right"><b>272</b></td>
 <td align="right">35</td>
 <td>Kotlin</td>
 </tr>
@@ -56,6 +56,13 @@
 <td align="right">17</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">6</td>
+<td><img src="https://github.com/mucsbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mucsbr/lyzr2api"><b>mucsbr/lyzr2api</b></a></td>
+<td align="right"><b>81</b></td>
+<td align="right">50</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -64,7 +71,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 131 stars; 5 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 81 stars; 6 attributed candidates are tracked.
 - 6 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

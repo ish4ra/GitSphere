@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **467** | 03 Dec 2026 | <a href="../../data/developers/TZ.json">JSON</a> |
+| 🟡 Provisional | **467** | 04 Dec 2026 | <a href="../../data/developers/TZ.json">JSON</a> |
 
 </div>
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/LV.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/LV.json">JSON</a> |
 
 </div>
 
@@ -269,8 +269,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/concept"><b>puikinsh/concept</b></a><br><sub>Free Bootstrap 5 admin dashboard template with Vite build process</sub></td>
-<td align="right"><b>731</b></td>
-<td align="right">377</td>
+<td align="right"><b>732</b></td>
+<td align="right">378</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -297,21 +297,21 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/nuovo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuovo/spreadsheet-reader"><b>nuovo/spreadsheet-reader</b></a><br><sub>A PHP spreadsheet reader (Excel XLS and XLSX, OpenOffice ODS, and variously separated text files) with a singular goal…</sub></td>
-<td align="right"><b>664</b></td>
+<td align="right"><b>663</b></td>
 <td align="right">481</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/yarlson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yarlson/lnk"><b>yarlson/lnk</b></a><br><sub>🔗 Git-native dotfiles management that doesn&#39;t suck.</sub></td>
-<td align="right"><b>656</b></td>
+<td align="right"><b>657</b></td>
 <td align="right">17</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/SIA-IOTechnology.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIA-IOTechnology/Kittysploit-framework"><b>SIA-IOTechnology/Kittysploit-framework</b></a><br><sub>Python Exploitation Framework, V8 Engine Debugger, Proxy interceptor, marketplace, post-exploitation, backdoor generato…</sub></td>
-<td align="right"><b>638</b></td>
+<td align="right"><b>640</b></td>
 <td align="right">103</td>
 <td>Python</td>
 </tr>
@@ -319,7 +319,7 @@
 <td align="right">43</td>
 <td><img src="https://github.com/nezvers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nezvers/Godot_goodies"><b>nezvers/Godot&#95;goodies</b></a><br><sub>Collection of nice stuff for Godot</sub></td>
 <td align="right"><b>606</b></td>
-<td align="right">26</td>
+<td align="right">25</td>
 <td>—</td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/evanca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evanca/quick-portfolio"><b>evanca/quick-portfolio</b></a><br><sub>&#91;DISCONTINUED&#93; Use this template if you need a quick developer / data science portfolio! Based on a Minimal Jekyll them…</sub></td>
 <td align="right"><b>598</b></td>
-<td align="right">5,694</td>
+<td align="right">5,691</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/rsim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rsim/oracle-enhanced"><b>rsim/oracle-enhanced</b></a><br><sub>Oracle enhaced adapter for ActiveRecord</sub></td>
 <td align="right"><b>569</b></td>
-<td align="right">324</td>
+<td align="right">323</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -598,78 +598,78 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/agrism.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agrism/books"><b>agrism/books</b></a><br><sub>must read</sub></td>
-<td align="right"><b>285</b></td>
-<td align="right">72</td>
+<td align="right"><b>289</b></td>
+<td align="right">75</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/desktop-commander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desktop-commander/remote-desktop-commander"><b>desktop-commander/remote-desktop-commander</b></a><br><sub>Official remote MCP server for Desktop Commander — connect claude.ai, ChatGPT, Cursor and more to your own computer ove…</sub></td>
+<td align="right"><b>287</b></td>
+<td align="right">45</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/DocSpace"><b>ONLYOFFICE/DocSpace</b></a><br><sub>ONLYOFFICE Apps are modular building blocks that extend ONLYOFFICE Docs: AI agents, Forms, Rooms, and Files. Apps and e…</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">123</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Marcisbee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marcisbee/exome"><b>Marcisbee/exome</b></a><br><sub>🔅 State manager for deeply nested states</sub></td>
 <td align="right"><b>282</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/kasparsd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kasparsd/minit"><b>kasparsd/minit</b></a><br><sub>A WordPress plugin to combine CSS and Javascript files.</sub></td>
 <td align="right"><b>280</b></td>
 <td align="right">42</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Anrijs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anrijs/Aranet4-Python"><b>Anrijs/Aranet4-Python</b></a><br><sub>Aranet4, Aranet2 and Aranet Radiation Python client</sub></td>
 <td align="right"><b>280</b></td>
 <td align="right">35</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/ChiliLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChiliLabs/CHIOTPField"><b>ChiliLabs/CHIOTPField</b></a><br><sub>CHIOTPField is a set of textfields that can be used for One-time passwords, SMS codes, PIN codes, etc. Mady by &#64;ChiliLa…</sub></td>
 <td align="right"><b>279</b></td>
 <td align="right">19</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/server"><b>ONLYOFFICE/server</b></a><br><sub>The backend server software layer which is the part of ONLYOFFICE Document Server and is the base for all other compone…</sub></td>
 <td align="right"><b>278</b></td>
 <td align="right">371</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
-<td><img src="https://github.com/desktop-commander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desktop-commander/remote-desktop-commander"><b>desktop-commander/remote-desktop-commander</b></a><br><sub>Official remote MCP server for Desktop Commander — connect claude.ai, ChatGPT, Cursor and more to your own computer ove…</sub></td>
-<td align="right"><b>277</b></td>
-<td align="right">44</td>
-<td>—</td>
+<td align="right">91</td>
+<td><img src="https://github.com/sorokin-vladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sorokin-vladimir/tele"><b>sorokin-vladimir/tele</b></a><br><sub>Telegram client for the terminal: a keyboard-first TUI, background daemon and a CLI, written in Go</sub></td>
+<td align="right"><b>275</b></td>
+<td align="right">40</td>
+<td>Go</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/watch-devtube.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/watch-devtube/contrib"><b>watch-devtube/contrib</b></a> <sub>archived</sub><br><sub>Data for dev.tube – 🍿 a free and open-source tech video hub.</sub></td>
 <td align="right"><b>274</b></td>
 <td align="right">190</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
-<td><img src="https://github.com/sorokin-vladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sorokin-vladimir/tele"><b>sorokin-vladimir/tele</b></a><br><sub>Telegram client for the terminal: a keyboard-first TUI, background daemon and a CLI, written in Go</sub></td>
-<td align="right"><b>270</b></td>
-<td align="right">40</td>
-<td>Go</td>
-</tr>
-<tr>
 <td align="right">93</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/onlyoffice.github.io"><b>ONLYOFFICE/onlyoffice.github.io</b></a><br><sub>ONLYOFFICE plugins. Code, resources, and styling for the Plugin Marketplace and Plugins Manager.</sub></td>
-<td align="right"><b>268</b></td>
-<td align="right">513</td>
+<td align="right"><b>271</b></td>
+<td align="right">514</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -688,17 +688,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/gsamat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamat/amanu"><b>gsamat/amanu</b></a><br><sub>Records and transcribes online meetings. Automatically</sub></td>
+<td align="right"><b>267</b></td>
+<td align="right">55</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/klesun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klesun/deep-assoc-completion"><b>klesun/deep-assoc-completion</b></a><br><sub>A phpstorm plugin for associative array key typing and completion</sub></td>
 <td align="right"><b>266</b></td>
 <td align="right">21</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/gsamat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamat/amanu"><b>gsamat/amanu</b></a><br><sub>Records and transcribes online meetings. Automatically</sub></td>
-<td align="right"><b>262</b></td>
-<td align="right">54</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">98</td>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 03 Dec 2026 | <a href="../../data/contributors/CX.json">JSON</a> |
+| 🟡 Provisional | **19** | 04 Dec 2026 | <a href="../../data/contributors/CX.json">JSON</a> |
 
 </div>
 
@@ -124,15 +124,6 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/nv4"><img src="https://avatars.githubusercontent.com/u/14069026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nv4"><b>nv4</b></a><br><sub>&#64;nv4 · 0 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/flamychann"><img src="https://avatars.githubusercontent.com/u/156632530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flamychann"><b>Kashikoi Kawaii 光钻</b></a><br><sub>&#64;flamychann · 3 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
@@ -141,7 +132,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/AnjooWk"><img src="https://avatars.githubusercontent.com/u/328013708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnjooWk"><b>Anjo</b></a><br><sub>&#64;AnjooWk · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -150,13 +141,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/xcycx"><img src="https://avatars.githubusercontent.com/u/332356225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcycx"><b>xCy</b></a><br><sub>&#64;xcycx · 11 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/nv4"><img src="https://avatars.githubusercontent.com/u/14069026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nv4"><b>nv4</b></a><br><sub>&#64;nv4 · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">16</td>

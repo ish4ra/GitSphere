@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 08 Dec 2026 | <a href="../data/BM.json">JSON</a> |
+| 🟡 Provisional | **16** | 09 Dec 2026 | <a href="../data/BM.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/Pi-hole-for-Android"><b>DesktopECHO/Pi-hole-for-Android</b></a><br><sub>Pi-hole/Unbound Raspbian APK Installer for Android 5.0+ devices (requires root)</sub></td>
-<td align="right"><b>675</b></td>
+<td align="right"><b>676</b></td>
 <td align="right">60</td>
 <td>Shell</td>
 </tr>
@@ -143,7 +143,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 85 stars; 16 attributed candidates are tracked.
 - 78 multi-repository owners are queued for expansion.
-- **Location discovery:** term 18 of 21 in round 1.
+- **Location discovery:** term 21 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

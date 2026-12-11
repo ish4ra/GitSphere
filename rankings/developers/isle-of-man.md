@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **361** | 03 Dec 2026 | <a href="../../data/developers/IM.json">JSON</a> |
+| 🟡 Provisional | **361** | 04 Dec 2026 | <a href="../../data/developers/IM.json">JSON</a> |
 
 </div>
 
@@ -590,24 +590,24 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/K1erans"><img src="https://avatars.githubusercontent.com/u/178052660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K1erans"><b>Kieran</b></a><br><sub>&#64;K1erans</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">9</td>
+<td><sub>Isle of man</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/TinaFemea"><img src="https://avatars.githubusercontent.com/u/1847077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TinaFemea"><b>TinaFemea</b></a><br><sub>&#64;TinaFemea</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/0xchickenkiev"><img src="https://avatars.githubusercontent.com/u/16121880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xchickenkiev"><b>Kevin</b></a><br><sub>&#64;0xchickenkiev</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Isle Of Man</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/K1erans"><img src="https://avatars.githubusercontent.com/u/178052660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K1erans"><b>Kieran</b></a><br><sub>&#64;K1erans</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">8</td>
-<td><sub>Isle of man</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>

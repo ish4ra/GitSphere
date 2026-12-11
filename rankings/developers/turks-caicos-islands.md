@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 03 Dec 2026 | <a href="../../data/developers/TC.json">JSON</a> |
+| 🟡 Provisional | **34** | 04 Dec 2026 | <a href="../../data/developers/TC.json">JSON</a> |
 
 </div>
 

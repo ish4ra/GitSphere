@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/HR.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/HR.json">JSON</a> |
 
 </div>
 

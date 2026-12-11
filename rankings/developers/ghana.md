@@ -380,24 +380,24 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/helooselassie"><img src="https://avatars.githubusercontent.com/u/180268346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helooselassie"><b>Selassie Kwabla Heloo</b></a><br><sub>&#64;helooselassie</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">41</td>
-<td><sub>Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/devkad09"><img src="https://avatars.githubusercontent.com/u/277531487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devkad09"><b>Kelvin Atsu Djayouri</b></a><br><sub>&#64;devkad09</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">15</td>
 <td><sub>Accra Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/thedumbtechguy"><img src="https://avatars.githubusercontent.com/u/923493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thedumbtechguy"><b>TheDumbTechGuy</b></a><br><sub>&#64;thedumbtechguy</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">74</td>
 <td><sub>Accra, Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/helooselassie"><img src="https://avatars.githubusercontent.com/u/180268346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helooselassie"><b>Selassie Kwabla Heloo</b></a><br><sub>&#64;helooselassie</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">41</td>
+<td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -423,30 +423,30 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/bograh"><img src="https://avatars.githubusercontent.com/u/69661398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bograh"><b>Bernard Ograh</b></a><br><sub>&#64;bograh</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">187</td>
+<td align="right"><b>176</b></td>
+<td align="right">121</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/Sonnysam"><img src="https://avatars.githubusercontent.com/u/80902426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sonnysam"><b>Samuel Agbenyo</b></a><br><sub>&#64;Sonnysam</sub></td>
+<td align="right"><b>174</b></td>
+<td align="right">99</td>
+<td><sub>Accra, Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/Manuel2u"><img src="https://avatars.githubusercontent.com/u/99878100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manuel2u"><b>Emmanuel Dodoo</b></a><br><sub>&#64;Manuel2u</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">98</td>
 <td><sub>Accra,Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/1mrnewton"><img src="https://avatars.githubusercontent.com/u/87974207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1mrnewton"><b>Emmanuel Aidoo</b></a><br><sub>&#64;1mrnewton</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">117</td>
 <td><sub>Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/Sonnysam"><img src="https://avatars.githubusercontent.com/u/80902426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sonnysam"><b>Samuel Agbenyo</b></a><br><sub>&#64;Sonnysam</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">99</td>
-<td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>

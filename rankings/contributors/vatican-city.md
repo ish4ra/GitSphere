@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **41** | 03 Dec 2026 | <a href="../../data/contributors/VA.json">JSON</a> |
+| 🟢 Published | **42** | 04 Dec 2026 | <a href="../../data/contributors/VA.json">JSON</a> |
 
 </div>
 
@@ -286,6 +286,15 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/TAST114"><img src="https://avatars.githubusercontent.com/u/295607833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TAST114"><b>TAST</b></a><br><sub>&#64;TAST114 · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/0xSums"><img src="https://avatars.githubusercontent.com/u/177404123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xSums"><b>﷽</b></a><br><sub>&#64;0xSums · 4 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -294,7 +303,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/NorgFire"><img src="https://avatars.githubusercontent.com/u/108142303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NorgFire"><b>omega&#95;nyaa</b></a><br><sub>&#64;NorgFire · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -303,7 +312,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/shapihelps-meta"><img src="https://avatars.githubusercontent.com/u/250450243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shapihelps-meta"><b>Shapi</b></a><br><sub>&#64;shapihelps-meta · 3 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -312,7 +321,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/M5Seven"><img src="https://avatars.githubusercontent.com/u/298324014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M5Seven"><b>M5Séveñ</b></a><br><sub>&#64;M5Seven · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -321,7 +330,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/techniqqe"><img src="https://avatars.githubusercontent.com/u/320273050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techniqqe"><b>Veaceslav Techniqqe</b></a><br><sub>&#64;techniqqe · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -330,7 +339,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/700120minecraft-maker"><img src="https://avatars.githubusercontent.com/u/311722625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/700120minecraft-maker"><b>Maître AM</b></a><br><sub>&#64;700120minecraft-maker · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -339,7 +348,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/antonebsc"><img src="https://avatars.githubusercontent.com/u/298785721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonebsc"><b>Antone J.</b></a><br><sub>&#64;antonebsc · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -348,7 +357,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Cikada3302"><img src="https://avatars.githubusercontent.com/u/337228295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cikada3302"><b>CIKADA 3302</b></a><br><sub>&#64;Cikada3302 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -357,7 +366,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Darkw3ll"><img src="https://avatars.githubusercontent.com/u/104673537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darkw3ll"><b>Darkwell</b></a><br><sub>&#64;Darkw3ll · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -366,7 +375,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/idiot-proof"><img src="https://avatars.githubusercontent.com/u/119784579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/idiot-proof"><b>idiot.proof</b></a><br><sub>&#64;idiot-proof · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -375,7 +384,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/masapp6"><img src="https://avatars.githubusercontent.com/u/356469840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masapp6"><b>masapp6</b></a><br><sub>&#64;masapp6 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -384,7 +393,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/pososisoski"><img src="https://avatars.githubusercontent.com/u/257929425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pososisoski"><b>Razorcut69</b></a><br><sub>&#64;pososisoski · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -398,8 +407,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 99 of 100 discovered developers (1 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 100 of 100 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 10 Dec 2026.

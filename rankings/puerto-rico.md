@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **66** | 08 Dec 2026 | <a href="../data/PR.json">JSON</a> |
+| 🟡 Provisional | **68** | 09 Dec 2026 | <a href="../data/PR.json">JSON</a> |
 
 </div>
 
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/Cuperino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cuperino/QPrompt-Teleprompter"><b>Cuperino/QPrompt-Teleprompter</b></a><br><sub>Teleprompter software for all video creators. Built with ease of use, productivity, control accuracy, and smooth perfor…</sub></td>
 <td align="right"><b>628</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td>QML</td>
 </tr>
 <tr>
@@ -483,6 +483,20 @@
 <td align="right">57</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/gcollazo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcollazo/mou-theme-github2"><b>gcollazo/mou-theme-github2</b></a></td>
+<td align="right"><b>83</b></td>
+<td align="right">32</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/pkpkpk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pkpkpk/cljs-node-io"><b>pkpkpk/cljs-node-io</b></a><br><sub>A ClojureScript IO Library for NodeJS</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">9</td>
+<td>Clojure</td>
+</tr>
 </tbody>
 </table>
 
@@ -491,7 +505,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 86 stars; 66 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 82 stars; 68 attributed candidates are tracked.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

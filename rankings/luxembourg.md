@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/LU.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/LU.json">JSON</a> |
 
 </div>
 
@@ -375,7 +375,7 @@
 <td align="right">51</td>
 <td><img src="https://github.com/pandora-analysis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pandora-analysis/pandora"><b>pandora-analysis/pandora</b></a><br><sub>Pandora is an analysis framework to discover if a file is suspicious and conveniently show the results</sub></td>
 <td align="right"><b>290</b></td>
-<td align="right">50</td>
+<td align="right">51</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -383,7 +383,7 @@
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/godevcontainer"><b>qdm12/godevcontainer</b></a><br><sub>Golang development container for Visual Studio Code Remote Containers Development</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">52</td>
-<td>Go</td>
+<td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -395,7 +395,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/eLvErDe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eLvErDe/hwraid"><b>eLvErDe/hwraid</b></a><br><sub>HWRaid: Free code from http://hwraid.le-vert.net</sub></td>
-<td align="right"><b>283</b></td>
+<td align="right"><b>282</b></td>
 <td align="right">107</td>
 <td>C</td>
 </tr>
@@ -403,7 +403,7 @@
 <td align="right">55</td>
 <td><img src="https://github.com/hgourvest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hgourvest/node-firebird"><b>hgourvest/node-firebird</b></a><br><sub>Pure javascript and asynchronous Firebird client for Node.js.</sub></td>
 <td align="right"><b>281</b></td>
-<td align="right">146</td>
+<td align="right">145</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -417,7 +417,7 @@
 <td align="right">57</td>
 <td><img src="https://github.com/TokenySolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TokenySolutions/T-REX"><b>TokenySolutions/T-REX</b></a> <sub>archived</sub><br><sub>T-REX is a suite of smart contracts implementing the EIP 3643 and developed by Tokeny to manage and transfer financial…</sub></td>
 <td align="right"><b>269</b></td>
-<td align="right">248</td>
+<td align="right">249</td>
 <td>Solidity</td>
 </tr>
 <tr>
@@ -437,14 +437,14 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/eurostat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eurostat/searoute"><b>eurostat/searoute</b></a><br><sub>Compute shortest maritime routes between ports</sub></td>
-<td align="right"><b>255</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">47</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/deunhealth"><b>qdm12/deunhealth</b></a><br><sub>Binary program to restart unhealthy Docker containers</sub></td>
-<td align="right"><b>253</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">10</td>
 <td>Go</td>
 </tr>

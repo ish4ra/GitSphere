@@ -5,9 +5,9 @@
 "country": {"code":"YT","name":"Mayotte","slug":"mayotte"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":65,"measuredAccounts":65,"measurementBacklog":0,"window":{"from":"2025-12-03T18:00:00Z","to":"2026-12-03T18:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":20,"terms":56,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":65,"measuredAccounts":65,"measurementBacklog":0,"window":{"from":"2025-12-11T09:00:00Z","to":"2026-12-11T09:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":20,"terms":56,"unresolved":0}},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjM0NDcxMzg=","login":"beeraw","name":"Jean-Luc Petit","url":"https://github.com/beeraw","avatarUrl":"https://avatars.githubusercontent.com/u/3447138?s=80&v=4","followers":34,"publicRepos":13,"location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-03","contributions":{"public":632,"commits":614,"pullRequests":7,"reviews":0,"issues":0,"repositories":11,"windowFrom":"2025-12-03T18:00:00Z","windowTo":"2026-12-03T18:00:00Z","measuredOn":"2026-12-03"}},
+  {"rank":1,"id":"MDQ6VXNlcjM0NDcxMzg=","login":"beeraw","name":"Jean-Luc Petit","url":"https://github.com/beeraw","avatarUrl":"https://avatars.githubusercontent.com/u/3447138?s=80&v=4","followers":34,"publicRepos":13,"location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-11","contributions":{"public":632,"commits":614,"pullRequests":7,"reviews":0,"issues":0,"repositories":11,"windowFrom":"2025-12-11T09:00:00Z","windowTo":"2026-12-11T09:00:00Z","measuredOn":"2026-12-11"}},
   {"rank":2,"id":"MDQ6VXNlcjc3NDk0OA==","login":"feycoil","name":"Feyçoil Mouhoussoune","url":"https://github.com/feycoil","avatarUrl":"https://avatars.githubusercontent.com/u/774948?s=80&v=4","followers":4,"publicRepos":3,"location":"Mamoudzou","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-08","contributions":{"public":327,"commits":132,"pullRequests":2,"reviews":0,"issues":192,"repositories":1,"windowFrom":"2025-12-08T02:00:00Z","windowTo":"2026-12-08T02:00:00Z","measuredOn":"2026-12-08"}},
   {"rank":3,"id":"U_kgDOB5sX9w","login":"TechNerdSam","name":"Samyn-Antoy ABASSE","url":"https://github.com/TechNerdSam","avatarUrl":"https://avatars.githubusercontent.com/u/127604727?s=80&v=4","followers":1,"publicRepos":52,"location":"mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08","contributions":{"public":144,"commits":138,"pullRequests":1,"reviews":0,"issues":0,"repositories":5,"windowFrom":"2025-12-08T02:00:00Z","windowTo":"2026-12-08T02:00:00Z","measuredOn":"2026-12-08"}},
   {"rank":4,"id":"U_kgDOC0A6LA","login":"Thanane15M","name":"Thanane Mamou","url":"https://github.com/Thanane15M","avatarUrl":"https://avatars.githubusercontent.com/u/188758572?s=80&v=4","followers":0,"publicRepos":3,"location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-05","contributions":{"public":86,"commits":45,"pullRequests":29,"reviews":0,"issues":9,"repositories":3,"windowFrom":"2025-12-05T02:00:00Z","windowTo":"2026-12-05T02:00:00Z","measuredOn":"2026-12-05"}},
@@ -26,8 +26,8 @@
   {"rank":17,"id":"MDQ6VXNlcjIzNDEwNTYz","login":"ardani37","name":null,"url":"https://github.com/ardani37","avatarUrl":"https://avatars.githubusercontent.com/u/23410563?s=80&v=4","followers":0,"publicRepos":1,"location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-08T13:00:00Z","windowTo":"2026-12-08T13:00:00Z","measuredOn":"2026-12-08"}},
   {"rank":18,"id":"U_kgDOEih1Sg","login":"Ikballive70-hash","name":"MOUSSA BEN","url":"https://github.com/Ikballive70-hash","avatarUrl":"https://avatars.githubusercontent.com/u/304641354?s=80&v=4","followers":0,"publicRepos":0,"location":"mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-07","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-07T12:00:00Z","windowTo":"2026-12-07T12:00:00Z","measuredOn":"2026-12-07"}}
 ],
-"contentHash": "5787dfd2a5ab3644",
-"updatedAt": "2026-12-10T18:45:10.550Z",
-"verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-10T18:45:10.550Z"
+"contentHash": "cac88de325bd2918",
+"updatedAt": "2026-12-11T09:55:27.400Z",
+"verifiedOn": "2026-12-04",
+"generatedAt": "2026-12-11T09:55:27.400Z"
 }

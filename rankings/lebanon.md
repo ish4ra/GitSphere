@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **41** | 08 Dec 2026 | <a href="../data/LB.json">JSON</a> |
+| 🟡 Provisional | **42** | 08 Dec 2026 | <a href="../data/LB.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/aub-mind.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aub-mind/arabert"><b>aub-mind/arabert</b></a><br><sub>Pre-trained Transformers for Arabic Language Understanding and Generation (Arabic BERT, Arabic GPT2, Arabic ELECTRA)</sub></td>
-<td align="right"><b>741</b></td>
+<td align="right"><b>743</b></td>
 <td align="right">151</td>
 <td>Python</td>
 </tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/AmmarMohanna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmmarMohanna/oreilly-mlops-bootcamp"><b>AmmarMohanna/oreilly-mlops-bootcamp</b></a></td>
-<td align="right"><b>96</b></td>
+<td align="right"><b>97</b></td>
 <td align="right">94</td>
 <td>Python</td>
 </tr>
@@ -308,6 +308,13 @@
 <td align="right">18</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/hadiidbouk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadiidbouk/ChartProgressBar-iOS"><b>hadiidbouk/ChartProgressBar-iOS</b></a> <sub>archived</sub><br><sub>Draw a chart with progress bar style</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">10</td>
+<td>Swift</td>
+</tr>
 </tbody>
 </table>
 
@@ -316,7 +323,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 83 stars; 41 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 82 stars; 42 attributed candidates are tracked.
 - 65 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

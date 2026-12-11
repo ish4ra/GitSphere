@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **455** | 03 Dec 2026 | <a href="../../data/developers/EC.json">JSON</a> |
+| 🟡 Provisional | **455** | 04 Dec 2026 | <a href="../../data/developers/EC.json">JSON</a> |
 
 </div>
 
@@ -513,87 +513,87 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/ppalacios92"><img src="https://avatars.githubusercontent.com/u/72572720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ppalacios92"><b>Patricio Palacios</b></a><br><sub>&#64;ppalacios92</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">59</td>
+<td><sub>Quito, Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/mat1520"><img src="https://avatars.githubusercontent.com/u/151447878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mat1520"><b>Ariel Matias Melo</b></a><br><sub>&#64;mat1520</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">55</td>
 <td><sub>Quito, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
+<td><a href="https://github.com/Patogol35"><img src="https://avatars.githubusercontent.com/u/128660919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Patogol35"><b>Jorge Patricio Santamaría Cherrez</b></a><br><sub>&#64;Patogol35</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">42</td>
+<td><sub>Ambato, Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/iFeli"><img src="https://avatars.githubusercontent.com/u/1143728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iFeli"><b>Feli</b></a><br><sub>&#64;iFeli</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">20</td>
 <td><sub>Quito, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><a href="https://github.com/IngDavidTM"><img src="https://avatars.githubusercontent.com/u/105117832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IngDavidTM"><b>David A. Tamayo</b></a><br><sub>&#64;IngDavidTM</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">80</td>
 <td><sub>Quito, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
-<td><a href="https://github.com/ppalacios92"><img src="https://avatars.githubusercontent.com/u/72572720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ppalacios92"><b>Patricio Palacios</b></a><br><sub>&#64;ppalacios92</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">59</td>
-<td><sub>Quito, Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/ronnypro1"><img src="https://avatars.githubusercontent.com/u/77854490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronnypro1"><b>RN&#95;ny</b></a><br><sub>&#64;ronnypro1</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">28</td>
 <td><sub>Guayaquil, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/alx741"><img src="https://avatars.githubusercontent.com/u/2545720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alx741"><b>Daniel Campoverde</b></a><br><sub>&#64;alx741</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">205</td>
 <td><sub>Cuenca, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/Wilo"><img src="https://avatars.githubusercontent.com/u/1874853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wilo"><b>William Méndez</b></a><br><sub>&#64;Wilo</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">174</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/MarcoOquendoC"><img src="https://avatars.githubusercontent.com/u/104022866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcoOquendoC"><b>Marco</b></a><br><sub>&#64;MarcoOquendoC</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">60</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/JErazo7"><img src="https://avatars.githubusercontent.com/u/19997065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JErazo7"><b>Josue Erazo</b></a><br><sub>&#64;JErazo7</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">85</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/diegoDevCodee"><img src="https://avatars.githubusercontent.com/u/143859659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegoDevCodee"><b>Diego Polanco</b></a><br><sub>&#64;diegoDevCodee</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">69</td>
 <td><sub>Cuenca, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/AurelienEC"><img src="https://avatars.githubusercontent.com/u/3941062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AurelienEC"><b>Tonio</b></a><br><sub>&#64;AurelienEC</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">96</td>
 <td><sub>Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/Patogol35"><img src="https://avatars.githubusercontent.com/u/128660919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Patogol35"><b>Jorge Patricio Santamaría Cherrez</b></a><br><sub>&#64;Patogol35</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">42</td>
-<td><sub>Ambato, Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>

@@ -6,9 +6,9 @@
 "terms": {"count":14,"fingerprint":"14:c45e00d5"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Antarctica","kind":"users","queue":[{"metric":[0,47],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:48:15.473Z","stats":{"splits":21,"leaves":21,"pages":21}},
+"active": {"term":"Antarctica","kind":"users","queue":[{"metric":[6,11],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:48:15.473Z","stats":{"splits":24,"leaves":23,"pages":24}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":42,"pages":21,"accounts":40},
+"stats": {"requests":48,"pages":24,"accounts":162},
 "updatedAt": "2026-11-22T10:48:15.473Z"
 }

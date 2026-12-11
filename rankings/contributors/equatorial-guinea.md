@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **42** | 03 Dec 2026 | <a href="../../data/contributors/GQ.json">JSON</a> |
+| 🟡 Provisional | **42** | 04 Dec 2026 | <a href="../../data/contributors/GQ.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>03 Dec 2025</b> to <b>03 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>11 Dec 2025</b> to <b>11 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,9 +26,9 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/lajay-faith"><img src="https://avatars.githubusercontent.com/u/275560238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lajay-faith"><b>Lajay Faith</b></a><br><sub>&#64;lajay-faith · 0 followers</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">81</td>
-<td align="right">87</td>
+<td align="right"><b>195</b></td>
+<td align="right">88</td>
+<td align="right">91</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/cdoaweb"><img src="https://avatars.githubusercontent.com/u/78503384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdoaweb"><b>Carlos Daniel Ondo Angue</b></a><br><sub>&#64;cdoaweb · 2 followers</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">78</td>
+<td align="right"><b>80</b></td>
+<td align="right">76</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>

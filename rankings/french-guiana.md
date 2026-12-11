@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 09 Dec 2026 | <a href="../data/GF.json">JSON</a> |
+| 🟡 Provisional | **4** | 09 Dec 2026 | <a href="../data/GF.json">JSON</a> |
 
 </div>
 
@@ -42,6 +42,13 @@
 <td align="right">20</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">4</td>
+<td><img src="https://github.com/Equim-chan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Equim-chan/cryptonight"><b>Equim-chan/cryptonight</b></a><br><sub>:loop: Pure Go/ASM implementation of CryptoNight hash function with its variants, without any CGO binding.</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">11</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -50,7 +57,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 121 stars; 3 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 83 stars; 4 attributed candidates are tracked.
 - 50 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 35 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

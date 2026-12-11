@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **404** | 03 Dec 2026 | <a href="../../data/developers/KW.json">JSON</a> |
+| 🟡 Provisional | **404** | 04 Dec 2026 | <a href="../../data/developers/KW.json">JSON</a> |
 
 </div>
 
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/mshll"><img src="https://avatars.githubusercontent.com/u/17913113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mshll"><b>meshal</b></a><br><sub>&#64;mshll</sub></td>
-<td align="right"><b>19</b></td>
+<td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -933,35 +933,35 @@
 </tr>
 <tr>
 <td align="right">131</td>
-<td><a href="https://github.com/khaledalhashem"><img src="https://avatars.githubusercontent.com/u/25362918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaledalhashem"><b>Khaled AlHashem</b></a><br><sub>&#64;khaledalhashem</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">9</td>
-<td><sub>Kuwait</sub></td>
-</tr>
-<tr>
-<td align="right">132</td>
 <td><a href="https://github.com/lizavarghese96"><img src="https://avatars.githubusercontent.com/u/160500690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lizavarghese96"><b>Glenn Liza Varghese</b></a><br><sub>&#64;lizavarghese96</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">133</td>
+<td align="right">132</td>
 <td><a href="https://github.com/Abdulwahab-Alobaid-2191115290"><img src="https://avatars.githubusercontent.com/u/81912560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulwahab-Alobaid-2191115290"><b>Abdulwahab Alobaid</b></a><br><sub>&#64;Abdulwahab-Alobaid-2191115290</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">134</td>
+<td align="right">133</td>
 <td><a href="https://github.com/Adnanwadee"><img src="https://avatars.githubusercontent.com/u/133544936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adnanwadee"><b>Adnan Wadia Abdullah</b></a><br><sub>&#64;Adnanwadee</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">135</td>
+<td align="right">134</td>
 <td><a href="https://github.com/fibonacci61"><img src="https://avatars.githubusercontent.com/u/211732944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fibonacci61"><b>Faisal Malallah</b></a><br><sub>&#64;fibonacci61</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">8</td>
+<td><sub>Kuwait</sub></td>
+</tr>
+<tr>
+<td align="right">135</td>
+<td><a href="https://github.com/khaledalhashem"><img src="https://avatars.githubusercontent.com/u/25362918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaledalhashem"><b>Khaled AlHashem</b></a><br><sub>&#64;khaledalhashem</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Kuwait</sub></td>
@@ -1614,7 +1614,7 @@
 <td align="right">228</td>
 <td><a href="https://github.com/tareqsultan"><img src="https://avatars.githubusercontent.com/u/4695087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tareqsultan"><b>tareq</b></a><br><sub>&#64;tareqsultan</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">132</td>
+<td align="right">133</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>

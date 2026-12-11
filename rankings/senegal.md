@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 08 Dec 2026 | <a href="../data/SN.json">JSON</a> |
+| 🟡 Provisional | **10** | 09 Dec 2026 | <a href="../data/SN.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ibrahima92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahima92/pwa-with-vanilla-js"><b>ibrahima92/pwa-with-vanilla-js</b></a><br><sub>Progressive Web App built with HTML, CSS and JavaScript</sub></td>
-<td align="right"><b>274</b></td>
+<td align="right"><b>273</b></td>
 <td align="right">168</td>
 <td>JavaScript</td>
 </tr>

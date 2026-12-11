@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 08 Dec 2026 | <a href="../data/SY.json">JSON</a> |
+| 🟡 Provisional | **31** | 08 Dec 2026 | <a href="../data/SY.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ahmed-alnassif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-alnassif/AndroSH"><b>ahmed-alnassif/AndroSH</b></a><br><sub>AndroSH No-Root Multi-Distro Linux on Android via Shizuku/ADB - Run Arch, Fedora, Alpine, Debian, Ubuntu, Kali, Void, M…</sub></td>
-<td align="right"><b>293</b></td>
+<td align="right"><b>296</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/arakium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arakium/IRST-VMD-Drivers"><b>arakium/IRST-VMD-Drivers</b></a><br><sub>Raw Intel Rapid Storage Technology (RST) VMD drivers for Windows installation on 8th-15th Gen Intel platforms. Useful f…</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>143</b></td>
 <td align="right">19</td>
 <td>—</td>
 </tr>
@@ -224,6 +224,20 @@
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/CosmicFusion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CosmicFusion/fedora-amdgpu-pro"><b>CosmicFusion/fedora-amdgpu-pro</b></a> <sub>archived</sub><br><sub>A repository that provides the proprietary driver for fedora without having to deal with hassle of getting RHEL repo to…</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">11</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/Hamza-Rashed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hamza-Rashed/COVID-19-Tkinter"><b>Hamza-Rashed/COVID-19-Tkinter</b></a></td>
+<td align="right"><b>81</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -232,7 +246,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 83 stars; 29 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 81 stars; 31 attributed candidates are tracked.
 - 34 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

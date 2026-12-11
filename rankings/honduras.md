@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/angeldev96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angeldev96/tailwind-aspdotnet"><b>angeldev96/tailwind-aspdotnet</b></a><br><sub>Adding Tailwind in ASP.NET 6 MVC</sub></td>
-<td align="right"><b>135</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">19</td>
 <td>C#</td>
 </tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/notasnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/notasnek/roblox-autojoiner"><b>notasnek/roblox-autojoiner</b></a><br><sub>Roblox AutoJoiner for Chilli Notify&#39;s (Steal a Brainrot)</sub></td>
-<td align="right"><b>98</b></td>
+<td align="right"><b>99</b></td>
 <td align="right">30</td>
 <td>Python</td>
 </tr>
@@ -92,7 +92,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 98 stars; 9 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 99 stars; 9 attributed candidates are tracked.
 - **Location discovery:** term 0 of 111 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

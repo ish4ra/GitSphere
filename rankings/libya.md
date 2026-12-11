@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 08 Dec 2026 | <a href="../data/LY.json">JSON</a> |
+| 🟡 Provisional | **5** | 10 Dec 2026 | <a href="../data/LY.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/mohn93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohn93/AdvancedPageControl"><b>mohn93/AdvancedPageControl</b></a><br><sub>A simple yet powerful animated page control indicator for iOS.</sub></td>
-<td align="right"><b>665</b></td>
+<td align="right"><b>666</b></td>
 <td align="right">78</td>
 <td>Swift</td>
 </tr>

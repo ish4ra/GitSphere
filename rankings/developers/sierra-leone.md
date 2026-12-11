@@ -870,24 +870,24 @@
 </tr>
 <tr>
 <td align="right">122</td>
+<td><a href="https://github.com/micheal-tucker"><img src="https://avatars.githubusercontent.com/u/120989756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micheal-tucker"><b>Micheal</b></a><br><sub>&#64;micheal-tucker</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">30</td>
+<td><sub>📍 Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">123</td>
 <td><a href="https://github.com/Kondeh1"><img src="https://avatars.githubusercontent.com/u/152665217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kondeh1"><b>Moriba Sahr Kondeh</b></a><br><sub>&#64;Kondeh1</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">29</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
-<td align="right">123</td>
+<td align="right">124</td>
 <td><a href="https://github.com/mambu01"><img src="https://avatars.githubusercontent.com/u/77403851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mambu01"><b>mambu01</b></a><br><sub>&#64;mambu01</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">29</td>
 <td><sub>Sierra Leone</sub></td>
-</tr>
-<tr>
-<td align="right">124</td>
-<td><a href="https://github.com/micheal-tucker"><img src="https://avatars.githubusercontent.com/u/120989756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micheal-tucker"><b>Micheal</b></a><br><sub>&#64;micheal-tucker</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">29</td>
-<td><sub>📍 Sierra Leone</sub></td>
 </tr>
 <tr>
 <td align="right">125</td>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **163** | 03 Dec 2026 | <a href="../../data/developers/GL.json">JSON</a> |
+| 🟡 Provisional | **163** | 04 Dec 2026 | <a href="../../data/developers/GL.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/filzehoka"><img src="https://avatars.githubusercontent.com/u/85108412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filzehoka"><b>Filze</b></a><br><sub>&#64;filzehoka</sub></td>
-<td align="right"><b>1,243</b></td>
+<td align="right"><b>1,241</b></td>
 <td align="right">71</td>
 <td><sub>Greenland</sub></td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/FandyHanz"><img src="https://avatars.githubusercontent.com/u/144306680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FandyHanz"><b>General Tenzen Yamauchi</b></a><br><sub>&#64;FandyHanz</sub></td>
-<td align="right"><b>71</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">33</td>
 <td><sub>Fjord Dickson, Greenland</sub></td>
 </tr>
@@ -198,17 +198,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/ProjectAtlantis-dev"><img src="https://avatars.githubusercontent.com/u/16494473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProjectAtlantis-dev"><b>hello kitty</b></a><br><sub>&#64;ProjectAtlantis-dev</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">8</td>
-<td><sub>Greenland</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/zeleski"><img src="https://avatars.githubusercontent.com/u/3497536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeleski"><b>Delmar Zeleski</b></a><br><sub>&#64;zeleski</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td><sub>Groelândia</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/ProjectAtlantis-dev"><img src="https://avatars.githubusercontent.com/u/16494473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProjectAtlantis-dev"><b>hello kitty</b></a><br><sub>&#64;ProjectAtlantis-dev</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">4</td>
+<td><sub>Greenland</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>

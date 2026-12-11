@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/LK.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/LK.json">JSON</a> |
 
 </div>
 
@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/gamonoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gamonoid/icehrm"><b>gamonoid/icehrm</b></a><br><sub>Manage your employees easily with a robust and efficient Human Resource Management System</sub></td>
 <td align="right"><b>742</b></td>
-<td align="right">430</td>
+<td align="right">431</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -221,7 +221,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/nimsandu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nimsandu/spicetify-bloom"><b>nimsandu/spicetify-bloom</b></a><br><sub>Spicetify theme inspired by Microsoft&#39;s Fluent Design, Always up-to-date!, A Powerful Theme to Calm your Eyes While Lis…</sub></td>
 <td align="right"><b>680</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -234,14 +234,14 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/khr898.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khr898/ntfsmac"><b>khr898/ntfsmac</b></a><br><sub>NTFS read/write on Apple Silicon macOS — no kernel extension, no SIP modification.</sub></td>
-<td align="right"><b>663</b></td>
+<td align="right"><b>664</b></td>
 <td align="right">22</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/m4heshd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m4heshd/whatsapp-desktop-dark"><b>m4heshd/whatsapp-desktop-dark</b></a><br><sub>Dark mode for WhatsApp desktop official version (Windows &amp; macOS)</sub></td>
-<td align="right"><b>613</b></td>
+<td align="right"><b>614</b></td>
 <td align="right">72</td>
 <td>CSS</td>
 </tr>
@@ -269,8 +269,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/JavatoDev-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JavatoDev-com/internet-banking-concept-microservices"><b>JavatoDev-com/internet-banking-concept-microservices</b></a><br><sub>Internet Banking Concept Microservices</sub></td>
-<td align="right"><b>590</b></td>
-<td align="right">307</td>
+<td align="right"><b>589</b></td>
+<td align="right">306</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -584,7 +584,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/books-api-docker-compose-postgresql-redis"><b>poorna-soysa/books-api-docker-compose-postgresql-redis</b></a><br><sub>This repository showcases a sample API built with .NET 10, designed to demonstrate the integration of Docker Compose fo…</sub></td>
-<td align="right"><b>286</b></td>
+<td align="right"><b>288</b></td>
 <td align="right">179</td>
 <td>C#</td>
 </tr>
@@ -598,8 +598,8 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/awesome-telegram"><b>kalanakt/awesome-telegram</b></a><br><sub>A curated list of awesome telegram groups, channels, bots, open source projects And Libraries</sub></td>
-<td align="right"><b>282</b></td>
-<td align="right">144</td>
+<td align="right"><b>281</b></td>
+<td align="right">154</td>
 <td>—</td>
 </tr>
 <tr>
@@ -626,22 +626,22 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/url-shortener-app"><b>poorna-soysa/url-shortener-app</b></a><br><sub>This repository contains a n URL Shortener sample application built with .NET 10 , NET Aspire, PostgreSQL</sub></td>
-<td align="right"><b>263</b></td>
+<td align="right"><b>262</b></td>
 <td align="right">98</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/upekshaip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/upekshaip/tg-ytdlp-bot"><b>upekshaip/tg-ytdlp-bot</b></a><br><sub>This is a telegram deployable bot for downloading any private video files from any site (Intergrated with yt-dlp). Also…</sub></td>
-<td align="right"><b>259</b></td>
-<td align="right">129</td>
+<td align="right"><b>260</b></td>
+<td align="right">128</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralinojs.github.io"><b>neutralinojs/neutralinojs.github.io</b></a><br><sub>The official website and documentation of Neutralinojs</sub></td>
 <td align="right"><b>258</b></td>
-<td align="right">196</td>
+<td align="right">197</td>
 <td>JavaScript</td>
 </tr>
 <tr>

@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/GitTool"><b>Ha3MrX/GitTool</b></a><br><sub>Git Best Tools Hacking For Kali Linux 2018</sub></td>
-<td align="right"><b>283</b></td>
+<td align="right"><b>284</b></td>
 <td align="right">62</td>
 <td>Shell</td>
 </tr>
@@ -178,8 +178,8 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/sa4hnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sa4hnd/vibra-code"><b>sa4hnd/vibra-code</b></a><br><sub>Open-Source AI App Builder for Mobile — Build apps with AI like vibecodeapp, rork, lovable &amp; bolt.new but fully open so…</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">44</td>
+<td align="right"><b>164</b></td>
+<td align="right">45</td>
 <td>TypeScript</td>
 </tr>
 <tr>

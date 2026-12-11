@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **434** | 03 Dec 2026 | <a href="../../data/developers/KH.json">JSON</a> |
+| 🟡 Provisional | **434** | 04 Dec 2026 | <a href="../../data/developers/KH.json">JSON</a> |
 
 </div>
 
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/sublimator"><img src="https://avatars.githubusercontent.com/u/525211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sublimator"><b>Niq Dudfield</b></a><br><sub>&#64;sublimator</sub></td>
-<td align="right"><b>166</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">126</td>
 <td><sub>Phnom Penh</sub></td>
 </tr>
@@ -450,51 +450,51 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/chea-saktra"><img src="https://avatars.githubusercontent.com/u/206974195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chea-saktra"><b>Chea Saktra</b></a><br><sub>&#64;chea-saktra</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">20</td>
+<td><sub>Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/samreachyan"><img src="https://avatars.githubusercontent.com/u/32268364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samreachyan"><b>Yan Samreach</b></a><br><sub>&#64;samreachyan</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">75</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/sophy"><img src="https://avatars.githubusercontent.com/u/47550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sophy"><b>Sophy Prak</b></a><br><sub>&#64;sophy</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">69</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/viirak"><img src="https://avatars.githubusercontent.com/u/14965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viirak"><b>Virak</b></a><br><sub>&#64;viirak</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">43</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/amosjyng"><img src="https://avatars.githubusercontent.com/u/1863868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amosjyng"><b>Amos Ng</b></a><br><sub>&#64;amosjyng</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">60</td>
 <td><sub>Siem Reap, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/nohannah"><img src="https://avatars.githubusercontent.com/u/67176677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nohannah"><b>No Hannah</b></a><br><sub>&#64;nohannah</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">37</td>
 <td><sub>PhnomPenh Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/NatKimSreng"><img src="https://avatars.githubusercontent.com/u/187972822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NatKimSreng"><b>Kim Ackerman</b></a><br><sub>&#64;NatKimSreng</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">36</td>
-<td><sub>Cambodia</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><a href="https://github.com/chea-saktra"><img src="https://avatars.githubusercontent.com/u/206974195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chea-saktra"><b>Chea Saktra</b></a><br><sub>&#64;chea-saktra</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">20</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>

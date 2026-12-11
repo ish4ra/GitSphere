@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 08 Dec 2026 | <a href="../data/CL.json">JSON</a> |
+| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/CL.json">JSON</a> |
 
 </div>
 
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/talpor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/talpor/django-dashing"><b>talpor/django-dashing</b></a><br><sub>django-dashing is a customisable, modular dashboard application framework for Django to visualize interesting data abou…</sub></td>
-<td align="right"><b>723</b></td>
+<td align="right"><b>722</b></td>
 <td align="right">104</td>
 <td>JavaScript</td>
 </tr>
@@ -263,7 +263,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/ColdGrub1384.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColdGrub1384/LibTerm"><b>ColdGrub1384/LibTerm</b></a><br><sub>iOS sandboxed terminal with Python, Lua and Clang</sub></td>
 <td align="right"><b>688</b></td>
-<td align="right">127</td>
+<td align="right">128</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -283,28 +283,28 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/darkxex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkxex/ProsperoStore"><b>darkxex/ProsperoStore</b></a><br><sub>Native PS5 app store for the homebrew catalog at ProsperoStore.net (title PPSA99000) https://discord.gg/Drx8tsqq3B</sub></td>
-<td align="right"><b>615</b></td>
+<td align="right"><b>622</b></td>
 <td align="right">34</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/madkote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madkote/fastapi-plugins"><b>madkote/fastapi-plugins</b></a><br><sub>FastAPI framework plugins</sub></td>
+<td align="right"><b>613</b></td>
+<td align="right">28</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/ppizarror.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ppizarror/pygame-menu"><b>ppizarror/pygame-menu</b></a><br><sub>A menu for pygame (pygame-ce also supported!). Simple, and easy to use</sub></td>
 <td align="right"><b>610</b></td>
 <td align="right">150</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">40</td>
-<td><img src="https://github.com/madkote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madkote/fastapi-plugins"><b>madkote/fastapi-plugins</b></a><br><sub>FastAPI framework plugins</sub></td>
-<td align="right"><b>610</b></td>
-<td align="right">28</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">41</td>
 <td><img src="https://github.com/iegomez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iegomez/mosquitto-go-auth"><b>iegomez/mosquitto-go-auth</b></a> <sub>archived</sub><br><sub>Auth plugin for mosquitto.</sub></td>
-<td align="right"><b>604</b></td>
+<td align="right"><b>605</b></td>
 <td align="right">225</td>
 <td>Go</td>
 </tr>
@@ -632,17 +632,17 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/pb3lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pb3lab/ibm3202"><b>pb3lab/ibm3202</b></a><br><sub>Google Colab Tutorials for IBM3202</sub></td>
-<td align="right"><b>282</b></td>
-<td align="right">91</td>
-<td>Jupyter Notebook</td>
+<td><img src="https://github.com/GNSB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS"><b>GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS</b></a><br><sub>EA SPORTS UFC 3 (PS4) native port for Linux and Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer</sub></td>
+<td align="right"><b>284</b></td>
+<td align="right">64</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/GNSB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS"><b>GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS</b></a><br><sub>EA SPORTS UFC 3 (PS4) native port for Linux and Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer</sub></td>
-<td align="right"><b>281</b></td>
-<td align="right">64</td>
-<td>C++</td>
+<td><img src="https://github.com/pb3lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pb3lab/ibm3202"><b>pb3lab/ibm3202</b></a><br><sub>Google Colab Tutorials for IBM3202</sub></td>
+<td align="right"><b>282</b></td>
+<td align="right">92</td>
+<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -654,7 +654,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/EstebanFuentealba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstebanFuentealba/MALVEKE-Flipper-Zero"><b>EstebanFuentealba/MALVEKE-Flipper-Zero</b></a><br><sub>GAME BOY Tools for Flipper Zero. The perfect companion for your Flipper Zero. Equipped with ESP32-S2 for WiFi. MALVEKE…</sub></td>
-<td align="right"><b>279</b></td>
+<td align="right"><b>278</b></td>
 <td align="right">8</td>
 <td>C</td>
 </tr>
@@ -682,7 +682,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/Laragear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laragear/CacheQuery"><b>Laragear/CacheQuery</b></a><br><sub>Remember your query results using only one method. Yes, only one.</sub></td>
-<td align="right"><b>272</b></td>
+<td align="right"><b>271</b></td>
 <td align="right">16</td>
 <td>PHP</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 259 stars; 150 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

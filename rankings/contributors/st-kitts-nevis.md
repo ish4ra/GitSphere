@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 03 Dec 2026 | <a href="../../data/contributors/KN.json">JSON</a> |
+| 🟡 Provisional | **16** | 04 Dec 2026 | <a href="../../data/contributors/KN.json">JSON</a> |
 
 </div>
 
@@ -61,21 +61,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/Volkanite"><img src="https://avatars.githubusercontent.com/u/9159000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Volkanite"><b>Hakim Boyles</b></a><br><sub>&#64;Volkanite · 22 followers</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">48</td>
+<td><a href="https://github.com/typebrook"><img src="https://avatars.githubusercontent.com/u/19887090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/typebrook"><b>Hsieh Chin Fan</b></a><br><sub>&#64;typebrook · 51 followers</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">49</td>
+<td align="right">1</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/typebrook"><img src="https://avatars.githubusercontent.com/u/19887090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/typebrook"><b>Hsieh Chin Fan</b></a><br><sub>&#64;typebrook · 51 followers</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">43</td>
-<td align="right">1</td>
+<td><a href="https://github.com/Volkanite"><img src="https://avatars.githubusercontent.com/u/9159000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Volkanite"><b>Hakim Boyles</b></a><br><sub>&#64;Volkanite · 22 followers</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">46</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">7</td>

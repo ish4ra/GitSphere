@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **490** | 03 Dec 2026 | <a href="../../data/developers/LU.json">JSON</a> |
+| 🟡 Provisional | **490** | 04 Dec 2026 | <a href="../../data/developers/LU.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/qdm12"><img src="https://avatars.githubusercontent.com/u/15654980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qdm12"><b>Quentin McGaw</b></a><br><sub>&#64;qdm12</sub></td>
-<td align="right"><b>859</b></td>
+<td align="right"><b>860</b></td>
 <td align="right">71</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -1892,42 +1892,42 @@
 </tr>
 <tr>
 <td align="right">268</td>
+<td><a href="https://github.com/jeffreyturov-dev"><img src="https://avatars.githubusercontent.com/u/309355384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeffreyturov-dev"><b>Jeffrey Turov</b></a><br><sub>&#64;jeffreyturov-dev</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">18</td>
+<td><sub>Luxembourg</sub></td>
+</tr>
+<tr>
+<td align="right">269</td>
 <td><a href="https://github.com/asguinea"><img src="https://avatars.githubusercontent.com/u/3954681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asguinea"><b>Alejandro Sanchez Guinea</b></a><br><sub>&#64;asguinea</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
-<td align="right">269</td>
+<td align="right">270</td>
 <td><a href="https://github.com/Suntzui"><img src="https://avatars.githubusercontent.com/u/24542939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Suntzui"><b>Philipp</b></a><br><sub>&#64;Suntzui</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
-<td align="right">270</td>
+<td align="right">271</td>
 <td><a href="https://github.com/TanyaSrivastava444"><img src="https://avatars.githubusercontent.com/u/55028206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TanyaSrivastava444"><b>Tanya Srivastav</b></a><br><sub>&#64;TanyaSrivastava444</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
-<td align="right">271</td>
+<td align="right">272</td>
 <td><a href="https://github.com/amanbaevkg"><img src="https://avatars.githubusercontent.com/u/115030690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amanbaevkg"><b>Oiatillo</b></a><br><sub>&#64;amanbaevkg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
-<td align="right">272</td>
-<td><a href="https://github.com/benTawiah"><img src="https://avatars.githubusercontent.com/u/86505362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benTawiah"><b>Benjamin Tawiah</b></a><br><sub>&#64;benTawiah</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">16</td>
-<td><sub>Luxembourg</sub></td>
-</tr>
-<tr>
 <td align="right">273</td>
-<td><a href="https://github.com/jeffreyturov-dev"><img src="https://avatars.githubusercontent.com/u/309355384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeffreyturov-dev"><b>Jeffrey Turov</b></a><br><sub>&#64;jeffreyturov-dev</sub></td>
+<td><a href="https://github.com/benTawiah"><img src="https://avatars.githubusercontent.com/u/86505362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benTawiah"><b>Benjamin Tawiah</b></a><br><sub>&#64;benTawiah</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Luxembourg</sub></td>

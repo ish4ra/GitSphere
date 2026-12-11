@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **418** | 03 Dec 2026 | <a href="../../data/developers/ZW.json">JSON</a> |
+| 🟡 Provisional | **418** | 04 Dec 2026 | <a href="../../data/developers/ZW.json">JSON</a> |
 
 </div>
 
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/Westruva"><img src="https://avatars.githubusercontent.com/u/77727707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Westruva"><b>Sifiso Wayne Moyo</b></a><br><sub>&#64;Westruva</sub></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>59</b></td>
 <td align="right">51</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>

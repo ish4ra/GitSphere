@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **272** | 03 Dec 2026 | <a href="../../data/developers/GI.json">JSON</a> |
+| 🟢 Published | **272** | 04 Dec 2026 | <a href="../../data/developers/GI.json">JSON</a> |
 
 </div>
 

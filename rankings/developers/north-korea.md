@@ -212,17 +212,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/manlycracker65"><img src="https://avatars.githubusercontent.com/u/103338779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manlycracker65"><b>manlycracker65</b></a><br><sub>&#64;manlycracker65</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">68</td>
+<td><sub>Pyongyang, North Korea</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/AC-Unicorn"><img src="https://avatars.githubusercontent.com/u/10699892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AC-Unicorn"><b>Kim jong-un</b></a><br><sub>&#64;AC-Unicorn</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td><sub>North Korea</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/manlycracker65"><img src="https://avatars.githubusercontent.com/u/103338779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manlycracker65"><b>manlycracker65</b></a><br><sub>&#64;manlycracker65</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">68</td>
-<td><sub>Pyongyang, North Korea</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>

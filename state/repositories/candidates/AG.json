@@ -3,6 +3,6 @@
 "country": {"code":"AG","name":"Antigua & Barbuda","slug":"antigua-barbuda"},
 "count": 1,
 "repositories": [
-  {"id":"MDEwOlJlcG9zaXRvcnkyNzU4Nzk5NTY=","name":"saveourtool/diktat","stars":571,"forks":40,"language":"Kotlin","license":"MIT","description":"Strict coding standard for Kotlin and a custom set of rules for detecting code smells, code style issues and bugs","archived":false,"createdAt":"2020-06-29T17:14:54Z","pushedAt":"2026-06-03T09:05:01Z","owner":{"id":"MDEyOk9yZ2FuaXphdGlvbjg2MzY4NDU5","login":"saveourtool","type":"Organization","name":"Save Our Tool!","location":"Antigua and Barbuda"},"attribution":{"code":"AG","confidence":"high","evidence":"explicit-country"},"seenAt":"2026-12-08T02:27:22.338Z","verifiedAt":"2026-12-08T02:27:22.338Z","cycle":1,"revalidatedAt":"2026-12-08T02:27:22.338Z"}
+  {"id":"MDEwOlJlcG9zaXRvcnkyNzU4Nzk5NTY=","name":"saveourtool/diktat","stars":571,"forks":40,"language":"Kotlin","license":"MIT","description":"Strict coding standard for Kotlin and a custom set of rules for detecting code smells, code style issues and bugs","archived":false,"createdAt":"2020-06-29T17:14:54Z","pushedAt":"2026-06-03T09:05:01Z","owner":{"id":"MDEyOk9yZ2FuaXphdGlvbjg2MzY4NDU5","login":"saveourtool","type":"Organization","name":"Save Our Tool!","location":"Antigua and Barbuda"},"attribution":{"code":"AG","confidence":"high","evidence":"explicit-country"},"seenAt":"2026-12-11T09:45:37.176Z","verifiedAt":"2026-12-11T09:45:37.176Z","cycle":1,"revalidatedAt":"2026-12-11T09:45:37.176Z"}
 ]
 }

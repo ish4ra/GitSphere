@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 08 Dec 2026 | <a href="../data/HM.json">JSON</a> |
+| 🟡 Provisional | **2** | 08 Dec 2026 | <a href="../data/HM.json">JSON</a> |
 
 </div>
 
@@ -28,6 +28,13 @@
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">2</td>
+<td><img src="https://github.com/4wi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4wi/php_server_mapper"><b>4wi/php&#95;server&#95;mapper</b></a><br><sub>Win32 PE (dll, sys, exe) remote manual mapper written on PHP with injector-client written on C++20</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">12</td>
+<td>C++</td>
+</tr>
 </tbody>
 </table>
 
@@ -36,7 +43,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 127 stars; 1 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 81 stars; 2 attributed candidates are tracked.
 - 23 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 09 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

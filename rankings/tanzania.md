@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **48** | 08 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
+| 🟡 Provisional | **49** | 08 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
 
 </div>
 
@@ -73,8 +73,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/3nock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3nock/OTE"><b>3nock/OTE</b></a> <sub>archived</sub><br><sub>OSINT Template Engine</sub></td>
-<td align="right"><b>581</b></td>
-<td align="right">63</td>
+<td align="right"><b>580</b></td>
+<td align="right">62</td>
 <td>C</td>
 </tr>
 <tr>
@@ -357,6 +357,13 @@
 <td align="right">16</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/ApimorLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ApimorLabs/ThinkRchive"><b>ApimorLabs/ThinkRchive</b></a><br><sub>An app showing all details for various Lenovo Thinkpad models. Made to try out Jepack Compose for Android.</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">8</td>
+<td>Kotlin</td>
+</tr>
 </tbody>
 </table>
 
@@ -365,7 +372,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 86 stars; 48 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 81 stars; 49 attributed candidates are tracked.
 - 26 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

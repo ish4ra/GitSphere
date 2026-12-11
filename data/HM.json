@@ -5,12 +5,13 @@
 "country": {"code":"HM","name":"Heard & McDonald Islands","slug":"heard-mcdonald-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":127,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":23,"candidates":1,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":20,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":81,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":23,"candidates":2,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":20,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"R_kgDOGUpEIQ","name":"WildChickenUniversity","nameWithOwner":"WildChickenUniversity/WildChickenUniversity","url":"https://github.com/WildChickenUniversity/WildChickenUniversity","description":"The official repo for Wild Chicken University","stars":127,"forks":15,"primaryLanguage":"TypeScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-11-03T16:21:10Z","pushedAt":"2026-10-27T06:23:54Z","archived":false,"owner":{"login":"WildChickenUniversity","name":"Wild Chicken University","type":"Organization","url":"https://github.com/WildChickenUniversity","location":"Heard and McDonald Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"}
+  {"rank":1,"id":"R_kgDOGUpEIQ","name":"WildChickenUniversity","nameWithOwner":"WildChickenUniversity/WildChickenUniversity","url":"https://github.com/WildChickenUniversity/WildChickenUniversity","description":"The official repo for Wild Chicken University","stars":127,"forks":15,"primaryLanguage":"TypeScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-11-03T16:21:10Z","pushedAt":"2026-10-27T06:23:54Z","archived":false,"owner":{"login":"WildChickenUniversity","name":"Wild Chicken University","type":"Organization","url":"https://github.com/WildChickenUniversity","location":"Heard and McDonald Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"},
+  {"rank":2,"id":"R_kgDOJDmeTQ","name":"php_server_mapper","nameWithOwner":"4wi/php_server_mapper","url":"https://github.com/4wi/php_server_mapper","description":"Win32 PE (dll, sys, exe) remote manual mapper written on PHP with injector-client written on C++20","stars":81,"forks":12,"primaryLanguage":"C++","license":null,"createdAt":"2023-02-28T16:03:15Z","pushedAt":"2023-02-28T16:21:56Z","archived":false,"owner":{"login":"4wi","name":"n1 4eJI","type":"Organization","url":"https://github.com/4wi","location":"Heard and McDonald Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"}
 ],
-"contentHash": "5b89ad81e52478d4",
-"updatedAt": "2026-12-09T00:49:36.339Z",
+"contentHash": "95e719008f214149",
+"updatedAt": "2026-12-11T09:55:27.400Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-09T00:49:36.339Z"
+"generatedAt": "2026-12-11T09:55:27.400Z"
 }

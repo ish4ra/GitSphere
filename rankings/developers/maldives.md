@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **884** | 03 Dec 2026 | <a href="../../data/developers/MV.json">JSON</a> |
+| 🟡 Provisional | **884** | 04 Dec 2026 | <a href="../../data/developers/MV.json">JSON</a> |
 
 </div>
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **47** | 08 Dec 2026 | <a href="../data/ME.json">JSON</a> |
+| 🟡 Provisional | **48** | 09 Dec 2026 | <a href="../data/ME.json">JSON</a> |
 
 </div>
 
@@ -52,14 +52,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/qf-studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qf-studio/pilot"><b>qf-studio/pilot</b></a><br><sub>AI that ships your tickets.</sub></td>
-<td align="right"><b>746</b></td>
+<td align="right"><b>749</b></td>
 <td align="right">61</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/QuasarApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuasarApp/CQtDeployer"><b>QuasarApp/CQtDeployer</b></a><br><sub>This project is used to deploy applications written using QML, qt or other С / С++ frameworks.</sub></td>
-<td align="right"><b>658</b></td>
+<td align="right"><b>659</b></td>
 <td align="right">93</td>
 <td>C++</td>
 </tr>
@@ -233,23 +233,23 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><img src="https://github.com/stevyhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stevyhacker/LokalBot"><b>stevyhacker/LokalBot</b></a><br><sub>Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS,…</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">21</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/fast-sha256-js"><b>dchest/fast-sha256-js</b></a><br><sub>SHA-256, HMAC, HKDF and PBKDF2 implementation for JavaScript/TypeScript with typed arrays for modern browsers and Node.…</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">25</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">32</td>
-<td><img src="https://github.com/stevyhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stevyhacker/LokalBot"><b>stevyhacker/LokalBot</b></a><br><sub>Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS,…</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">21</td>
-<td>Swift</td>
-</tr>
-<tr>
 <td align="right">33</td>
 <td><img src="https://github.com/ArthurGareginyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArthurGareginyan/privacy-policy-template"><b>ArthurGareginyan/privacy-policy-template</b></a><br><sub>Privacy Policy Template for website or app</sub></td>
 <td align="right"><b>132</b></td>
-<td align="right">602</td>
+<td align="right">603</td>
 <td>—</td>
 </tr>
 <tr>
@@ -350,6 +350,13 @@
 <td align="right">8</td>
 <td>C++</td>
 </tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/safefile"><b>dchest/safefile</b></a><br><sub>Go package safefile implements safe &quot;atomic&quot; saving of files.</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">9</td>
+<td>Go</td>
+</tr>
 </tbody>
 </table>
 
@@ -358,7 +365,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 84 stars; 47 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 83 stars; 48 attributed candidates are tracked.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

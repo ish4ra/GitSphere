@@ -7,12 +7,12 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
 "coverage": {"basis":"partial","cutoffStars":87,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":67,"candidates":3,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":19,"terms":21,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"R_kgDOHofRLQ","name":"pytheus","nameWithOwner":"Llandy3d/pytheus","url":"https://github.com/Llandy3d/pytheus","description":"experimenting with a new prometheus client for python","stars":96,"forks":9,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2022-07-09T15:17:12Z","pushedAt":"2025-06-26T22:34:31Z","archived":false,"owner":{"login":"Llandy3d","name":"Llandy Riveron Del Risco","type":"User","url":"https://github.com/Llandy3d","location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"},
+  {"rank":1,"id":"R_kgDOHofRLQ","name":"pytheus","nameWithOwner":"Llandy3d/pytheus","url":"https://github.com/Llandy3d/pytheus","description":"experimenting with a new prometheus client for python","stars":96,"forks":9,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2022-07-09T15:17:12Z","pushedAt":"2025-06-26T22:34:31Z","archived":false,"owner":{"login":"Llandy3d","name":"Llandy Riveron Del Risco","type":"User","url":"https://github.com/Llandy3d","location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzODQ0MDA3NzI=","name":"ROQuiz","nameWithOwner":"mikyll/ROQuiz","url":"https://github.com/mikyll/ROQuiz","description":"Applicazione per esercitarsi con i quiz del corso Ricerca Operativa M. Se ti è stata utile considera di lasciare una stellina alla repo! ⭐","stars":93,"forks":7,"primaryLanguage":"Dart","license":{"spdxId":"NOASSERTION"},"createdAt":"2021-07-09T10:21:02Z","pushedAt":"2026-09-21T11:33:35Z","archived":false,"owner":{"login":"mikyll","name":"Michele Righi","type":"User","url":"https://github.com/mikyll","location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-08"},
   {"rank":3,"id":"MDEwOlJlcG9zaXRvcnk5OTA0NDYzMA==","name":"retools","nameWithOwner":"agustingianni/retools","url":"https://github.com/agustingianni/retools","description":"retools: a reverse engineering toolkit for normies","stars":87,"forks":8,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2017-08-01T21:28:01Z","pushedAt":"2017-12-28T14:48:57Z","archived":false,"owner":{"login":"agustingianni","name":"Agustin Gianni","type":"User","url":"https://github.com/agustingianni","location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"}
 ],
-"contentHash": "2f651ce6dbb0d23f",
-"updatedAt": "2026-12-10T03:40:45.459Z",
+"contentHash": "a3bf7b93252a7e18",
+"updatedAt": "2026-12-11T09:55:27.400Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-10T03:40:45.459Z"
+"generatedAt": "2026-12-11T09:55:27.400Z"
 }

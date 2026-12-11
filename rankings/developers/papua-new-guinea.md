@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/soapshippingceo"><img src="https://avatars.githubusercontent.com/u/273202465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soapshippingceo"><b>soapshippingceo</b></a><br><sub>&#64;soapshippingceo</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">1</td>
 <td><sub>⠀ ⠀p-did / osdd-1b ⠀⠀⠀﹒ ⠀⠀⠀⠀ ⠀⠀⠀⠀</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <td align="right">7</td>
 <td><a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n30dyn4m1c"><b>Neo Malesa</b></a><br><sub>&#64;n30dyn4m1c</sub></td>
 <td align="right"><b>22</b></td>
-<td align="right">49</td>
+<td align="right">52</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
@@ -730,45 +730,45 @@
 </tr>
 <tr>
 <td align="right">102</td>
+<td><a href="https://github.com/danieltau2020"><img src="https://avatars.githubusercontent.com/u/71157852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieltau2020"><b>Daniel Tau</b></a><br><sub>&#64;danieltau2020</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">16</td>
+<td><sub>Port Moresby, Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">103</td>
 <td><a href="https://github.com/PalaPascoh"><img src="https://avatars.githubusercontent.com/u/165354163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PalaPascoh"><b>Pala Egora</b></a><br><sub>&#64;PalaPascoh</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">15</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><a href="https://github.com/alexey-ivanov-official"><img src="https://avatars.githubusercontent.com/u/17964395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexey-ivanov-official"><b>Alexey Ivanov</b></a><br><sub>&#64;alexey-ivanov-official</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">14</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><a href="https://github.com/nathanpyamis"><img src="https://avatars.githubusercontent.com/u/134503553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nathanpyamis"><b>Nathaniel Yamis</b></a><br><sub>&#64;nathanpyamis</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">14</td>
 <td><sub>Lae, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">106</td>
 <td><a href="https://github.com/lesmart13"><img src="https://avatars.githubusercontent.com/u/108889853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lesmart13"><b>Lester Martin</b></a><br><sub>&#64;lesmart13</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">12</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">106</td>
+<td align="right">107</td>
 <td><a href="https://github.com/urukabrian"><img src="https://avatars.githubusercontent.com/u/97374786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/urukabrian"><b>&#64;snakecharmer</b></a><br><sub>&#64;urukabrian</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">12</td>
 <td><sub>Port Moresby - Papua New Guinea</sub></td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/danieltau2020"><img src="https://avatars.githubusercontent.com/u/71157852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieltau2020"><b>Daniel Tau</b></a><br><sub>&#64;danieltau2020</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">11</td>
-<td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">108</td>

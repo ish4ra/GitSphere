@@ -5,7 +5,7 @@
 "country": {"code":"CH","name":"Switzerland","slug":"switzerland"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":3126,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":110,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":151,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":3126,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":107,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":151,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOMT5TYA","name":"docling","nameWithOwner":"docling-project/docling","url":"https://github.com/docling-project/docling","description":"Get your documents ready for gen AI","stars":71664,"forks":5567,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2024-07-09T07:50:26Z","pushedAt":"2026-12-08T17:02:01Z","archived":false,"owner":{"login":"docling-project","name":"Docling Project","type":"Organization","url":"https://github.com/docling-project","location":"Switzerland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-09"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzMTE2ODMzOTA=","name":"ImHex","nameWithOwner":"WerWolv/ImHex","url":"https://github.com/WerWolv/ImHex","description":"🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.","stars":56239,"forks":2665,"primaryLanguage":"C++","license":{"spdxId":"GPL-2.0"},"createdAt":"2020-11-10T14:27:00Z","pushedAt":"2026-12-09T00:30:05Z","archived":false,"owner":{"login":"WerWolv","name":"Nik","type":"User","url":"https://github.com/WerWolv","location":"Switzerland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-09"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk5OTU4OTE5MQ==","name":"tusk","nameWithOwner":"klaudiosinani/tusk","url":"https://github.com/klaudiosinani/tusk","description":"Refined Evernote desktop app","stars":3153,"forks":241,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2017-08-07T14:52:35Z","pushedAt":"2026-06-24T12:24:58Z","archived":false,"owner":{"login":"klaudiosinani","name":"Klaudio Sinani","type":"User","url":"https://github.com/klaudiosinani","location":"Zurich, Switzerland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-10"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk0NDEyMDUxMg==","name":"OpenBoard","nameWithOwner":"OpenBoard-org/OpenBoard","url":"https://github.com/OpenBoard-org/OpenBoard","description":"OpenBoard is a cross-platform interactive whiteboard application intended for use in a classroom setting.","stars":3126,"forks":545,"primaryLanguage":"C++","license":{"spdxId":"GPL-3.0"},"createdAt":"2015-10-12T16:43:03Z","pushedAt":"2026-12-09T10:09:03Z","archived":false,"owner":{"login":"OpenBoard-org","name":"OpenBoard","type":"Organization","url":"https://github.com/OpenBoard-org","location":"Switzerland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"}
 ],
-"contentHash": "f59c3eb9a1e2f68e",
-"updatedAt": "2026-12-10T03:40:45.459Z",
+"contentHash": "c5a8668de1eb3266",
+"updatedAt": "2026-12-11T09:55:27.400Z",
 "verifiedOn": "2026-12-09",
-"generatedAt": "2026-12-10T03:40:45.459Z"
+"generatedAt": "2026-12-11T09:55:27.400Z"
 }
