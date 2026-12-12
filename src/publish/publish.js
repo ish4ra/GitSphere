@@ -94,7 +94,10 @@ export async function publishAll({ root, stateDir, registry, ownerCandidates, no
       startedAt: report.startedAt,
       requests: report.api.requests,
       progress: report.progress?.reason || null,
+      // `ok` means the run made progress; scan health is reported apart.
       ok: Boolean(report.progress?.ok),
+      healthy: report.health ? Boolean(report.health.ok) : null,
+      healthIssues: report.health?.issues || [],
       stopReason: report.stopReason,
       failures: report.failures.length,
     } : previousRun,

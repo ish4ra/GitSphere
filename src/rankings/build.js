@@ -6,6 +6,7 @@
 //   provisional useful partial results; deeper discovery is still running
 //   building    no results yet and discovery for the country is still running
 //   stale       results exist but have not been re-verified recently
+//               (14 days; 21 days for contribution measurements)
 //   empty       discovery finished and found no attributable results
 //   blocked     discovery for the country is failing and cannot progress
 
@@ -20,6 +21,17 @@ export const MODES = Object.freeze({
 });
 export const STATUSES = ['published', 'provisional', 'building', 'stale', 'empty', 'blocked'];
 export const STALE_AFTER_DAYS = 14;
+// Contribution counts cover a rolling 12-month window, so a 21-day-old
+// measurement still shares at least 94% of its window with a fresh one.
+// Re-measuring ~25k ranked contributors every 14 days needs more API time
+// than one run per GitHub-scheduled slot provides; 21 days is the shortest
+// window the measurement step can keep with its ranked-first refresh tier.
+export const CONTRIBUTOR_STALE_AFTER_DAYS = 21;
+export const STALE_AFTER_DAYS_BY_MODE = Object.freeze({
+  repositories: STALE_AFTER_DAYS,
+  developers: STALE_AFTER_DAYS,
+  contributors: CONTRIBUTOR_STALE_AFTER_DAYS,
+});
 
 /**
  * @param {object} input
@@ -144,7 +156,7 @@ export function contributorRanking(country, accounts, { location, now }) {
 
 function finalize(mode, country, entries, { certified, location, now, oldest, coverage, emptyWhenMeasured = false }) {
   let status;
-  const staleBefore = Date.parse(now) - STALE_AFTER_DAYS * 86_400_000;
+  const staleBefore = Date.parse(now) - STALE_AFTER_DAYS_BY_MODE[mode] * 86_400_000;
   if (!entries.length) {
     if (location.failing) status = 'blocked';
     else if (location.complete && (mode !== 'contributors' || emptyWhenMeasured || coverage.discoveredAccounts === 0)) status = 'empty';

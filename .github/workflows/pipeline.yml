@@ -10,9 +10,17 @@ on:
         description: 'Maximum GraphQL requests for this run'
         required: false
         default: '900'
+      chain_depth:
+        description: 'Self re-arm chain depth (set by the workflow; leave 0)'
+        required: false
+        default: '0'
 
 permissions:
   contents: write
+  # Only for the bounded self re-arm: `actions: write` lets the run dispatch
+  # one follow-up run of this workflow (workflow_dispatch is the one event a
+  # GITHUB_TOKEN may trigger) and list pending runs of the data workflows.
+  actions: write
 
 concurrency:
   # One data writer per branch across all data workflows (shared with
@@ -54,6 +62,7 @@ jobs:
         run: node scripts/scan-secrets.js data state rankings README.md
 
       - name: Commit progress
+        id: commit
         # Checkpoints are written atomically and in order (registry before
         # scan state), so they are safe to keep after a failed or timed-out
         # pipeline step. Never commits if the secret guard did not pass.
@@ -81,6 +90,46 @@ jobs:
           done
           echo "::error::Push failed after retries."
           exit 1
+
+      - name: Decide on a bounded re-arm
+        # GitHub fires the hourly cron only a few times a day, so a run that
+        # made progress may dispatch one follow-up run of itself. Bounded by
+        # chain depth (GITSPHERE_MAX_CHAIN, default 6), skipped on any stall,
+        # health failure, rate-limit stop or secondary-limit back-off, and
+        # only when the live GraphQL quota covers a full run plus the
+        # reserve. Kill switch: repository variable GITSPHERE_REARM=off.
+        id: rearm
+        if: always() && steps.pipeline.outcome == 'success' && steps.commit.outcome == 'success' && github.ref == 'refs/heads/main'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITSPHERE_MAX_REQUESTS: ${{ inputs.max_requests || '900' }}
+          GITSPHERE_CHAIN_DEPTH: ${{ inputs.chain_depth || '0' }}
+          GITSPHERE_MAX_CHAIN: ${{ vars.GITSPHERE_MAX_CHAIN || '6' }}
+          GITSPHERE_REARM: ${{ vars.GITSPHERE_REARM || 'on' }}
+        run: node scripts/rearm.js
+
+      - name: Re-arm
+        # One dispatch at most. If a data-workflow run is already pending, it
+        # continues the work instead (a new pending run would cancel it under
+        # the shared concurrency group).
+        if: always() && steps.rearm.outputs.rearm == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NEXT_DEPTH: ${{ steps.rearm.outputs.next_depth }}
+          MAX_REQUESTS: ${{ inputs.max_requests || '900' }}
+        run: |
+          pending=0
+          for workflow in pipeline.yml sync-geography.yml; do
+            count=$(gh run list --workflow "$workflow" --branch "$GITHUB_REF_NAME" --limit 20 --json status \
+              --jq '[.[] | select(.status == "queued" or .status == "pending" or .status == "waiting" or .status == "requested")] | length')
+            pending=$((pending + count))
+          done
+          if [ "$pending" -gt 0 ]; then
+            echo "A data-workflow run is already pending; not re-arming."
+            exit 0
+          fi
+          gh workflow run pipeline.yml --ref "$GITHUB_REF_NAME" -f chain_depth="$NEXT_DEPTH" -f max_requests="$MAX_REQUESTS"
+          echo "Re-armed: dispatched chain depth $NEXT_DEPTH."
 
       - name: Fail on stalled run or unhealthy scans
         # Committed first so checkpoints are kept; then a run that made no

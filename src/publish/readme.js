@@ -16,7 +16,13 @@ export function freshness(summary) {
   const last = summary?.lastRun;
   if (!success) return '<b>Awaiting first live refresh</b> — current rankings were carried over from the previous dataset and are pending revalidation';
   const text = `Last successful refresh <b>${formatDate(success)}</b>`;
-  if (last && !last.ok && Date.parse(last.startedAt) > Date.parse(success)) return `${text} · ⚠️ latest run made no progress (${last.progress})`;
+  if (!last) return text;
+  // Older summaries folded scan health into the progress reason.
+  const legacyHealth = typeof last.progress === 'string' && last.progress.startsWith('health:');
+  const madeProgress = last.ok || legacyHealth;
+  const healthIssue = last.healthy === false ? last.healthIssues?.[0] : legacyHealth ? last.progress.slice('health:'.length) : null;
+  if (!madeProgress && Date.parse(last.startedAt) > Date.parse(success)) return `${text} · ⚠️ latest run made no progress (${last.progress})`;
+  if (healthIssue) return `${text} · ⚠️ scan health check failing (${healthIssue})`;
   return text;
 }
 

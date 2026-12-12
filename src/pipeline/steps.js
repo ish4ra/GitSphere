@@ -16,6 +16,7 @@ import {
 import {
   accountFromNode,
   accountFromRepositoryOwner,
+  compareByContributions,
   compareByFollowers,
   repositoryFromNode,
 } from '../discovery/records.js';
@@ -29,6 +30,8 @@ import {
   repositoriesByName,
 } from '../github/queries.js';
 import { sanitizeNameWithOwner } from '../core/sanitize.js';
+import { frontierMark, recordFrontier } from './health.js';
+import { CONTRIBUTOR_STALE_AFTER_DAYS, MODES } from '../rankings/build.js';
 
 export const REPOSITORY_SPEC = createSpec({ base: 'fork:false', metric: 'stars', sort: 'stars-desc' });
 export const FOLLOWER_SPEC = createSpec({ base: 'type:user', metric: 'followers', sort: 'followers-desc' });
@@ -93,6 +96,7 @@ async function metricStep(context, { name, spec, fileName, floor, fetchPage, ing
   const { stateDir, now, log } = context;
   const file = path.join(stateDir, fileName);
   const state = prepareMetricScanState(await readJson(file, null), { name, floor, now: now() });
+  const before = frontierMark(state);
   const start = context.client.stats.requests;
   const result = await advanceMetricScan({
     state,
@@ -108,8 +112,10 @@ async function metricStep(context, { name, spec, fileName, floor, fetchPage, ing
     now,
     log,
   });
+  // Frontier movement feeds the long-horizon health check (health.js).
+  const frontier = recordFrontier(state, { before, at: now(), requests: context.client.stats.requests - start });
   await context.persist(() => writeJson(file, state), { force: true });
-  return { requests: context.client.stats.requests - start, ...result, cycle: state.cycle, queue: state.queue.length };
+  return { requests: context.client.stats.requests - start, ...result, cycle: state.cycle, queue: state.queue.length, frontierAdvanced: frontier.advanced };
 }
 
 export function repositoryScanStep(context, budget) {
@@ -324,27 +330,47 @@ export function contributionWindow(nowIso) {
 
 /**
  * Selects users for contribution measurement independently of follower
- * ranking cutoffs: never-measured accounts first (most public repositories
- * first), then stale measurements of currently ranked contributors. Countries
- * are interleaved so no country starves.
+ * ranking cutoffs, in two tiers:
+ *
+ * 1. Ranked contributors (a country's published top 1,000) whose
+ *    measurement is approaching the contributors' staleness limit, oldest
+ *    first, so a ranking is re-measured before it turns Stale. Without this
+ *    tier the never-measured backlog (100k+ accounts) always came first and
+ *    ranked measurements aged out, leaving most countries Stale.
+ * 2. Never-measured accounts (most public repositories first), then other
+ *    due re-measurements, interleaved across countries so none starves.
  */
-export function selectContributionCandidates(registry, { now, refreshDays, limit }) {
+export function selectContributionCandidates(registry, { now, refreshDays, urgentDays = Math.max(refreshDays, CONTRIBUTOR_STALE_AFTER_DAYS - refreshDays), limit }) {
   const staleBefore = Date.parse(now) - refreshDays * 86_400_000;
+  const urgentBefore = Date.parse(now) - urgentDays * 86_400_000;
+  // Accounts whose measurement failed are deferred with exponential
+  // backoff (never dropped), so one problematic account cannot consume
+  // every run's budget, and is retried once its backoff expires.
+  const due = (user) => !user.contributionFailure || !(Date.parse(user.contributionFailure.retryAt) > Date.parse(now));
+  const urgent = [];
   const perCountry = COUNTRIES.map((country) => {
     const users = registry.accounts(country.code);
-    // Accounts whose measurement failed are deferred with exponential
-    // backoff (never dropped), so one problematic account cannot consume
-    // every run's budget, and is retried once its backoff expires.
-    const due = (user) => !user.contributionFailure || !(Date.parse(user.contributionFailure.retryAt) > Date.parse(now));
+    const ranked = users
+      .filter((user) => user.type === 'User' && user.contributions?.public > 0)
+      .sort(compareByContributions)
+      .slice(0, MODES.contributors.limit);
+    const urgentIds = new Set();
+    for (const user of ranked) {
+      if (due(user) && !(Date.parse(user.contributions.measuredAt) > urgentBefore)) {
+        urgent.push(user);
+        urgentIds.add(user.id);
+      }
+    }
     const unmeasured = users
       .filter((user) => !user.contributions && due(user))
       .sort((a, b) => (b.publicRepos || 0) - (a.publicRepos || 0) || (b.followers || 0) - (a.followers || 0) || a.login.localeCompare(b.login));
     const stale = users
-      .filter((user) => user.contributions && due(user) && !(Date.parse(user.contributions.measuredAt) > staleBefore))
+      .filter((user) => user.contributions && !urgentIds.has(user.id) && due(user) && !(Date.parse(user.contributions.measuredAt) > staleBefore))
       .sort((a, b) => (b.contributions.public || 0) - (a.contributions.public || 0));
     return [...unmeasured, ...stale];
   });
-  const selected = [];
+  urgent.sort((a, b) => Date.parse(a.contributions.measuredAt) - Date.parse(b.contributions.measuredAt) || a.login.localeCompare(b.login));
+  const selected = urgent.slice(0, limit);
   for (let round = 0; selected.length < limit; round += 1) {
     let added = false;
     for (const list of perCountry) {

@@ -86,7 +86,7 @@ GitSphere queries `contributionsCollection(from, to)` for a rolling window of ex
 
 **Public contributions = calendar total − restricted contributions.** This counts commits, issues, pull requests, reviews and repository creation, as GitHub's contribution calendar does. It is not a commit count and not a lifetime total. Private contribution counts are never ranked or published, beyond noting how many were excluded.
 
-Contribution candidates are every discovered user in a country, not just the most-followed. Never-measured accounts are measured first (most public repositories first), interleaved across countries. A developer with few followers but many public contributions is therefore eligible. GitSphere cannot enumerate every GitHub account, so the contributions ranking is never described as exhaustive.
+Contribution candidates are every discovered user in a country, not just the most-followed. Ranked contributors (a country's top 1,000) whose measurement is 14 or more days old are re-measured first, oldest first, so a ranking is refreshed before it turns Stale. Never-measured accounts come next (most public repositories first), then other due re-measurements (older than 7 days), interleaved across countries. A developer with few followers but many public contributions is therefore eligible. GitSphere cannot enumerate every GitHub account, so the contributions ranking is never described as exhaustive.
 
 ## 4. Statuses and certification
 
@@ -97,7 +97,7 @@ Each country has exactly one status per mode, so status totals always equal 250.
 | 🟢 Published | Coverage established: the global scan's verified floor is at or below the ranking's cutoff with a full ranking, **or** location discovery for the country finished a round without unresolved partitions (and, for repositories, without pending owner expansions). No pending legacy records. |
 | 🟡 Provisional | Verified results exist; discovery is still running. |
 | 🔵 Building | No results yet; discovery for the country is in progress. |
-| 🟠 Stale | Results exist, but some have not been re-verified within 14 days. |
+| 🟠 Stale | Results exist, but some have not been re-verified within 14 days (21 days for contribution measurements, which cover a rolling 12-month window). |
 | ⚪ No attributable results | Discovery finished and found no account whose location attributes unambiguously to the country. Nothing is fabricated. |
 | 🔴 Blocked | Discovery for the country is failing repeatedly. |
 
@@ -114,9 +114,22 @@ Certification is bounded by what the scans establish. GitHub search results are 
 3. stops cleanly on budget, runtime, primary or secondary rate limits;
 4. publishes data, pages and directories (timestamps change only when content changes);
 5. runs a secret scan of all generated files, commits once, rebases onto newer commits, and refuses to overwrite on conflict;
-6. **fails the job if the run made no useful progress** (no requests with budget available, or requests without progress), after committing its checkpoints.
+6. **fails the job if the run made no useful progress** (no requests with budget available, or requests without progress), after committing its checkpoints;
+7. separately **fails the job if a global scan is unhealthy**: its frontier did not advance in 3 consecutive runs that gave it API budget, or one cycle has run for more than 45 days (hard backstop). A large cycle that keeps advancing is healthy however long it takes, because cycle length depends on how often GitHub actually schedules the workflow. Progress and health are reported separately in the job summary and README, so a progressing run is never described as making no progress;
+8. may **re-arm** itself once (see below).
 
-Pushes made with `GITHUB_TOKEN` do not trigger workflows, so the pipeline cannot loop.
+Pushes made with `GITHUB_TOKEN` do not trigger workflows, so data commits cannot loop.
+
+### Bounded self re-arm
+
+GitHub fires the hourly cron only a few times a day in practice, leaving most of the hourly API quota unused. After a run that made progress, was healthy, committed its checkpoints and ran on `main`, the workflow dispatches **one** follow-up run of itself (`workflow_dispatch`, the one event a `GITHUB_TOKEN` may trigger), only if all of these hold:
+
+- the chain depth is below `GITSPHERE_MAX_CHAIN` (repository variable, default 6); scheduled and manual runs start at depth 0, so every chain ends;
+- the run did not stop on a primary or secondary rate limit or the rate-limit reserve, and spent at most 2 minutes in secondary-limit back-off (cool-down);
+- the live GraphQL quota (`GET /rate_limit`, which costs nothing) covers a full next run (`max_requests` × observed points per request) plus the 300-point reserve;
+- no data-workflow run is already pending (a new pending run would cancel it under the shared concurrency group).
+
+Runs stay strictly sequential under the data-writer lock, so a chain spends at most about 1,100 points an hour against the 5,000-point hourly GraphQL quota GitHub reports for the workflow token. The workflow needs `actions: write` (dispatch and listing runs) in addition to `contents: write`. Set the repository variable `GITSPHERE_REARM=off` to disable re-arming without a code change.
 
 ## 6. Security
 
