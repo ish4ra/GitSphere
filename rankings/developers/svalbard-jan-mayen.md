@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/sigurdfandersen-sudo"><img src="https://avatars.githubusercontent.com/u/281984889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sigurdfandersen-sudo"><b>Sigurd</b></a><br><sub>&#64;sigurdfandersen-sudo</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">2</td>
+<td align="right">3</td>
 <td><sub>Svalbard</sub></td>
 </tr>
 <tr>
@@ -191,16 +191,16 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/coolboygamer4597"><img src="https://avatars.githubusercontent.com/u/165211396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coolboygamer4597"><b>kingkingkingkingkingkingkingkingkingking</b></a><br><sub>&#64;coolboygamer4597</sub></td>
+<td><a href="https://github.com/dankadr"><img src="https://avatars.githubusercontent.com/u/24355711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dankadr"><b>dankadr</b></a><br><sub>&#64;dankadr</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Svalbard</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/dankadr"><img src="https://avatars.githubusercontent.com/u/24355711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dankadr"><b>dankadr</b></a><br><sub>&#64;dankadr</sub></td>
+<td><a href="https://github.com/coolboygamer4597"><img src="https://avatars.githubusercontent.com/u/165211396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coolboygamer4597"><b>kingkingkingkingkingkingkingkingkingking</b></a><br><sub>&#64;coolboygamer4597</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">6</td>
+<td align="right">4</td>
 <td><sub>Svalbard</sub></td>
 </tr>
 <tr>

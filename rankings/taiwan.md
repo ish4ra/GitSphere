@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/TW.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/TW.json">JSON</a> |
 
 </div>
 
@@ -192,14 +192,14 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/CreditTone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CreditTone/hooker"><b>CreditTone/hooker</b></a><br><sub>🔥🔥 hooker is a Frida-based reverse engineering toolkit for Android. It offers a user-friendly CLI, universal scripts,…</sub></td>
-<td align="right"><b>5,363</b></td>
-<td align="right">1,263</td>
+<td align="right"><b>5,362</b></td>
+<td align="right">1,264</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/miaomiaosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miaomiaosoft/PandaOCR"><b>miaomiaosoft/PandaOCR</b></a><br><sub>PandaOCR - 多功能OCR图文识别+翻译+朗读+弹窗+公式+表格+图床+搜图+二维码</sub></td>
-<td align="right"><b>5,251</b></td>
+<td align="right"><b>5,254</b></td>
 <td align="right">655</td>
 <td>—</td>
 </tr>
@@ -213,21 +213,21 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/cmhungsteve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cmhungsteve/Awesome-Transformer-Attention"><b>cmhungsteve/Awesome-Transformer-Attention</b></a><br><sub>An ultimately comprehensive paper list of Vision Transformer/Attention, including papers, codes, and related websites</sub></td>
-<td align="right"><b>5,051</b></td>
-<td align="right">496</td>
+<td align="right"><b>5,053</b></td>
+<td align="right">495</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/vinta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinta/pangu.js"><b>vinta/pangu.js</b></a><br><sub>Opinionated paranoid text spacing in JavaScript, with on-device AI semantic judgment</sub></td>
-<td align="right"><b>4,875</b></td>
+<td align="right"><b>4,877</b></td>
 <td align="right">320</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/tomchentw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomchentw/react-google-maps"><b>tomchentw/react-google-maps</b></a><br><sub>React.js Google Maps integration component</sub></td>
-<td align="right"><b>4,621</b></td>
+<td align="right"><b>4,619</b></td>
 <td align="right">917</td>
 <td>JavaScript</td>
 </tr>
@@ -241,15 +241,15 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/doggy8088.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doggy8088/Learn-Git-in-30-days"><b>doggy8088/Learn-Git-in-30-days</b></a><br><sub>這是 Will 保哥在 2013 第 6 屆 iT 邦幫忙鐵人賽年度大獎的得獎著作【30 天精通 Git 版本控管】，歡迎大家 fork 我，如果有看見任何文字勘誤，也歡迎利用 pull request 來通知我修正，謝謝！</sub></td>
-<td align="right"><b>4,526</b></td>
-<td align="right">2,056</td>
+<td align="right"><b>4,524</b></td>
+<td align="right">2,055</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/christopheradams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/christopheradams/elixir_style_guide"><b>christopheradams/elixir&#95;style&#95;guide</b></a><br><sub>A community driven style guide for Elixir</sub></td>
 <td align="right"><b>4,425</b></td>
-<td align="right">300</td>
+<td align="right">299</td>
 <td>Elixir</td>
 </tr>
 <tr>

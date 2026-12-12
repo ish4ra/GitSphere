@@ -233,8 +233,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/salugea"><img src="https://avatars.githubusercontent.com/u/239292711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salugea"><b>Salugea</b></a><br><sub>&#64;salugea · 1 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">6</td>
+<td align="right"><b>7</b></td>
+<td align="right">5</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>

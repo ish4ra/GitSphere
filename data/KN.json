@@ -5,7 +5,7 @@
 "country": {"code":"KN","name":"St. Kitts & Nevis","slug":"st-kitts-nevis"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":83,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":37,"candidates":7,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":83,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":41,"candidates":7,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":23,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzE4MTY5MTQ=","name":"cake_wallet","nameWithOwner":"cake-tech/cake_wallet","url":"https://github.com/cake-tech/cake_wallet","description":"The open source repository for Cake Wallet, a noncustodial multi-currency wallet, and Monero.com, a noncustodial Monero-only wallet. Need help? Check out https…","stars":2069,"forks":426,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2020-01-04T19:26:17Z","pushedAt":"2026-12-10T01:53:31Z","archived":false,"owner":{"login":"cake-tech","name":"Cake Labs","type":"Organization","url":"https://github.com/cake-tech","location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyODMzNDc5MTI=","name":"bittensor","nameWithOwner":"RaoFoundation/bittensor","url":"https://github.com/RaoFoundation/bittensor","description":"Internet-scale Neural Networks","stars":1466,"forks":468,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2020-07-28T23:12:38Z","pushedAt":"2026-07-10T17:43:54Z","archived":true,"owner":{"login":"RaoFoundation","name":"RaoFoundation","type":"Organization","url":"https://github.com/RaoFoundation","location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
@@ -15,8 +15,8 @@
   {"rank":6,"id":"R_kgDOKE1SOw","name":"bittensor-subnet-template","nameWithOwner":"RaoFoundation/bittensor-subnet-template","url":"https://github.com/RaoFoundation/bittensor-subnet-template","description":"Template Design for a Bittensor subnetwork","stars":129,"forks":202,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2023-08-08T14:54:30Z","pushedAt":"2026-07-10T17:34:51Z","archived":true,"owner":{"login":"RaoFoundation","name":"RaoFoundation","type":"Organization","url":"https://github.com/RaoFoundation","location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":7,"id":"R_kgDOMpC0oQ","name":"cupcake","nameWithOwner":"cake-tech/cupcake","url":"https://github.com/cake-tech/cupcake","description":null,"stars":83,"forks":9,"primaryLanguage":"Dart","license":{"spdxId":"NOASSERTION"},"createdAt":"2024-08-27T15:35:20Z","pushedAt":"2026-12-02T23:54:21Z","archived":false,"owner":{"login":"cake-tech","name":"Cake Labs","type":"Organization","url":"https://github.com/cake-tech","location":"Saint Kitts and Nevis","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"}
 ],
-"contentHash": "48c0708a55eae680",
-"updatedAt": "2026-12-12T03:14:53.627Z",
+"contentHash": "fe5fe399c313730e",
+"updatedAt": "2026-12-12T18:45:12.676Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-12T03:14:53.627Z"
+"generatedAt": "2026-12-12T18:45:12.676Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 09 Dec 2026 | <a href="../data/MV.json">JSON</a> |
+| 🟡 Provisional | **9** | 10 Dec 2026 | <a href="../data/MV.json">JSON</a> |
 
 </div>
 

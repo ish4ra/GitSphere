@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/RU.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/RU.json">JSON</a> |
 
 </div>
 
@@ -136,49 +136,49 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/sergeche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergeche/emmet-sublime"><b>sergeche/emmet-sublime</b></a><br><sub>Emmet for Sublime Text</sub></td>
-<td align="right"><b>5,207</b></td>
+<td align="right"><b>5,206</b></td>
 <td align="right">753</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/tlbootcamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tlbootcamp/tlroadmap"><b>tlbootcamp/tlroadmap</b></a><br><sub>Тимлид – это ❄️, потому что в каждой компании он уникален и неповторим.</sub></td>
-<td align="right"><b>5,132</b></td>
-<td align="right">492</td>
+<td align="right"><b>5,130</b></td>
+<td align="right">491</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/antonkomarev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonkomarev/github-profile-views-counter"><b>antonkomarev/github-profile-views-counter</b></a><br><sub>It counts how many times your GitHub profile has been viewed. Free cloud micro-service.</sub></td>
 <td align="right"><b>5,090</b></td>
-<td align="right">429</td>
+<td align="right">428</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/nsf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nsf/gocode"><b>nsf/gocode</b></a><br><sub>An autocompletion daemon for the Go programming language</sub></td>
-<td align="right"><b>4,982</b></td>
+<td align="right"><b>4,981</b></td>
 <td align="right">647</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/mailru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mailru/easyjson"><b>mailru/easyjson</b></a><br><sub>Fast JSON serializer for golang.</sub></td>
-<td align="right"><b>4,917</b></td>
+<td align="right"><b>4,916</b></td>
 <td align="right">472</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Aleksoid1978.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aleksoid1978/MPC-BE"><b>Aleksoid1978/MPC-BE</b></a><br><sub>MPC-BE – универсальный проигрыватель аудио и видеофайлов для операционной системы Windows.</sub></td>
-<td align="right"><b>4,805</b></td>
-<td align="right">224</td>
+<td align="right"><b>4,823</b></td>
+<td align="right">226</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/nsf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nsf/termbox-go"><b>nsf/termbox-go</b></a><br><sub>Pure Go termbox implementation</sub></td>
-<td align="right"><b>4,787</b></td>
+<td align="right"><b>4,785</b></td>
 <td align="right">372</td>
 <td>Go</td>
 </tr>
@@ -186,7 +186,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/emmetio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emmetio/emmet"><b>emmetio/emmet</b></a><br><sub>The essential toolkit for web-developers</sub></td>
 <td align="right"><b>4,538</b></td>
-<td align="right">510</td>
+<td align="right">511</td>
 <td>TypeScript</td>
 </tr>
 <tr>

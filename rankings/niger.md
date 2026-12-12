@@ -14,18 +14,29 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🔵 Building | **0** | — | <a href="../data/NE.json">JSON</a> |
+| 🟡 Provisional | **1** | 12 Dec 2026 | <a href="../data/NE.json">JSON</a> |
 
 </div>
 
-> Discovery for this country is still running. Results appear here automatically as soon as attributable entries are found and verified.
+<table>
+<thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
+<tbody>
+<tr>
+<td align="right">1</td>
+<td><img src="https://github.com/kodjodevf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kodjodevf/d4rt"><b>kodjodevf/d4rt</b></a><br><sub>An interpreter and runtime for the Dart language</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">10</td>
+<td>Dart</td>
+</tr>
+</tbody>
+</table>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Building. 
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has — stars; 0 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 77 stars; 1 attributed candidates are tracked.
 - 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 13 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

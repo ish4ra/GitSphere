@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/Fahad-Al-Maashani"><img src="https://avatars.githubusercontent.com/u/122757915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fahad-Al-Maashani"><b>Fahad Al Maashani</b></a><br><sub>&#64;Fahad-Al-Maashani</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">138</td>
 <td><sub>Salalah, Oman</sub></td>
 </tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/msd-amoli"><img src="https://avatars.githubusercontent.com/u/108001148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msd-amoli"><b>Madhusudan Amoli</b></a><br><sub>&#64;msd-amoli</sub></td>
-<td align="right"><b>60</b></td>
+<td align="right"><b>61</b></td>
 <td align="right">23</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
@@ -375,7 +375,7 @@
 <td align="right">51</td>
 <td><a href="https://github.com/mokrosi"><img src="https://avatars.githubusercontent.com/u/169141571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mokrosi"><b>Mohammed Al kharusi</b></a><br><sub>&#64;mokrosi</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>

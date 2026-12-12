@@ -982,31 +982,31 @@
 </tr>
 <tr>
 <td align="right">138</td>
+<td><a href="https://github.com/Drippy211"><img src="https://avatars.githubusercontent.com/u/191610544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Drippy211"><b>Chakuoth211</b></a><br><sub>&#64;Drippy211</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">9</td>
+<td><sub>Bentiu, South Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">139</td>
 <td><a href="https://github.com/makuei1"><img src="https://avatars.githubusercontent.com/u/171469892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makuei1"><b>Samuel Makuei Majang</b></a><br><sub>&#64;makuei1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">139</td>
+<td align="right">140</td>
 <td><a href="https://github.com/mayomdeng"><img src="https://avatars.githubusercontent.com/u/100133655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayomdeng"><b>Mayo</b></a><br><sub>&#64;mayomdeng</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">140</td>
+<td align="right">141</td>
 <td><a href="https://github.com/Anthony-Makur-Marial"><img src="https://avatars.githubusercontent.com/u/199776712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anthony-Makur-Marial"><b>Anthony&#95;Makur&#95;Marial</b></a><br><sub>&#64;Anthony-Makur-Marial</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Juba, South Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">141</td>
-<td><a href="https://github.com/Drippy211"><img src="https://avatars.githubusercontent.com/u/191610544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Drippy211"><b>Chakuoth211</b></a><br><sub>&#64;Drippy211</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>Bentiu, South Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">142</td>

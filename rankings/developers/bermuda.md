@@ -380,30 +380,30 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/Inkiy"><img src="https://avatars.githubusercontent.com/u/32448767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Inkiy"><b>Inkiy</b></a><br><sub>&#64;Inkiy</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">4</td>
-<td><sub>Bermuda</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/rickyno"><img src="https://avatars.githubusercontent.com/u/12403902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rickyno"><b>Richard Naud</b></a><br><sub>&#64;rickyno</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/tinashe404"><img src="https://avatars.githubusercontent.com/u/69275762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinashe404"><b>Tinashe</b></a><br><sub>&#64;tinashe404</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/jianwei1123"><img src="https://avatars.githubusercontent.com/u/52775771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jianwei1123"><b>Javce V</b></a><br><sub>&#64;jianwei1123</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
+<td><sub>Bermuda</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/Inkiy"><img src="https://avatars.githubusercontent.com/u/32448767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Inkiy"><b>Inkiy</b></a><br><sub>&#64;Inkiy</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>

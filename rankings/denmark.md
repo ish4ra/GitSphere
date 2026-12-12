@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/DK.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/DK.json">JSON</a> |
 
 </div>
 
@@ -143,15 +143,15 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/FPSSample"><b>Unity-Technologies/FPSSample</b></a><br><sub>A first person multiplayer shooter example project in Unity</sub></td>
-<td align="right"><b>5,138</b></td>
-<td align="right">1,865</td>
+<td align="right"><b>5,141</b></td>
+<td align="right">1,864</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/SebLague.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SebLague/Digital-Logic-Sim"><b>SebLague/Digital-Logic-Sim</b></a></td>
-<td align="right"><b>4,761</b></td>
-<td align="right">585</td>
+<td align="right"><b>4,765</b></td>
+<td align="right">588</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -164,8 +164,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/code-charity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-charity/youtube"><b>code-charity/youtube</b></a><br><sub>YouTube (Video) Browser-Extension. &#91;Top1 FOSS.&#93; Enrich your experience &amp; choice! 🧰Smart features📌set &amp; forget📌100s o…</sub></td>
-<td align="right"><b>4,711</b></td>
-<td align="right">1,054</td>
+<td align="right"><b>4,713</b></td>
+<td align="right">1,057</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -179,14 +179,14 @@
 <td align="right">23</td>
 <td><img src="https://github.com/jdah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jdah/minecraft-weekend"><b>jdah/minecraft-weekend</b></a><br><sub>Minecraft, but I made it in 48 hours.</sub></td>
 <td align="right"><b>4,427</b></td>
-<td align="right">479</td>
+<td align="right">480</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/cavi-au.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cavi-au/Consent-O-Matic"><b>cavi-au/Consent-O-Matic</b></a><br><sub>Browser extension that automatically fills out cookie popups based on your preferences</sub></td>
-<td align="right"><b>4,361</b></td>
-<td align="right">226</td>
+<td align="right"><b>4,366</b></td>
+<td align="right">227</td>
 <td>JavaScript</td>
 </tr>
 <tr>

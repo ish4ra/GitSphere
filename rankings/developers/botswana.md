@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/ramokhua"><img src="https://avatars.githubusercontent.com/u/181190234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramokhua"><b>Boitsholo Ramokhua</b></a><br><sub>&#64;ramokhua</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">15</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
@@ -1250,7 +1250,7 @@
 <td align="right">176</td>
 <td><a href="https://github.com/TTshimo"><img src="https://avatars.githubusercontent.com/u/156487673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TTshimo"><b>Tumisang Tshimologo</b></a><br><sub>&#64;TTshimo</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
 <tr>

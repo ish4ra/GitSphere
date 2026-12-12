@@ -269,8 +269,8 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/keithndiema"><img src="https://avatars.githubusercontent.com/u/226254351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keithndiema"><b>Keith Ndiema</b></a><br><sub>&#64;keithndiema</sub></td>
-<td align="right"><b>146</b></td>
-<td align="right">6</td>
+<td align="right"><b>148</b></td>
+<td align="right">7</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
@@ -767,7 +767,7 @@
 <td align="right">107</td>
 <td><a href="https://github.com/Wobomba"><img src="https://avatars.githubusercontent.com/u/49285548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wobomba"><b>Isaac Newton</b></a><br><sub>&#64;Wobomba</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">125</td>
+<td align="right">126</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
@@ -795,7 +795,7 @@
 <td align="right">111</td>
 <td><a href="https://github.com/GaspardKirira"><img src="https://avatars.githubusercontent.com/u/172499022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaspardKirira"><b>G-kirira</b></a><br><sub>&#64;GaspardKirira</sub></td>
 <td align="right"><b>63</b></td>
-<td align="right">126</td>
+<td align="right">128</td>
 <td><sub>Africa / Uganda / Kampala</sub></td>
 </tr>
 <tr>

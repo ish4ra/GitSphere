@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | 09 Dec 2026 | <a href="../data/TM.json">JSON</a> |
+| 🟡 Provisional | **5** | 10 Dec 2026 | <a href="../data/TM.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Shatlyk1011.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shatlyk1011/agency-website"><b>Shatlyk1011/agency-website</b></a><br><sub>Agency landing page using react, tailwind, gsap and framer motion</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>

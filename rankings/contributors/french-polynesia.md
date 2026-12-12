@@ -214,6 +214,15 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/Freezermod"><img src="https://avatars.githubusercontent.com/u/71080485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Freezermod"><b>Freezermod</b></a><br><sub>&#64;Freezermod · 0 followers</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">34</td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/yannkb"><img src="https://avatars.githubusercontent.com/u/31290613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yannkb"><b>Yann Bouchereau</b></a><br><sub>&#64;yannkb · 8 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">44</td>
@@ -222,7 +231,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/supaflakes"><img src="https://avatars.githubusercontent.com/u/28495472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/supaflakes"><b>Evans</b></a><br><sub>&#64;supaflakes · 3 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">33</td>
@@ -231,7 +240,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/desvige"><img src="https://avatars.githubusercontent.com/u/8203829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/desvige"><b>Olivier Sallenave</b></a><br><sub>&#64;desvige · 5 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">21</td>
@@ -240,7 +249,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/kavehei-lang"><img src="https://avatars.githubusercontent.com/u/248089967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kavehei-lang"><b>Anastasia - HIKUTINI</b></a><br><sub>&#64;kavehei-lang · 1 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">25</td>
@@ -249,7 +258,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/m-adge"><img src="https://avatars.githubusercontent.com/u/164265127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-adge"><b>Mathieu Adgé</b></a><br><sub>&#64;m-adge · 0 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">20</td>
@@ -258,7 +267,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/AJamelot"><img src="https://avatars.githubusercontent.com/u/12240735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AJamelot"><b>ajamelot</b></a><br><sub>&#64;AJamelot · 2 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">8</td>
@@ -267,22 +276,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/JDaviso1"><img src="https://avatars.githubusercontent.com/u/160026859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JDaviso1"><b>John Davison</b></a><br><sub>&#64;JDaviso1 · 2 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/Freezermod"><img src="https://avatars.githubusercontent.com/u/71080485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Freezermod"><b>Freezermod</b></a><br><sub>&#64;Freezermod · 0 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">0</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -296,7 +296,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/guybedo"><img src="https://avatars.githubusercontent.com/u/5336692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guybedo"><b>guybedo</b></a><br><sub>&#64;guybedo · 8 followers</sub></td>
-<td align="right"><b>10</b></td>
+<td align="right"><b>11</b></td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>

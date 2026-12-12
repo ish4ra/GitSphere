@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **51** | 09 Dec 2026 | <a href="../data/JM.json">JSON</a> |
+| 🟡 Provisional | **53** | 10 Dec 2026 | <a href="../data/JM.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/HotCakeX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HotCakeX/Harden-Windows-Security"><b>HotCakeX/Harden-Windows-Security</b></a><br><sub>Harden Windows Safely, Securely using Official Supported Microsoft methods and proper explanation &#124; Always up-to-date a…</sub></td>
-<td align="right"><b>4,884</b></td>
+<td align="right"><b>4,903</b></td>
 <td align="right">347</td>
 <td>C#</td>
 </tr>
@@ -378,6 +378,20 @@
 <td align="right">6</td>
 <td>GDScript</td>
 </tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/trevoirwilliams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trevoirwilliams/HotelListing.API.NET"><b>trevoirwilliams/HotelListing.API.NET</b></a> <sub>archived</sub><br><sub>An Educational Web API built using .NET Core 6. We look at REST principles, connecting to a database, using swagger and…</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">43</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/marlonajgayle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marlonajgayle/Net6WebApiTemplate"><b>marlonajgayle/Net6WebApiTemplate</b></a><br><sub>This is a multi-project solution dotnet template for creating an enterprise-level Web API using .NET 6 ASP.NET Core usi…</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">24</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -386,7 +400,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 80 stars; 51 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 77 stars; 53 attributed candidates are tracked.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

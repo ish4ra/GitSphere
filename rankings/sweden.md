@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/SE.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/SE.json">JSON</a> |
 
 </div>
 
@@ -514,14 +514,14 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/grafana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grafana/mimir"><b>grafana/mimir</b></a><br><sub>Grafana Mimir provides horizontally scalable, highly available, multi-tenant, long-term storage for Prometheus.</sub></td>
-<td align="right"><b>5,304</b></td>
-<td align="right">891</td>
+<td align="right"><b>5,308</b></td>
+<td align="right">896</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/citerus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/citerus/dddsample-core"><b>citerus/dddsample-core</b></a><br><sub>This is the new home of the original DDD Sample app (previously hosted at sf.net)..</sub></td>
-<td align="right"><b>5,286</b></td>
+<td align="right"><b>5,285</b></td>
 <td align="right">1,491</td>
 <td>Java</td>
 </tr>
@@ -535,14 +535,14 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/jendrikseipp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jendrikseipp/vulture"><b>jendrikseipp/vulture</b></a><br><sub>Find dead Python code</sub></td>
-<td align="right"><b>5,040</b></td>
-<td align="right">230</td>
+<td align="right"><b>5,048</b></td>
+<td align="right">233</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/schteppe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schteppe/cannon.js"><b>schteppe/cannon.js</b></a><br><sub>A lightweight 3D physics engine written in JavaScript.</sub></td>
-<td align="right"><b>5,014</b></td>
+<td align="right"><b>5,012</b></td>
 <td align="right">742</td>
 <td>JavaScript</td>
 </tr>
@@ -556,8 +556,8 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/capricorn86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/capricorn86/happy-dom"><b>capricorn86/happy-dom</b></a><br><sub>A JavaScript implementation of a web browser without its graphical user interface</sub></td>
-<td align="right"><b>4,788</b></td>
-<td align="right">403</td>
+<td align="right"><b>4,792</b></td>
+<td align="right">406</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -570,14 +570,14 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/MultiMC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MultiMC/Launcher"><b>MultiMC/Launcher</b></a><br><sub>A custom launcher for Minecraft that allows you to easily manage multiple installations of Minecraft at once</sub></td>
-<td align="right"><b>4,710</b></td>
-<td align="right">1,050</td>
+<td align="right"><b>4,711</b></td>
+<td align="right">1,053</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/EmilHernvall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EmilHernvall/dnsguide"><b>EmilHernvall/dnsguide</b></a><br><sub>A guide to writing a DNS Server from scratch in Rust</sub></td>
-<td align="right"><b>4,705</b></td>
+<td align="right"><b>4,707</b></td>
 <td align="right">289</td>
 <td>—</td>
 </tr>
@@ -591,63 +591,63 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/ReversecLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ReversecLabs/drozer"><b>ReversecLabs/drozer</b></a><br><sub>The Leading Security Assessment Framework for Android.</sub></td>
-<td align="right"><b>4,662</b></td>
+<td align="right"><b>4,665</b></td>
 <td align="right">850</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/jonaslejon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonaslejon/malicious-pdf"><b>jonaslejon/malicious-pdf</b></a><br><sub>💀 Generate malicious PDF test files for testing phone-home callbacks, SSRF, XSS, NTLM credential theft, and data exfil…</sub></td>
-<td align="right"><b>4,556</b></td>
-<td align="right">599</td>
+<td align="right"><b>4,558</b></td>
+<td align="right">601</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/hakimel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hakimel/css"><b>hakimel/css</b></a><br><sub>Assorted CSS and UI experiments.</sub></td>
-<td align="right"><b>4,544</b></td>
-<td align="right">990</td>
+<td align="right"><b>4,543</b></td>
+<td align="right">989</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/ufrisk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ufrisk/MemProcFS"><b>ufrisk/MemProcFS</b></a><br><sub>MemProcFS</sub></td>
-<td align="right"><b>4,447</b></td>
-<td align="right">527</td>
+<td><img src="https://github.com/ufrisk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ufrisk/MemProcFS"><b>ufrisk/MemProcFS</b></a><br><sub>MemProcFS is an easy and convenient way of analyzing physical memory via API or by viewing the physical memory as files…</sub></td>
+<td align="right"><b>4,453</b></td>
+<td align="right">526</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/JWarmenhoven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JWarmenhoven/ISLR-python"><b>JWarmenhoven/ISLR-python</b></a><br><sub>An Introduction to Statistical Learning (James, Witten, Hastie, Tibshirani, 2013): Python code</sub></td>
-<td align="right"><b>4,409</b></td>
+<td align="right"><b>4,410</b></td>
 <td align="right">2,367</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/OptimalBits.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OptimalBits/redbird"><b>OptimalBits/redbird</b></a><br><sub>A modern reverse proxy for node</sub></td>
-<td align="right"><b>4,401</b></td>
-<td align="right">274</td>
+<td align="right"><b>4,400</b></td>
+<td align="right">275</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/fisshy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fisshy/react-scroll"><b>fisshy/react-scroll</b></a><br><sub>React scroll component</sub></td>
-<td align="right"><b>4,392</b></td>
+<td align="right"><b>4,391</b></td>
 <td align="right">425</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/ivanpaulovich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanpaulovich/clean-architecture-manga"><b>ivanpaulovich/clean-architecture-manga</b></a><br><sub>:cyclone: Clean Architecture with .NET6, C#10 and React+Redux. Use cases as central organizing structure, completely te…</sub></td>
-<td align="right"><b>4,389</b></td>
+<td align="right"><b>4,388</b></td>
 <td align="right">751</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/jimmywarting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jimmywarting/StreamSaver.js"><b>jimmywarting/StreamSaver.js</b></a><br><sub>StreamSaver writes stream to the filesystem directly asynchronous</sub></td>
-<td align="right"><b>4,380</b></td>
+<td align="right"><b>4,379</b></td>
 <td align="right">443</td>
 <td>JavaScript</td>
 </tr>

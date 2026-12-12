@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/NP.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/NP.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/lohanidamodar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lohanidamodar/flutter_ui_challenges"><b>lohanidamodar/flutter&#95;ui&#95;challenges</b></a> <sub>archived</sub><br><sub>Updated for Flutter 3.x &#42;&#42; 100+ Professional UI implementations with Code in Flutter. Available in Android, iOS, Linux…</sub></td>
-<td align="right"><b>4,737</b></td>
+<td align="right"><b>4,738</b></td>
 <td align="right">1,379</td>
 <td>Dart</td>
 </tr>

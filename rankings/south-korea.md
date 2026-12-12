@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/KR.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/KR.json">JSON</a> |
 
 </div>
 
@@ -289,24 +289,24 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/jiwoochris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiwoochris/artex-global"><b>jiwoochris/artex-global</b></a><br><sub>Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to K…</sub></td>
+<td align="right"><b>6,337</b></td>
+<td align="right">4,586</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/naver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naver/fe-news"><b>naver/fe-news</b></a><br><sub>FE 기술 소식 큐레이션 뉴스레터</sub></td>
 <td align="right"><b>6,291</b></td>
 <td align="right">318</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/sooperset.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sooperset/mcp-atlassian"><b>sooperset/mcp-atlassian</b></a><br><sub>MCP server for Atlassian tools (Confluence, Jira)</sub></td>
 <td align="right"><b>6,204</b></td>
 <td align="right">1,477</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/jiwoochris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiwoochris/artex-global"><b>jiwoochris/artex-global</b></a><br><sub>Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to K…</sub></td>
-<td align="right"><b>6,173</b></td>
-<td align="right">4,480</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -389,49 +389,49 @@
 <td align="right">53</td>
 <td><img src="https://github.com/hahwul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hahwul/WebHackersWeapons"><b>hahwul/WebHackersWeapons</b></a><br><sub>⚔️ Web Hacker&#39;s Weapons / A collection of cool tools used by Web hackers. Happy hacking , Happy bug-hunting</sub></td>
 <td align="right"><b>5,217</b></td>
-<td align="right">868</td>
+<td align="right">869</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/dsdanielpark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsdanielpark/Bard-API"><b>dsdanielpark/Bard-API</b></a> <sub>archived</sub><br><sub>The unofficial python package that returns response of Google Bard through cookie value.</sub></td>
 <td align="right"><b>5,150</b></td>
-<td align="right">484</td>
+<td align="right">483</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/xvzc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xvzc/spoofdpi"><b>xvzc/spoofdpi</b></a><br><sub>Simple and fast anti-censorship tool written in Go</sub></td>
-<td align="right"><b>5,079</b></td>
-<td align="right">331</td>
+<td align="right"><b>5,083</b></td>
+<td align="right">332</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/going-doer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/going-doer/Paper2Code"><b>going-doer/Paper2Code</b></a><br><sub>Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning</sub></td>
-<td align="right"><b>5,055</b></td>
+<td align="right"><b>5,061</b></td>
 <td align="right">695</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/WooVictory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WooVictory/Ready-For-Tech-Interview"><b>WooVictory/Ready-For-Tech-Interview</b></a><br><sub>💻 신입 개발자로서 지식을 쌓기 위해 공부하는 공간 👨💻</sub></td>
-<td align="right"><b>4,980</b></td>
+<td align="right"><b>4,979</b></td>
 <td align="right">526</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/Jonghakseo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jonghakseo/chrome-extension-boilerplate-react-vite"><b>Jonghakseo/chrome-extension-boilerplate-react-vite</b></a> <sub>archived</sub><br><sub>Chrome Extension Boilerplate with React + Vite + Typescript</sub></td>
-<td align="right"><b>4,886</b></td>
+<td align="right"><b>4,885</b></td>
 <td align="right">660</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/Bing-su.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bing-su/adetailer"><b>Bing-su/adetailer</b></a><br><sub>Auto detecting, masking and inpainting with detection model.</sub></td>
-<td align="right"><b>4,804</b></td>
-<td align="right">397</td>
+<td align="right"><b>4,808</b></td>
+<td align="right">396</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -444,21 +444,21 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/Kyubyong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kyubyong/transformer"><b>Kyubyong/transformer</b></a><br><sub>A TensorFlow Implementation of the Transformer: Attention Is All You Need</sub></td>
-<td align="right"><b>4,476</b></td>
+<td align="right"><b>4,474</b></td>
 <td align="right">1,304</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/brave-people.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brave-people/brave-tech-interview"><b>brave-people/brave-tech-interview</b></a><br><sub>🙋 핵심을 질문하다. 그리고 용감하게 대답하다. 국내 IT기업부터 실리콘밸리까지 &quot;현직자가 해설해주는 기술면접&quot;</sub></td>
-<td align="right"><b>4,471</b></td>
+<td align="right"><b>4,470</b></td>
 <td align="right">308</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/bryandlee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryandlee/animegan2-pytorch"><b>bryandlee/animegan2-pytorch</b></a><br><sub>PyTorch implementation of AnimeGANv2</sub></td>
-<td align="right"><b>4,453</b></td>
+<td align="right"><b>4,452</b></td>
 <td align="right">635</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3,042 stars; 150 attributed candidates are tracked.
-- 127 multi-repository owners are queued for expansion.
+- 125 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

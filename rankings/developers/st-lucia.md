@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/johnsBeharry"><img src="https://avatars.githubusercontent.com/u/183140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnsBeharry"><b>Johns Beharry</b></a><br><sub>&#64;johnsBeharry</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">63</td>
 <td><sub>Saint Lucia</sub></td>
 </tr>
@@ -709,45 +709,45 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/akremm05"><img src="https://avatars.githubusercontent.com/u/75052848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akremm05"><b>Akremm.code</b></a><br><sub>&#64;akremm05</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/Anibalwewe"><img src="https://avatars.githubusercontent.com/u/203033275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anibalwewe"><b>Castro San Lucas Anibal Oswaldo</b></a><br><sub>&#64;Anibalwewe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Santa Lucia</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">100</td>
 <td><a href="https://github.com/Florsan"><img src="https://avatars.githubusercontent.com/u/11521827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Florsan"><b>florsan</b></a><br><sub>&#64;Florsan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>santa-lucia</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">101</td>
 <td><a href="https://github.com/imogene-code"><img src="https://avatars.githubusercontent.com/u/258096570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imogene-code"><b>Imo&#39;s Art &amp; Decor Studio</b></a><br><sub>&#64;imogene-code</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>St. Lucia</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">102</td>
 <td><a href="https://github.com/jjpaul99"><img src="https://avatars.githubusercontent.com/u/59110487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jjpaul99"><b>Janick Paul</b></a><br><sub>&#64;jjpaul99</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Saint Lucia</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">103</td>
 <td><a href="https://github.com/KirbyXL"><img src="https://avatars.githubusercontent.com/u/130069148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KirbyXL"><b>Kennedy</b></a><br><sub>&#64;KirbyXL</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>St. Lucia</sub></td>
+</tr>
+<tr>
+<td align="right">104</td>
+<td><a href="https://github.com/akremm05"><img src="https://avatars.githubusercontent.com/u/75052848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akremm05"><b>Akremm.code</b></a><br><sub>&#64;akremm05</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Saint Lucia</sub></td>
 </tr>
 <tr>
 <td align="right">105</td>
@@ -1472,7 +1472,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 206 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 18 of 30 in round 1.
+- **Location discovery:** term 21 of 30 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

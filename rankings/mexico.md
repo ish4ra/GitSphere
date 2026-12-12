@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/MX.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/MX.json">JSON</a> |
 
 </div>
 
@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/gh0stzk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gh0stzk/dotfiles"><b>gh0stzk/dotfiles</b></a><br><sub>BSPWM environment with 18 themes. With a theme selector to change on the fly.</sub></td>
-<td align="right"><b>4,804</b></td>
-<td align="right">316</td>
+<td align="right"><b>4,807</b></td>
+<td align="right">319</td>
 <td>Shell</td>
 </tr>
 <tr>

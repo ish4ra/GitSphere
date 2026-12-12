@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/TN.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
 
@@ -667,31 +667,31 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/cascader-shadcn"><b>Ademking/cascader-shadcn</b></a><br><sub>A cascading dropdown menu component for selecting hierarchical data like locations, categories, or organizational struc…</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">8</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/devops-guide"><b>JawherKl/devops-guide</b></a><br><sub>This project serves as a comprehensive resource for anyone interested in learning and implementing DevOps tools, and wo…</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">34</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/tikservices.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tikservices/html5-video-everywhere"><b>tikservices/html5-video-everywhere</b></a><br><sub>Higher performance and stable video watching experience on the web</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">23</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/youssefbennour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youssefbennour/AspNetCore.Starter"><b>youssefbennour/AspNetCore.Starter</b></a><br><sub>A modular-monolith ASP.NET Core starter inspired by Evolutionary-architecture</sub></td>
 <td align="right"><b>116</b></td>
-<td align="right">15</td>
+<td align="right">14</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/cascader-shadcn"><b>Ademking/cascader-shadcn</b></a><br><sub>A cascading dropdown menu component for selecting hierarchical data like locations, categories, or organizational struc…</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">8</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 112 stars; 142 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 112 stars; 144 attributed candidates are tracked.
 - 59 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

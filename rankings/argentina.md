@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/AR.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/AR.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/andresriancho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andresriancho/w3af"><b>andresriancho/w3af</b></a><br><sub>w3af: web application attack and audit framework, the open source web vulnerability scanner.</sub></td>
-<td align="right"><b>4,913</b></td>
+<td align="right"><b>4,914</b></td>
 <td align="right">1,241</td>
 <td>Python</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **44** | 09 Dec 2026 | <a href="../data/KH.json">JSON</a> |
+| 🟡 Provisional | **47** | 10 Dec 2026 | <a href="../data/KH.json">JSON</a> |
 
 </div>
 
@@ -329,6 +329,27 @@
 <td align="right">6</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/nysamnang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nysamnang/react-native-alert-pro"><b>nysamnang/react-native-alert-pro</b></a><br><sub>The Pro Version of React Native Alert (Android &amp; iOS)</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">15</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/sophada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sophada/IPSW-to-iBoot"><b>sophada/IPSW-to-iBoot</b></a></td>
+<td align="right"><b>76</b></td>
+<td align="right">26</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/vichhka-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vichhka-git/universal-flutter-ssl-pinning"><b>vichhka-git/universal-flutter-ssl-pinning</b></a><br><sub>Universal Flutter &amp; Shorebird SSL pinning bypass — native ELF analyzer for arm64, armeabi-v7a, and x86&#95;64 (stripped or…</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -337,8 +358,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 81 stars; 44 attributed candidates are tracked.
-- **Location discovery:** term 0 of 174 in round 1.
+- **Cutoff:** the last listed repository has 76 stars; 47 attributed candidates are tracked.
+- **Location discovery:** term 0 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

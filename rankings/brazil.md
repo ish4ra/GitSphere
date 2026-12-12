@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/BR.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/BR.json">JSON</a> |
 
 </div>
 
@@ -528,8 +528,8 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/UndeadSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UndeadSec/SocialFish"><b>UndeadSec/SocialFish</b></a><br><sub>Phishing Tool &amp; Information Collector</sub></td>
-<td align="right"><b>4,983</b></td>
-<td align="right">1,461</td>
+<td align="right"><b>4,985</b></td>
+<td align="right">1,460</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -542,35 +542,35 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/gustavoguanabara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara/gustavoguanabara.github.io"><b>gustavoguanabara/gustavoguanabara.github.io</b></a><br><sub>Página do perfil</sub></td>
-<td align="right"><b>4,792</b></td>
+<td align="right"><b>4,803</b></td>
 <td align="right">332</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/corcel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/corcel/corcel"><b>corcel/corcel</b></a><br><sub>Use WordPress backend with Laravel or any PHP application</sub></td>
-<td align="right"><b>4,767</b></td>
+<td align="right"><b>4,764</b></td>
 <td align="right">601</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/JoasASantos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoasASantos/REA-Prompts"><b>JoasASantos/REA-Prompts</b></a><br><sub>REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out of it, and clone or break down any prog…</sub></td>
-<td align="right"><b>4,637</b></td>
-<td align="right">797</td>
+<td align="right"><b>4,679</b></td>
+<td align="right">805</td>
 <td>Batchfile</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/okfn-brasil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okfn-brasil/serenata-de-amor"><b>okfn-brasil/serenata-de-amor</b></a><br><sub>🕵 Artificial Intelligence for social control of public administration &#124; &#42;&#42;This repository does not receive frequent up…</sub></td>
-<td align="right"><b>4,632</b></td>
-<td align="right">654</td>
+<td align="right"><b>4,635</b></td>
+<td align="right">653</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/he4rt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/he4rt/4noobs"><b>he4rt/4noobs</b></a><br><sub>Repositório listando 4noobs de todas as categorias e funcionalidades possíveis.</sub></td>
-<td align="right"><b>4,404</b></td>
+<td align="right"><b>4,405</b></td>
 <td align="right">243</td>
 <td>—</td>
 </tr>

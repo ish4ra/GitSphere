@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 05 Dec 2026 | <a href="../../data/contributors/AG.json">JSON</a> |
+| 🟡 Provisional | **23** | 06 Dec 2026 | <a href="../../data/contributors/AG.json">JSON</a> |
 
 </div>
 
@@ -151,15 +151,6 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Diegoc32"><img src="https://avatars.githubusercontent.com/u/331827949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diegoc32"><b>Tobias Berger</b></a><br><sub>&#64;Diegoc32 · 0 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/autumnToT"><img src="https://avatars.githubusercontent.com/u/144826429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/autumnToT"><b>Autumn M. Charles</b></a><br><sub>&#64;autumnToT · 3 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -168,7 +159,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/mgilkes"><img src="https://avatars.githubusercontent.com/u/6433533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgilkes"><b>Michael Gilkes</b></a><br><sub>&#64;mgilkes · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -177,7 +168,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/sixEightSeven"><img src="https://avatars.githubusercontent.com/u/7935897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sixEightSeven"><b>sixEightSeven</b></a><br><sub>&#64;sixEightSeven · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -186,7 +177,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/danausx"><img src="https://avatars.githubusercontent.com/u/13859824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danausx"><b>Denis Sandalini</b></a><br><sub>&#64;danausx · 6 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -195,7 +186,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/Agalvf"><img src="https://avatars.githubusercontent.com/u/90481045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Agalvf"><b>Alejandro Galvis Florez</b></a><br><sub>&#64;Agalvf · 5 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -204,7 +195,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/1br268"><img src="https://avatars.githubusercontent.com/u/296698747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1br268"><b>ARATech Solutions</b></a><br><sub>&#64;1br268 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -213,7 +204,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/brandon-liatair"><img src="https://avatars.githubusercontent.com/u/335685501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandon-liatair"><b>Brandon Reifer</b></a><br><sub>&#64;brandon-liatair · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -222,7 +213,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/michaeljosephaoc-lgtm"><img src="https://avatars.githubusercontent.com/u/306820342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaeljosephaoc-lgtm"><b>Auckland Joseph</b></a><br><sub>&#64;michaeljosephaoc-lgtm · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -231,7 +222,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/mjackson952019-blip"><img src="https://avatars.githubusercontent.com/u/282047758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjackson952019-blip"><b>Michael Jackson</b></a><br><sub>&#64;mjackson952019-blip · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -246,7 +237,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 62 of 62 discovered developers (0 awaiting measurement).
+- **Measured:** 61 of 61 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 23 of 34 in round 1.

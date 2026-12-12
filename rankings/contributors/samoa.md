@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 03 Dec 2026 | <a href="../../data/contributors/WS.json">JSON</a> |
+| 🟡 Provisional | **18** | 05 Dec 2026 | <a href="../../data/contributors/WS.json">JSON</a> |
 
 </div>
 
@@ -89,8 +89,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Radr443"><img src="https://avatars.githubusercontent.com/u/189172251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Radr443"><b>Radr</b></a><br><sub>&#64;Radr443 · 2 followers</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">70</td>
+<td align="right"><b>73</b></td>
+<td align="right">69</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>

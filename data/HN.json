@@ -5,7 +5,7 @@
 "country": {"code":"HN","name":"Honduras","slug":"honduras"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":78,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":10,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":111,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":78,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":32,"candidates":10,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":111,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOIgA-pQ","name":"rippleui","nameWithOwner":"Siumauricio/rippleui","url":"https://github.com/Siumauricio/rippleui","description":"Clean, modern and beautiful Tailwind CSS components.","stars":1041,"forks":44,"primaryLanguage":"CSS","license":{"spdxId":"MIT"},"createdAt":"2022-11-25T07:44:26Z","pushedAt":"2023-07-30T22:44:49Z","archived":false,"owner":{"login":"Siumauricio","name":"Mauricio Siu","type":"User","url":"https://github.com/Siumauricio","location":"Honduras, San Pedro Sula","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-10"},
   {"rank":2,"id":"R_kgDOIBwLxA","name":"nextui-dashboard-template","nameWithOwner":"Siumauricio/nextui-dashboard-template","url":"https://github.com/Siumauricio/nextui-dashboard-template","description":"Dashboard starter using NextUI V2 and Nextjs.","stars":820,"forks":161,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2022-09-19T21:48:54Z","pushedAt":"2024-08-05T16:18:13Z","archived":false,"owner":{"login":"Siumauricio","name":"Mauricio Siu","type":"User","url":"https://github.com/Siumauricio","location":"Honduras, San Pedro Sula","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-10"},
@@ -18,8 +18,8 @@
   {"rank":9,"id":"R_kgDOPWH4eQ","name":"roblox-autojoiner","nameWithOwner":"notasnek/roblox-autojoiner","url":"https://github.com/notasnek/roblox-autojoiner","description":"Roblox AutoJoiner for Chilli Notify's (Steal a Brainrot)","stars":99,"forks":30,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2025-07-31T16:34:44Z","pushedAt":"2025-12-17T21:22:46Z","archived":false,"owner":{"login":"notasnek","name":null,"type":"User","url":"https://github.com/notasnek","location":"Honduras","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
   {"rank":10,"id":"R_kgDOQ1mxAg","name":"Kapivara","nameWithOwner":"JoseGaldamez/Kapivara","url":"https://github.com/JoseGaldamez/Kapivara","description":"Administra tus APIs y pruebas de forma avanzada","stars":78,"forks":11,"primaryLanguage":"TypeScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-01-07T20:20:53Z","pushedAt":"2026-11-12T15:28:37Z","archived":false,"owner":{"login":"JoseGaldamez","name":"José Galdámez","type":"User","url":"https://github.com/JoseGaldamez","location":"Honduras","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"}
 ],
-"contentHash": "803f7f663ca2ab20",
-"updatedAt": "2026-12-12T03:14:53.627Z",
+"contentHash": "64fc37ac64f8bfdc",
+"updatedAt": "2026-12-12T18:45:12.676Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-12T03:14:53.627Z"
+"generatedAt": "2026-12-12T18:45:12.676Z"
 }

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **65** | 09 Dec 2026 | <a href="../data/DO.json">JSON</a> |
+| 🟡 Provisional | **67** | 10 Dec 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
 
@@ -476,6 +476,20 @@
 <td align="right">18</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/venturachrisdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/venturachrisdev/djurl"><b>venturachrisdev/djurl</b></a><br><sub>Simple yet helpful library for writing Django urls by an easy, short and intuitive way.</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/ymigval.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ymigval/laravel-model-cache"><b>ymigval/laravel-model-cache</b></a><br><sub>Laravel Model Cache is an efficient and easy-to-implement caching solution for Laravel Eloquent models. It provides aut…</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">8</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -484,7 +498,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 80 stars; 65 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 77 stars; 67 attributed candidates are tracked.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

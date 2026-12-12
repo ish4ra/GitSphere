@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 09 Dec 2026 | <a href="../data/GT.json">JSON</a> |
+| 🟡 Provisional | **29** | 10 Dec 2026 | <a href="../data/GT.json">JSON</a> |
 
 </div>
 
@@ -210,6 +210,20 @@
 <td align="right">70</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/alexmeji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmeji/SFlatButton"><b>alexmeji/SFlatButton</b></a><br><sub>Create a Buttons in Swift like Bootstrap 3.0</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">9</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/pywal16-libadwaita"><b>eylles/pywal16-libadwaita</b></a><br><sub>pywal16 templates for adw-gtk3, libadwaita, gradience, qt5ct, qt6ct, kvantum kvlibadwaita</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -218,8 +232,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 90 stars; 27 attributed candidates are tracked.
-- 47 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 76 stars; 29 attributed candidates are tracked.
+- 44 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

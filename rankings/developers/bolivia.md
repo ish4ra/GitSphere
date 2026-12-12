@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/AndyIbanez"><img src="https://avatars.githubusercontent.com/u/892112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndyIbanez"><b>Andy Ibanez</b></a><br><sub>&#64;AndyIbanez</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">47</td>
 <td><sub>Bolivia</sub></td>
 </tr>

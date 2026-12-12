@@ -1892,35 +1892,35 @@
 </tr>
 <tr>
 <td align="right">268</td>
-<td><a href="https://github.com/muktitcc"><img src="https://avatars.githubusercontent.com/u/15082596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muktitcc"><b>Mukti Nath Chhetri</b></a><br><sub>&#64;muktitcc</sub></td>
+<td><a href="https://github.com/devilBoiii"><img src="https://avatars.githubusercontent.com/u/91932785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devilBoiii"><b>devilBoi</b></a><br><sub>&#64;devilBoiii</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
 <td align="right">269</td>
+<td><a href="https://github.com/muktitcc"><img src="https://avatars.githubusercontent.com/u/15082596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muktitcc"><b>Mukti Nath Chhetri</b></a><br><sub>&#64;muktitcc</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">19</td>
+<td><sub>Bhutan</sub></td>
+</tr>
+<tr>
+<td align="right">270</td>
 <td><a href="https://github.com/NorGyel03"><img src="https://avatars.githubusercontent.com/u/165005624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NorGyel03"><b>Norbu Gyeltshen</b></a><br><sub>&#64;NorGyel03</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Thimphu : BHUTAN</sub></td>
 </tr>
 <tr>
-<td align="right">270</td>
+<td align="right">271</td>
 <td><a href="https://github.com/TashiOm"><img src="https://avatars.githubusercontent.com/u/73014684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TashiOm"><b>Tashi77</b></a><br><sub>&#64;TashiOm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">271</td>
-<td><a href="https://github.com/Dechen12"><img src="https://avatars.githubusercontent.com/u/94469585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dechen12"><b>Dechen Tshomo</b></a><br><sub>&#64;Dechen12</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">18</td>
-<td><sub>Bhutan</sub></td>
-</tr>
-<tr>
 <td align="right">272</td>
-<td><a href="https://github.com/devilBoiii"><img src="https://avatars.githubusercontent.com/u/91932785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devilBoiii"><b>devilBoi</b></a><br><sub>&#64;devilBoiii</sub></td>
+<td><a href="https://github.com/Dechen12"><img src="https://avatars.githubusercontent.com/u/94469585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dechen12"><b>Dechen Tshomo</b></a><br><sub>&#64;Dechen12</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">18</td>
 <td><sub>Bhutan</sub></td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/CZ.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/CZ.json">JSON</a> |
 
 </div>
 
@@ -185,28 +185,28 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/jankotek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jankotek/mapdb"><b>jankotek/mapdb</b></a><br><sub>MapDB provides concurrent Maps, Sets and Queues backed by disk storage or off-heap-memory. It is a fast and easy to use…</sub></td>
-<td align="right"><b>5,052</b></td>
-<td align="right">877</td>
+<td align="right"><b>5,053</b></td>
+<td align="right">876</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Chlumsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chlumsky/msdfgen"><b>Chlumsky/msdfgen</b></a><br><sub>Multi-channel signed distance field generator</sub></td>
-<td align="right"><b>4,983</b></td>
-<td align="right">522</td>
+<td align="right"><b>4,986</b></td>
+<td align="right">523</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Disassembler0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Disassembler0/Win10-Initial-Setup-Script"><b>Disassembler0/Win10-Initial-Setup-Script</b></a> <sub>archived</sub><br><sub>PowerShell script for automation of routine tasks done after fresh installations of Windows 10 / Server 2016 / Server 2…</sub></td>
 <td align="right"><b>4,619</b></td>
-<td align="right">1,009</td>
+<td align="right">1,007</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/dvorka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvorka/hstr"><b>dvorka/hstr</b></a><br><sub>Bash and Zsh shell history TUI suggest box - easily view, navigate, search and manage your command history.</sub></td>
-<td align="right"><b>4,471</b></td>
+<td align="right"><b>4,473</b></td>
 <td align="right">240</td>
 <td>C</td>
 </tr>

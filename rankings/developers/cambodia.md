@@ -380,37 +380,37 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/sophada"><img src="https://avatars.githubusercontent.com/u/65668798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sophada"><b>San Sophada</b></a><br><sub>&#64;sophada</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">10</td>
+<td><sub>Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/hassothea"><img src="https://avatars.githubusercontent.com/u/62893090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassothea"><b>Sothea</b></a><br><sub>&#64;hassothea</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">26</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/RaksaOC"><img src="https://avatars.githubusercontent.com/u/123465277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaksaOC"><b>Chanraksa Ory</b></a><br><sub>&#64;RaksaOC</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">34</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/munyoudoum"><img src="https://avatars.githubusercontent.com/u/60089135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/munyoudoum"><b>munyoudoum</b></a><br><sub>&#64;munyoudoum</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">32</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/shiliaiwei"><img src="https://avatars.githubusercontent.com/u/70220432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shiliaiwei"><b>史力爱卫</b></a><br><sub>&#64;shiliaiwei</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">24</td>
-<td><sub>Cambodia</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/sophada"><img src="https://avatars.githubusercontent.com/u/65668798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sophada"><b>San Sophada</b></a><br><sub>&#64;sophada</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">10</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
@@ -542,7 +542,7 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/vichhka-git"><img src="https://avatars.githubusercontent.com/u/51940586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vichhka-git"><b>VICHHKA P.</b></a><br><sub>&#64;vichhka-git</sub></td>
-<td align="right"><b>46</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">0</td>
 <td><sub>Cambodia</sub></td>
 </tr>
@@ -690,7 +690,7 @@
 <td align="right">96</td>
 <td><a href="https://github.com/Caivy"><img src="https://avatars.githubusercontent.com/u/29675102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Caivy"><b>Caivy</b></a><br><sub>&#64;Caivy</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
@@ -1500,24 +1500,24 @@
 </tr>
 <tr>
 <td align="right">212</td>
-<td><a href="https://github.com/pengseyha"><img src="https://avatars.githubusercontent.com/u/173480554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pengseyha"><b>Peng Seyha</b></a><br><sub>&#64;pengseyha</sub></td>
+<td><a href="https://github.com/meachsenbroseth"><img src="https://avatars.githubusercontent.com/u/153406625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meachsenbroseth"><b>meachsenbroseth</b></a><br><sub>&#64;meachsenbroseth</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">23</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">213</td>
+<td><a href="https://github.com/pengseyha"><img src="https://avatars.githubusercontent.com/u/173480554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pengseyha"><b>Peng Seyha</b></a><br><sub>&#64;pengseyha</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">23</td>
+<td><sub>Phnom Penh, Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">214</td>
 <td><a href="https://github.com/bunthonn"><img src="https://avatars.githubusercontent.com/u/40543072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bunthonn"><b>BUNTHONN SAT</b></a><br><sub>&#64;bunthonn</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">22</td>
 <td><sub>Cambodia</sub></td>
-</tr>
-<tr>
-<td align="right">214</td>
-<td><a href="https://github.com/meachsenbroseth"><img src="https://avatars.githubusercontent.com/u/153406625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meachsenbroseth"><b>meachsenbroseth</b></a><br><sub>&#64;meachsenbroseth</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">22</td>
-<td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">215</td>
@@ -3068,7 +3068,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 434 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 0 of 174 in round 1.
+- **Location discovery:** term 0 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

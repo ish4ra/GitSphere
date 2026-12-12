@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **85** | 09 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **87** | 10 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/keylase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keylase/nvidia-patch"><b>keylase/nvidia-patch</b></a><br><sub>This patch removes restriction on maximum number of simultaneous NVENC video encoding sessions imposed by Nvidia to con…</sub></td>
-<td align="right"><b>4,930</b></td>
-<td align="right">393</td>
+<td align="right"><b>4,934</b></td>
+<td align="right">397</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -429,17 +429,17 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/khan-umirzakoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khan-umirzakoff/Mole-GUI"><b>khan-umirzakoff/Mole-GUI</b></a><br><sub>Free, open-source Mac cleaner: a native SwiftUI app for Mole. Clean caches, uninstall apps and their leftovers, map you…</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">8</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/Shamsiddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shamsiddin/SHMultipleSelect"><b>Shamsiddin/SHMultipleSelect</b></a><br><sub>Multiple selection view for iOS 7.0+.</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">29</td>
 <td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><img src="https://github.com/khan-umirzakoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khan-umirzakoff/Mole-GUI"><b>khan-umirzakoff/Mole-GUI</b></a><br><sub>Free, open-source Mac cleaner: a native SwiftUI app for Mole. Clean caches, uninstall apps and their leftovers, map you…</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">8</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -458,7 +458,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/thesayfulla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thesayfulla/pylings"><b>thesayfulla/pylings</b></a><br><sub>Learn Python by fixing code. Exercises from easy to hard level</sub></td>
-<td align="right"><b>114</b></td>
+<td align="right"><b>115</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
@@ -521,7 +521,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/mentor"><b>smixs/mentor</b></a><br><sub>mentor — a session-insights skill for AI coding agents. This skill reads your local Claude Code and OpenAI Codex histor…</sub></td>
-<td align="right"><b>88</b></td>
+<td align="right"><b>89</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
@@ -616,6 +616,20 @@
 <td align="right">6</td>
 <td>CSS</td>
 </tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/AntonovAnton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntonovAnton/math.evaluation"><b>AntonovAnton/math.evaluation</b></a><br><sub>This .NET library allows you to evaluate and compile any mathematical expression from a string dynamically at runtime.…</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">5</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/tigernetframework.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tigernetframework/Tigernet"><b>tigernetframework/Tigernet</b></a><br><sub>Minimalistic, Open-Source and Cross-platform server-side framework for .NET</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">22</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -624,7 +638,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 79 stars; 85 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 77 stars; 87 attributed candidates are tracked.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

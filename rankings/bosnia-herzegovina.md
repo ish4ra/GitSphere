@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **85** | 09 Dec 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **88** | 10 Dec 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -616,6 +616,27 @@
 <td align="right">36</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/ATLANTBH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ATLANTBH/jmeter-components"><b>ATLANTBH/jmeter-components</b></a><br><sub>Apache jMeter components</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">49</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/goranefbl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goranefbl/wpgens-wordpress-react-admin-panel"><b>goranefbl/wpgens-wordpress-react-admin-panel</b></a><br><sub>Beautiful WordPress Plugin Admin Panel in React and REST API. Simple to use.</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">16</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/miroslavpopovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miroslavpopovic/aspnetcore-workshop"><b>miroslavpopovic/aspnetcore-workshop</b></a><br><sub>A sample code and instructions for ASP.NET Core 3.0 workshop</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">16</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -624,7 +645,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 80 stars; 85 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 77 stars; 88 attributed candidates are tracked.
 - 1 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

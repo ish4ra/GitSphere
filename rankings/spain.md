@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/ES.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/ES.json">JSON</a> |
 
 </div>
 
@@ -395,100 +395,100 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/davidarroyo1234.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidarroyo1234/InstagramUnfollowers"><b>davidarroyo1234/InstagramUnfollowers</b></a><br><sub>Check if people follows you back on Instagram.</sub></td>
-<td align="right"><b>5,119</b></td>
-<td align="right">462</td>
+<td align="right"><b>5,123</b></td>
+<td align="right">463</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/gusmanb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gusmanb/logicanalyzer"><b>gusmanb/logicanalyzer</b></a><br><sub>24 channel, 100Msps logic analyzer hardware and software</sub></td>
-<td align="right"><b>5,109</b></td>
+<td align="right"><b>5,113</b></td>
 <td align="right">564</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/vmg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vmg/redcarpet"><b>vmg/redcarpet</b></a><br><sub>The safe Markdown parser, reloaded.</sub></td>
-<td align="right"><b>5,075</b></td>
+<td align="right"><b>5,076</b></td>
 <td align="right">535</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/mouredev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouredev/one-day-one-language"><b>mouredev/one-day-one-language</b></a><br><sub>Cómo dar en un día tus primeros pasos en cada lenguaje de programación. Introducción, configuración e instalación, usos…</sub></td>
-<td align="right"><b>5,038</b></td>
+<td align="right"><b>5,043</b></td>
 <td align="right">264</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/andrewekhalel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewekhalel/MLQuestions"><b>andrewekhalel/MLQuestions</b></a><br><sub>Machine Learning and Computer Vision Engineer - Technical Interview Questions</sub></td>
-<td align="right"><b>4,989</b></td>
+<td align="right"><b>4,993</b></td>
 <td align="right">800</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/Nyr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nyr/wireguard-install"><b>Nyr/wireguard-install</b></a><br><sub>WireGuard road warrior installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, CentOS and Fedora</sub></td>
-<td align="right"><b>4,932</b></td>
+<td align="right"><b>4,934</b></td>
 <td align="right">995</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/mouredev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouredev/python-web"><b>mouredev/python-web</b></a><br><sub>Curso para aprender desarrollo frontend Web con Python puro desde cero. Elaborado durante las emisiones en directo desd…</sub></td>
-<td align="right"><b>4,816</b></td>
-<td align="right">254</td>
-<td>HTML</td>
+<td><img src="https://github.com/mouredev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouredev/hello-java"><b>mouredev/hello-java</b></a><br><sub>Curso para aprender el lenguaje de programación Java y Programación Orientada a Objetos (POO) desde cero y para princip…</sub></td>
+<td align="right"><b>4,817</b></td>
+<td align="right">434</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/mouredev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouredev/hello-java"><b>mouredev/hello-java</b></a><br><sub>Curso para aprender el lenguaje de programación Java y Programación Orientada a Objetos (POO) desde cero y para princip…</sub></td>
-<td align="right"><b>4,810</b></td>
-<td align="right">435</td>
-<td>Java</td>
+<td><img src="https://github.com/mouredev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouredev/python-web"><b>mouredev/python-web</b></a><br><sub>Curso para aprender desarrollo frontend Web con Python puro desde cero. Elaborado durante las emisiones en directo desd…</sub></td>
+<td align="right"><b>4,817</b></td>
+<td align="right">253</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/Almamu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Almamu/linux-wallpaperengine"><b>Almamu/linux-wallpaperengine</b></a><br><sub>Wallpaper Engine backgrounds for Linux!</sub></td>
-<td align="right"><b>4,783</b></td>
-<td align="right">254</td>
+<td align="right"><b>4,789</b></td>
+<td align="right">256</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/dkron-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dkron-io/dkron"><b>dkron-io/dkron</b></a><br><sub>Dkron - Distributed, fault tolerant job scheduling system https://dkron.io</sub></td>
-<td align="right"><b>4,747</b></td>
+<td align="right"><b>4,749</b></td>
 <td align="right">417</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/carltongibson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carltongibson/django-filter"><b>carltongibson/django-filter</b></a><br><sub>A generic system for filtering Django QuerySets based on user selections</sub></td>
-<td align="right"><b>4,690</b></td>
-<td align="right">782</td>
+<td align="right"><b>4,688</b></td>
+<td align="right">783</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/joxeankoret.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joxeankoret/diaphora"><b>joxeankoret/diaphora</b></a><br><sub>Diaphora, the most advanced Free and Open Source program diffing tool.</sub></td>
-<td align="right"><b>4,487</b></td>
-<td align="right">428</td>
+<td align="right"><b>4,490</b></td>
+<td align="right">427</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/schenkd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schenkd/nginx-ui"><b>schenkd/nginx-ui</b></a><br><sub>Nginx UI allows you to access and modify the nginx configurations files without cli.</sub></td>
+<td><img src="https://github.com/autobase-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autobase-tech/autobase"><b>autobase-tech/autobase</b></a><br><sub>Automated database platform for PostgreSQL® - Your own DBaaS.</sub></td>
 <td align="right"><b>4,459</b></td>
-<td align="right">269</td>
-<td>Python</td>
+<td align="right">617</td>
+<td>Jinja</td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/autobase-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autobase-tech/autobase"><b>autobase-tech/autobase</b></a><br><sub>Automated database platform for PostgreSQL® - Your own DBaaS.</sub></td>
-<td align="right"><b>4,457</b></td>
-<td align="right">617</td>
-<td>Jinja</td>
+<td><img src="https://github.com/schenkd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schenkd/nginx-ui"><b>schenkd/nginx-ui</b></a><br><sub>Nginx UI allows you to access and modify the nginx configurations files without cli.</sub></td>
+<td align="right"><b>4,459</b></td>
+<td align="right">268</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">68</td>

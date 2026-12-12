@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **48** | 09 Dec 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **50** | 10 Dec 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/react-native-template-obytes"><b>obytes/react-native-template-obytes</b></a><br><sub>📱 A template for your next React Native project: Expo, PNPM, TypeScript, TailwindCSS, Husky, EAS, GitHub Actions, Env…</sub></td>
-<td align="right"><b>4,392</b></td>
+<td align="right"><b>4,393</b></td>
 <td align="right">685</td>
 <td>TypeScript</td>
 </tr>
@@ -357,6 +357,20 @@
 <td align="right">33</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/KuwaitiSt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KuwaitiSt/Astral_Projection"><b>KuwaitiSt/Astral&#95;Projection</b></a></td>
+<td align="right"><b>77</b></td>
+<td align="right">12</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/kutometa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kutometa/carnet"><b>kutometa/carnet</b></a> <sub>archived</sub><br><sub>A Tool for Sandboxing Cargo and Buildscripts</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">2</td>
+<td>Shell</td>
+</tr>
 </tbody>
 </table>
 
@@ -365,7 +379,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 83 stars; 48 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 77 stars; 50 attributed candidates are tracked.
+- 5 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

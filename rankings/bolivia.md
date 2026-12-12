@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 10 Dec 2026 | <a href="../data/BO.json">JSON</a> |
+| 🟡 Provisional | **23** | 10 Dec 2026 | <a href="../data/BO.json">JSON</a> |
 
 </div>
 
@@ -168,6 +168,20 @@
 <td align="right">7</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/rivera-ernesto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rivera-ernesto/AcknowledgementsBundle"><b>rivera-ernesto/AcknowledgementsBundle</b></a><br><sub>Easily add a Settings.bundle with CocoaPods&#39; acknowledgements to your iOS App</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">11</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/mariocesar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariocesar/django-ltree"><b>mariocesar/django-ltree</b></a><br><sub>An ltree extension implementation to support hierarchical tree-like data using the native Postgres extension ltree in d…</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">20</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -176,8 +190,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 84 stars; 21 attributed candidates are tracked.
-- 44 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 77 stars; 23 attributed candidates are tracked.
+- 35 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

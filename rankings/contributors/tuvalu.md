@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 05 Dec 2026 | <a href="../../data/contributors/TV.json">JSON</a> |
+| 🟡 Provisional | **7** | 08 Dec 2026 | <a href="../../data/contributors/TV.json">JSON</a> |
 
 </div>
 
@@ -79,15 +79,6 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/martinbaudoin08-pdf"><img src="https://avatars.githubusercontent.com/u/249081706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinbaudoin08-pdf"><b>martinbaudoin08-pdf</b></a><br><sub>&#64;martinbaudoin08-pdf · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/openjuno"><img src="https://avatars.githubusercontent.com/u/258992926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/openjuno"><b>juno</b></a><br><sub>&#64;openjuno · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

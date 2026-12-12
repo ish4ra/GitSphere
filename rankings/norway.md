@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/NO.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/NO.json">JSON</a> |
 
 </div>
 
@@ -192,15 +192,15 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Maxteabag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maxteabag/sqlit"><b>Maxteabag/sqlit</b></a><br><sub>A user friendly TUI for SQL databases. Written in python. Supports SQL server, Mysql, PostreSQL, SQLite, Turso and more.</sub></td>
-<td align="right"><b>5,026</b></td>
-<td align="right">187</td>
+<td align="right"><b>5,028</b></td>
+<td align="right">189</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/rakshasa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakshasa/rtorrent"><b>rakshasa/rtorrent</b></a><br><sub>rTorrent BitTorrent client</sub></td>
 <td align="right"><b>4,900</b></td>
-<td align="right">487</td>
+<td align="right">488</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -213,36 +213,36 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/atlemo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atlemo/SubtlePatterns"><b>atlemo/SubtlePatterns</b></a><br><sub>All the patterns</sub></td>
-<td align="right"><b>4,808</b></td>
+<td align="right"><b>4,811</b></td>
 <td align="right">427</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/mikke89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikke89/RmlUi"><b>mikke89/RmlUi</b></a><br><sub>RmlUi - The HTML/CSS User Interface library evolved</sub></td>
-<td align="right"><b>4,711</b></td>
-<td align="right">522</td>
+<td align="right"><b>4,724</b></td>
+<td align="right">526</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/haugene.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haugene/docker-transmission-openvpn"><b>haugene/docker-transmission-openvpn</b></a><br><sub>Docker container running Transmission torrent client with WebUI over an OpenVPN tunnel</sub></td>
 <td align="right"><b>4,581</b></td>
-<td align="right">1,161</td>
+<td align="right">1,160</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/danielzeller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danielzeller/Depth-LIB-Android-"><b>danielzeller/Depth-LIB-Android-</b></a><br><sub>A library that gives depth to Views.</sub></td>
-<td align="right"><b>4,512</b></td>
+<td align="right"><b>4,513</b></td>
 <td align="right">577</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/mpolden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mpolden/echoip"><b>mpolden/echoip</b></a><br><sub>A simple IP address lookup service.</sub></td>
-<td align="right"><b>4,368</b></td>
-<td align="right">568</td>
+<td align="right"><b>4,369</b></td>
+<td align="right">569</td>
 <td>Go</td>
 </tr>
 <tr>

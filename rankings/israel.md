@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/IL.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/IL.json">JSON</a> |
 
 </div>
 
@@ -255,29 +255,29 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/may215.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/may215/awesome-termux-hacking"><b>may215/awesome-termux-hacking</b></a><br><sub>⚡️An awesome list of the best Termux hacking tools</sub></td>
-<td align="right"><b>4,999</b></td>
+<td align="right"><b>5,003</b></td>
 <td align="right">385</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ronreiter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronreiter/interactive-tutorials"><b>ronreiter/interactive-tutorials</b></a><br><sub>Interactive Tutorials</sub></td>
-<td align="right"><b>4,868</b></td>
-<td align="right">2,886</td>
+<td align="right"><b>4,870</b></td>
+<td align="right">2,885</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/yoav-lavi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yoav-lavi/melody"><b>yoav-lavi/melody</b></a><br><sub>Melody is a language that compiles to regular expressions and aims to be more readable and maintainable</sub></td>
-<td align="right"><b>4,742</b></td>
+<td align="right"><b>4,743</b></td>
 <td align="right">62</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/goldbergyoni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goldbergyoni/nodejs-testing-best-practices"><b>goldbergyoni/nodejs-testing-best-practices</b></a><br><sub>Beyond the basics of Node.js testing. Including a super-comprehensive best practices list and an example app (April 202…</sub></td>
-<td align="right"><b>4,415</b></td>
-<td align="right">303</td>
+<td align="right"><b>4,416</b></td>
+<td align="right">302</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,431 stars; 150 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
+- 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

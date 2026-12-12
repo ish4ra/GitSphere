@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/PT.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/PT.json">JSON</a> |
 
 </div>
 
@@ -94,8 +94,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/dpgaspar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dpgaspar/Flask-AppBuilder"><b>dpgaspar/Flask-AppBuilder</b></a><br><sub>Simple and rapid application development framework, built on top of Flask. includes detailed security, auto CRUD genera…</sub></td>
-<td align="right"><b>4,962</b></td>
-<td align="right">1,438</td>
+<td align="right"><b>4,963</b></td>
+<td align="right">1,441</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -115,8 +115,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/nunomaduro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunomaduro/collision"><b>nunomaduro/collision</b></a><br><sub>💥 Collision is a beautiful error reporting tool for command-line applications</sub></td>
-<td align="right"><b>4,661</b></td>
-<td align="right">190</td>
+<td align="right"><b>4,660</b></td>
+<td align="right">191</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -129,8 +129,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/ultimate-react-course"><b>jonasschmedtmann/ultimate-react-course</b></a><br><sub>Starter files, final projects, and FAQ for my Ultimate React course</sub></td>
-<td align="right"><b>4,533</b></td>
-<td align="right">2,859</td>
+<td align="right"><b>4,537</b></td>
+<td align="right">2,858</td>
 <td>JavaScript</td>
 </tr>
 <tr>

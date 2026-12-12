@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/CH.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/CH.json">JSON</a> |
 
 </div>
 
@@ -325,49 +325,49 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/frangoteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frangoteam/FUXA"><b>frangoteam/FUXA</b></a><br><sub>Web-based Process Visualization (SCADA/HMI/Dashboard) software</sub></td>
-<td align="right"><b>5,368</b></td>
+<td align="right"><b>5,384</b></td>
 <td align="right">1,451</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/davidhalter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidhalter/jedi-vim"><b>davidhalter/jedi-vim</b></a><br><sub>Using the jedi autocompletion library for VIM.</sub></td>
-<td align="right"><b>5,298</b></td>
+<td align="right"><b>5,297</b></td>
 <td align="right">365</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/cordx56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cordx56/rustowl"><b>cordx56/rustowl</b></a><br><sub>Visualize Ownership and Lifetimes in Rust</sub></td>
-<td align="right"><b>5,278</b></td>
+<td align="right"><b>5,282</b></td>
 <td align="right">118</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/datarhei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/datarhei/restreamer"><b>datarhei/restreamer</b></a><br><sub>The Restreamer is a complete streaming server solution for self-hosting. It has a visually appealing user interface and…</sub></td>
-<td align="right"><b>5,259</b></td>
-<td align="right">573</td>
+<td align="right"><b>5,263</b></td>
+<td align="right">574</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/ganqqwerty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ganqqwerty/123-Essential-JavaScript-Interview-Questions"><b>ganqqwerty/123-Essential-JavaScript-Interview-Questions</b></a><br><sub>JavaScript interview Questions</sub></td>
-<td align="right"><b>5,234</b></td>
+<td align="right"><b>5,235</b></td>
 <td align="right">1,189</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/timofurrer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timofurrer/awesome-asyncio"><b>timofurrer/awesome-asyncio</b></a><br><sub>A curated list of awesome Python asyncio frameworks, libraries, software and resources</sub></td>
-<td align="right"><b>5,174</b></td>
-<td align="right">362</td>
+<td align="right"><b>5,176</b></td>
+<td align="right">363</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/nashory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nashory/gans-awesome-applications"><b>nashory/gans-awesome-applications</b></a><br><sub>Curated list of awesome GAN applications and demo</sub></td>
-<td align="right"><b>5,106</b></td>
+<td align="right"><b>5,105</b></td>
 <td align="right">812</td>
 <td>—</td>
 </tr>
@@ -381,22 +381,22 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/iterate-ch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iterate-ch/cyberduck"><b>iterate-ch/cyberduck</b></a><br><sub>Cyberduck is a libre FTP, SFTP, WebDAV, Amazon S3, Backblaze B2, Microsoft Azure &amp; OneDrive and OpenStack Swift file tr…</sub></td>
-<td align="right"><b>4,951</b></td>
-<td align="right">399</td>
+<td align="right"><b>4,958</b></td>
+<td align="right">400</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/BafS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BafS/Gutenberg"><b>BafS/Gutenberg</b></a><br><sub>Modern framework to print the web correctly.</sub></td>
-<td align="right"><b>4,922</b></td>
+<td align="right"><b>4,921</b></td>
 <td align="right">142</td>
 <td>SCSS</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/riscv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riscv/riscv-isa-manual"><b>riscv/riscv-isa-manual</b></a><br><sub>RISC-V Instruction Set Manual</sub></td>
-<td align="right"><b>4,906</b></td>
-<td align="right">886</td>
+<td align="right"><b>4,914</b></td>
+<td align="right">892</td>
 <td>TeX</td>
 </tr>
 <tr>
@@ -409,29 +409,29 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/cyberbotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyberbotics/webots"><b>cyberbotics/webots</b></a><br><sub>Webots Robot Simulator</sub></td>
-<td align="right"><b>4,800</b></td>
-<td align="right">2,107</td>
+<td align="right"><b>4,802</b></td>
+<td align="right">2,110</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/ergo-services.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ergo-services/ergo"><b>ergo-services/ergo</b></a><br><sub>An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang…</sub></td>
-<td align="right"><b>4,715</b></td>
+<td align="right"><b>4,716</b></td>
 <td align="right">199</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/riscv-collab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riscv-collab/riscv-gnu-toolchain"><b>riscv-collab/riscv-gnu-toolchain</b></a><br><sub>GNU toolchain for RISC-V, including GCC</sub></td>
-<td align="right"><b>4,683</b></td>
-<td align="right">1,428</td>
+<td align="right"><b>4,684</b></td>
+<td align="right">1,427</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/stonith404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stonith404/pingvin-share"><b>stonith404/pingvin-share</b></a> <sub>archived</sub><br><sub>A self-hosted file sharing platform that combines lightness and beauty, perfect for seamless and efficient file sharing.</sub></td>
 <td align="right"><b>4,638</b></td>
-<td align="right">429</td>
+<td align="right">427</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -443,23 +443,23 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/hestiacp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hestiacp/hestiacp"><b>hestiacp/hestiacp</b></a><br><sub>Hestia Control Panel &#124; A lightweight and powerful control panel for the modern web.</sub></td>
+<td align="right"><b>4,622</b></td>
+<td align="right">981</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/oliverschwendener.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliverschwendener/ueli"><b>oliverschwendener/ueli</b></a> <sub>archived</sub><br><sub>Cross-Platform Keystroke Launcher</sub></td>
 <td align="right"><b>4,622</b></td>
 <td align="right">273</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
-<td><img src="https://github.com/hestiacp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hestiacp/hestiacp"><b>hestiacp/hestiacp</b></a><br><sub>Hestia Control Panel &#124; A lightweight and powerful control panel for the modern web.</sub></td>
-<td align="right"><b>4,613</b></td>
-<td align="right">976</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">63</td>
 <td><img src="https://github.com/vegasbrianc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vegasbrianc/prometheus"><b>vegasbrianc/prometheus</b></a><br><sub>A docker-compose stack for Prometheus monitoring</sub></td>
-<td align="right"><b>4,553</b></td>
-<td align="right">1,514</td>
+<td align="right"><b>4,554</b></td>
+<td align="right">1,512</td>
 <td>—</td>
 </tr>
 <tr>
@@ -472,8 +472,8 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/kubero-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kubero-dev/kubero"><b>kubero-dev/kubero</b></a><br><sub>A free and self-hosted PaaS alternative to Heroku / Netlify / Coolify / Vercel / Dokku / Portainer running on Kubernetes</sub></td>
-<td align="right"><b>4,488</b></td>
-<td align="right">216</td>
+<td align="right"><b>4,490</b></td>
+<td align="right">220</td>
 <td>TypeScript</td>
 </tr>
 <tr>

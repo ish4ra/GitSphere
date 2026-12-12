@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/BY.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/BY.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/YauhenKavalchuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YauhenKavalchuk/interview-questions"><b>YauhenKavalchuk/interview-questions</b></a><br><sub>Популярные HTML / CSS / JavaScript / ECMAScript / TypeScript / React / Vue / Angular / Node вопросы на интервью и ответ…</sub></td>
-<td align="right"><b>4,565</b></td>
+<td align="right"><b>4,563</b></td>
 <td align="right">596</td>
 <td>JavaScript</td>
 </tr>

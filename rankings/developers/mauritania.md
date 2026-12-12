@@ -606,7 +606,7 @@
 <td align="right">84</td>
 <td><a href="https://github.com/manocmr"><img src="https://avatars.githubusercontent.com/u/160389848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manocmr"><b>someone</b></a><br><sub>&#64;manocmr</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>

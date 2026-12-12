@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 09 Dec 2026 | <a href="../data/GI.json">JSON</a> |
+| 🟡 Provisional | **34** | 10 Dec 2026 | <a href="../data/GI.json">JSON</a> |
 
 </div>
 
@@ -252,6 +252,13 @@
 <td align="right">5</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/cdharris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cdharris/flutter_duration_picker"><b>cdharris/flutter&#95;duration&#95;picker</b></a><br><sub>A Flutter Widget for allowing a user to pick a duration (e.g. 5mins, 1h 30mins, etc)</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">48</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -260,7 +267,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 83 stars; 33 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 77 stars; 34 attributed candidates are tracked.
 - 97 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 09 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/TR.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/TR.json">JSON</a> |
 
 </div>
 
@@ -178,29 +178,29 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/ardatan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardatan/graphql-tools"><b>ardatan/graphql-tools</b></a><br><sub>:wrench: Utility library for GraphQL to build, stitch and mock GraphQL schemas in the SDL-first approach</sub></td>
-<td align="right"><b>5,440</b></td>
-<td align="right">832</td>
+<td align="right"><b>5,439</b></td>
+<td align="right">833</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/atilaahmettaner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atilaahmettaner/tradingmcp"><b>atilaahmettaner/tradingmcp</b></a><br><sub>MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news…</sub></td>
-<td align="right"><b>5,388</b></td>
-<td align="right">1,043</td>
+<td align="right"><b>5,408</b></td>
+<td align="right">1,046</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/ahmetbersoz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmetbersoz/chatgpt-prompts-for-academic-writing"><b>ahmetbersoz/chatgpt-prompts-for-academic-writing</b></a><br><sub>This list of writing prompts covers a range of topics and tasks, including brainstorming research ideas, improving lang…</sub></td>
-<td align="right"><b>5,101</b></td>
-<td align="right">401</td>
+<td align="right"><b>5,105</b></td>
+<td align="right">400</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/R3nzTheCodeGOD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/R3nzTheCodeGOD/R3nzSkin"><b>R3nzTheCodeGOD/R3nzSkin</b></a> <sub>archived</sub><br><sub>Skin changer for League of Legends (LOL)</sub></td>
 <td align="right"><b>4,823</b></td>
-<td align="right">899</td>
+<td align="right">898</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/seyhunak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seyhunak/twitter-bootstrap-rails"><b>seyhunak/twitter-bootstrap-rails</b></a><br><sub>Twitter Bootstrap for Rails 8</sub></td>
-<td align="right"><b>4,457</b></td>
+<td align="right"><b>4,458</b></td>
 <td align="right">967</td>
 <td>Ruby</td>
 </tr>

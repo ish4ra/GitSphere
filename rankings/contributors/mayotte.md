@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 04 Dec 2026 | <a href="../../data/contributors/YT.json">JSON</a> |
+| 🟡 Provisional | **18** | 05 Dec 2026 | <a href="../../data/contributors/YT.json">JSON</a> |
 
 </div>
 
@@ -98,9 +98,9 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Mickthesh"><img src="https://avatars.githubusercontent.com/u/354469998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mickthesh"><b>Mogthesh</b></a><br><sub>&#64;Mickthesh · 0 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">7</td>
-<td align="right">0</td>
+<td align="right"><b>13</b></td>
+<td align="right">9</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

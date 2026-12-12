@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **19** | 04 Dec 2026 | <a href="../../data/contributors/CX.json">JSON</a> |
+| 🟢 Published | **18** | 06 Dec 2026 | <a href="../../data/contributors/CX.json">JSON</a> |
 
 </div>
 
@@ -106,15 +106,6 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/matto4166"><img src="https://avatars.githubusercontent.com/u/157841035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matto4166"><b>Matthew</b></a><br><sub>&#64;matto4166 · 0 followers</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/0pen-crab"><img src="https://avatars.githubusercontent.com/u/263151756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0pen-crab"><b>Open Crab</b></a><br><sub>&#64;0pen-crab · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
@@ -123,7 +114,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><a href="https://github.com/flamychann"><img src="https://avatars.githubusercontent.com/u/156632530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flamychann"><b>Kashikoi Kawaii 光钻</b></a><br><sub>&#64;flamychann · 3 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
@@ -132,7 +123,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/AnjooWk"><img src="https://avatars.githubusercontent.com/u/328013708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnjooWk"><b>Anjo</b></a><br><sub>&#64;AnjooWk · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -141,7 +132,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/xcycx"><img src="https://avatars.githubusercontent.com/u/332356225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcycx"><b>xCy</b></a><br><sub>&#64;xcycx · 11 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -150,7 +141,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/nv4"><img src="https://avatars.githubusercontent.com/u/14069026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nv4"><b>nv4</b></a><br><sub>&#64;nv4 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -159,7 +150,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/louis1204"><img src="https://avatars.githubusercontent.com/u/1689575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louis1204"><b>louis1204</b></a><br><sub>&#64;louis1204 · 11 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -168,7 +159,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/IFREADLI"><img src="https://avatars.githubusercontent.com/u/123625881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IFREADLI"><b>IFREAD</b></a><br><sub>&#64;IFREADLI · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -177,7 +168,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/cyh20100625"><img src="https://avatars.githubusercontent.com/u/273579456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyh20100625"><b>凉弦</b></a><br><sub>&#64;cyh20100625 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -186,7 +177,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/duckspiders"><img src="https://avatars.githubusercontent.com/u/246406308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duckspiders"><b>duckspiders</b></a><br><sub>&#64;duckspiders · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

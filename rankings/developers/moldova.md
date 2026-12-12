@@ -597,24 +597,24 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/disbeliefff"><img src="https://avatars.githubusercontent.com/u/145801276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/disbeliefff"><b>Sergey</b></a><br><sub>&#64;disbeliefff</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">19</td>
+<td><sub>Chișinău, Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/gaidarenko"><img src="https://avatars.githubusercontent.com/u/15154785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaidarenko"><b>Georgiy Gaidarenko</b></a><br><sub>&#64;gaidarenko</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">19</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/dinumihnea"><img src="https://avatars.githubusercontent.com/u/20513656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dinumihnea"><b>Dinu Mihnea</b></a><br><sub>&#64;dinumihnea</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">18</td>
 <td><sub>Chisinau Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/disbeliefff"><img src="https://avatars.githubusercontent.com/u/145801276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/disbeliefff"><b>Sergey</b></a><br><sub>&#64;disbeliefff</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">18</td>
-<td><sub>Chișinău, Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 09 Dec 2026 | <a href="../data/GG.json">JSON</a> |
+| 🟡 Provisional | **8** | 10 Dec 2026 | <a href="../data/GG.json">JSON</a> |
 
 </div>
 
@@ -70,6 +70,13 @@
 <td align="right">7</td>
 <td>Pascal</td>
 </tr>
+<tr>
+<td align="right">8</td>
+<td><img src="https://github.com/damieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng/Linq.Translations"><b>damieng/Linq.Translations</b></a><br><sub>Declare properties on an object that can be translated by LINQ</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">15</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -78,7 +85,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 90 stars; 7 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 78 stars; 8 attributed candidates are tracked.
 - 67 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

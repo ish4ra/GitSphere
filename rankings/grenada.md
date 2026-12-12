@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 09 Dec 2026 | <a href="../data/GD.json">JSON</a> |
+| 🟡 Provisional | **15** | 10 Dec 2026 | <a href="../data/GD.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/bukosabino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bukosabino/ta"><b>bukosabino/ta</b></a><br><sub>Technical Analysis Library using Pandas and Numpy</sub></td>
-<td align="right"><b>5,277</b></td>
-<td align="right">1,162</td>
+<td align="right"><b>5,283</b></td>
+<td align="right">1,163</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -135,7 +135,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 81 stars; 15 attributed candidates are tracked.
-- 65 multi-repository owners are queued for expansion.
+- 64 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 15 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

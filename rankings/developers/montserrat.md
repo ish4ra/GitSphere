@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **19** | 04 Dec 2026 | <a href="../../data/developers/MS.json">JSON</a> |
+| 🟢 Published | **19** | 06 Dec 2026 | <a href="../../data/developers/MS.json">JSON</a> |
 
 </div>
 

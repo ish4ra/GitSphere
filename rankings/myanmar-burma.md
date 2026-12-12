@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 09 Dec 2026 | <a href="../data/MM.json">JSON</a> |
+| 🟡 Provisional | **38** | 10 Dec 2026 | <a href="../data/MM.json">JSON</a> |
 
 </div>
 
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/sannlynnhtun-coding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sannlynnhtun-coding/burma-project-ideas"><b>sannlynnhtun-coding/burma-project-ideas</b></a><br><sub>&quot;ဒီ 𝗣𝗿𝗼𝗷𝗲𝗰𝘁 တွေရဲ့ အဓိက ရည်ရွယ်ချက်က နောက်လာမယ့်သူတွေအတွက် လေ့လာလို့ရမယ် 𝙻𝚊𝚗𝚐𝚞𝚊𝚐𝚎 အလိုက် 𝗣𝗿𝗼𝗷𝗲𝗰𝘁…</sub></td>
-<td align="right"><b>110</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
@@ -266,6 +266,27 @@
 <td align="right">42</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/naingyeminn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naingyeminn/ntfsx"><b>naingyeminn/ntfsx</b></a><br><sub>Script to get Write Permission for NTFS Drives in Mac OS X.</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">24</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/kanaung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kanaung/wordlists"><b>kanaung/wordlists</b></a><br><sub>Wordlists dictionary for Burmese (Myanmar)</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">22</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/r1skkam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r1skkam/Some-cheatsheets-notes-and-resources-for-AWS-SAA-C03-exam"><b>r1skkam/Some-cheatsheets-notes-and-resources-for-AWS-SAA-C03-exam</b></a><br><sub>Some cheat-sheets, notes and resources for AWS-SAA-C03 exam.</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">28</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -274,7 +295,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 80 stars; 35 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 76 stars; 38 attributed candidates are tracked.
 - 115 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

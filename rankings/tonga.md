@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 10 Dec 2026 | <a href="../data/TO.json">JSON</a> |
+| 🟡 Provisional | **3** | 10 Dec 2026 | <a href="../data/TO.json">JSON</a> |
 
 </div>
 
@@ -35,6 +35,13 @@
 <td align="right">88</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">3</td>
+<td><img src="https://github.com/Cartus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cartus/DCGCN"><b>Cartus/DCGCN</b></a><br><sub>Densely Connected Graph Convolutional Networks for Graph-to-Sequence Learning (authors&#39; MXNet implementation for the TA…</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">8</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -43,7 +50,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 435 stars; 2 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 77 stars; 3 attributed candidates are tracked.
 - 58 multi-repository owners are queued for expansion.
 - **Location discovery:** term 19 of 29 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

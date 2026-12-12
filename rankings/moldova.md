@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **83** | 09 Dec 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **86** | 10 Dec 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/bun"><b>uptrace/bun</b></a><br><sub>SQL-first Golang ORM</sub></td>
-<td align="right"><b>5,009</b></td>
+<td align="right"><b>5,014</b></td>
 <td align="right">323</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/uptrace"><b>uptrace/uptrace</b></a><br><sub>Open source APM: OpenTelemetry traces, metrics, and logs</sub></td>
-<td align="right"><b>4,321</b></td>
+<td align="right"><b>4,324</b></td>
 <td align="right">222</td>
 <td>Go</td>
 </tr>
@@ -602,6 +602,27 @@
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/strdr4605.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/strdr4605/mockingcase"><b>strdr4605/mockingcase</b></a><br><sub>node package that converts a string to mOcKiNgCaSe</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">25</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/imodeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imodeveloper/dskit-swiftui"><b>imodeveloper/dskit-swiftui</b></a><br><sub>A design system with a collection of reusable components, guided by clear standards, that can be assembled together to…</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">10</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/micnic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micnic/uv"><b>micnic/uv</b></a> <sub>archived</sub><br><sub>Ultrafast UTF-8 data validation</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -610,7 +631,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 79 stars; 83 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 77 stars; 86 attributed candidates are tracked.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

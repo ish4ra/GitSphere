@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/Eltion"><img src="https://avatars.githubusercontent.com/u/18504798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eltion"><b>Eltion</b></a><br><sub>&#64;Eltion</sub></td>
-<td align="right"><b>562</b></td>
+<td align="right"><b>563</b></td>
 <td align="right">8</td>
 <td><sub>Kosovo</sub></td>
 </tr>
@@ -1108,80 +1108,80 @@
 </tr>
 <tr>
 <td align="right">156</td>
-<td><a href="https://github.com/VocaDev"><img src="https://avatars.githubusercontent.com/u/185105992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VocaDev"><b>Gentian Voca</b></a><br><sub>&#64;VocaDev</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">22</td>
-<td><sub>Mitrovicë, Kosovo</sub></td>
-</tr>
-<tr>
-<td align="right">157</td>
 <td><a href="https://github.com/tafhyseni"><img src="https://avatars.githubusercontent.com/u/20110604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tafhyseni"><b>Mustafe Hyseni</b></a><br><sub>&#64;tafhyseni</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">15</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">158</td>
+<td align="right">157</td>
 <td><a href="https://github.com/edberv1"><img src="https://avatars.githubusercontent.com/u/61921478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edberv1"><b>Edber</b></a><br><sub>&#64;edberv1</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">13</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">159</td>
+<td align="right">158</td>
 <td><a href="https://github.com/eladiad"><img src="https://avatars.githubusercontent.com/u/47822234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eladiad"><b>Eladiad Sadiku</b></a><br><sub>&#64;eladiad</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">12</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">160</td>
+<td align="right">159</td>
 <td><a href="https://github.com/gresazymeri"><img src="https://avatars.githubusercontent.com/u/91615445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gresazymeri"><b>Gresa Zymeri</b></a><br><sub>&#64;gresazymeri</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
 <td><sub>Kosovo, Vushtrri</sub></td>
 </tr>
 <tr>
-<td align="right">161</td>
+<td align="right">160</td>
 <td><a href="https://github.com/MeritonPylla"><img src="https://avatars.githubusercontent.com/u/15126341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeritonPylla"><b>Meriton Pylla</b></a><br><sub>&#64;MeritonPylla</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
 <td><sub>Kosovo, Prishtine</sub></td>
 </tr>
 <tr>
-<td align="right">162</td>
+<td align="right">161</td>
 <td><a href="https://github.com/albertii007"><img src="https://avatars.githubusercontent.com/u/53393504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albertii007"><b>Albert Kunushevci</b></a><br><sub>&#64;albertii007</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">163</td>
+<td align="right">162</td>
 <td><a href="https://github.com/alberthoxha97"><img src="https://avatars.githubusercontent.com/u/37635275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alberthoxha97"><b>Albert Hoxha</b></a><br><sub>&#64;alberthoxha97</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">164</td>
+<td align="right">163</td>
 <td><a href="https://github.com/melosshabi"><img src="https://avatars.githubusercontent.com/u/84845228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melosshabi"><b>Melos Shabi</b></a><br><sub>&#64;melosshabi</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">30</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">165</td>
+<td align="right">164</td>
 <td><a href="https://github.com/hylianfin"><img src="https://avatars.githubusercontent.com/u/167717853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hylianfin"><b>R.paco</b></a><br><sub>&#64;hylianfin</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">27</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">166</td>
+<td align="right">165</td>
 <td><a href="https://github.com/drinorberisha"><img src="https://avatars.githubusercontent.com/u/72041569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drinorberisha"><b>Drinor Berisha</b></a><br><sub>&#64;drinorberisha</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Pristina, Kosovo</sub></td>
+</tr>
+<tr>
+<td align="right">166</td>
+<td><a href="https://github.com/VocaDev"><img src="https://avatars.githubusercontent.com/u/185105992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VocaDev"><b>Gentian Voca</b></a><br><sub>&#64;VocaDev</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">22</td>
+<td><sub>Mitrovicë, Kosovo</sub></td>
 </tr>
 <tr>
 <td align="right">167</td>

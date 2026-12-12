@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **48** | 09 Dec 2026 | <a href="../data/ET.json">JSON</a> |
+| 🟡 Provisional | **52** | 10 Dec 2026 | <a href="../data/ET.json">JSON</a> |
 
 </div>
 
@@ -205,43 +205,43 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/daveragos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daveragos/telegrive"><b>daveragos/telegrive</b></a><br><sub>Your Telegram account as an unlimited drive, with automatic photo backup.</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">14</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/dagmawibabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dagmawibabi/NativeChat"><b>dagmawibabi/NativeChat</b></a><br><sub>NativeChat is a powerful application designed to bring seamless, context-aware interactions to your mobile device. Usin…</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">18</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/YafetGetu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YafetGetu/telegram-member-scraper-adder"><b>YafetGetu/telegram-member-scraper-adder</b></a><br><sub>Free Telegram Member Manager(adder/scraper) - A Python tool for educational API learning. Includes member scraping and…</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">18</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Minimal-Shopping-App-UI"><b>devefy/Flutter-Minimal-Shopping-App-UI</b></a></td>
 <td align="right"><b>118</b></td>
 <td align="right">49</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/fodydev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fodydev/afrim"><b>fodydev/afrim</b></a><br><sub>Input method framework that help you to build your own input method engine.</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">31</td>
-<td><img src="https://github.com/daveragos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daveragos/telegrive"><b>daveragos/telegrive</b></a><br><sub>Your Telegram account as an unlimited drive, with automatic photo backup.</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">12</td>
-<td>Dart</td>
-</tr>
-<tr>
 <td align="right">32</td>
 <td><img src="https://github.com/dagmawibabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dagmawibabi/ScholarXIVWeb"><b>dagmawibabi/ScholarXIVWeb</b></a><br><sub>An open-source, self-hostable and AI powered research paper explorer that uses the arxiv api to do some incredible thin…</sub></td>
-<td align="right"><b>114</b></td>
+<td align="right"><b>115</b></td>
 <td align="right">9</td>
 <td>Svelte</td>
 </tr>
@@ -357,6 +357,34 @@
 <td align="right">0</td>
 <td>C</td>
 </tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/dagmawibabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dagmawibabi/TelegramCommunityGallery"><b>dagmawibabi/TelegramCommunityGallery</b></a></td>
+<td align="right"><b>77</b></td>
+<td align="right">18</td>
+<td>Svelte</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/Ab-Abu-21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ab-Abu-21/OSSP_Project"><b>Ab-Abu-21/OSSP&#95;Project</b></a><br><sub>This repo contains Elive OS installation and system call project documentation for OSSP</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/hannycodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hannycodes/OSSP-Assignment"><b>hannycodes/OSSP-Assignment</b></a><br><sub>Xubuntu OS - Hanan Seid &#124; BDU1601698</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/Samuel-Fikre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samuel-Fikre/birrjs"><b>Samuel-Fikre/birrjs</b></a><br><sub>Subscription billing for Ethiopian apps.</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">8</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -365,7 +393,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 79 stars; 48 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 76 stars; 52 attributed candidates are tracked.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

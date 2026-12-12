@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/CY.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/CY.json">JSON</a> |
 
 </div>
 
@@ -73,15 +73,15 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardFilters"><b>AdguardTeam/AdguardFilters</b></a><br><sub>AdGuard Content Blocking Filters</sub></td>
-<td align="right"><b>4,654</b></td>
-<td align="right">850</td>
+<td align="right"><b>4,665</b></td>
+<td align="right">851</td>
 <td>Adblock Filter List</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardBrowserExtension"><b>AdguardTeam/AdguardBrowserExtension</b></a><br><sub>AdGuard browser extension</sub></td>
-<td align="right"><b>4,604</b></td>
-<td align="right">464</td>
+<td align="right"><b>4,612</b></td>
+<td align="right">466</td>
 <td>TypeScript</td>
 </tr>
 <tr>

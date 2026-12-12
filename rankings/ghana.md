@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **56** | 09 Dec 2026 | <a href="../data/GH.json">JSON</a> |
+| 🟡 Provisional | **56** | 10 Dec 2026 | <a href="../data/GH.json">JSON</a> |
 
 </div>
 

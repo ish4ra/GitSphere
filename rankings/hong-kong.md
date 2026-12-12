@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/HK.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/HK.json">JSON</a> |
 
 </div>
 
@@ -324,24 +324,24 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/Sjj1024.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sjj1024/PakePlus-Win7"><b>Sjj1024/PakePlus-Win7</b></a><br><sub>Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/V…</sub></td>
+<td align="right"><b>5,620</b></td>
+<td align="right">109</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/tiann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiann/hapi"><b>tiann/hapi</b></a><br><sub>App for Codex / Claude Code / Pi / OpenCode / Kimi Code / Grok Build, vibe coding anytime, anywhere</sub></td>
 <td align="right"><b>5,605</b></td>
 <td align="right">704</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/ClawTeam"><b>HKUDS/ClawTeam</b></a><br><sub>&quot;ClawTeam: Agent Swarm Intelligence&quot; (One Command → Full Automation)</sub></td>
 <td align="right"><b>5,563</b></td>
 <td align="right">757</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/Sjj1024.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sjj1024/PakePlus-Win7"><b>Sjj1024/PakePlus-Win7</b></a><br><sub>Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/V…</sub></td>
-<td align="right"><b>5,562</b></td>
-<td align="right">108</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -353,42 +353,42 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/labex-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labex-labs/python-cheatsheet"><b>labex-labs/python-cheatsheet</b></a><br><sub>A comprehensive Python cheat sheet with code examples, built-in functions, module references, and hands-on labs by LabE…</sub></td>
-<td align="right"><b>4,976</b></td>
-<td align="right">1,335</td>
+<td align="right"><b>4,981</b></td>
+<td align="right">1,334</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/hku-mars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hku-mars/FAST-LIVO2"><b>hku-mars/FAST-LIVO2</b></a><br><sub>FAST-LIVO2: Fast, Direct LiDAR-Inertial-Visual Odometry</sub></td>
-<td align="right"><b>4,953</b></td>
-<td align="right">901</td>
+<td align="right"><b>4,965</b></td>
+<td align="right">902</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/OpenDriveLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenDriveLab/UniAD"><b>OpenDriveLab/UniAD</b></a><br><sub>&#91;CVPR 2023 Best Paper Award&#93; Planning-oriented Autonomous Driving</sub></td>
-<td align="right"><b>4,843</b></td>
-<td align="right">562</td>
+<td align="right"><b>4,845</b></td>
+<td align="right">563</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/syhyz1990.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syhyz1990/baiduyun"><b>syhyz1990/baiduyun</b></a><br><sub>油猴脚本 - 一个免费开源的网盘下载助手</sub></td>
-<td align="right"><b>4,821</b></td>
-<td align="right">461</td>
+<td align="right"><b>4,833</b></td>
+<td align="right">463</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/HKUST-Aerial-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUST-Aerial-Robotics/VINS-Fusion"><b>HKUST-Aerial-Robotics/VINS-Fusion</b></a><br><sub>An optimization-based multi-sensor state estimator</sub></td>
-<td align="right"><b>4,806</b></td>
+<td align="right"><b>4,810</b></td>
 <td align="right">1,640</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/lixin4ever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lixin4ever/Conference-Acceptance-Rate"><b>lixin4ever/Conference-Acceptance-Rate</b></a><br><sub>Acceptance rates for the major AI conferences</sub></td>
-<td align="right"><b>4,776</b></td>
+<td align="right"><b>4,777</b></td>
 <td align="right">313</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -403,21 +403,21 @@
 <td align="right">55</td>
 <td><img src="https://github.com/tiann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiann/epic"><b>tiann/epic</b></a><br><sub>Dynamic java method AOP hook for Android(continution of Dexposed on ART), Supporting 5.0~11</sub></td>
 <td align="right"><b>4,547</b></td>
-<td align="right">808</td>
+<td align="right">807</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/hunkim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hunkim/DeepLearningZeroToAll"><b>hunkim/DeepLearningZeroToAll</b></a><br><sub>TensorFlow Basic Tutorial Labs</sub></td>
-<td align="right"><b>4,476</b></td>
-<td align="right">2,585</td>
+<td align="right"><b>4,477</b></td>
+<td align="right">2,584</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/konsheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/konsheng/Sensitive-lexicon"><b>konsheng/Sensitive-lexicon</b></a><br><sub>一个持续更新的中文敏感词库，帮助开发者和内容审核者快速识别并过滤不当文本，即将迎来重大更新</sub></td>
-<td align="right"><b>4,443</b></td>
-<td align="right">453</td>
+<td align="right"><b>4,456</b></td>
+<td align="right">452</td>
 <td>—</td>
 </tr>
 <tr>
@@ -430,8 +430,8 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ngalongc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ngalongc/bug-bounty-reference"><b>ngalongc/bug-bounty-reference</b></a><br><sub>Inspired by https://github.com/djadmin/awesome-bug-bounty, a list of bug bounty write-up that is categorized by the bug…</sub></td>
-<td align="right"><b>4,317</b></td>
-<td align="right">1,023</td>
+<td align="right"><b>4,318</b></td>
+<td align="right">1,022</td>
 <td>—</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2,587 stars; 150 attributed candidates are tracked.
-- 122 multi-repository owners are queued for expansion.
+- 118 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

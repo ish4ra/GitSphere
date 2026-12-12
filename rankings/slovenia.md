@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/SI.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/SI.json">JSON</a> |
 
 </div>
 
@@ -53,14 +53,14 @@
 <td align="right">5</td>
 <td><img src="https://github.com/buresdv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/buresdv/Cork"><b>buresdv/Cork</b></a><br><sub>Fast GUI for Homebrew written in SwiftUI - NO AI</sub></td>
 <td align="right"><b>4,739</b></td>
-<td align="right">281</td>
+<td align="right">282</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AndrewStetsenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrewStetsenko/tech-jobs-with-relocation"><b>AndrewStetsenko/tech-jobs-with-relocation</b></a><br><sub>All-in-one guide to getting a tech job abroad 🌎</sub></td>
-<td align="right"><b>4,611</b></td>
-<td align="right">478</td>
+<td align="right"><b>4,617</b></td>
+<td align="right">479</td>
 <td>—</td>
 </tr>
 <tr>

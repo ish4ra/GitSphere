@@ -142,17 +142,17 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/Zangafigue"><img src="https://avatars.githubusercontent.com/u/205786929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zangafigue"><b>Zangafigué Mathias TRAORE</b></a><br><sub>&#64;Zangafigue</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">19</td>
+<td><sub>Koudougou, Burkina Faso</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/haagrah"><img src="https://avatars.githubusercontent.com/u/77836220?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haagrah"><b>IsmaGUIRE</b></a><br><sub>&#64;haagrah</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">13</td>
 <td><sub>Burkina Faso (Ouagadougou)</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/Zangafigue"><img src="https://avatars.githubusercontent.com/u/205786929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zangafigue"><b>Zangafigué Mathias TRAORE</b></a><br><sub>&#64;Zangafigue</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">19</td>
-<td><sub>Koudougou, Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>

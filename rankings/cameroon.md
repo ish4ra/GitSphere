@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 09 Dec 2026 | <a href="../data/CM.json">JSON</a> |
+| 🟡 Provisional | **39** | 10 Dec 2026 | <a href="../data/CM.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/circle"><b>ln-dev7/circle</b></a><br><sub>UI - Project management interface inspired by Linear. Built with Next.js and shadcn/ui, this application allows trackin…</sub></td>
-<td align="right"><b>4,799</b></td>
-<td align="right">507</td>
+<td align="right"><b>4,803</b></td>
+<td align="right">508</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -287,6 +287,13 @@
 <td align="right">11</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/douggilliland.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/douggilliland/MultiComp"><b>douggilliland/MultiComp</b></a><br><sub>Spins of Grant Searle&#39;s MultiComp project on various hardware</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">24</td>
+<td>VHDL</td>
+</tr>
 </tbody>
 </table>
 
@@ -295,7 +302,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 85 stars; 38 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 78 stars; 39 attributed candidates are tracked.
 - 17 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

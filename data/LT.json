@@ -5,7 +5,7 @@
 "country": {"code":"LT","name":"Lithuania","slug":"lithuania"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":293,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":84,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":135,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":293,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":76,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":135,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk5ODg4MzUwOA==","name":"vuestic-admin","nameWithOwner":"epicmaxco/vuestic-admin","url":"https://github.com/epicmaxco/vuestic-admin","description":"Vuestic Admin is an open-source, ready-to-use admin template suite designed for rapid development, easy maintenance, and high accessibility. Built on Vuestic U…","stars":10956,"forks":1777,"primaryLanguage":"Vue","license":{"spdxId":"MIT"},"createdAt":"2017-07-31T11:52:40Z","pushedAt":"2026-02-26T07:06:10Z","archived":false,"owner":{"login":"epicmaxco","name":"Epicmax","type":"Organization","url":"https://github.com/epicmaxco","location":"Lithuania","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNjYwNzk4NA==","name":"go-sqlmock","nameWithOwner":"DATA-DOG/go-sqlmock","url":"https://github.com/DATA-DOG/go-sqlmock","description":"Sql mock driver for golang to test database interactions","stars":6575,"forks":425,"primaryLanguage":"Go","license":{"spdxId":"NOASSERTION"},"createdAt":"2014-02-07T07:59:29Z","pushedAt":"2026-07-10T06:12:55Z","archived":false,"owner":{"login":"DATA-DOG","name":"DATA-DOG","type":"Organization","url":"https://github.com/DATA-DOG","location":"Kaunas","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMTA1ODc1OQ==","name":"sequelize-fixtures","nameWithOwner":"domasx2/sequelize-fixtures","url":"https://github.com/domasx2/sequelize-fixtures","description":"Load data from json, yaml or js to sequelize","stars":293,"forks":81,"primaryLanguage":"JavaScript","license":null,"createdAt":"2013-06-29T20:18:54Z","pushedAt":"2023-08-03T11:07:08Z","archived":false,"owner":{"login":"domasx2","name":"Domas","type":"User","url":"https://github.com/domasx2","location":"Vilnius, Lithuania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-10"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk4NTgyNjI3","name":"check-manifest","nameWithOwner":"mgedmin/check-manifest","url":"https://github.com/mgedmin/check-manifest","description":"Tool to check the completeness of MANIFEST.in for Python packages","stars":293,"forks":49,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2013-03-05T15:27:20Z","pushedAt":"2026-12-08T15:33:28Z","archived":false,"owner":{"login":"mgedmin","name":"Marius Gedminas","type":"User","url":"https://github.com/mgedmin","location":"Lithuania","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"}
 ],
-"contentHash": "8108efbaee4fb376",
-"updatedAt": "2026-12-12T03:14:53.627Z",
+"contentHash": "df58a092dbee47f3",
+"updatedAt": "2026-12-12T18:45:12.676Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-12T03:14:53.627Z"
+"generatedAt": "2026-12-12T18:45:12.676Z"
 }

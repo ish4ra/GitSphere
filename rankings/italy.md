@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/IT.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/IT.json">JSON</a> |
 
 </div>
 
@@ -374,21 +374,21 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/emanuele-f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emanuele-f/PCAPdroid"><b>emanuele-f/PCAPdroid</b></a><br><sub>No-root network monitor, firewall and PCAP dumper for Android</sub></td>
-<td align="right"><b>5,393</b></td>
-<td align="right">607</td>
+<td align="right"><b>5,420</b></td>
+<td align="right">606</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/corna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/corna/me_cleaner"><b>corna/me&#95;cleaner</b></a><br><sub>Tool for partial deblobbing of Intel ME/TXE firmware images</sub></td>
-<td align="right"><b>5,094</b></td>
+<td align="right"><b>5,097</b></td>
 <td align="right">308</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/pamoroso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pamoroso/free-python-books"><b>pamoroso/free-python-books</b></a> <sub>archived</sub><br><sub>Python books free to read online or download</sub></td>
-<td align="right"><b>5,089</b></td>
+<td align="right"><b>5,088</b></td>
 <td align="right">704</td>
 <td>—</td>
 </tr>
@@ -396,7 +396,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/mlocati.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mlocati/docker-php-extension-installer"><b>mlocati/docker-php-extension-installer</b></a><br><sub>Easily install PHP extensions in Docker containers</sub></td>
 <td align="right"><b>5,007</b></td>
-<td align="right">430</td>
+<td align="right">429</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -409,43 +409,43 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/Th3Wall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Th3Wall/Fakeflix"><b>Th3Wall/Fakeflix</b></a><br><sub>Not the usual clone that you can find on the web.</sub></td>
-<td align="right"><b>4,946</b></td>
+<td align="right"><b>4,945</b></td>
 <td align="right">662</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/Ocramius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ocramius/ProxyManager"><b>Ocramius/ProxyManager</b></a><br><sub>🎩✨🌈 OOP Proxy wrappers/utilities - generates and manages proxies of your objects</sub></td>
-<td align="right"><b>4,934</b></td>
-<td align="right">190</td>
+<td align="right"><b>4,932</b></td>
+<td align="right">191</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/zedr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zedr/clean-code-python"><b>zedr/clean-code-python</b></a><br><sub>:bathtub: Clean Code concepts adapted for Python</sub></td>
-<td align="right"><b>4,874</b></td>
+<td align="right"><b>4,876</b></td>
 <td align="right">813</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/andri27-ts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andri27-ts/Reinforcement-Learning"><b>andri27-ts/Reinforcement-Learning</b></a><br><sub>Learn Deep Reinforcement Learning in 60 days! Lectures &amp; Code in Python. Reinforcement Learning + Deep Learning</sub></td>
-<td align="right"><b>4,751</b></td>
+<td align="right"><b>4,752</b></td>
 <td align="right">667</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/torakiki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/torakiki/pdfsam"><b>torakiki/pdfsam</b></a><br><sub>PDFsam, a desktop application to split, merge, mix, rotate PDF files and extract pages</sub></td>
-<td align="right"><b>4,704</b></td>
+<td align="right"><b>4,708</b></td>
 <td align="right">415</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/andreafrancia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreafrancia/trash-cli"><b>andreafrancia/trash-cli</b></a><br><sub>Command line interface to the freedesktop.org trashcan.</sub></td>
-<td align="right"><b>4,668</b></td>
-<td align="right">217</td>
+<td align="right"><b>4,676</b></td>
+<td align="right">219</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -464,17 +464,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/gabrielemariotti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabrielemariotti/cardslib"><b>gabrielemariotti/cardslib</b></a><br><sub>Android Library to build a UI Card</sub></td>
-<td align="right"><b>4,603</b></td>
-<td align="right">1,162</td>
-<td>Java</td>
+<td><img src="https://github.com/Swordfish90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordfish90/Lemuroid"><b>Swordfish90/Lemuroid</b></a><br><sub>All in one emulator on Android!</sub></td>
+<td align="right"><b>4,611</b></td>
+<td align="right">453</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/Swordfish90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordfish90/Lemuroid"><b>Swordfish90/Lemuroid</b></a><br><sub>All in one emulator on Android!</sub></td>
-<td align="right"><b>4,602</b></td>
-<td align="right">447</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/gabrielemariotti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabrielemariotti/cardslib"><b>gabrielemariotti/cardslib</b></a><br><sub>Android Library to build a UI Card</sub></td>
+<td align="right"><b>4,603</b></td>
+<td align="right">1,161</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -485,23 +485,23 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/dbartolini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbartolini/data-oriented-design"><b>dbartolini/data-oriented-design</b></a><br><sub>A curated list of data oriented design resources.</sub></td>
+<td align="right"><b>4,520</b></td>
+<td align="right">251</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/sw33tLie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sw33tLie/macshot"><b>sw33tLie/macshot</b></a><br><sub>Feature-packed native macOS screenshot &amp; recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scrol…</sub></td>
 <td align="right"><b>4,519</b></td>
 <td align="right">322</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">68</td>
-<td><img src="https://github.com/dbartolini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbartolini/data-oriented-design"><b>dbartolini/data-oriented-design</b></a><br><sub>A curated list of data oriented design resources.</sub></td>
-<td align="right"><b>4,518</b></td>
-<td align="right">251</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">69</td>
 <td><img src="https://github.com/Lucksi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucksi/Mr.Holmes"><b>Lucksi/Mr.Holmes</b></a><br><sub>A Complete Osint Tool :mag:</sub></td>
-<td align="right"><b>4,486</b></td>
-<td align="right">673</td>
+<td align="right"><b>4,491</b></td>
+<td align="right">674</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -514,15 +514,15 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/GiovanniPasq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GiovanniPasq/agentic-rag-for-dummies"><b>GiovanniPasq/agentic-rag-for-dummies</b></a><br><sub>A modular Agentic RAG built with LangGraph — learn Retrieval-Augmented Generation Agents in minutes.</sub></td>
-<td align="right"><b>4,418</b></td>
-<td align="right">584</td>
+<td align="right"><b>4,422</b></td>
+<td align="right">586</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/antirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antirez/linenoise"><b>antirez/linenoise</b></a><br><sub>A small self-contained alternative to readline and libedit</sub></td>
-<td align="right"><b>4,389</b></td>
-<td align="right">742</td>
+<td align="right"><b>4,392</b></td>
+<td align="right">743</td>
 <td>C</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3,210 stars; 150 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

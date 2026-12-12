@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/VN.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/VN.json">JSON</a> |
 
 </div>
 
@@ -136,14 +136,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/nguyenphutrong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nguyenphutrong/quotio"><b>nguyenphutrong/quotio</b></a><br><sub>Stop juggling AI accounts. Quotio is a beautiful native macOS menu bar app that unifies your Claude, Gemini, OpenAI, Qw…</sub></td>
-<td align="right"><b>4,922</b></td>
-<td align="right">334</td>
+<td align="right"><b>4,926</b></td>
+<td align="right">336</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/simplcommerce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simplcommerce/SimplCommerce"><b>simplcommerce/SimplCommerce</b></a><br><sub>A simple, cross platform, modulith ecommerce system built on .NET</sub></td>
-<td align="right"><b>4,406</b></td>
+<td align="right"><b>4,405</b></td>
 <td align="right">1,665</td>
 <td>C#</td>
 </tr>

@@ -79,27 +79,27 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/masalaempire"><img src="https://avatars.githubusercontent.com/u/135567944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masalaempire"><b>SimonLM</b></a><br><sub>&#64;masalaempire · 2 followers</sub></td>
+<td align="right"><b>274</b></td>
+<td align="right">237</td>
+<td align="right">23</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/Pocket-sys32"><img src="https://avatars.githubusercontent.com/u/78187710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pocket-sys32"><b>Manraj Thandi</b></a><br><sub>&#64;Pocket-sys32 · 9 followers</sub></td>
-<td align="right"><b>259</b></td>
-<td align="right">228</td>
+<td align="right"><b>263</b></td>
+<td align="right">232</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">8</td>
-<td><a href="https://github.com/masalaempire"><img src="https://avatars.githubusercontent.com/u/135567944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masalaempire"><b>SimonLM</b></a><br><sub>&#64;masalaempire · 2 followers</sub></td>
-<td align="right"><b>256</b></td>
-<td align="right">221</td>
-<td align="right">21</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">9</td>
 <td><a href="https://github.com/hecmec"><img src="https://avatars.githubusercontent.com/u/3709827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hecmec"><b>hecmec</b></a><br><sub>&#64;hecmec · 1 followers</sub></td>
-<td align="right"><b>233</b></td>
-<td align="right">215</td>
+<td align="right"><b>237</b></td>
+<td align="right">219</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">5</td>

@@ -156,52 +156,52 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/laloe74"><img src="https://avatars.githubusercontent.com/u/162503841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laloe74"><b>laloe74</b></a><br><sub>&#64;laloe74</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Solomon Islands</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/maesuajoe92"><img src="https://avatars.githubusercontent.com/u/228478562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maesuajoe92"><b>Joe Maesua</b></a><br><sub>&#64;maesuajoe92</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/forum-fisheries-agency"><img src="https://avatars.githubusercontent.com/u/41754921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/forum-fisheries-agency"><b>FFA</b></a><br><sub>&#64;forum-fisheries-agency</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Honiara, Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/Rai969"><img src="https://avatars.githubusercontent.com/u/177400583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rai969"><b>Rex Rai</b></a><br><sub>&#64;Rai969</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/ReversalRedGarnet"><img src="https://avatars.githubusercontent.com/u/308604763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReversalRedGarnet"><b>Aziel Douglas Orihao</b></a><br><sub>&#64;ReversalRedGarnet</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Honiara, Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/srllogisticservices"><img src="https://avatars.githubusercontent.com/u/270536794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srllogisticservices"><b>SRL LOGISTICS &amp; HOLDINGS</b></a><br><sub>&#64;srllogisticservices</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Honiara</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/crazyladyleon"><img src="https://avatars.githubusercontent.com/u/182382479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crazyladyleon"><b>crazyladyleon</b></a><br><sub>&#64;crazyladyleon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Salomonseilanden (SB)</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/laloe74"><img src="https://avatars.githubusercontent.com/u/162503841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laloe74"><b>laloe74</b></a><br><sub>&#64;laloe74</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">6</td>
+<td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>

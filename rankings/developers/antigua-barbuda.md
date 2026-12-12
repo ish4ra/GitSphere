@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **62** | 05 Dec 2026 | <a href="../../data/developers/AG.json">JSON</a> |
+| 🟡 Provisional | **61** | 08 Dec 2026 | <a href="../../data/developers/AG.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/iluvvamps"><img src="https://avatars.githubusercontent.com/u/217296195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iluvvamps"><b>, ᥣ𝐢𝘻 🍷</b></a><br><sub>&#64;iluvvamps</sub></td>
-<td align="right"><b>148</b></td>
+<td align="right"><b>150</b></td>
 <td align="right">0</td>
 <td><sub>anywhere , SIGN / READ THESE PRETTY PLEASE!!!!!…</sub></td>
 </tr>
@@ -275,181 +275,174 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/Diegoc32"><img src="https://avatars.githubusercontent.com/u/331827949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diegoc32"><b>Tobias Berger</b></a><br><sub>&#64;Diegoc32</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Vieja Antigua y Barbuda</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/olefirenkoannaa"><img src="https://avatars.githubusercontent.com/u/154737742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olefirenkoannaa"><b>oldtestamentt</b></a><br><sub>&#64;olefirenkoannaa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/sundayndubuisi"><img src="https://avatars.githubusercontent.com/u/10173432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sundayndubuisi"><b>sunday ndubuisi george</b></a><br><sub>&#64;sundayndubuisi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/505Poly"><img src="https://avatars.githubusercontent.com/u/199278610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/505Poly"><b>zly</b></a><br><sub>&#64;505Poly</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/BrokenHeeaart"><img src="https://avatars.githubusercontent.com/u/154684196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrokenHeeaart"><b>BrokenHeeaart</b></a><br><sub>&#64;BrokenHeeaart</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/johnwlearns"><img src="https://avatars.githubusercontent.com/u/207465246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnwlearns"><b>John W. Learns</b></a><br><sub>&#64;johnwlearns</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Antigua And Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/lymplikerugirl"><img src="https://avatars.githubusercontent.com/u/183209065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lymplikerugirl"><b>lymplikerugirl</b></a><br><sub>&#64;lymplikerugirl</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Antigua en Barbuda (AG)</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/sportsmenryoimai"><img src="https://avatars.githubusercontent.com/u/183100668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sportsmenryoimai"><b>sportsmenryoimai</b></a><br><sub>&#64;sportsmenryoimai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Antigua en Barbuda (AG)</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/brandonreifer"><img src="https://avatars.githubusercontent.com/u/48373551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandonreifer"><b>Brandon Reifer</b></a><br><sub>&#64;brandonreifer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Antigua &amp; Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Glenville-Dixon-Jr"><img src="https://avatars.githubusercontent.com/u/185642797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Glenville-Dixon-Jr"><b>Glenville Dixon Jr</b></a><br><sub>&#64;Glenville-Dixon-Jr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/Ihackyala"><img src="https://avatars.githubusercontent.com/u/51449784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ihackyala"><b>Ivo ayala</b></a><br><sub>&#64;Ihackyala</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>antigua y barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/keltech17"><img src="https://avatars.githubusercontent.com/u/77286837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keltech17"><b>Keldon Edwards</b></a><br><sub>&#64;keltech17</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Antigua &amp; Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Orionknights"><img src="https://avatars.githubusercontent.com/u/144689682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Orionknights"><b>Paul A. Thomas</b></a><br><sub>&#64;Orionknights</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Antigua &amp; Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/vivd-hbar"><img src="https://avatars.githubusercontent.com/u/95766827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vivd-hbar"><b>Viv Diwakar</b></a><br><sub>&#64;vivd-hbar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Piccadilly, Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/1br268"><img src="https://avatars.githubusercontent.com/u/296698747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1br268"><b>ARATech Solutions</b></a><br><sub>&#64;1br268</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Antigua &amp; Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/brandon-liatair"><img src="https://avatars.githubusercontent.com/u/335685501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandon-liatair"><b>Brandon Reifer</b></a><br><sub>&#64;brandon-liatair</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/DidierBC1"><img src="https://avatars.githubusercontent.com/u/44840230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DidierBC1"><b>Didier Boulos-Callias</b></a><br><sub>&#64;DidierBC1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Antigua &amp; Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/jwuilliez"><img src="https://avatars.githubusercontent.com/u/4923959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jwuilliez"><b>John Wuilliez</b></a><br><sub>&#64;jwuilliez</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>St. Johns, Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/lamium-oy"><img src="https://avatars.githubusercontent.com/u/31311928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lamium-oy"><b>lamium-oy</b></a><br><sub>&#64;lamium-oy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/leonkes11"><img src="https://avatars.githubusercontent.com/u/25035006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonkes11"><b>Leon Bacchus</b></a><br><sub>&#64;leonkes11</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Antigua and barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/michaeljosephaoc-lgtm"><img src="https://avatars.githubusercontent.com/u/306820342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaeljosephaoc-lgtm"><b>Auckland Joseph</b></a><br><sub>&#64;michaeljosephaoc-lgtm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/mjackson952019-blip"><img src="https://avatars.githubusercontent.com/u/282047758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjackson952019-blip"><b>Michael Jackson</b></a><br><sub>&#64;mjackson952019-blip</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/nareshvel"><img src="https://avatars.githubusercontent.com/u/47254779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nareshvel"><b>Naresh Velusamy</b></a><br><sub>&#64;nareshvel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/nimblecoding"><img src="https://avatars.githubusercontent.com/u/179493726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nimblecoding"><b>Nimble</b></a><br><sub>&#64;nimblecoding</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Antigua &amp; Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/priva1217"><img src="https://avatars.githubusercontent.com/u/246014144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/priva1217"><b>Julie Watsica</b></a><br><sub>&#64;priva1217</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>East Virgie, Antigua and Barbuda</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/raibenz1"><img src="https://avatars.githubusercontent.com/u/131552283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raibenz1"><b>Raibenz1</b></a><br><sub>&#64;raibenz1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -463,7 +456,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 62 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 61 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 23 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

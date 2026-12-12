@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/PE.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/PE.json">JSON</a> |
 
 </div>
 
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/dcajasn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dcajasn/Riskfolio-Lib"><b>dcajasn/Riskfolio-Lib</b></a><br><sub>Portfolio Optimization in Python</sub></td>
-<td align="right"><b>4,652</b></td>
-<td align="right">745</td>
+<td align="right"><b>4,662</b></td>
+<td align="right">748</td>
 <td>C++</td>
 </tr>
 <tr>

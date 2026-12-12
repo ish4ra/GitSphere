@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 09 Dec 2026 | <a href="../data/PA.json">JSON</a> |
+| 🟡 Provisional | **20** | 10 Dec 2026 | <a href="../data/PA.json">JSON</a> |
 
 </div>
 
@@ -108,15 +108,15 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Digital-Naturalism-Laboratories.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Digital-Naturalism-Laboratories/Mothbox"><b>Digital-Naturalism-Laboratories/Mothbox</b></a><br><sub>Developing an open source,low cost automated system for Moth-Lighting photography</sub></td>
-<td align="right"><b>114</b></td>
+<td align="right"><b>115</b></td>
 <td align="right">30</td>
 <td>Perl</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/globalmpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globalmpc/nomore"><b>globalmpc/nomore</b></a><br><sub>Finds the corrections you keep repeating to Claude Code and turns them into evidence-backed CLAUDE.md rules. Local CLI,…</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">1</td>
+<td align="right"><b>109</b></td>
+<td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>

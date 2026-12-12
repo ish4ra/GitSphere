@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 09 Dec 2026 | <a href="../data/KP.json">JSON</a> |
+| 🟡 Provisional | **18** | 10 Dec 2026 | <a href="../data/KP.json">JSON</a> |
 
 </div>
 
@@ -133,6 +133,20 @@
 <td align="right">15</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/EwingYangs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EwingYangs/notion-flomo"><b>EwingYangs/notion-flomo</b></a><br><sub>flomo同步到notion</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">104</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/lijiaxing1997.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lijiaxing1997/AIPPT"><b>lijiaxing1997/AIPPT</b></a><br><sub>vibe coding 一天搓出来的利用nano创作PPT的小工具。</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">16</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -141,9 +155,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 87 stars; 16 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 77 stars; 18 attributed candidates are tracked.
 - 88 multi-repository owners are queued for expansion.
-- **Location discovery:** term 15 of 130 in round 1.
+- **Location discovery:** term 18 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

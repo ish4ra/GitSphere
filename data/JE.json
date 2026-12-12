@@ -5,7 +5,7 @@
 "country": {"code":"JE","name":"Jersey","slug":"jersey"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":83,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":56,"candidates":12,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":17,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":83,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":62,"candidates":12,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":17,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMDY1NjAzMg==","name":"java","nameWithOwner":"structurizr/java","url":"https://github.com/structurizr/java","description":"Structurizr for Java","stars":1135,"forks":319,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2014-06-09T17:44:57Z","pushedAt":"2026-02-01T14:29:40Z","archived":true,"owner":{"login":"structurizr","name":"Structurizr","type":"Organization","url":"https://github.com/structurizr","location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
   {"rank":2,"id":"R_kgDOQfhiBQ","name":"structurizr","nameWithOwner":"structurizr/structurizr","url":"https://github.com/structurizr/structurizr","description":"Structurizr is a \"models as code\" tool designed for the C4 model.","stars":605,"forks":84,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-11-30T00:39:23Z","pushedAt":"2026-12-10T11:51:30Z","archived":false,"owner":{"login":"structurizr","name":"Structurizr","type":"Organization","url":"https://github.com/structurizr","location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
@@ -20,8 +20,8 @@
   {"rank":11,"id":"MDEwOlJlcG9zaXRvcnk5OTA0MjIzNQ==","name":"c4model","nameWithOwner":"simonbrowndotje/c4model","url":"https://github.com/simonbrowndotje/c4model","description":"The website at c4model.com","stars":104,"forks":37,"primaryLanguage":"JavaScript","license":null,"createdAt":"2017-08-01T20:51:59Z","pushedAt":"2026-12-10T16:01:13Z","archived":false,"owner":{"login":"simonbrowndotje","name":"Simon Brown","type":"User","url":"https://github.com/simonbrowndotje","location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
   {"rank":12,"id":"MDEwOlJlcG9zaXRvcnkxMjgyNjYwMDQ=","name":"mockify","nameWithOwner":"brianmoran/mockify","url":"https://github.com/brianmoran/mockify","description":"Easy, configurable API mocking you can change on-the-fly","stars":83,"forks":10,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2018-04-05T21:25:12Z","pushedAt":"2020-11-09T16:02:56Z","archived":false,"owner":{"login":"brianmoran","name":"br1an.m0ran","type":"User","url":"https://github.com/brianmoran","location":"South Jersey","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"}
 ],
-"contentHash": "6cb3390c3cbe8bcd",
-"updatedAt": "2026-12-12T03:14:53.627Z",
+"contentHash": "55f2153e271fa089",
+"updatedAt": "2026-12-12T18:45:12.676Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-12T03:14:53.627Z"
+"generatedAt": "2026-12-12T18:45:12.676Z"
 }

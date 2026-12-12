@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/mbj"><img src="https://avatars.githubusercontent.com/u/117966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbj"><b>Markus Schirp</b></a><br><sub>&#64;mbj</sub></td>
-<td align="right"><b>295</b></td>
+<td align="right"><b>296</b></td>
 <td align="right">168</td>
 <td><sub>Malta</sub></td>
 </tr>
@@ -128,17 +128,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/jonathan-vella"><img src="https://avatars.githubusercontent.com/u/25802147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathan-vella"><b>Jonathan Vella</b></a><br><sub>&#64;jonathan-vella</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">52</td>
+<td><sub>Malta</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/dalerank"><img src="https://avatars.githubusercontent.com/u/918081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalerank"><b>dalerank</b></a><br><sub>&#64;dalerank</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">49</td>
 <td><sub>Sliema, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/jonathan-vella"><img src="https://avatars.githubusercontent.com/u/25802147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathan-vella"><b>Jonathan Vella</b></a><br><sub>&#64;jonathan-vella</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">52</td>
-<td><sub>Malta</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -1199,14 +1199,14 @@
 </tr>
 <tr>
 <td align="right">169</td>
-<td><a href="https://github.com/gustavoflw"><img src="https://avatars.githubusercontent.com/u/59900067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustavoflw"><b>𝕘𝕦𝕤𝕥𝕒𝕧𝕠</b></a><br><sub>&#64;gustavoflw</sub></td>
+<td><a href="https://github.com/nerjs"><img src="https://avatars.githubusercontent.com/u/37116054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nerjs"><b>Alex</b></a><br><sub>&#64;nerjs</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
 <td align="right">170</td>
-<td><a href="https://github.com/nerjs"><img src="https://avatars.githubusercontent.com/u/37116054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nerjs"><b>Alex</b></a><br><sub>&#64;nerjs</sub></td>
+<td><a href="https://github.com/gustavoflw"><img src="https://avatars.githubusercontent.com/u/59900067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustavoflw"><b>𝕘𝕦𝕤𝕥𝕒𝕧𝕠</b></a><br><sub>&#64;gustavoflw</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">22</td>
 <td><sub>Malta</sub></td>

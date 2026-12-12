@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **88** | 09 Dec 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **90** | 10 Dec 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -632,10 +632,24 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/andrewbrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewbrg/deb-dev-machine"><b>andrewbrg/deb-dev-machine</b></a><br><sub>Quickly install common dev tools on Debian 10</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">19</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/dalerank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalerank/tutankhamun"><b>dalerank/tutankhamun</b></a><br><sub>Open-source re-implementation of Pharaoh + Cleopatra (Impressions Games, 2000) in C: same game logic, original saves, n…</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">9</td>
 <td>C</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/aemresafak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aemresafak/locawise-action"><b>aemresafak/locawise-action</b></a></td>
+<td align="right"><b>78</b></td>
+<td align="right">3</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -645,7 +659,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 78 stars; 88 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 78 stars; 90 attributed candidates are tracked.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

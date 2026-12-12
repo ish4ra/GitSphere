@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/toddmotto"><img src="https://avatars.githubusercontent.com/u/1655968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toddmotto"><b>Todd Motto</b></a><br><sub>&#64;toddmotto</sub></td>
-<td align="right"><b>9,723</b></td>
+<td align="right"><b>9,725</b></td>
 <td align="right">74</td>
 <td><sub>England, UK</sub></td>
 </tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/mattdesl"><img src="https://avatars.githubusercontent.com/u/1383811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattdesl"><b>Matt DesLauriers</b></a><br><sub>&#64;mattdesl</sub></td>
-<td align="right"><b>7,413</b></td>
+<td align="right"><b>7,414</b></td>
 <td align="right">641</td>
 <td><sub>London, UK</sub></td>
 </tr>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/danielroe"><img src="https://avatars.githubusercontent.com/u/28706372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielroe"><b>Daniel Roe</b></a><br><sub>&#64;danielroe</sub></td>
-<td align="right"><b>6,115</b></td>
+<td align="right"><b>6,121</b></td>
 <td align="right">918</td>
 <td><sub>Edinburgh, UK</sub></td>
 </tr>
@@ -437,7 +437,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/sdiehl"><img src="https://avatars.githubusercontent.com/u/236767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdiehl"><b>Stephen Diehl</b></a><br><sub>&#64;sdiehl</sub></td>
-<td align="right"><b>3,521</b></td>
+<td align="right"><b>3,523</b></td>
 <td align="right">179</td>
 <td><sub>London</sub></td>
 </tr>
@@ -458,7 +458,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/MachineLearnia"><img src="https://avatars.githubusercontent.com/u/53819539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MachineLearnia"><b>MachineLearnia</b></a><br><sub>&#64;MachineLearnia</sub></td>
-<td align="right"><b>3,387</b></td>
+<td align="right"><b>3,388</b></td>
 <td align="right">9</td>
 <td><sub>London - UK</sub></td>
 </tr>
@@ -689,7 +689,7 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/wilkinsona"><img src="https://avatars.githubusercontent.com/u/914682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilkinsona"><b>Andy Wilkinson</b></a><br><sub>&#64;wilkinsona</sub></td>
-<td align="right"><b>2,330</b></td>
+<td align="right"><b>2,332</b></td>
 <td align="right">202</td>
 <td><sub>UK</sub></td>
 </tr>
@@ -857,7 +857,7 @@
 <tr>
 <td align="right">120</td>
 <td><a href="https://github.com/fabiospampinato"><img src="https://avatars.githubusercontent.com/u/1812093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabiospampinato"><b>Fabio Spampinato</b></a><br><sub>&#64;fabiospampinato</sub></td>
-<td align="right"><b>1,977</b></td>
+<td align="right"><b>1,978</b></td>
 <td align="right">429</td>
 <td><sub>London, UK</sub></td>
 </tr>
@@ -1248,23 +1248,23 @@
 </tr>
 <tr>
 <td align="right">176</td>
+<td><a href="https://github.com/jcoglan"><img src="https://avatars.githubusercontent.com/u/9265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcoglan"><b>James Coglan</b></a><br><sub>&#64;jcoglan</sub></td>
+<td align="right"><b>1,516</b></td>
+<td align="right">145</td>
+<td><sub>London</sub></td>
+</tr>
+<tr>
+<td align="right">177</td>
 <td><a href="https://github.com/davisonio"><img src="https://avatars.githubusercontent.com/u/5341072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davisonio"><b>Craig Davison</b></a><br><sub>&#64;davisonio</sub></td>
 <td align="right"><b>1,516</b></td>
 <td align="right">30</td>
 <td><sub>London, UK</sub></td>
 </tr>
 <tr>
-<td align="right">177</td>
+<td align="right">178</td>
 <td><a href="https://github.com/umaar"><img src="https://avatars.githubusercontent.com/u/381495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umaar"><b>Umar Hansa</b></a><br><sub>&#64;umaar</sub></td>
 <td align="right"><b>1,515</b></td>
 <td align="right">490</td>
-<td><sub>London</sub></td>
-</tr>
-<tr>
-<td align="right">178</td>
-<td><a href="https://github.com/jcoglan"><img src="https://avatars.githubusercontent.com/u/9265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcoglan"><b>James Coglan</b></a><br><sub>&#64;jcoglan</sub></td>
-<td align="right"><b>1,515</b></td>
-<td align="right">145</td>
 <td><sub>London</sub></td>
 </tr>
 <tr>
@@ -1837,14 +1837,14 @@
 <tr>
 <td align="right">260</td>
 <td><a href="https://github.com/dwmkerr"><img src="https://avatars.githubusercontent.com/u/1926984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dwmkerr"><b>Dave Kerr</b></a><br><sub>&#64;dwmkerr</sub></td>
-<td align="right"><b>1,161</b></td>
+<td align="right"><b>1,162</b></td>
 <td align="right">134</td>
 <td><sub>United Kingdom</sub></td>
 </tr>
 <tr>
 <td align="right">261</td>
 <td><a href="https://github.com/JustSteveKing"><img src="https://avatars.githubusercontent.com/u/6368379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JustSteveKing"><b>Steve McDougall</b></a><br><sub>&#64;JustSteveKing</sub></td>
-<td align="right"><b>1,155</b></td>
+<td align="right"><b>1,154</b></td>
 <td align="right">261</td>
 <td><sub>Treherbert, Wales</sub></td>
 </tr>
@@ -2096,7 +2096,7 @@
 <tr>
 <td align="right">297</td>
 <td><a href="https://github.com/benjie"><img src="https://avatars.githubusercontent.com/u/129910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benjie"><b>Benjie</b></a><br><sub>&#64;benjie</sub></td>
-<td align="right"><b>1,045</b></td>
+<td align="right"><b>1,046</b></td>
 <td align="right">283</td>
 <td><sub>Chandler&#39;s Ford, UK</sub></td>
 </tr>
@@ -2172,24 +2172,24 @@
 </tr>
 <tr>
 <td align="right">308</td>
+<td><a href="https://github.com/softchris"><img src="https://avatars.githubusercontent.com/u/4598064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/softchris"><b>chris</b></a><br><sub>&#64;softchris</sub></td>
+<td align="right"><b>1,013</b></td>
+<td align="right">289</td>
+<td><sub>London</sub></td>
+</tr>
+<tr>
+<td align="right">309</td>
 <td><a href="https://github.com/patrick91"><img src="https://avatars.githubusercontent.com/u/667029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patrick91"><b>Patrick Arminio</b></a><br><sub>&#64;patrick91</sub></td>
 <td align="right"><b>1,012</b></td>
 <td align="right">40</td>
 <td><sub>London</sub></td>
 </tr>
 <tr>
-<td align="right">309</td>
+<td align="right">310</td>
 <td><a href="https://github.com/sole"><img src="https://avatars.githubusercontent.com/u/5609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sole"><b>sole</b></a><br><sub>&#64;sole</sub></td>
 <td align="right"><b>1,011</b></td>
 <td align="right">246</td>
 <td><sub>London, UK</sub></td>
-</tr>
-<tr>
-<td align="right">310</td>
-<td><a href="https://github.com/softchris"><img src="https://avatars.githubusercontent.com/u/4598064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/softchris"><b>chris</b></a><br><sub>&#64;softchris</sub></td>
-<td align="right"><b>1,010</b></td>
-<td align="right">289</td>
-<td><sub>London</sub></td>
 </tr>
 <tr>
 <td align="right">311</td>
@@ -2334,7 +2334,7 @@
 <tr>
 <td align="right">331</td>
 <td><a href="https://github.com/andypiper"><img src="https://avatars.githubusercontent.com/u/552452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andypiper"><b>Andy Piper</b></a><br><sub>&#64;andypiper</sub></td>
-<td align="right"><b>960</b></td>
+<td align="right"><b>961</b></td>
 <td align="right">373</td>
 <td><sub>Kingston upon Thames, UK</sub></td>
 </tr>
@@ -2698,7 +2698,7 @@
 <tr>
 <td align="right">383</td>
 <td><a href="https://github.com/wighawag"><img src="https://avatars.githubusercontent.com/u/790580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wighawag"><b>Ronan Sandford</b></a><br><sub>&#64;wighawag</sub></td>
-<td align="right"><b>854</b></td>
+<td align="right"><b>855</b></td>
 <td align="right">657</td>
 <td><sub>Dundee, Scotland</sub></td>
 </tr>
@@ -2802,16 +2802,16 @@
 </tr>
 <tr>
 <td align="right">398</td>
-<td><a href="https://github.com/HannesStark"><img src="https://avatars.githubusercontent.com/u/32128654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HannesStark"><b>Hannes Stärk</b></a><br><sub>&#64;HannesStark</sub></td>
+<td><a href="https://github.com/LondonAppDev"><img src="https://avatars.githubusercontent.com/u/4703936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LondonAppDev"><b>Mark</b></a><br><sub>&#64;LondonAppDev</sub></td>
 <td align="right"><b>836</b></td>
-<td align="right">40</td>
+<td align="right">88</td>
 <td><sub>London</sub></td>
 </tr>
 <tr>
 <td align="right">399</td>
-<td><a href="https://github.com/LondonAppDev"><img src="https://avatars.githubusercontent.com/u/4703936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LondonAppDev"><b>Mark</b></a><br><sub>&#64;LondonAppDev</sub></td>
-<td align="right"><b>835</b></td>
-<td align="right">88</td>
+<td><a href="https://github.com/HannesStark"><img src="https://avatars.githubusercontent.com/u/32128654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HannesStark"><b>Hannes Stärk</b></a><br><sub>&#64;HannesStark</sub></td>
+<td align="right"><b>836</b></td>
+<td align="right">40</td>
 <td><sub>London</sub></td>
 </tr>
 <tr>
@@ -2845,7 +2845,7 @@
 <tr>
 <td align="right">404</td>
 <td><a href="https://github.com/aslakhellesoy"><img src="https://avatars.githubusercontent.com/u/1000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aslakhellesoy"><b>Aslak Hellesøy</b></a><br><sub>&#64;aslakhellesoy</sub></td>
-<td align="right"><b>824</b></td>
+<td align="right"><b>823</b></td>
 <td align="right">207</td>
 <td><sub>London, UK</sub></td>
 </tr>
@@ -2873,7 +2873,7 @@
 <tr>
 <td align="right">408</td>
 <td><a href="https://github.com/Integralist"><img src="https://avatars.githubusercontent.com/u/180050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Integralist"><b>Mark McDonnell</b></a><br><sub>&#64;Integralist</sub></td>
-<td align="right"><b>815</b></td>
+<td align="right"><b>816</b></td>
 <td align="right">166</td>
 <td><sub>London</sub></td>
 </tr>
@@ -3236,16 +3236,16 @@
 </tr>
 <tr>
 <td align="right">460</td>
-<td><a href="https://github.com/Hemsara"><img src="https://avatars.githubusercontent.com/u/79366878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hemsara"><b>Vehan Hemsara</b></a><br><sub>&#64;Hemsara</sub></td>
-<td align="right"><b>729</b></td>
-<td align="right">58</td>
+<td><a href="https://github.com/ljvmiranda921"><img src="https://avatars.githubusercontent.com/u/12949683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ljvmiranda921"><b>Lj V. Miranda</b></a><br><sub>&#64;ljvmiranda921</sub></td>
+<td align="right"><b>731</b></td>
+<td align="right">37</td>
 <td><sub>United Kingdom</sub></td>
 </tr>
 <tr>
 <td align="right">461</td>
-<td><a href="https://github.com/ljvmiranda921"><img src="https://avatars.githubusercontent.com/u/12949683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ljvmiranda921"><b>Lj V. Miranda</b></a><br><sub>&#64;ljvmiranda921</sub></td>
+<td><a href="https://github.com/Hemsara"><img src="https://avatars.githubusercontent.com/u/79366878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hemsara"><b>Vehan Hemsara</b></a><br><sub>&#64;Hemsara</sub></td>
 <td align="right"><b>729</b></td>
-<td align="right">37</td>
+<td align="right">58</td>
 <td><sub>United Kingdom</sub></td>
 </tr>
 <tr>
@@ -3601,7 +3601,7 @@
 <tr>
 <td align="right">512</td>
 <td><a href="https://github.com/usmanhalalit"><img src="https://avatars.githubusercontent.com/u/981039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/usmanhalalit"><b>Muhammad Usman</b></a><br><sub>&#64;usmanhalalit</sub></td>
-<td align="right"><b>673</b></td>
+<td align="right"><b>672</b></td>
 <td align="right">42</td>
 <td><sub>Reading, UK</sub></td>
 </tr>
@@ -3642,30 +3642,30 @@
 </tr>
 <tr>
 <td align="right">518</td>
+<td><a href="https://github.com/mattzcarey"><img src="https://avatars.githubusercontent.com/u/77928207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattzcarey"><b>Matt</b></a><br><sub>&#64;mattzcarey</sub></td>
+<td align="right"><b>663</b></td>
+<td align="right">120</td>
+<td><sub>London, UK</sub></td>
+</tr>
+<tr>
+<td align="right">519</td>
 <td><a href="https://github.com/RedTeamOperations"><img src="https://avatars.githubusercontent.com/u/48948361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RedTeamOperations"><b>CyberWarFare Labs</b></a><br><sub>&#64;RedTeamOperations</sub></td>
 <td align="right"><b>662</b></td>
 <td align="right">43</td>
 <td><sub>United Kingdom</sub></td>
 </tr>
 <tr>
-<td align="right">519</td>
+<td align="right">520</td>
 <td><a href="https://github.com/sheredom"><img src="https://avatars.githubusercontent.com/u/611171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sheredom"><b>Neil Henning</b></a><br><sub>&#64;sheredom</sub></td>
 <td align="right"><b>662</b></td>
 <td align="right">20</td>
 <td><sub>Scotland</sub></td>
 </tr>
 <tr>
-<td align="right">520</td>
+<td align="right">521</td>
 <td><a href="https://github.com/JujuAdams"><img src="https://avatars.githubusercontent.com/u/3970480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JujuAdams"><b>Juju Adams</b></a><br><sub>&#64;JujuAdams</sub></td>
 <td align="right"><b>661</b></td>
 <td align="right">193</td>
-<td><sub>London, UK</sub></td>
-</tr>
-<tr>
-<td align="right">521</td>
-<td><a href="https://github.com/mattzcarey"><img src="https://avatars.githubusercontent.com/u/77928207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattzcarey"><b>Matt</b></a><br><sub>&#64;mattzcarey</sub></td>
-<td align="right"><b>661</b></td>
-<td align="right">120</td>
 <td><sub>London, UK</sub></td>
 </tr>
 <tr>
@@ -4574,7 +4574,7 @@
 <tr>
 <td align="right">651</td>
 <td><a href="https://github.com/ZhengyaoJiang"><img src="https://avatars.githubusercontent.com/u/15139574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZhengyaoJiang"><b>Zhengyao Jiang</b></a><br><sub>&#64;ZhengyaoJiang</sub></td>
-<td align="right"><b>556</b></td>
+<td align="right"><b>557</b></td>
 <td align="right">63</td>
 <td><sub>London, UK</sub></td>
 </tr>
@@ -5231,24 +5231,24 @@
 </tr>
 <tr>
 <td align="right">745</td>
-<td><a href="https://github.com/JamieMason"><img src="https://avatars.githubusercontent.com/u/320492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamieMason"><b>Jamie Mason</b></a><br><sub>&#64;JamieMason</sub></td>
-<td align="right"><b>498</b></td>
-<td align="right">75</td>
-<td><sub>Leeds, United Kingdom</sub></td>
-</tr>
-<tr>
-<td align="right">746</td>
 <td><a href="https://github.com/anthonywilliams"><img src="https://avatars.githubusercontent.com/u/1382586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthonywilliams"><b>Anthony Williams</b></a><br><sub>&#64;anthonywilliams</sub></td>
 <td align="right"><b>498</b></td>
 <td align="right">18</td>
 <td><sub>Cornwall, UK</sub></td>
 </tr>
 <tr>
-<td align="right">747</td>
+<td align="right">746</td>
 <td><a href="https://github.com/neoeno"><img src="https://avatars.githubusercontent.com/u/1007202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neoeno"><b>Kay Lack</b></a><br><sub>&#64;neoeno</sub></td>
 <td align="right"><b>497</b></td>
 <td align="right">97</td>
 <td><sub>London, UK</sub></td>
+</tr>
+<tr>
+<td align="right">747</td>
+<td><a href="https://github.com/JamieMason"><img src="https://avatars.githubusercontent.com/u/320492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamieMason"><b>Jamie Mason</b></a><br><sub>&#64;JamieMason</sub></td>
+<td align="right"><b>497</b></td>
+<td align="right">75</td>
+<td><sub>Leeds, United Kingdom</sub></td>
 </tr>
 <tr>
 <td align="right">748</td>
@@ -5259,17 +5259,17 @@
 </tr>
 <tr>
 <td align="right">749</td>
-<td><a href="https://github.com/yschimke"><img src="https://avatars.githubusercontent.com/u/231923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yschimke"><b>Yuri Schimke</b></a><br><sub>&#64;yschimke</sub></td>
-<td align="right"><b>496</b></td>
-<td align="right">149</td>
-<td><sub>London</sub></td>
-</tr>
-<tr>
-<td align="right">750</td>
 <td><a href="https://github.com/ilayaperumalg"><img src="https://avatars.githubusercontent.com/u/151690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilayaperumalg"><b>Ilayaperumal Gopinathan</b></a><br><sub>&#64;ilayaperumalg</sub></td>
 <td align="right"><b>495</b></td>
 <td align="right">229</td>
 <td><sub>United Kingdom</sub></td>
+</tr>
+<tr>
+<td align="right">750</td>
+<td><a href="https://github.com/yschimke"><img src="https://avatars.githubusercontent.com/u/231923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yschimke"><b>Yuri Schimke</b></a><br><sub>&#64;yschimke</sub></td>
+<td align="right"><b>495</b></td>
+<td align="right">149</td>
+<td><sub>London</sub></td>
 </tr>
 <tr>
 <td align="right">751</td>
@@ -5497,52 +5497,52 @@
 </tr>
 <tr>
 <td align="right">783</td>
+<td><a href="https://github.com/awesomebytes"><img src="https://avatars.githubusercontent.com/u/1721716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awesomebytes"><b>Sam Pfeiffer</b></a><br><sub>&#64;awesomebytes</sub></td>
+<td align="right"><b>473</b></td>
+<td align="right">319</td>
+<td><sub>London</sub></td>
+</tr>
+<tr>
+<td align="right">784</td>
 <td><a href="https://github.com/ilya-klyuchnikov"><img src="https://avatars.githubusercontent.com/u/273180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilya-klyuchnikov"><b>ilya-klyuchnikov</b></a><br><sub>&#64;ilya-klyuchnikov</sub></td>
 <td align="right"><b>473</b></td>
 <td align="right">150</td>
 <td><sub>London</sub></td>
 </tr>
 <tr>
-<td align="right">784</td>
+<td align="right">785</td>
 <td><a href="https://github.com/weissi"><img src="https://avatars.githubusercontent.com/u/624238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weissi"><b>Johannes Weiss</b></a><br><sub>&#64;weissi</sub></td>
 <td align="right"><b>473</b></td>
 <td align="right">86</td>
 <td><sub>London, UK</sub></td>
 </tr>
 <tr>
-<td align="right">785</td>
+<td align="right">786</td>
 <td><a href="https://github.com/bgavran"><img src="https://avatars.githubusercontent.com/u/3183608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bgavran"><b>Bruno Gavranović</b></a><br><sub>&#64;bgavran</sub></td>
 <td align="right"><b>473</b></td>
 <td align="right">30</td>
 <td><sub>London, United Kingdom</sub></td>
 </tr>
 <tr>
-<td align="right">786</td>
+<td align="right">787</td>
 <td><a href="https://github.com/aslanides"><img src="https://avatars.githubusercontent.com/u/5697617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aslanides"><b>John Aslanides</b></a><br><sub>&#64;aslanides</sub></td>
 <td align="right"><b>473</b></td>
 <td align="right">21</td>
 <td><sub>London</sub></td>
 </tr>
 <tr>
-<td align="right">787</td>
+<td align="right">788</td>
 <td><a href="https://github.com/nerdyrodent"><img src="https://avatars.githubusercontent.com/u/74688049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nerdyrodent"><b>Nerdy Rodent</b></a><br><sub>&#64;nerdyrodent</sub></td>
 <td align="right"><b>473</b></td>
 <td align="right">16</td>
 <td><sub>UK</sub></td>
 </tr>
 <tr>
-<td align="right">788</td>
+<td align="right">789</td>
 <td><a href="https://github.com/enggen"><img src="https://avatars.githubusercontent.com/u/12904887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enggen"><b>Engen</b></a><br><sub>&#64;enggen</sub></td>
 <td align="right"><b>472</b></td>
 <td align="right">324</td>
 <td><sub>London, UK</sub></td>
-</tr>
-<tr>
-<td align="right">789</td>
-<td><a href="https://github.com/awesomebytes"><img src="https://avatars.githubusercontent.com/u/1721716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awesomebytes"><b>Sam Pfeiffer</b></a><br><sub>&#64;awesomebytes</sub></td>
-<td align="right"><b>472</b></td>
-<td align="right">319</td>
-<td><sub>London</sub></td>
 </tr>
 <tr>
 <td align="right">790</td>
@@ -5610,7 +5610,7 @@
 <tr>
 <td align="right">799</td>
 <td><a href="https://github.com/jasonkneen"><img src="https://avatars.githubusercontent.com/u/502002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasonkneen"><b>Jason Kneen</b></a><br><sub>&#64;jasonkneen</sub></td>
-<td align="right"><b>468</b></td>
+<td align="right"><b>467</b></td>
 <td align="right">779</td>
 <td><sub>Wiltshire, UK</sub></td>
 </tr>
@@ -6456,31 +6456,31 @@
 </tr>
 <tr>
 <td align="right">920</td>
+<td><a href="https://github.com/Jonty"><img src="https://avatars.githubusercontent.com/u/1553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jonty"><b>Jonty Wareing</b></a><br><sub>&#64;Jonty</sub></td>
+<td align="right"><b>412</b></td>
+<td align="right">174</td>
+<td><sub>London, UK</sub></td>
+</tr>
+<tr>
+<td align="right">921</td>
 <td><a href="https://github.com/HugoDF"><img src="https://avatars.githubusercontent.com/u/6459679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HugoDF"><b>Hugo</b></a><br><sub>&#64;HugoDF</sub></td>
 <td align="right"><b>412</b></td>
 <td align="right">150</td>
 <td><sub>London</sub></td>
 </tr>
 <tr>
-<td align="right">921</td>
+<td align="right">922</td>
 <td><a href="https://github.com/atzin-escandia"><img src="https://avatars.githubusercontent.com/u/77510953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atzin-escandia"><b>Atzin Escandia</b></a><br><sub>&#64;atzin-escandia</sub></td>
 <td align="right"><b>412</b></td>
 <td align="right">15</td>
 <td><sub>London, UK</sub></td>
 </tr>
 <tr>
-<td align="right">922</td>
+<td align="right">923</td>
 <td><a href="https://github.com/Ozz-Modding"><img src="https://avatars.githubusercontent.com/u/18017568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ozz-Modding"><b>Ozz</b></a><br><sub>&#64;Ozz-Modding</sub></td>
 <td align="right"><b>412</b></td>
 <td align="right">12</td>
 <td><sub>UK</sub></td>
-</tr>
-<tr>
-<td align="right">923</td>
-<td><a href="https://github.com/Jonty"><img src="https://avatars.githubusercontent.com/u/1553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jonty"><b>Jonty Wareing</b></a><br><sub>&#64;Jonty</sub></td>
-<td align="right"><b>411</b></td>
-<td align="right">174</td>
-<td><sub>London, UK</sub></td>
 </tr>
 <tr>
 <td align="right">924</td>
@@ -7029,7 +7029,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,922 attributed developers are tracked; the cutoff is 386 followers.
+- Organizations are excluded. 1,927 attributed developers are tracked; the cutoff is 386 followers.
 - **Location discovery:** term 0 of 192 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

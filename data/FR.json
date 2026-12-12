@@ -5,7 +5,7 @@
 "country": {"code":"FR","name":"France","slug":"france"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":7252,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":105,"candidates":148,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":195,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":7252,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":105,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":195,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQ_KVhA","name":"rtk","nameWithOwner":"rtk-ai/rtk","url":"https://github.com/rtk-ai/rtk","description":"CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies","stars":89597,"forks":5797,"primaryLanguage":"Rust","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-01-22T16:54:16Z","pushedAt":"2026-12-10T12:46:08Z","archived":false,"owner":{"login":"rtk-ai","name":"rtk-ai","type":"Organization","url":"https://github.com/rtk-ai","location":"France","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMjA2NzUyMQ==","name":"imgui","nameWithOwner":"ocornut/imgui","url":"https://github.com/ocornut/imgui","description":"Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies","stars":77469,"forks":12115,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2014-07-21T14:29:47Z","pushedAt":"2026-12-11T19:29:35Z","archived":false,"owner":{"login":"ocornut","name":"omar","type":"User","url":"https://github.com/ocornut","location":"Paris, France","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxNTgwMjI2Mw==","name":"ArduinoJson","nameWithOwner":"bblanchon/ArduinoJson","url":"https://github.com/bblanchon/ArduinoJson","description":"📟 JSON library for Arduino and embedded C++. Simple and efficient.","stars":7259,"forks":1172,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2014-01-10T15:54:52Z","pushedAt":"2026-11-19T09:35:44Z","archived":false,"owner":{"login":"bblanchon","name":"Benoît Blanchon","type":"User","url":"https://github.com/bblanchon","location":"France","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk1ODgzNTcwMw==","name":"wstunnel","nameWithOwner":"erebe/wstunnel","url":"https://github.com/erebe/wstunnel","description":"Tunnel all your traffic over Websocket or HTTP2 - Bypass firewalls/DPI - Static binary available","stars":7252,"forks":598,"primaryLanguage":"Rust","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2016-05-14T23:58:43Z","pushedAt":"2026-12-09T11:22:07Z","archived":false,"owner":{"login":"erebe","name":"Erèbe - Romain Gerard","type":"User","url":"https://github.com/erebe","location":"Paris","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-12"}
 ],
-"contentHash": "0edbf351d80a9e02",
-"updatedAt": "2026-12-12T03:14:53.627Z",
+"contentHash": "05bcebdd71ffa907",
+"updatedAt": "2026-12-12T18:45:12.676Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-12T03:14:53.627Z"
+"generatedAt": "2026-12-12T18:45:12.676Z"
 }

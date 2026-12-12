@@ -235,7 +235,7 @@
 <td align="right">31</td>
 <td><a href="https://github.com/hominsu"><img src="https://avatars.githubusercontent.com/u/14991225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hominsu"><b>Homing So</b></a><br><sub>&#64;hominsu</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><sub>Taipa, Macau</sub></td>
 </tr>
 <tr>
@@ -1271,7 +1271,7 @@
 <td align="right">179</td>
 <td><a href="https://github.com/YuSekai"><img src="https://avatars.githubusercontent.com/u/20693131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YuSekai"><b>YU JUNJIE</b></a><br><sub>&#64;YuSekai</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><sub>macao</sub></td>
 </tr>
 <tr>

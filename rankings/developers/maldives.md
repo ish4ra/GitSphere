@@ -305,7 +305,7 @@
 <td align="right">41</td>
 <td><a href="https://github.com/maaldheefee"><img src="https://avatars.githubusercontent.com/u/16198035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maaldheefee"><b>Hassaan Abdul Razzaq</b></a><br><sub>&#64;maaldheefee</sub></td>
 <td align="right"><b>29</b></td>
-<td align="right">25</td>
+<td align="right">28</td>
 <td><sub>Veymandoo, Maldives</sub></td>
 </tr>
 <tr>
@@ -618,30 +618,30 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/n-elmasry"><img src="https://avatars.githubusercontent.com/u/106111307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n-elmasry"><b>n-elmasry</b></a><br><sub>&#64;n-elmasry</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">25</td>
+<td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/leewan-09"><img src="https://avatars.githubusercontent.com/u/60838584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leewan-09"><b>Leewan</b></a><br><sub>&#64;leewan-09</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">8</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/aliaafee"><img src="https://avatars.githubusercontent.com/u/25876409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliaafee"><b>Ali Aafee</b></a><br><sub>&#64;aliaafee</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">56</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/naifmhd"><img src="https://avatars.githubusercontent.com/u/13846414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naifmhd"><b>Naif Mohamed</b></a><br><sub>&#64;naifmhd</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">47</td>
-<td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><a href="https://github.com/n-elmasry"><img src="https://avatars.githubusercontent.com/u/106111307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n-elmasry"><b>n-elmasry</b></a><br><sub>&#64;n-elmasry</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">25</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -893,7 +893,7 @@
 <td align="right">125</td>
 <td><a href="https://github.com/adhhamofficial"><img src="https://avatars.githubusercontent.com/u/32795085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adhhamofficial"><b>adhham</b></a><br><sub>&#64;adhhamofficial</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -1479,17 +1479,17 @@
 </tr>
 <tr>
 <td align="right">209</td>
+<td><a href="https://github.com/Ubaidhullah"><img src="https://avatars.githubusercontent.com/u/50635773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ubaidhullah"><b>Ubaidhullah</b></a><br><sub>&#64;Ubaidhullah</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">27</td>
+<td><sub>Male&#39;, Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">210</td>
 <td><a href="https://github.com/kit-died"><img src="https://avatars.githubusercontent.com/u/10606447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kit-died"><b>kit</b></a><br><sub>&#64;kit-died</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">26</td>
 <td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">210</td>
-<td><a href="https://github.com/Ubaidhullah"><img src="https://avatars.githubusercontent.com/u/50635773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ubaidhullah"><b>Ubaidhullah</b></a><br><sub>&#64;Ubaidhullah</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">26</td>
-<td><sub>Male&#39;, Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">211</td>

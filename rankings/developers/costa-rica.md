@@ -205,17 +205,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/skylartaylor"><img src="https://avatars.githubusercontent.com/u/26588250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skylartaylor"><b>skylar taylor</b></a><br><sub>&#64;skylartaylor</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">40</td>
+<td><sub>costa rica</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/Arikatsu"><img src="https://avatars.githubusercontent.com/u/104459145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arikatsu"><b>Scald</b></a><br><sub>&#64;Arikatsu</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">33</td>
 <td><sub>Andromeda</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/skylartaylor"><img src="https://avatars.githubusercontent.com/u/26588250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skylartaylor"><b>skylar taylor</b></a><br><sub>&#64;skylartaylor</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">40</td>
-<td><sub>costa rica</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -1115,37 +1115,37 @@
 </tr>
 <tr>
 <td align="right">157</td>
-<td><a href="https://github.com/stevengpa"><img src="https://avatars.githubusercontent.com/u/10041338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevengpa"><b>Steven Pérez Alfaro</b></a><br><sub>&#64;stevengpa</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">205</td>
-<td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">158</td>
 <td><a href="https://github.com/Davidcreador"><img src="https://avatars.githubusercontent.com/u/5652913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Davidcreador"><b>David Pastor</b></a><br><sub>&#64;Davidcreador</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">114</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">159</td>
+<td align="right">158</td>
 <td><a href="https://github.com/kevinblanco"><img src="https://avatars.githubusercontent.com/u/1458238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinblanco"><b>Kevin Blanco</b></a><br><sub>&#64;kevinblanco</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">55</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">160</td>
+<td align="right">159</td>
 <td><a href="https://github.com/andresromerodev"><img src="https://avatars.githubusercontent.com/u/22283177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresromerodev"><b>Andrés Romero</b></a><br><sub>&#64;andresromerodev</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">30</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">161</td>
+<td align="right">160</td>
 <td><a href="https://github.com/mejorandro"><img src="https://avatars.githubusercontent.com/u/14363102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mejorandro"><b>Alejandro Bermúdez Vargas</b></a><br><sub>&#64;mejorandro</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">20</td>
+<td><sub>Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">161</td>
+<td><a href="https://github.com/stevengpa"><img src="https://avatars.githubusercontent.com/u/10041338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevengpa"><b>Steven Pérez Alfaro</b></a><br><sub>&#64;stevengpa</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">205</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>

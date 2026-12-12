@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 05 Dec 2026 | <a href="../../data/contributors/KN.json">JSON</a> |
+| 🟡 Provisional | **18** | 05 Dec 2026 | <a href="../../data/contributors/KN.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Allisterh"><img src="https://avatars.githubusercontent.com/u/21012392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Allisterh"><b>Allister Hodge</b></a><br><sub>&#64;Allisterh · 64 followers</sub></td>
+<td><a href="https://github.com/Allisterh"><img src="https://avatars.githubusercontent.com/u/21012392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Allisterh"><b>Allister Hodge</b></a><br><sub>&#64;Allisterh · 66 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -97,6 +97,15 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/VYO-Labs"><img src="https://avatars.githubusercontent.com/u/248640255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VYO-Labs"><b>VALYGO</b></a><br><sub>&#64;VYO-Labs · 0 followers</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">14</td>
+<td align="right">10</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/GabriellaLaPlace"><img src="https://avatars.githubusercontent.com/u/43936566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GabriellaLaPlace"><b>Gabriella LaPlace</b></a><br><sub>&#64;GabriellaLaPlace · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
@@ -105,7 +114,16 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
+<td><a href="https://github.com/mynymbox"><img src="https://avatars.githubusercontent.com/u/182702415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mynymbox"><b>Mynymbox</b></a><br><sub>&#64;mynymbox · 1 followers</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/PatcharaGun"><img src="https://avatars.githubusercontent.com/u/51184745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PatcharaGun"><b>Little</b></a><br><sub>&#64;PatcharaGun · 3 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
@@ -114,7 +132,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">13</td>
 <td><a href="https://github.com/cryptodeposit"><img src="https://avatars.githubusercontent.com/u/272075982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cryptodeposit"><b>CryptoDeposit</b></a><br><sub>&#64;cryptodeposit · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
@@ -123,7 +141,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">14</td>
 <td><a href="https://github.com/lgayc"><img src="https://avatars.githubusercontent.com/u/15094938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lgayc"><b>Luis Gay Caraballo</b></a><br><sub>&#64;lgayc · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -132,7 +150,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">15</td>
 <td><a href="https://github.com/VeniGroup"><img src="https://avatars.githubusercontent.com/u/97454478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VeniGroup"><b>VeniGroup Holdings</b></a><br><sub>&#64;VeniGroup · 6 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -141,7 +159,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">16</td>
 <td><a href="https://github.com/tbxcorp"><img src="https://avatars.githubusercontent.com/u/273403764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tbxcorp"><b>TBX&#95;admin</b></a><br><sub>&#64;tbxcorp · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -150,7 +168,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">17</td>
 <td><a href="https://github.com/aba443"><img src="https://avatars.githubusercontent.com/u/105154355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aba443"><b>aba443</b></a><br><sub>&#64;aba443 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -159,7 +177,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">18</td>
 <td><a href="https://github.com/michaelcantrell23"><img src="https://avatars.githubusercontent.com/u/336490107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelcantrell23"><b>michaelcantrell23</b></a><br><sub>&#64;michaelcantrell23 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -174,10 +192,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 50 of 50 discovered developers (0 awaiting measurement).
+- **Measured:** 53 of 58 discovered developers (5 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 21 of 47 in round 1.
+- **Location discovery:** term 23 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

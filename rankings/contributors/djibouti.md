@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **78** | 22 Nov 2026 | <a href="../../data/contributors/DJ.json">JSON</a> |
+| 🟠 Stale | **79** | 22 Nov 2026 | <a href="../../data/contributors/DJ.json">JSON</a> |
 
 </div>
 
@@ -709,7 +709,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/leesaiid"><img src="https://avatars.githubusercontent.com/u/39569498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leesaiid"><b>Abdourahman Said</b></a><br><sub>&#64;leesaiid · 0 followers</sub></td>
+<td><a href="https://github.com/johnantonymti-code"><img src="https://avatars.githubusercontent.com/u/250992145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnantonymti-code"><b>Mti Logistics</b></a><br><sub>&#64;johnantonymti-code · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -718,6 +718,15 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><a href="https://github.com/leesaiid"><img src="https://avatars.githubusercontent.com/u/39569498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leesaiid"><b>Abdourahman Said</b></a><br><sub>&#64;leesaiid · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/said-abdo"><img src="https://avatars.githubusercontent.com/u/9466348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/said-abdo"><b>Said Abdourahman</b></a><br><sub>&#64;said-abdo · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -732,7 +741,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 179 of 203 discovered developers (24 awaiting measurement).
+- **Measured:** 182 of 203 discovered developers (21 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 22 of 37 in round 1.

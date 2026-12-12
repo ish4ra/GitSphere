@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/rockcesar"><img src="https://avatars.githubusercontent.com/u/5984401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rockcesar"><b>César Cordero Rodríguez</b></a><br><sub>&#64;rockcesar</sub></td>
-<td align="right"><b>144</b></td>
+<td align="right"><b>143</b></td>
 <td align="right">42</td>
 <td><sub>Maracaibo</sub></td>
 </tr>

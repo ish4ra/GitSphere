@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/RS.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/RS.json">JSON</a> |
 
 </div>
 
@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/umpirsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umpirsky/country-list"><b>umpirsky/country-list</b></a><br><sub>:globe&#95;with&#95;meridians: List of all countries with names and ISO 3166-1 codes in all languages and data formats.</sub></td>
 <td align="right"><b>5,253</b></td>
-<td align="right">1,512</td>
+<td align="right">1,511</td>
 <td>HTML</td>
 </tr>
 <tr>

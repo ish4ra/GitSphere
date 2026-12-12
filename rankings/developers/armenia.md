@@ -1381,17 +1381,17 @@
 </tr>
 <tr>
 <td align="right">195</td>
-<td><a href="https://github.com/codesnik"><img src="https://avatars.githubusercontent.com/u/4512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codesnik"><b>Alexey Trofimenko</b></a><br><sub>&#64;codesnik</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">0</td>
-<td><sub>Yerevan</sub></td>
-</tr>
-<tr>
-<td align="right">196</td>
 <td><a href="https://github.com/ArtMin96"><img src="https://avatars.githubusercontent.com/u/29732308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArtMin96"><b>Arthur Minasyan</b></a><br><sub>&#64;ArtMin96</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">73</td>
 <td><sub>Yerevan, Armenia</sub></td>
+</tr>
+<tr>
+<td align="right">196</td>
+<td><a href="https://github.com/codesnik"><img src="https://avatars.githubusercontent.com/u/4512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codesnik"><b>Alexey Trofimenko</b></a><br><sub>&#64;codesnik</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">72</td>
+<td><sub>Yerevan</sub></td>
 </tr>
 <tr>
 <td align="right">197</td>
@@ -2284,17 +2284,17 @@
 </tr>
 <tr>
 <td align="right">324</td>
+<td><a href="https://github.com/mrajaeim"><img src="https://avatars.githubusercontent.com/u/58975355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrajaeim"><b>Mohammad Rajaei Monfared</b></a><br><sub>&#64;mrajaeim</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">34</td>
+<td><sub>Yerevan, Armenia</sub></td>
+</tr>
+<tr>
+<td align="right">325</td>
 <td><a href="https://github.com/gev2002"><img src="https://avatars.githubusercontent.com/u/132675591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gev2002"><b>Gevorg</b></a><br><sub>&#64;gev2002</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Armenia</sub></td>
-</tr>
-<tr>
-<td align="right">325</td>
-<td><a href="https://github.com/mrajaeim"><img src="https://avatars.githubusercontent.com/u/58975355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrajaeim"><b>Mohammad Rajaei Monfared</b></a><br><sub>&#64;mrajaeim</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">0</td>
-<td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">326</td>

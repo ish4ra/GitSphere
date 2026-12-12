@@ -43,21 +43,21 @@
 </tr>
 <tr>
 <td align="right">3</td>
+<td><a href="https://github.com/Seityl"><img src="https://avatars.githubusercontent.com/u/153787001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seityl"><b>Jeriel Francis</b></a><br><sub>&#64;Seityl · 0 followers</sub></td>
+<td align="right"><b>263</b></td>
+<td align="right">122</td>
+<td align="right">67</td>
+<td align="right">0</td>
+<td align="right">72</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/dpnmw"><img src="https://avatars.githubusercontent.com/u/207509156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpnmw"><b>DPN MW</b></a><br><sub>&#64;dpnmw · 0 followers</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">253</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/Seityl"><img src="https://avatars.githubusercontent.com/u/153787001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seityl"><b>Jeriel Francis</b></a><br><sub>&#64;Seityl · 0 followers</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">117</td>
-<td align="right">57</td>
-<td align="right">0</td>
-<td align="right">63</td>
 </tr>
 <tr>
 <td align="right">5</td>

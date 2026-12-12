@@ -143,7 +143,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/rscoopcur"><img src="https://avatars.githubusercontent.com/u/65142924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rscoopcur"><b>Richard Scoop</b></a><br><sub>&#64;rscoopcur · 13 followers</sub></td>
-<td align="right"><b>19</b></td>
+<td align="right"><b>18</b></td>
 <td align="right">7</td>
 <td align="right">3</td>
 <td align="right">0</td>
@@ -170,8 +170,8 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/05v"><img src="https://avatars.githubusercontent.com/u/64431087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/05v"><b>Vlad Verheij</b></a><br><sub>&#64;05v · 3 followers</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">11</td>
+<td align="right"><b>11</b></td>
+<td align="right">7</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>

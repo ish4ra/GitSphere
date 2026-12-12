@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/PH.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/PH.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/pageman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pageman/sutskever-30-implementations"><b>pageman/sutskever-30-implementations</b></a><br><sub>Sutskever 30 implementations inspired by https://papercode.vercel.app/ &#124; For Agents, use https://github.com/pageman/Sut…</sub></td>
-<td align="right"><b>5,223</b></td>
+<td align="right"><b>5,222</b></td>
 <td align="right">667</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/audreyfeldroy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/audreyfeldroy/cookiecutter-pypackage"><b>audreyfeldroy/cookiecutter-pypackage</b></a><br><sub>Cookiecutter template for a Python package.</sub></td>
-<td align="right"><b>4,603</b></td>
+<td align="right"><b>4,605</b></td>
 <td align="right">1,781</td>
 <td>Python</td>
 </tr>

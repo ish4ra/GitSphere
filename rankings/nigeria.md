@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/NG.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/NG.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/appcypher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appcypher/awesome-wasm-langs"><b>appcypher/awesome-wasm-langs</b></a><br><sub>😎 A curated list of languages that compile directly to or have their VMs in WebAssembly</sub></td>
-<td align="right"><b>4,455</b></td>
+<td align="right"><b>4,454</b></td>
 <td align="right">221</td>
 <td>—</td>
 </tr>

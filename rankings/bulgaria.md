@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/BG.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/BG.json">JSON</a> |
 
 </div>
 
@@ -101,14 +101,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/vakata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vakata/jstree"><b>vakata/jstree</b></a><br><sub>jquery tree plugin</sub></td>
-<td align="right"><b>5,176</b></td>
+<td align="right"><b>5,177</b></td>
 <td align="right">1,355</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/radzenhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/radzenhq/radzen-blazor"><b>radzenhq/radzen-blazor</b></a><br><sub>Radzen Blazor is the most sophisticated free UI component library for Blazor: 155+ native components including DataGrid…</sub></td>
-<td align="right"><b>4,394</b></td>
+<td><img src="https://github.com/radzenhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/radzenhq/radzen-blazor"><b>radzenhq/radzen-blazor</b></a><br><sub>Radzen Blazor is the most sophisticated free UI component library for Blazor: 160+ native components including DataGrid…</sub></td>
+<td align="right"><b>4,398</b></td>
 <td align="right">965</td>
 <td>C#</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/GE.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/GE.json">JSON</a> |
 
 </div>
 
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/gokadzev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokadzev/Musify"><b>gokadzev/Musify</b></a><br><sub>Unlock the full potential of music: Stream effortlessly with one app!</sub></td>
-<td align="right"><b>4,538</b></td>
-<td align="right">448</td>
+<td align="right"><b>4,561</b></td>
+<td align="right">453</td>
 <td>Dart</td>
 </tr>
 <tr>

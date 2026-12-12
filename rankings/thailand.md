@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/TH.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/TH.json">JSON</a> |
 
 </div>
 
@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/astro-paper"><b>satnaing/astro-paper</b></a><br><sub>A minimal, accessible and SEO-friendly Astro blog theme.</sub></td>
-<td align="right"><b>5,243</b></td>
-<td align="right">1,144</td>
+<td align="right"><b>5,249</b></td>
+<td align="right">1,145</td>
 <td>Astro</td>
 </tr>
 <tr>

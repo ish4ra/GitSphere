@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **25** | 04 Dec 2026 | <a href="../../data/developers/AI.json">JSON</a> |
+| 🟢 Published | **25** | 06 Dec 2026 | <a href="../../data/developers/AI.json">JSON</a> |
 
 </div>
 

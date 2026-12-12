@@ -5,7 +5,7 @@
 "country": {"code":"IR","name":"Iran","slug":"iran"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":351,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":159,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":351,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":159,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOMS9a5A","name":"ab-download-manager","nameWithOwner":"amir1376/ab-download-manager","url":"https://github.com/amir1376/ab-download-manager","description":"A Download Manager that speeds up your downloads","stars":19827,"forks":1056,"primaryLanguage":"Kotlin","license":{"spdxId":"Apache-2.0"},"createdAt":"2024-07-07T03:56:25Z","pushedAt":"2026-12-11T10:23:41Z","archived":false,"owner":{"login":"amir1376","name":"AmirHossein Abdolmotallebi","type":"User","url":"https://github.com/amir1376","location":"Iran, Behbahan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzMDM4MDI1ODg=","name":"MHDDoS","nameWithOwner":"MatrixTM/MHDDoS","url":"https://github.com/MatrixTM/MHDDoS","description":"Best DDoS Attack Script Python3, (Cyber / DDos) Attack With 60 Methods","stars":17144,"forks":3663,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2020-10-13T19:02:46Z","pushedAt":"2026-12-01T10:05:21Z","archived":false,"owner":{"login":"MatrixTM","name":"Matrix Team","type":"Organization","url":"https://github.com/MatrixTM","location":"Iran","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOSS7IiQ","name":"teleMirror","nameWithOwner":"ircfspace/teleMirror","url":"https://github.com/ircfspace/teleMirror","description":"A simple desktop client for viewing Telegram channels, specifically designed for complex filtering environments like Iran","stars":355,"forks":60,"primaryLanguage":"JavaScript","license":null,"createdAt":"2026-05-03T07:19:00Z","pushedAt":"2026-06-07T04:07:03Z","archived":false,"owner":{"login":"ircfspace","name":"IRCF","type":"User","url":"https://github.com/ircfspace","location":"Iran","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
   {"rank":100,"id":"R_kgDONROlbA","name":"DevWinUI","nameWithOwner":"ghost1372/DevWinUI","url":"https://github.com/ghost1372/DevWinUI","description":"DevWinUI is a collection of useful classes, controls, styles, and codes for WinUI 3. Create a WinUI app in less than a minute with the built-in project templat…","stars":351,"forks":37,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2024-11-18T16:32:10Z","pushedAt":"2026-12-10T12:44:24Z","archived":false,"owner":{"login":"ghost1372","name":"Mahdi Hosseini","type":"User","url":"https://github.com/ghost1372","location":"Qeydar, Iran","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-10"}
 ],
-"contentHash": "a296ac4271aa7e24",
-"updatedAt": "2026-12-12T03:14:53.627Z",
+"contentHash": "b19d69216d0b3acc",
+"updatedAt": "2026-12-12T18:45:12.676Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-12T03:14:53.627Z"
+"generatedAt": "2026-12-12T18:45:12.676Z"
 }

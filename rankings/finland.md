@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/FI.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/FI.json">JSON</a> |
 
 </div>
 
@@ -221,20 +221,20 @@
 <td align="right">29</td>
 <td><img src="https://github.com/dherault.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dherault/serverless-offline"><b>dherault/serverless-offline</b></a><br><sub>Emulate AWS λ and API Gateway locally when developing your Serverless project</sub></td>
 <td align="right"><b>5,262</b></td>
-<td align="right">807</td>
+<td align="right">806</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/szabodanika.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szabodanika/microbin"><b>szabodanika/microbin</b></a><br><sub>A secure, configurable file-sharing and URL shortening web app written in Rust.</sub></td>
-<td align="right"><b>4,674</b></td>
+<td align="right"><b>4,675</b></td>
 <td align="right">332</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/tapio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tapio/live-server"><b>tapio/live-server</b></a><br><sub>A simple development http server with live reload capability.</sub></td>
-<td align="right"><b>4,571</b></td>
+<td align="right"><b>4,570</b></td>
 <td align="right">488</td>
 <td>JavaScript</td>
 </tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/pojala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pojala/electrino"><b>pojala/electrino</b></a><br><sub>Desktop runtime for apps built on web technologies, using the system&#39;s own web browser engine</sub></td>
-<td align="right"><b>4,390</b></td>
+<td align="right"><b>4,389</b></td>
 <td align="right">97</td>
 <td>C#</td>
 </tr>
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/buttercup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/buttercup/buttercup-desktop"><b>buttercup/buttercup-desktop</b></a> <sub>archived</sub><br><sub>:key: Cross-Platform Passwords &amp; Secrets Vault</sub></td>
-<td align="right"><b>4,374</b></td>
+<td align="right"><b>4,373</b></td>
 <td align="right">340</td>
 <td>TypeScript</td>
 </tr>

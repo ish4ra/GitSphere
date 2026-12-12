@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/ZA.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/ZA.json">JSON</a> |
 
 </div>
 
@@ -52,21 +52,21 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/mitchellkrogza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker"><b>mitchellkrogza/nginx-ultimate-bad-bot-blocker</b></a><br><sub>Nginx Block Bad Bots, Spam Referrer Blocker, Vulnerability Scanners, User-Agents, Malware, Adware, Ransomware, Maliciou…</sub></td>
-<td align="right"><b>4,876</b></td>
+<td align="right"><b>4,883</b></td>
 <td align="right">531</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/FilledStacks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FilledStacks/flutter-tutorials"><b>FilledStacks/flutter-tutorials</b></a><br><sub>The repo contains the source code for all the tutorials on the FilledStacks Youtube channel.</sub></td>
-<td align="right"><b>4,764</b></td>
-<td align="right">1,688</td>
+<td align="right"><b>4,762</b></td>
+<td align="right">1,685</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Adblock4limbo"><b>limbopro/Adblock4limbo</b></a><br><sub>毒奶去网页广告计划用户脚本 For Quantumult X &amp; Surge &amp; Shadowrocket &amp; Loon &amp; Stash &amp; 油猴 ；1.导航 2.通过 JS/CSS 移除特定网站网页广告 —— 搜索引擎（Bing/Goo…</sub></td>
-<td align="right"><b>4,602</b></td>
+<td align="right"><b>4,604</b></td>
 <td align="right">239</td>
 <td>JavaScript</td>
 </tr>

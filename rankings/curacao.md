@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 09 Dec 2026 | <a href="../data/CW.json">JSON</a> |
+| 🟡 Provisional | **5** | 10 Dec 2026 | <a href="../data/CW.json">JSON</a> |
 
 </div>
 
@@ -49,6 +49,13 @@
 <td align="right">16</td>
 <td>ASP</td>
 </tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/schroef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schroef/Extra-Image-List"><b>schroef/Extra-Image-List</b></a><br><sub>Adds a panel for easier texture selection in the UV editor</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">7</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -57,7 +64,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 91 stars; 4 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 77 stars; 5 attributed candidates are tracked.
 - 59 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 06 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

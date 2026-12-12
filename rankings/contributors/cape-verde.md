@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **125** | 22 Nov 2026 | <a href="../../data/contributors/CV.json">JSON</a> |
+| 🟠 Stale | **126** | 22 Nov 2026 | <a href="../../data/contributors/CV.json">JSON</a> |
 
 </div>
 
@@ -1132,7 +1132,7 @@
 </tr>
 <tr>
 <td align="right">124</td>
-<td><a href="https://github.com/Jair-Mendes"><img src="https://avatars.githubusercontent.com/u/24796834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jair-Mendes"><b>Jair Mendes</b></a><br><sub>&#64;Jair-Mendes · 0 followers</sub></td>
+<td><a href="https://github.com/AugustoGugu94"><img src="https://avatars.githubusercontent.com/u/32389483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AugustoGugu94"><b>Augusto Correia</b></a><br><sub>&#64;AugustoGugu94 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1141,6 +1141,15 @@
 </tr>
 <tr>
 <td align="right">125</td>
+<td><a href="https://github.com/Jair-Mendes"><img src="https://avatars.githubusercontent.com/u/24796834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jair-Mendes"><b>Jair Mendes</b></a><br><sub>&#64;Jair-Mendes · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">126</td>
 <td><a href="https://github.com/nunomelo98"><img src="https://avatars.githubusercontent.com/u/67382746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nunomelo98"><b>Nuno Melo</b></a><br><sub>&#64;nunomelo98 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1155,7 +1164,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 182 of 437 discovered developers (255 awaiting measurement).
+- **Measured:** 185 of 437 discovered developers (252 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 20 of 120 in round 1.

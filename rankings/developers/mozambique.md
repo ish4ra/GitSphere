@@ -107,16 +107,16 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/estevaosimao"><img src="https://avatars.githubusercontent.com/u/196484571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/estevaosimao"><b>Estevão Simão</b></a><br><sub>&#64;estevaosimao</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">18</td>
+<td><a href="https://github.com/americo"><img src="https://avatars.githubusercontent.com/u/62674418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/americo"><b>Américo Júnior</b></a><br><sub>&#64;americo</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">61</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/americo"><img src="https://avatars.githubusercontent.com/u/62674418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/americo"><b>Américo Júnior</b></a><br><sub>&#64;americo</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">61</td>
+<td><a href="https://github.com/estevaosimao"><img src="https://avatars.githubusercontent.com/u/196484571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/estevaosimao"><b>Estevão Simão</b></a><br><sub>&#64;estevaosimao</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">18</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>

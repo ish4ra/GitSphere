@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **43** | 09 Dec 2026 | <a href="../data/LB.json">JSON</a> |
+| 🟡 Provisional | **46** | 10 Dec 2026 | <a href="../data/LB.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/anasty17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anasty17/mirror-leech-telegram-bot"><b>anasty17/mirror-leech-telegram-bot</b></a><br><sub>Official Repository: Telegram bot which can download direct links, torrents, nzb, google drive, telegram document, any…</sub></td>
-<td align="right"><b>4,385</b></td>
-<td align="right">5,136</td>
+<td align="right"><b>4,387</b></td>
+<td align="right">5,134</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/V-i-x-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V-i-x-x/Offsec-Certification-Resources"><b>V-i-x-x/Offsec-Certification-Resources</b></a><br><sub>Learning resources and external resources to help you prepare for your offsec certifications</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">16</td>
 <td>PowerShell</td>
 </tr>
@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/shahednasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahednasser/medusa-marketplace"><b>shahednasser/medusa-marketplace</b></a><br><sub>Create a Marketplace with Medusa</sub></td>
-<td align="right"><b>89</b></td>
+<td align="right"><b>90</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
 </tr>
@@ -322,6 +322,27 @@
 <td align="right">27</td>
 <td>C</td>
 </tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/Kaakati.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kaakati/VIPER-Module-Generator"><b>Kaakati/VIPER-Module-Generator</b></a><br><sub>A Swift 4.2 VIPER Module Boilerplate Generator with predefined functions and a BaseViewProtocol.</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">11</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/MrPancakes39.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrPancakes39/Desmos-Offline-Mode"><b>MrPancakes39/Desmos-Offline-Mode</b></a></td>
+<td align="right"><b>77</b></td>
+<td align="right">7</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/YasserShkeir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserShkeir/django-safe-migrations"><b>YasserShkeir/django-safe-migrations</b></a><br><sub>Static analysis for Django migrations that catches table locks, rewrites and risky operations before deploy.</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -330,8 +351,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 79 stars; 43 attributed candidates are tracked.
-- 65 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 76 stars; 46 attributed candidates are tracked.
+- 37 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

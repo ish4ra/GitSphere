@@ -618,17 +618,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/Douglas-i"><img src="https://avatars.githubusercontent.com/u/73123431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Douglas-i"><b>Douglas Hernández</b></a><br><sub>&#64;Douglas-i</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">34</td>
+<td><sub>Masaya, Nicaragua</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/allnrvao"><img src="https://avatars.githubusercontent.com/u/169003784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allnrvao"><b>Allan R. Acuña</b></a><br><sub>&#64;allnrvao</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">33</td>
 <td><sub>Nicaragua</sub></td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><a href="https://github.com/Douglas-i"><img src="https://avatars.githubusercontent.com/u/73123431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Douglas-i"><b>Douglas Hernández</b></a><br><sub>&#64;Douglas-i</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">33</td>
-<td><sub>Masaya, Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>

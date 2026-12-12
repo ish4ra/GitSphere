@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 09 Dec 2026 | <a href="../data/VA.json">JSON</a> |
+| 🟡 Provisional | **1** | 12 Dec 2026 | <a href="../data/VA.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/Liturgical-Calendar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI"><b>Liturgical-Calendar/LiturgicalCalendarAPI</b></a><br><sub>A PHP script / API endpoint that will generate the Roman Catholic liturgical calendar for any given year, calculating t…</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">36</td>
+<td align="right"><b>114</b></td>
+<td align="right">37</td>
 <td>PHP</td>
 </tr>
 </tbody>
@@ -36,7 +36,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 112 stars; 1 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 114 stars; 1 attributed candidates are tracked.
 - 51 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 10 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

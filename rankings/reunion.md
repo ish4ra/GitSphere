@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 09 Dec 2026 | <a href="../data/RE.json">JSON</a> |
+| 🟡 Provisional | **9** | 10 Dec 2026 | <a href="../data/RE.json">JSON</a> |
 
 </div>
 
@@ -53,7 +53,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/Stirito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stirito/N8N_Workflow_Template"><b>Stirito/N8N&#95;Workflow&#95;Template</b></a><br><sub>Mes Template d&#39;Agent IA et de Workflow N8N Téléchargeable</sub></td>
 <td align="right"><b>115</b></td>
-<td align="right">51</td>
+<td align="right">50</td>
 <td>—</td>
 </tr>
 <tr>

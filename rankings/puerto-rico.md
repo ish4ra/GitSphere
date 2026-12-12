@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **68** | 09 Dec 2026 | <a href="../data/PR.json">JSON</a> |
+| 🟡 Provisional | **69** | 10 Dec 2026 | <a href="../data/PR.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/sodiray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sodiray/radash"><b>sodiray/radash</b></a><br><sub>Functional utility library - modern, simple, typed, powerful</sub></td>
-<td align="right"><b>4,828</b></td>
+<td align="right"><b>4,829</b></td>
 <td align="right">201</td>
 <td>TypeScript</td>
 </tr>
@@ -497,6 +497,13 @@
 <td align="right">9</td>
 <td>Clojure</td>
 </tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/kryonetty"><b>EsotericSoftware/kryonetty</b></a><br><sub>Client/server library for Java, based on Netty and Kryo</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">20</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -505,7 +512,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 82 stars; 68 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 77 stars; 69 attributed candidates are tracked.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

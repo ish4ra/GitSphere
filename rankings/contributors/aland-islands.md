@@ -62,11 +62,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/JerryMalmstrom"><img src="https://avatars.githubusercontent.com/u/22030707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JerryMalmstrom"><b>Jerry Malmström</b></a><br><sub>&#64;JerryMalmstrom · 3 followers</sub></td>
-<td align="right"><b>626</b></td>
+<td align="right"><b>627</b></td>
 <td align="right">315</td>
 <td align="right">90</td>
 <td align="right">85</td>
-<td align="right">132</td>
+<td align="right">133</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -88,21 +88,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/fannielf"><img src="https://avatars.githubusercontent.com/u/180291451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fannielf"><b>Fanni Vesanen</b></a><br><sub>&#64;fannielf · 9 followers</sub></td>
-<td align="right"><b>350</b></td>
-<td align="right">243</td>
-<td align="right">38</td>
-<td align="right">20</td>
-<td align="right">47</td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/pheimdah"><img src="https://avatars.githubusercontent.com/u/10982192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pheimdah"><b>Patrik Heimdahl</b></a><br><sub>&#64;pheimdah · 3 followers</sub></td>
 <td align="right"><b>346</b></td>
 <td align="right">346</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/fannielf"><img src="https://avatars.githubusercontent.com/u/180291451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fannielf"><b>Fanni Vesanen</b></a><br><sub>&#64;fannielf · 9 followers</sub></td>
+<td align="right"><b>318</b></td>
+<td align="right">215</td>
+<td align="right">36</td>
+<td align="right">19</td>
+<td align="right">46</td>
 </tr>
 <tr>
 <td align="right">10</td>

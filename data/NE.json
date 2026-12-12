@@ -3,12 +3,14 @@
 "mode": "repositories",
 "methodologyVersion": "1.0.0",
 "country": {"code":"NE","name":"Niger","slug":"niger"},
-"status": "building",
+"status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":98,"candidates":0,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":65,"unresolved":0},"exhaustive":false},
-"repositories": [],
-"contentHash": "72c8c22502cf5b4a",
-"updatedAt": "2026-12-10T03:40:45.459Z",
-"verifiedOn": null,
-"generatedAt": "2026-12-10T03:40:45.459Z"
+"coverage": {"basis":"partial","cutoffStars":77,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":98,"candidates":1,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":65,"unresolved":0},"exhaustive":false},
+"repositories": [
+  {"rank":1,"id":"R_kgDOOnQ8Wg","name":"d4rt","nameWithOwner":"kodjodevf/d4rt","url":"https://github.com/kodjodevf/d4rt","description":"An interpreter and runtime for the Dart language","stars":77,"forks":10,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2025-05-09T14:56:50Z","pushedAt":"2026-10-21T12:35:37Z","archived":false,"owner":{"login":"kodjodevf","name":"Moustapha Kodjo Amadou","type":"User","url":"https://github.com/kodjodevf","location":"Niamey,Niger","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-12"}
+],
+"contentHash": "7d5c0d1c1aa7ce79",
+"updatedAt": "2026-12-12T18:45:12.676Z",
+"verifiedOn": "2026-12-12",
+"generatedAt": "2026-12-12T18:45:12.676Z"
 }

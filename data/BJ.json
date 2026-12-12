@@ -5,7 +5,7 @@
 "country": {"code":"BJ","name":"Benin","slug":"benin"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":80,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":58,"candidates":26,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":86,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":80,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":53,"candidates":26,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":86,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzMwNTY1ODU=","name":"FlutterEbookApp","nameWithOwner":"JideGuru/FlutterEbookApp","url":"https://github.com/JideGuru/FlutterEbookApp","description":"A simple Flutter app to Read and Download eBooks.","stars":3332,"forks":919,"primaryLanguage":"Dart","license":{"spdxId":"Apache-2.0"},"createdAt":"2020-01-10T13:50:02Z","pushedAt":"2024-08-07T16:11:09Z","archived":false,"owner":{"login":"JideGuru","name":"Festus Olusegun","type":"User","url":"https://github.com/JideGuru","location":"Cotonou, Benin.","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-10"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxOTY4NTgzNTc=","name":"FlutterSocialAppUIKit","nameWithOwner":"JideGuru/FlutterSocialAppUIKit","url":"https://github.com/JideGuru/FlutterSocialAppUIKit","description":"Flutter representation of a Social App Concept.","stars":1978,"forks":502,"primaryLanguage":"Dart","license":{"spdxId":"WTFPL"},"createdAt":"2019-07-14T16:20:04Z","pushedAt":"2024-03-22T21:59:49Z","archived":false,"owner":{"login":"JideGuru","name":"Festus Olusegun","type":"User","url":"https://github.com/JideGuru","location":"Cotonou, Benin.","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-10"},
@@ -34,8 +34,8 @@
   {"rank":25,"id":"R_kgDOMyHl-w","name":"visual","nameWithOwner":"bagistoplus/visual","url":"https://github.com/bagistoplus/visual","description":"A modern theme framework & visual editor for Bagisto","stars":81,"forks":16,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2024-09-15T19:39:02Z","pushedAt":"2026-12-06T12:39:31Z","archived":false,"owner":{"login":"bagistoplus","name":"Bagisto Plus","type":"Organization","url":"https://github.com/bagistoplus","location":"Benin","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-11"},
   {"rank":26,"id":"MDEwOlJlcG9zaXRvcnkxODQ1NjYyNTA=","name":"SalesApp","nameWithOwner":"JideGuru/SalesApp","url":"https://github.com/JideGuru/SalesApp","description":"Just a Flutter implementation of a UI i found on Uplabs","stars":80,"forks":25,"primaryLanguage":"Dart","license":{"spdxId":"WTFPL"},"createdAt":"2019-05-02T11:04:46Z","pushedAt":"2019-05-05T16:21:43Z","archived":false,"owner":{"login":"JideGuru","name":"Festus Olusegun","type":"User","url":"https://github.com/JideGuru","location":"Cotonou, Benin.","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-12"}
 ],
-"contentHash": "53ac4bc205e63126",
-"updatedAt": "2026-12-12T03:14:53.627Z",
+"contentHash": "9f2819cfba4785e8",
+"updatedAt": "2026-12-12T18:45:12.676Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-12T03:14:53.627Z"
+"generatedAt": "2026-12-12T18:45:12.676Z"
 }

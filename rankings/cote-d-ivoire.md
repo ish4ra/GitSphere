@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 09 Dec 2026 | <a href="../data/CI.json">JSON</a> |
+| 🟡 Provisional | **9** | 10 Dec 2026 | <a href="../data/CI.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/agazinakou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agazinakou/AngularPos"><b>agazinakou/AngularPos</b></a><br><sub>A real-time, simple web Point of Sale system written with Angular 12, Firebase (Cloud Firestore), Bootstrap 4 and Prime…</sub></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>89</b></td>
 <td align="right">49</td>
 <td>CSS</td>
 </tr>

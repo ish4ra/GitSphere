@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 09 Dec 2026 | <a href="../data/UG.json">JSON</a> |
+| 🟡 Provisional | **27** | 10 Dec 2026 | <a href="../data/UG.json">JSON</a> |
 
 </div>
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/UA.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/UA.json">JSON</a> |
 
 </div>
 
@@ -192,8 +192,8 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/leits.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leits/MeetingBar"><b>leits/MeetingBar</b></a><br><sub>🇺🇦 Your meetings at your fingertips in the macOS menu bar</sub></td>
-<td align="right"><b>5,428</b></td>
-<td align="right">314</td>
+<td align="right"><b>5,431</b></td>
+<td align="right">316</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -207,56 +207,56 @@
 <td align="right">27</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/Side-Menu.Android"><b>Yalantis/Side-Menu.Android</b></a><br><sub>Side menu with some categories to choose.</sub></td>
 <td align="right"><b>5,195</b></td>
-<td align="right">1,473</td>
+<td align="right">1,472</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/foobnix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foobnix/LibreraReader"><b>foobnix/LibreraReader</b></a><br><sub>Book Reader for Android</sub></td>
-<td align="right"><b>5,136</b></td>
-<td align="right">480</td>
+<td align="right"><b>5,149</b></td>
+<td align="right">481</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/CliWrap"><b>Tyrrrz/CliWrap</b></a><br><sub>Library for interacting with command-line interfaces</sub></td>
 <td align="right"><b>5,020</b></td>
-<td align="right">288</td>
+<td align="right">289</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/Devlight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devlight/NavigationTabBar"><b>Devlight/NavigationTabBar</b></a><br><sub>Navigation tab bar with colorful interactions.</sub></td>
-<td align="right"><b>4,912</b></td>
+<td align="right"><b>4,911</b></td>
 <td align="right">911</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/slvDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slvDev/esp32-ai"><b>slvDev/esp32-ai</b></a></td>
-<td align="right"><b>4,741</b></td>
-<td align="right">642</td>
+<td align="right"><b>4,752</b></td>
+<td align="right">643</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/APIs-guru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APIs-guru/graphql-apis"><b>APIs-guru/graphql-apis</b></a><br><sub>📜 A collective list of public GraphQL APIs</sub></td>
-<td align="right"><b>4,708</b></td>
+<td align="right"><b>4,707</b></td>
 <td align="right">351</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/tucnak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tucnak/telebot"><b>tucnak/telebot</b></a><br><sub>Telebot is a Telegram bot framework in Go.</sub></td>
-<td align="right"><b>4,655</b></td>
+<td align="right"><b>4,656</b></td>
 <td align="right">525</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/APIs-guru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APIs-guru/openapi-directory"><b>APIs-guru/openapi-directory</b></a><br><sub>🌐 Wikipedia for Web APIs. Directory of REST API definitions in OpenAPI 2.0/3.x format</sub></td>
-<td align="right"><b>4,630</b></td>
-<td align="right">777</td>
+<td align="right"><b>4,637</b></td>
+<td align="right">778</td>
 <td>—</td>
 </tr>
 <tr>
@@ -269,8 +269,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/brocoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brocoders/nestjs-boilerplate"><b>brocoders/nestjs-boilerplate</b></a><br><sub>NestJS boilerplate. Auth, TypeORM, Mongoose, Postgres, MongoDB, Mailing, I18N, Docker.</sub></td>
-<td align="right"><b>4,434</b></td>
-<td align="right">962</td>
+<td align="right"><b>4,435</b></td>
+<td align="right">961</td>
 <td>TypeScript</td>
 </tr>
 <tr>

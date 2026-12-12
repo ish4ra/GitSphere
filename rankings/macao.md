@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **51** | 09 Dec 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **51** | 10 Dec 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -240,24 +240,24 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/1595901624.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1595901624/TroveKit"><b>1595901624/TroveKit</b></a><br><sub>An open-source, lightweight, fully offline, cross-platform toolbox.</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">12</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/greatzh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/greatzh/Image-Forgery-Datasets-List"><b>greatzh/Image-Forgery-Datasets-List</b></a><br><sub>Available datasets for training and testing the method about Image Forgery Detection and Localization</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/henryRDlab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henryRDlab/ElectricityTheftDetection"><b>henryRDlab/ElectricityTheftDetection</b></a><br><sub>Electricity-Theft Detection in Smart Grids</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">36</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/1595901624.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1595901624/TroveKit"><b>1595901624/TroveKit</b></a><br><sub>An open-source, lightweight, fully offline, cross-platform toolbox.</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">12</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/rebeccaeexu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebeccaeexu/Awesome-Demoireing"><b>rebeccaeexu/Awesome-Demoireing</b></a><br><sub>A collection of image &amp; video demoireing papers.</sub></td>
-<td align="right"><b>89</b></td>
+<td align="right"><b>88</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>

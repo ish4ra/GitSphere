@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 04 Dec 2026 | <a href="../../data/contributors/TO.json">JSON</a> |
+| 🟡 Provisional | **38** | 05 Dec 2026 | <a href="../../data/contributors/TO.json">JSON</a> |
 
 </div>
 
@@ -286,15 +286,6 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/lavinianai7-lang"><img src="https://avatars.githubusercontent.com/u/337811932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lavinianai7-lang"><b>lavinia</b></a><br><sub>&#64;lavinianai7-lang · 1 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/aquiles-casabona"><img src="https://avatars.githubusercontent.com/u/291174230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aquiles-casabona"><b>Aquiles Casabona</b></a><br><sub>&#64;aquiles-casabona · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -303,8 +294,17 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/BAGlobalTalent"><img src="https://avatars.githubusercontent.com/u/335016241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BAGlobalTalent"><b>BA Global Talent</b></a><br><sub>&#64;BAGlobalTalent · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/lavinianai7-lang"><img src="https://avatars.githubusercontent.com/u/337811932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lavinianai7-lang"><b>lavinia</b></a><br><sub>&#64;lavinianai7-lang · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

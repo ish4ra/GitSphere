@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 10 Dec 2026 | <a href="../data/MC.json">JSON</a> |
+| 🟡 Provisional | **9** | 10 Dec 2026 | <a href="../data/MC.json">JSON</a> |
 
 </div>
 
@@ -70,6 +70,20 @@
 <td align="right">67</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">8</td>
+<td><img src="https://github.com/openrasta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openrasta/openrasta"><b>openrasta/openrasta</b></a><br><sub>The OpenRasta 3.0 framework for web development, built on top of openwebfx.</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/jz222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jz222/logowl-client"><b>jz222/logowl-client</b></a><br><sub>React client for analyzing and monitoring metrics.</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">15</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -78,7 +92,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 84 stars; 7 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 77 stars; 9 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 16 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

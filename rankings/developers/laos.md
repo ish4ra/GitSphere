@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **609** | 04 Dec 2026 | <a href="../../data/developers/LA.json">JSON</a> |
+| 🟡 Provisional | **610** | 04 Dec 2026 | <a href="../../data/developers/LA.json">JSON</a> |
 
 </div>
 
@@ -4244,41 +4244,48 @@
 </tr>
 <tr>
 <td align="right">604</td>
+<td><a href="https://github.com/Vietliverpool"><img src="https://avatars.githubusercontent.com/u/7329810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vietliverpool"><b>Vietliverpool</b></a><br><sub>&#64;Vietliverpool</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Thakhek,khammouane capital city of Lao</sub></td>
+</tr>
+<tr>
+<td align="right">605</td>
 <td><a href="https://github.com/villa78"><img src="https://avatars.githubusercontent.com/u/104558518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/villa78"><b>Souvannava Chayyavong</b></a><br><sub>&#64;villa78</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>LAOS</sub></td>
 </tr>
 <tr>
-<td align="right">605</td>
+<td align="right">606</td>
 <td><a href="https://github.com/Vongphone"><img src="https://avatars.githubusercontent.com/u/7871023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vongphone"><b>vong9898</b></a><br><sub>&#64;Vongphone</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Laos</sub></td>
 </tr>
 <tr>
-<td align="right">606</td>
+<td align="right">607</td>
 <td><a href="https://github.com/Xaymontee"><img src="https://avatars.githubusercontent.com/u/12879704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xaymontee"><b>Xaymontee</b></a><br><sub>&#64;Xaymontee</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Vientian, Laos</sub></td>
 </tr>
 <tr>
-<td align="right">607</td>
+<td align="right">608</td>
 <td><a href="https://github.com/youlo"><img src="https://avatars.githubusercontent.com/u/3118321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youlo"><b>Youlo kongsanith</b></a><br><sub>&#64;youlo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Laos</sub></td>
 </tr>
 <tr>
-<td align="right">608</td>
+<td align="right">609</td>
 <td><a href="https://github.com/yuaomee"><img src="https://avatars.githubusercontent.com/u/55774819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuaomee"><b>yuaomee</b></a><br><sub>&#64;yuaomee</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>laos</sub></td>
 </tr>
 <tr>
-<td align="right">609</td>
+<td align="right">610</td>
 <td><a href="https://github.com/z113772460-sudo"><img src="https://avatars.githubusercontent.com/u/271062046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z113772460-sudo"><b>国旗哥哥</b></a><br><sub>&#64;z113772460-sudo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -4292,8 +4299,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 609 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 15 of 112 in round 1.
+- Organizations are excluded. 610 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 18 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

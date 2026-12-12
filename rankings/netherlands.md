@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/NL.json">JSON</a> |
+| 🟢 Published | **100** | 12 Dec 2026 | <a href="../data/NL.json">JSON</a> |
 
 </div>
 
@@ -597,106 +597,106 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/NLnetLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLnetLabs/unbound"><b>NLnetLabs/unbound</b></a><br><sub>Unbound is a validating, recursive, and caching DNS resolver.</sub></td>
+<td align="right"><b>5,150</b></td>
+<td align="right">480</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/kootenpv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kootenpv/whereami"><b>kootenpv/whereami</b></a><br><sub>Uses WiFi signals :signal&#95;strength: and machine learning to predict where you are</sub></td>
 <td align="right"><b>5,141</b></td>
 <td align="right">248</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/NLnetLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLnetLabs/unbound"><b>NLnetLabs/unbound</b></a><br><sub>Unbound is a validating, recursive, and caching DNS resolver.</sub></td>
-<td align="right"><b>5,129</b></td>
-<td align="right">480</td>
-<td>C</td>
-</tr>
-<tr>
 <td align="right">85</td>
 <td><img src="https://github.com/emicklei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emicklei/go-restful"><b>emicklei/go-restful</b></a><br><sub>package for building REST-style Web Services using Go</sub></td>
-<td align="right"><b>5,109</b></td>
+<td align="right"><b>5,108</b></td>
 <td align="right">676</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/phusion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phusion/passenger"><b>phusion/passenger</b></a><br><sub>A fast and robust web server and application server for Ruby, Python and Node.js</sub></td>
-<td align="right"><b>5,091</b></td>
-<td align="right">565</td>
+<td align="right"><b>5,090</b></td>
+<td align="right">564</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/bitsadmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitsadmin/wesng"><b>bitsadmin/wesng</b></a><br><sub>Windows Exploit Suggester - Next Generation</sub></td>
-<td align="right"><b>4,996</b></td>
-<td align="right">613</td>
+<td align="right"><b>5,002</b></td>
+<td align="right">614</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/M66B.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M66B/FairEmail"><b>M66B/FairEmail</b></a><br><sub>Fully featured, open source, privacy friendly email app for Android</sub></td>
-<td align="right"><b>4,872</b></td>
-<td align="right">719</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><img src="https://github.com/opnsense.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opnsense/core"><b>opnsense/core</b></a><br><sub>OPNsense GUI, API and systems backend</sub></td>
-<td align="right"><b>4,870</b></td>
+<td align="right"><b>4,900</b></td>
 <td align="right">1,053</td>
 <td>PHP</td>
 </tr>
 <tr>
+<td align="right">89</td>
+<td><img src="https://github.com/M66B.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M66B/FairEmail"><b>M66B/FairEmail</b></a><br><sub>Fully featured, open source, privacy friendly email app for Android</sub></td>
+<td align="right"><b>4,878</b></td>
+<td align="right">718</td>
+<td>Java</td>
+</tr>
+<tr>
 <td align="right">90</td>
 <td><img src="https://github.com/joe-shenouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joe-shenouda/awesome-cyber-skills"><b>joe-shenouda/awesome-cyber-skills</b></a><br><sub>Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security s…</sub></td>
-<td align="right"><b>4,850</b></td>
-<td align="right">560</td>
+<td align="right"><b>4,854</b></td>
+<td align="right">562</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/lucaslorentz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lucaslorentz/caddy-docker-proxy"><b>lucaslorentz/caddy-docker-proxy</b></a><br><sub>Caddy as a reverse proxy for Docker</sub></td>
-<td align="right"><b>4,775</b></td>
-<td align="right">232</td>
+<td align="right"><b>4,779</b></td>
+<td align="right">231</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/igorescobar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/igorescobar/jQuery-Mask-Plugin"><b>igorescobar/jQuery-Mask-Plugin</b></a><br><sub>A jQuery Plugin to make masks on form fields and HTML elements.</sub></td>
-<td align="right"><b>4,743</b></td>
-<td align="right">1,360</td>
+<td align="right"><b>4,744</b></td>
+<td align="right">1,361</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/embedpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/embedpdf/embed-pdf-viewer"><b>embedpdf/embed-pdf-viewer</b></a><br><sub>A PDF viewer that seamlessly integrates with any JavaScript project</sub></td>
-<td align="right"><b>4,717</b></td>
+<td align="right"><b>4,726</b></td>
 <td align="right">349</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/JetBrains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JetBrains/koog"><b>JetBrains/koog</b></a><br><sub>Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents acros…</sub></td>
+<td><img src="https://github.com/tomlooman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomlooman/ActionRoguelike"><b>tomlooman/ActionRoguelike</b></a><br><sub>Project Orion - Co-op Action Roguelike in Unreal Engine C++</sub></td>
 <td align="right"><b>4,691</b></td>
-<td align="right">524</td>
-<td>Kotlin</td>
+<td align="right">832</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/tomlooman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomlooman/ActionRoguelike"><b>tomlooman/ActionRoguelike</b></a><br><sub>Project Orion - Co-op Action Roguelike in Unreal Engine C++</sub></td>
-<td align="right"><b>4,686</b></td>
-<td align="right">831</td>
-<td>C++</td>
+<td><img src="https://github.com/JetBrains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JetBrains/koog"><b>JetBrains/koog</b></a><br><sub>Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents acros…</sub></td>
+<td align="right"><b>4,691</b></td>
+<td align="right">526</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/pythonguis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pythonguis/pythonguis-examples"><b>pythonguis/pythonguis-examples</b></a><br><sub>Build desktop apps built with Python. Examples for PyQt6, PySide6, Flet, DearPyGUI, Kivy, NiceGUI, Streamlit, Tkinter,…</sub></td>
-<td align="right"><b>4,653</b></td>
+<td align="right"><b>4,655</b></td>
 <td align="right">1,126</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/francisrstokes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francisrstokes/super-expressive"><b>francisrstokes/super-expressive</b></a><br><sub>🦜 Super Expressive is a zero-dependency JavaScript library for building regular expressions in (almost) natural langua…</sub></td>
-<td align="right"><b>4,603</b></td>
+<td align="right"><b>4,602</b></td>
 <td align="right">136</td>
 <td>JavaScript</td>
 </tr>
@@ -710,14 +710,14 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/JetBrains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JetBrains/fernflower"><b>JetBrains/fernflower</b></a><br><sub>Decompiler from Java bytecode to Java, used in IntelliJ IDEA.</sub></td>
-<td align="right"><b>4,461</b></td>
+<td align="right"><b>4,462</b></td>
 <td align="right">731</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/wooorm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wooorm/franc"><b>wooorm/franc</b></a><br><sub>Natural language detection</sub></td>
-<td align="right"><b>4,425</b></td>
+<td align="right"><b>4,427</b></td>
 <td align="right">180</td>
 <td>JavaScript</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 4,425 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 4,427 stars; 150 attributed candidates are tracked.
 - 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/GR.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/GR.json">JSON</a> |
 
 </div>
 
@@ -122,8 +122,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-react"><b>Chalarangelo/30-seconds-of-react</b></a> <sub>archived</sub><br><sub>Short React code snippets for all your development needs</sub></td>
-<td align="right"><b>5,057</b></td>
-<td align="right">471</td>
+<td align="right"><b>5,056</b></td>
+<td align="right">472</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -136,8 +136,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/sgoudelis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgoudelis/ground-station"><b>sgoudelis/ground-station</b></a><br><sub>Browser-based ground station suite for celestial body, mission and satellite tracking, SDR reception, hardware control,…</sub></td>
-<td align="right"><b>4,919</b></td>
-<td align="right">858</td>
+<td align="right"><b>4,921</b></td>
+<td align="right">856</td>
 <td>JavaScript</td>
 </tr>
 <tr>

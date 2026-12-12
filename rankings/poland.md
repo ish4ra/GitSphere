@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/PL.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/PL.json">JSON</a> |
 
 </div>
 
@@ -507,36 +507,36 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/niespodd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niespodd/browser-fingerprinting"><b>niespodd/browser-fingerprinting</b></a><br><sub>Analysis of Bot Protection systems with available countermeasures 🚿. How to defeat anti-bot system 👻 and get around b…</sub></td>
-<td align="right"><b>5,183</b></td>
-<td align="right">276</td>
+<td align="right"><b>5,182</b></td>
+<td align="right">275</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/satya164.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satya164/react-native-tab-view"><b>satya164/react-native-tab-view</b></a> <sub>archived</sub><br><sub>A cross-platform Tab View component for React Native</sub></td>
 <td align="right"><b>5,094</b></td>
-<td align="right">1,038</td>
+<td align="right">1,037</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/PiotrMachowski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PiotrMachowski/Xiaomi-cloud-tokens-extractor"><b>PiotrMachowski/Xiaomi-cloud-tokens-extractor</b></a><br><sub>This tool retrieves tokens for all devices connected to Xiaomi cloud and encryption keys for BLE devices.</sub></td>
-<td align="right"><b>5,041</b></td>
-<td align="right">464</td>
+<td align="right"><b>5,055</b></td>
+<td align="right">465</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/coreui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coreui/coreui-free-react-admin-template"><b>coreui/coreui-free-react-admin-template</b></a><br><sub>Free React Admin &amp; Dashboard Template Built for AI-Assisted Development</sub></td>
-<td align="right"><b>4,975</b></td>
+<td align="right"><b>4,974</b></td>
 <td align="right">2,545</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/JohnSundell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnSundell/Publish"><b>JohnSundell/Publish</b></a><br><sub>A static site generator for Swift developers</sub></td>
-<td align="right"><b>4,966</b></td>
-<td align="right">355</td>
+<td align="right"><b>4,968</b></td>
+<td align="right">356</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -549,22 +549,22 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/aradzie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aradzie/keybr.com"><b>aradzie/keybr.com</b></a><br><sub>The smartest way to learn touch typing and improve your typing speed.</sub></td>
-<td align="right"><b>4,897</b></td>
-<td align="right">499</td>
+<td align="right"><b>4,904</b></td>
+<td align="right">500</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/kdzwinel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kdzwinel/betwixt"><b>kdzwinel/betwixt</b></a><br><sub>:zap: Web Debugging Proxy based on Chrome DevTools Network panel.</sub></td>
-<td align="right"><b>4,549</b></td>
+<td align="right"><b>4,550</b></td>
 <td align="right">123</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/mljar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mljar/mercury"><b>mljar/mercury</b></a><br><sub>Impress your boss and turn a Jupyter notebook into a beautiful, shareable web app — no callbacks, no frontend, no rewri…</sub></td>
-<td align="right"><b>4,358</b></td>
-<td align="right">291</td>
+<td align="right"><b>4,359</b></td>
+<td align="right">290</td>
 <td>Python</td>
 </tr>
 <tr>

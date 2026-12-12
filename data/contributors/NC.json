@@ -5,7 +5,7 @@
 "country": {"code":"NC","name":"New Caledonia","slug":"new-caledonia"},
 "status": "stale",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":247,"measuredAccounts":156,"measurementBacklog":91,"window":{"from":"2025-11-26T00:00:00Z","to":"2026-11-26T00:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":65,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":247,"measuredAccounts":159,"measurementBacklog":88,"window":{"from":"2025-11-26T00:00:00Z","to":"2026-11-26T00:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":65,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjcxMDk4NTY=","login":"MelanieGault","name":"Mélanie","url":"https://github.com/MelanieGault","avatarUrl":"https://avatars.githubusercontent.com/u/7109856?s=80&v=4","followers":4,"publicRepos":65,"location":"New Caledonia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-05","contributions":{"public":5976,"commits":3400,"pullRequests":2183,"reviews":1,"issues":392,"repositories":0,"windowFrom":"2025-11-26T00:00:00Z","windowTo":"2026-11-26T00:00:00Z","measuredOn":"2026-11-26"}},
   {"rank":2,"id":"MDQ6VXNlcjUyMzUxMjc=","login":"adriens","name":"SALES","url":"https://github.com/adriens","avatarUrl":"https://avatars.githubusercontent.com/u/5235127?s=80&v=4","followers":81,"publicRepos":306,"location":"Nouméa, New-Caledonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-10","contributions":{"public":3350,"commits":2773,"pullRequests":293,"reviews":15,"issues":235,"repositories":24,"windowFrom":"2025-11-23T03:00:00Z","windowTo":"2026-11-23T03:00:00Z","measuredOn":"2026-11-23"}},
@@ -91,8 +91,8 @@
   {"rank":82,"id":"U_kgDOCGDdnA","login":"LionelFONT","name":"FONT Lionel","url":"https://github.com/LionelFONT","avatarUrl":"https://avatars.githubusercontent.com/u/140565916?s=80&v=4","followers":0,"publicRepos":2,"location":"New Caledonia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-08T13:00:00Z","windowTo":"2026-12-08T13:00:00Z","measuredOn":"2026-12-08"}},
   {"rank":83,"id":"MDQ6VXNlcjYzMjY0OTM=","login":"SylvainAGO","name":"Sylvain Agostini","url":"https://github.com/SylvainAGO","avatarUrl":"https://avatars.githubusercontent.com/u/6326493?s=80&v=4","followers":0,"publicRepos":2,"location":"Nouméa, New Caledonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-08","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":1,"repositories":0,"windowFrom":"2025-12-08T13:00:00Z","windowTo":"2026-12-08T13:00:00Z","measuredOn":"2026-12-08"}}
 ],
-"contentHash": "ed12a25429750eab",
-"updatedAt": "2026-12-12T03:14:53.627Z",
+"contentHash": "49de6ba5be38fc76",
+"updatedAt": "2026-12-12T18:45:12.676Z",
 "verifiedOn": "2026-11-22",
-"generatedAt": "2026-12-12T03:14:53.627Z"
+"generatedAt": "2026-12-12T18:45:12.676Z"
 }

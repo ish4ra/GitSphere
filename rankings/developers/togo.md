@@ -527,24 +527,24 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/matieydjato"><img src="https://avatars.githubusercontent.com/u/66729860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matieydjato"><b>Matieyendou Djato</b></a><br><sub>&#64;matieydjato</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">34</td>
-<td><sub>Lomé, Togo</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/SamuelATAKE"><img src="https://avatars.githubusercontent.com/u/61913063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamuelATAKE"><b>SamuelATAKE</b></a><br><sub>&#64;SamuelATAKE</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">46</td>
 <td><sub>Lomé-Togo</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/tkossi3"><img src="https://avatars.githubusercontent.com/u/191682523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tkossi3"><b>Kossivi Tinè KOSSI</b></a><br><sub>&#64;tkossi3</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">40</td>
 <td><sub>Togo</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/matieydjato"><img src="https://avatars.githubusercontent.com/u/66729860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matieydjato"><b>Matieyendou Djato</b></a><br><sub>&#64;matieydjato</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">34</td>
+<td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -1579,7 +1579,7 @@
 <td align="right">223</td>
 <td><a href="https://github.com/geonidas6"><img src="https://avatars.githubusercontent.com/u/38140825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geonidas6"><b>Patrice Akotse</b></a><br><sub>&#64;geonidas6</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><sub>Togo,Lomé</sub></td>
 </tr>
 <tr>

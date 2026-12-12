@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/NZ.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/NZ.json">JSON</a> |
 
 </div>
 
@@ -129,21 +129,21 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/brentvollebregt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brentvollebregt/auto-py-to-exe"><b>brentvollebregt/auto-py-to-exe</b></a><br><sub>Converts .py to .exe using a simple graphical interface</sub></td>
-<td align="right"><b>5,009</b></td>
-<td align="right">818</td>
+<td align="right"><b>5,011</b></td>
+<td align="right">819</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/Android-PIN-Bruteforce"><b>urbanadventurer/Android-PIN-Bruteforce</b></a><br><sub>Unlock an Android phone (or device) by bruteforcing the lockscreen PIN. Turn your Kali Nethunter phone into a bruteforc…</sub></td>
 <td align="right"><b>4,924</b></td>
-<td align="right">857</td>
+<td align="right">858</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/iOS9AdaptationTips"><b>ChenYilong/iOS9AdaptationTips</b></a><br><sub>iOS9适配系列教程（iOS开发学习交流群： https://github.com/ChenYilong/iOSBlog/issues/21）</sub></td>
-<td align="right"><b>4,429</b></td>
+<td align="right"><b>4,427</b></td>
 <td align="right">974</td>
 <td>Objective-C</td>
 </tr>

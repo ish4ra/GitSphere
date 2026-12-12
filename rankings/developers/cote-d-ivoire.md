@@ -65,24 +65,24 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/AngeTia"><img src="https://avatars.githubusercontent.com/u/35264040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngeTia"><b>M. Gompou Tia Ange</b></a><br><sub>&#64;AngeTia</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">130</td>
+<td><sub>Ivory Coast, Abidjan</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/papac"><img src="https://avatars.githubusercontent.com/u/9353811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papac"><b>Franck DAKIA</b></a><br><sub>&#64;papac</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">103</td>
 <td><sub>Abidjan, CI</sub></td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/boyeClaude"><img src="https://avatars.githubusercontent.com/u/25248586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boyeClaude"><b>Frederic Boye</b></a><br><sub>&#64;boyeClaude</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">11</td>
 <td><sub>Ivory Coast</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/AngeTia"><img src="https://avatars.githubusercontent.com/u/35264040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngeTia"><b>M. Gompou Tia Ange</b></a><br><sub>&#64;AngeTia</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">130</td>
-<td><sub>Ivory Coast, Abidjan</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/sidikfaha"><img src="https://avatars.githubusercontent.com/u/36268779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidikfaha"><b>Aboubakar Sidik Faha</b></a><br><sub>&#64;sidikfaha</sub></td>
-<td align="right"><b>77</b></td>
+<td align="right"><b>78</b></td>
 <td align="right">51</td>
 <td><sub>Abidjan, Ivory Coast</sub></td>
 </tr>
@@ -487,7 +487,7 @@
 <td align="right">67</td>
 <td><a href="https://github.com/Ano2225"><img src="https://avatars.githubusercontent.com/u/130720244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ano2225"><b>Ouattara Arouna</b></a><br><sub>&#64;Ano2225</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><sub>Abidjan - Ivory Coast</sub></td>
 </tr>
 <tr>
@@ -2221,31 +2221,31 @@
 </tr>
 <tr>
 <td align="right">315</td>
-<td><a href="https://github.com/Mathurin-vaniet"><img src="https://avatars.githubusercontent.com/u/122279128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathurin-vaniet"><b>mathurin kouame vaniet</b></a><br><sub>&#64;Mathurin-vaniet</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">24</td>
-<td><sub>Abidjan Côte d&#39;Ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">316</td>
 <td><a href="https://github.com/yasmina-bioinfo"><img src="https://avatars.githubusercontent.com/u/242844068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasmina-bioinfo"><b>Yasmina Soumahoro</b></a><br><sub>&#64;yasmina-bioinfo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">23</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">317</td>
+<td align="right">316</td>
 <td><a href="https://github.com/BenSek225"><img src="https://avatars.githubusercontent.com/u/151842308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BenSek225"><b>Bienvenu Y. Sekongo</b></a><br><sub>&#64;BenSek225</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">22</td>
 <td><sub>Abidjan, Côte d&#39;ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">318</td>
+<td align="right">317</td>
 <td><a href="https://github.com/Donald1507"><img src="https://avatars.githubusercontent.com/u/82089600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Donald1507"><b>Ange Donald Agbré</b></a><br><sub>&#64;Donald1507</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">21</td>
 <td><sub>Abidjan - Côte d&#39;Ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">318</td>
+<td><a href="https://github.com/Mathurin-vaniet"><img src="https://avatars.githubusercontent.com/u/122279128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathurin-vaniet"><b>mathurin kouame vaniet</b></a><br><sub>&#64;Mathurin-vaniet</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">20</td>
+<td><sub>Abidjan Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">319</td>

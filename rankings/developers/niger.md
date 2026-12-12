@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/kodjodevf"><img src="https://avatars.githubusercontent.com/u/107993382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kodjodevf"><b>Moustapha Kodjo Amadou</b></a><br><sub>&#64;kodjodevf</sub></td>
-<td align="right"><b>246</b></td>
+<td align="right"><b>247</b></td>
 <td align="right">18</td>
 <td><sub>Niamey,Niger</sub></td>
 </tr>
@@ -240,38 +240,38 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/moustaphasouleyabdoulrazak739-star"><img src="https://avatars.githubusercontent.com/u/245087319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moustaphasouleyabdoulrazak739-star"><b>Abdoulrazak Moustapha Souley</b></a><br><sub>&#64;moustaphasouleyabdoulrazak739-star</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">11</td>
+<td><sub>Niamey Niger</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/MasubaCoder10"><img src="https://avatars.githubusercontent.com/u/124436859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MasubaCoder10"><b>MasubaCoder</b></a><br><sub>&#64;MasubaCoder10</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">43</td>
 <td><sub>Niamey-Niger</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Issoufouiha"><img src="https://avatars.githubusercontent.com/u/124552114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Issoufouiha"><b>Ayouba Issoufou</b></a><br><sub>&#64;Issoufouiha</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">39</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/hmandela"><img src="https://avatars.githubusercontent.com/u/33883241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmandela"><b>Mandela HOUNGNIBO</b></a><br><sub>&#64;hmandela</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">25</td>
 <td><sub>Niamey, NIGER</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Dickson2020"><img src="https://avatars.githubusercontent.com/u/75673864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dickson2020"><b>Dickson</b></a><br><sub>&#64;Dickson2020</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">13</td>
 <td><sub>Niger</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/moustaphasouleyabdoulrazak739-star"><img src="https://avatars.githubusercontent.com/u/245087319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moustaphasouleyabdoulrazak739-star"><b>Abdoulrazak Moustapha Souley</b></a><br><sub>&#64;moustaphasouleyabdoulrazak739-star</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">11</td>
-<td><sub>Niamey Niger</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -340,7 +340,7 @@
 <td align="right">46</td>
 <td><a href="https://github.com/Carbouba"><img src="https://avatars.githubusercontent.com/u/173389986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carbouba"><b>BOUBACAR MAMANE SANI CHEFFOU</b></a><br><sub>&#64;Carbouba</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><sub>Niamey-Niger</sub></td>
 </tr>
 <tr>
@@ -396,7 +396,7 @@
 <td align="right">54</td>
 <td><a href="https://github.com/MahamadouG0"><img src="https://avatars.githubusercontent.com/u/116963400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahamadouG0"><b>Mahamadou GARBA</b></a><br><sub>&#64;MahamadouG0</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><sub>Niamey, Niger</sub></td>
 </tr>
 <tr>
