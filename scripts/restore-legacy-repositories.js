@@ -9,7 +9,10 @@
 // * Re-imports pre-launch legacy repository records (from the given ref)
 //   that are no longer stored in any country, re-attributed by the current
 //   resolver and still marked `legacy` (pending revalidation, never
-//   Published until verified by node ID).
+//   Published until verified by node ID) — but only BELOW the star level the
+//   global star scan has already verified. At or above it the scan has
+//   re-enumerated everything since launch, so a missing record there was
+//   legitimately not re-observed and is never resurrected.
 // * Clears owner-expansion timestamps set since launch, because those
 //   expansions stored nothing, so the owners are expanded again.
 // Verified records and all other crawler state are left untouched. Run it
@@ -24,7 +27,8 @@ import { writeJson, readJson } from '../src/core/store.js';
 import { loadSharedResolver } from '../src/geo/resolver.js';
 import { Registry } from '../src/discovery/registry.js';
 import { OwnerCandidates } from '../src/discovery/owners.js';
-import { attributionSummary } from '../src/discovery/records.js';
+import { metricCertification } from '../src/discovery/metric-scan.js';
+import { resetOwnerExpansions, restoreLegacyRecords } from '../src/discovery/legacy-recovery.js';
 
 const ref = process.argv[2] || 'd9f6afa';
 const launchedAt = '2026-11-22T10:00:00Z';
@@ -33,58 +37,39 @@ const stateDir = path.join(root, 'state');
 const resolver = await loadSharedResolver();
 const registry = await new Registry({ stateDir }).load();
 const owners = await new OwnerCandidates(stateDir).load();
+const starScan = await readJson(path.join(stateDir, 'repositories', 'scan.json'), null);
+const certification = metricCertification(starScan, { now: new Date().toISOString() });
 
-const present = new Set();
-for (const code of registry.repositoryCountries()) {
-  for (const record of registry.repositories(code)) present.add(record.name.toLowerCase());
-}
-
-const stats = { ref, legacyAtRef: 0, alreadyPresent: 0, restored: 0, unattributable: 0, trimmedByCandidateLimit: 0, ownersReset: 0 };
-const restoredNames = new Set();
-for (const country of COUNTRIES) {
-  let doc;
-  try {
-    doc = JSON.parse(execFileSync('git', ['show', `${ref}:state/repositories/candidates/${country.code}.json`], { cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] }));
-  } catch {
-    continue;
-  }
-  for (const record of doc.repositories || []) {
-    if (!record.legacy) continue;
-    stats.legacyAtRef += 1;
-    if (present.has(record.name.toLowerCase())) {
-      stats.alreadyPresent += 1;
+function* legacyRecordsAtRef() {
+  for (const country of COUNTRIES) {
+    let doc;
+    try {
+      doc = JSON.parse(execFileSync('git', ['show', `${ref}:state/repositories/candidates/${country.code}.json`], { cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] }));
+    } catch {
       continue;
     }
-    const attribution = resolver.resolve(record.owner?.location);
-    if (!attribution.accepted) {
-      stats.unattributable += 1;
-      continue;
-    }
-    const { id, legacy, ...rest } = record;
-    registry.importLegacyRepository(attribution.countryCode, { ...rest, attribution: attributionSummary(attribution) });
-    present.add(record.name.toLowerCase());
-    restoredNames.add(record.name.toLowerCase());
+    yield* doc.repositories || [];
   }
 }
 
-for (const list of owners.byCountry.values()) {
-  for (const owner of list.values()) {
-    if (owner.expandedAt && Date.parse(owner.expandedAt) >= Date.parse(launchedAt)) {
-      owner.expandedAt = null;
-      stats.ownersReset += 1;
-    }
-  }
-}
+const { stats: restore, restoredNames } = restoreLegacyRecords({
+  registry,
+  resolver,
+  legacyRecords: legacyRecordsAtRef(),
+  verifiedStarFloor: certification.verifiedFloor ?? null,
+});
+const ownersReset = resetOwnerExpansions(owners, launchedAt);
 
 await registry.flush();
 await owners.save();
 // Count what was actually retained: each country keeps its top candidates
 // only, so lower-ranked restored records are trimmed (as they would be if
 // they had never been lost).
+let restored = 0;
 for (const code of registry.repositoryCountries()) {
-  for (const record of registry.repositories(code)) if (restoredNames.has(record.name.toLowerCase())) stats.restored += 1;
+  for (const record of registry.repositories(code)) if (restoredNames.has(record.name.toLowerCase())) restored += 1;
 }
-stats.trimmedByCandidateLimit = restoredNames.size - stats.restored;
+const stats = { ref, ...restore, restored, trimmedByCandidateLimit: restoredNames.size - restored, ownersReset };
 const migration = (await readJson(path.join(stateDir, 'migration.json'), {})) || {};
 migration.typenameRecovery = { ...stats, recoveredAt: new Date().toISOString() };
 await writeJson(path.join(stateDir, 'migration.json'), migration, { compact: false });
