@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralinojs"><b>neutralinojs/neutralinojs</b></a><br><sub>Portable and lightweight cross-platform desktop application development framework</sub></td>
-<td align="right"><b>8,710</b></td>
+<td align="right"><b>8,709</b></td>
 <td align="right">562</td>
 <td>C</td>
 </tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/theRealUnd3rdog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theRealUnd3rdog/Godot_Noshot_Controller"><b>theRealUnd3rdog/Godot&#95;Noshot&#95;Controller</b></a><br><sub>NOSHOT First Person Controller</sub></td>
-<td align="right"><b>547</b></td>
+<td align="right"><b>548</b></td>
 <td align="right">62</td>
 <td>C#</td>
 </tr>
@@ -298,7 +298,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/All-Url-Uploader"><b>kalanakt/All-Url-Uploader</b></a><br><sub>A simple telegram Bot, Upload Media File&#124; video To telegram using the direct download link. (youtube, Mediafire, google…</sub></td>
 <td align="right"><b>539</b></td>
-<td align="right">1,094</td>
+<td align="right">1,093</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -667,23 +667,23 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/m4heshd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m4heshd/better-sqlite3-multiple-ciphers"><b>m4heshd/better-sqlite3-multiple-ciphers</b></a><br><sub>better-sqlite3 with multiple-cipher encryption support 🔒</sub></td>
+<td align="right"><b>246</b></td>
+<td align="right">37</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/hmislk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hmislk/hmis"><b>hmislk/hmis</b></a><br><sub>This is an Open Source Java EE based Hospital Information Management System</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">140</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><img src="https://github.com/m4heshd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m4heshd/better-sqlite3-multiple-ciphers"><b>m4heshd/better-sqlite3-multiple-ciphers</b></a><br><sub>better-sqlite3 with multiple-cipher encryption support 🔒</sub></td>
-<td align="right"><b>245</b></td>
-<td align="right">37</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">95</td>
 <td><img src="https://github.com/prabushitha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prabushitha/gremlin-visualizer"><b>prabushitha/gremlin-visualizer</b></a><br><sub>visualize a graph network corresponding to a gremlin query</sub></td>
 <td align="right"><b>243</b></td>
-<td align="right">69</td>
+<td align="right">67</td>
 <td>JavaScript</td>
 </tr>
 <tr>

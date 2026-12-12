@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/MalcolmorianVII"><img src="https://avatars.githubusercontent.com/u/67711995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MalcolmorianVII"><b>Belson Malcolm Kutambe</b></a><br><sub>&#64;MalcolmorianVII</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>152</b></td>
 <td align="right">32</td>
 <td><sub>Malawi</sub></td>
 </tr>

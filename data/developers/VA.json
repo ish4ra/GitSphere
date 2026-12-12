@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":100,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":17,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"U_kgDODta00g","login":"luce-amen","name":"⠀⠀ ⠀⠀ 𓏢 ⠀⠀⠀ ⠀⠀august","url":"https://github.com/luce-amen","avatarUrl":"https://avatars.githubusercontent.com/u/248952018?s=80&v=4","followers":145,"publicRepos":1,"location":"⠀⠀ ⠀⠀ ⠀⠀vatican⠀⠀ ⠀⠀ !!","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
+  {"rank":1,"id":"U_kgDODta00g","login":"luce-amen","name":"⠀⠀ ⠀⠀ 𓏢 ⠀⠀⠀ ⠀⠀august","url":"https://github.com/luce-amen","avatarUrl":"https://avatars.githubusercontent.com/u/248952018?s=80&v=4","followers":146,"publicRepos":1,"location":"⠀⠀ ⠀⠀ ⠀⠀vatican⠀⠀ ⠀⠀ !!","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDQ6VXNlcjU1NTQxMDcw","login":"halavah","name":"halavah","url":"https://github.com/halavah","avatarUrl":"https://avatars.githubusercontent.com/u/55541070?s=80&v=4","followers":36,"publicRepos":63,"location":"Vatican","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06"},
   {"rank":3,"id":"MDQ6VXNlcjM3ODAxNjY=","login":"DMMCA","name":"Ninj4Pri3st","url":"https://github.com/DMMCA","avatarUrl":"https://avatars.githubusercontent.com/u/3780166?s=80&v=4","followers":24,"publicRepos":75,"location":"Vatican City","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
   {"rank":4,"id":"MDQ6VXNlcjYzMzc4Mw==","login":"LBreda","name":"Lorenzo Breda","url":"https://github.com/LBreda","avatarUrl":"https://avatars.githubusercontent.com/u/633783?s=80&v=4","followers":23,"publicRepos":39,"location":"Vatican City State","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-06"},
@@ -82,7 +82,7 @@
   {"rank":73,"id":"U_kgDOCGLO-A","login":"GensuiYopolis","name":"Yopolis","url":"https://github.com/GensuiYopolis","avatarUrl":"https://avatars.githubusercontent.com/u/140693240?s=80&v=4","followers":0,"publicRepos":0,"location":"Vatican City","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
   {"rank":74,"id":"MDQ6VXNlcjg5MTEwOTQ3","login":"guiyingcaicode92338","name":"guiying","url":"https://github.com/guiyingcaicode92338","avatarUrl":"https://avatars.githubusercontent.com/u/89110947?s=80&v=4","followers":0,"publicRepos":0,"location":"梵蒂冈","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-10"},
   {"rank":75,"id":"U_kgDOBka9sg","login":"HereIsGabe","name":"Gabe","url":"https://github.com/HereIsGabe","avatarUrl":"https://avatars.githubusercontent.com/u/105299378?s=80&v=4","followers":0,"publicRepos":0,"location":"Vatican - Holy City","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
-  {"rank":76,"id":"U_kgDOByPEgw","login":"idiot-proof","name":"idiot.proof","url":"https://github.com/idiot-proof","avatarUrl":"https://avatars.githubusercontent.com/u/119784579?s=80&v=4","followers":0,"publicRepos":0,"location":"The Holly See - Vatican City","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
+  {"rank":76,"id":"U_kgDOByPEgw","login":"idiot-proof","name":"idiot.proof","url":"https://github.com/idiot-proof","avatarUrl":"https://avatars.githubusercontent.com/u/119784579?s=80&v=4","followers":0,"publicRepos":0,"location":"The Holly See - Vatican City","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":77,"id":"MDQ6VXNlcjUzODc1MDc5","login":"iiopw","name":"io","url":"https://github.com/iiopw","avatarUrl":"https://avatars.githubusercontent.com/u/53875079?s=80&v=4","followers":0,"publicRepos":0,"location":"Vatican City","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
   {"rank":78,"id":"MDQ6VXNlcjYxMzQxNDc1","login":"JackRemzi","name":"Jack Remzi","url":"https://github.com/JackRemzi","avatarUrl":"https://avatars.githubusercontent.com/u/61341475?s=80&v=4","followers":0,"publicRepos":0,"location":"Vatican City State","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-04"},
   {"rank":79,"id":"MDQ6VXNlcjEzMzg1MDEz","login":"Krokson","name":null,"url":"https://github.com/Krokson","avatarUrl":"https://avatars.githubusercontent.com/u/13385013?s=80&v=4","followers":0,"publicRepos":0,"location":"Vatican","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-04"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"U_kgDOBf8fzw","login":"the-one-and-only-me","name":"Verdigris","url":"https://github.com/the-one-and-only-me","avatarUrl":"https://avatars.githubusercontent.com/u/100605903?s=80&v=4","followers":0,"publicRepos":0,"location":"Vatican City","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-05"},
   {"rank":100,"id":"U_kgDODNj5Vw","login":"YoungChibrax","name":"Young Chirax","url":"https://github.com/YoungChibrax","avatarUrl":"https://avatars.githubusercontent.com/u/215546199?s=80&v=4","followers":0,"publicRepos":0,"location":"Vatican City","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-05"}
 ],
-"contentHash": "8cfdff80bf9600f6",
-"updatedAt": "2026-12-11T09:55:27.400Z",
+"contentHash": "99e5ec97e1e1421f",
+"updatedAt": "2026-12-12T03:14:53.627Z",
 "verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-11T09:55:27.400Z"
+"generatedAt": "2026-12-12T03:14:53.627Z"
 }

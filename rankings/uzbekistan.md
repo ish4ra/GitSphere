@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **81** | 08 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **85** | 09 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -95,14 +95,14 @@
 <td align="right">11</td>
 <td><img src="https://github.com/Davronov-Alimardon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davronov-Alimardon/canva-clone"><b>Davronov-Alimardon/canva-clone</b></a><br><sub>A production-ready graphic design SaaS platform with an intuitive drag-and-drop editor, AI-powered features, and comple…</sub></td>
 <td align="right"><b>546</b></td>
-<td align="right">269</td>
+<td align="right">267</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/agent-second-brain"><b>smixs/agent-second-brain</b></a><br><sub>An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 2…</sub></td>
-<td align="right"><b>520</b></td>
-<td align="right">239</td>
+<td align="right"><b>524</b></td>
+<td align="right">240</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/akhatkulov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akhatkulov/InstaCracker-CLI"><b>akhatkulov/InstaCracker-CLI</b></a><br><sub>Instagram password cracker - CLI</sub></td>
-<td align="right"><b>249</b></td>
+<td align="right"><b>251</b></td>
 <td align="right">97</td>
 <td>Python</td>
 </tr>
@@ -213,8 +213,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/XusinboyBekchanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XusinboyBekchanov/VisualFBEditor"><b>XusinboyBekchanov/VisualFBEditor</b></a><br><sub>IDE for FreeBasic</sub></td>
-<td align="right"><b>235</b></td>
-<td align="right">49</td>
+<td align="right"><b>236</b></td>
+<td align="right">50</td>
 <td>FreeBASIC</td>
 </tr>
 <tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/mukhriddin-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mukhriddin-dev/mukhriddin-dev"><b>mukhriddin-dev/mukhriddin-dev</b></a></td>
-<td align="right"><b>199</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/awesome-claude-output-styles"><b>smixs/awesome-claude-output-styles</b></a><br><sub>Make Claude talk like a human: 17 installable output styles for Claude Code, built on credited methodologies</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
@@ -387,17 +387,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/professorDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/professorDeveloper/sozo"><b>professorDeveloper/sozo</b></a><br><sub>Sozo focuses on a cinematic mobile experience: fast browsing, clean visuals, smooth playback, and a layout that feels m…</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">16</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/nickisnotgaara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickisnotgaara/ozon-parser"><b>nickisnotgaara/ozon-parser</b></a><br><sub>Ozon Parser - мощный инструмент для парсинга товаров с Ozon.ru. Извлекает данные о товарах, ценах и продавцах через API…</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">25</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><img src="https://github.com/professorDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/professorDeveloper/sozo"><b>professorDeveloper/sozo</b></a><br><sub>Sozo focuses on a cinematic mobile experience: fast browsing, clean visuals, smooth playback, and a layout that feels m…</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">16</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -588,6 +588,34 @@
 <td align="right">8</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/incrediblesy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/incrediblesy/Meloplay"><b>incrediblesy/Meloplay</b></a><br><sub>A clean, fast, offline-first local music player for Android built with Flutter and Material 3.</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">28</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/kurikomi-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurikomi-labs/komi-learn"><b>kurikomi-labs/komi-learn</b></a> <sub>archived</sub><br><sub>Continuous memory + self-improvement for AI agents. Learns how you work, recalls it automatically, no commands. Claude…</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/iYaroslav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iYaroslav/esc-pos-android"><b>iYaroslav/esc-pos-android</b></a><br><sub>ESC/POS printer library wrapper</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">26</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/hyprland-rice"><b>Andrey0189/hyprland-rice</b></a><br><sub>My hyprland configuration files</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">6</td>
+<td>CSS</td>
+</tr>
 </tbody>
 </table>
 
@@ -596,7 +624,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 81 stars; 81 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 79 stars; 85 attributed candidates are tracked.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

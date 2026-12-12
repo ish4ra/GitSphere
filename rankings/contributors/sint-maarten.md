@@ -14,29 +14,29 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **5** | 04 Dec 2026 | <a href="../../data/contributors/SX.json">JSON</a> |
+| 🟢 Published | **5** | 06 Dec 2026 | <a href="../../data/contributors/SX.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>07 Dec 2025</b> to <b>07 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>12 Dec 2025</b> to <b>12 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/ccnicholls99"><img src="https://avatars.githubusercontent.com/u/26383029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccnicholls99"><b>Craig Nicholls</b></a><br><sub>&#64;ccnicholls99 · 0 followers</sub></td>
-<td align="right"><b>130</b></td>
-<td align="right">128</td>
+<td><a href="https://github.com/kyepai"><img src="https://avatars.githubusercontent.com/u/317004991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyepai"><b>Kyle Patrick</b></a><br><sub>&#64;kyepai · 0 followers</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">140</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/kyepai"><img src="https://avatars.githubusercontent.com/u/317004991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyepai"><b>Kyle Patrick</b></a><br><sub>&#64;kyepai · 0 followers</sub></td>
-<td align="right"><b>129</b></td>
-<td align="right">127</td>
+<td><a href="https://github.com/ccnicholls99"><img src="https://avatars.githubusercontent.com/u/26383029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccnicholls99"><b>Craig Nicholls</b></a><br><sub>&#64;ccnicholls99 · 0 followers</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">128</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

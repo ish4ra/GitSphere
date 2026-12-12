@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **44** | 08 Dec 2026 | <a href="../data/KH.json">JSON</a> |
+| 🟡 Provisional | **44** | 09 Dec 2026 | <a href="../data/KH.json">JSON</a> |
 
 </div>
 
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/swing-modal-dialog"><b>DJ-Raven/swing-modal-dialog</b></a><br><sub>Java Swing UI library custom with FlatLaf</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">28</td>
 <td>Java</td>
 </tr>

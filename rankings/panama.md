@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 08 Dec 2026 | <a href="../data/PA.json">JSON</a> |
+| 🟡 Provisional | **20** | 09 Dec 2026 | <a href="../data/PA.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/vAPI-Network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vAPI-Network/vapi-network"><b>vAPI-Network/vapi-network</b></a><br><sub>Buyer-controlled client for x402 API payments in USDC on Base.</sub></td>
-<td align="right"><b>6,309</b></td>
-<td align="right">232</td>
+<td align="right"><b>6,470</b></td>
+<td align="right">239</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -154,6 +154,13 @@
 <td align="right">7</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/calvinfroedge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calvinfroedge/octobadge-github-badge"><b>calvinfroedge/octobadge-github-badge</b></a><br><sub>OctoBadge - Unofficial Github Badge for Display Data About Your Github History</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">8</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -162,7 +169,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 86 stars; 19 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 79 stars; 20 attributed candidates are tracked.
 - **Location discovery:** term 0 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

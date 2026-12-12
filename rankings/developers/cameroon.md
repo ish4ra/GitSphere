@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/elliottminns"><img src="https://avatars.githubusercontent.com/u/3148319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elliottminns"><b>Elliott Minns</b></a><br><sub>&#64;elliottminns</sub></td>
-<td align="right"><b>1,190</b></td>
+<td align="right"><b>1,191</b></td>
 <td align="right">134</td>
 <td><sub>About</sub></td>
 </tr>
@@ -213,23 +213,23 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/itzomen"><img src="https://avatars.githubusercontent.com/u/61752841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itzomen"><b>Peng Boris Akebuon</b></a><br><sub>&#64;itzomen</sub></td>
-<td align="right"><b>155</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">38</td>
 <td><sub>Buea, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/lele-maxwell"><img src="https://avatars.githubusercontent.com/u/180977993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lele-maxwell"><b>Lele Maxwell</b></a><br><sub>&#64;lele-maxwell</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">82</td>
+<td><sub>Cmeroon,Bangante</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/Njong392"><img src="https://avatars.githubusercontent.com/u/81039882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Njong392"><b>Njong Emy</b></a><br><sub>&#64;Njong392</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">107</td>
 <td><sub>Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/lele-maxwell"><img src="https://avatars.githubusercontent.com/u/180977993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lele-maxwell"><b>Lele Maxwell</b></a><br><sub>&#64;lele-maxwell</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">82</td>
-<td><sub>Cmeroon,Bangante</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -1003,31 +1003,31 @@
 </tr>
 <tr>
 <td align="right">141</td>
+<td><a href="https://github.com/clementbouni-arch"><img src="https://avatars.githubusercontent.com/u/237706224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clementbouni-arch"><b>Clément BOUNI</b></a><br><sub>&#64;clementbouni-arch</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">14</td>
+<td><sub>Yaounde, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">142</td>
 <td><a href="https://github.com/jeansamist"><img src="https://avatars.githubusercontent.com/u/79153739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeansamist"><b>BAHA Ephraïm</b></a><br><sub>&#64;jeansamist</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">95</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">142</td>
+<td align="right">143</td>
 <td><a href="https://github.com/KambangSinclaire"><img src="https://avatars.githubusercontent.com/u/45803925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KambangSinclaire"><b>Kambang Sinclaire</b></a><br><sub>&#64;KambangSinclaire</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">55</td>
 <td><sub>Douala, Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">143</td>
+<td align="right">144</td>
 <td><a href="https://github.com/Ngulefac"><img src="https://avatars.githubusercontent.com/u/60319708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ngulefac"><b>Ngulefac</b></a><br><sub>&#64;Ngulefac</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">15</td>
 <td><sub>Cameroon-Buea</sub></td>
-</tr>
-<tr>
-<td align="right">144</td>
-<td><a href="https://github.com/clementbouni-arch"><img src="https://avatars.githubusercontent.com/u/237706224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clementbouni-arch"><b>Clément BOUNI</b></a><br><sub>&#64;clementbouni-arch</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">14</td>
-<td><sub>Yaounde, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">145</td>

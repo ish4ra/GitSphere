@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 09 Dec 2026 | <a href="../data/CF.json">JSON</a> |
+| 🟡 Provisional | **7** | 09 Dec 2026 | <a href="../data/CF.json">JSON</a> |
 
 </div>
 
@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/Oefenweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oefenweb/ansible-haproxy"><b>Oefenweb/ansible-haproxy</b></a><br><sub>Ansible role to set up (the latest version of) HAProxy in Ubuntu systems</sub></td>
 <td align="right"><b>123</b></td>
-<td align="right">104</td>
+<td align="right">103</td>
 <td>Jinja</td>
 </tr>
 <tr>
@@ -63,6 +63,13 @@
 <td align="right">23</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/Oefenweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oefenweb/ansible-wordpress"><b>Oefenweb/ansible-wordpress</b></a><br><sub>Ansible role to set up (multiple) wordpress installations in Debian-like systems (using wp-cli)</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">37</td>
+<td>Shell</td>
+</tr>
 </tbody>
 </table>
 
@@ -71,7 +78,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 105 stars; 6 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 80 stars; 7 attributed candidates are tracked.
 - 24 multi-repository owners are queued for expansion.
 - **Location discovery:** term 24 of 59 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -24,112 +24,112 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/CorentinJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CorentinJ/Real-Time-Voice-Cloning"><b>CorentinJ/Real-Time-Voice-Cloning</b></a><br><sub>Clone a voice in 5 seconds to generate arbitrary speech in real-time</sub></td>
-<td align="right"><b>60,268</b></td>
-<td align="right">9,352</td>
+<td align="right"><b>60,267</b></td>
+<td align="right">9,345</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/odoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/odoo/odoo"><b>odoo/odoo</b></a><br><sub>Odoo. Open Source Apps To Grow Your Business.</sub></td>
-<td align="right"><b>56,386</b></td>
-<td align="right">34,524</td>
+<td align="right"><b>56,445</b></td>
+<td align="right">34,555</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/JanDeDobbeleer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JanDeDobbeleer/oh-my-posh"><b>JanDeDobbeleer/oh-my-posh</b></a><br><sub>The most customisable and low-latency cross platform/shell prompt renderer</sub></td>
-<td align="right"><b>23,846</b></td>
-<td align="right">2,810</td>
+<td align="right"><b>23,862</b></td>
+<td align="right">2,812</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/lazy.nvim"><b>folke/lazy.nvim</b></a><br><sub>💤 A modern plugin manager for Neovim</sub></td>
-<td align="right"><b>21,945</b></td>
+<td align="right"><b>21,961</b></td>
 <td align="right">673</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-permission"><b>spatie/laravel-permission</b></a><br><sub>Associate users with roles and permissions</sub></td>
-<td align="right"><b>12,993</b></td>
+<td align="right"><b>12,992</b></td>
 <td align="right">1,822</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/NielsRogge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NielsRogge/Transformers-Tutorials"><b>NielsRogge/Transformers-Tutorials</b></a><br><sub>This repository contains demos I made with the Transformers library by HuggingFace.</sub></td>
-<td align="right"><b>11,791</b></td>
-<td align="right">1,725</td>
+<td align="right"><b>11,795</b></td>
+<td align="right">1,726</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/bendc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bendc/frontend-guidelines"><b>bendc/frontend-guidelines</b></a><br><sub>Some HTML, CSS and JS best practices.</sub></td>
-<td align="right"><b>9,134</b></td>
+<td align="right"><b>9,136</b></td>
 <td align="right">671</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/tokyonight.nvim"><b>folke/tokyonight.nvim</b></a><br><sub>🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional…</sub></td>
-<td align="right"><b>8,417</b></td>
-<td align="right">558</td>
+<td align="right"><b>8,428</b></td>
+<td align="right">559</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/snacks.nvim"><b>folke/snacks.nvim</b></a><br><sub>🍿 A collection of QoL plugins for Neovim</sub></td>
-<td align="right"><b>8,267</b></td>
-<td align="right">535</td>
+<td align="right"><b>8,274</b></td>
+<td align="right">537</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/which-key.nvim"><b>folke/which-key.nvim</b></a><br><sub>💥 Create key bindings that stick. WhichKey helps you remember your Neovim keymaps, by showing available keybindings in…</sub></td>
-<td align="right"><b>7,501</b></td>
-<td align="right">279</td>
+<td align="right"><b>7,511</b></td>
+<td align="right">280</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/trouble.nvim"><b>folke/trouble.nvim</b></a><br><sub>🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble yo…</sub></td>
-<td align="right"><b>7,061</b></td>
-<td align="right">219</td>
+<td align="right"><b>7,076</b></td>
+<td align="right">221</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/RobinHerbots.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobinHerbots/Inputmask"><b>RobinHerbots/Inputmask</b></a><br><sub>Input Mask plugin</sub></td>
-<td align="right"><b>6,444</b></td>
-<td align="right">2,089</td>
+<td align="right"><b>6,446</b></td>
+<td align="right">2,090</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/nWidart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nWidart/laravel-modules"><b>nWidart/laravel-modules</b></a><br><sub>Module Management In Laravel</sub></td>
-<td align="right"><b>6,250</b></td>
-<td align="right">1,012</td>
+<td align="right"><b>6,247</b></td>
+<td align="right">1,013</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/JanVanRyswyck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JanVanRyswyck/awesome-talks"><b>JanVanRyswyck/awesome-talks</b></a><br><sub>Awesome online talks and screencasts</sub></td>
-<td align="right"><b>6,218</b></td>
+<td align="right"><b>6,217</b></td>
 <td align="right">414</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-medialibrary"><b>spatie/laravel-medialibrary</b></a><br><sub>Associate files with Eloquent models</sub></td>
-<td align="right"><b>6,171</b></td>
-<td align="right">1,095</td>
+<td align="right"><b>6,170</b></td>
+<td align="right">1,094</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-backup"><b>spatie/laravel-backup</b></a><br><sub>A package to backup your Laravel app</sub></td>
-<td align="right"><b>6,032</b></td>
+<td align="right"><b>6,031</b></td>
 <td align="right">789</td>
 <td>PHP</td>
 </tr>
@@ -143,28 +143,28 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-activitylog"><b>spatie/laravel-activitylog</b></a><br><sub>Log activity inside your Laravel app</sub></td>
-<td align="right"><b>5,917</b></td>
+<td align="right"><b>5,919</b></td>
 <td align="right">751</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/noice.nvim"><b>folke/noice.nvim</b></a><br><sub>💥 Highly experimental plugin that completely replaces the UI for messages, cmdline and the popupmenu.</sub></td>
-<td align="right"><b>5,836</b></td>
-<td align="right">185</td>
+<td align="right"><b>5,837</b></td>
+<td align="right">186</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/useplunk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/useplunk/plunk"><b>useplunk/plunk</b></a><br><sub>The Open-Source Email Platform</sub></td>
-<td align="right"><b>5,658</b></td>
-<td align="right">450</td>
+<td align="right"><b>5,665</b></td>
+<td align="right">452</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/browsershot"><b>spatie/browsershot</b></a><br><sub>Convert HTML to an image, PDF or string</sub></td>
-<td align="right"><b>5,253</b></td>
+<td align="right"><b>5,252</b></td>
 <td align="right">508</td>
 <td>PHP</td>
 </tr>

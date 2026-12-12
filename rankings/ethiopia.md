@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **45** | 08 Dec 2026 | <a href="../data/ET.json">JSON</a> |
+| 🟡 Provisional | **48** | 09 Dec 2026 | <a href="../data/ET.json">JSON</a> |
 
 </div>
 
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/betsha1830.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/betsha1830/navispot"><b>betsha1830/navispot</b></a><br><sub>Export Spotify playlists to Navidrome.</sub></td>
-<td align="right"><b>155</b></td>
+<td align="right"><b>154</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/YafetGetu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YafetGetu/telegram-member-scraper-adder"><b>YafetGetu/telegram-member-scraper-adder</b></a><br><sub>Free Telegram Member Manager(adder/scraper) - A Python tool for educational API learning. Includes member scraping and…</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">18</td>
 <td>Python</td>
 </tr>
@@ -336,6 +336,27 @@
 <td align="right">0</td>
 <td>C</td>
 </tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/NahomAl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NahomAl/ethiobank_receipts"><b>NahomAl/ethiobank&#95;receipts</b></a><br><sub>Fast and reliable Python library to extract and verify payment receipts from major Ethiopian banks (CBE, Dashen, Awash,…</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">30</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Furniture-App-UI"><b>devefy/Flutter-Furniture-App-UI</b></a></td>
+<td align="right"><b>79</b></td>
+<td align="right">26</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/KhalidShikur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhalidShikur/OpenSUSE-Linux-Documentation"><b>KhalidShikur/OpenSUSE-Linux-Documentation</b></a><br><sub>Operating System and System Programming course Individual Assignment with System Call Implementation.</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
 </tbody>
 </table>
 
@@ -344,7 +365,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 82 stars; 45 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 79 stars; 48 attributed candidates are tracked.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

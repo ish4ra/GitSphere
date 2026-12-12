@@ -725,7 +725,7 @@
 <td align="right">101</td>
 <td><a href="https://github.com/duksh"><img src="https://avatars.githubusercontent.com/u/586947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duksh"><b>Duksh Koonjoobeeharry</b></a><br><sub>&#64;duksh</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">183</td>
+<td align="right">184</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>

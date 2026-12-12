@@ -24,112 +24,112 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/vinta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinta/awesome-python"><b>vinta/awesome-python</b></a><br><sub>The definitive list that answers &quot;I want to do X in Python, which tool should I use?&quot;</sub></td>
-<td align="right"><b>338,870</b></td>
-<td align="right">29,203</td>
+<td align="right"><b>339,501</b></td>
+<td align="right">29,215</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/topjohnwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/topjohnwu/Magisk"><b>topjohnwu/Magisk</b></a><br><sub>The Magic Mask for Android</sub></td>
-<td align="right"><b>64,638</b></td>
-<td align="right">19,730</td>
+<td align="right"><b>64,721</b></td>
+<td align="right">19,770</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/yorukot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yorukot/superfile"><b>yorukot/superfile</b></a><br><sub>Pretty fancy and modern terminal file manager</sub></td>
-<td align="right"><b>24,191</b></td>
-<td align="right">832</td>
+<td align="right"><b>24,228</b></td>
+<td align="right">835</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/chentsulin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chentsulin/awesome-graphql"><b>chentsulin/awesome-graphql</b></a><br><sub>Awesome list of GraphQL</sub></td>
-<td align="right"><b>15,189</b></td>
-<td align="right">1,253</td>
+<td align="right"><b>15,190</b></td>
+<td align="right">1,255</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/qazbnm456.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qazbnm456/awesome-web-security"><b>qazbnm456/awesome-web-security</b></a><br><sub>🐶 A curated list of Web Security materials and resources.</sub></td>
-<td align="right"><b>14,144</b></td>
-<td align="right">1,879</td>
+<td align="right"><b>14,155</b></td>
+<td align="right">1,880</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ikatyang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikatyang/emoji-cheat-sheet"><b>ikatyang/emoji-cheat-sheet</b></a><br><sub>A markdown version emoji cheat sheet</sub></td>
-<td align="right"><b>13,831</b></td>
-<td align="right">4,587</td>
+<td align="right"><b>13,830</b></td>
+<td align="right">4,584</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/swaggo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swaggo/swag"><b>swaggo/swag</b></a><br><sub>Automatically generate RESTful API documentation with Swagger 2.0 for Go.</sub></td>
-<td align="right"><b>13,053</b></td>
-<td align="right">1,470</td>
+<td align="right"><b>13,056</b></td>
+<td align="right">1,473</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/FongMi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FongMi/TV"><b>FongMi/TV</b></a></td>
-<td align="right"><b>11,026</b></td>
-<td align="right">3,165</td>
+<td align="right"><b>11,066</b></td>
+<td align="right">3,179</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/onceupon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onceupon/Bash-Oneliner"><b>onceupon/Bash-Oneliner</b></a><br><sub>A collection of handy Bash One-Liners and terminal tricks for data processing and Linux system maintenance.</sub></td>
-<td align="right"><b>10,812</b></td>
+<td align="right"><b>10,815</b></td>
 <td align="right">667</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/jhen0409.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jhen0409/react-native-debugger"><b>jhen0409/react-native-debugger</b></a><br><sub>The standalone app based on official debugger of React Native, and includes React Inspector / Redux DevTools</sub></td>
-<td align="right"><b>10,433</b></td>
+<td align="right"><b>10,429</b></td>
 <td align="right">806</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/hoochanlon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoochanlon/hamuleite"><b>hoochanlon/hamuleite</b></a><br><sub>🌊深度整合全球顶尖学术、金融与教育资源：学术板块汇聚 JSTOR、Taylor &amp; Francis、剑桥大学出版社等权威平台的论文，并接入 Z-Library 影子图书馆的海量电子书；教育板块收录香港、新加坡从小学到高中以及大学学科教科…</sub></td>
-<td align="right"><b>10,183</b></td>
-<td align="right">1,919</td>
+<td align="right"><b>10,200</b></td>
+<td align="right">1,922</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/hackmdio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hackmdio/codimd"><b>hackmdio/codimd</b></a><br><sub>CodiMD - Realtime collaborative markdown notes on all platforms.</sub></td>
-<td align="right"><b>10,164</b></td>
-<td align="right">1,122</td>
+<td align="right"><b>10,166</b></td>
+<td align="right">1,121</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/jadore801120.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jadore801120/attention-is-all-you-need-pytorch"><b>jadore801120/attention-is-all-you-need-pytorch</b></a><br><sub>A PyTorch implementation of the Transformer model in &quot;Attention is All You Need&quot;.</sub></td>
-<td align="right"><b>9,838</b></td>
+<td align="right"><b>9,837</b></td>
 <td align="right">2,095</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/hoochanlon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoochanlon/fq-book"><b>hoochanlon/fq-book</b></a><br><sub>📖《这本书能让你连接互联网》 详细阐述代理、隧道、VPN运作过程，并对GFW策略如：地址端口封锁、服务器缓存投毒、数字验证攻击、SSL连接阻断做相关的原理说明</sub></td>
-<td align="right"><b>9,524</b></td>
-<td align="right">1,861</td>
+<td align="right"><b>9,793</b></td>
+<td align="right">1,911</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/emacs-tw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emacs-tw/awesome-emacs"><b>emacs-tw/awesome-emacs</b></a><br><sub>A community driven list of useful Emacs packages, libraries and other items.</sub></td>
-<td align="right"><b>9,437</b></td>
+<td align="right"><b>9,439</b></td>
 <td align="right">602</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/maxence-charriere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxence-charriere/go-app"><b>maxence-charriere/go-app</b></a><br><sub>A package to build progressive web apps with Go programming language and WebAssembly.</sub></td>
-<td align="right"><b>8,988</b></td>
+<td align="right"><b>8,994</b></td>
 <td align="right">406</td>
 <td>Go</td>
 </tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/eternnoir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eternnoir/pyTelegramBotAPI"><b>eternnoir/pyTelegramBotAPI</b></a><br><sub>Python Telegram bot api.</sub></td>
-<td align="right"><b>8,804</b></td>
+<td align="right"><b>8,805</b></td>
 <td align="right">2,145</td>
 <td>Python</td>
 </tr>
@@ -157,36 +157,36 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/FongMi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FongMi/Release"><b>FongMi/Release</b></a></td>
-<td align="right"><b>7,916</b></td>
-<td align="right">1,035</td>
+<td align="right"><b>7,951</b></td>
+<td align="right">1,040</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/memochou1993.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/memochou1993/gpt-ai-assistant"><b>memochou1993/gpt-ai-assistant</b></a><br><sub>OpenAI + LINE + Vercel = GPT AI Assistant</sub></td>
-<td align="right"><b>7,730</b></td>
-<td align="right">9,450</td>
+<td align="right"><b>7,732</b></td>
+<td align="right">9,446</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/leolin310148.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leolin310148/ShortcutBadger"><b>leolin310148/ShortcutBadger</b></a><br><sub>An Android library supports badge notification like iOS in Samsung, LG, Sony and HTC launchers.</sub></td>
-<td align="right"><b>7,318</b></td>
+<td align="right"><b>7,317</b></td>
 <td align="right">1,338</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/appleboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appleboy/ssh-action"><b>appleboy/ssh-action</b></a><br><sub>GitHub Actions for executing remote ssh commands.</sub></td>
-<td align="right"><b>6,252</b></td>
-<td align="right">673</td>
+<td align="right"><b>6,255</b></td>
+<td align="right">674</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/z-huang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/z-huang/InnerTune"><b>z-huang/InnerTune</b></a><br><sub>A Material 3 YouTube Music client for Android</sub></td>
-<td align="right"><b>6,163</b></td>
-<td align="right">461</td>
+<td align="right"><b>6,162</b></td>
+<td align="right">462</td>
 <td>Kotlin</td>
 </tr>
 <tr>

@@ -1348,7 +1348,7 @@
 <td align="right">190</td>
 <td><a href="https://github.com/IsaltinaPepete"><img src="https://avatars.githubusercontent.com/u/116559992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IsaltinaPepete"><b>Isaltina Brizito José Francisco Pepete</b></a><br><sub>&#64;IsaltinaPepete</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>

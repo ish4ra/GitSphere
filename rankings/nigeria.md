@@ -24,29 +24,29 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/colima"><b>abiosoft/colima</b></a><br><sub>Container runtimes on macOS (and Linux) with minimal setup</sub></td>
-<td align="right"><b>31,985</b></td>
-<td align="right">653</td>
+<td align="right"><b>32,017</b></td>
+<td align="right">658</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">2</td>
-<td><img src="https://github.com/libracoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libracoder/kiri"><b>libracoder/kiri</b></a><br><sub>Small, fast containers on macOS, Windows and Linux, plus free public links to share what you&#39;re running.</sub></td>
-<td align="right"><b>16,791</b></td>
-<td align="right">828</td>
+<td><img src="https://github.com/libracoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libracoder/kiri"><b>libracoder/kiri</b></a><br><sub>Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers</sub></td>
+<td align="right"><b>17,514</b></td>
+<td align="right">865</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/tennc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tennc/webshell"><b>tennc/webshell</b></a><br><sub>This is a webshell open source project</sub></td>
-<td align="right"><b>10,816</b></td>
+<td align="right"><b>10,819</b></td>
 <td align="right">5,530</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/appcypher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appcypher/awesome-mcp-servers"><b>appcypher/awesome-mcp-servers</b></a> <sub>archived</sub><br><sub>Awesome MCP Servers - A curated list of Model Context Protocol servers</sub></td>
-<td align="right"><b>5,855</b></td>
-<td align="right">3,125</td>
+<td align="right"><b>5,862</b></td>
+<td align="right">3,199</td>
 <td>—</td>
 </tr>
 <tr>
@@ -591,7 +591,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/TheNoobInventor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheNoobInventor/lidarbot"><b>TheNoobInventor/lidarbot</b></a><br><sub>A differential drive robot is controlled using ROS2 Jazzy running on a Raspberry Pi 4 (running Ubuntu Server 24.04). Th…</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">36</td>
 <td>Python</td>
 </tr>

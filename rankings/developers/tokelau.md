@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/duboviy"><img src="https://avatars.githubusercontent.com/u/6747643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duboviy"><b>Eugene Duboviy</b></a><br><sub>&#64;duboviy</sub></td>
-<td align="right"><b>751</b></td>
+<td align="right"><b>752</b></td>
 <td align="right">47</td>
 <td><sub>Tokelau</sub></td>
 </tr>

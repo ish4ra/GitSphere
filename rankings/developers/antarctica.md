@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/nvk"><img src="https://avatars.githubusercontent.com/u/797193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvk"><b>nvk</b></a><br><sub>&#64;nvk</sub></td>
-<td align="right"><b>534</b></td>
+<td align="right"><b>532</b></td>
 <td align="right">137</td>
 <td><sub>🇦🇶</sub></td>
 </tr>

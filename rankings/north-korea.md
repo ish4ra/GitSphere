@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 08 Dec 2026 | <a href="../data/KP.json">JSON</a> |
+| 🟡 Provisional | **16** | 09 Dec 2026 | <a href="../data/KP.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/EwingYangs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EwingYangs/awesome-open-gpt"><b>EwingYangs/awesome-open-gpt</b></a><br><sub>Collection of Open Source Projects Related to GPT，GPT相关开源项目合集🚀、精选🔥🔥</sub></td>
-<td align="right"><b>6,076</b></td>
-<td align="right">542</td>
+<td align="right"><b>6,075</b></td>
+<td align="right">543</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/EwingYangs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EwingYangs/weixin-order"><b>EwingYangs/weixin-order</b></a><br><sub>基于微信公众号的点餐系统</sub></td>
 <td align="right"><b>157</b></td>
-<td align="right">67</td>
+<td align="right">66</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/94q.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/94q/valorant-internal"><b>94q/valorant-internal</b></a><br><sub>open source val internal cheat</sub></td>
-<td align="right"><b>93</b></td>
+<td align="right"><b>94</b></td>
 <td align="right">11</td>
 <td>C++</td>
 </tr>

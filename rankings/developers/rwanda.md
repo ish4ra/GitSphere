@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **483** | 03 Dec 2026 | <a href="../../data/developers/RW.json">JSON</a> |
+| 🟡 Provisional | **483** | 04 Dec 2026 | <a href="../../data/developers/RW.json">JSON</a> |
 
 </div>
 
@@ -282,31 +282,31 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/helen751"><img src="https://avatars.githubusercontent.com/u/65390055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helen751"><b>Helen Ugoeze Okereke</b></a><br><sub>&#64;helen751</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">50</td>
-<td><sub>Kigali, Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/ndizeyedavid"><img src="https://avatars.githubusercontent.com/u/126089767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndizeyedavid"><b>David Ndizeye</b></a><br><sub>&#64;ndizeyedavid</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">126</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
-<td><a href="https://github.com/CREDO23"><img src="https://avatars.githubusercontent.com/u/103337221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CREDO23"><b>Thierry CH.</b></a><br><sub>&#64;CREDO23</sub></td>
+<td align="right">39</td>
+<td><a href="https://github.com/helen751"><img src="https://avatars.githubusercontent.com/u/65390055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helen751"><b>Helen Ugoeze Okereke</b></a><br><sub>&#64;helen751</sub></td>
 <td align="right"><b>164</b></td>
-<td align="right">86</td>
-<td><sub>Rwanda</sub></td>
+<td align="right">50</td>
+<td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Josephat-S"><img src="https://avatars.githubusercontent.com/u/194397238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josephat-S"><b>Josephat Sangwa</b></a><br><sub>&#64;Josephat-S</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">30</td>
 <td><sub>Kigali, Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/CREDO23"><img src="https://avatars.githubusercontent.com/u/103337221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CREDO23"><b>Thierry CH.</b></a><br><sub>&#64;CREDO23</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">86</td>
+<td><sub>Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -956,7 +956,7 @@
 <td align="right">134</td>
 <td><a href="https://github.com/asmaatagelsir"><img src="https://avatars.githubusercontent.com/u/231688838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asmaatagelsir"><b>Asmaa Tagelsir</b></a><br><sub>&#64;asmaatagelsir</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">6</td>
+<td align="right">9</td>
 <td><sub>Rwanda/ Kigali</sub></td>
 </tr>
 <tr>

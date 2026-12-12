@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/SA.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/SA.json">JSON</a> |
 
 </div>
 
@@ -143,14 +143,14 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/BandarHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BandarHL/BHInstagram"><b>BandarHL/BHInstagram</b></a><br><sub>An awesome tweak for Instagram!</sub></td>
-<td align="right"><b>566</b></td>
+<td align="right"><b>567</b></td>
 <td align="right">73</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/cc1a2b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cc1a2b/JShunter"><b>cc1a2b/JShunter</b></a><br><sub>jshunter is a command-line tool designed for analyzing JavaScript files and extracting endpoints. This tool specializes…</sub></td>
-<td align="right"><b>553</b></td>
+<td align="right"><b>554</b></td>
 <td align="right">61</td>
 <td>Go</td>
 </tr>

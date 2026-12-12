@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/MotherSphere"><img src="https://avatars.githubusercontent.com/u/235695427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MotherSphere"><b>MotherSphere</b></a><br><sub>&#64;MotherSphere</sub></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>59</b></td>
 <td align="right">74</td>
 <td><sub>Colony</sub></td>
 </tr>
@@ -219,7 +219,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 27 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 21 of 59 in round 1.
+- **Location discovery:** term 24 of 59 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

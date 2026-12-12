@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/haad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haad/proxychains"><b>haad/proxychains</b></a><br><sub>proxychains - a tool that forces any TCP connection made by any given application to follow through proxy like TOR or a…</sub></td>
-<td align="right"><b>8,007</b></td>
+<td align="right"><b>8,010</b></td>
 <td align="right">681</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/ondrajz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ondrajz/go-callvis"><b>ondrajz/go-callvis</b></a><br><sub>Visualize call graph of a Go program using Graphviz</sub></td>
-<td align="right"><b>6,525</b></td>
+<td align="right"><b>6,527</b></td>
 <td align="right">430</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/itsgoingd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsgoingd/clockwork"><b>itsgoingd/clockwork</b></a><br><sub>Clockwork - php dev tools in your browser - server-side component</sub></td>
-<td align="right"><b>5,944</b></td>
-<td align="right">329</td>
+<td align="right"><b>5,942</b></td>
+<td align="right">330</td>
 <td>PHP</td>
 </tr>
 <tr>

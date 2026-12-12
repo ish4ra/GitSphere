@@ -24,28 +24,28 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/aseprite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aseprite/aseprite"><b>aseprite/aseprite</b></a><br><sub>Animated sprite editor &amp; pixel art tool (Windows, macOS, Linux)</sub></td>
-<td align="right"><b>41,437</b></td>
-<td align="right">9,669</td>
+<td align="right"><b>41,506</b></td>
+<td align="right">9,698</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/dragula"><b>bevacqua/dragula</b></a><br><sub>:ok&#95;hand: Drag and drop so simple it hurts</sub></td>
-<td align="right"><b>22,108</b></td>
-<td align="right">1,909</td>
+<td align="right"><b>22,104</b></td>
+<td align="right">1,908</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/maurosoria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maurosoria/dirsearch"><b>maurosoria/dirsearch</b></a><br><sub>Web path scanner</sub></td>
-<td align="right"><b>15,155</b></td>
-<td align="right">2,468</td>
+<td align="right"><b>15,165</b></td>
+<td align="right">2,467</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/guarinogabriel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guarinogabriel/Mac-CLI"><b>guarinogabriel/Mac-CLI</b></a><br><sub> macOS command line tool for developers – The ultimate tool to manage your Mac. It provides a huge set of command line…</sub></td>
-<td align="right"><b>9,138</b></td>
+<td align="right"><b>9,137</b></td>
 <td align="right">327</td>
 <td>Shell</td>
 </tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/anaibol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anaibol/awesome-serverless"><b>anaibol/awesome-serverless</b></a><br><sub>:cloud: A curated list of awesome services, solutions and resources for serverless / nobackend applications.</sub></td>
-<td align="right"><b>7,585</b></td>
+<td align="right"><b>7,584</b></td>
 <td align="right">758</td>
 <td>—</td>
 </tr>
@@ -67,7 +67,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/software-papers"><b>facundoolano/software-papers</b></a><br><sub>📚 A curated list of papers for Software Engineers</sub></td>
 <td align="right"><b>6,642</b></td>
-<td align="right">340</td>
+<td align="right">341</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -87,15 +87,15 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/gerardog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerardog/gsudo"><b>gerardog/gsudo</b></a><br><sub>Sudo for Windows</sub></td>
-<td align="right"><b>6,093</b></td>
-<td align="right">166</td>
+<td align="right"><b>6,095</b></td>
+<td align="right">165</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/sammwyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sammwyy/MikuMikuBeam"><b>sammwyy/MikuMikuBeam</b></a><br><sub>An open-source network stresser tool but it&#39;s Hatsune Miku</sub></td>
-<td align="right"><b>5,883</b></td>
-<td align="right">533</td>
+<td align="right"><b>5,884</b></td>
+<td align="right">532</td>
 <td>Go</td>
 </tr>
 <tr>

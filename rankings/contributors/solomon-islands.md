@@ -18,7 +18,7 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>04 Dec 2025</b> to <b>04 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>12 Dec 2025</b> to <b>12 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -35,8 +35,8 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/ReversalRedGarnet"><img src="https://avatars.githubusercontent.com/u/308604763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReversalRedGarnet"><b>Aziel Douglas Orihao</b></a><br><sub>&#64;ReversalRedGarnet · 0 followers</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">200</td>
+<td align="right"><b>243</b></td>
+<td align="right">203</td>
 <td align="right">25</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 08 Dec 2026 | <a href="../data/SR.json">JSON</a> |
+| 🟡 Provisional | **3** | 09 Dec 2026 | <a href="../data/SR.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/giannisanni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giannisanni/pulsar"><b>giannisanni/pulsar</b></a><br><sub>SSD-streaming inference engine for giant MoE models (Rust + CUDA). GLM 5.2 743B at 2 tok/s and Hy3 295B at 7 tok/s on t…</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>242</b></td>
 <td align="right">32</td>
 <td>Rust</td>
 </tr>

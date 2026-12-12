@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 04 Dec 2026 | <a href="../../data/developers/EH.json">JSON</a> |
+| 🟡 Provisional | **22** | 05 Dec 2026 | <a href="../../data/developers/EH.json">JSON</a> |
 
 </div>
 
@@ -156,13 +156,20 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/sidati56"><img src="https://avatars.githubusercontent.com/u/364994383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidati56"><b>Sidati lbalwi</b></a><br><sub>&#64;sidati56</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Western sahara</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/unastamm"><img src="https://avatars.githubusercontent.com/u/23506436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unastamm"><b>Orlo Hickle V</b></a><br><sub>&#64;unastamm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Western Sahara</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/yen-mi"><img src="https://avatars.githubusercontent.com/u/8530900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yen-mi"><b>yen-mi</b></a><br><sub>&#64;yen-mi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -176,8 +183,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 21 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 21 of 34 in round 1.
+- Organizations are excluded. 22 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 3 of 35 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

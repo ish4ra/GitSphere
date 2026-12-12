@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 08 Dec 2026 | <a href="../data/CM.json">JSON</a> |
+| 🟡 Provisional | **38** | 09 Dec 2026 | <a href="../data/CM.json">JSON</a> |
 
 </div>
 
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/yunweneric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yunweneric/flutter-open-ui"><b>yunweneric/flutter-open-ui</b></a><br><sub>Flutter open-source project that&#39;s all about pushing the boundaries of User Interfaces! 🌟✨ If you&#39;re a Flutter enthusi…</sub></td>
-<td align="right"><b>522</b></td>
+<td align="right"><b>523</b></td>
 <td align="right">134</td>
 <td>C++</td>
 </tr>
@@ -115,8 +115,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/elliottminns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elliottminns/dotfiles"><b>elliottminns/dotfiles</b></a></td>
-<td align="right"><b>243</b></td>
-<td align="right">11</td>
+<td align="right"><b>244</b></td>
+<td align="right">12</td>
 <td>Nix</td>
 </tr>
 <tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/clementbouni-arch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clementbouni-arch/hilton-yaounde-rag-concierge"><b>clementbouni-arch/hilton-yaounde-rag-concierge</b></a><br><sub>A Retrieval-Augmented Generation assistant for hotel guest support — case study on the Hilton Yaounde, built with Huggi…</sub></td>
-<td align="right"><b>94</b></td>
+<td align="right"><b>93</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>

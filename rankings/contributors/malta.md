@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ripienaar"><b>R.I.Pienaar</b></a><br><sub>&#64;ripienaar · 4,114 followers</sub></td>
+<td><a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ripienaar"><b>R.I.Pienaar</b></a><br><sub>&#64;ripienaar · 4,115 followers</sub></td>
 <td align="right"><b>4,068</b></td>
 <td align="right">2,721</td>
 <td align="right">716</td>
@@ -97,7 +97,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/TimidRobot"><img src="https://avatars.githubusercontent.com/u/691322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TimidRobot"><b>Timid Robot Zehta</b></a><br><sub>&#64;TimidRobot · 236 followers</sub></td>
+<td><a href="https://github.com/TimidRobot"><img src="https://avatars.githubusercontent.com/u/691322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TimidRobot"><b>Timid Robot Zehta</b></a><br><sub>&#64;TimidRobot · 235 followers</sub></td>
 <td align="right"><b>1,396</b></td>
 <td align="right">989</td>
 <td align="right">228</td>
@@ -1038,7 +1038,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 159 of 427 discovered developers (268 awaiting measurement).
+- **Measured:** 161 of 428 discovered developers (267 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 104 in round 1.

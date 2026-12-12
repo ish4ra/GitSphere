@@ -24,85 +24,85 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/iluwatar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iluwatar/java-design-patterns"><b>iluwatar/java-design-patterns</b></a><br><sub>Design patterns implemented in Java</sub></td>
-<td align="right"><b>94,924</b></td>
-<td align="right">27,306</td>
+<td align="right"><b>94,916</b></td>
+<td align="right">27,298</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/Asabeneh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asabeneh/30-Days-Of-Python"><b>Asabeneh/30-Days-Of-Python</b></a><br><sub>The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days…</sub></td>
-<td align="right"><b>80,361</b></td>
-<td align="right">14,348</td>
+<td align="right"><b>80,533</b></td>
+<td align="right">14,386</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Asabeneh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asabeneh/30-Days-Of-JavaScript"><b>Asabeneh/30-Days-Of-JavaScript</b></a><br><sub>30 days of JavaScript programming challenge is a step-by-step guide to learn JavaScript programming language in 30 days…</sub></td>
-<td align="right"><b>47,028</b></td>
-<td align="right">10,452</td>
+<td align="right"><b>47,050</b></td>
+<td align="right">10,454</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Asabeneh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asabeneh/30-Days-Of-React"><b>Asabeneh/30-Days-Of-React</b></a><br><sub>30 Days of React challenge is a step by step guide to learn React in 30 days. These videos may help too: https://www.yo…</sub></td>
-<td align="right"><b>27,531</b></td>
+<td align="right"><b>27,532</b></td>
 <td align="right">7,650</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/mxgmn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxgmn/WaveFunctionCollapse"><b>mxgmn/WaveFunctionCollapse</b></a><br><sub>Bitmap &amp; tilemap generation from a single example with the help of ideas from quantum mechanics</sub></td>
-<td align="right"><b>25,601</b></td>
+<td align="right"><b>25,604</b></td>
 <td align="right">1,375</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/wekan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wekan/wekan"><b>wekan/wekan</b></a><br><sub>FLOSS kanban, built with Meteor. Official Public Support at GitHub issues only. Official Private Pre-Paid Support at ht…</sub></td>
-<td align="right"><b>21,186</b></td>
+<td align="right"><b>21,189</b></td>
 <td align="right">3,002</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/petkaantonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/petkaantonov/bluebird"><b>petkaantonov/bluebird</b></a><br><sub>:bird: :zap: Bluebird is a full featured promise library with unmatched performance.</sub></td>
-<td align="right"><b>20,451</b></td>
+<td align="right"><b>20,452</b></td>
 <td align="right">2,296</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/amosblomqvist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amosblomqvist/learnharness"><b>amosblomqvist/learnharness</b></a><br><sub>Agent harness for learning difficult things.</sub></td>
-<td align="right"><b>16,779</b></td>
-<td align="right">1,998</td>
+<td align="right"><b>17,531</b></td>
+<td align="right">2,064</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/haltu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haltu/muuri"><b>haltu/muuri</b></a><br><sub>Infinite responsive, sortable, filterable and draggable layouts</sub></td>
-<td align="right"><b>10,936</b></td>
+<td align="right"><b>10,937</b></td>
 <td align="right">644</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Atarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Atarity/deploy-your-own-saas"><b>Atarity/deploy-your-own-saas</b></a><br><sub>List of &quot;only yours&quot; cloud services for everyday needs :black&#95;flag:</sub></td>
-<td align="right"><b>10,239</b></td>
-<td align="right">759</td>
+<td align="right"><b>10,248</b></td>
+<td align="right">761</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/nuejs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuejs/nue"><b>nuejs/nue</b></a><br><sub>Fastest way to build modern websites</sub></td>
-<td align="right"><b>8,800</b></td>
+<td align="right"><b>8,799</b></td>
 <td align="right">260</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/mxgmn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxgmn/MarkovJunior"><b>mxgmn/MarkovJunior</b></a><br><sub>Probabilistic language based on pattern matching and constraint propagation, 153 examples</sub></td>
-<td align="right"><b>8,654</b></td>
-<td align="right">371</td>
+<td align="right"><b>8,664</b></td>
+<td align="right">372</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -115,28 +115,28 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/tulir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tulir/whatsmeow"><b>tulir/whatsmeow</b></a><br><sub>Go library for the WhatsApp web multidevice API</sub></td>
-<td align="right"><b>8,048</b></td>
-<td align="right">1,353</td>
+<td align="right"><b>8,088</b></td>
+<td align="right">1,355</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/kimmobrunfeldt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimmobrunfeldt/progressbar.js"><b>kimmobrunfeldt/progressbar.js</b></a><br><sub>Responsive and slick progress bars</sub></td>
 <td align="right"><b>7,843</b></td>
-<td align="right">1,355</td>
+<td align="right">1,354</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/agronholm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agronholm/apscheduler"><b>agronholm/apscheduler</b></a><br><sub>Task scheduling library for Python</sub></td>
-<td align="right"><b>7,734</b></td>
-<td align="right">851</td>
+<td align="right"><b>7,762</b></td>
+<td align="right">858</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/alvarcarto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvarcarto/url-to-pdf-api"><b>alvarcarto/url-to-pdf-api</b></a><br><sub>Web page PDF/PNG rendering done right. Self-hosted service for rendering receipts, invoices, or any content.</sub></td>
-<td align="right"><b>7,100</b></td>
+<td align="right"><b>7,099</b></td>
 <td align="right">776</td>
 <td>HTML</td>
 </tr>
@@ -150,21 +150,21 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/jerry-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jerry-git/learn-python3"><b>jerry-git/learn-python3</b></a><br><sub>Jupyter notebooks for teaching/learning Python 3</sub></td>
-<td align="right"><b>6,880</b></td>
-<td align="right">1,838</td>
+<td align="right"><b>6,882</b></td>
+<td align="right">1,839</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/kijai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kijai/ComfyUI-WanVideoWrapper"><b>kijai/ComfyUI-WanVideoWrapper</b></a></td>
-<td align="right"><b>6,858</b></td>
+<td align="right"><b>6,856</b></td>
 <td align="right">728</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/marlonrichert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marlonrichert/zsh-autocomplete"><b>marlonrichert/zsh-autocomplete</b></a><br><sub>🤖 Real-time type-ahead completion for Zsh. Asynchronous find-as-you-type autocompletion.</sub></td>
-<td align="right"><b>6,817</b></td>
+<td align="right"><b>6,821</b></td>
 <td align="right">209</td>
 <td>Shell</td>
 </tr>
@@ -172,13 +172,13 @@
 <td align="right">22</td>
 <td><img src="https://github.com/tkarras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tkarras/progressive_growing_of_gans"><b>tkarras/progressive&#95;growing&#95;of&#95;gans</b></a><br><sub>Progressive Growing of GANs for Improved Quality, Stability, and Variation</sub></td>
 <td align="right"><b>6,174</b></td>
-<td align="right">1,078</td>
+<td align="right">1,077</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/youssefHosni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youssefHosni/Data-Science-Interview-Questions-Answers"><b>youssefHosni/Data-Science-Interview-Questions-Answers</b></a><br><sub>Curated list of data science interview questions and answers</sub></td>
-<td align="right"><b>5,917</b></td>
+<td align="right"><b>5,918</b></td>
 <td align="right">1,289</td>
 <td>—</td>
 </tr>
@@ -186,34 +186,34 @@
 <td align="right">24</td>
 <td><img src="https://github.com/memononen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/memononen/nanovg"><b>memononen/nanovg</b></a><br><sub>Antialiased 2D vector drawing library on top of OpenGL for UI and visualizations.</sub></td>
 <td align="right"><b>5,757</b></td>
-<td align="right">819</td>
+<td align="right">818</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/i-tu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/i-tu/Hasklig"><b>i-tu/Hasklig</b></a><br><sub>Hasklig - a code font with monospaced ligatures</sub></td>
-<td align="right"><b>5,713</b></td>
+<td align="right"><b>5,712</b></td>
 <td align="right">152</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/amosgyamfi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amosgyamfi/open-swiftui-animations"><b>amosgyamfi/open-swiftui-animations</b></a><br><sub>You don&#39;t need an animation library to add a simple effect to your SwiftUI app. Create it yourself with SwiftUI. This r…</sub></td>
-<td align="right"><b>5,700</b></td>
-<td align="right">296</td>
+<td align="right"><b>5,704</b></td>
+<td align="right">298</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/sallar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sallar/github-contributions-chart"><b>sallar/github-contributions-chart</b></a><br><sub>:octocat: Generate an image of all your Github contributions</sub></td>
-<td align="right"><b>5,617</b></td>
+<td align="right"><b>5,616</b></td>
 <td align="right">269</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/lhartikk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lhartikk/naivechain"><b>lhartikk/naivechain</b></a><br><sub>A blockchain implementation in 200 lines of code</sub></td>
-<td align="right"><b>5,289</b></td>
+<td align="right"><b>5,286</b></td>
 <td align="right">1,115</td>
 <td>JavaScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,767 stars; 150 attributed candidates are tracked.
-- 109 multi-repository owners are queued for expansion.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

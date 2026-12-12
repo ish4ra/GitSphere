@@ -3,9 +3,9 @@
 "mode": "developers",
 "methodologyVersion": "1.0.0",
 "country": {"code":"GS","name":"South Georgia & South Sandwich Islands","slug":"south-georgia-south-sandwich-islands"},
-"status": "provisional",
+"status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":15,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":22,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":15,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":22,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDODrKFzg","login":"Voblit","name":"Voblit","url":"https://github.com/Voblit","avatarUrl":"https://avatars.githubusercontent.com/u/246580686?s=80&v=4","followers":10,"publicRepos":26,"location":"SIQQ 1ZZ, South Georgia & South Sandwich Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08"},
   {"rank":2,"id":"MDQ6VXNlcjkwMDMxNzY2","login":"PlewaHugo","name":"HugoPlewa","url":"https://github.com/PlewaHugo","avatarUrl":"https://avatars.githubusercontent.com/u/90031766?s=80&v=4","followers":10,"publicRepos":17,"location":"Georgia Południowa i Sandwich Południowy","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06"},
@@ -15,16 +15,16 @@
   {"rank":6,"id":"MDQ6VXNlcjE1MTYyMjI3","login":"jms200","name":"Jonathan Stanley","url":"https://github.com/jms200","avatarUrl":"https://avatars.githubusercontent.com/u/15162227?s=80&v=4","followers":0,"publicRepos":17,"location":"South Georgia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-07"},
   {"rank":7,"id":"U_kgDOCu017w","login":"goobersmustik","name":null,"url":"https://github.com/goobersmustik","avatarUrl":"https://avatars.githubusercontent.com/u/183317999?s=80&v=4","followers":0,"publicRepos":5,"location":"South Georgia & South Sandwich Islands (GS)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-08"},
   {"rank":8,"id":"MDQ6VXNlcjgxMjc4MjY=","login":"LikeableHades","name":"Quinn","url":"https://github.com/LikeableHades","avatarUrl":"https://avatars.githubusercontent.com/u/8127826?s=80&v=4","followers":0,"publicRepos":5,"location":"South Georgia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-07"},
-  {"rank":9,"id":"U_kgDOCut5gA","login":"mrpouderfield","name":null,"url":"https://github.com/mrpouderfield","avatarUrl":"https://avatars.githubusercontent.com/u/183204224?s=80&v=4","followers":0,"publicRepos":5,"location":"Zuid-Georgia en Zuidelijke Sandwicheilanden (GS)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-04"},
+  {"rank":9,"id":"U_kgDOCut5gA","login":"mrpouderfield","name":null,"url":"https://github.com/mrpouderfield","avatarUrl":"https://avatars.githubusercontent.com/u/183204224?s=80&v=4","followers":0,"publicRepos":5,"location":"Zuid-Georgia en Zuidelijke Sandwicheilanden (GS)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12"},
   {"rank":10,"id":"MDQ6VXNlcjE2MjE4Njc=","login":"Androidx8791","name":"Stacey C.","url":"https://github.com/Androidx8791","avatarUrl":"https://avatars.githubusercontent.com/u/1621867?s=80&v=4","followers":0,"publicRepos":4,"location":"South Georgia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-07"},
   {"rank":11,"id":"U_kgDOCuBZiw","login":"sweetgermanakxo","name":null,"url":"https://github.com/sweetgermanakxo","avatarUrl":"https://avatars.githubusercontent.com/u/182475147?s=80&v=4","followers":0,"publicRepos":4,"location":"South Georgia & South Sandwich Islands (GS)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-08"},
-  {"rank":12,"id":"U_kgDOBiioNA","login":"60928375092815","name":"60928375092815","url":"https://github.com/60928375092815","avatarUrl":"https://avatars.githubusercontent.com/u/103327796?s=80&v=4","followers":0,"publicRepos":3,"location":"Grytviken","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-07"},
+  {"rank":12,"id":"U_kgDOBiioNA","login":"60928375092815","name":"60928375092815","url":"https://github.com/60928375092815","avatarUrl":"https://avatars.githubusercontent.com/u/103327796?s=80&v=4","followers":0,"publicRepos":3,"location":"Grytviken","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-12"},
   {"rank":13,"id":"MDQ6VXNlcjI1NDk1OTA0","login":"Ienaella","name":"Iena","url":"https://github.com/Ienaella","avatarUrl":"https://avatars.githubusercontent.com/u/25495904?s=80&v=4","followers":0,"publicRepos":0,"location":"South Georgia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-07"},
   {"rank":14,"id":"MDQ6VXNlcjc5ODg4OTEy","login":"lpr-587","name":null,"url":"https://github.com/lpr-587","avatarUrl":"https://avatars.githubusercontent.com/u/79888912?s=80&v=4","followers":0,"publicRepos":0,"location":"South Georgia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-07"},
   {"rank":15,"id":"MDQ6VXNlcjExMzc4NzA5","login":"MrTennessee","name":"Robert","url":"https://github.com/MrTennessee","avatarUrl":"https://avatars.githubusercontent.com/u/11378709?s=80&v=4","followers":0,"publicRepos":0,"location":"South Georgia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08"}
 ],
-"contentHash": "8613b1901355aa15",
-"updatedAt": "2026-12-09T00:49:36.339Z",
-"verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-09T00:49:36.339Z"
+"contentHash": "07757c82dcec046a",
+"updatedAt": "2026-12-12T03:14:53.627Z",
+"verifiedOn": "2026-12-06",
+"generatedAt": "2026-12-12T03:14:53.627Z"
 }

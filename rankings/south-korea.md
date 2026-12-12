@@ -24,169 +24,169 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/code-yeongyu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-yeongyu/oh-my-openagent"><b>code-yeongyu/oh-my-openagent</b></a><br><sub>OmO: Just type &quot;mass ulw&quot; keyword with your prompt. Now you are the master of graph engineering.</sub></td>
-<td align="right"><b>71,385</b></td>
-<td align="right">5,874</td>
+<td align="right"><b>71,486</b></td>
+<td align="right">5,871</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/mingrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mingrammer/diagrams"><b>mingrammer/diagrams</b></a><br><sub>:art: Diagram as Code for prototyping cloud system architectures</sub></td>
-<td align="right"><b>42,848</b></td>
+<td align="right"><b>42,853</b></td>
 <td align="right">2,737</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/oh-my-claudecode"><b>Yeachan-Heo/oh-my-claudecode</b></a><br><sub>Teams-first Multi-agent orchestration for Claude Code</sub></td>
-<td align="right"><b>41,265</b></td>
-<td align="right">3,674</td>
+<td align="right"><b>41,328</b></td>
+<td align="right">3,676</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/KnifeLemon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KnifeLemon/Filee"><b>KnifeLemon/Filee</b></a><br><sub>Free, open-source file converter. Convert 263 formats offline by drag &amp; drop — images, PDF, Word, Excel, PowerPoint, HW…</sub></td>
-<td align="right"><b>34,832</b></td>
-<td align="right">2,000</td>
+<td><img src="https://github.com/KnifeLemon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KnifeLemon/Filee"><b>KnifeLemon/Filee</b></a><br><sub>Free, open-source file converter. Convert 300+ formats offline by drag &amp; drop — images, PDF, Word, Excel, PowerPoint, H…</sub></td>
+<td align="right"><b>35,589</b></td>
+<td align="right">2,023</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/oh-my-codex"><b>Yeachan-Heo/oh-my-codex</b></a><br><sub>OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more.</sub></td>
-<td align="right"><b>33,925</b></td>
+<td align="right"><b>33,927</b></td>
 <td align="right">2,542</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/yunjey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yunjey/pytorch-tutorial"><b>yunjey/pytorch-tutorial</b></a><br><sub>PyTorch Tutorial for Deep Learning Researchers</sub></td>
-<td align="right"><b>32,534</b></td>
-<td align="right">8,177</td>
+<td align="right"><b>32,538</b></td>
+<td align="right">8,176</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/opendataloader-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opendataloader-project/opendataloader-pdf"><b>opendataloader-project/opendataloader-pdf</b></a><br><sub>PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.</sub></td>
-<td align="right"><b>30,433</b></td>
-<td align="right">2,898</td>
+<td><img src="https://github.com/opendataloader-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opendataloader-project/opendataloader-pdf"><b>opendataloader-project/opendataloader-pdf</b></a><br><sub>PDF Parser for AI-ready data. Open-source.</sub></td>
+<td align="right"><b>30,446</b></td>
+<td align="right">2,900</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/posquit0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/posquit0/Awesome-CV"><b>posquit0/Awesome-CV</b></a><br><sub>:page&#95;facing&#95;up: Awesome CV is LaTeX template for your outstanding job application</sub></td>
-<td align="right"><b>29,087</b></td>
-<td align="right">5,281</td>
+<td align="right"><b>29,109</b></td>
+<td align="right">5,284</td>
 <td>TeX</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/terryum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terryum/awesome-deep-learning-papers"><b>terryum/awesome-deep-learning-papers</b></a><br><sub>The most cited deep learning papers</sub></td>
-<td align="right"><b>26,205</b></td>
-<td align="right">4,389</td>
+<td align="right"><b>26,202</b></td>
+<td align="right">4,386</td>
 <td>TeX</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/jundot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jundot/omlx"><b>jundot/omlx</b></a><br><sub>LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar</sub></td>
-<td align="right"><b>25,163</b></td>
-<td align="right">2,596</td>
+<td align="right"><b>25,492</b></td>
+<td align="right">2,639</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/lidge-jun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lidge-jun/opencodex"><b>lidge-jun/opencodex</b></a><br><sub>Universal provider proxy for OpenAI Codex &amp; Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Co…</sub></td>
-<td align="right"><b>18,925</b></td>
-<td align="right">1,540</td>
+<td align="right"><b>19,003</b></td>
+<td align="right">1,609</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/nhn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nhn/tui.editor"><b>nhn/tui.editor</b></a> <sub>archived</sub><br><sub>🍞📝 Markdown WYSIWYG Editor. GFM Standard + Chart &amp; UML Extensible.</sub></td>
-<td align="right"><b>17,980</b></td>
-<td align="right">1,851</td>
+<td align="right"><b>17,977</b></td>
+<td align="right">1,850</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/gyoogle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gyoogle/tech-interview-for-developer"><b>gyoogle/tech-interview-for-developer</b></a><br><sub>👶🏻 신입 개발자 전공 지식 &amp; 기술 면접 백과사전 📖</sub></td>
-<td align="right"><b>17,713</b></td>
-<td align="right">3,735</td>
+<td align="right"><b>17,712</b></td>
+<td align="right">3,734</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/public-api-lists.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/public-api-lists/public-api-lists"><b>public-api-lists/public-api-lists</b></a><br><sub>A curated list of free public APIs — searchable, community-maintained, with a free JSON API.</sub></td>
-<td align="right"><b>16,548</b></td>
-<td align="right">2,099</td>
+<td align="right"><b>16,572</b></td>
+<td align="right">2,116</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/jujumilk3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jujumilk3/leaked-system-prompts"><b>jujumilk3/leaked-system-prompts</b></a><br><sub>Collection of leaked system prompts</sub></td>
-<td align="right"><b>15,041</b></td>
-<td align="right">2,101</td>
+<td align="right"><b>15,042</b></td>
+<td align="right">2,100</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/graykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/graykode/nlp-tutorial"><b>graykode/nlp-tutorial</b></a><br><sub>Natural Language Processing Tutorial for Deep Learning Researchers</sub></td>
-<td align="right"><b>14,932</b></td>
-<td align="right">3,912</td>
+<td align="right"><b>14,933</b></td>
+<td align="right">3,911</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/davidshimjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidshimjs/qrcodejs"><b>davidshimjs/qrcodejs</b></a><br><sub>Cross-browser QRCode generator for javascript</sub></td>
-<td align="right"><b>14,309</b></td>
-<td align="right">4,710</td>
+<td align="right"><b>14,310</b></td>
+<td align="right">4,708</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/0xk1h0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xk1h0/ChatGPT_DAN"><b>0xk1h0/ChatGPT&#95;DAN</b></a><br><sub>ChatGPT DAN, Jailbreaks prompt</sub></td>
-<td align="right"><b>13,542</b></td>
-<td align="right">1,387</td>
+<td align="right"><b>13,569</b></td>
+<td align="right">1,394</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/abus-aikorea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abus-aikorea/voice-pro"><b>abus-aikorea/voice-pro</b></a><br><sub>Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) and zero-shot Voice Cloning (E2 &amp; F5-TTS…</sub></td>
-<td align="right"><b>13,517</b></td>
-<td align="right">1,930</td>
+<td align="right"><b>13,531</b></td>
+<td align="right">1,931</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/gurugio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gurugio/lowlevelprogramming-university"><b>gurugio/lowlevelprogramming-university</b></a> <sub>archived</sub><br><sub>How to be low-level programmer</sub></td>
-<td align="right"><b>12,761</b></td>
+<td align="right"><b>12,763</b></td>
 <td align="right">889</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/nhn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nhn/tui.calendar"><b>nhn/tui.calendar</b></a> <sub>archived</sub><br><sub>🍞📅A JavaScript calendar that has everything you need.</sub></td>
-<td align="right"><b>12,675</b></td>
-<td align="right">1,354</td>
+<td align="right"><b>12,672</b></td>
+<td align="right">1,352</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/summernote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/summernote/summernote"><b>summernote/summernote</b></a><br><sub>Super Simple WYSIWYG Editor</sub></td>
-<td align="right"><b>11,840</b></td>
-<td align="right">2,246</td>
+<td align="right"><b>11,839</b></td>
+<td align="right">2,244</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/toss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toss/es-toolkit"><b>toss/es-toolkit</b></a><br><sub>A modern JavaScript utility library that&#39;s 2-3 times faster and up to 97% smaller, a major upgrade to lodash.</sub></td>
-<td align="right"><b>11,407</b></td>
-<td align="right">649</td>
+<td align="right"><b>11,409</b></td>
+<td align="right">650</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/hoya012.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoya012/deep_learning_object_detection"><b>hoya012/deep&#95;learning&#95;object&#95;detection</b></a><br><sub>A paper list of object detection using deep learning.</sub></td>
-<td align="right"><b>11,380</b></td>
-<td align="right">2,729</td>
+<td align="right"><b>11,378</b></td>
+<td align="right">2,728</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -198,50 +198,50 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/daybrush.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daybrush/moveable"><b>daybrush/moveable</b></a><br><sub>Moveable! Draggable! Resizable! Scalable! Rotatable! Warpable! Pinchable! Groupable! Snappable!</sub></td>
-<td align="right"><b>10,763</b></td>
-<td align="right">655</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/BitterSecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BitterSecurity/Decepticon"><b>BitterSecurity/Decepticon</b></a><br><sub>Autonomous Hacking Agent for Red Team</sub></td>
+<td align="right"><b>11,068</b></td>
+<td align="right">2,029</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/revfactory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/revfactory/harness"><b>revfactory/harness</b></a><br><sub>A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use.</sub></td>
-<td align="right"><b>9,440</b></td>
-<td align="right">1,352</td>
-<td>—</td>
+<td><img src="https://github.com/daybrush.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daybrush/moveable"><b>daybrush/moveable</b></a><br><sub>Moveable! Draggable! Resizable! Scalable! Rotatable! Warpable! Pinchable! Groupable! Snappable!</sub></td>
+<td align="right"><b>10,764</b></td>
+<td align="right">656</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/BitterSecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BitterSecurity/Decepticon"><b>BitterSecurity/Decepticon</b></a><br><sub>Autonomous Hacking Agent for Red Team</sub></td>
-<td align="right"><b>9,205</b></td>
-<td align="right">1,829</td>
-<td>Python</td>
+<td><img src="https://github.com/revfactory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/revfactory/harness"><b>revfactory/harness</b></a><br><sub>A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use.</sub></td>
+<td align="right"><b>9,455</b></td>
+<td align="right">1,354</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/brave-people.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brave-people/Dev-Event"><b>brave-people/Dev-Event</b></a><br><sub>🎉🎈 개발자 {웨비나, 컨퍼런스, 해커톤} 행사를 알려드립니다. &#91;with 남송리 삼번지&#93;</sub></td>
 <td align="right"><b>8,877</b></td>
-<td align="right">634</td>
+<td align="right">635</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/NomaDamas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NomaDamas/k-skill"><b>NomaDamas/k-skill</b></a><br><sub>한국인을 위한 스킬 모음집 - 에이전트를 한국인으로</sub></td>
-<td align="right"><b>8,654</b></td>
-<td align="right">1,038</td>
+<td align="right"><b>8,670</b></td>
+<td align="right">1,045</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/Dhghomon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dhghomon/easy_rust"><b>Dhghomon/easy&#95;rust</b></a><br><sub>Rust explained using easy English</sub></td>
-<td align="right"><b>8,296</b></td>
+<td align="right"><b>8,297</b></td>
 <td align="right">388</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/utkuozbulak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/utkuozbulak/pytorch-cnn-visualizations"><b>utkuozbulak/pytorch-cnn-visualizations</b></a><br><sub>Pytorch implementation of convolutional neural network visualization techniques</sub></td>
-<td align="right"><b>8,242</b></td>
+<td align="right"><b>8,243</b></td>
 <td align="right">1,495</td>
 <td>Python</td>
 </tr>
@@ -262,43 +262,43 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/kska32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kska32/ebooks"><b>kska32/ebooks</b></a><br><sub>收藏的一些经典的历史、政治、心理、哲学、数学、计算机方面电子书(约10万本）</sub></td>
-<td align="right"><b>7,623</b></td>
-<td align="right">986</td>
+<td align="right"><b>7,628</b></td>
+<td align="right">987</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/naver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naver/dust3r"><b>naver/dust3r</b></a><br><sub>DUSt3R: Geometric 3D Vision Made Easy</sub></td>
-<td align="right"><b>7,409</b></td>
-<td align="right">772</td>
+<td align="right"><b>7,411</b></td>
+<td align="right">771</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/codertimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codertimo/BERT-pytorch"><b>codertimo/BERT-pytorch</b></a><br><sub>Google AI 2018 BERT pytorch implementation</sub></td>
-<td align="right"><b>6,525</b></td>
+<td align="right"><b>6,524</b></td>
 <td align="right">1,301</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Q00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Q00/ouroboros"><b>Q00/ouroboros</b></a><br><sub>Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budgeted evolut…</sub></td>
-<td align="right"><b>6,423</b></td>
-<td align="right">630</td>
+<td align="right"><b>6,433</b></td>
+<td align="right">631</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/naver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naver/fe-news"><b>naver/fe-news</b></a><br><sub>FE 기술 소식 큐레이션 뉴스레터</sub></td>
-<td align="right"><b>6,292</b></td>
+<td align="right"><b>6,291</b></td>
 <td align="right">318</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/sooperset.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sooperset/mcp-atlassian"><b>sooperset/mcp-atlassian</b></a><br><sub>MCP server for Atlassian tools (Confluence, Jira)</sub></td>
-<td align="right"><b>6,196</b></td>
-<td align="right">1,475</td>
+<td align="right"><b>6,204</b></td>
+<td align="right">1,477</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -311,42 +311,42 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/taki0112.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/taki0112/UGATIT"><b>taki0112/UGATIT</b></a><br><sub>Official Tensorflow implementation of U-GAT-IT: Unsupervised Generative Attentional Networks with Adaptive Layer-Instan…</sub></td>
-<td align="right"><b>6,103</b></td>
+<td align="right"><b>6,102</b></td>
 <td align="right">1,003</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/naver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naver/billboard.js"><b>naver/billboard.js</b></a><br><sub>📊 Re-usable, easy interface JavaScript chart library based on D3.js, with SVG and Canvas rendering support</sub></td>
-<td align="right"><b>6,032</b></td>
+<td align="right"><b>6,031</b></td>
 <td align="right">363</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/ksundong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ksundong/backend-interview-question"><b>ksundong/backend-interview-question</b></a><br><sub>백엔드 개발자로 입사를 준비하며 받았던 질문, 예상했던 질문, 인터넷 참고한 질문(CC BY-NC)</sub></td>
-<td align="right"><b>5,990</b></td>
-<td align="right">1,159</td>
-<td>—</td>
+<td><img src="https://github.com/junhoyeo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junhoyeo/tokscale"><b>junhoyeo/tokscale</b></a><br><sub>🛰️ Track token usage across AI coding agents from your terminal. 🏅 Global leaderboard with trillions of tokens tracke…</sub></td>
+<td align="right"><b>5,992</b></td>
+<td align="right">502</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/ksundong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ksundong/backend-interview-question"><b>ksundong/backend-interview-question</b></a><br><sub>백엔드 개발자로 입사를 준비하며 받았던 질문, 예상했던 질문, 인터넷 참고한 질문(CC BY-NC)</sub></td>
+<td align="right"><b>5,990</b></td>
+<td align="right">1,160</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/samchon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samchon/typia"><b>samchon/typia</b></a><br><sub>Super-fast/easy runtime validators and serializers via transformation</sub></td>
 <td align="right"><b>5,981</b></td>
 <td align="right">235</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
-<td><img src="https://github.com/junhoyeo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junhoyeo/tokscale"><b>junhoyeo/tokscale</b></a><br><sub>🛰️ Track token usage across AI coding agents from your terminal. 🏅 Global leaderboard with trillions of tokens tracke…</sub></td>
-<td align="right"><b>5,974</b></td>
-<td align="right">497</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">47</td>
 <td><img src="https://github.com/black7375.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/black7375/Firefox-UI-Fix"><b>black7375/Firefox-UI-Fix</b></a><br><sub>🦊 I respect proton UI and aim to improve it.</sub></td>
-<td align="right"><b>5,938</b></td>
+<td align="right"><b>5,954</b></td>
 <td align="right">205</td>
 <td>SCSS</td>
 </tr>
@@ -360,28 +360,28 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/yeun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yeun/open-color"><b>yeun/open-color</b></a><br><sub>Color scheme for UI design.</sub></td>
-<td align="right"><b>5,587</b></td>
+<td align="right"><b>5,589</b></td>
 <td align="right">252</td>
 <td>Handlebars</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/hahwul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hahwul/dalfox"><b>hahwul/dalfox</b></a><br><sub>🌙🦊 Dalfox is a powerful open-source XSS scanner and utility focused on automation.</sub></td>
-<td align="right"><b>5,445</b></td>
-<td align="right">597</td>
+<td align="right"><b>5,451</b></td>
+<td align="right">596</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/nhn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nhn/tui.chart"><b>nhn/tui.chart</b></a> <sub>archived</sub><br><sub>🍞📊 Beautiful chart for data visualization.</sub></td>
-<td align="right"><b>5,389</b></td>
-<td align="right">317</td>
+<td align="right"><b>5,387</b></td>
+<td align="right">316</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/yunjey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yunjey/stargan"><b>yunjey/stargan</b></a><br><sub>StarGAN - Official PyTorch Implementation (CVPR 2018)</sub></td>
-<td align="right"><b>5,296</b></td>
+<td align="right"><b>5,299</b></td>
 <td align="right">952</td>
 <td>Python</td>
 </tr>

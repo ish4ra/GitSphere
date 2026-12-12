@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/MY.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/MY.json">JSON</a> |
 
 </div>
 
@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/LunaTV"><b>MoonTechLab/LunaTV</b></a><br><sub>本项目采用 CC BY-NC-SA 协议，禁止任何商业化行为，任何衍生项目必须保留本项目地址并以相同协议开源</sub></td>
-<td align="right"><b>11,080</b></td>
-<td align="right">9,335</td>
+<td align="right"><b>11,096</b></td>
+<td align="right">9,340</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/huseinzol05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huseinzol05/Stock-Prediction-Models"><b>huseinzol05/Stock-Prediction-Models</b></a> <sub>archived</sub><br><sub>Gathers machine learning and deep learning models for Stock forecasting including trading bots and simulations</sub></td>
-<td align="right"><b>9,523</b></td>
-<td align="right">3,048</td>
+<td align="right"><b>9,525</b></td>
+<td align="right">3,046</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/awarexone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awarexone/Agentic-Bug-Hunter"><b>awarexone/Agentic-Bug-Hunter</b></a><br><sub>AI-powered bug bounty hunting toolkit that works with or without subscription.</sub></td>
-<td align="right"><b>6,234</b></td>
-<td align="right">1,137</td>
+<td align="right"><b>6,270</b></td>
+<td align="right">1,144</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -381,14 +381,14 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/Cat-zaizai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cat-zaizai/ZaiZaiCat-Checkin"><b>Cat-zaizai/ZaiZaiCat-Checkin</b></a><br><sub>每日签到脚本(多账号),青龙脚本,签到脚本,签到列表: 🚚 顺丰速运 &#124; 恩山论坛 &#124; 看雪论坛 &#124; 上海杨浦 &#124; 华润通 &#124; 鸿星尔克 &#124; WPS签到 &#124; 什么值得买</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>541</b></td>
 <td align="right">84</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/aree6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aree6/LiftShift"><b>aree6/LiftShift</b></a><br><sub>Your Hevy, Strong and Lyfta logs, visualized.</sub></td>
-<td align="right"><b>534</b></td>
+<td align="right"><b>533</b></td>
 <td align="right">78</td>
 <td>TypeScript</td>
 </tr>
@@ -409,7 +409,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/sdil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdil/open-production-web-projects"><b>sdil/open-production-web-projects</b></a><br><sub>List of Open Source production-ready web projects</sub></td>
-<td align="right"><b>510</b></td>
+<td align="right"><b>511</b></td>
 <td align="right">78</td>
 <td>HTML</td>
 </tr>

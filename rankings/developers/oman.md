@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **401** | 03 Dec 2026 | <a href="../../data/developers/OM.json">JSON</a> |
+| 🟡 Provisional | **401** | 04 Dec 2026 | <a href="../../data/developers/OM.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/shihabal3amri"><img src="https://avatars.githubusercontent.com/u/42039842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shihabal3amri"><b>Shihab</b></a><br><sub>&#64;shihabal3amri</sub></td>
-<td align="right"><b>731</b></td>
+<td align="right"><b>732</b></td>
 <td align="right">17</td>
 <td><sub>Oman</sub></td>
 </tr>
@@ -115,37 +115,37 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/salahalmahmeed"><img src="https://avatars.githubusercontent.com/u/301924676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salahalmahmeed"><b>Mohammad</b></a><br><sub>&#64;salahalmahmeed</sub></td>
-<td align="right"><b>153</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">1</td>
 <td><sub>Sultan Qaboos, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/v0xtekz"><img src="https://avatars.githubusercontent.com/u/202356740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v0xtekz"><b>𝐕𝓞𝐗. 𖤐</b></a><br><sub>&#64;v0xtekz</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">1</td>
-<td><sub>(𝐼 𝑑𝑜 𝑁𝑂𝑇 𝑠𝑢𝑝𝑝𝑜𝑟𝑡 𝑣𝑖𝑣𝑧𝑖𝑒𝑝𝑜…</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/AMEERKOTTA"><img src="https://avatars.githubusercontent.com/u/53536783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AMEERKOTTA"><b>AMEER KOTTA</b></a><br><sub>&#64;AMEERKOTTA</sub></td>
-<td align="right"><b>150</b></td>
+<td align="right"><b>154</b></td>
 <td align="right">49</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
+<td align="right">16</td>
+<td><a href="https://github.com/v0xtekz"><img src="https://avatars.githubusercontent.com/u/202356740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v0xtekz"><b>𝑽𝒐𝒙/𝑺𝒉𝒂𝒅𝒐𝒘. 𖤐</b></a><br><sub>&#64;v0xtekz</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">1</td>
+<td><sub>(𝐼 𝑑𝑜 𝑁𝑂𝑇 𝑠𝑢𝑝𝑝𝑜𝑟𝑡 𝑣𝑖𝑣𝑧𝑖𝑒𝑝𝑜…</sub></td>
+</tr>
+<tr>
 <td align="right">17</td>
+<td><a href="https://github.com/alexanderjohnso"><img src="https://avatars.githubusercontent.com/u/301923318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderjohnso"><b>Musallama Mohammed Al-Kharusi</b></a><br><sub>&#64;alexanderjohnso</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">1</td>
+<td><sub>Seeb, Oman</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/truthofmatthew"><img src="https://avatars.githubusercontent.com/u/3770570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truthofmatthew"><b>Matthew Truth</b></a><br><sub>&#64;truthofmatthew</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">30</td>
 <td><sub>Muscat, Oman</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/alexanderjohnso"><img src="https://avatars.githubusercontent.com/u/301923318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderjohnso"><b>Musallama Mohammed Al-Kharusi</b></a><br><sub>&#64;alexanderjohnso</sub></td>
-<td align="right"><b>146</b></td>
-<td align="right">1</td>
-<td><sub>Seeb, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -975,14 +975,14 @@
 </tr>
 <tr>
 <td align="right">137</td>
-<td><a href="https://github.com/mansourjabin"><img src="https://avatars.githubusercontent.com/u/53949107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mansourjabin"><b>Mansour Jabin</b></a><br><sub>&#64;mansourjabin</sub></td>
+<td><a href="https://github.com/TECH-JUMAN"><img src="https://avatars.githubusercontent.com/u/177040305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TECH-JUMAN"><b>JUMAN</b></a><br><sub>&#64;TECH-JUMAN</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">138</td>
-<td><a href="https://github.com/TECH-JUMAN"><img src="https://avatars.githubusercontent.com/u/177040305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TECH-JUMAN"><b>JUMAN</b></a><br><sub>&#64;TECH-JUMAN</sub></td>
+<td><a href="https://github.com/mansourjabin"><img src="https://avatars.githubusercontent.com/u/53949107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mansourjabin"><b>Mansour Jabin</b></a><br><sub>&#64;mansourjabin</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
 <td><sub>Muscat, Oman</sub></td>
@@ -1017,339 +1017,339 @@
 </tr>
 <tr>
 <td align="right">143</td>
-<td><a href="https://github.com/khalidalsaqa"><img src="https://avatars.githubusercontent.com/u/139690191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalidalsaqa"><b>Khalid Mohammed Alsaqa</b></a><br><sub>&#64;khalidalsaqa</sub></td>
+<td><a href="https://github.com/FaroqueTech0"><img src="https://avatars.githubusercontent.com/u/45943422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FaroqueTech0"><b>Omar Faroque</b></a><br><sub>&#64;FaroqueTech0</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">5</td>
 <td><sub>Oman, Muscat</sub></td>
 </tr>
 <tr>
 <td align="right">144</td>
+<td><a href="https://github.com/khalidalsaqa"><img src="https://avatars.githubusercontent.com/u/139690191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalidalsaqa"><b>Khalid Mohammed Alsaqa</b></a><br><sub>&#64;khalidalsaqa</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">5</td>
+<td><sub>Oman, Muscat</sub></td>
+</tr>
+<tr>
+<td align="right">145</td>
 <td><a href="https://github.com/Albadri23"><img src="https://avatars.githubusercontent.com/u/124493200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Albadri23"><b>Mahmood AlBadri</b></a><br><sub>&#64;Albadri23</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">145</td>
+<td align="right">146</td>
 <td><a href="https://github.com/eartun"><img src="https://avatars.githubusercontent.com/u/49105898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eartun"><b>Emre Artun</b></a><br><sub>&#64;eartun</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">146</td>
+<td align="right">147</td>
 <td><a href="https://github.com/hamad-almamari"><img src="https://avatars.githubusercontent.com/u/18581054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamad-almamari"><b>Hamad Almamari</b></a><br><sub>&#64;hamad-almamari</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">147</td>
+<td align="right">148</td>
 <td><a href="https://github.com/noof29"><img src="https://avatars.githubusercontent.com/u/142268124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noof29"><b>Noof .&#95;.</b></a><br><sub>&#64;noof29</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">148</td>
+<td align="right">149</td>
 <td><a href="https://github.com/zralkindi"><img src="https://avatars.githubusercontent.com/u/100334694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zralkindi"><b>Zainab Alkindi</b></a><br><sub>&#64;zralkindi</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">149</td>
+<td align="right">150</td>
 <td><a href="https://github.com/lvorySage"><img src="https://avatars.githubusercontent.com/u/106498125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lvorySage"><b>Ahmed Alghailani</b></a><br><sub>&#64;lvorySage</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td><sub>Sur, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">150</td>
+<td align="right">151</td>
 <td><a href="https://github.com/MedoAbdo123"><img src="https://avatars.githubusercontent.com/u/172105857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MedoAbdo123"><b>Ahmad Mohammad</b></a><br><sub>&#64;MedoAbdo123</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td><sub>Oman, Sohar</sub></td>
 </tr>
 <tr>
-<td align="right">151</td>
+<td align="right">152</td>
 <td><a href="https://github.com/Jude-rgb"><img src="https://avatars.githubusercontent.com/u/129822457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jude-rgb"><b>Jude Jayathilaka</b></a><br><sub>&#64;Jude-rgb</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">152</td>
+<td align="right">153</td>
 <td><a href="https://github.com/AbdulazizJabri"><img src="https://avatars.githubusercontent.com/u/66720733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulazizJabri"><b>Abdulaziz Al Jabri</b></a><br><sub>&#64;AbdulazizJabri</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">153</td>
+<td align="right">154</td>
 <td><a href="https://github.com/fadaee21"><img src="https://avatars.githubusercontent.com/u/91457504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fadaee21"><b>Arash</b></a><br><sub>&#64;fadaee21</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">61</td>
 <td><sub>oman</sub></td>
 </tr>
 <tr>
-<td align="right">154</td>
+<td align="right">155</td>
 <td><a href="https://github.com/AmaniAlnabhani"><img src="https://avatars.githubusercontent.com/u/53594712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmaniAlnabhani"><b>Amani AL-Nabhani</b></a><br><sub>&#64;AmaniAlnabhani</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">52</td>
 <td><sub>Sultanate of Oman, Ad Dakhiliyah ,Nizwa</sub></td>
 </tr>
 <tr>
-<td align="right">155</td>
+<td align="right">156</td>
 <td><a href="https://github.com/RaghadAb"><img src="https://avatars.githubusercontent.com/u/46571403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaghadAb"><b>Raghad</b></a><br><sub>&#64;RaghadAb</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">38</td>
 <td><sub>Oman, Muscat</sub></td>
 </tr>
 <tr>
-<td align="right">156</td>
+<td align="right">157</td>
 <td><a href="https://github.com/AbdullahAlHadabi"><img src="https://avatars.githubusercontent.com/u/259025333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdullahAlHadabi"><b>Abdullah AL Hadabi</b></a><br><sub>&#64;AbdullahAlHadabi</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">32</td>
 <td><sub>Oman, Muscat</sub></td>
 </tr>
 <tr>
-<td align="right">157</td>
+<td align="right">158</td>
 <td><a href="https://github.com/MahdiSheikhi"><img src="https://avatars.githubusercontent.com/u/10008249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahdiSheikhi"><b>Mahdi Sheikhi</b></a><br><sub>&#64;MahdiSheikhi</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">28</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">158</td>
+<td align="right">159</td>
 <td><a href="https://github.com/I-Busaidi"><img src="https://avatars.githubusercontent.com/u/146013383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/I-Busaidi"><b>Ibrahim S. Al Busaidi</b></a><br><sub>&#64;I-Busaidi</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">27</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">159</td>
+<td align="right">160</td>
 <td><a href="https://github.com/abysamaldynkasht-create"><img src="https://avatars.githubusercontent.com/u/256348746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abysamaldynkasht-create"><b>Akasha</b></a><br><sub>&#64;abysamaldynkasht-create</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">22</td>
 <td><sub>oman</sub></td>
 </tr>
 <tr>
-<td align="right">160</td>
+<td align="right">161</td>
 <td><a href="https://github.com/Battooll"><img src="https://avatars.githubusercontent.com/u/37914429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Battooll"><b>Batool Hammoud</b></a><br><sub>&#64;Battooll</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">19</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">161</td>
+<td align="right">162</td>
 <td><a href="https://github.com/AbdullahBasir"><img src="https://avatars.githubusercontent.com/u/222918470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdullahBasir"><b>Abdullah Basir</b></a><br><sub>&#64;AbdullahBasir</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">17</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">162</td>
+<td align="right">163</td>
 <td><a href="https://github.com/profdrbala"><img src="https://avatars.githubusercontent.com/u/2438260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/profdrbala"><b>Dr. Bala Dhandayuthapani V.</b></a><br><sub>&#64;profdrbala</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">16</td>
 <td><sub>Sultanate of Oman</sub></td>
 </tr>
 <tr>
-<td align="right">163</td>
+<td align="right">164</td>
 <td><a href="https://github.com/shaaarplegs"><img src="https://avatars.githubusercontent.com/u/82036686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaaarplegs"><b>moe harbi</b></a><br><sub>&#64;shaaarplegs</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">16</td>
 <td><sub>Oman, Muscat</sub></td>
 </tr>
 <tr>
-<td align="right">164</td>
+<td align="right">165</td>
 <td><a href="https://github.com/aimlbobbilithinks"><img src="https://avatars.githubusercontent.com/u/113434933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aimlbobbilithinks"><b>Venkat Bobbili</b></a><br><sub>&#64;aimlbobbilithinks</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">15</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">165</td>
+<td align="right">166</td>
 <td><a href="https://github.com/ialtoobi"><img src="https://avatars.githubusercontent.com/u/36522018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ialtoobi"><b>Mohammed Altoobi</b></a><br><sub>&#64;ialtoobi</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">15</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">166</td>
+<td align="right">167</td>
 <td><a href="https://github.com/shayanfh"><img src="https://avatars.githubusercontent.com/u/62699833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shayanfh"><b>Shayan</b></a><br><sub>&#64;shayanfh</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">15</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">167</td>
+<td align="right">168</td>
 <td><a href="https://github.com/fmsaibi"><img src="https://avatars.githubusercontent.com/u/15667493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmsaibi"><b>Fahad AL Khusaibi</b></a><br><sub>&#64;fmsaibi</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">13</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">168</td>
+<td align="right">169</td>
 <td><a href="https://github.com/AHED-ALBALUSHI"><img src="https://avatars.githubusercontent.com/u/157184723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AHED-ALBALUSHI"><b>Ahed Albalushi</b></a><br><sub>&#64;AHED-ALBALUSHI</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">12</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">169</td>
+<td align="right">170</td>
 <td><a href="https://github.com/aqibalvi"><img src="https://avatars.githubusercontent.com/u/43311246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aqibalvi"><b>Aqib Alvi</b></a><br><sub>&#64;aqibalvi</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">12</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">170</td>
+<td align="right">171</td>
 <td><a href="https://github.com/abdelmaha97"><img src="https://avatars.githubusercontent.com/u/62305254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelmaha97"><b>MOHAMED ABDELMAHMOUD</b></a><br><sub>&#64;abdelmaha97</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">11</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">171</td>
+<td align="right">172</td>
 <td><a href="https://github.com/asmaAL-Bahanta"><img src="https://avatars.githubusercontent.com/u/14972043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asmaAL-Bahanta"><b>Asma AL-Bahanta</b></a><br><sub>&#64;asmaAL-Bahanta</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">11</td>
 <td><sub>Oman, Muscat</sub></td>
 </tr>
 <tr>
-<td align="right">172</td>
+<td align="right">173</td>
 <td><a href="https://github.com/atherrehan"><img src="https://avatars.githubusercontent.com/u/45193628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atherrehan"><b>Ather Rehan</b></a><br><sub>&#64;atherrehan</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">10</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">173</td>
+<td align="right">174</td>
 <td><a href="https://github.com/AbdulRahmanAlSalhi"><img src="https://avatars.githubusercontent.com/u/11533188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulRahmanAlSalhi"><b>Abdulrahman Salim Al-Salhi</b></a><br><sub>&#64;AbdulRahmanAlSalhi</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Oman - Muscat</sub></td>
 </tr>
 <tr>
-<td align="right">174</td>
+<td align="right">175</td>
 <td><a href="https://github.com/BXA21"><img src="https://avatars.githubusercontent.com/u/121547724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BXA21"><b>Mr Abdulrazzaq Mohammed</b></a><br><sub>&#64;BXA21</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Muscat,Oman</sub></td>
 </tr>
 <tr>
-<td align="right">175</td>
+<td align="right">176</td>
 <td><a href="https://github.com/Negar-karimi9023"><img src="https://avatars.githubusercontent.com/u/220135768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Negar-karimi9023"><b>Negar Karimi</b></a><br><sub>&#64;Negar-karimi9023</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">176</td>
+<td align="right">177</td>
 <td><a href="https://github.com/iliaxp"><img src="https://avatars.githubusercontent.com/u/190405738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iliaxp"><b>Mehdi zare</b></a><br><sub>&#64;iliaxp</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">177</td>
+<td align="right">178</td>
+<td><a href="https://github.com/ElevenSoul"><img src="https://avatars.githubusercontent.com/u/239250201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElevenSoul"><b>Eleven</b></a><br><sub>&#64;ElevenSoul</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">7</td>
+<td><sub>Oman</sub></td>
+</tr>
+<tr>
+<td align="right">179</td>
 <td><a href="https://github.com/ha3k4r-sh"><img src="https://avatars.githubusercontent.com/u/62286259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ha3k4r-sh"><b>Ha3k4r</b></a><br><sub>&#64;ha3k4r-sh</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">178</td>
+<td align="right">180</td>
 <td><a href="https://github.com/A-S-H-B"><img src="https://avatars.githubusercontent.com/u/32771156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-S-H-B"><b>A-S-H-B</b></a><br><sub>&#64;A-S-H-B</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">179</td>
-<td><a href="https://github.com/ElevenSoul"><img src="https://avatars.githubusercontent.com/u/239250201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElevenSoul"><b>Eleven</b></a><br><sub>&#64;ElevenSoul</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td><sub>Oman</sub></td>
-</tr>
-<tr>
-<td align="right">180</td>
+<td align="right">181</td>
 <td><a href="https://github.com/mohammad-mahdikhani"><img src="https://avatars.githubusercontent.com/u/71759807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammad-mahdikhani"><b>mohammad mahdikhani</b></a><br><sub>&#64;mohammad-mahdikhani</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>oman</sub></td>
 </tr>
 <tr>
-<td align="right">181</td>
+<td align="right">182</td>
+<td><a href="https://github.com/Mohammadrezanikoo"><img src="https://avatars.githubusercontent.com/u/93337811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammadrezanikoo"><b>Mohammadreza</b></a><br><sub>&#64;Mohammadrezanikoo</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">6</td>
+<td><sub>Muscat, Oman</sub></td>
+</tr>
+<tr>
+<td align="right">183</td>
 <td><a href="https://github.com/DilwarIMazumder"><img src="https://avatars.githubusercontent.com/u/57320168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DilwarIMazumder"><b>Dilwar Islam Mazumder</b></a><br><sub>&#64;DilwarIMazumder</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">182</td>
+<td align="right">184</td>
 <td><a href="https://github.com/Lawati97"><img src="https://avatars.githubusercontent.com/u/37277245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lawati97"><b>Hussain Al Lawati</b></a><br><sub>&#64;Lawati97</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">183</td>
-<td><a href="https://github.com/Mohammadrezanikoo"><img src="https://avatars.githubusercontent.com/u/93337811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammadrezanikoo"><b>Mohammadreza</b></a><br><sub>&#64;Mohammadrezanikoo</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">5</td>
-<td><sub>Muscat, Oman</sub></td>
-</tr>
-<tr>
-<td align="right">184</td>
+<td align="right">185</td>
 <td><a href="https://github.com/ualesry"><img src="https://avatars.githubusercontent.com/u/43903648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ualesry"><b>Usama Alesry</b></a><br><sub>&#64;ualesry</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">185</td>
+<td align="right">186</td>
 <td><a href="https://github.com/AhmedNauman786"><img src="https://avatars.githubusercontent.com/u/131197549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedNauman786"><b>ahmed&#95;nauman</b></a><br><sub>&#64;AhmedNauman786</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">186</td>
+<td align="right">187</td>
 <td><a href="https://github.com/PooryaShadfar"><img src="https://avatars.githubusercontent.com/u/10943945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PooryaShadfar"><b>Poorya Shadfar</b></a><br><sub>&#64;PooryaShadfar</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">187</td>
+<td align="right">188</td>
 <td><a href="https://github.com/explorermel"><img src="https://avatars.githubusercontent.com/u/52535053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/explorermel"><b>explorermel</b></a><br><sub>&#64;explorermel</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">188</td>
+<td align="right">189</td>
 <td><a href="https://github.com/abdulrahimzadjali"><img src="https://avatars.githubusercontent.com/u/97145590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulrahimzadjali"><b>Abdulrahim Al Zadjali</b></a><br><sub>&#64;abdulrahimzadjali</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">189</td>
+<td align="right">190</td>
 <td><a href="https://github.com/ILovePasting"><img src="https://avatars.githubusercontent.com/u/71593310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ILovePasting"><b>I Love Bouzz</b></a><br><sub>&#64;ILovePasting</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Oman</sub></td>
-</tr>
-<tr>
-<td align="right">190</td>
-<td><a href="https://github.com/nickdelfieh"><img src="https://avatars.githubusercontent.com/u/199385904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nickdelfieh"><b>nickdelfieh</b></a><br><sub>&#64;nickdelfieh</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td><sub>oman</sub></td>
 </tr>
 <tr>
 <td align="right">191</td>
@@ -1640,157 +1640,157 @@
 </tr>
 <tr>
 <td align="right">232</td>
-<td><a href="https://github.com/FaroqueTech0"><img src="https://avatars.githubusercontent.com/u/45943422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FaroqueTech0"><b>Omar Faroque</b></a><br><sub>&#64;FaroqueTech0</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Oman, Muscat</sub></td>
-</tr>
-<tr>
-<td align="right">233</td>
 <td><a href="https://github.com/Junaid1720"><img src="https://avatars.githubusercontent.com/u/137817041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Junaid1720"><b>junaid sajid mohammed iqbal</b></a><br><sub>&#64;Junaid1720</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Muscat,Oman</sub></td>
 </tr>
 <tr>
-<td align="right">234</td>
+<td align="right">233</td>
 <td><a href="https://github.com/m-abuzar-bukhari"><img src="https://avatars.githubusercontent.com/u/156566077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-abuzar-bukhari"><b>M . Abuzar</b></a><br><sub>&#64;m-abuzar-bukhari</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Dubai , Oman</sub></td>
 </tr>
 <tr>
-<td align="right">235</td>
+<td align="right">234</td>
 <td><a href="https://github.com/robinrohit195"><img src="https://avatars.githubusercontent.com/u/68221322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robinrohit195"><b>Robin Rohit</b></a><br><sub>&#64;robinrohit195</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Ibra, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">236</td>
+<td align="right">235</td>
 <td><a href="https://github.com/ShahzadMalik9272"><img src="https://avatars.githubusercontent.com/u/246768205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShahzadMalik9272"><b>Shahzad Ahmed Malik Developer</b></a><br><sub>&#64;ShahzadMalik9272</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">237</td>
+<td align="right">236</td>
 <td><a href="https://github.com/sundus123456"><img src="https://avatars.githubusercontent.com/u/146581439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sundus123456"><b>sundus salim</b></a><br><sub>&#64;sundus123456</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">238</td>
+<td align="right">237</td>
 <td><a href="https://github.com/AlMukaini"><img src="https://avatars.githubusercontent.com/u/142838595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlMukaini"><b>Aysha AL-Mukhaini</b></a><br><sub>&#64;AlMukaini</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">239</td>
+<td align="right">238</td>
 <td><a href="https://github.com/shahad3man-gif"><img src="https://avatars.githubusercontent.com/u/251481756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shahad3man-gif"><b>Shahad</b></a><br><sub>&#64;shahad3man-gif</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">240</td>
+<td align="right">239</td>
 <td><a href="https://github.com/AhmedGhassani"><img src="https://avatars.githubusercontent.com/u/32958802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedGhassani"><b>Ahmed Al Ghassani</b></a><br><sub>&#64;AhmedGhassani</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">241</td>
+<td align="right">240</td>
 <td><a href="https://github.com/aminkhaasteh"><img src="https://avatars.githubusercontent.com/u/4688497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aminkhaasteh"><b>Amin Khaasteh</b></a><br><sub>&#64;aminkhaasteh</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Oman, Muscat</sub></td>
 </tr>
 <tr>
-<td align="right">242</td>
+<td align="right">241</td>
 <td><a href="https://github.com/musabbolt"><img src="https://avatars.githubusercontent.com/u/125640869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musabbolt"><b>MusabBolt</b></a><br><sub>&#64;musabbolt</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Muscat Oman</sub></td>
 </tr>
 <tr>
-<td align="right">243</td>
+<td align="right">242</td>
 <td><a href="https://github.com/MuznaAlabri"><img src="https://avatars.githubusercontent.com/u/142440711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuznaAlabri"><b>Muzna</b></a><br><sub>&#64;MuznaAlabri</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">244</td>
+<td align="right">243</td>
 <td><a href="https://github.com/suha28"><img src="https://avatars.githubusercontent.com/u/110829088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suha28"><b>Suha Rashid</b></a><br><sub>&#64;suha28</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Oman /Suwaiq</sub></td>
 </tr>
 <tr>
-<td align="right">245</td>
+<td align="right">244</td>
 <td><a href="https://github.com/tasneemKhalfan"><img src="https://avatars.githubusercontent.com/u/138357629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tasneemKhalfan"><b>Tasneem Khalfan</b></a><br><sub>&#64;tasneemKhalfan</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">246</td>
+<td align="right">245</td>
 <td><a href="https://github.com/todaychocolateom-dotcom"><img src="https://avatars.githubusercontent.com/u/288177777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/todaychocolateom-dotcom"><b>SUGAR FREE CHOCO HUB</b></a><br><sub>&#64;todaychocolateom-dotcom</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Oman muscat</sub></td>
 </tr>
 <tr>
-<td align="right">247</td>
+<td align="right">246</td>
 <td><a href="https://github.com/yahyai-0"><img src="https://avatars.githubusercontent.com/u/917055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yahyai-0"><b>Ahmed Al-Yahyai</b></a><br><sub>&#64;yahyai-0</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">248</td>
+<td align="right">247</td>
 <td><a href="https://github.com/yasminebek"><img src="https://avatars.githubusercontent.com/u/29818830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasminebek"><b>Yasmine Bekhiche</b></a><br><sub>&#64;yasminebek</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">249</td>
+<td align="right">248</td>
 <td><a href="https://github.com/a4arshad46"><img src="https://avatars.githubusercontent.com/u/3805980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a4arshad46"><b>Arshad Ashraf</b></a><br><sub>&#64;a4arshad46</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Muscat,Oman</sub></td>
 </tr>
 <tr>
-<td align="right">250</td>
+<td align="right">249</td>
 <td><a href="https://github.com/Aamna-Salim"><img src="https://avatars.githubusercontent.com/u/162359995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aamna-Salim"><b>Amna Salim</b></a><br><sub>&#64;Aamna-Salim</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>oman</sub></td>
 </tr>
 <tr>
-<td align="right">251</td>
+<td align="right">250</td>
 <td><a href="https://github.com/aburaghad"><img src="https://avatars.githubusercontent.com/u/70778259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aburaghad"><b>Abu Raghad</b></a><br><sub>&#64;aburaghad</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>oman</sub></td>
 </tr>
 <tr>
-<td align="right">252</td>
+<td align="right">251</td>
 <td><a href="https://github.com/Gowrishankar20"><img src="https://avatars.githubusercontent.com/u/196149186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gowrishankar20"><b>GowriShankar</b></a><br><sub>&#64;Gowrishankar20</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Oman, Muscat</sub></td>
 </tr>
 <tr>
-<td align="right">253</td>
+<td align="right">252</td>
 <td><a href="https://github.com/KhawlaAlSaifi"><img src="https://avatars.githubusercontent.com/u/144170238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhawlaAlSaifi"><b>Khawla AlSaifi</b></a><br><sub>&#64;KhawlaAlSaifi</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Oman</sub></td>
+</tr>
+<tr>
+<td align="right">253</td>
+<td><a href="https://github.com/nickdelfieh"><img src="https://avatars.githubusercontent.com/u/199385904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nickdelfieh"><b>nickdelfieh</b></a><br><sub>&#64;nickdelfieh</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">2</td>
+<td><sub>oman</sub></td>
 </tr>
 <tr>
 <td align="right">254</td>
@@ -2193,136 +2193,136 @@
 </tr>
 <tr>
 <td align="right">311</td>
-<td><a href="https://github.com/sohrabjalali30"><img src="https://avatars.githubusercontent.com/u/145103547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sohrabjalali30"><b>Sohrab Jalali</b></a><br><sub>&#64;sohrabjalali30</sub></td>
+<td><a href="https://github.com/Pilotothegreat"><img src="https://avatars.githubusercontent.com/u/189707290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pilotothegreat"><b>Piíotõ</b></a><br><sub>&#64;Pilotothegreat</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
 <td align="right">312</td>
+<td><a href="https://github.com/sohrabjalali30"><img src="https://avatars.githubusercontent.com/u/145103547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sohrabjalali30"><b>Sohrab Jalali</b></a><br><sub>&#64;sohrabjalali30</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">7</td>
+<td><sub>Oman</sub></td>
+</tr>
+<tr>
+<td align="right">313</td>
 <td><a href="https://github.com/A7med-itw"><img src="https://avatars.githubusercontent.com/u/24829909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A7med-itw"><b>Ahmed Al Maqbali</b></a><br><sub>&#64;A7med-itw</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">313</td>
+<td align="right">314</td>
 <td><a href="https://github.com/aaishayaqub1"><img src="https://avatars.githubusercontent.com/u/212539167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaishayaqub1"><b>Aaiesha Yaqub Baig</b></a><br><sub>&#64;aaishayaqub1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">314</td>
+<td align="right">315</td>
 <td><a href="https://github.com/atomslabs"><img src="https://avatars.githubusercontent.com/u/43450165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atomslabs"><b>Atoms Lab</b></a><br><sub>&#64;atomslabs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">315</td>
+<td align="right">316</td>
 <td><a href="https://github.com/Ghost-Oman"><img src="https://avatars.githubusercontent.com/u/190966333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghost-Oman"><b>Azan Moha</b></a><br><sub>&#64;Ghost-Oman</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Oman, Muscat</sub></td>
 </tr>
 <tr>
-<td align="right">316</td>
+<td align="right">317</td>
 <td><a href="https://github.com/Shahad-Fahad6"><img src="https://avatars.githubusercontent.com/u/187604103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shahad-Fahad6"><b>Shahad-Fahad6</b></a><br><sub>&#64;Shahad-Fahad6</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>OMAN</sub></td>
 </tr>
 <tr>
-<td align="right">317</td>
+<td align="right">318</td>
 <td><a href="https://github.com/szakwani"><img src="https://avatars.githubusercontent.com/u/7310394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/szakwani"><b>Saud Al Zakwani</b></a><br><sub>&#64;szakwani</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">318</td>
+<td align="right">319</td>
 <td><a href="https://github.com/abdelkawy"><img src="https://avatars.githubusercontent.com/u/20552556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelkawy"><b>ABDELKAWY A. ABDELAZIZ</b></a><br><sub>&#64;abdelkawy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Muscat, Oman.</sub></td>
 </tr>
 <tr>
-<td align="right">319</td>
+<td align="right">320</td>
 <td><a href="https://github.com/abdulmyid-cyber"><img src="https://avatars.githubusercontent.com/u/234670303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulmyid-cyber"><b>Abdul Rahman</b></a><br><sub>&#64;abdulmyid-cyber</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">320</td>
+<td align="right">321</td>
 <td><a href="https://github.com/ChristinaAgborAbunaw"><img src="https://avatars.githubusercontent.com/u/50043257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChristinaAgborAbunaw"><b>Christina Agbor Abunaw</b></a><br><sub>&#64;ChristinaAgborAbunaw</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">321</td>
+<td align="right">322</td>
+<td><a href="https://github.com/fatimakhazaeni"><img src="https://avatars.githubusercontent.com/u/87847093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatimakhazaeni"><b>Fatima Khazaeni</b></a><br><sub>&#64;fatimakhazaeni</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Muscat, Musqat, Oman</sub></td>
+</tr>
+<tr>
+<td align="right">323</td>
 <td><a href="https://github.com/maya-alsheikh"><img src="https://avatars.githubusercontent.com/u/105746003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maya-alsheikh"><b>maya</b></a><br><sub>&#64;maya-alsheikh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>oman</sub></td>
 </tr>
 <tr>
-<td align="right">322</td>
-<td><a href="https://github.com/Pilotothegreat"><img src="https://avatars.githubusercontent.com/u/189707290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pilotothegreat"><b>Piíotõ</b></a><br><sub>&#64;Pilotothegreat</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Oman</sub></td>
-</tr>
-<tr>
-<td align="right">323</td>
+<td align="right">324</td>
 <td><a href="https://github.com/AbdulazizDXT"><img src="https://avatars.githubusercontent.com/u/139559982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulazizDXT"><b>AbdulazizDXT</b></a><br><sub>&#64;AbdulazizDXT</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">324</td>
+<td align="right">325</td>
 <td><a href="https://github.com/ahplayzx-yt"><img src="https://avatars.githubusercontent.com/u/323600066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahplayzx-yt"><b>Ateem Hayat</b></a><br><sub>&#64;ahplayzx-yt</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Muscat,Oman</sub></td>
 </tr>
 <tr>
-<td align="right">325</td>
+<td align="right">326</td>
 <td><a href="https://github.com/Alkhlood"><img src="https://avatars.githubusercontent.com/u/77111501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alkhlood"><b>Alkhlood</b></a><br><sub>&#64;Alkhlood</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">326</td>
+<td align="right">327</td>
 <td><a href="https://github.com/bashir1709"><img src="https://avatars.githubusercontent.com/u/116730161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashir1709"><b>Bashir Alam</b></a><br><sub>&#64;bashir1709</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Muscat Oman</sub></td>
 </tr>
 <tr>
-<td align="right">327</td>
+<td align="right">328</td>
 <td><a href="https://github.com/CSNimrah"><img src="https://avatars.githubusercontent.com/u/222210175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CSNimrah"><b>Nimrah Fayyaz</b></a><br><sub>&#64;CSNimrah</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">328</td>
+<td align="right">329</td>
 <td><a href="https://github.com/deena0118"><img src="https://avatars.githubusercontent.com/u/126388768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deena0118"><b>Deena Al-Ghailani</b></a><br><sub>&#64;deena0118</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Muscat, Oman</sub></td>
-</tr>
-<tr>
-<td align="right">329</td>
-<td><a href="https://github.com/fatimakhazaeni"><img src="https://avatars.githubusercontent.com/u/87847093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatimakhazaeni"><b>Fatima Khazaeni</b></a><br><sub>&#64;fatimakhazaeni</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Muscat, Musqat, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">330</td>

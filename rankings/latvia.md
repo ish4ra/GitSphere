@@ -24,50 +24,50 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/AdminLTE"><b>ColorlibHQ/AdminLTE</b></a><br><sub>AdminLTE - Free admin dashboard template based on Bootstrap 5</sub></td>
-<td align="right"><b>45,717</b></td>
-<td align="right">18,064</td>
+<td align="right"><b>45,722</b></td>
+<td align="right">18,056</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/gentelella"><b>ColorlibHQ/gentelella</b></a><br><sub>Free admin dashboard template — vanilla JS, SCSS, Vite 8. No Bootstrap, no jQuery.</sub></td>
-<td align="right"><b>21,595</b></td>
-<td align="right">6,816</td>
+<td align="right"><b>21,596</b></td>
+<td align="right">6,817</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">3</td>
-<td><img src="https://github.com/healthchecks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/healthchecks/healthchecks"><b>healthchecks/healthchecks</b></a><br><sub>Open-source cron job and background task monitoring service, written in Python &amp; Django</sub></td>
-<td align="right"><b>10,594</b></td>
-<td align="right">1,067</td>
-<td>Python</td>
+<td><img src="https://github.com/wonderwhy-er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP"><b>wonderwhy-er/DesktopCommanderMCP</b></a><br><sub>This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities</sub></td>
+<td align="right"><b>10,612</b></td>
+<td align="right">1,332</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/wonderwhy-er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP"><b>wonderwhy-er/DesktopCommanderMCP</b></a><br><sub>This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities</sub></td>
-<td align="right"><b>10,579</b></td>
-<td align="right">1,330</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/healthchecks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/healthchecks/healthchecks"><b>healthchecks/healthchecks</b></a><br><sub>Open-source cron job and background task monitoring service, written in Python &amp; Django</sub></td>
+<td align="right"><b>10,607</b></td>
+<td align="right">1,068</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/lauris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lauris/awesome-scala"><b>lauris/awesome-scala</b></a><br><sub>A community driven list of useful Scala libraries, frameworks and software.</sub></td>
-<td align="right"><b>9,272</b></td>
+<td align="right"><b>9,271</b></td>
 <td align="right">1,255</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/DocumentServer"><b>ONLYOFFICE/DocumentServer</b></a><br><sub>ONLYOFFICE Docs is a free collaborative online office suite comprising viewers and editors for texts, spreadsheets and…</sub></td>
-<td align="right"><b>7,206</b></td>
-<td align="right">1,346</td>
+<td align="right"><b>7,214</b></td>
+<td align="right">1,349</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/DesktopEditors"><b>ONLYOFFICE/DesktopEditors</b></a><br><sub>Open-source office suite pack that comprises all the tools you need to work with documents, spreadsheets, presentations…</sub></td>
-<td align="right"><b>5,889</b></td>
-<td align="right">595</td>
+<td align="right"><b>5,914</b></td>
+<td align="right">596</td>
 <td>—</td>
 </tr>
 <tr>
@@ -361,13 +361,13 @@
 <td align="right">49</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/ElaAdmin"><b>puikinsh/ElaAdmin</b></a><br><sub>A clean &amp; completely free Bootstrap 5 admin dashboard template</sub></td>
 <td align="right"><b>516</b></td>
-<td align="right">336</td>
+<td align="right">337</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/srtdash-admin-dashboard"><b>puikinsh/srtdash-admin-dashboard</b></a><br><sub>Free Bootstrap 5.3.8 admin dashboard template for crypto and finance SaaS</sub></td>
-<td align="right"><b>515</b></td>
+<td align="right"><b>516</b></td>
 <td align="right">257</td>
 <td>HTML</td>
 </tr>

@@ -984,7 +984,7 @@
 <td align="right">138</td>
 <td><a href="https://github.com/hnkatze"><img src="https://avatars.githubusercontent.com/u/130488549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hnkatze"><b>Camilo Henriquez</b></a><br><sub>&#64;hnkatze</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">110</td>
+<td align="right">108</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>

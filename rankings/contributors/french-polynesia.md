@@ -259,21 +259,21 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/JDaviso1"><img src="https://avatars.githubusercontent.com/u/160026859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JDaviso1"><b>John Davison</b></a><br><sub>&#64;JDaviso1 · 2 followers</sub></td>
-<td align="right"><b>13</b></td>
+<td><a href="https://github.com/AJamelot"><img src="https://avatars.githubusercontent.com/u/12240735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AJamelot"><b>ajamelot</b></a><br><sub>&#64;AJamelot · 2 followers</sub></td>
+<td align="right"><b>15</b></td>
 <td align="right">8</td>
+<td align="right">3</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">4</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/AJamelot"><img src="https://avatars.githubusercontent.com/u/12240735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AJamelot"><b>ajamelot</b></a><br><sub>&#64;AJamelot · 2 followers</sub></td>
+<td><a href="https://github.com/JDaviso1"><img src="https://avatars.githubusercontent.com/u/160026859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JDaviso1"><b>John Davison</b></a><br><sub>&#64;JDaviso1 · 2 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">8</td>
-<td align="right">1</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">29</td>

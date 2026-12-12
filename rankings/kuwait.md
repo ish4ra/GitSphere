@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **48** | 08 Dec 2026 | <a href="../data/KW.json">JSON</a> |
+| 🟡 Provisional | **48** | 09 Dec 2026 | <a href="../data/KW.json">JSON</a> |
 
 </div>
 
@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/smokeme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smokeme/payloadGenerator"><b>smokeme/payloadGenerator</b></a><br><sub>Generate obfuscated meterpreter shells</sub></td>
 <td align="right"><b>233</b></td>
-<td align="right">25</td>
+<td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -254,16 +254,16 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/CSharp-RunPE"><b>NYAN-x-CAT/CSharp-RunPE</b></a><br><sub>Hide malware behind a legit process C#</sub></td>
+<td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Lime-Downloader"><b>NYAN-x-CAT/Lime-Downloader</b></a><br><sub>Simple Malware Downloader</sub></td>
 <td align="right"><b>126</b></td>
-<td align="right">40</td>
+<td align="right">69</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Lime-Downloader"><b>NYAN-x-CAT/Lime-Downloader</b></a><br><sub>Simple Malware Downloader</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">69</td>
+<td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/CSharp-RunPE"><b>NYAN-x-CAT/CSharp-RunPE</b></a><br><sub>Hide malware behind a legit process C#</sub></td>
+<td align="right"><b>126</b></td>
+<td align="right">40</td>
 <td>C#</td>
 </tr>
 <tr>

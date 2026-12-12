@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Pericena"><img src="https://avatars.githubusercontent.com/u/24308878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pericena"><b>Luishiño</b></a><br><sub>&#64;Pericena</sub></td>
-<td align="right"><b>203</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">91</td>
 <td><sub>Bolivia, Santa Cruz</sub></td>
 </tr>
@@ -128,16 +128,16 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/EdsonAP1"><img src="https://avatars.githubusercontent.com/u/155203145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdsonAP1"><b>Ed4r</b></a><br><sub>&#64;EdsonAP1</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">25</td>
+<td><a href="https://github.com/Lotiel-Dev"><img src="https://avatars.githubusercontent.com/u/180131103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lotiel-Dev"><b>Carlos Antonio Gutierrez Copara</b></a><br><sub>&#64;Lotiel-Dev</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">20</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Lotiel-Dev"><img src="https://avatars.githubusercontent.com/u/180131103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lotiel-Dev"><b>Carlos Antonio Gutierrez Copara</b></a><br><sub>&#64;Lotiel-Dev</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">20</td>
+<td><a href="https://github.com/EdsonAP1"><img src="https://avatars.githubusercontent.com/u/155203145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdsonAP1"><b>Ed4r</b></a><br><sub>&#64;EdsonAP1</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">25</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/alphaonex86"><img src="https://avatars.githubusercontent.com/u/778581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alphaonex86"><b>BRULE Herman Jacques Roger</b></a><br><sub>&#64;alphaonex86</sub></td>
-<td align="right"><b>72</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">55</td>
 <td><sub>Santa cruz de la sierra, Bolivia</sub></td>
 </tr>

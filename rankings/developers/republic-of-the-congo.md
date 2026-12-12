@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **346** | 03 Dec 2026 | <a href="../../data/developers/CG.json">JSON</a> |
+| 🟡 Provisional | **346** | 04 Dec 2026 | <a href="../../data/developers/CG.json">JSON</a> |
 
 </div>
 
@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/crack17o"><img src="https://avatars.githubusercontent.com/u/191474062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crack17o"><b>Joël Stone</b></a><br><sub>&#64;crack17o</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Kinshasa, Democratic Republic of Congo</sub></td>
 </tr>
 <tr>

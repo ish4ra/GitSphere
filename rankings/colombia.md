@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/CO.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/CO.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/nodesource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodesource/distributions"><b>nodesource/distributions</b></a><br><sub>NodeSource Node.js Binary Distributions</sub></td>
-<td align="right"><b>13,861</b></td>
-<td align="right">3,088</td>
+<td align="right"><b>13,862</b></td>
+<td align="right">3,087</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -276,14 +276,14 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/MauricioRobayo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MauricioRobayo/nextjs-google-analytics"><b>MauricioRobayo/nextjs-google-analytics</b></a> <sub>archived</sub><br><sub>Google Analytics for Next.js</sub></td>
-<td align="right"><b>545</b></td>
+<td align="right"><b>546</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/prevalentWare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prevalentWare/opencode-goal-plugin"><b>prevalentWare/opencode-goal-plugin</b></a><br><sub>OpenCode goal plugin for Codex-style goal mode, /goal slash commands, persistent objectives, and AI coding agent focus.</sub></td>
-<td align="right"><b>534</b></td>
+<td align="right"><b>533</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
@@ -291,7 +291,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/bancolombia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bancolombia/scaffold-clean-architecture"><b>bancolombia/scaffold-clean-architecture</b></a><br><sub>Gradle plugin to create a clean application in Java that already works, It follows our best practices!</sub></td>
 <td align="right"><b>532</b></td>
-<td align="right">198</td>
+<td align="right">199</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -303,17 +303,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><img src="https://github.com/judero01col.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judero01col/GMap.NET"><b>judero01col/GMap.NET</b></a><br><sub>Open-source .NET mapping for Windows Forms, WPF, Avalonia, and Blazor (Web and MAUI Hybrid). Map tiles, caching, routin…</sub></td>
+<td align="right"><b>518</b></td>
+<td align="right">221</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/botero-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/botero-dev/bl_datasmith"><b>botero-dev/bl&#95;datasmith</b></a><br><sub>UE Datasmith importer/exporter for Blender</sub></td>
 <td align="right"><b>517</b></td>
 <td align="right">70</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/judero01col.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judero01col/GMap.NET"><b>judero01col/GMap.NET</b></a><br><sub>GMap.NET Windows Forms &amp; Presentation is an excellent open source, powerful, free and cross-platform .NET control. Allo…</sub></td>
-<td align="right"><b>516</b></td>
-<td align="right">220</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 265 stars; 149 attributed candidates are tracked.
-- 89 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 265 stars; 150 attributed candidates are tracked.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

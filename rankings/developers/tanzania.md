@@ -709,31 +709,31 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/zuck30"><img src="https://avatars.githubusercontent.com/u/155255765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zuck30"><b>Shadrackovsky</b></a><br><sub>&#64;zuck30</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">135</td>
-<td><sub>Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/Mloweedgar"><img src="https://avatars.githubusercontent.com/u/12539814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mloweedgar"><b>Edgar Vitus Mlowe</b></a><br><sub>&#64;Mloweedgar</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">114</td>
 <td><sub>Dar es salaam, Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">100</td>
 <td><a href="https://github.com/ericchingalo"><img src="https://avatars.githubusercontent.com/u/36584802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericchingalo"><b>Eric Chingalo</b></a><br><sub>&#64;ericchingalo</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">76</td>
 <td><sub>Dar es Salaam, Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">101</td>
 <td><a href="https://github.com/mtangoo"><img src="https://avatars.githubusercontent.com/u/1502872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtangoo"><b>Stefano D. Mtangoo</b></a><br><sub>&#64;mtangoo</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">43</td>
 <td><sub>Dar es Salaam, Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">102</td>
+<td><a href="https://github.com/zuck30"><img src="https://avatars.githubusercontent.com/u/155255765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zuck30"><b>Shadrackovsky</b></a><br><sub>&#64;zuck30</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">135</td>
+<td><sub>Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">103</td>

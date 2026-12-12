@@ -24,43 +24,43 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/elysiajs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elysiajs/elysia"><b>elysiajs/elysia</b></a><br><sub>Ergonomic Framework for Humans</sub></td>
-<td align="right"><b>19,541</b></td>
-<td align="right">631</td>
+<td align="right"><b>19,563</b></td>
+<td align="right">634</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/shadcn-admin"><b>satnaing/shadcn-admin</b></a><br><sub>Admin Dashboard UI built with Shadcn and Vite.</sub></td>
-<td align="right"><b>17,180</b></td>
-<td align="right">2,566</td>
+<td align="right"><b>17,303</b></td>
+<td align="right">2,584</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/StockSharp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StockSharp/StockSharp"><b>StockSharp/StockSharp</b></a><br><sub>Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, cryp…</sub></td>
-<td align="right"><b>11,219</b></td>
-<td align="right">2,326</td>
+<td align="right"><b>11,235</b></td>
+<td align="right">2,331</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/danyuchn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danyuchn/asd-ste100-skill"><b>danyuchn/asd-ste100-skill</b></a><br><sub>ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing E…</sub></td>
-<td align="right"><b>7,284</b></td>
-<td align="right">422</td>
+<td align="right"><b>7,381</b></td>
+<td align="right">426</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Aethersailor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aethersailor/Custom_OpenClash_Rules"><b>Aethersailor/Custom&#95;OpenClash&#95;Rules</b></a><br><sub>Configuration resources for OpenClash on OpenWrt, including subscription conversion templates, YAML files, routing rule…</sub></td>
-<td align="right"><b>6,918</b></td>
-<td align="right">1,432</td>
+<td align="right"><b>6,927</b></td>
+<td align="right">1,433</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Aikoyori.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aikoyori/ProgrammingVTuberLogos"><b>Aikoyori/ProgrammingVTuberLogos</b></a><br><sub>High-quality PNGs for logos I made for fun</sub></td>
-<td align="right"><b>6,244</b></td>
-<td align="right">297</td>
+<td align="right"><b>6,243</b></td>
+<td align="right">298</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -597,17 +597,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
+<td align="right"><b>668</b></td>
+<td align="right">68</td>
+<td>Zig</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/bongtrop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bongtrop/hbctool"><b>bongtrop/hbctool</b></a><br><sub>Hermes Bytecode Reverse Engineering Tool (Assemble/Disassemble Hermes Bytecode)</sub></td>
 <td align="right"><b>655</b></td>
 <td align="right">103</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
-<td align="right"><b>646</b></td>
-<td align="right">62</td>
-<td>Zig</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -702,17 +702,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/Le0nX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Le0nX/ModernRoboticsCpp"><b>Le0nX/ModernRoboticsCpp</b></a><br><sub>Modern Robotics: Mechanics, Planning, and Control C++ Library --- The primary purpose of the provided software is to be…</sub></td>
+<td align="right"><b>548</b></td>
+<td align="right">165</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/TheAuditorTool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAuditorTool/Auditor"><b>TheAuditorTool/Auditor</b></a><br><sub>Release channel for TheAuditor — see blog.theauditortool.com</sub></td>
 <td align="right"><b>548</b></td>
 <td align="right">58</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Le0nX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Le0nX/ModernRoboticsCpp"><b>Le0nX/ModernRoboticsCpp</b></a><br><sub>Modern Robotics: Mechanics, Planning, and Control C++ Library --- The primary purpose of the provided software is to be…</sub></td>
-<td align="right"><b>547</b></td>
-<td align="right">164</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">100</td>

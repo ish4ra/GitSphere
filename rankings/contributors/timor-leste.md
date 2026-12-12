@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/Noro18"><img src="https://avatars.githubusercontent.com/u/162452103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noro18"><b>Ezequiel Vieira Gonzaga Macedo</b></a><br><sub>&#64;Noro18 · 34 followers</sub></td>
+<td><a href="https://github.com/Noro18"><img src="https://avatars.githubusercontent.com/u/162452103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noro18"><b>Ezequiel Vieira Gonzaga Macedo</b></a><br><sub>&#64;Noro18 · 35 followers</sub></td>
 <td align="right"><b>1,566</b></td>
 <td align="right">1,159</td>
 <td align="right">173</td>
@@ -606,7 +606,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 148 of 216 discovered developers (68 awaiting measurement).
+- **Measured:** 150 of 216 discovered developers (66 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 19 of 49 in round 1.

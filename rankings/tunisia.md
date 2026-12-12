@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/rayenghanmi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rayenghanmi/RyTuneX"><b>rayenghanmi/RyTuneX</b></a><br><sub>RyTuneX is an advanced system tuning engine built with WinUI 3 and .NET, designed to debloat, optimize, and maximize pe…</sub></td>
-<td align="right"><b>5,674</b></td>
+<td align="right"><b>5,682</b></td>
 <td align="right">187</td>
 <td>C#</td>
 </tr>
@@ -633,8 +633,8 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/aliammari1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliammari1/awesome-ai-tools"><b>aliammari1/awesome-ai-tools</b></a><br><sub>Curated collection of 500+ AI tools designed to enhance productivity and creativity, featuring live demos and APIs for…</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">269</td>
+<td align="right"><b>122</b></td>
+<td align="right">273</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 112 stars; 140 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 112 stars; 142 attributed candidates are tracked.
 - 59 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

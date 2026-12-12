@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **26** | 03 Dec 2026 | <a href="../../data/developers/MF.json">JSON</a> |
+| 🟢 Published | **26** | 04 Dec 2026 | <a href="../../data/developers/MF.json">JSON</a> |
 
 </div>
 

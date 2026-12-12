@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **948** | 03 Dec 2026 | <a href="../../data/developers/MK.json">JSON</a> |
+| 🟡 Provisional | **948** | 04 Dec 2026 | <a href="../../data/developers/MK.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Shekswess"><img src="https://avatars.githubusercontent.com/u/72557383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shekswess"><b>Bojan Jakimovski</b></a><br><sub>&#64;Shekswess</sub></td>
-<td align="right"><b>240</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">22</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/tino097"><img src="https://avatars.githubusercontent.com/u/2707446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tino097"><b>Konstantin Sivakov</b></a><br><sub>&#64;tino097</sub></td>
-<td align="right"><b>161</b></td>
+<td align="right"><b>160</b></td>
 <td align="right">89</td>
 <td><sub>Bitola, North Macedonia</sub></td>
 </tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/gdarko"><img src="https://avatars.githubusercontent.com/u/5760249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdarko"><b>Darko Gjorgjijoski</b></a><br><sub>&#64;gdarko</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">32</td>
 <td><sub>Macedonia</sub></td>
 </tr>

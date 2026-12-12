@@ -24,57 +24,57 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/claude-code-best-practice"><b>shanraisshan/claude-code-best-practice</b></a><br><sub>from vibe coding to agentic engineering - practice makes claude perfect</sub></td>
-<td align="right"><b>69,771</b></td>
-<td align="right">6,911</td>
+<td align="right"><b>69,834</b></td>
+<td align="right">6,916</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/farhanashrafdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/farhanashrafdev/90DaysOfCyberSecurity"><b>farhanashrafdev/90DaysOfCyberSecurity</b></a><br><sub>This repository contains a 90-day cybersecurity study plan, along with resources and materials for learning various cyb…</sub></td>
-<td align="right"><b>22,008</b></td>
-<td align="right">2,635</td>
+<td align="right"><b>22,068</b></td>
+<td align="right">2,646</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/streetwriters.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/streetwriters/notesnook"><b>streetwriters/notesnook</b></a><br><sub>A fully open source &amp; end-to-end encrypted note taking alternative to Evernote.</sub></td>
-<td align="right"><b>15,023</b></td>
-<td align="right">1,060</td>
+<td align="right"><b>15,045</b></td>
+<td align="right">1,061</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/train-llm-from-scratch"><b>FareedKhan-dev/train-llm-from-scratch</b></a><br><sub>A straightforward method for training your LLM, from downloading data to generating text.</sub></td>
-<td align="right"><b>13,403</b></td>
-<td align="right">1,857</td>
+<td align="right"><b>13,425</b></td>
+<td align="right">1,858</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/kimi-k3-in-c"><b>FareedKhan-dev/kimi-k3-in-c</b></a><br><sub>A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framew…</sub></td>
-<td align="right"><b>13,085</b></td>
-<td align="right">2,033</td>
+<td align="right"><b>13,190</b></td>
+<td align="right">2,052</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Turnitout-Humanizer"><b>AhmadHassan-BTed/Turnitout-Humanizer</b></a><br><sub>FREE FOREVER, NO LIMITS 100% Programmatic, Zero-AI Plagiarism Remover &amp; Similarity Evader. Bypass Turnitin, iThenticate…</sub></td>
-<td align="right"><b>13,001</b></td>
-<td align="right">371</td>
+<td align="right"><b>13,060</b></td>
+<td align="right">376</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Fractal-Compute-Orchestrations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fractal-Compute-Orchestrations/FractalWorkspace"><b>Fractal-Compute-Orchestrations/FractalWorkspace</b></a><br><sub>A unified ecosystem and workspace for large-scale federated learning of Large Models &amp; LLMS. Store compute as Wifi</sub></td>
-<td align="right"><b>9,142</b></td>
+<td align="right"><b>9,129</b></td>
 <td align="right">15</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Jantt"><b>AhmadHassan-BTed/Jantt</b></a><br><sub>Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencie…</sub></td>
-<td align="right"><b>6,234</b></td>
-<td align="right">28</td>
+<td align="right"><b>6,233</b></td>
+<td align="right">30</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -87,21 +87,21 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/OpenHeart"><b>AhmadHassan-BTed/OpenHeart</b></a><br><sub>Succinct Compositional Program Graph (SCPG) static analysis engine &amp; 14-diagram UML generator in Rust.</sub></td>
-<td align="right"><b>5,898</b></td>
-<td align="right">3</td>
+<td align="right"><b>5,894</b></td>
+<td align="right">4</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/Coldimail"><b>byted-technologies/Coldimail</b></a><br><sub>Intelligent faculty outreach and research matching for prospective graduate applicants</sub></td>
-<td align="right"><b>5,890</b></td>
+<td align="right"><b>5,887</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/SilentSniffer"><b>AhmadHassan-BTed/SilentSniffer</b></a><br><sub>A professional, high-fidelity de-anonymization and vulnerability diagnostic framework. Features a zero-coupling modular…</sub></td>
-<td align="right"><b>5,826</b></td>
+<td align="right"><b>5,822</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
@@ -674,9 +674,9 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/WaEnhancerX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WaEnhancerX/WaEnhancerX"><b>WaEnhancerX/WaEnhancerX</b></a><br><sub>WaEnhancer X - An open-source Xposed/LSPosed module for WhatsApp &amp; WhatsApp Business with privacy tools, anti-delete, v…</sub></td>
-<td align="right"><b>635</b></td>
-<td align="right">23</td>
+<td><img src="https://github.com/WaEnhancerX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WaEnhancerX/WaEnhancer"><b>WaEnhancerX/WaEnhancer</b></a><br><sub>WaEnhancer X - An open-source Xposed/LSPosed module for WhatsApp &amp; WhatsApp Business with privacy tools, anti-delete, v…</sub></td>
+<td align="right"><b>646</b></td>
+<td align="right">22</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -702,17 +702,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/umarz317.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umarz317/WatchPointer"><b>umarz317/WatchPointer</b></a><br><sub>Use your Apple Watch as a pointer for your Mac. Point to move, tap to click, hold to drag.</sub></td>
+<td align="right"><b>600</b></td>
+<td align="right">50</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/Shahrayar123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shahrayar123/Python-Projects"><b>Shahrayar123/Python-Projects</b></a><br><sub>A comprehensive list of Python projects</sub></td>
 <td align="right"><b>598</b></td>
 <td align="right">443</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/umarz317.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umarz317/WatchPointer"><b>umarz317/WatchPointer</b></a><br><sub>Use your Apple Watch as a pointer for your Mac. Point to move, tap to click, hold to drag.</sub></td>
-<td align="right"><b>592</b></td>
-<td align="right">46</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">100</td>

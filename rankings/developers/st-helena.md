@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 03 Dec 2026 | <a href="../../data/developers/SH.json">JSON</a> |
+| 🟡 Provisional | **36** | 04 Dec 2026 | <a href="../../data/developers/SH.json">JSON</a> |
 
 </div>
 
@@ -81,7 +81,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/fcoliveira-utfpr"><img src="https://avatars.githubusercontent.com/u/81457786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fcoliveira-utfpr"><b>Fabrício de Oliveira</b></a><br><sub>&#64;fcoliveira-utfpr</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">32</td>
+<td align="right">36</td>
 <td><sub>Prolongamento Rua Cerejeira s/n, Bairro São Lui…</sub></td>
 </tr>
 <tr>

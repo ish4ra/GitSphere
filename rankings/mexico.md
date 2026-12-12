@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/FavioVazquez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FavioVazquez/ds-cheatsheets"><b>FavioVazquez/ds-cheatsheets</b></a><br><sub>List of Data Science Cheatsheets to rule the world</sub></td>
-<td align="right"><b>16,387</b></td>
+<td align="right"><b>16,388</b></td>
 <td align="right">4,015</td>
 <td>—</td>
 </tr>
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/JuanCrg90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JuanCrg90/Clean-Code-Notes"><b>JuanCrg90/Clean-Code-Notes</b></a><br><sub>My notes of Clean Code book</sub></td>
-<td align="right"><b>6,133</b></td>
+<td align="right"><b>6,132</b></td>
 <td align="right">834</td>
 <td>—</td>
 </tr>
@@ -46,14 +46,14 @@
 <td align="right">4</td>
 <td><img src="https://github.com/Live-Charts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Live-Charts/Live-Charts"><b>Live-Charts/Live-Charts</b></a> <sub>archived</sub><br><sub>Simple, flexible, interactive &amp; powerful charts, maps and gauges for .Net</sub></td>
 <td align="right"><b>5,536</b></td>
-<td align="right">1,324</td>
+<td align="right">1,323</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Live-Charts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Live-Charts/LiveCharts2"><b>Live-Charts/LiveCharts2</b></a><br><sub>Beautiful, interactive charts, maps, and gauges. One API for every .NET UI framework.</sub></td>
-<td align="right"><b>5,514</b></td>
-<td align="right">716</td>
+<td align="right"><b>5,513</b></td>
+<td align="right">715</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -515,7 +515,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/christianroman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/christianroman/Doppio"><b>christianroman/Doppio</b></a><br><sub>An open source iOS app to find the nearest Starbucks store using NSURLSession, AFNetworking 2.0, Mantle and Starbucks p…</sub></td>
 <td align="right"><b>547</b></td>
-<td align="right">137</td>
+<td align="right">138</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -542,7 +542,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/nanochess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nanochess/Invaders"><b>nanochess/Invaders</b></a><br><sub>Invaders game in 512 bytes (boot sector)</sub></td>
-<td align="right"><b>526</b></td>
+<td align="right"><b>527</b></td>
 <td align="right">33</td>
 <td>Assembly</td>
 </tr>

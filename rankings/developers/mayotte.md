@@ -170,16 +170,16 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/MaidouNOURDINE"><img src="https://avatars.githubusercontent.com/u/141170126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaidouNOURDINE"><b>Student in dev</b></a><br><sub>&#64;MaidouNOURDINE</sub></td>
+<td><a href="https://github.com/Dronego"><img src="https://avatars.githubusercontent.com/u/8832607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dronego"><b>Mathey Jerome</b></a><br><sub>&#64;Dronego</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/Dronego"><img src="https://avatars.githubusercontent.com/u/8832607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dronego"><b>Mathey Jerome</b></a><br><sub>&#64;Dronego</sub></td>
+<td><a href="https://github.com/MaidouNOURDINE"><img src="https://avatars.githubusercontent.com/u/141170126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaidouNOURDINE"><b>Student in dev</b></a><br><sub>&#64;MaidouNOURDINE</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>

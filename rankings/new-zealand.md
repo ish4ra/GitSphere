@@ -24,105 +24,105 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/portainer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/portainer/portainer"><b>portainer/portainer</b></a><br><sub>Making Docker and Kubernetes management easy.</sub></td>
-<td align="right"><b>38,982</b></td>
+<td align="right"><b>38,981</b></td>
 <td align="right">2,961</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-ml2"><b>ageron/handson-ml2</b></a><br><sub>⛔️ DEPRECATED – See https://github.com/ageron/handson-ml3 or handson-mlp instead.</sub></td>
-<td align="right"><b>29,948</b></td>
-<td align="right">13,105</td>
+<td align="right"><b>29,947</b></td>
+<td align="right">13,100</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-ml"><b>ageron/handson-ml</b></a><br><sub>⛔️ DEPRECATED – See https://github.com/ageron/handson-ml3 or handson-mlp instead.</sub></td>
-<td align="right"><b>25,598</b></td>
-<td align="right">12,639</td>
+<td align="right"><b>25,596</b></td>
+<td align="right">12,638</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/deviantony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deviantony/docker-elk"><b>deviantony/docker-elk</b></a><br><sub>The Elastic stack (ELK) powered by Docker and Compose.</sub></td>
-<td align="right"><b>18,385</b></td>
-<td align="right">6,810</td>
+<td align="right"><b>18,384</b></td>
+<td align="right">6,805</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-ml3"><b>ageron/handson-ml3</b></a><br><sub>A series of Jupyter notebooks that walk you through the fundamentals of Machine Learning and Deep Learning in Python us…</sub></td>
-<td align="right"><b>14,638</b></td>
-<td align="right">5,432</td>
+<td align="right"><b>14,667</b></td>
+<td align="right">5,439</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/acaudwell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acaudwell/Gource"><b>acaudwell/Gource</b></a><br><sub>software version control visualization</sub></td>
-<td align="right"><b>13,229</b></td>
-<td align="right">798</td>
+<td align="right"><b>13,231</b></td>
+<td align="right">799</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/axllent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axllent/mailpit"><b>axllent/mailpit</b></a><br><sub>An email and SMTP testing tool with API for developers</sub></td>
-<td align="right"><b>11,150</b></td>
-<td align="right">399</td>
+<td align="right"><b>11,173</b></td>
+<td align="right">404</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/kyrolabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyrolabs/awesome-langchain"><b>kyrolabs/awesome-langchain</b></a><br><sub>😎 Awesome list of tools and projects with the awesome LangChain framework</sub></td>
-<td align="right"><b>9,612</b></td>
-<td align="right">1,020</td>
+<td align="right"><b>9,614</b></td>
+<td align="right">1,022</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/iOSInterviewQuestions"><b>ChenYilong/iOSInterviewQuestions</b></a><br><sub>iOS interview questions;iOS面试题集锦（附答案）</sub></td>
-<td align="right"><b>9,555</b></td>
+<td align="right"><b>9,552</b></td>
 <td align="right">2,778</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Mooophy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mooophy/Cpp-Primer"><b>Mooophy/Cpp-Primer</b></a><br><sub>C++ Primer 5 answers</sub></td>
-<td align="right"><b>8,290</b></td>
-<td align="right">2,945</td>
+<td align="right"><b>8,288</b></td>
+<td align="right">2,942</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/CYLTabBarController"><b>ChenYilong/CYLTabBarController</b></a><br><sub>&#91;EN&#93;It is an iOS UI module library for adding animation to iOS tabbar items and icons with Lottie, Liquid Glass and add…</sub></td>
-<td align="right"><b>7,081</b></td>
-<td align="right">1,455</td>
+<td align="right"><b>7,082</b></td>
+<td align="right">1,456</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/WhatWeb"><b>urbanadventurer/WhatWeb</b></a><br><sub>Next generation web scanner</sub></td>
-<td align="right"><b>7,065</b></td>
-<td align="right">1,027</td>
+<td align="right"><b>7,071</b></td>
+<td align="right">1,028</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/VeNoMouS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VeNoMouS/cloudscraper"><b>VeNoMouS/cloudscraper</b></a><br><sub>A Python module to bypass Cloudflare&#39;s anti-bot page.</sub></td>
 <td align="right"><b>6,842</b></td>
-<td align="right">637</td>
+<td align="right">636</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/RichardLitt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RichardLitt/standard-readme"><b>RichardLitt/standard-readme</b></a><br><sub>A standard style for README files</sub></td>
-<td align="right"><b>6,406</b></td>
+<td align="right"><b>6,408</b></td>
 <td align="right">2,493</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/executeautomation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/executeautomation/mcp-playwright"><b>executeautomation/mcp-playwright</b></a><br><sub>Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE and…</sub></td>
-<td align="right"><b>5,686</b></td>
+<td align="right"><b>5,687</b></td>
 <td align="right">543</td>
 <td>TypeScript</td>
 </tr>

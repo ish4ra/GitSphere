@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/asgeirtj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asgeirtj/system_prompts_leaks"><b>asgeirtj/system&#95;prompts&#95;leaks</b></a><br><sub>Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full,…</sub></td>
-<td align="right"><b>74,295</b></td>
-<td align="right">12,212</td>
+<td align="right"><b>74,509</b></td>
+<td align="right">12,229</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/sveinbjornt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sveinbjornt/Sloth"><b>sveinbjornt/Sloth</b></a><br><sub>Mac app that shows all open files, directories, sockets, pipes and devices in use by all running processes. Nice GUI fo…</sub></td>
-<td align="right"><b>9,017</b></td>
+<td align="right"><b>9,016</b></td>
 <td align="right">177</td>
 <td>Objective-C</td>
 </tr>
@@ -256,7 +256,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/mecid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mecid/swiftui-recipes-app"><b>mecid/swiftui-recipes-app</b></a><br><sub>Recipes app written in SwiftUI using Single State Container</sub></td>
 <td align="right"><b>556</b></td>
-<td align="right">67</td>
+<td align="right">68</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -527,17 +527,17 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><img src="https://github.com/RoiArthurB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RoiArthurB/Side-Auto_Sci-Hub"><b>RoiArthurB/Side-Auto&#95;Sci-Hub</b></a><br><sub>Cross-Browser Plugin to open Sci-Hub 🗝 page with the article from your current tab</sub></td>
+<td align="right"><b>246</b></td>
+<td align="right">15</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/application-research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/application-research/estuary"><b>application-research/estuary</b></a><br><sub>A custom IPFS/Filecoin node that makes it easy to pin IPFS content and make Filecoin deals.</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">64</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/RoiArthurB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RoiArthurB/Side-Auto_Sci-Hub"><b>RoiArthurB/Side-Auto&#95;Sci-Hub</b></a><br><sub>Cross-Browser Plugin to open Sci-Hub 🗝 page with the article from your current tab</sub></td>
-<td align="right"><b>245</b></td>
-<td align="right">15</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -549,7 +549,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/imbue-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbue-bit/no_JIT"><b>imbue-bit/no&#95;JIT</b></a><br><sub>Leverage the novel features and advanced financial mathematics introduced in Uniswap V4 to effectively mitigate just-in…</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>242</b></td>
 <td align="right">159</td>
 <td>Solidity</td>
 </tr>
@@ -557,7 +557,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/aranja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aranja/rakning-c19-app"><b>aranja/rakning-c19-app</b></a><br><sub>App that helps to analyse individuals’ travel and trace their movements when cases of infection arise.</sub></td>
 <td align="right"><b>237</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td>JavaScript</td>
 </tr>
 <tr>

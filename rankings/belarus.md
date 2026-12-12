@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/boykopovar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boykopovar/AnyPS5"><b>boykopovar/AnyPS5</b></a><br><sub>Tool for automatic PS5 executables porting to Linux and Windows</sub></td>
-<td align="right"><b>63,834</b></td>
-<td align="right">6,229</td>
+<td align="right"><b>63,898</b></td>
+<td align="right">6,221</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/asaskevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asaskevich/govalidator"><b>asaskevich/govalidator</b></a><br><sub>&#91;Go&#93; Package of validators and sanitizers for strings, numerics, slices and structs</sub></td>
-<td align="right"><b>6,198</b></td>
+<td align="right"><b>6,197</b></td>
 <td align="right">578</td>
 <td>Go</td>
 </tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/sashakid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sashakid/ios-guide"><b>sashakid/ios-guide</b></a><br><sub>Список вопросов и ответов, а также базовая информация, необходимая в подготовке к интервью на iOS разработчика</sub></td>
-<td align="right"><b>547</b></td>
+<td align="right"><b>548</b></td>
 <td align="right">140</td>
 <td>—</td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/SEVA77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEVA77/circuitjs1"><b>SEVA77/circuitjs1</b></a><br><sub>Standalone (offline) version of the Circuit Simulator with small modifications based on modified NW.js.</sub></td>
-<td align="right"><b>529</b></td>
+<td align="right"><b>530</b></td>
 <td align="right">78</td>
 <td>Java</td>
 </tr>
@@ -249,7 +249,7 @@
 <td align="right">33</td>
 <td><img src="https://github.com/DmitryScaletta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DmitryScaletta/free-heroku-alternatives"><b>DmitryScaletta/free-heroku-alternatives</b></a><br><sub>Comparison of free Heroku alternatives for backend applications</sub></td>
 <td align="right"><b>511</b></td>
-<td align="right">29</td>
+<td align="right">31</td>
 <td>—</td>
 </tr>
 <tr>
@@ -408,29 +408,29 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><img src="https://github.com/djgreeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djgreeb/CDJ-1000mk3_new_life_project"><b>djgreeb/CDJ-1000mk3&#95;new&#95;life&#95;project</b></a><br><sub>CDJ-1000mk3 mod, which allows SD-card playback</sub></td>
+<td align="right"><b>249</b></td>
+<td align="right">40</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/NexiusTailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NexiusTailer/Nex-AC"><b>NexiusTailer/Nex-AC</b></a><br><sub>Anticheat system</sub></td>
+<td align="right"><b>248</b></td>
+<td align="right">165</td>
+<td>Pawn</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/qqq3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qqq3/good-weather"><b>qqq3/good-weather</b></a><br><sub>Open source weather app for Android</sub></td>
 <td align="right"><b>248</b></td>
 <td align="right">97</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">57</td>
-<td><img src="https://github.com/djgreeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djgreeb/CDJ-1000mk3_new_life_project"><b>djgreeb/CDJ-1000mk3&#95;new&#95;life&#95;project</b></a><br><sub>CDJ-1000mk3 mod, which allows SD-card playback</sub></td>
-<td align="right"><b>248</b></td>
-<td align="right">40</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><img src="https://github.com/NexiusTailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NexiusTailer/Nex-AC"><b>NexiusTailer/Nex-AC</b></a><br><sub>Anticheat system</sub></td>
-<td align="right"><b>247</b></td>
-<td align="right">165</td>
-<td>Pawn</td>
-</tr>
-<tr>
 <td align="right">59</td>
 <td><img src="https://github.com/nillerusr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nillerusr/srceng-android"><b>nillerusr/srceng-android</b></a><br><sub>Android launcher for source engine</sub></td>
-<td align="right"><b>244</b></td>
+<td align="right"><b>246</b></td>
 <td align="right">79</td>
 <td>Java</td>
 </tr>
@@ -704,7 +704,7 @@
 <td align="right">98</td>
 <td><img src="https://github.com/ByMedion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ByMedion/macos-wine-steam"><b>ByMedion/macos-wine-steam</b></a><br><sub>One-click solution to run Windows Steam games on Apple Silicon Mac (Wine + DXMT)</sub></td>
 <td align="right"><b>156</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td>Shell</td>
 </tr>
 <tr>

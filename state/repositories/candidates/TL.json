@@ -4,6 +4,6 @@
 "count": 2,
 "repositories": [
   {"id":"MDEwOlJlcG9zaXRvcnkzNzE4Nzk4MzE=","name":"Akokonunes/Private-Nuclei-Templates","stars":181,"forks":47,"archived":false,"createdAt":"2021-05-29T04:30:57Z","pushedAt":"2025-11-20T02:19:51Z","owner":{"id":"MDQ6VXNlcjQ2MzMyMTMx","login":"Akokonunes","type":"User","name":"Roberto Nunes","location":"Timor-Leste"},"attribution":{"code":"TL","confidence":"high","evidence":"explicit-country"},"seenAt":"2026-12-10T18:34:39.327Z","verifiedAt":"2026-12-10T18:34:39.327Z","cycle":1,"revalidatedAt":"2026-12-10T18:34:39.327Z"},
-  {"id":"R_kgDORnkR3g","name":"Noro18/linux-ricing-dotfiles","stars":90,"forks":2,"language":"CSS","archived":false,"createdAt":"2026-03-15T11:40:17Z","pushedAt":"2026-10-06T06:01:31Z","owner":{"id":"U_kgDOCa7Shw","login":"Noro18","type":"User","name":"Ezequiel Vieira Gonzaga Macedo","location":"Timor Leste"},"attribution":{"code":"TL","confidence":"high","evidence":"explicit-country"},"seenAt":"2026-12-09T00:18:28.175Z","verifiedAt":"2026-12-09T00:18:28.175Z","cycle":1}
+  {"id":"R_kgDORnkR3g","name":"Noro18/linux-ricing-dotfiles","stars":90,"forks":2,"language":"CSS","archived":false,"createdAt":"2026-03-15T11:40:17Z","pushedAt":"2026-10-06T06:01:31Z","owner":{"id":"U_kgDOCa7Shw","login":"Noro18","type":"User","name":"Ezequiel Vieira Gonzaga Macedo","location":"Timor Leste"},"attribution":{"code":"TL","confidence":"high","evidence":"explicit-country"},"seenAt":"2026-12-12T03:02:56.199Z","verifiedAt":"2026-12-12T03:02:56.199Z","cycle":1,"revalidatedAt":"2026-12-12T03:02:56.199Z"}
 ]
 }

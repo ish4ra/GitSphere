@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 04 Dec 2026 | <a href="../../data/contributors/CX.json">JSON</a> |
+| 🟢 Published | **19** | 04 Dec 2026 | <a href="../../data/contributors/CX.json">JSON</a> |
 
 </div>
 
@@ -44,8 +44,8 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/dee-dee-catorce"><img src="https://avatars.githubusercontent.com/u/228148310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dee-dee-catorce"><b>dee-dee-catorce</b></a><br><sub>&#64;dee-dee-catorce · 55 followers</sub></td>
-<td align="right"><b>203</b></td>
-<td align="right">194</td>
+<td align="right"><b>207</b></td>
+<td align="right">198</td>
 <td align="right">0</td>
 <td align="right">1</td>
 <td align="right">2</td>
@@ -200,11 +200,11 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 66 of 66 discovered developers (0 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 67 of 67 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 20 of 21 in round 1.
+- **Location discovery:** round completed 12 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

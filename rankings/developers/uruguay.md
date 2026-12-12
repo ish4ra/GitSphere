@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/diegomura"><img src="https://avatars.githubusercontent.com/u/5600341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegomura"><b>Diego Muracciole</b></a><br><sub>&#64;diegomura</sub></td>
-<td align="right"><b>1,776</b></td>
+<td align="right"><b>1,775</b></td>
 <td align="right">33</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
@@ -198,17 +198,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/badiadamas"><img src="https://avatars.githubusercontent.com/u/141623115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badiadamas"><b>Badia</b></a><br><sub>&#64;badiadamas</sub></td>
-<td align="right"><b>160</b></td>
-<td align="right">44</td>
-<td><sub>Urugvay</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/gonzalomelov"><img src="https://avatars.githubusercontent.com/u/1372744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gonzalomelov"><b>Gonzalo Melo</b></a><br><sub>&#64;gonzalomelov</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">99</td>
 <td><sub>Montevideo, Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/badiadamas"><img src="https://avatars.githubusercontent.com/u/141623115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badiadamas"><b>Badia</b></a><br><sub>&#64;badiadamas</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">44</td>
+<td><sub>Urugvay</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>

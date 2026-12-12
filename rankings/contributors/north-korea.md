@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **79** | 22 Nov 2026 | <a href="../../data/contributors/KP.json">JSON</a> |
+| 🟠 Stale | **80** | 22 Nov 2026 | <a href="../../data/contributors/KP.json">JSON</a> |
 
 </div>
 
@@ -734,6 +734,15 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/azertyiuop"><img src="https://avatars.githubusercontent.com/u/240361258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azertyiuop"><b>azertyiuop</b></a><br><sub>&#64;azertyiuop · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
 </tbody>
 </table>
 
@@ -741,7 +750,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 151 of 443 discovered developers (292 awaiting measurement).
+- **Measured:** 153 of 443 discovered developers (290 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 15 of 130 in round 1.

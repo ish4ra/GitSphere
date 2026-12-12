@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/deniscerri"><img src="https://avatars.githubusercontent.com/u/64997243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deniscerri"><b>Denis Çerri</b></a><br><sub>&#64;deniscerri</sub></td>
-<td align="right"><b>747</b></td>
+<td align="right"><b>752</b></td>
 <td align="right">28</td>
 <td><sub>Albania</sub></td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/banago"><img src="https://avatars.githubusercontent.com/u/339914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/banago"><b>Baki Goxhaj</b></a><br><sub>&#64;banago</sub></td>
-<td align="right"><b>157</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">28</td>
 <td><sub>Vlorë, Albania</sub></td>
 </tr>
@@ -143,9 +143,9 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/sweetprecision"><img src="https://avatars.githubusercontent.com/u/244347206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sweetprecision"><b>&#42; yuko 🐇 ︶ ludwig</b></a><br><sub>&#64;sweetprecision</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>152</b></td>
 <td align="right">1</td>
-<td><sub>: usually at DOCKS , sometimes ss2(for regiment…</sub></td>
+<td><sub>: usually at DOCKS , anywhere alone/with friend…</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -394,17 +394,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/flakerimi"><img src="https://avatars.githubusercontent.com/u/871482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flakerimi"><b>Flakerim Ismani</b></a><br><sub>&#64;flakerimi</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">113</td>
+<td><sub>Tirane, Albania</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/JetonStojku"><img src="https://avatars.githubusercontent.com/u/10545400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JetonStojku"><b>Jeton Stojku</b></a><br><sub>&#64;JetonStojku</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">14</td>
 <td><sub>Albania</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/flakerimi"><img src="https://avatars.githubusercontent.com/u/871482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flakerimi"><b>Flakerim Ismani</b></a><br><sub>&#64;flakerimi</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">113</td>
-<td><sub>Tirane, Albania</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>

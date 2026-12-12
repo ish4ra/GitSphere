@@ -53,8 +53,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/fredericguiose"><img src="https://avatars.githubusercontent.com/u/277449443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredericguiose"><b>Frédéric Guiose</b></a><br><sub>&#64;fredericguiose · 1 followers</sub></td>
-<td align="right"><b>130</b></td>
-<td align="right">122</td>
+<td align="right"><b>138</b></td>
+<td align="right">130</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -70,21 +70,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/Atlas-00"><img src="https://avatars.githubusercontent.com/u/121752652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atlas-00"><b>Atlas-00</b></a><br><sub>&#64;Atlas-00 · 4 followers</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">84</td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/carlteck"><img src="https://avatars.githubusercontent.com/u/27898547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlteck"><b>Carlteck</b></a><br><sub>&#64;carlteck · 0 followers</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">83</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/Atlas-00"><img src="https://avatars.githubusercontent.com/u/121752652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atlas-00"><b>Atlas-00</b></a><br><sub>&#64;Atlas-00 · 3 followers</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">68</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -318,10 +318,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 80 of 80 discovered developers (0 awaiting measurement).
+- **Measured:** 81 of 81 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 20 of 35 in round 1.
+- **Location discovery:** term 23 of 35 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

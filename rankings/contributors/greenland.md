@@ -52,28 +52,28 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/WingWR"><img src="https://avatars.githubusercontent.com/u/181842210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WingWR"><b>WingWR</b></a><br><sub>&#64;WingWR · 6 followers</sub></td>
-<td align="right"><b>446</b></td>
-<td align="right">346</td>
-<td align="right">81</td>
-<td align="right">7</td>
-<td align="right">4</td>
+<td><a href="https://github.com/dataniel"><img src="https://avatars.githubusercontent.com/u/60360488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dataniel"><b>Daniel Minik Østergaard Madsen</b></a><br><sub>&#64;dataniel · 0 followers</sub></td>
+<td align="right"><b>447</b></td>
+<td align="right">438</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/dataniel"><img src="https://avatars.githubusercontent.com/u/60360488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dataniel"><b>Daniel Minik Østergaard Madsen</b></a><br><sub>&#64;dataniel · 0 followers</sub></td>
-<td align="right"><b>412</b></td>
-<td align="right">403</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td><a href="https://github.com/WingWR"><img src="https://avatars.githubusercontent.com/u/181842210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WingWR"><b>WingWR</b></a><br><sub>&#64;WingWR · 6 followers</sub></td>
+<td align="right"><b>361</b></td>
+<td align="right">274</td>
+<td align="right">71</td>
+<td align="right">6</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/johan-ejstrud"><img src="https://avatars.githubusercontent.com/u/11992346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johan-ejstrud"><b>Johan Ejstrud</b></a><br><sub>&#64;johan-ejstrud · 3 followers</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">254</td>
-<td align="right">33</td>
+<td align="right"><b>275</b></td>
+<td align="right">229</td>
+<td align="right">26</td>
 <td align="right">1</td>
 <td align="right">19</td>
 </tr>
@@ -376,7 +376,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/ASGDLO"><img src="https://avatars.githubusercontent.com/u/32297705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ASGDLO"><b>ASGDLO</b></a><br><sub>&#64;ASGDLO · 148 followers</sub></td>
+<td><a href="https://github.com/ASGDLO"><img src="https://avatars.githubusercontent.com/u/32297705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ASGDLO"><b>ASGDLO</b></a><br><sub>&#64;ASGDLO · 152 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -474,7 +474,7 @@
 - **Measured:** 163 of 163 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 19 of 36 in round 1.
+- **Location discovery:** term 22 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 09 Dec 2026 | <a href="../data/AS.json">JSON</a> |
+| 🟡 Provisional | **35** | 10 Dec 2026 | <a href="../data/AS.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc.nvim"><b>neoclide/coc.nvim</b></a><br><sub>Nodejs extension host for vim &amp; neovim, load extensions like VSCode and host language servers.</sub></td>
-<td align="right"><b>25,132</b></td>
+<td align="right"><b>25,131</b></td>
 <td align="right">946</td>
 <td>TypeScript</td>
 </tr>

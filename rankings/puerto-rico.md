@@ -25,14 +25,14 @@
 <td align="right">1</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/kryo"><b>EsotericSoftware/kryo</b></a><br><sub>Java binary serialization and cloning: fast, efficient, automatic</sub></td>
 <td align="right"><b>6,552</b></td>
-<td align="right">848</td>
+<td align="right">846</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/spine-runtimes"><b>EsotericSoftware/spine-runtimes</b></a><br><sub>2D skeletal animation runtimes for Spine.</sub></td>
-<td align="right"><b>5,395</b></td>
-<td align="right">3,158</td>
+<td align="right"><b>5,399</b></td>
+<td align="right">3,160</td>
 <td>C++</td>
 </tr>
 <tr>

@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/DevOps-Roadmap"><b>milanm/DevOps-Roadmap</b></a><br><sub>DevOps Roadmap for 2026. with learning resources</sub></td>
-<td align="right"><b>21,091</b></td>
-<td align="right">3,581</td>
+<td align="right"><b>21,105</b></td>
+<td align="right">3,580</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/morhetz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morhetz/gruvbox"><b>morhetz/gruvbox</b></a><br><sub>Retro groove color scheme for Vim</sub></td>
-<td align="right"><b>15,859</b></td>
+<td align="right"><b>15,867</b></td>
 <td align="right">1,122</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/semaphoreui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semaphoreui/semaphore"><b>semaphoreui/semaphore</b></a><br><sub>Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.</sub></td>
-<td align="right"><b>14,530</b></td>
-<td align="right">1,363</td>
+<td align="right"><b>14,544</b></td>
+<td align="right">1,366</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -577,7 +577,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/Delt06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Delt06/toon-rp"><b>Delt06/toon-rp</b></a><br><sub>🌔 A Scriptable Render Pipeline (SRP) designed for toon/stylized visuals. Features custom lighting pipeline, multiple s…</sub></td>
-<td align="right"><b>565</b></td>
+<td align="right"><b>566</b></td>
 <td align="right">31</td>
 <td>C#</td>
 </tr>
@@ -599,7 +599,7 @@
 <td align="right">83</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/vpn-how-to"><b>ClusterM/vpn-how-to</b></a><br><sub>Максимально простые инструкции по созданию своего персонального VPN сервера</sub></td>
 <td align="right"><b>554</b></td>
-<td align="right">59</td>
+<td align="right">57</td>
 <td>—</td>
 </tr>
 <tr>
@@ -612,14 +612,14 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/WildChlamydia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WildChlamydia/MiVOLO"><b>WildChlamydia/MiVOLO</b></a><br><sub>MiVOLO age &amp; gender transformer neural network</sub></td>
-<td align="right"><b>548</b></td>
+<td align="right"><b>550</b></td>
 <td align="right">99</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/proffesor-for-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proffesor-for-testing/agentic-qe"><b>proffesor-for-testing/agentic-qe</b></a><br><sub>Agentic QE Fleet is an open-source AI-powered QA/QE platform designed for use with Coding Agents (works best with Claud…</sub></td>
-<td align="right"><b>544</b></td>
+<td align="right"><b>547</b></td>
 <td align="right">107</td>
 <td>TypeScript</td>
 </tr>
@@ -654,8 +654,8 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/whaleyxbt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whaleyxbt/patchright-enhanced"><b>whaleyxbt/patchright-enhanced</b></a><br><sub>Browser automation toolkit for QA, monitoring and internal workflows</sub></td>
-<td align="right"><b>520</b></td>
-<td align="right">96</td>
+<td align="right"><b>519</b></td>
+<td align="right">97</td>
 <td>TypeScript</td>
 </tr>
 <tr>

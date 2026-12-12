@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 08 Dec 2026 | <a href="../data/KN.json">JSON</a> |
+| 🟡 Provisional | **7** | 10 Dec 2026 | <a href="../data/KN.json">JSON</a> |
 
 </div>
 
@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/RaoFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoFoundation/bittensor-subnet-template"><b>RaoFoundation/bittensor-subnet-template</b></a> <sub>archived</sub><br><sub>Template Design for a Bittensor subnetwork</sub></td>
 <td align="right"><b>129</b></td>
-<td align="right">201</td>
+<td align="right">202</td>
 <td>Python</td>
 </tr>
 <tr>

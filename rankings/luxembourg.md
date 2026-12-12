@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/LU.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/LU.json">JSON</a> |
 
 </div>
 
@@ -24,43 +24,43 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/RunaCapital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RunaCapital/awesome-oss-alternatives"><b>RunaCapital/awesome-oss-alternatives</b></a><br><sub>Awesome list of open-source startup alternatives to well-known SaaS products 🚀</sub></td>
-<td align="right"><b>19,936</b></td>
+<td align="right"><b>19,950</b></td>
 <td align="right">1,135</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/255kb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/255kb/stack-on-a-budget"><b>255kb/stack-on-a-budget</b></a><br><sub>A collection of services with great free tiers for developers on a budget. Sponsored by Mockoon, the best mock API tool…</sub></td>
-<td align="right"><b>12,502</b></td>
-<td align="right">635</td>
+<td align="right"><b>12,503</b></td>
+<td align="right">641</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/jesse-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesse-ai/jesse"><b>jesse-ai/jesse</b></a><br><sub>An advanced trading bot written in Python</sub></td>
-<td align="right"><b>8,888</b></td>
-<td align="right">1,300</td>
+<td align="right"><b>8,896</b></td>
+<td align="right">1,299</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/mockoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mockoon/mockoon"><b>mockoon/mockoon</b></a><br><sub>Mockoon is the easiest and quickest way to run mock APIs locally. No remote deployment, no account required, open sourc…</sub></td>
-<td align="right"><b>8,514</b></td>
-<td align="right">496</td>
+<td align="right"><b>8,516</b></td>
+<td align="right">497</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/andreafabrizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreafabrizi/Dropbox-Uploader"><b>andreafabrizi/Dropbox-Uploader</b></a><br><sub>Dropbox Uploader is a BASH script which can be used to upload, download, list or delete files from Dropbox, an online f…</sub></td>
-<td align="right"><b>6,599</b></td>
-<td align="right">1,043</td>
+<td align="right"><b>6,598</b></td>
+<td align="right">1,042</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Vedenin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vedenin/useful-java-links"><b>Vedenin/useful-java-links</b></a><br><sub>A list of useful Java frameworks, libraries, software and hello worlds examples</sub></td>
-<td align="right"><b>6,214</b></td>
-<td align="right">1,195</td>
+<td align="right"><b>6,215</b></td>
+<td align="right">1,194</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -192,14 +192,14 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/sourcentis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sourcentis/mercator"><b>sourcentis/mercator</b></a><br><sub>Mapping the information system / Cartographie du système d&#39;information</sub></td>
-<td align="right"><b>565</b></td>
+<td align="right"><b>566</b></td>
 <td align="right">82</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/drl_grasping"><b>AndrejOrsula/drl&#95;grasping</b></a><br><sub>Deep Reinforcement Learning for Robotic Grasping from Octrees</sub></td>
-<td align="right"><b>523</b></td>
+<td align="right"><b>524</b></td>
 <td align="right">65</td>
 <td>Python</td>
 </tr>
@@ -472,8 +472,8 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/prowide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prowide/prowide-iso20022"><b>prowide/prowide-iso20022</b></a><br><sub>Comprehensive business model and parser for all ISO 20022 messages</sub></td>
-<td align="right"><b>240</b></td>
-<td align="right">100</td>
+<td align="right"><b>239</b></td>
+<td align="right">99</td>
 <td>Java</td>
 </tr>
 <tr>

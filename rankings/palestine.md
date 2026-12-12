@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 08 Dec 2026 | <a href="../data/PS.json">JSON</a> |
+| 🟡 Provisional | **24** | 10 Dec 2026 | <a href="../data/PS.json">JSON</a> |
 
 </div>
 
@@ -168,6 +168,27 @@
 <td align="right">26</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/suzanalamassi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suzanalamassi/ParallaxEffect"><b>suzanalamassi/ParallaxEffect</b></a></td>
+<td align="right"><b>80</b></td>
+<td align="right">12</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/Nedal-Esrar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nedal-Esrar/Travel-and-Accommodation-Booking-Platform"><b>Nedal-Esrar/Travel-and-Accommodation-Booking-Platform</b></a><br><sub>Hotel Booking API implemented with ASP.NET Core and built upon the principles of clean architecture.</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">10</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/shadeed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadeed/grid-to-flex"><b>shadeed/grid-to-flex</b></a><br><sub>Easily create Flexbox fallback for your CSS Grid!</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">12</td>
+<td>CSS</td>
+</tr>
 </tbody>
 </table>
 
@@ -176,7 +197,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 83 stars; 21 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 79 stars; 24 attributed candidates are tracked.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

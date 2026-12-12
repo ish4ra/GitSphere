@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Avalonia"><b>AvaloniaUI/Avalonia</b></a><br><sub>Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI</sub></td>
-<td align="right"><b>31,920</b></td>
-<td align="right">2,931</td>
+<td align="right"><b>31,931</b></td>
+<td align="right">2,932</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/nodemailer"><b>nodemailer/nodemailer</b></a><br><sub>✉️ Send e-mails with Node.JS – easy as cake!</sub></td>
-<td align="right"><b>17,718</b></td>
-<td align="right">1,461</td>
+<td align="right"><b>17,723</b></td>
+<td align="right">1,464</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/organicmaps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/organicmaps/organicmaps"><b>organicmaps/organicmaps</b></a><br><sub>🍃 Organic Maps is a free Android &amp; iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. I…</sub></td>
-<td align="right"><b>16,270</b></td>
-<td align="right">1,773</td>
+<td align="right"><b>16,301</b></td>
+<td align="right">1,782</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -53,20 +53,20 @@
 <td align="right">5</td>
 <td><img src="https://github.com/bxcodec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bxcodec/go-clean-arch"><b>bxcodec/go-clean-arch</b></a><br><sub>Go (Golang) Clean Architecture based on Reading Uncle Bob&#39;s Clean Architecture</sub></td>
 <td align="right"><b>10,192</b></td>
-<td align="right">1,314</td>
+<td align="right">1,316</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/joe-bell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joe-bell/cva"><b>joe-bell/cva</b></a><br><sub>Class Variance Authority</sub></td>
-<td align="right"><b>6,923</b></td>
-<td align="right">146</td>
+<td align="right"><b>6,928</b></td>
+<td align="right">144</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/iconify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconify/iconify"><b>iconify/iconify</b></a><br><sub>Universal icon framework. One syntax for FontAwesome, Material Design Icons, DashIcons, Feather Icons, EmojiOne, Noto E…</sub></td>
-<td align="right"><b>6,435</b></td>
+<td align="right"><b>6,446</b></td>
 <td align="right">213</td>
 <td>TypeScript</td>
 </tr>
@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/Wolg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wolg/awesome-swift"><b>Wolg/awesome-swift</b></a><br><sub>A curated list of awesome Swift frameworks, libraries and software.</sub></td>
 <td align="right"><b>5,913</b></td>
-<td align="right">538</td>
+<td align="right">540</td>
 <td>—</td>
 </tr>
 <tr>
@@ -597,24 +597,24 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/itsbalamurali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsbalamurali/gpui-mobile"><b>itsbalamurali/gpui-mobile</b></a><br><sub>Mobile platform support for GPUI — iOS (wgpu/Metal) and Android (wgpu/Vulkan)</sub></td>
+<td align="right"><b>602</b></td>
+<td align="right">70</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/perfectline.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/perfectline/validates_url"><b>perfectline/validates&#95;url</b></a><br><sub>URL Validation for Rails</sub></td>
 <td align="right"><b>600</b></td>
 <td align="right">111</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Citrus.Avalonia"><b>AvaloniaUI/Citrus.Avalonia</b></a> <sub>archived</sub><br><sub>Modern styles for Avalonia controls.</sub></td>
 <td align="right"><b>596</b></td>
 <td align="right">39</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/itsbalamurali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsbalamurali/gpui-mobile"><b>itsbalamurali/gpui-mobile</b></a><br><sub>Mobile platform support for GPUI — iOS (wgpu/Metal) and Android (wgpu/Vulkan)</sub></td>
-<td align="right"><b>593</b></td>
-<td align="right">68</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -633,15 +633,15 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/Zverik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zverik/every_door"><b>Zverik/every&#95;door</b></a><br><sub>A dedicated app for collecting thousands of POI for OpenStreetMap</sub></td>
-<td align="right"><b>570</b></td>
-<td align="right">58</td>
+<td align="right"><b>571</b></td>
+<td align="right">59</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/postal-mime"><b>postalsys/postal-mime</b></a><br><sub>Email parser for browser and serverless environments</sub></td>
-<td align="right"><b>570</b></td>
-<td align="right">49</td>
+<td align="right"><b>571</b></td>
+<td align="right">51</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -676,13 +676,13 @@
 <td align="right">94</td>
 <td><img src="https://github.com/rebane2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebane2001/matterport-dl"><b>rebane2001/matterport-dl</b></a><br><sub>A downloader for matterport virtual tours</sub></td>
 <td align="right"><b>528</b></td>
-<td align="right">145</td>
+<td align="right">147</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/LumexUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LumexUI/lumexui"><b>LumexUI/lumexui</b></a> <sub>archived</sub><br><sub>🚀 A versatile Blazor UI library built using Tailwind CSS.</sub></td>
-<td align="right"><b>525</b></td>
+<td align="right"><b>524</b></td>
 <td align="right">32</td>
 <td>C#</td>
 </tr>
@@ -697,7 +697,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/ria-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ria-com/nomeroff-net"><b>ria-com/nomeroff-net</b></a><br><sub>Nomeroff Net. Automatic numberplate recognition system.</sub></td>
 <td align="right"><b>521</b></td>
-<td align="right">169</td>
+<td align="right">168</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 487 stars; 150 attributed candidates are tracked.
-- 103 multi-repository owners are queued for expansion.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

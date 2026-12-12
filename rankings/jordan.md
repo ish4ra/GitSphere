@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **68** | 08 Dec 2026 | <a href="../data/JO.json">JSON</a> |
+| 🟡 Provisional | **71** | 09 Dec 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
 
@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/AlaaMezian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlaaMezian/NodeJs-backend-structure"><b>AlaaMezian/NodeJs-backend-structure</b></a><br><sub>This is a basic project structure for a node js project contain a full support for async/await , proper error handling,…</sub></td>
 <td align="right"><b>567</b></td>
-<td align="right">136</td>
+<td align="right">137</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/ahmada3mar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmada3mar/BYD"><b>ahmada3mar/BYD</b></a><br><sub>this repo will contain all Tips and tricks of BYD</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">26</td>
 <td>—</td>
 </tr>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/casp3r0x0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casp3r0x0/LoaderGate"><b>casp3r0x0/LoaderGate</b></a><br><sub>a C# implementation for a shellcode loader that capable to bypass Cortex XDR and Sophos EDR.</sub></td>
-<td align="right"><b>93</b></td>
+<td align="right"><b>94</b></td>
 <td align="right">13</td>
 <td>C#</td>
 </tr>
@@ -443,17 +443,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/prisma-class-validator-generator"><b>omar-dulaimi/prisma-class-validator-generator</b></a><br><sub>Prisma 2+ generator to emit typescript models of your database with class validator</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">19</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/qusaismael.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qusaismael/localllm"><b>qusaismael/localllm</b></a><br><sub>Your LLM, Your Data , Your GUI.</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/prisma-class-validator-generator"><b>omar-dulaimi/prisma-class-validator-generator</b></a><br><sub>Prisma 2+ generator to emit typescript models of your database with class validator</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">19</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -497,6 +497,27 @@
 <td align="right">0</td>
 <td>C</td>
 </tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/mamod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mamod/ayaSlider"><b>mamod/ayaSlider</b></a><br><sub>flexible slider jQuery plugin</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">25</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/baselhusam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baselhusam/daily-hub"><b>baselhusam/daily-hub</b></a><br><sub>A personal command center for projects, tasks, and daily habits. Self-hosted, single-user, Next.js + SQLite.</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">2</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/AliOsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliOsm/phlex-icons"><b>AliOsm/phlex-icons</b></a><br><sub>General icons extension for Phlex. Includes more than 🎨 19,250 icons.</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">8</td>
+<td>Ruby</td>
+</tr>
 </tbody>
 </table>
 
@@ -505,7 +526,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 81 stars; 68 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 79 stars; 71 attributed candidates are tracked.
 - 19 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

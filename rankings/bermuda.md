@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 09 Dec 2026 | <a href="../data/BM.json">JSON</a> |
+| 🟡 Provisional | **18** | 09 Dec 2026 | <a href="../data/BM.json">JSON</a> |
 
 </div>
 
@@ -133,6 +133,20 @@
 <td align="right">19</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/Kali-xRDP"><b>DesktopECHO/Kali-xRDP</b></a><br><sub>Kali Linux for WSL1 or WSL2 and desktop sessions over RDP.</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">165</td>
+<td>Batchfile</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/Tsuey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tsuey/L4D2-Community-Update"><b>Tsuey/L4D2-Community-Update</b></a> <sub>archived</sub><br><sub>Help us shape the potential future of L4D2 vanilla.</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">23</td>
+<td>Squirrel</td>
+</tr>
 </tbody>
 </table>
 
@@ -141,7 +155,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 85 stars; 16 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 80 stars; 18 attributed candidates are tracked.
 - 78 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

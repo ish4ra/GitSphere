@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 08 Dec 2026 | <a href="../data/GI.json">JSON</a> |
+| 🟡 Provisional | **33** | 09 Dec 2026 | <a href="../data/GI.json">JSON</a> |
 
 </div>
 
@@ -52,14 +52,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/desktop-app"><b>ivpn/desktop-app</b></a><br><sub>Official IVPN Desktop app</sub></td>
-<td align="right"><b>560</b></td>
+<td align="right"><b>559</b></td>
 <td align="right">68</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/android-app"><b>ivpn/android-app</b></a><br><sub>Official IVPN Android app</sub></td>
-<td align="right"><b>516</b></td>
+<td align="right"><b>517</b></td>
 <td align="right">80</td>
 <td>C</td>
 </tr>

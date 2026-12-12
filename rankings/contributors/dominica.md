@@ -44,8 +44,8 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/dpnmw"><img src="https://avatars.githubusercontent.com/u/207509156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpnmw"><b>DPN MW</b></a><br><sub>&#64;dpnmw · 0 followers</sub></td>
-<td align="right"><b>257</b></td>
-<td align="right">251</td>
+<td align="right"><b>259</b></td>
+<td align="right">253</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/xeno3dev"><img src="https://avatars.githubusercontent.com/u/247420497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeno3dev"><b>Aylon Johnson</b></a><br><sub>&#64;xeno3dev · 4 followers</sub></td>
+<td><a href="https://github.com/xeno3dev"><img src="https://avatars.githubusercontent.com/u/247420497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeno3dev"><b>Aylon Johnson</b></a><br><sub>&#64;xeno3dev · 5 followers</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">188</td>
 <td align="right">17</td>
@@ -71,8 +71,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/DerejSoftt"><img src="https://avatars.githubusercontent.com/u/203043156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DerejSoftt"><b>DerejSoft</b></a><br><sub>&#64;DerejSoftt · 2 followers</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">77</td>
+<td align="right"><b>109</b></td>
+<td align="right">76</td>
 <td align="right">28</td>
 <td align="right">3</td>
 <td align="right">0</td>

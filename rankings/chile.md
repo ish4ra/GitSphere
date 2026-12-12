@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/CL.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/CL.json">JSON</a> |
 
 </div>
 
@@ -318,15 +318,15 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/maria-rcks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maria-rcks/t1code"><b>maria-rcks/t1code</b></a><br><sub>T3Code, but in your terminal</sub></td>
-<td align="right"><b>563</b></td>
+<td align="right"><b>565</b></td>
 <td align="right">48</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/iiroak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iiroak/Kindle-Filler-Disk"><b>iiroak/Kindle-Filler-Disk</b></a></td>
-<td align="right"><b>555</b></td>
-<td align="right">39</td>
+<td align="right"><b>562</b></td>
+<td align="right">41</td>
 <td>PowerShell</td>
 </tr>
 <tr>
@@ -339,14 +339,14 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/richonguzman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/richonguzman/LoRa_APRS_Tracker"><b>richonguzman/LoRa&#95;APRS&#95;Tracker</b></a><br><sub>LoRa APRS Tracker with Tx and Rx capabilities, Messages, Wx, Winlink and more...</sub></td>
-<td align="right"><b>531</b></td>
+<td align="right"><b>532</b></td>
 <td align="right">155</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/jlobos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jlobos/react-espanol"><b>jlobos/react-espanol</b></a><br><sub>Recursos para aprender ReactJS en español</sub></td>
-<td align="right"><b>525</b></td>
+<td align="right"><b>526</b></td>
 <td align="right">188</td>
 <td>—</td>
 </tr>

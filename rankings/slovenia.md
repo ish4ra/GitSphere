@@ -24,28 +24,28 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/Niko1221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Niko1221/Strata"><b>Niko1221/Strata</b></a><br><sub>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports a…</sub></td>
-<td align="right"><b>57,763</b></td>
-<td align="right">6,690</td>
+<td align="right"><b>60,761</b></td>
+<td align="right">7,009</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/gto76.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gto76/python-cheatsheet"><b>gto76/python-cheatsheet</b></a><br><sub>Comprehensive Python Cheatsheet</sub></td>
-<td align="right"><b>39,081</b></td>
-<td align="right">6,692</td>
+<td align="right"><b>39,098</b></td>
+<td align="right">6,691</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/decaporg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decaporg/decap-cms"><b>decaporg/decap-cms</b></a><br><sub>A Git-based CMS for static site generators (formerly Netlify CMS)</sub></td>
-<td align="right"><b>19,512</b></td>
-<td align="right">3,144</td>
+<td align="right"><b>19,514</b></td>
+<td align="right">3,145</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/aksonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aksonov/react-native-router-flux"><b>aksonov/react-native-router-flux</b></a><br><sub>The first declarative React Native router</sub></td>
-<td align="right"><b>8,906</b></td>
+<td align="right"><b>8,905</b></td>
 <td align="right">2,056</td>
 <td>JavaScript</td>
 </tr>
@@ -347,13 +347,13 @@
 <td align="right">47</td>
 <td><img src="https://github.com/decaporg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decaporg/one-click-hugo-cms"><b>decaporg/one-click-hugo-cms</b></a><br><sub>Hugo template with Decap CMS</sub></td>
 <td align="right"><b>542</b></td>
-<td align="right">333</td>
+<td align="right">332</td>
 <td>SCSS</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/CANopenNode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CANopenNode/CanOpenSTM32"><b>CANopenNode/CanOpenSTM32</b></a><br><sub>CANopenNode on STM32 microcontrollers.</sub></td>
-<td align="right"><b>536</b></td>
+<td align="right"><b>537</b></td>
 <td align="right">193</td>
 <td>C</td>
 </tr>
@@ -640,14 +640,14 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/tadejmagajna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tadejmagajna/HereIsWally"><b>tadejmagajna/HereIsWally</b></a><br><sub>Deep learning project that solves Where&#39;s Wally puzzles by finding Wally in an image</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">49</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/cufarvid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cufarvid/lazy-idea"><b>cufarvid/lazy-idea</b></a><br><sub>LazyVim key mappings for JetBrains IDEs. Making IdeaVim feel like home.</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">30</td>
 <td>Vim Script</td>
 </tr>

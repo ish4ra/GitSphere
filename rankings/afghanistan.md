@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **42** | 09 Dec 2026 | <a href="../data/AF.json">JSON</a> |
+| 🟡 Provisional | **43** | 09 Dec 2026 | <a href="../data/AF.json">JSON</a> |
 
 </div>
 
@@ -315,6 +315,13 @@
 <td align="right">48</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/AntiCope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntiCope/orion"><b>AntiCope/orion</b></a><br><sub>Continuation of GhostTypes&#39; Orion</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">14</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -323,7 +330,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 85 stars; 42 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 80 stars; 43 attributed candidates are tracked.
 - 41 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

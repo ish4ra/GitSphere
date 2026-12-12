@@ -7,10 +7,10 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
 "coverage": {"basis":"partial","cutoffStars":122,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":76,"candidates":1,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":20,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":"R_kgDOTH3CPQ","name":"codified-prompt-rule-engine","nameWithOwner":"heavenaruba/codified-prompt-rule-engine","url":"https://github.com/heavenaruba/codified-prompt-rule-engine","description":"Top 10 Claude Prompt Optimization Frameworks 2026","stars":122,"forks":1,"primaryLanguage":"HTML","license":null,"createdAt":"2026-06-28T19:33:45Z","pushedAt":"2026-12-08T16:24:53Z","archived":false,"owner":{"login":"heavenaruba","name":"Heaven Massage Aruba","type":"User","url":"https://github.com/heavenaruba","location":"Oranjestad, Aruba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-09"}
+  {"rank":1,"id":"R_kgDOTH3CPQ","name":"codified-prompt-rule-engine","nameWithOwner":"heavenaruba/codified-prompt-rule-engine","url":"https://github.com/heavenaruba/codified-prompt-rule-engine","description":"Top 10 Claude Prompt Optimization Frameworks 2026","stars":122,"forks":1,"primaryLanguage":"HTML","license":null,"createdAt":"2026-06-28T19:33:45Z","pushedAt":"2026-12-11T14:24:03Z","archived":false,"owner":{"login":"heavenaruba","name":"Heaven Massage Aruba","type":"User","url":"https://github.com/heavenaruba","location":"Oranjestad, Aruba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"}
 ],
-"contentHash": "351ef180b081db93",
-"updatedAt": "2026-12-11T09:55:27.400Z",
-"verifiedOn": "2026-12-09",
-"generatedAt": "2026-12-11T09:55:27.400Z"
+"contentHash": "c8774cde4ea593e4",
+"updatedAt": "2026-12-12T03:14:53.627Z",
+"verifiedOn": "2026-12-12",
+"generatedAt": "2026-12-12T03:14:53.627Z"
 }

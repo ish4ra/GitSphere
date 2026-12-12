@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/patsytau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patsytau/anki_german_a1_vocab"><b>patsytau/anki&#95;german&#95;a1&#95;vocab</b></a> <sub>archived</sub><br><sub>Source for Anki deck &quot;Goethe Institute A1 Wordlist&quot;</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">42</td>
 <td>—</td>
 </tr>
@@ -80,7 +80,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 90 stars; 7 attributed candidates are tracked.
 - 67 multi-repository owners are queued for expansion.
-- **Location discovery:** term 15 of 24 in round 1.
+- **Location discovery:** term 18 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

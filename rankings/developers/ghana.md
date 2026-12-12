@@ -499,24 +499,24 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/jasp3r-dev"><img src="https://avatars.githubusercontent.com/u/214521005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasp3r-dev"><b>Jeremy Yankson</b></a><br><sub>&#64;jasp3r-dev</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">57</td>
+<td><sub>Accra, Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/mychidarko"><img src="https://avatars.githubusercontent.com/u/26604242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mychidarko"><b>Michael Darko</b></a><br><sub>&#64;mychidarko</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">101</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/ikmazameti"><img src="https://avatars.githubusercontent.com/u/60759789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikmazameti"><b>Mawuli Azameti</b></a><br><sub>&#64;ikmazameti</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">82</td>
 <td><sub>Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/jasp3r-dev"><img src="https://avatars.githubusercontent.com/u/214521005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasp3r-dev"><b>Jeremy Yankson</b></a><br><sub>&#64;jasp3r-dev</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">57</td>
-<td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -535,7 +535,7 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/programmer-233"><img src="https://avatars.githubusercontent.com/u/158175603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/programmer-233"><b>Frank Kwizera Mugwaneza</b></a><br><sub>&#64;programmer-233</sub></td>
-<td align="right"><b>155</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">20</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
@@ -557,7 +557,7 @@
 <td align="right">77</td>
 <td><a href="https://github.com/CHR-onicles"><img src="https://avatars.githubusercontent.com/u/44934037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CHR-onicles"><b>Divine Anum</b></a><br><sub>&#64;CHR-onicles</sub></td>
 <td align="right"><b>152</b></td>
-<td align="right">139</td>
+<td align="right">137</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
@@ -569,24 +569,24 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/Adjanour"><img src="https://avatars.githubusercontent.com/u/67477333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adjanour"><b>YOUNG KIRK</b></a><br><sub>&#64;Adjanour</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">26</td>
+<td><sub>Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/addod19"><img src="https://avatars.githubusercontent.com/u/46388113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/addod19"><b>Daniel Larbi Addo</b></a><br><sub>&#64;addod19</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">119</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/samezzz"><img src="https://avatars.githubusercontent.com/u/95895530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samezzz"><b>Samuel Essilfie</b></a><br><sub>&#64;samezzz</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">27</td>
 <td><sub>Accra, Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/Adjanour"><img src="https://avatars.githubusercontent.com/u/67477333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adjanour"><b>YOUNG KIRK</b></a><br><sub>&#64;Adjanour</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">26</td>
-<td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -1108,17 +1108,17 @@
 </tr>
 <tr>
 <td align="right">156</td>
-<td><a href="https://github.com/Samuel-Dwomoh"><img src="https://avatars.githubusercontent.com/u/166501296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samuel-Dwomoh"><b>Samuel Dwomoh</b></a><br><sub>&#64;Samuel-Dwomoh</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">4</td>
-<td><sub>Accra, Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">157</td>
 <td><a href="https://github.com/rloterh"><img src="https://avatars.githubusercontent.com/u/12745474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rloterh"><b>Robert Loterh</b></a><br><sub>&#64;rloterh</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">88</td>
 <td><sub>Accra Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">157</td>
+<td><a href="https://github.com/Samuel-Dwomoh"><img src="https://avatars.githubusercontent.com/u/166501296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samuel-Dwomoh"><b>Samuel Dwomoh</b></a><br><sub>&#64;Samuel-Dwomoh</sub></td>
+<td align="right"><b>98</b></td>
+<td align="right">4</td>
+<td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">158</td>
@@ -3852,7 +3852,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 546 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 0 of 107 in round 1.
+- **Location discovery:** term 0 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

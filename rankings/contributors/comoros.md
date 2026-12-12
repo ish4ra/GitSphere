@@ -18,7 +18,7 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>04 Dec 2025</b> to <b>04 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>12 Dec 2025</b> to <b>12 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,8 +26,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/fazad-colab"><img src="https://avatars.githubusercontent.com/u/295232665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fazad-colab"><b>Fazad Nassur</b></a><br><sub>&#64;fazad-colab · 0 followers</sub></td>
-<td align="right"><b>433</b></td>
-<td align="right">426</td>
+<td align="right"><b>493</b></td>
+<td align="right">485</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **270** | 04 Dec 2026 | <a href="../../data/developers/GP.json">JSON</a> |
+| 🟡 Provisional | **271** | 04 Dec 2026 | <a href="../../data/developers/GP.json">JSON</a> |
 
 </div>
 
@@ -1871,41 +1871,48 @@
 </tr>
 <tr>
 <td align="right">265</td>
+<td><a href="https://github.com/stepgrandchild-colonitis"><img src="https://avatars.githubusercontent.com/u/128292771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stepgrandchild-colonitis"><b>noumenal</b></a><br><sub>&#64;stepgrandchild-colonitis</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Capesterre-Belle-Eau</sub></td>
+</tr>
+<tr>
+<td align="right">266</td>
 <td><a href="https://github.com/Stephane-Cormier"><img src="https://avatars.githubusercontent.com/u/98978177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stephane-Cormier"><b>Stephane-Cormier</b></a><br><sub>&#64;Stephane-Cormier</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">266</td>
+<td align="right">267</td>
 <td><a href="https://github.com/StephaneBeauport"><img src="https://avatars.githubusercontent.com/u/15157142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StephaneBeauport"><b>Stéphane Beauport</b></a><br><sub>&#64;StephaneBeauport</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">267</td>
+<td align="right">268</td>
 <td><a href="https://github.com/tbelhaj"><img src="https://avatars.githubusercontent.com/u/32959111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tbelhaj"><b>tbelhaj</b></a><br><sub>&#64;tbelhaj</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">268</td>
+<td align="right">269</td>
 <td><a href="https://github.com/wildlec"><img src="https://avatars.githubusercontent.com/u/119945870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wildlec"><b>Jessy</b></a><br><sub>&#64;wildlec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">269</td>
+<td align="right">270</td>
 <td><a href="https://github.com/Wilel0"><img src="https://avatars.githubusercontent.com/u/117420751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wilel0"><b>Wilfrid DUNTER</b></a><br><sub>&#64;Wilel0</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">270</td>
+<td align="right">271</td>
 <td><a href="https://github.com/zandoligwada"><img src="https://avatars.githubusercontent.com/u/64328894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zandoligwada"><b>zandoligwada</b></a><br><sub>&#64;zandoligwada</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -1919,8 +1926,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 270 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 17 of 25 in round 1.
+- Organizations are excluded. 271 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 20 of 25 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

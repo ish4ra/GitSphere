@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/FouadRaheb"><img src="https://avatars.githubusercontent.com/u/6962327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FouadRaheb"><b>Fouad Raheb</b></a><br><sub>&#64;FouadRaheb</sub></td>
-<td align="right"><b>1,587</b></td>
+<td align="right"><b>1,588</b></td>
 <td align="right">10</td>
 <td><sub>Lebanon</sub></td>
 </tr>
@@ -451,7 +451,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/1homsi"><img src="https://avatars.githubusercontent.com/u/65892600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1homsi"><b>Mohamad Homsi</b></a><br><sub>&#64;1homsi</sub></td>
-<td align="right"><b>30</b></td>
+<td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td><sub>Lebanon</sub></td>
 </tr>

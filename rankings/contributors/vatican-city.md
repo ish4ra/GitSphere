@@ -124,8 +124,8 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/luce-amen"><img src="https://avatars.githubusercontent.com/u/248952018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luce-amen"><b>⠀⠀ ⠀⠀ 𓏢 ⠀⠀⠀ ⠀⠀august</b></a><br><sub>&#64;luce-amen · 145 followers</sub></td>
-<td align="right"><b>29</b></td>
+<td><a href="https://github.com/luce-amen"><img src="https://avatars.githubusercontent.com/u/248952018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luce-amen"><b>⠀⠀ ⠀⠀ 𓏢 ⠀⠀⠀ ⠀⠀august</b></a><br><sub>&#64;luce-amen · 146 followers</sub></td>
+<td align="right"><b>28</b></td>
 <td align="right">27</td>
 <td align="right">0</td>
 <td align="right">0</td>

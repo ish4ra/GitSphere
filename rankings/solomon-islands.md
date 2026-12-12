@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **2** | 08 Dec 2026 | <a href="../data/SB.json">JSON</a> |
+| 🟡 Provisional | **2** | 10 Dec 2026 | <a href="../data/SB.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/h-a-s-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-a-s-k/clewd"><b>h-a-s-k/clewd</b></a></td>
-<td align="right"><b>126</b></td>
-<td align="right">1,179</td>
+<td align="right"><b>127</b></td>
+<td align="right">1,178</td>
 <td>JavaScript</td>
 </tr>
 <tr>

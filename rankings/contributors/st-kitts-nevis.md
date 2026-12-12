@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 04 Dec 2026 | <a href="../../data/contributors/KN.json">JSON</a> |
+| 🟡 Provisional | **16** | 05 Dec 2026 | <a href="../../data/contributors/KN.json">JSON</a> |
 
 </div>
 
@@ -44,8 +44,8 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/SusuChief"><img src="https://avatars.githubusercontent.com/u/89018211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SusuChief"><b>SusuChief</b></a><br><sub>&#64;SusuChief · 0 followers</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">107</td>
+<td align="right"><b>113</b></td>
+<td align="right">113</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

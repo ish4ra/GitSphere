@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n30dyn4m1c"><b>Neo Malesa</b></a><br><sub>&#64;n30dyn4m1c · 22 followers</sub></td>
+<td><a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n30dyn4m1c"><b>Neo Malesa</b></a><br><sub>&#64;n30dyn4m1c · 24 followers</sub></td>
 <td align="right"><b>2,032</b></td>
 <td align="right">1,803</td>
 <td align="right">196</td>
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/hoiregeno"><img src="https://avatars.githubusercontent.com/u/177592884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoiregeno"><b>Geno Hoire</b></a><br><sub>&#64;hoiregeno · 6 followers</sub></td>
+<td><a href="https://github.com/hoiregeno"><img src="https://avatars.githubusercontent.com/u/177592884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoiregeno"><b>Geno Hoire</b></a><br><sub>&#64;hoiregeno · 5 followers</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">232</td>
 <td align="right">0</td>
@@ -115,7 +115,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/projekt-kombil"><img src="https://avatars.githubusercontent.com/u/65207283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/projekt-kombil"><b>Alefay Kombil</b></a><br><sub>&#64;projekt-kombil · 4 followers</sub></td>
+<td><a href="https://github.com/projekt-kombil"><img src="https://avatars.githubusercontent.com/u/65207283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/projekt-kombil"><b>Alefay Kombil</b></a><br><sub>&#64;projekt-kombil · 5 followers</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">213</td>
 <td align="right">0</td>
@@ -142,7 +142,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/BruinGrowly"><img src="https://avatars.githubusercontent.com/u/217932072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BruinGrowly"><b>Wellington Taureka</b></a><br><sub>&#64;BruinGrowly · 249 followers</sub></td>
+<td><a href="https://github.com/BruinGrowly"><img src="https://avatars.githubusercontent.com/u/217932072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BruinGrowly"><b>Wellington Taureka</b></a><br><sub>&#64;BruinGrowly · 250 followers</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">137</td>
 <td align="right">51</td>
@@ -277,7 +277,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/glenhayoge"><img src="https://avatars.githubusercontent.com/u/10877530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glenhayoge"><b>Glen G Hayoge</b></a><br><sub>&#64;glenhayoge · 8 followers</sub></td>
+<td><a href="https://github.com/glenhayoge"><img src="https://avatars.githubusercontent.com/u/10877530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glenhayoge"><b>Glen G Hayoge</b></a><br><sub>&#64;glenhayoge · 9 followers</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">94</td>
 <td align="right">0</td>
@@ -840,7 +840,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 154 of 549 discovered developers (395 awaiting measurement).
+- **Measured:** 156 of 549 discovered developers (393 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 15 of 68 in round 1.

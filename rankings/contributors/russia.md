@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/vshulcz"><img src="https://avatars.githubusercontent.com/u/99616188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vshulcz"><b>Vlad Shulcz</b></a><br><sub>&#64;vshulcz · 149 followers</sub></td>
+<td><a href="https://github.com/vshulcz"><img src="https://avatars.githubusercontent.com/u/99616188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vshulcz"><b>Vlad Shulcz</b></a><br><sub>&#64;vshulcz · 152 followers</sub></td>
 <td align="right"><b>11,730</b></td>
 <td align="right">5,435</td>
 <td align="right">3,353</td>
@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/T8RIN"><img src="https://avatars.githubusercontent.com/u/52178347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T8RIN"><b>Malik Mukhametzyanov</b></a><br><sub>&#64;T8RIN · 1,214 followers</sub></td>
+<td><a href="https://github.com/T8RIN"><img src="https://avatars.githubusercontent.com/u/52178347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T8RIN"><b>Malik Mukhametzyanov</b></a><br><sub>&#64;T8RIN · 1,217 followers</sub></td>
 <td align="right"><b>6,289</b></td>
 <td align="right">4,389</td>
 <td align="right">958</td>
@@ -952,7 +952,7 @@
 </tr>
 <tr>
 <td align="right">104</td>
-<td><a href="https://github.com/Xerkus"><img src="https://avatars.githubusercontent.com/u/725842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xerkus"><b>Aleksei Khudiakov</b></a><br><sub>&#64;Xerkus · 150 followers</sub></td>
+<td><a href="https://github.com/Xerkus"><img src="https://avatars.githubusercontent.com/u/725842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xerkus"><b>Aleksei Khudiakov</b></a><br><sub>&#64;Xerkus · 151 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">46</td>
 <td align="right">3</td>
@@ -1015,7 +1015,7 @@
 </tr>
 <tr>
 <td align="right">111</td>
-<td><a href="https://github.com/chayleaf"><img src="https://avatars.githubusercontent.com/u/9590981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chayleaf"><b>chayleaf</b></a><br><sub>&#64;chayleaf · 88 followers</sub></td>
+<td><a href="https://github.com/chayleaf"><img src="https://avatars.githubusercontent.com/u/9590981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chayleaf"><b>chayleaf</b></a><br><sub>&#64;chayleaf · 89 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">27</td>
 <td align="right">1</td>
@@ -1254,7 +1254,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 153 of 1,302 discovered developers (1,149 awaiting measurement).
+- **Measured:** 155 of 1,301 discovered developers (1,146 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 200 in round 1.

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 09 Dec 2026 | <a href="../data/CU.json">JSON</a> |
+| 🟡 Provisional | **13** | 09 Dec 2026 | <a href="../data/CU.json">JSON</a> |
 
 </div>
 
@@ -105,6 +105,13 @@
 <td align="right">15</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/cuban-opensourcers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cuban-opensourcers/cuban-restricted"><b>cuban-opensourcers/cuban-restricted</b></a><br><sub>Awesome list about tech sites/services restricted for Cuba</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">25</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -113,7 +120,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 84 stars; 12 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 79 stars; 13 attributed candidates are tracked.
+- 1 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 90 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

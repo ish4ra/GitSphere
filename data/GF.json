@@ -5,15 +5,15 @@
 "country": {"code":"GF","name":"French Guiana","slug":"french-guiana"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":83,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":50,"candidates":4,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":20,"terms":35,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":83,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":50,"candidates":4,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":23,"terms":35,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzODg4NDAzNTE=","name":"Mortal","nameWithOwner":"Equim-chan/Mortal","url":"https://github.com/Equim-chan/Mortal","description":"🚀🀄️ A fast and strong AI for riichi mahjong, powered by Rust and deep reinforcement learning.","stars":1638,"forks":236,"primaryLanguage":"Rust","license":{"spdxId":"AGPL-3.0"},"createdAt":"2021-07-23T15:08:48Z","pushedAt":"2025-09-28T14:29:24Z","archived":false,"owner":{"login":"Equim-chan","name":"Equim","type":"User","url":"https://github.com/Equim-chan","location":"GF(2)","attribution":{"confidence":"medium","evidence":"country-code"}},"verifiedOn":"2026-12-10"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNDM4MTA2NzI=","name":"mjai-reviewer","nameWithOwner":"Equim-chan/mjai-reviewer","url":"https://github.com/Equim-chan/mjai-reviewer","description":"🔍🀄️ Review mahjong game log with mjai-compatible mahjong AI.","stars":1276,"forks":140,"primaryLanguage":"Rust","license":{"spdxId":"Apache-2.0"},"createdAt":"2020-02-28T16:49:04Z","pushedAt":"2025-02-22T07:35:31Z","archived":false,"owner":{"login":"Equim-chan","name":"Equim","type":"User","url":"https://github.com/Equim-chan","location":"GF(2)","attribution":{"confidence":"medium","evidence":"country-code"}},"verifiedOn":"2026-12-10"},
-  {"rank":3,"id":"MDEwOlJlcG9zaXRvcnkxMjUyMjQ1NTg=","name":"h2s","nameWithOwner":"Equim-chan/h2s","url":"https://github.com/Equim-chan/h2s","description":":electric_plug: A simple tool that wraps HTTPS proxies into a SOCKS5 proxy.","stars":121,"forks":20,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2018-03-14T14:21:31Z","pushedAt":"2019-06-17T20:29:27Z","archived":false,"owner":{"login":"Equim-chan","name":"Equim","type":"User","url":"https://github.com/Equim-chan","location":"GF(2)","attribution":{"confidence":"medium","evidence":"country-code"}},"verifiedOn":"2026-12-09"},
+  {"rank":3,"id":"MDEwOlJlcG9zaXRvcnkxMjUyMjQ1NTg=","name":"h2s","nameWithOwner":"Equim-chan/h2s","url":"https://github.com/Equim-chan/h2s","description":":electric_plug: A simple tool that wraps HTTPS proxies into a SOCKS5 proxy.","stars":121,"forks":20,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2018-03-14T14:21:31Z","pushedAt":"2019-06-17T20:29:27Z","archived":false,"owner":{"login":"Equim-chan","name":"Equim","type":"User","url":"https://github.com/Equim-chan","location":"GF(2)","attribution":{"confidence":"medium","evidence":"country-code"}},"verifiedOn":"2026-12-12"},
   {"rank":4,"id":"MDEwOlJlcG9zaXRvcnkxNDUyNDg3NTE=","name":"cryptonight","nameWithOwner":"Equim-chan/cryptonight","url":"https://github.com/Equim-chan/cryptonight","description":":loop: Pure Go/ASM implementation of CryptoNight hash function with its variants, without any CGO binding.","stars":83,"forks":11,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2018-08-18T19:54:42Z","pushedAt":"2020-02-02T11:24:16Z","archived":false,"owner":{"login":"Equim-chan","name":"Equim","type":"User","url":"https://github.com/Equim-chan","location":"GF(2)","attribution":{"confidence":"medium","evidence":"country-code"}},"verifiedOn":"2026-12-11"}
 ],
-"contentHash": "1df33517901864a6",
-"updatedAt": "2026-12-11T09:55:27.400Z",
-"verifiedOn": "2026-12-09",
-"generatedAt": "2026-12-11T09:55:27.400Z"
+"contentHash": "e1714c5ab2fd54b3",
+"updatedAt": "2026-12-12T03:14:53.627Z",
+"verifiedOn": "2026-12-10",
+"generatedAt": "2026-12-12T03:14:53.627Z"
 }

@@ -3,12 +3,14 @@
 "mode": "repositories",
 "methodologyVersion": "1.0.0",
 "country": {"code":"TK","name":"Tokelau","slug":"tokelau"},
-"status": "empty",
+"status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":null,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":10,"candidates":0,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":13,"unresolved":0},"exhaustive":false},
-"repositories": [],
-"contentHash": "dd0ed8439f437410",
-"updatedAt": "2026-12-05T11:17:53.659Z",
-"verifiedOn": null,
-"generatedAt": "2026-12-05T11:17:53.659Z"
+"coverage": {"basis":"partial","cutoffStars":79,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":10,"candidates":1,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":13,"unresolved":0},"exhaustive":false},
+"repositories": [
+  {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk3MDMzODY2MA==","name":"minicache","nameWithOwner":"duboviy/minicache","url":"https://github.com/duboviy/minicache","description":":package: Python memory caching utilities","stars":79,"forks":12,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2016-10-08T15:01:52Z","pushedAt":"2026-04-13T16:44:13Z","archived":false,"owner":{"login":"duboviy","name":"Eugene Duboviy","type":"User","url":"https://github.com/duboviy","location":"Tokelau","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"}
+],
+"contentHash": "8462bcb3b9fdc2c6",
+"updatedAt": "2026-12-12T03:14:53.627Z",
+"verifiedOn": "2026-12-12",
+"generatedAt": "2026-12-12T03:14:53.627Z"
 }

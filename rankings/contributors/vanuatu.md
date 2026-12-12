@@ -18,7 +18,7 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>04 Dec 2025</b> to <b>04 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>12 Dec 2025</b> to <b>12 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,9 +26,9 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/jah-ky"><img src="https://avatars.githubusercontent.com/u/66281541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jah-ky"><b>Jackson</b></a><br><sub>&#64;jah-ky · 3 followers</sub></td>
-<td align="right"><b>483</b></td>
-<td align="right">366</td>
-<td align="right">116</td>
+<td align="right"><b>479</b></td>
+<td align="right">363</td>
+<td align="right">115</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

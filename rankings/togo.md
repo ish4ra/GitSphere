@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 09 Dec 2026 | <a href="../data/TG.json">JSON</a> |
+| 🟡 Provisional | **3** | 10 Dec 2026 | <a href="../data/TG.json">JSON</a> |
 
 </div>
 
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><img src="https://github.com/AllDotPy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AllDotPy/FletX"><b>AllDotPy/FletX</b></a><br><sub>The open-source GetX-inspired Python Framework for Building Reactive, Cross-Platform Apps with Flet.</sub></td>
 <td align="right"><b>92</b></td>
-<td align="right">34</td>
+<td align="right">33</td>
 <td>Python</td>
 </tr>
 </tbody>

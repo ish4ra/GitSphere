@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **37** | 08 Dec 2026 | <a href="../data/AL.json">JSON</a> |
+| 🟡 Provisional | **38** | 09 Dec 2026 | <a href="../data/AL.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/deniscerri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniscerri/ytdlnis"><b>deniscerri/ytdlnis</b></a><br><sub>Full-featured audio/video downloader for Android using yt-dlp</sub></td>
-<td align="right"><b>11,494</b></td>
-<td align="right">567</td>
+<td align="right"><b>11,551</b></td>
+<td align="right">568</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/tiktok-autouploader"><b>redianmarku/tiktok-autouploader</b></a><br><sub>A python script that can automatically upload in Tiktok.</sub></td>
-<td align="right"><b>126</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">46</td>
 <td>Python</td>
 </tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Orest-Z.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orest-Z/OmniCam"><b>Orest-Z/OmniCam</b></a><br><sub>Use your phone as a webcam on Windows — a virtual camera fed by your phone&#39;s browser over your own Wi-Fi. Nothing to in…</sub></td>
-<td align="right"><b>93</b></td>
+<td align="right"><b>94</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
@@ -280,6 +280,13 @@
 <td align="right">30</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/itsmaclol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsmaclol/oc-efi-maker"><b>itsmaclol/oc-efi-maker</b></a></td>
+<td align="right"><b>79</b></td>
+<td align="right">7</td>
+<td>Shell</td>
+</tr>
 </tbody>
 </table>
 
@@ -288,7 +295,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 81 stars; 37 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 79 stars; 38 attributed candidates are tracked.
 - 14 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

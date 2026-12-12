@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 08 Dec 2026 | <a href="../data/IQ.json">JSON</a> |
+| 🟡 Provisional | **38** | 09 Dec 2026 | <a href="../data/IQ.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/OpenCursor"><b>PawanOsman/OpenCursor</b></a><br><sub>Open-source Cursor-like AI coding agent for VS Code - agentic chat, multi-provider LLMs (OpenAI, Ollama, llama.cpp), se…</sub></td>
-<td align="right"><b>6,047</b></td>
-<td align="right">1,032</td>
+<td align="right"><b>6,051</b></td>
+<td align="right">1,033</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/sa4hnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sa4hnd/YouDash"><b>sa4hnd/YouDash</b></a><br><sub>YouDash brings native YouTube to Apple CarPlay with YouMod ad blocking, responsive layouts, and an on-screen keyboard.…</sub></td>
-<td align="right"><b>681</b></td>
+<td align="right"><b>690</b></td>
 <td align="right">74</td>
 <td>Objective-C</td>
 </tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Lu3ky13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-"><b>Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-</b></a><br><sub>Search for all leaked keys/secrets using one regex! bugbounty</sub></td>
-<td align="right"><b>249</b></td>
+<td align="right"><b>248</b></td>
 <td align="right">43</td>
 <td>—</td>
 </tr>

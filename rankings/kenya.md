@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/KE.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/KE.json">JSON</a> |
 
 </div>
 
@@ -25,13 +25,13 @@
 <td align="right">1</td>
 <td><img src="https://github.com/maxwellito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxwellito/vivus"><b>maxwellito/vivus</b></a><br><sub>JavaScript library to make drawing animation on SVG</sub></td>
 <td align="right"><b>15,507</b></td>
-<td align="right">1,125</td>
+<td align="right">1,127</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/dan1471.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dan1471/FREE-openai-api-keys"><b>dan1471/FREE-openai-api-keys</b></a><br><sub>collection for free openai keys to use in your projects</sub></td>
-<td align="right"><b>5,963</b></td>
+<td align="right"><b>5,965</b></td>
 <td align="right">604</td>
 <td>—</td>
 </tr>
@@ -185,21 +185,21 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/fbiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fbiego/esp32-c3-mini"><b>fbiego/esp32-c3-mini</b></a><br><sub>LVGL UI for ESP32 C3 mini 240&#42;240 board (ESP32-2424S012)</sub></td>
-<td align="right"><b>561</b></td>
+<td align="right"><b>562</b></td>
 <td align="right">151</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Mtemi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mtemi/Bybit-Trading-Bot-Integrated-with-TradingView-Webhook-Alerts"><b>Mtemi/Bybit-Trading-Bot-Integrated-with-TradingView-Webhook-Alerts</b></a><br><sub>Python based Trading Bot that uses TradingView.com webhook JSON alerts to place orders(buy/sell/close/manage positions/…</sub></td>
-<td align="right"><b>529</b></td>
+<td align="right"><b>528</b></td>
 <td align="right">111</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/etemesi254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etemesi254/zune-image"><b>etemesi254/zune-image</b></a><br><sub>A fast and memory efficient image library in Rust</sub></td>
-<td align="right"><b>514</b></td>
+<td align="right"><b>516</b></td>
 <td align="right">103</td>
 <td>Rust</td>
 </tr>
@@ -480,7 +480,7 @@
 <td align="right">66</td>
 <td><img src="https://github.com/xhclintohn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhclintohn/Toxic-MD"><b>xhclintohn/Toxic-MD</b></a><br><sub>Simple, Fast Lightweight Baileys Powerd WhatsApp bot multidevice</sub></td>
 <td align="right"><b>244</b></td>
-<td align="right">1,720</td>
+<td align="right">1,728</td>
 <td>JavaScript</td>
 </tr>
 <tr>

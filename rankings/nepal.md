@@ -172,7 +172,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/bimsina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bimsina/notes-app"><b>bimsina/notes-app</b></a><br><sub>Note Taking App made with Flutter with Sqlite as database..</sub></td>
 <td align="right"><b>542</b></td>
-<td align="right">119</td>
+<td align="right">120</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/NischalDawadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NischalDawadi/Hyprlust"><b>NischalDawadi/Hyprlust</b></a><br><sub>Hyprlust: Minimal hyprland setup</sub></td>
-<td align="right"><b>524</b></td>
+<td align="right"><b>526</b></td>
 <td align="right">24</td>
 <td>HTML</td>
 </tr>
@@ -632,17 +632,17 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/aashish254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aashish254/Aniflow"><b>aashish254/Aniflow</b></a><br><sub>🎬 Autonomous AI Studio for Manhwa &amp; Webtoon Recaps — Vision Pipeline (YOLOv8 + Magi v2), Multi-Voice TTS &amp; Video Synth…</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/sunil9813.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunil9813/Education-Website-Using-ReactJS"><b>sunil9813/Education-Website-Using-ReactJS</b></a></td>
 <td align="right"><b>167</b></td>
 <td align="right">136</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/aashish254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aashish254/Aniflow"><b>aashish254/Aniflow</b></a><br><sub>🎬 Autonomous AI Studio for Manhwa &amp; Webtoon Recaps — Vision Pipeline (YOLOv8 + Magi v2), Multi-Voice TTS &amp; Video Synth…</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">10</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -710,7 +710,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/Sls0n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sls0n/Prismify"><b>Sls0n/Prismify</b></a><br><sub>🔮 Quick shots, Timeless beauty!</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>155</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>

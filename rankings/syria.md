@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **31** | 08 Dec 2026 | <a href="../data/SY.json">JSON</a> |
+| 🟡 Provisional | **31** | 09 Dec 2026 | <a href="../data/SY.json">JSON</a> |
 
 </div>
 
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/syrianzone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syrianzone/syrianzone"><b>syrianzone/syrianzone</b></a><br><sub>جهد تعاوني مفتوح المصدر يهدف إلى توفير أدوات وموارد متنوعة تتعلق بالشأن السوري. يهدف المشروع إلى أن يكون مساحة للمشاريع…</sub></td>
-<td align="right"><b>94</b></td>
+<td align="right"><b>97</b></td>
 <td align="right">26</td>
 <td>TypeScript</td>
 </tr>

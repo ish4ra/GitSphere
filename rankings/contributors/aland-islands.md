@@ -35,26 +35,26 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/DanielssonThomas"><img src="https://avatars.githubusercontent.com/u/69715206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielssonThomas"><b>Thomas Danielsson</b></a><br><sub>&#64;DanielssonThomas · 6 followers</sub></td>
-<td align="right"><b>1,339</b></td>
-<td align="right">675</td>
-<td align="right">320</td>
-<td align="right">14</td>
-<td align="right">325</td>
+<td align="right"><b>1,886</b></td>
+<td align="right">1,037</td>
+<td align="right">411</td>
+<td align="right">21</td>
+<td align="right">412</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/mareerray"><img src="https://avatars.githubusercontent.com/u/61106679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mareerray"><b>Mayuree Reunsati</b></a><br><sub>&#64;mareerray · 16 followers</sub></td>
-<td align="right"><b>1,195</b></td>
-<td align="right">1,043</td>
-<td align="right">127</td>
+<td align="right"><b>1,189</b></td>
+<td align="right">1,038</td>
+<td align="right">126</td>
 <td align="right">7</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/hosynS"><img src="https://avatars.githubusercontent.com/u/66473521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hosynS"><b>S.Hussain</b></a><br><sub>&#64;hosynS · 14 followers</sub></td>
-<td align="right"><b>867</b></td>
-<td align="right">837</td>
+<td align="right"><b>861</b></td>
+<td align="right">831</td>
 <td align="right">2</td>
 <td align="right">2</td>
 <td align="right">0</td>

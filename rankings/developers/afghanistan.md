@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/WajihaNiazi"><img src="https://avatars.githubusercontent.com/u/42426067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WajihaNiazi"><b>Wajiha Niazi</b></a><br><sub>&#64;WajihaNiazi</sub></td>
-<td align="right"><b>162</b></td>
+<td align="right"><b>163</b></td>
 <td align="right">23</td>
 <td><sub>Herat,Afghanistan</sub></td>
 </tr>

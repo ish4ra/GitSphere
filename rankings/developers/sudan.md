@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **484** | 03 Dec 2026 | <a href="../../data/developers/SD.json">JSON</a> |
+| 🟡 Provisional | **484** | 04 Dec 2026 | <a href="../../data/developers/SD.json">JSON</a> |
 
 </div>
 
@@ -842,24 +842,24 @@
 </tr>
 <tr>
 <td align="right">118</td>
+<td><a href="https://github.com/gatkouth20"><img src="https://avatars.githubusercontent.com/u/14345598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gatkouth20"><b>gatkouth nyuel</b></a><br><sub>&#64;gatkouth20</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">24</td>
+<td><sub>Juba-south sudan</sub></td>
+</tr>
+<tr>
+<td align="right">119</td>
 <td><a href="https://github.com/HOZAIFA69"><img src="https://avatars.githubusercontent.com/u/54458162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HOZAIFA69"><b>HOZAIFA</b></a><br><sub>&#64;HOZAIFA69</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">24</td>
 <td><sub>sudan</sub></td>
 </tr>
 <tr>
-<td align="right">119</td>
+<td align="right">120</td>
 <td><a href="https://github.com/Hassan-gobara"><img src="https://avatars.githubusercontent.com/u/75006333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hassan-gobara"><b>Hassan Adel Hassan Gobara</b></a><br><sub>&#64;Hassan-gobara</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">23</td>
 <td><sub>Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">120</td>
-<td><a href="https://github.com/gatkouth20"><img src="https://avatars.githubusercontent.com/u/14345598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gatkouth20"><b>gatkouth nyuel</b></a><br><sub>&#64;gatkouth20</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">22</td>
-<td><sub>Juba-south sudan</sub></td>
 </tr>
 <tr>
 <td align="right">121</td>

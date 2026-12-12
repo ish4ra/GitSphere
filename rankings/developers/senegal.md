@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **416** | 03 Dec 2026 | <a href="../../data/developers/SN.json">JSON</a> |
+| 🟡 Provisional | **416** | 04 Dec 2026 | <a href="../../data/developers/SN.json">JSON</a> |
 
 </div>
 
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/paydunyadev"><img src="https://avatars.githubusercontent.com/u/52003771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paydunyadev"><b>PayDunya</b></a><br><sub>&#64;paydunyadev</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">22</td>
 <td><sub>Sénégal - Dakar (Ouest Foire)</sub></td>
 </tr>
@@ -949,7 +949,7 @@
 <td align="right">133</td>
 <td><a href="https://github.com/JAC0164"><img src="https://avatars.githubusercontent.com/u/67079666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JAC0164"><b>jules jacques Girelle coly</b></a><br><sub>&#64;JAC0164</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>

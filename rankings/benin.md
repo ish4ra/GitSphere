@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 09 Dec 2026 | <a href="../data/BJ.json">JSON</a> |
+| 🟡 Provisional | **26** | 10 Dec 2026 | <a href="../data/BJ.json">JSON</a> |
 
 </div>
 
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/5uru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/5uru/Discute"><b>5uru/Discute</b></a><br><sub>Discute is an innovative, open-source language learning application designed to help users practice and perfect their s…</sub></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>91</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
@@ -196,6 +196,13 @@
 <td align="right">16</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/SalesApp"><b>JideGuru/SalesApp</b></a><br><sub>Just a Flutter implementation of a UI i found on Uplabs</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">25</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -204,7 +211,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 81 stars; 25 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 80 stars; 26 attributed candidates are tracked.
 - 58 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

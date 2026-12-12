@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **41** | 04 Dec 2026 | <a href="../../data/developers/MH.json">JSON</a> |
+| 🟡 Provisional | **40** | 04 Dec 2026 | <a href="../../data/developers/MH.json">JSON</a> |
 
 </div>
 
@@ -86,223 +86,216 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/djan-girl"><img src="https://avatars.githubusercontent.com/u/253689319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djan-girl"><b>djan-girl</b></a><br><sub>&#64;djan-girl</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">3</td>
-<td><sub>lib/src/django</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/djan-guru"><img src="https://avatars.githubusercontent.com/u/258793791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djan-guru"><b>djan-guru</b></a><br><sub>&#64;djan-guru</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>lib/src/django</sub></td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><a href="https://github.com/EKSwitaj"><img src="https://avatars.githubusercontent.com/u/7792683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EKSwitaj"><b>Elizabeth Kate Switaj</b></a><br><sub>&#64;EKSwitaj</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Majuro, Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/baolood"><img src="https://avatars.githubusercontent.com/u/105335420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baolood"><b>BAO LE DAO</b></a><br><sub>&#64;baolood</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/zettahash-dev"><img src="https://avatars.githubusercontent.com/u/146569952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zettahash-dev"><b>Zettahash</b></a><br><sub>&#64;zettahash-dev</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/7d00med"><img src="https://avatars.githubusercontent.com/u/29613030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7d00med"><b>7d00med</b></a><br><sub>&#64;7d00med</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/hoh-bot"><img src="https://avatars.githubusercontent.com/u/138697133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoh-bot"><b>House of Hamsters</b></a><br><sub>&#64;hoh-bot</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/jkeliman"><img src="https://avatars.githubusercontent.com/u/55113948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkeliman"><b>John Kelimana</b></a><br><sub>&#64;jkeliman</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Majuro, Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/disasterboyximik"><img src="https://avatars.githubusercontent.com/u/181617342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/disasterboyximik"><b>disasterboyximik</b></a><br><sub>&#64;disasterboyximik</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Marshall Islands (MH)</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/bloodangelbourne"><img src="https://avatars.githubusercontent.com/u/183162581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bloodangelbourne"><b>bloodangelbourne</b></a><br><sub>&#64;bloodangelbourne</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Marshall Islands (MH)</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/cakespolbatona"><img src="https://avatars.githubusercontent.com/u/183145540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cakespolbatona"><b>cakespolbatona</b></a><br><sub>&#64;cakespolbatona</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Marshall Islands (MH)</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/dreamsmokerubix"><img src="https://avatars.githubusercontent.com/u/183170506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dreamsmokerubix"><b>dreamsmokerubix</b></a><br><sub>&#64;dreamsmokerubix</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Marshalleilanden (MH)</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/broomredzilla"><img src="https://avatars.githubusercontent.com/u/183098290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/broomredzilla"><b>broomredzilla</b></a><br><sub>&#64;broomredzilla</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Marshall Islands (MH)</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/harvardarrow"><img src="https://avatars.githubusercontent.com/u/183329576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harvardarrow"><b>harvardarrow</b></a><br><sub>&#64;harvardarrow</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Marshall Islands (MH)</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/luckyguykeep"><img src="https://avatars.githubusercontent.com/u/182389479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luckyguykeep"><b>luckyguykeep</b></a><br><sub>&#64;luckyguykeep</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Marshall Islands (MH)</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/onetwosfunnycraft"><img src="https://avatars.githubusercontent.com/u/183245156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onetwosfunnycraft"><b>onetwosfunnycraft</b></a><br><sub>&#64;onetwosfunnycraft</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Marshall Islands (MH)</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/casanovacoolboy"><img src="https://avatars.githubusercontent.com/u/183245348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/casanovacoolboy"><b>casanovacoolboy</b></a><br><sub>&#64;casanovacoolboy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Marshall Islands (MH)</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/daggerfunmaker"><img src="https://avatars.githubusercontent.com/u/183188125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daggerfunmaker"><b>daggerfunmaker</b></a><br><sub>&#64;daggerfunmaker</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Marshalleilanden (MH)</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/popeguillotine"><img src="https://avatars.githubusercontent.com/u/182675815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/popeguillotine"><b>popeguillotine</b></a><br><sub>&#64;popeguillotine</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Marshalleilanden (MH)</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/dnask"><img src="https://avatars.githubusercontent.com/u/107043652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dnask"><b>Freeman Gaylord</b></a><br><sub>&#64;dnask</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>48181 ,Balistreri Heights ,East Emilioton ,Main…</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/joschbrennerfloor"><img src="https://avatars.githubusercontent.com/u/154737011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joschbrennerfloor"><b>joschbrennerfloor</b></a><br><sub>&#64;joschbrennerfloor</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Majuro</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Jotrandhawa86"><img src="https://avatars.githubusercontent.com/u/91170348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jotrandhawa86"><b>xtreamforex</b></a><br><sub>&#64;Jotrandhawa86</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Marshall Islands, Majuro, 96960</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/kobe-bryant90"><img src="https://avatars.githubusercontent.com/u/227945153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kobe-bryant90"><b>big fish</b></a><br><sub>&#64;kobe-bryant90</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>marshall islands</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/laAnro"><img src="https://avatars.githubusercontent.com/u/107552728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laAnro"><b>T3CHBOB</b></a><br><sub>&#64;laAnro</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/mecrmi"><img src="https://avatars.githubusercontent.com/u/41980920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mecrmi"><b>mecrmi</b></a><br><sub>&#64;mecrmi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Majuro, Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/dbobrien"><img src="https://avatars.githubusercontent.com/u/60726007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbobrien"><b>Derrick Bukka O&#39;Brien</b></a><br><sub>&#64;dbobrien</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/effertz86202"><img src="https://avatars.githubusercontent.com/u/28994167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/effertz86202"><b>Suzanne Effertz</b></a><br><sub>&#64;effertz86202</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/goldenscode"><img src="https://avatars.githubusercontent.com/u/85261218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goldenscode"><b>GT</b></a><br><sub>&#64;goldenscode</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Republic of the Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/keanulebsack"><img src="https://avatars.githubusercontent.com/u/22991399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keanulebsack"><b>Jan</b></a><br><sub>&#64;keanulebsack</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/opalihall"><img src="https://avatars.githubusercontent.com/u/30193502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/opalihall"><b>Neuro Boost IQ</b></a><br><sub>&#64;opalihall</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Trade12Trading"><img src="https://avatars.githubusercontent.com/u/24849588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trade12Trading"><b>Trade12Trading</b></a><br><sub>&#64;Trade12Trading</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Majuro, Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Unli5672"><img src="https://avatars.githubusercontent.com/u/130369226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Unli5672"><b>Kai kisim</b></a><br><sub>&#64;Unli5672</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -316,7 +309,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 41 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 40 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 21 of 62 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

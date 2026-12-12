@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 08 Dec 2026 | <a href="../data/ZW.json">JSON</a> |
+| 🟡 Provisional | **21** | 09 Dec 2026 | <a href="../data/ZW.json">JSON</a> |
 
 </div>
 
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/mikeyny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikeyny/ai-image-gen-mcp"><b>mikeyny/ai-image-gen-mcp</b></a></td>
-<td align="right"><b>123</b></td>
+<td align="right"><b>124</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
 </tr>

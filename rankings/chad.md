@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 09 Dec 2026 | <a href="../data/TD.json">JSON</a> |
+| 🟡 Provisional | **3** | 10 Dec 2026 | <a href="../data/TD.json">JSON</a> |
 
 </div>
 
@@ -23,27 +23,20 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><img src="https://github.com/Trusted-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trusted-AI/adversarial-robustness-toolbox"><b>Trusted-AI/adversarial-robustness-toolbox</b></a><br><sub>Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning Security - Evasion, Poisoning, Extraction, I…</sub></td>
-<td align="right"><b>6,345</b></td>
-<td align="right">1,361</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">2</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/rust-book-es"><b>RustLangES/rust-book-es</b></a><br><sub>Libro oficial de Rust en traducido al Español por la comunidad!</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">50</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">2</td>
 <td><img src="https://github.com/0xIntuition.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xIntuition/chrome-extension"><b>0xIntuition/chrome-extension</b></a><br><sub>Building a Safer Web, Together</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">3</td>
 <td><img src="https://github.com/black-roland.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/black-roland/homeassistant-microsoft-todo"><b>black-roland/homeassistant-microsoft-todo</b></a> <sub>archived</sub><br><sub>The integration allows you to create tasks in Microsoft To Do from Home Assistant.</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">6</td>
@@ -57,7 +50,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 110 stars; 4 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 110 stars; 3 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 74 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

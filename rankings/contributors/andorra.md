@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **121** | 22 Nov 2026 | <a href="../../data/contributors/AD.json">JSON</a> |
+| 🟠 Stale | **123** | 22 Nov 2026 | <a href="../../data/contributors/AD.json">JSON</a> |
 
 </div>
 
@@ -1060,6 +1060,15 @@
 </tr>
 <tr>
 <td align="right">116</td>
+<td><a href="https://github.com/sitnesTIC"><img src="https://avatars.githubusercontent.com/u/46478162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitnesTIC"><b>Gerard Sentís</b></a><br><sub>&#64;sitnesTIC · 3 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">117</td>
 <td><a href="https://github.com/gneotux"><img src="https://avatars.githubusercontent.com/u/1918857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gneotux"><b>Giancarlo Muñoz Reinoso</b></a><br><sub>&#64;gneotux · 14 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1068,7 +1077,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">117</td>
+<td align="right">118</td>
 <td><a href="https://github.com/francrodriguez"><img src="https://avatars.githubusercontent.com/u/2232647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francrodriguez"><b>Franc Rodriguez</b></a><br><sub>&#64;francrodriguez · 13 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1077,7 +1086,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">118</td>
+<td align="right">119</td>
 <td><a href="https://github.com/luminemotus"><img src="https://avatars.githubusercontent.com/u/12642429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luminemotus"><b>jose luis de las heras</b></a><br><sub>&#64;luminemotus · 5 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1086,7 +1095,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">119</td>
+<td align="right">120</td>
 <td><a href="https://github.com/Spiderbezno"><img src="https://avatars.githubusercontent.com/u/3285472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Spiderbezno"><b>Jorge Gomes</b></a><br><sub>&#64;Spiderbezno · 5 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1095,7 +1104,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">120</td>
+<td align="right">121</td>
 <td><a href="https://github.com/feelingnothing"><img src="https://avatars.githubusercontent.com/u/47575622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/feelingnothing"><b>feelingnothing</b></a><br><sub>&#64;feelingnothing · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1104,7 +1113,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">122</td>
+<td><a href="https://github.com/adria-pl"><img src="https://avatars.githubusercontent.com/u/58998938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adria-pl"><b>Adrià</b></a><br><sub>&#64;adria-pl · 1 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">123</td>
 <td><a href="https://github.com/isaacwesleey"><img src="https://avatars.githubusercontent.com/u/96153304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isaacwesleey"><b>isaacwesley</b></a><br><sub>&#64;isaacwesleey · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1119,7 +1137,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 182 of 498 discovered developers (316 awaiting measurement).
+- **Measured:** 185 of 498 discovered developers (313 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 17 of 23 in round 1.

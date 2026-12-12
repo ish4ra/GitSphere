@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 09 Dec 2026 | <a href="../data/HT.json">JSON</a> |
+| 🟡 Provisional | **4** | 10 Dec 2026 | <a href="../data/HT.json">JSON</a> |
 
 </div>
 
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/creaturefeaturelarry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creaturefeaturelarry/casualties-together"><b>creaturefeaturelarry/casualties-together</b></a><br><sub>Online Multiplayer Co-op mod for game &quot;Casualties: Unknown&quot;</sub></td>
-<td align="right"><b>565</b></td>
-<td align="right">46</td>
+<td align="right"><b>573</b></td>
+<td align="right">47</td>
 <td>C#</td>
 </tr>
 <tr>

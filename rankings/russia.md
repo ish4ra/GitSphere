@@ -24,49 +24,49 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/ValdikSS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ValdikSS/GoodbyeDPI"><b>ValdikSS/GoodbyeDPI</b></a><br><sub>GoodbyeDPI — Deep Packet Inspection circumvention utility (for Windows)</sub></td>
-<td align="right"><b>28,908</b></td>
-<td align="right">2,273</td>
+<td align="right"><b>28,917</b></td>
+<td align="right">2,275</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/stascorp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stascorp/rdpwrap"><b>stascorp/rdpwrap</b></a><br><sub>RDP Wrapper Library</sub></td>
-<td align="right"><b>17,048</b></td>
-<td align="right">4,070</td>
+<td align="right"><b>17,065</b></td>
+<td align="right">4,072</td>
 <td>Pascal</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/T8RIN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/T8RIN/ImageToolbox"><b>T8RIN/ImageToolbox</b></a><br><sub>🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools lik…</sub></td>
-<td align="right"><b>15,984</b></td>
-<td align="right">709</td>
+<td align="right"><b>16,033</b></td>
+<td align="right">713</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/yandexdataschool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandexdataschool/nlp_course"><b>yandexdataschool/nlp&#95;course</b></a><br><sub>YSDA course in Natural Language Processing</sub></td>
-<td align="right"><b>10,816</b></td>
+<td align="right"><b>10,817</b></td>
 <td align="right">2,794</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/yandex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandex/gixy"><b>yandex/gixy</b></a><br><sub>Nginx configuration static analyzer</sub></td>
-<td align="right"><b>8,552</b></td>
-<td align="right">450</td>
+<td align="right"><b>8,548</b></td>
+<td align="right">451</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/lorien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lorien/awesome-web-scraping"><b>lorien/awesome-web-scraping</b></a><br><sub>List of libraries, tools and APIs for web scraping and data processing.</sub></td>
-<td align="right"><b>8,260</b></td>
-<td align="right">993</td>
+<td align="right"><b>8,270</b></td>
+<td align="right">994</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ilyhalight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilyhalight/voice-over-translation"><b>ilyhalight/voice-over-translation</b></a><br><sub>Смотрите видео на другом языке с закадровым переводом и субтитрами в любом браузере</sub></td>
-<td align="right"><b>7,827</b></td>
+<td align="right"><b>7,833</b></td>
 <td align="right">468</td>
 <td>TypeScript</td>
 </tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/yandexdataschool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandexdataschool/Practical_RL"><b>yandexdataschool/Practical&#95;RL</b></a><br><sub>A course in reinforcement learning in the wild</sub></td>
-<td align="right"><b>6,629</b></td>
+<td align="right"><b>6,630</b></td>
 <td align="right">1,806</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -94,22 +94,22 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/grishka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grishka/NearDrop"><b>grishka/NearDrop</b></a><br><sub>An unofficial Google Nearby Share/Quick Share app for macOS</sub></td>
-<td align="right"><b>6,373</b></td>
+<td align="right"><b>6,377</b></td>
 <td align="right">249</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/enhorse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enhorse/java-interview"><b>enhorse/java-interview</b></a><br><sub>Вопросы и ответы к интервью Java разработчика</sub></td>
-<td align="right"><b>6,228</b></td>
-<td align="right">2,033</td>
+<td align="right"><b>6,232</b></td>
+<td align="right">2,034</td>
 <td>Batchfile</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/foxcpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxcpp/maddy"><b>foxcpp/maddy</b></a><br><sub>✉️ Composable all-in-one mail server.</sub></td>
-<td align="right"><b>6,146</b></td>
-<td align="right">348</td>
+<td align="right"><b>6,148</b></td>
+<td align="right">349</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -122,14 +122,14 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/diimdeep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diimdeep/awesome-split-keyboards"><b>diimdeep/awesome-split-keyboards</b></a><br><sub>A collection of ergonomic split keyboards ⌨</sub></td>
-<td align="right"><b>5,910</b></td>
+<td align="right"><b>5,912</b></td>
 <td align="right">229</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/disintegration.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disintegration/imaging"><b>disintegration/imaging</b></a><br><sub>Imaging is a simple image processing package for Go</sub></td>
-<td align="right"><b>5,767</b></td>
+<td align="right"><b>5,769</b></td>
 <td align="right">487</td>
 <td>Go</td>
 </tr>

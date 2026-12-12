@@ -52,14 +52,14 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/devakone"><img src="https://avatars.githubusercontent.com/u/582061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devakone"><b>Abou Koné</b></a><br><sub>&#64;devakone</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>155</b></td>
 <td align="right">80</td>
 <td><sub>Abidjan, Cote d&#39;Ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/codecaiine"><img src="https://avatars.githubusercontent.com/u/6615394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codecaiine"><b>Yannick-Noël AKA</b></a><br><sub>&#64;codecaiine</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>152</b></td>
 <td align="right">118</td>
 <td><sub>Ivory Coast</sub></td>
 </tr>

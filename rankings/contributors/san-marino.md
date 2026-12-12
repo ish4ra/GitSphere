@@ -151,6 +151,15 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/lmacchiavelli"><img src="https://avatars.githubusercontent.com/u/1948896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmacchiavelli"><b>Lorenzo Macchiavelli</b></a><br><sub>&#64;lmacchiavelli · 3 followers</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">33</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/samuele-mrapps"><img src="https://avatars.githubusercontent.com/u/3425734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuele-mrapps"><b>Samuele Mazza</b></a><br><sub>&#64;samuele-mrapps · 4 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">34</td>
@@ -159,7 +168,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/ACE27rsm"><img src="https://avatars.githubusercontent.com/u/42338212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ACE27rsm"><b>Daniele Salvatori</b></a><br><sub>&#64;ACE27rsm · 1 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">30</td>
@@ -168,7 +177,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/robertgasperoni"><img src="https://avatars.githubusercontent.com/u/38502586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertgasperoni"><b>Robert Gasperoni</b></a><br><sub>&#64;robertgasperoni · 0 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">20</td>
@@ -177,7 +186,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/gioele-santi"><img src="https://avatars.githubusercontent.com/u/23379041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gioele-santi"><b>gioele-santi</b></a><br><sub>&#64;gioele-santi · 2 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">22</td>
@@ -186,7 +195,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/brunodotgg"><img src="https://avatars.githubusercontent.com/u/35509391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brunodotgg"><b>Bruno</b></a><br><sub>&#64;brunodotgg · 1 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">17</td>
@@ -195,7 +204,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/AlessandroBenti"><img src="https://avatars.githubusercontent.com/u/6095166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlessandroBenti"><b>Alessandro</b></a><br><sub>&#64;AlessandroBenti · 0 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">17</td>
@@ -204,21 +213,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><a href="https://github.com/lmacchiavelli"><img src="https://avatars.githubusercontent.com/u/1948896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmacchiavelli"><b>Lorenzo Macchiavelli</b></a><br><sub>&#64;lmacchiavelli · 3 followers</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">14</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
 <td align="right">22</td>
 <td><a href="https://github.com/CastFX"><img src="https://avatars.githubusercontent.com/u/13741570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CastFX"><b>Chris</b></a><br><sub>&#64;CastFX · 4 followers</sub></td>
-<td align="right"><b>14</b></td>
+<td align="right"><b>17</b></td>
 <td align="right">11</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td align="right">1</td>
+<td align="right">2</td>
 <td align="right">0</td>
 </tr>
 <tr>

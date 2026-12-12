@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 08 Dec 2026 | <a href="../data/MK.json">JSON</a> |
+| 🟡 Provisional | **39** | 09 Dec 2026 | <a href="../data/MK.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/usekaneo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usekaneo/kaneo"><b>usekaneo/kaneo</b></a><br><sub>⚡ Project management that doesn&#39;t become the project. Boards, Gantt charts, and GitHub integration. Self-host it or use…</sub></td>
-<td align="right"><b>10,010</b></td>
-<td align="right">1,020</td>
+<td align="right"><b>10,038</b></td>
+<td align="right">1,026</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -259,6 +259,41 @@
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/gdamjan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdamjan/erlang-irc-bot"><b>gdamjan/erlang-irc-bot</b></a><br><sub>A simple extendable irc bot in Erlang</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">23</td>
+<td>Erlang</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/NikolaDespotoski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NikolaDespotoski/BottomSheetSample"><b>NikolaDespotoski/BottomSheetSample</b></a></td>
+<td align="right"><b>81</b></td>
+<td align="right">22</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/fikisipi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fikisipi/SmartCache"><b>fikisipi/SmartCache</b></a><br><sub>A library for preloaded Retrofit responses.</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">16</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/Shekswess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shekswess/LLM-Medical-Finetuning"><b>Shekswess/LLM-Medical-Finetuning</b></a><br><sub>A code repository that cointains all the code for finetuning some of the popular LLMs on medical data</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">14</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/bor0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bor0/gidti"><b>bor0/gidti</b></a><br><sub>Book: Introduction to Dependent Types with Idris</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">5</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -267,7 +302,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 84 stars; 34 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 79 stars; 39 attributed candidates are tracked.
 - 6 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/zphisher"><b>htr-tech/zphisher</b></a><br><sub>An automated phishing tool with 30+ templates. This Tool is made for educational purpose only ! Author will not be resp…</sub></td>
-<td align="right"><b>17,491</b></td>
-<td align="right">6,496</td>
+<td align="right"><b>17,512</b></td>
+<td align="right">6,497</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/codewithsadee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codewithsadee/vcard-personal-portfolio"><b>codewithsadee/vcard-personal-portfolio</b></a><br><sub>vCard is a fully responsive personal portfolio website, responsive for all devices.</sub></td>
-<td align="right"><b>8,187</b></td>
-<td align="right">4,507</td>
+<td align="right"><b>8,188</b></td>
+<td align="right">4,508</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/KnockOutEZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KnockOutEZ/wigolo"><b>KnockOutEZ/wigolo</b></a><br><sub>The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No API keys, no cloud, $…</sub></td>
-<td align="right"><b>5,580</b></td>
-<td align="right">475</td>
+<td align="right"><b>5,589</b></td>
+<td align="right">478</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/me-shaon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-shaon/GLWTPL"><b>me-shaon/GLWTPL</b></a><br><sub>&quot;Good Luck With That&quot; Public License</sub></td>
-<td align="right"><b>5,070</b></td>
+<td align="right"><b>5,068</b></td>
 <td align="right">169</td>
 <td>—</td>
 </tr>
@@ -709,17 +709,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/Antu7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Antu7/python-bruteForce"><b>Antu7/python-bruteForce</b></a><br><sub>Brute Force Attack Tools Using Python</sub></td>
-<td align="right"><b>575</b></td>
-<td align="right">93</td>
-<td>Python</td>
+<td><img src="https://github.com/Rafiquzzaman420.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rafiquzzaman420/Math-Books"><b>Rafiquzzaman420/Math-Books</b></a><br><sub>Important math books for university and beginner students</sub></td>
+<td align="right"><b>577</b></td>
+<td align="right">123</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/AsmSafone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AsmSafone/RadioPlayerV3"><b>AsmSafone/RadioPlayerV3</b></a><br><sub>An Advanced Telegram Bot to Play Radio &amp; Music in Voice Chat. This is Also The Source Code of The Bot Which is Being Us…</sub></td>
-<td align="right"><b>574</b></td>
-<td align="right">904</td>
-<td>Python</td>
+<td><img src="https://github.com/MunifTanjim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MunifTanjim/stremthru"><b>MunifTanjim/stremthru</b></a><br><sub>Companion for Stremio.</sub></td>
+<td align="right"><b>576</b></td>
+<td align="right">132</td>
+<td>Go</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 574 stars; 149 attributed candidates are tracked.
-- 103 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 576 stars; 150 attributed candidates are tracked.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 172 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

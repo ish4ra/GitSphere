@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/arditbe"><img src="https://avatars.githubusercontent.com/u/88629825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arditbe"><b>ardit</b></a><br><sub>&#64;arditbe</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">86</td>
+<td align="right"><b>155</b></td>
+<td align="right">87</td>
 <td><sub>Kosovo, Ferizaj</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **80** | 04 Dec 2026 | <a href="../../data/developers/GF.json">JSON</a> |
+| 🟡 Provisional | **81** | 04 Dec 2026 | <a href="../../data/developers/GF.json">JSON</a> |
 
 </div>
 
@@ -121,31 +121,31 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/Atlas-00"><img src="https://avatars.githubusercontent.com/u/121752652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atlas-00"><b>Atlas-00</b></a><br><sub>&#64;Atlas-00</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">8</td>
+<td><sub>Guyane Française</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/PaulZer"><img src="https://avatars.githubusercontent.com/u/25075102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulZer"><b>Paul Bouchillou</b></a><br><sub>&#64;PaulZer</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">8</td>
 <td><sub>French Guiana</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/ArianeMirabel"><img src="https://avatars.githubusercontent.com/u/35772174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArianeMirabel"><b>Ariane Mirabel</b></a><br><sub>&#64;ArianeMirabel</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">6</td>
 <td><sub>French Guiana</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/tpape"><img src="https://avatars.githubusercontent.com/u/6071630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tpape"><b>Thomas Pape</b></a><br><sub>&#64;tpape</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">12</td>
 <td><sub>Saint Laurent du Maroni, French Guiana</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/Atlas-00"><img src="https://avatars.githubusercontent.com/u/121752652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atlas-00"><b>Atlas-00</b></a><br><sub>&#64;Atlas-00</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">9</td>
-<td><sub>Guyane Française</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -485,97 +485,104 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/bfilippucci"><img src="https://avatars.githubusercontent.com/u/174723398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bfilippucci"><b>Benjamin Filippucci</b></a><br><sub>&#64;bfilippucci</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Saint-Laurent-du-Maroni</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/bmalabry"><img src="https://avatars.githubusercontent.com/u/17687402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmalabry"><b>bmalabry</b></a><br><sub>&#64;bmalabry</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kourou, Guyane Française</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/CRISKSPACEADMIN"><img src="https://avatars.githubusercontent.com/u/17687452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CRISKSPACEADMIN"><b>CRISKSPACEADMIN</b></a><br><sub>&#64;CRISKSPACEADMIN</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kourou, Guyane Française</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/DEZERALDOlivier"><img src="https://avatars.githubusercontent.com/u/11317221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEZERALDOlivier"><b>Dézerald Olivier</b></a><br><sub>&#64;DEZERALDOlivier</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>French Guiana</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/dfranco973"><img src="https://avatars.githubusercontent.com/u/8136915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dfranco973"><b>David</b></a><br><sub>&#64;dfranco973</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Remire, Guyane 973</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/Elpollo973"><img src="https://avatars.githubusercontent.com/u/16362833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elpollo973"><b>BugMan</b></a><br><sub>&#64;Elpollo973</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>French Guiana</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/gferaud"><img src="https://avatars.githubusercontent.com/u/130357851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gferaud"><b>Gabriel Feraud</b></a><br><sub>&#64;gferaud</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>French Guiana</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/jungle-paradise"><img src="https://avatars.githubusercontent.com/u/13668367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jungle-paradise"><b>Giani Couteperoumal</b></a><br><sub>&#64;jungle-paradise</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>French Guiana</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/kingblad"><img src="https://avatars.githubusercontent.com/u/230631686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingblad"><b>King</b></a><br><sub>&#64;kingblad</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guyane française</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/mandre973"><img src="https://avatars.githubusercontent.com/u/75079105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandre973"><b>mandre973</b></a><br><sub>&#64;mandre973</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Cayenne (French Guiana)</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/Quichayucci-Cocotte"><img src="https://avatars.githubusercontent.com/u/91388888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Quichayucci-Cocotte"><b>Quichayucci Cocotte</b></a><br><sub>&#64;Quichayucci-Cocotte</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kourou, Guyane française</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/sbreleur"><img src="https://avatars.githubusercontent.com/u/124793885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sbreleur"><b>Stann</b></a><br><sub>&#64;sbreleur</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>French Guiana</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/SkyLane973"><img src="https://avatars.githubusercontent.com/u/228411688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SkyLane973"><b>SkyLane</b></a><br><sub>&#64;SkyLane973</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kourou, French Guiana</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/t-launay"><img src="https://avatars.githubusercontent.com/u/29836208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t-launay"><b>Thierry Launay</b></a><br><sub>&#64;t-launay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Cayenne, French Guiana</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/ygparker11-sys"><img src="https://avatars.githubusercontent.com/u/242780754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ygparker11-sys"><b>YG parker</b></a><br><sub>&#64;ygparker11-sys</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -589,8 +596,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 80 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 20 of 35 in round 1.
+- Organizations are excluded. 81 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 23 of 35 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

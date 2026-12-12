@@ -65,17 +65,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/firasuke"><img src="https://avatars.githubusercontent.com/u/46160727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/firasuke"><b>Firas Khana</b></a><br><sub>&#64;firasuke</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">65</td>
-<td><sub>Aleppo, Syria</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/milad1450"><img src="https://avatars.githubusercontent.com/u/133407057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milad1450"><b>milad</b></a><br><sub>&#64;milad1450</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">450</td>
 <td><sub>ghasam</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/firasuke"><img src="https://avatars.githubusercontent.com/u/46160727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/firasuke"><b>Firas Khana</b></a><br><sub>&#64;firasuke</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">65</td>
+<td><sub>Aleppo, Syria</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/syrianzone"><img src="https://avatars.githubusercontent.com/u/204417016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syrianzone"><b>المساحة السورية - Syrian Zone</b></a><br><sub>&#64;syrianzone</sub></td>
-<td align="right"><b>30</b></td>
+<td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td><sub>Syria</sub></td>
 </tr>

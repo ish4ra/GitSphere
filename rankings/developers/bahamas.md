@@ -403,7 +403,7 @@
 <td align="right">55</td>
 <td><a href="https://github.com/gtsbahamas"><img src="https://avatars.githubusercontent.com/u/164244816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gtsbahamas"><b>Ty Wells</b></a><br><sub>&#64;gtsbahamas</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">39</td>
+<td align="right">41</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>

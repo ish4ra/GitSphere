@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **54** | 08 Dec 2026 | <a href="../data/GH.json">JSON</a> |
+| 🟡 Provisional | **56** | 09 Dec 2026 | <a href="../data/GH.json">JSON</a> |
 
 </div>
 
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/bernardassan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bernardassan/awesome-neovim"><b>bernardassan/awesome-neovim</b></a><br><sub>Awesome Configurations for C/C++, Zig, Rust, Python, Shell, Web and Lua development in NeoVim</sub></td>
 <td align="right"><b>248</b></td>
-<td align="right">141</td>
+<td align="right">142</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -242,7 +242,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/laudarch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laudarch/ANDRAX-Mobile-Pentest"><b>laudarch/ANDRAX-Mobile-Pentest</b></a><br><sub>ANDRAX The first and unique Penetration Testing platform for Android smartphones</sub></td>
 <td align="right"><b>128</b></td>
-<td align="right">137</td>
+<td align="right">138</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -338,31 +338,31 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/1mrnewton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mrnewton/cutlass"><b>1mrnewton/cutlass</b></a><br><sub>A modern open-source video editor with drag-in effects, transitions and text, built in Rust, with a built-in AI agent a…</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">19</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/thecodealer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodealer/vue-panzoom"><b>thecodealer/vue-panzoom</b></a><br><sub>Vue plugin to zoom/pan dom elements</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/aberba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aberba/ghana-apis"><b>aberba/ghana-apis</b></a><br><sub>My collection of APIs for Ghana-based services handy for building solutions</sub></td>
-<td align="right"><b>92</b></td>
+<td align="right"><b>93</b></td>
 <td align="right">43</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Ankomahene.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ankomahene/projex"><b>Ankomahene/projex</b></a></td>
 <td align="right"><b>92</b></td>
 <td align="right">43</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/1mrnewton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mrnewton/cutlass"><b>1mrnewton/cutlass</b></a><br><sub>A modern open-source video editor with drag-in effects, transitions and text, built in Rust, with a built-in AI agent a…</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">18</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -399,6 +399,20 @@
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/thedumbtechguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedumbtechguy/Fluxxan"><b>thedumbtechguy/Fluxxan</b></a><br><sub>Fluxxan is an Android implementation of the Flux Architecture that combines concepts from both Fluxxor and Redux.</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">9</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/lesliearkorful.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lesliearkorful/juxtapose"><b>lesliearkorful/juxtapose</b></a><br><sub>A flutter widget for comparing two stacked widgets by dragging a slider thumb to reveal either sides of the slider hori…</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">5</td>
+<td>Dart</td>
+</tr>
 </tbody>
 </table>
 
@@ -407,8 +421,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 85 stars; 54 attributed candidates are tracked.
-- **Location discovery:** term 0 of 107 in round 1.
+- **Cutoff:** the last listed repository has 80 stars; 56 attributed candidates are tracked.
+- **Location discovery:** term 0 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

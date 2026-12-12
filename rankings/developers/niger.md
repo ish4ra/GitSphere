@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **412** | 03 Dec 2026 | <a href="../../data/developers/NE.json">JSON</a> |
+| 🟡 Provisional | **412** | 04 Dec 2026 | <a href="../../data/developers/NE.json">JSON</a> |
 
 </div>
 
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Mahamadou-Nouridine"><img src="https://avatars.githubusercontent.com/u/98597449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mahamadou-Nouridine"><b>Mahamadou Nouridine</b></a><br><sub>&#64;Mahamadou-Nouridine</sub></td>
-<td align="right"><b>70</b></td>
+<td align="right"><b>71</b></td>
 <td align="right">112</td>
 <td><sub>Niger</sub></td>
 </tr>
@@ -1402,56 +1402,56 @@
 </tr>
 <tr>
 <td align="right">198</td>
+<td><a href="https://github.com/abdoullatif-227"><img src="https://avatars.githubusercontent.com/u/216431663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoullatif-227"><b>Abdoullatif-227</b></a><br><sub>&#64;abdoullatif-227</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Niger</sub></td>
+</tr>
+<tr>
+<td align="right">199</td>
 <td><a href="https://github.com/amadoumoussa450"><img src="https://avatars.githubusercontent.com/u/123468640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amadoumoussa450"><b>AMADOU Moussa</b></a><br><sub>&#64;amadoumoussa450</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Niamey Niger</sub></td>
 </tr>
 <tr>
-<td align="right">199</td>
+<td align="right">200</td>
 <td><a href="https://github.com/HabibKiz"><img src="https://avatars.githubusercontent.com/u/199494815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HabibKiz"><b>Habib Kizamou</b></a><br><sub>&#64;HabibKiz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">200</td>
+<td align="right">201</td>
 <td><a href="https://github.com/ko3lpin"><img src="https://avatars.githubusercontent.com/u/117862565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ko3lpin"><b>Roman</b></a><br><sub>&#64;ko3lpin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">201</td>
+<td align="right">202</td>
 <td><a href="https://github.com/makidoo"><img src="https://avatars.githubusercontent.com/u/8516694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makidoo"><b>Raynovem</b></a><br><sub>&#64;makidoo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Niamey, NIger</sub></td>
 </tr>
 <tr>
-<td align="right">202</td>
+<td align="right">203</td>
 <td><a href="https://github.com/Aaziz14"><img src="https://avatars.githubusercontent.com/u/145233206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aaziz14"><b>Abdoul Aziz</b></a><br><sub>&#64;Aaziz14</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Zinder NIGER</sub></td>
 </tr>
 <tr>
-<td align="right">203</td>
+<td align="right">204</td>
 <td><a href="https://github.com/abd-hafiz"><img src="https://avatars.githubusercontent.com/u/216510120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abd-hafiz"><b>Abdoul Hafiz</b></a><br><sub>&#64;abd-hafiz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Niamey-Niger</sub></td>
 </tr>
 <tr>
-<td align="right">204</td>
-<td><a href="https://github.com/abdoulaye2"><img src="https://avatars.githubusercontent.com/u/42559482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoulaye2"><b>Mohamed Ahmed Abdoulaye</b></a><br><sub>&#64;abdoulaye2</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Niger</sub></td>
-</tr>
-<tr>
 <td align="right">205</td>
-<td><a href="https://github.com/abdoullatif-227"><img src="https://avatars.githubusercontent.com/u/216431663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoullatif-227"><b>Abdoullatif-227</b></a><br><sub>&#64;abdoullatif-227</sub></td>
+<td><a href="https://github.com/abdoulaye2"><img src="https://avatars.githubusercontent.com/u/42559482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoulaye2"><b>Mohamed Ahmed Abdoulaye</b></a><br><sub>&#64;abdoulaye2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Niger</sub></td>

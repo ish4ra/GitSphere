@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **1,000** | 04 Dec 2026 | <a href="../../data/developers/AU.json">JSON</a> |
+| 🟢 Published | **1,000** | 06 Dec 2026 | <a href="../../data/developers/AU.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/TheCherno"><img src="https://avatars.githubusercontent.com/u/1475290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheCherno"><b>Yan Chernikov</b></a><br><sub>&#64;TheCherno</sub></td>
-<td align="right"><b>13,116</b></td>
+<td align="right"><b>13,119</b></td>
 <td align="right">38</td>
 <td><sub>Melbourne, Australia</sub></td>
 </tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/brendangregg"><img src="https://avatars.githubusercontent.com/u/1101211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brendangregg"><b>Brendan Gregg</b></a><br><sub>&#64;brendangregg</sub></td>
-<td align="right"><b>9,071</b></td>
+<td align="right"><b>9,015</b></td>
 <td align="right">42</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
@@ -59,56 +59,56 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/jesseduffield"><img src="https://avatars.githubusercontent.com/u/8456633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesseduffield"><b>Jesse Duffield</b></a><br><sub>&#64;jesseduffield</sub></td>
-<td align="right"><b>7,083</b></td>
+<td align="right"><b>7,087</b></td>
 <td align="right">63</td>
 <td><sub>Melbourne</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/davecheney"><img src="https://avatars.githubusercontent.com/u/7171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davecheney"><b>Dave Cheney</b></a><br><sub>&#64;davecheney</sub></td>
-<td align="right"><b>7,040</b></td>
+<td align="right"><b>6,978</b></td>
 <td align="right">188</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/rstacruz"><img src="https://avatars.githubusercontent.com/u/74385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rstacruz"><b>Rico Sta. Cruz</b></a><br><sub>&#64;rstacruz</sub></td>
-<td align="right"><b>6,740</b></td>
+<td align="right"><b>6,741</b></td>
 <td align="right">603</td>
 <td><sub>Melbourne, AU</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/cornflourblue"><img src="https://avatars.githubusercontent.com/u/785317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cornflourblue"><b>Jason Watmore</b></a><br><sub>&#64;cornflourblue</sub></td>
-<td align="right"><b>6,700</b></td>
+<td align="right"><b>6,701</b></td>
 <td align="right">187</td>
 <td><sub>Sydney Australia</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/jasontaylordev"><img src="https://avatars.githubusercontent.com/u/1988321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasontaylordev"><b>Jason Taylor</b></a><br><sub>&#64;jasontaylordev</sub></td>
-<td align="right"><b>6,650</b></td>
+<td align="right"><b>6,652</b></td>
 <td align="right">54</td>
 <td><sub>Brisbane, Australia</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/acantril"><img src="https://avatars.githubusercontent.com/u/15226029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acantril"><b>Adrian Cantrill</b></a><br><sub>&#64;acantril</sub></td>
-<td align="right"><b>5,263</b></td>
+<td align="right"><b>5,267</b></td>
 <td align="right">22</td>
 <td><sub>Brisbane</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/JedWatson"><img src="https://avatars.githubusercontent.com/u/872310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JedWatson"><b>Jed Watson</b></a><br><sub>&#64;JedWatson</sub></td>
-<td align="right"><b>4,678</b></td>
+<td align="right"><b>4,680</b></td>
 <td align="right">100</td>
 <td><sub>Sydney</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/basarat"><img src="https://avatars.githubusercontent.com/u/874898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/basarat"><b>Basarat Ali Syed</b></a><br><sub>&#64;basarat</sub></td>
-<td align="right"><b>4,124</b></td>
+<td align="right"><b>4,123</b></td>
 <td align="right">446</td>
 <td><sub>Melbourne, Australia</sub></td>
 </tr>
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/hakluke"><img src="https://avatars.githubusercontent.com/u/13975395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hakluke"><b>Luke Stephens (hakluke)</b></a><br><sub>&#64;hakluke</sub></td>
-<td align="right"><b>3,500</b></td>
+<td align="right"><b>3,502</b></td>
 <td align="right">69</td>
 <td><sub>Australia</sub></td>
 </tr>
@@ -164,14 +164,14 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/dragen1860"><img src="https://avatars.githubusercontent.com/u/4252555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dragen1860"><b>Jackie Loong</b></a><br><sub>&#64;dragen1860</sub></td>
-<td align="right"><b>3,109</b></td>
+<td align="right"><b>3,108</b></td>
 <td align="right">77</td>
 <td><sub>Sydney</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/ghuntley"><img src="https://avatars.githubusercontent.com/u/127353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghuntley"><b>Geoffrey Huntley</b></a><br><sub>&#64;ghuntley</sub></td>
-<td align="right"><b>3,053</b></td>
+<td align="right"><b>3,062</b></td>
 <td align="right">829</td>
 <td><sub>Kangaroo Island, Australia</sub></td>
 </tr>
@@ -395,7 +395,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/jarrodwatts"><img src="https://avatars.githubusercontent.com/u/35651410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jarrodwatts"><b>Jarrod Watts</b></a><br><sub>&#64;jarrodwatts</sub></td>
-<td align="right"><b>1,549</b></td>
+<td align="right"><b>1,548</b></td>
 <td align="right">153</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
@@ -423,14 +423,14 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/JayZeeDesign"><img src="https://avatars.githubusercontent.com/u/22532527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JayZeeDesign"><b>Jason Zhou</b></a><br><sub>&#64;JayZeeDesign</sub></td>
-<td align="right"><b>1,511</b></td>
+<td align="right"><b>1,514</b></td>
 <td align="right">52</td>
 <td><sub>Sydney</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/OJ"><img src="https://avatars.githubusercontent.com/u/28896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OJ"><b>OJ Reeves</b></a><br><sub>&#64;OJ</sub></td>
-<td align="right"><b>1,509</b></td>
+<td align="right"><b>1,511</b></td>
 <td align="right">31</td>
 <td><sub>Australia</sub></td>
 </tr>
@@ -458,7 +458,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/alecthomas"><img src="https://avatars.githubusercontent.com/u/41767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alecthomas"><b>Alec Thomas</b></a><br><sub>&#64;alecthomas</sub></td>
-<td align="right"><b>1,442</b></td>
+<td align="right"><b>1,444</b></td>
 <td align="right">181</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
@@ -507,7 +507,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/nicbarker"><img src="https://avatars.githubusercontent.com/u/2264338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicbarker"><b>Nic Barker</b></a><br><sub>&#64;nicbarker</sub></td>
-<td align="right"><b>1,365</b></td>
+<td align="right"><b>1,366</b></td>
 <td align="right">12</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
@@ -527,22 +527,22 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/johndpope"><img src="https://avatars.githubusercontent.com/u/289994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johndpope"><b>John D. Pope</b></a><br><sub>&#64;johndpope</sub></td>
+<td align="right"><b>1,337</b></td>
+<td align="right">9,719</td>
+<td><sub>Castle Hill, Sydney</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/lmiller1990"><img src="https://avatars.githubusercontent.com/u/19196536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmiller1990"><b>Lachlan Miller</b></a><br><sub>&#64;lmiller1990</sub></td>
 <td align="right"><b>1,336</b></td>
 <td align="right">314</td>
 <td><sub>Brisbane, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
-<td><a href="https://github.com/johndpope"><img src="https://avatars.githubusercontent.com/u/289994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johndpope"><b>John D. Pope</b></a><br><sub>&#64;johndpope</sub></td>
-<td align="right"><b>1,335</b></td>
-<td align="right">9,719</td>
-<td><sub>Castle Hill, Sydney</sub></td>
-</tr>
-<tr>
 <td align="right">75</td>
 <td><a href="https://github.com/MKSG-MugunthKumar"><img src="https://avatars.githubusercontent.com/u/129776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MKSG-MugunthKumar"><b>Mugunth Kumar (MK)</b></a><br><sub>&#64;MKSG-MugunthKumar</sub></td>
-<td align="right"><b>1,314</b></td>
+<td align="right"><b>1,315</b></td>
 <td align="right">59</td>
 <td><sub>Melbourne, Australia</sub></td>
 </tr>
@@ -556,7 +556,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/007revad"><img src="https://avatars.githubusercontent.com/u/39733752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/007revad"><b>Dave Russell</b></a><br><sub>&#64;007revad</sub></td>
-<td align="right"><b>1,270</b></td>
+<td align="right"><b>1,269</b></td>
 <td align="right">141</td>
 <td><sub>Australia</sub></td>
 </tr>
@@ -591,7 +591,7 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/harlan-zw"><img src="https://avatars.githubusercontent.com/u/5326365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harlan-zw"><b>Harlan Wilton</b></a><br><sub>&#64;harlan-zw</sub></td>
-<td align="right"><b>1,194</b></td>
+<td align="right"><b>1,196</b></td>
 <td align="right">129</td>
 <td><sub>Australia</sub></td>
 </tr>
@@ -632,24 +632,24 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/tamim"><img src="https://avatars.githubusercontent.com/u/1166111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamim"><b>Tamim Shahriar</b></a><br><sub>&#64;tamim</sub></td>
+<td align="right"><b>1,131</b></td>
+<td align="right">18</td>
+<td><sub>Sydney, Australia</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/domesticmouse"><img src="https://avatars.githubusercontent.com/u/30503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domesticmouse"><b>Brett Morgan</b></a><br><sub>&#64;domesticmouse</sub></td>
 <td align="right"><b>1,130</b></td>
 <td align="right">443</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/defaultnamehere"><img src="https://avatars.githubusercontent.com/u/2187165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/defaultnamehere"><b>Alex</b></a><br><sub>&#64;defaultnamehere</sub></td>
 <td align="right"><b>1,130</b></td>
 <td align="right">18</td>
 <td><sub>Australia</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/tamim"><img src="https://avatars.githubusercontent.com/u/1166111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamim"><b>Tamim Shahriar</b></a><br><sub>&#64;tamim</sub></td>
-<td align="right"><b>1,130</b></td>
-<td align="right">18</td>
-<td><sub>Sydney, Australia</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -703,7 +703,7 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/yonaskolb"><img src="https://avatars.githubusercontent.com/u/2393781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yonaskolb"><b>Yonas Kolb</b></a><br><sub>&#64;yonaskolb</sub></td>
-<td align="right"><b>1,049</b></td>
+<td align="right"><b>1,050</b></td>
 <td align="right">106</td>
 <td><sub>Australia</sub></td>
 </tr>
@@ -815,7 +815,7 @@
 <tr>
 <td align="right">114</td>
 <td><a href="https://github.com/benschwarz"><img src="https://avatars.githubusercontent.com/u/924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benschwarz"><b>Ben Schwarz</b></a><br><sub>&#64;benschwarz</sub></td>
-<td align="right"><b>950</b></td>
+<td align="right"><b>951</b></td>
 <td align="right">128</td>
 <td><sub>Melbourne, Australia</sub></td>
 </tr>
@@ -1151,7 +1151,7 @@
 <tr>
 <td align="right">162</td>
 <td><a href="https://github.com/Hona"><img src="https://avatars.githubusercontent.com/u/10430890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hona"><b>Luke Parker</b></a><br><sub>&#64;Hona</sub></td>
-<td align="right"><b>665</b></td>
+<td align="right"><b>666</b></td>
 <td align="right">145</td>
 <td><sub>Brisbane, Australia</sub></td>
 </tr>
@@ -1193,7 +1193,7 @@
 <tr>
 <td align="right">168</td>
 <td><a href="https://github.com/sampotts"><img src="https://avatars.githubusercontent.com/u/719092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sampotts"><b>Sam Potts</b></a><br><sub>&#64;sampotts</sub></td>
-<td align="right"><b>646</b></td>
+<td align="right"><b>648</b></td>
 <td align="right">30</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
@@ -1473,7 +1473,7 @@
 <tr>
 <td align="right">208</td>
 <td><a href="https://github.com/wireghoul"><img src="https://avatars.githubusercontent.com/u/92534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wireghoul"><b>Eldar Marcussen</b></a><br><sub>&#64;wireghoul</sub></td>
-<td align="right"><b>572</b></td>
+<td align="right"><b>571</b></td>
 <td align="right">63</td>
 <td><sub>Melbourne, Australia</sub></td>
 </tr>
@@ -1501,7 +1501,7 @@
 <tr>
 <td align="right">212</td>
 <td><a href="https://github.com/jhy"><img src="https://avatars.githubusercontent.com/u/76934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhy"><b>Jonathan Hedley</b></a><br><sub>&#64;jhy</sub></td>
-<td align="right"><b>559</b></td>
+<td align="right"><b>560</b></td>
 <td align="right">8</td>
 <td><sub>NSW, Australia</sub></td>
 </tr>
@@ -1829,17 +1829,17 @@
 </tr>
 <tr>
 <td align="right">259</td>
-<td><a href="https://github.com/steshaw"><img src="https://avatars.githubusercontent.com/u/45735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steshaw"><b>Steven Shaw</b></a><br><sub>&#64;steshaw</sub></td>
-<td align="right"><b>485</b></td>
-<td align="right">364</td>
-<td><sub>Brisbane, Australia</sub></td>
-</tr>
-<tr>
-<td align="right">260</td>
 <td><a href="https://github.com/trevorstephens"><img src="https://avatars.githubusercontent.com/u/5210848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trevorstephens"><b>Trevor Stephens</b></a><br><sub>&#64;trevorstephens</sub></td>
 <td align="right"><b>485</b></td>
 <td align="right">7</td>
 <td><sub>Melbourne, Australia</sub></td>
+</tr>
+<tr>
+<td align="right">260</td>
+<td><a href="https://github.com/steshaw"><img src="https://avatars.githubusercontent.com/u/45735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steshaw"><b>Steven Shaw</b></a><br><sub>&#64;steshaw</sub></td>
+<td align="right"><b>484</b></td>
+<td align="right">364</td>
+<td><sub>Brisbane, Australia</sub></td>
 </tr>
 <tr>
 <td align="right">261</td>
@@ -1879,7 +1879,7 @@
 <tr>
 <td align="right">266</td>
 <td><a href="https://github.com/sammcj"><img src="https://avatars.githubusercontent.com/u/862951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammcj"><b>Sam</b></a><br><sub>&#64;sammcj</sub></td>
-<td align="right"><b>471</b></td>
+<td align="right"><b>473</b></td>
 <td align="right">211</td>
 <td><sub>Melbourne, Australia</sub></td>
 </tr>
@@ -2081,66 +2081,66 @@
 </tr>
 <tr>
 <td align="right">295</td>
+<td><a href="https://github.com/Donchitos"><img src="https://avatars.githubusercontent.com/u/150119193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Donchitos"><b>Donchitos</b></a><br><sub>&#64;Donchitos</sub></td>
+<td align="right"><b>436</b></td>
+<td align="right">1</td>
+<td><sub>Melbourne, Australia</sub></td>
+</tr>
+<tr>
+<td align="right">296</td>
 <td><a href="https://github.com/kevin-lee"><img src="https://avatars.githubusercontent.com/u/2307335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevin-lee"><b>Kevin Lee</b></a><br><sub>&#64;kevin-lee</sub></td>
 <td align="right"><b>434</b></td>
 <td align="right">164</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">296</td>
+<td align="right">297</td>
 <td><a href="https://github.com/MajicDesigns"><img src="https://avatars.githubusercontent.com/u/19828051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MajicDesigns"><b>Marco Colli</b></a><br><sub>&#64;MajicDesigns</sub></td>
 <td align="right"><b>434</b></td>
 <td align="right">57</td>
 <td><sub>Sydney, NSW, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">297</td>
+<td align="right">298</td>
 <td><a href="https://github.com/FedericoTartarini"><img src="https://avatars.githubusercontent.com/u/40018640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FedericoTartarini"><b>Federico Tartarini</b></a><br><sub>&#64;FedericoTartarini</sub></td>
 <td align="right"><b>434</b></td>
 <td align="right">42</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">298</td>
+<td align="right">299</td>
 <td><a href="https://github.com/tobyzerner"><img src="https://avatars.githubusercontent.com/u/128862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobyzerner"><b>Toby Zerner</b></a><br><sub>&#64;tobyzerner</sub></td>
 <td align="right"><b>434</b></td>
 <td align="right">36</td>
 <td><sub>Australia</sub></td>
 </tr>
 <tr>
-<td align="right">299</td>
+<td align="right">300</td>
 <td><a href="https://github.com/moroshko"><img src="https://avatars.githubusercontent.com/u/259753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moroshko"><b>Misha Moroshko</b></a><br><sub>&#64;moroshko</sub></td>
 <td align="right"><b>433</b></td>
 <td align="right">131</td>
 <td><sub>Melbourne, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">300</td>
+<td align="right">301</td>
 <td><a href="https://github.com/davkean"><img src="https://avatars.githubusercontent.com/u/1103906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davkean"><b>David Kean</b></a><br><sub>&#64;davkean</sub></td>
 <td align="right"><b>431</b></td>
 <td align="right">61</td>
 <td><sub>Melbourne, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">301</td>
+<td align="right">302</td>
 <td><a href="https://github.com/SashenJayathilaka"><img src="https://avatars.githubusercontent.com/u/99184393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SashenJayathilaka"><b>Sashen Jayathilaka</b></a><br><sub>&#64;SashenJayathilaka</sub></td>
 <td align="right"><b>430</b></td>
 <td align="right">49</td>
 <td><sub>Australia</sub></td>
 </tr>
 <tr>
-<td align="right">302</td>
+<td align="right">303</td>
 <td><a href="https://github.com/jonleighton"><img src="https://avatars.githubusercontent.com/u/1979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonleighton"><b>Jon Leighton</b></a><br><sub>&#64;jonleighton</sub></td>
 <td align="right"><b>429</b></td>
 <td align="right">91</td>
 <td><sub>Australia</sub></td>
-</tr>
-<tr>
-<td align="right">303</td>
-<td><a href="https://github.com/Donchitos"><img src="https://avatars.githubusercontent.com/u/150119193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Donchitos"><b>Donchitos</b></a><br><sub>&#64;Donchitos</sub></td>
-<td align="right"><b>428</b></td>
-<td align="right">1</td>
-<td><sub>Melbourne, Australia</sub></td>
 </tr>
 <tr>
 <td align="right">304</td>
@@ -3887,45 +3887,45 @@
 </tr>
 <tr>
 <td align="right">553</td>
-<td><a href="https://github.com/kyleneideck"><img src="https://avatars.githubusercontent.com/u/2290968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyleneideck"><b>Kyle Neideck</b></a><br><sub>&#64;kyleneideck</sub></td>
-<td align="right"><b>264</b></td>
-<td align="right">11</td>
-<td><sub>Australia</sub></td>
-</tr>
-<tr>
-<td align="right">554</td>
 <td><a href="https://github.com/jclulow"><img src="https://avatars.githubusercontent.com/u/304070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jclulow"><b>Joshua M. Clulow</b></a><br><sub>&#64;jclulow</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">208</td>
 <td><sub>Newcastle, NSW, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">555</td>
+<td align="right">554</td>
 <td><a href="https://github.com/LesleyLai"><img src="https://avatars.githubusercontent.com/u/8359374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LesleyLai"><b>Lesley Lai</b></a><br><sub>&#64;LesleyLai</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">116</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">556</td>
+<td align="right">555</td>
 <td><a href="https://github.com/hawkowl"><img src="https://avatars.githubusercontent.com/u/3307100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hawkowl"><b>Amber Brown</b></a><br><sub>&#64;hawkowl</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">67</td>
 <td><sub>Melbourne, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">557</td>
+<td align="right">556</td>
 <td><a href="https://github.com/kipcole9"><img src="https://avatars.githubusercontent.com/u/15895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kipcole9"><b>Kip Cole</b></a><br><sub>&#64;kipcole9</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">24</td>
 <td><sub>Australia</sub></td>
 </tr>
 <tr>
-<td align="right">558</td>
+<td align="right">557</td>
 <td><a href="https://github.com/a1studmuffin"><img src="https://avatars.githubusercontent.com/u/6295625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a1studmuffin"><b>Michael Davies</b></a><br><sub>&#64;a1studmuffin</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">12</td>
 <td><sub>Melbourne, Australia</sub></td>
+</tr>
+<tr>
+<td align="right">558</td>
+<td><a href="https://github.com/kyleneideck"><img src="https://avatars.githubusercontent.com/u/2290968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyleneideck"><b>Kyle Neideck</b></a><br><sub>&#64;kyleneideck</sub></td>
+<td align="right"><b>263</b></td>
+<td align="right">11</td>
+<td><sub>Australia</sub></td>
 </tr>
 <tr>
 <td align="right">559</td>
@@ -6456,143 +6456,143 @@
 </tr>
 <tr>
 <td align="right">920</td>
+<td><a href="https://github.com/MBJamshidi"><img src="https://avatars.githubusercontent.com/u/65065305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MBJamshidi"><b>Behdad Jamshidi</b></a><br><sub>&#64;MBJamshidi</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">41</td>
+<td><sub>Perth, Australia</sub></td>
+</tr>
+<tr>
+<td align="right">921</td>
 <td><a href="https://github.com/Alireza-Malekzadeh"><img src="https://avatars.githubusercontent.com/u/76087029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alireza-Malekzadeh"><b>Alireza Malekzadeh</b></a><br><sub>&#64;Alireza-Malekzadeh</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">35</td>
 <td><sub>Australia, Syndey</sub></td>
 </tr>
 <tr>
-<td align="right">921</td>
+<td align="right">922</td>
 <td><a href="https://github.com/bartreardon"><img src="https://avatars.githubusercontent.com/u/3598965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bartreardon"><b>Bart Reardon</b></a><br><sub>&#64;bartreardon</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">31</td>
 <td><sub>Canberra</sub></td>
 </tr>
 <tr>
-<td align="right">922</td>
+<td align="right">923</td>
 <td><a href="https://github.com/davmac314"><img src="https://avatars.githubusercontent.com/u/8269006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davmac314"><b>Davin McCall</b></a><br><sub>&#64;davmac314</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">17</td>
 <td><sub>Australia</sub></td>
 </tr>
 <tr>
-<td align="right">923</td>
+<td align="right">924</td>
 <td><a href="https://github.com/phocks"><img src="https://avatars.githubusercontent.com/u/437566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phocks"><b>Joshua Byrd</b></a><br><sub>&#64;phocks</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">386</td>
 <td><sub>Brisbane, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">924</td>
+<td align="right">925</td>
 <td><a href="https://github.com/geeknam"><img src="https://avatars.githubusercontent.com/u/199628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geeknam"><b>Nam Ngo</b></a><br><sub>&#64;geeknam</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">72</td>
 <td><sub>Melbourne</sub></td>
 </tr>
 <tr>
-<td align="right">925</td>
+<td align="right">926</td>
 <td><a href="https://github.com/1runeberg"><img src="https://avatars.githubusercontent.com/u/17371351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1runeberg"><b>Rune Berg</b></a><br><sub>&#64;1runeberg</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">31</td>
 <td><sub>Sydney, Austrlaia</sub></td>
 </tr>
 <tr>
-<td align="right">926</td>
+<td align="right">927</td>
 <td><a href="https://github.com/w0ng"><img src="https://avatars.githubusercontent.com/u/960708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/w0ng"><b>Andrew Wong</b></a><br><sub>&#64;w0ng</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">27</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">927</td>
+<td align="right">928</td>
 <td><a href="https://github.com/mzhaoshuai"><img src="https://avatars.githubusercontent.com/u/22476764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mzhaoshuai"><b>Shuai Zhao</b></a><br><sub>&#64;mzhaoshuai</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">7</td>
 <td><sub>Sydney</sub></td>
 </tr>
 <tr>
-<td align="right">928</td>
+<td align="right">929</td>
 <td><a href="https://github.com/NobodyXu"><img src="https://avatars.githubusercontent.com/u/30436523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NobodyXu"><b>Jiahao XU</b></a><br><sub>&#64;NobodyXu</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">171</td>
 <td><sub>Sydney/Australia</sub></td>
 </tr>
 <tr>
-<td align="right">929</td>
+<td align="right">930</td>
 <td><a href="https://github.com/0arm"><img src="https://avatars.githubusercontent.com/u/29310830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0arm"><b>0arm</b></a><br><sub>&#64;0arm</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">94</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">930</td>
+<td align="right">931</td>
 <td><a href="https://github.com/TimMoore"><img src="https://avatars.githubusercontent.com/u/44385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TimMoore"><b>Tim Marcus Moore</b></a><br><sub>&#64;TimMoore</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">32</td>
 <td><sub>Adelaide, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">931</td>
+<td align="right">932</td>
 <td><a href="https://github.com/sjpiper145"><img src="https://avatars.githubusercontent.com/u/7828884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sjpiper145"><b>Steph Piper</b></a><br><sub>&#64;sjpiper145</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">13</td>
 <td><sub>Queensland, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">932</td>
+<td align="right">933</td>
 <td><a href="https://github.com/beauwilliams"><img src="https://avatars.githubusercontent.com/u/7098556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beauwilliams"><b>Beau</b></a><br><sub>&#64;beauwilliams</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">159</td>
 <td><sub>Sydney</sub></td>
 </tr>
 <tr>
-<td align="right">933</td>
+<td align="right">934</td>
 <td><a href="https://github.com/kevinjacob2001"><img src="https://avatars.githubusercontent.com/u/62112442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinjacob2001"><b>KEVIN JACOB</b></a><br><sub>&#64;kevinjacob2001</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">99</td>
 <td><sub>Adelaide, South Australia, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">934</td>
+<td align="right">935</td>
 <td><a href="https://github.com/d11wtq"><img src="https://avatars.githubusercontent.com/u/37948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d11wtq"><b>Chris Corbyn</b></a><br><sub>&#64;d11wtq</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">92</td>
 <td><sub>Melbourne, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">935</td>
+<td align="right">936</td>
 <td><a href="https://github.com/sync"><img src="https://avatars.githubusercontent.com/u/21725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sync"><b>Anthony Mittaz</b></a><br><sub>&#64;sync</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">87</td>
 <td><sub>Melbourne, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">936</td>
+<td align="right">937</td>
 <td><a href="https://github.com/avhz"><img src="https://avatars.githubusercontent.com/u/63152017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avhz"><b>Amando</b></a><br><sub>&#64;avhz</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">72</td>
 <td><sub>Australia</sub></td>
 </tr>
 <tr>
-<td align="right">937</td>
+<td align="right">938</td>
 <td><a href="https://github.com/timchurches"><img src="https://avatars.githubusercontent.com/u/2859105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timchurches"><b>Tim Churches</b></a><br><sub>&#64;timchurches</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">45</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">938</td>
+<td align="right">939</td>
 <td><a href="https://github.com/CassiusPacheco"><img src="https://avatars.githubusercontent.com/u/662062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CassiusPacheco"><b>Cassius Pacheco</b></a><br><sub>&#64;CassiusPacheco</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">20</td>
 <td><sub>Sydney, Australia</sub></td>
-</tr>
-<tr>
-<td align="right">939</td>
-<td><a href="https://github.com/peterfinlan"><img src="https://avatars.githubusercontent.com/u/5798053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peterfinlan"><b>Peter Finlan</b></a><br><sub>&#64;peterfinlan</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">6</td>
-<td><sub>Sydney, Australia.</sub></td>
 </tr>
 <tr>
 <td align="right">940</td>
@@ -6645,59 +6645,59 @@
 </tr>
 <tr>
 <td align="right">947</td>
+<td><a href="https://github.com/peterfinlan"><img src="https://avatars.githubusercontent.com/u/5798053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peterfinlan"><b>Peter Finlan</b></a><br><sub>&#64;peterfinlan</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">6</td>
+<td><sub>Sydney, Australia.</sub></td>
+</tr>
+<tr>
+<td align="right">948</td>
 <td><a href="https://github.com/timbertson"><img src="https://avatars.githubusercontent.com/u/14172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timbertson"><b>Tim Cuthbertson</b></a><br><sub>&#64;timbertson</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">232</td>
 <td><sub>Melbourne, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">948</td>
+<td align="right">949</td>
 <td><a href="https://github.com/gsklee"><img src="https://avatars.githubusercontent.com/u/1006291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gsklee"><b>G. Kay Lee</b></a><br><sub>&#64;gsklee</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">115</td>
 <td><sub>Sydney, NSW, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">949</td>
+<td align="right">950</td>
 <td><a href="https://github.com/rabwill"><img src="https://avatars.githubusercontent.com/u/20379311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rabwill"><b>Rabia Williams</b></a><br><sub>&#64;rabwill</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">110</td>
 <td><sub>Australia</sub></td>
 </tr>
 <tr>
-<td align="right">950</td>
+<td align="right">951</td>
 <td><a href="https://github.com/jvlmdr"><img src="https://avatars.githubusercontent.com/u/224198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jvlmdr"><b>Jack Valmadre</b></a><br><sub>&#64;jvlmdr</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">82</td>
 <td><sub>Adelaide, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">951</td>
+<td align="right">952</td>
+<td><a href="https://github.com/vardius"><img src="https://avatars.githubusercontent.com/u/6569206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vardius"><b>Rafał Lorenz</b></a><br><sub>&#64;vardius</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">68</td>
+<td><sub>Sydney</sub></td>
+</tr>
+<tr>
+<td align="right">953</td>
 <td><a href="https://github.com/JavascriptMick"><img src="https://avatars.githubusercontent.com/u/905728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JavascriptMick"><b>JavascriptMick</b></a><br><sub>&#64;JavascriptMick</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">66</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">952</td>
-<td><a href="https://github.com/MBJamshidi"><img src="https://avatars.githubusercontent.com/u/65065305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MBJamshidi"><b>Behdad Jamshidi</b></a><br><sub>&#64;MBJamshidi</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">41</td>
-<td><sub>Perth, Australia</sub></td>
-</tr>
-<tr>
-<td align="right">953</td>
+<td align="right">954</td>
 <td><a href="https://github.com/floraCodes"><img src="https://avatars.githubusercontent.com/u/40923958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/floraCodes"><b>Flora</b></a><br><sub>&#64;floraCodes</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">26</td>
 <td><sub>Sydney, Australia</sub></td>
-</tr>
-<tr>
-<td align="right">954</td>
-<td><a href="https://github.com/vardius"><img src="https://avatars.githubusercontent.com/u/6569206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vardius"><b>Rafał Lorenz</b></a><br><sub>&#64;vardius</sub></td>
-<td align="right"><b>160</b></td>
-<td align="right">68</td>
-<td><sub>Sydney</sub></td>
 </tr>
 <tr>
 <td align="right">955</td>
@@ -6738,15 +6738,15 @@
 <td align="right">960</td>
 <td><a href="https://github.com/Aisuko"><img src="https://avatars.githubusercontent.com/u/8053949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aisuko"><b>Bowen Street</b></a><br><sub>&#64;Aisuko</sub></td>
 <td align="right"><b>160</b></td>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><sub>Australia</sub></td>
 </tr>
 <tr>
 <td align="right">961</td>
-<td><a href="https://github.com/C-Moir"><img src="https://avatars.githubusercontent.com/u/103167956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/C-Moir"><b>Cameron J. Moir</b></a><br><sub>&#64;C-Moir</sub></td>
+<td><a href="https://github.com/shengyufan"><img src="https://avatars.githubusercontent.com/u/31605209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shengyufan"><b>Yufan Sheng</b></a><br><sub>&#64;shengyufan</sub></td>
 <td align="right"><b>160</b></td>
-<td align="right">9</td>
-<td><sub>Brisbane, Australia</sub></td>
+<td align="right">14</td>
+<td><sub>Sydney</sub></td>
 </tr>
 <tr>
 <td align="right">962</td>
@@ -6771,255 +6771,255 @@
 </tr>
 <tr>
 <td align="right">965</td>
+<td><a href="https://github.com/bbrumm"><img src="https://avatars.githubusercontent.com/u/9577031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbrumm"><b>Ben</b></a><br><sub>&#64;bbrumm</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">25</td>
+<td><sub>Australia</sub></td>
+</tr>
+<tr>
+<td align="right">966</td>
 <td><a href="https://github.com/arobenko"><img src="https://avatars.githubusercontent.com/u/2397466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arobenko"><b>Alex Robenko</b></a><br><sub>&#64;arobenko</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">13</td>
 <td><sub>Brisbane, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">966</td>
+<td align="right">967</td>
 <td><a href="https://github.com/k4y4k"><img src="https://avatars.githubusercontent.com/u/41324271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k4y4k"><b>kayak</b></a><br><sub>&#64;k4y4k</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">5</td>
 <td><sub>Australia</sub></td>
 </tr>
 <tr>
-<td align="right">967</td>
+<td align="right">968</td>
+<td><a href="https://github.com/ahmedsalehj"><img src="https://avatars.githubusercontent.com/u/318069680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedsalehj"><b>Olivia Mitchell</b></a><br><sub>&#64;ahmedsalehj</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">2</td>
+<td><sub>Melbourne, Australia</sub></td>
+</tr>
+<tr>
+<td align="right">969</td>
 <td><a href="https://github.com/ArtemGovorov"><img src="https://avatars.githubusercontent.com/u/979966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArtemGovorov"><b>Artem Govorov</b></a><br><sub>&#64;ArtemGovorov</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">368</td>
 <td><sub>Gold Coast, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">968</td>
+<td align="right">970</td>
 <td><a href="https://github.com/simontime"><img src="https://avatars.githubusercontent.com/u/40786398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simontime"><b>Simon Aarons</b></a><br><sub>&#64;simontime</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">97</td>
 <td><sub>Melbourne, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">969</td>
+<td align="right">971</td>
 <td><a href="https://github.com/tristan-salles"><img src="https://avatars.githubusercontent.com/u/7201912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tristan-salles"><b>Tristan Salles</b></a><br><sub>&#64;tristan-salles</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">68</td>
 <td><sub>Sydney</sub></td>
 </tr>
 <tr>
-<td align="right">970</td>
+<td align="right">972</td>
 <td><a href="https://github.com/cjfields"><img src="https://avatars.githubusercontent.com/u/49265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cjfields"><b>Chris Fields</b></a><br><sub>&#64;cjfields</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">62</td>
 <td><sub>University of Illinois UC</sub></td>
 </tr>
 <tr>
-<td align="right">971</td>
-<td><a href="https://github.com/xingkongliang"><img src="https://avatars.githubusercontent.com/u/8827798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xingkongliang"><b>Jay.TL</b></a><br><sub>&#64;xingkongliang</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">58</td>
-<td><sub>Canberra</sub></td>
-</tr>
-<tr>
-<td align="right">972</td>
+<td align="right">973</td>
 <td><a href="https://github.com/KodingDev"><img src="https://avatars.githubusercontent.com/u/23714764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KodingDev"><b>Stella</b></a><br><sub>&#64;KodingDev</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">27</td>
 <td><sub>Melbourne, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">973</td>
+<td align="right">974</td>
 <td><a href="https://github.com/bizzycola"><img src="https://avatars.githubusercontent.com/u/845115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bizzycola"><b>Bizzycola</b></a><br><sub>&#64;bizzycola</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">26</td>
 <td><sub>Australia</sub></td>
 </tr>
 <tr>
-<td align="right">974</td>
-<td><a href="https://github.com/bbrumm"><img src="https://avatars.githubusercontent.com/u/9577031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbrumm"><b>Ben</b></a><br><sub>&#64;bbrumm</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">25</td>
-<td><sub>Australia</sub></td>
-</tr>
-<tr>
 <td align="right">975</td>
-<td><a href="https://github.com/shengyufan"><img src="https://avatars.githubusercontent.com/u/31605209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shengyufan"><b>Yufan Sheng</b></a><br><sub>&#64;shengyufan</sub></td>
+<td><a href="https://github.com/C-Moir"><img src="https://avatars.githubusercontent.com/u/103167956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/C-Moir"><b>Cameron J. Moir</b></a><br><sub>&#64;C-Moir</sub></td>
 <td align="right"><b>158</b></td>
-<td align="right">14</td>
-<td><sub>Sydney</sub></td>
+<td align="right">9</td>
+<td><sub>Brisbane, Australia</sub></td>
 </tr>
 <tr>
 <td align="right">976</td>
 <td><a href="https://github.com/mauriciolauffer"><img src="https://avatars.githubusercontent.com/u/443888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauriciolauffer"><b>Mauricio Lauffer</b></a><br><sub>&#64;mauriciolauffer</sub></td>
 <td align="right"><b>157</b></td>
-<td align="right">167</td>
+<td align="right">168</td>
 <td><sub>Australia</sub></td>
 </tr>
 <tr>
 <td align="right">977</td>
+<td><a href="https://github.com/henare"><img src="https://avatars.githubusercontent.com/u/48945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henare"><b>Henare Degan</b></a><br><sub>&#64;henare</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">125</td>
+<td><sub>Bellingen, Australia</sub></td>
+</tr>
+<tr>
+<td align="right">978</td>
 <td><a href="https://github.com/Vini2"><img src="https://avatars.githubusercontent.com/u/12206048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vini2"><b>Vijini Mallawaarachchi</b></a><br><sub>&#64;Vini2</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">61</td>
 <td><sub>Adelaide, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">978</td>
-<td><a href="https://github.com/honglytech"><img src="https://avatars.githubusercontent.com/u/22977709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honglytech"><b>Hong Ly</b></a><br><sub>&#64;honglytech</sub></td>
+<td align="right">979</td>
+<td><a href="https://github.com/xingkongliang"><img src="https://avatars.githubusercontent.com/u/8827798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xingkongliang"><b>Jay.TL</b></a><br><sub>&#64;xingkongliang</sub></td>
 <td align="right"><b>157</b></td>
-<td align="right">34</td>
-<td><sub>Melbourne, Victoria, Australia</sub></td>
+<td align="right">59</td>
+<td><sub>Canberra</sub></td>
 </tr>
 <tr>
-<td align="right">979</td>
+<td align="right">980</td>
+<td><a href="https://github.com/Javiko0420"><img src="https://avatars.githubusercontent.com/u/202288838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Javiko0420"><b>Javier Felipe Guerrero Zambrano</b></a><br><sub>&#64;Javiko0420</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">15</td>
+<td><sub>Brisbane - Australia</sub></td>
+</tr>
+<tr>
+<td align="right">981</td>
 <td><a href="https://github.com/jhavl"><img src="https://avatars.githubusercontent.com/u/21215791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhavl"><b>Jesse Haviland</b></a><br><sub>&#64;jhavl</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">13</td>
 <td><sub>Sydney</sub></td>
 </tr>
 <tr>
-<td align="right">980</td>
+<td align="right">982</td>
 <td><a href="https://github.com/joshgillies"><img src="https://avatars.githubusercontent.com/u/319694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshgillies"><b>Josh Gillies</b></a><br><sub>&#64;joshgillies</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">187</td>
 <td><sub>Australia</sub></td>
 </tr>
 <tr>
-<td align="right">981</td>
-<td><a href="https://github.com/henare"><img src="https://avatars.githubusercontent.com/u/48945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henare"><b>Henare Degan</b></a><br><sub>&#64;henare</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">125</td>
-<td><sub>Bellingen, Australia</sub></td>
-</tr>
-<tr>
-<td align="right">982</td>
+<td align="right">983</td>
 <td><a href="https://github.com/roblanf"><img src="https://avatars.githubusercontent.com/u/895251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roblanf"><b>roblanf</b></a><br><sub>&#64;roblanf</sub></td>
 <td align="right"><b>156</b></td>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><sub>Canberra, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">983</td>
+<td align="right">984</td>
 <td><a href="https://github.com/devlace"><img src="https://avatars.githubusercontent.com/u/5771063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devlace"><b>Lace Lofranco</b></a><br><sub>&#64;devlace</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">56</td>
 <td><sub>Australia</sub></td>
 </tr>
 <tr>
-<td align="right">984</td>
+<td align="right">985</td>
+<td><a href="https://github.com/honglytech"><img src="https://avatars.githubusercontent.com/u/22977709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honglytech"><b>Hong Ly</b></a><br><sub>&#64;honglytech</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">34</td>
+<td><sub>Melbourne, Victoria, Australia</sub></td>
+</tr>
+<tr>
+<td align="right">986</td>
 <td><a href="https://github.com/tgdwyer"><img src="https://avatars.githubusercontent.com/u/2754673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tgdwyer"><b>Tim Dwyer</b></a><br><sub>&#64;tgdwyer</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">34</td>
 <td><sub>Melbourne, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">985</td>
+<td align="right">987</td>
 <td><a href="https://github.com/TerayTech"><img src="https://avatars.githubusercontent.com/u/25795243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TerayTech"><b>Teray</b></a><br><sub>&#64;TerayTech</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">26</td>
 <td><sub>Sydney, NSW</sub></td>
 </tr>
 <tr>
-<td align="right">986</td>
+<td align="right">988</td>
 <td><a href="https://github.com/GewelsJI"><img src="https://avatars.githubusercontent.com/u/38354957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GewelsJI"><b>Daniel Ji</b></a><br><sub>&#64;GewelsJI</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">25</td>
 <td><sub>Australia Canberra</sub></td>
 </tr>
 <tr>
-<td align="right">987</td>
+<td align="right">989</td>
 <td><a href="https://github.com/NullTerminatorr"><img src="https://avatars.githubusercontent.com/u/35753575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NullTerminatorr"><b>Null</b></a><br><sub>&#64;NullTerminatorr</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">12</td>
 <td><sub>Melbourne, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">988</td>
+<td align="right">990</td>
 <td><a href="https://github.com/okeeffed"><img src="https://avatars.githubusercontent.com/u/4946487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/okeeffed"><b>Dennis O&#39;Keeffe</b></a><br><sub>&#64;okeeffed</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">245</td>
 <td><sub>Byron Bay, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">989</td>
+<td align="right">991</td>
 <td><a href="https://github.com/cerbero90"><img src="https://avatars.githubusercontent.com/u/5838106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cerbero90"><b>Andrea Marco Sartori</b></a><br><sub>&#64;cerbero90</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">62</td>
 <td><sub>Australia, Queensland, Gold Coast</sub></td>
 </tr>
 <tr>
-<td align="right">990</td>
+<td align="right">992</td>
 <td><a href="https://github.com/alisterscott"><img src="https://avatars.githubusercontent.com/u/128826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alisterscott"><b>Alister Scott</b></a><br><sub>&#64;alisterscott</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">44</td>
 <td><sub>Brisbane, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">991</td>
+<td align="right">993</td>
 <td><a href="https://github.com/cigrainger"><img src="https://avatars.githubusercontent.com/u/3984794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cigrainger"><b>Christopher Grainger</b></a><br><sub>&#64;cigrainger</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">43</td>
 <td><sub>Melbourne</sub></td>
 </tr>
 <tr>
-<td align="right">992</td>
+<td align="right">994</td>
 <td><a href="https://github.com/edge555"><img src="https://avatars.githubusercontent.com/u/38580596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edge555"><b>Shoaib Ahmed</b></a><br><sub>&#64;edge555</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">20</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
 <tr>
-<td align="right">993</td>
+<td align="right">995</td>
 <td><a href="https://github.com/KieraDOG"><img src="https://avatars.githubusercontent.com/u/6457082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KieraDOG"><b>Long Zhao</b></a><br><sub>&#64;KieraDOG</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">18</td>
 <td><sub>Melbourne AU</sub></td>
 </tr>
 <tr>
-<td align="right">994</td>
+<td align="right">996</td>
 <td><a href="https://github.com/crankyoldgit"><img src="https://avatars.githubusercontent.com/u/12723980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crankyoldgit"><b>David Conran</b></a><br><sub>&#64;crankyoldgit</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">11</td>
 <td><sub>Australia</sub></td>
 </tr>
 <tr>
-<td align="right">995</td>
-<td><a href="https://github.com/ahmedsalehj"><img src="https://avatars.githubusercontent.com/u/318069680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedsalehj"><b>Olivia Mitchell</b></a><br><sub>&#64;ahmedsalehj</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">2</td>
-<td><sub>Melbourne, Australia</sub></td>
-</tr>
-<tr>
-<td align="right">996</td>
-<td><a href="https://github.com/dahu"><img src="https://avatars.githubusercontent.com/u/284438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dahu"><b>Barry Arthur</b></a><br><sub>&#64;dahu</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">128</td>
-<td><sub>Australia</sub></td>
-</tr>
-<tr>
 <td align="right">997</td>
+<td><a href="https://github.com/jasonsreid"><img src="https://avatars.githubusercontent.com/u/142157750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasonsreid"><b>Jason Reid</b></a><br><sub>&#64;jasonsreid</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">6</td>
+<td><sub>Sydney</sub></td>
+</tr>
+<tr>
+<td align="right">998</td>
+<td><a href="https://github.com/lakithasahan"><img src="https://avatars.githubusercontent.com/u/24733068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lakithasahan"><b>Lakitha</b></a><br><sub>&#64;lakithasahan</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">114</td>
+<td><sub>Melbourne.Australia</sub></td>
+</tr>
+<tr>
+<td align="right">999</td>
 <td><a href="https://github.com/davidobrien1985"><img src="https://avatars.githubusercontent.com/u/8554521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidobrien1985"><b>David O&#39;Brien</b></a><br><sub>&#64;davidobrien1985</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">83</td>
 <td><sub>Melbourne / Australia</sub></td>
 </tr>
 <tr>
-<td align="right">998</td>
-<td><a href="https://github.com/jjw24"><img src="https://avatars.githubusercontent.com/u/26427004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jjw24"><b>Jeremy Wu</b></a><br><sub>&#64;jjw24</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">43</td>
-<td><sub>Australia</sub></td>
-</tr>
-<tr>
-<td align="right">999</td>
-<td><a href="https://github.com/fahdmirza"><img src="https://avatars.githubusercontent.com/u/28795812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fahdmirza"><b>Fahd Mirza</b></a><br><sub>&#64;fahdmirza</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">22</td>
-<td><sub>Sydney, Australia</sub></td>
-</tr>
-<tr>
 <td align="right">1000</td>
-<td><a href="https://github.com/lubos"><img src="https://avatars.githubusercontent.com/u/134051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lubos"><b>Lubos Hasko</b></a><br><sub>&#64;lubos</sub></td>
+<td><a href="https://github.com/ausbitbank"><img src="https://avatars.githubusercontent.com/u/1692203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ausbitbank"><b>AusBitBank</b></a><br><sub>&#64;ausbitbank</sub></td>
 <td align="right"><b>154</b></td>
-<td align="right">0</td>
-<td><sub>Sydney, Australia</sub></td>
+<td align="right">78</td>
+<td><sub>Brisbane, Australia</sub></td>
 </tr>
 </tbody>
 </table>
@@ -7029,7 +7029,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,481 attributed developers are tracked; the cutoff is 154 followers.
+- Organizations are excluded. 1,482 attributed developers are tracked; the cutoff is 154 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

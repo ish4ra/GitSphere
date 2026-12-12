@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **405** | 03 Dec 2026 | <a href="../../data/developers/SO.json">JSON</a> |
+| 🟡 Provisional | **405** | 04 Dec 2026 | <a href="../../data/developers/SO.json">JSON</a> |
 
 </div>
 
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/ugaazka"><img src="https://avatars.githubusercontent.com/u/135448976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ugaazka"><b>UgaaskaInTech</b></a><br><sub>&#64;ugaazka</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>163</b></td>
 <td align="right">13</td>
 <td><sub>Somalia</sub></td>
 </tr>

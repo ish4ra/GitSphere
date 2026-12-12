@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **42** | 09 Dec 2026 | <a href="../data/AZ.json">JSON</a> |
+| 🟡 Provisional | **45** | 09 Dec 2026 | <a href="../data/AZ.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/al1abb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/al1abb/invoify"><b>al1abb/invoify</b></a><br><sub>An invoice generator app built using Next.js, Typescript, and Shadcn</sub></td>
-<td align="right"><b>6,410</b></td>
-<td align="right">758</td>
+<td align="right"><b>6,408</b></td>
+<td align="right">759</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -213,23 +213,23 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Nijat-Hamid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nijat-Hamid/Debloatfy-Android_App_Debloater"><b>Nijat-Hamid/Debloatfy-Android&#95;App&#95;Debloater</b></a><br><sub>A minimalist macOS app built with SwiftUI for file transfers and app management between macOS and Android devices via A…</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/mearashadowfax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mearashadowfax/OpenStove"><b>mearashadowfax/OpenStove</b></a><br><sub>A free, community-driven platform for sharing and discovering recipes. No ads, just good food!</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">25</td>
+<td>Astro</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/BiAtoms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BiAtoms/Http.swift"><b>BiAtoms/Http.swift</b></a><br><sub>A tiny HTTP server engine written in swift.</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">8</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/mearashadowfax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mearashadowfax/OpenStove"><b>mearashadowfax/OpenStove</b></a><br><sub>A free, community-driven platform for sharing and discovering recipes. No ads, just good food!</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">25</td>
-<td>Astro</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -298,7 +298,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/TuralSuleymani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TuralSuleymani/CTeleportAssignment"><b>TuralSuleymani/CTeleportAssignment</b></a><br><sub>This repository features the project that helped me secure a relocation opportunity to the Netherlands with CTeleport!…</sub></td>
 <td align="right"><b>90</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -315,6 +315,27 @@
 <td align="right">34</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/tabibyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tabibyte/obsifetch"><b>tabibyte/obsifetch</b></a><br><sub>neofetch but for obsidian</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/kamranbekirovyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamranbekirovyz/flutter-web-portfolio"><b>kamranbekirovyz/flutter-web-portfolio</b></a><br><sub>🕸 Flutter WEB Portfolio: responsive layout, comment-rich codebase.</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">21</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/tamerlankayak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tamerlankayak/SpeedTestCompose"><b>tamerlankayak/SpeedTestCompose</b></a><br><sub>Introducing a sleek and modern curved progress bar built with Jetpack Compose. This animatable display of speed is perf…</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">9</td>
+<td>Kotlin</td>
+</tr>
 </tbody>
 </table>
 
@@ -323,7 +344,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 86 stars; 42 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 79 stars; 45 attributed candidates are tracked.
 - 3 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

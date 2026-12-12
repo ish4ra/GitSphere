@@ -58,17 +58,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/xeno3dev"><img src="https://avatars.githubusercontent.com/u/247420497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeno3dev"><b>Aylon Johnson</b></a><br><sub>&#64;xeno3dev</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">15</td>
+<td><sub>Dominica</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/AdrielMinyety"><img src="https://avatars.githubusercontent.com/u/44579415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdrielMinyety"><b>Adriel Minyety Gonzalez</b></a><br><sub>&#64;AdrielMinyety</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">24</td>
 <td><sub>República Dominica/ Santo Domingo</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/xeno3dev"><img src="https://avatars.githubusercontent.com/u/247420497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeno3dev"><b>Aylon Johnson</b></a><br><sub>&#64;xeno3dev</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">15</td>
-<td><sub>Dominica</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>

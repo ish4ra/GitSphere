@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 08 Dec 2026 | <a href="../data/KY.json">JSON</a> |
+| 🟡 Provisional | **32** | 09 Dec 2026 | <a href="../data/KY.json">JSON</a> |
 
 </div>
 
@@ -163,22 +163,22 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/smart_contracts"><b>gitcoinco/smart&#95;contracts</b></a> <sub>archived</sub><br><sub>Push Open Source Forward.</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">36</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><img src="https://github.com/worldwide-asset-exchange.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worldwide-asset-exchange/waxjs"><b>worldwide-asset-exchange/waxjs</b></a><br><sub>Javascript API for integration with the WAX Cloud Wallet.</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">93</td>
 <td>TypeScript</td>
 </tr>
 <tr>
+<td align="right">22</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/smart_contracts"><b>gitcoinco/smart&#95;contracts</b></a> <sub>archived</sub><br><sub>Push Open Source Forward.</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">36</td>
+<td>JavaScript</td>
+</tr>
+<tr>
 <td align="right">23</td>
 <td><img src="https://github.com/worldwide-asset-exchange.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worldwide-asset-exchange/wax-blockchain-legacy"><b>worldwide-asset-exchange/wax-blockchain-legacy</b></a><br><sub>Worldwide Asset eXchange (WAX/wax.io) is an eos compatible blockchain and protocol token designed to make e-commerce tr…</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">44</td>
 <td>C++</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **89** | 08 Dec 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **90** | 09 Dec 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/eythaann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eythaann/Seelen-UI"><b>eythaann/Seelen-UI</b></a><br><sub>The Fully Customizable Desktop Environment for Windows 10/11.</sub></td>
-<td align="right"><b>18,868</b></td>
-<td align="right">708</td>
+<td align="right"><b>18,924</b></td>
+<td align="right">712</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/laravel-eloquent-state-machines"><b>asantibanez/laravel-eloquent-state-machines</b></a><br><sub>State Machines for your Laravel Eloquent models</sub></td>
-<td align="right"><b>566</b></td>
+<td align="right"><b>565</b></td>
 <td align="right">75</td>
 <td>PHP</td>
 </tr>
@@ -136,14 +136,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/DevCoreXOfficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevCoreXOfficial/core-termux"><b>DevCoreXOfficial/core-termux</b></a><br><sub>Turn Termux into a complete development workstation with AI coding agents, a modern code editor, databases, automation,…</sub></td>
-<td align="right"><b>540</b></td>
-<td align="right">73</td>
+<td align="right"><b>539</b></td>
+<td align="right">72</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/r1vs3c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r1vs3c/auto-bspwm"><b>r1vs3c/auto-bspwm</b></a><br><sub>Bash script that automates the setup of a professional hacking environment for Kali Linux using the tiled window manage…</sub></td>
-<td align="right"><b>532</b></td>
+<td align="right"><b>533</b></td>
 <td align="right">78</td>
 <td>Shell</td>
 </tr>
@@ -438,7 +438,7 @@
 <td align="right">60</td>
 <td><img src="https://github.com/mikehardy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikehardy/buildcache-action"><b>mikehardy/buildcache-action</b></a> <sub>archived</sub><br><sub>GitHub Action to install and configure buildcache for faster compilation</sub></td>
 <td align="right"><b>127</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -570,8 +570,8 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/portal-root-kiosk-satellite"><b>jxlarrea/portal-root-kiosk-satellite</b></a><br><sub>Root and provisioning for Meta Portal devices for optimal use with Kiosk Satellite.</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">18</td>
+<td align="right"><b>94</b></td>
+<td align="right">21</td>
 <td>C</td>
 </tr>
 <tr>
@@ -644,6 +644,13 @@
 <td align="right">8</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/wachin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wachin/wps-office-all-mui-win-language"><b>wachin/wps-office-all-mui-win-language</b></a><br><sub>MUI (Multilingual User Interface) &amp; Dict (Spell Check Dictionary) WPS Office Linux</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">20</td>
+<td>HTML</td>
+</tr>
 </tbody>
 </table>
 
@@ -652,8 +659,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 81 stars; 89 attributed candidates are tracked.
-- 1 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 80 stars; 90 attributed candidates are tracked.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

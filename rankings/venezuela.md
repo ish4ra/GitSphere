@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **63** | 08 Dec 2026 | <a href="../data/VE.json">JSON</a> |
+| 🟡 Provisional | **64** | 09 Dec 2026 | <a href="../data/VE.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/lusaxweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusaxweb/vuesax"><b>lusaxweb/vuesax</b></a><br><sub>New Framework Components for Vue.js 2</sub></td>
-<td align="right"><b>5,563</b></td>
+<td align="right"><b>5,562</b></td>
 <td align="right">710</td>
 <td>Vue</td>
 </tr>
@@ -462,6 +462,13 @@
 <td align="right">5</td>
 <td>Rust</td>
 </tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/gabrielelpidio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabrielelpidio/next-infinite-scroll-server-actions"><b>gabrielelpidio/next-infinite-scroll-server-actions</b></a><br><sub>An infinite scroll example with Next.js, server actions and RSC (React Server Components)</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">8</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -470,7 +477,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 81 stars; 63 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 79 stars; 64 attributed candidates are tracked.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 09 Dec 2026 | <a href="../data/CD.json">JSON</a> |
+| 🟡 Provisional | **13** | 09 Dec 2026 | <a href="../data/CD.json">JSON</a> |
 
 </div>
 
@@ -105,6 +105,13 @@
 <td align="right">12</td>
 <td>Kotlin</td>
 </tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/rick-lzr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rick-lzr/yiban_Automation_tool"><b>rick-lzr/yiban&#95;Automation&#95;tool</b></a><br><sub>python刷易班EGPA。含刷易班EGPA release版本。无需登陆！只需填写数据。</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">10</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -113,7 +120,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 82 stars; 12 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 79 stars; 13 attributed candidates are tracked.
 - **Location discovery:** term 7 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

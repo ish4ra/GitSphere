@@ -86,7 +86,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/somastllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somastllc/nlp-for-machine-learning-bootcamp"><b>somastllc/nlp-for-machine-learning-bootcamp</b></a><br><sub>NLP for Machine Learning Bootcamp.</sub></td>
+<td><img src="https://github.com/somastllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somastllc/nov-nlp-for-machine-learning-bootcamp"><b>somastllc/nov-nlp-for-machine-learning-bootcamp</b></a><br><sub>NLP for Machine Learning Bootcamp.</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">65</td>
 <td>Python</td>

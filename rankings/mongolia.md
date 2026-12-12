@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 08 Dec 2026 | <a href="../data/MN.json">JSON</a> |
+| 🟡 Provisional | **14** | 09 Dec 2026 | <a href="../data/MN.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/flow-mn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flow-mn/flow"><b>flow-mn/flow</b></a><br><sub>A personal finance tracker app built with love, and Flutter</sub></td>
-<td align="right"><b>527</b></td>
+<td align="right"><b>530</b></td>
 <td align="right">79</td>
 <td>Dart</td>
 </tr>
@@ -112,6 +112,13 @@
 <td align="right">44</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/memorize"><b>tortuvshin/memorize</b></a> <sub>archived</sub><br><sub>:rocket: Japanese-English-Mongolian dictionary. It lets you find words, kanji and more quickly and easily</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">19</td>
+<td>Java</td>
+</tr>
 </tbody>
 </table>
 
@@ -120,7 +127,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 94 stars; 13 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 80 stars; 14 attributed candidates are tracked.
 - 15 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

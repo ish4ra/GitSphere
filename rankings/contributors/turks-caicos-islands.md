@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 04 Dec 2026 | <a href="../../data/contributors/TC.json">JSON</a> |
+| 🟡 Provisional | **10** | 05 Dec 2026 | <a href="../../data/contributors/TC.json">JSON</a> |
 
 </div>
 

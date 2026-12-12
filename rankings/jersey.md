@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 09 Dec 2026 | <a href="../data/JE.json">JSON</a> |
+| 🟡 Provisional | **12** | 10 Dec 2026 | <a href="../data/JE.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/structurizr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/structurizr/structurizr"><b>structurizr/structurizr</b></a><br><sub>Structurizr is a &quot;models as code&quot; tool designed for the C4 model.</sub></td>
-<td align="right"><b>597</b></td>
+<td align="right"><b>605</b></td>
 <td align="right">84</td>
 <td>Java</td>
 </tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/TafadzwaD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TafadzwaD/artistaa-whatsapp-chatbot"><b>TafadzwaD/artistaa-whatsapp-chatbot</b></a></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>

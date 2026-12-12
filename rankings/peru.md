@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/hpneo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hpneo/gmaps"><b>hpneo/gmaps</b></a> <sub>archived</sub><br><sub>the easiest way to use Google Maps</sub></td>
-<td align="right"><b>6,961</b></td>
+<td align="right"><b>6,960</b></td>
 <td align="right">1,232</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/alainm23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alainm23/planify"><b>alainm23/planify</b></a><br><sub>Task manager with Todoist, Nextcloud &amp; CalDAV support designed for GNOME</sub></td>
-<td align="right"><b>5,842</b></td>
+<td align="right"><b>5,847</b></td>
 <td align="right">355</td>
 <td>Vala</td>
 </tr>
@@ -191,17 +191,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/Aura"><b>CristianOlivera1/Aura</b></a><br><sub>Ambient UI gradients built with layered CSS blend modes. Backgrounds that feel like light.</sub></td>
+<td align="right"><b>576</b></td>
+<td align="right">37</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/saintplay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saintplay/vue-swatches"><b>saintplay/vue-swatches</b></a><br><sub>:art: Help the user picking beautiful colors!</sub></td>
 <td align="right"><b>565</b></td>
 <td align="right">52</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/Aura"><b>CristianOlivera1/Aura</b></a><br><sub>Ambient UI gradients built with layered CSS blend modes. Backgrounds that feel like light.</sub></td>
-<td align="right"><b>559</b></td>
-<td align="right">36</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">27</td>

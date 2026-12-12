@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **443** | 03 Dec 2026 | <a href="../../data/developers/KP.json">JSON</a> |
+| 🟡 Provisional | **443** | 04 Dec 2026 | <a href="../../data/developers/KP.json">JSON</a> |
 
 </div>
 

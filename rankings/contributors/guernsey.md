@@ -151,6 +151,24 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/Geelhem"><img src="https://avatars.githubusercontent.com/u/63026023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geelhem"><b>Geelhem</b></a><br><sub>&#64;Geelhem · 0 followers</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">14</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/marcwinn76"><img src="https://avatars.githubusercontent.com/u/63457505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcwinn76"><b>Marc Winn</b></a><br><sub>&#64;marcwinn76 · 0 followers</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">9</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/NoobleMcScrunchkin"><img src="https://avatars.githubusercontent.com/u/23063024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NoobleMcScrunchkin"><b>Riley Aslett</b></a><br><sub>&#64;NoobleMcScrunchkin · 0 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">16</td>
@@ -159,7 +177,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">18</td>
 <td><a href="https://github.com/nick-vermeulen"><img src="https://avatars.githubusercontent.com/u/26499619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nick-vermeulen"><b>Nick</b></a><br><sub>&#64;nick-vermeulen · 5 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">15</td>
@@ -168,29 +186,11 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><a href="https://github.com/marcwinn76"><img src="https://avatars.githubusercontent.com/u/63457505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcwinn76"><b>Marc Winn</b></a><br><sub>&#64;marcwinn76 · 0 followers</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">8</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/thisismud"><img src="https://avatars.githubusercontent.com/u/1724423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thisismud"><b>Benjamin Wells</b></a><br><sub>&#64;thisismud · 0 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">17</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/Geelhem"><img src="https://avatars.githubusercontent.com/u/63026023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geelhem"><b>Geelhem</b></a><br><sub>&#64;Geelhem · 0 followers</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">13</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -483,7 +483,7 @@
 - **Measured:** 149 of 149 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 15 of 24 in round 1.
+- **Location discovery:** term 18 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

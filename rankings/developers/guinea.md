@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/NoxCoreDev"><img src="https://avatars.githubusercontent.com/u/314329191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NoxCoreDev"><b>NOX CORE DEV</b></a><br><sub>&#64;NoxCoreDev</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">9</td>
+<td align="right"><b>73</b></td>
+<td align="right">11</td>
 <td><sub>GUINEA</sub></td>
 </tr>
 <tr>
@@ -121,17 +121,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/mrrootc"><img src="https://avatars.githubusercontent.com/u/113844422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrrootc"><b>Abdoulaye Camara</b></a><br><sub>&#64;mrrootc</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">34</td>
+<td><sub>Guinea, Conakry</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/nlbkc2025-cell"><img src="https://avatars.githubusercontent.com/u/247511079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nlbkc2025-cell"><b>Nabybk</b></a><br><sub>&#64;nlbkc2025-cell</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">2</td>
 <td><sub>Conakry</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/mrrootc"><img src="https://avatars.githubusercontent.com/u/113844422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrrootc"><b>Abdoulaye Camara</b></a><br><sub>&#64;mrrootc</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">34</td>
-<td><sub>Guinea, Conakry</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/mamadou6c"><img src="https://avatars.githubusercontent.com/u/154639855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamadou6c"><b>Mamadou</b></a><br><sub>&#64;mamadou6c</sub></td>
-<td align="right"><b>18</b></td>
+<td align="right"><b>17</b></td>
 <td align="right">19</td>
 <td><sub>Guinea</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/sudomarc"><img src="https://avatars.githubusercontent.com/u/177128114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudomarc"><b>marco&#95;</b></a><br><sub>&#64;sudomarc</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">19</td>
+<td align="right">16</td>
 <td><sub>Conakry, Guinea</sub></td>
 </tr>
 <tr>
@@ -506,17 +506,17 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/gideonzozingao"><img src="https://avatars.githubusercontent.com/u/126525621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gideonzozingao"><b>Gideon Zozingao</b></a><br><sub>&#64;gideonzozingao</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">38</td>
-<td><sub>Port Moresby Papua New Guinea</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/Al95-diallo"><img src="https://avatars.githubusercontent.com/u/62615613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Al95-diallo"><b>Alpha yaghouba Diallo</b></a><br><sub>&#64;Al95-diallo</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">37</td>
 <td><sub>conakry</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/gideonzozingao"><img src="https://avatars.githubusercontent.com/u/126525621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gideonzozingao"><b>Gideon Zozingao</b></a><br><sub>&#64;gideonzozingao</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">37</td>
+<td><sub>Port Moresby Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -765,31 +765,31 @@
 </tr>
 <tr>
 <td align="right">107</td>
+<td><a href="https://github.com/baldemamadoudioulde"><img src="https://avatars.githubusercontent.com/u/92412956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baldemamadoudioulde"><b>MAMADOU DJOULDE BALDE</b></a><br><sub>&#64;baldemamadoudioulde</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">8</td>
+<td><sub>Guinea conakry</sub></td>
+</tr>
+<tr>
+<td align="right">108</td>
 <td><a href="https://github.com/ismaelbalde009"><img src="https://avatars.githubusercontent.com/u/179065456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismaelbalde009"><b>Ismael09</b></a><br><sub>&#64;ismaelbalde009</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Conakry, Guinée</sub></td>
 </tr>
 <tr>
-<td align="right">108</td>
+<td align="right">109</td>
 <td><a href="https://github.com/manke012"><img src="https://avatars.githubusercontent.com/u/160643342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manke012"><b>Manké KANTE</b></a><br><sub>&#64;manke012</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>CONAKRY</sub></td>
 </tr>
 <tr>
-<td align="right">109</td>
+<td align="right">110</td>
 <td><a href="https://github.com/PaulFata"><img src="https://avatars.githubusercontent.com/u/81243179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulFata"><b>Paul Fata</b></a><br><sub>&#64;PaulFata</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Conakry</sub></td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/baldemamadoudioulde"><img src="https://avatars.githubusercontent.com/u/92412956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baldemamadoudioulde"><b>MAMADOU DJOULDE BALDE</b></a><br><sub>&#64;baldemamadoudioulde</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">7</td>
-<td><sub>Guinea conakry</sub></td>
 </tr>
 <tr>
 <td align="right">111</td>
@@ -1423,108 +1423,108 @@
 </tr>
 <tr>
 <td align="right">201</td>
+<td><a href="https://github.com/RicardoArg23"><img src="https://avatars.githubusercontent.com/u/225073532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RicardoArg23"><b>Lord Ricardo Corazon de Leon</b></a><br><sub>&#64;RicardoArg23</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">3</td>
+<td><sub>papua vieja guinea</sub></td>
+</tr>
+<tr>
+<td align="right">202</td>
 <td><a href="https://github.com/tmohbeyla"><img src="https://avatars.githubusercontent.com/u/61548889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmohbeyla"><b>Mohamed TOURE</b></a><br><sub>&#64;tmohbeyla</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">202</td>
+<td align="right">203</td>
 <td><a href="https://github.com/a1bah"><img src="https://avatars.githubusercontent.com/u/58641467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a1bah"><b>Abdoulaye Bah</b></a><br><sub>&#64;a1bah</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Conakry, Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">203</td>
+<td align="right">204</td>
 <td><a href="https://github.com/Ami-Aicha"><img src="https://avatars.githubusercontent.com/u/10177858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ami-Aicha"><b>Ami-Aicha</b></a><br><sub>&#64;Ami-Aicha</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Conakry Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">204</td>
+<td align="right">205</td>
 <td><a href="https://github.com/Balymtech"><img src="https://avatars.githubusercontent.com/u/167348195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Balymtech"><b>thierno boubacar bah</b></a><br><sub>&#64;Balymtech</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Guinée/Conakry</sub></td>
 </tr>
 <tr>
-<td align="right">205</td>
+<td align="right">206</td>
 <td><a href="https://github.com/DiabySoryIb"><img src="https://avatars.githubusercontent.com/u/30553125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiabySoryIb"><b>Ib Sory</b></a><br><sub>&#64;DiabySoryIb</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">206</td>
+<td align="right">207</td>
 <td><a href="https://github.com/diallo100"><img src="https://avatars.githubusercontent.com/u/170823414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diallo100"><b>Barry Mariama Djelo</b></a><br><sub>&#64;diallo100</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Guinée / Conakry</sub></td>
 </tr>
 <tr>
-<td align="right">207</td>
+<td align="right">208</td>
 <td><a href="https://github.com/ebiossogn"><img src="https://avatars.githubusercontent.com/u/277988474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebiossogn"><b>Christ Just TANGBE</b></a><br><sub>&#64;ebiossogn</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Conakry, Guinée</sub></td>
 </tr>
 <tr>
-<td align="right">208</td>
+<td align="right">209</td>
 <td><a href="https://github.com/gnaya"><img src="https://avatars.githubusercontent.com/u/21961825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gnaya"><b>Malick SAMOURA</b></a><br><sub>&#64;gnaya</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Conakry</sub></td>
 </tr>
 <tr>
-<td align="right">209</td>
+<td align="right">210</td>
 <td><a href="https://github.com/gzdev224"><img src="https://avatars.githubusercontent.com/u/58894946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gzdev224"><b>GROUPE SKF SARL</b></a><br><sub>&#64;gzdev224</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>GUINEE CONAKRY</sub></td>
 </tr>
 <tr>
-<td align="right">210</td>
+<td align="right">211</td>
 <td><a href="https://github.com/Ismaelttus"><img src="https://avatars.githubusercontent.com/u/167319714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ismaelttus"><b>CAMARA</b></a><br><sub>&#64;Ismaelttus</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Conakry</sub></td>
 </tr>
 <tr>
-<td align="right">211</td>
+<td align="right">212</td>
 <td><a href="https://github.com/KMAHLITE"><img src="https://avatars.githubusercontent.com/u/172390875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KMAHLITE"><b>Aboubacar Fabou Camara</b></a><br><sub>&#64;KMAHLITE</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Conakry</sub></td>
 </tr>
 <tr>
-<td align="right">212</td>
+<td align="right">213</td>
 <td><a href="https://github.com/Kotoein"><img src="https://avatars.githubusercontent.com/u/167364608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kotoein"><b>Abdoulaye Younoussa DIALLO</b></a><br><sub>&#64;Kotoein</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Conakry</sub></td>
 </tr>
 <tr>
-<td align="right">213</td>
+<td align="right">214</td>
 <td><a href="https://github.com/Mansadiallo"><img src="https://avatars.githubusercontent.com/u/281446028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mansadiallo"><b>EcoVigil</b></a><br><sub>&#64;Mansadiallo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Conakry</sub></td>
 </tr>
 <tr>
-<td align="right">214</td>
+<td align="right">215</td>
 <td><a href="https://github.com/matroud"><img src="https://avatars.githubusercontent.com/u/24386475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matroud"><b>matroud</b></a><br><sub>&#64;matroud</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>conakry</sub></td>
-</tr>
-<tr>
-<td align="right">215</td>
-<td><a href="https://github.com/RicardoArg23"><img src="https://avatars.githubusercontent.com/u/225073532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RicardoArg23"><b>Lord Ricardo Corazon de Leon</b></a><br><sub>&#64;RicardoArg23</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>papua vieja guinea</sub></td>
 </tr>
 <tr>
 <td align="right">216</td>
@@ -2823,7 +2823,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 399 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 11 of 76 in round 1.
+- **Location discovery:** term 0 of 76 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

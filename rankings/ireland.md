@@ -24,70 +24,70 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/MunGell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MunGell/awesome-for-beginners"><b>MunGell/awesome-for-beginners</b></a><br><sub>A list of awesome beginners-friendly projects.</sub></td>
-<td align="right"><b>92,245</b></td>
-<td align="right">8,103</td>
+<td align="right"><b>92,341</b></td>
+<td align="right">8,098</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/tashfeenahmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tashfeenahmed/freellmapi"><b>tashfeenahmed/freellmapi</b></a><br><sub>10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any…</sub></td>
-<td align="right"><b>63,651</b></td>
-<td align="right">9,427</td>
+<td align="right"><b>64,624</b></td>
+<td align="right">9,651</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/rufus"><b>pbatard/rufus</b></a><br><sub>The Reliable USB Formatting Utility</sub></td>
-<td align="right"><b>38,629</b></td>
-<td align="right">3,218</td>
+<td align="right"><b>38,657</b></td>
+<td align="right">3,222</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/usablica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usablica/intro.js"><b>usablica/intro.js</b></a><br><sub>Lightweight, user-friendly onboarding tour library</sub></td>
-<td align="right"><b>23,459</b></td>
-<td align="right">2,539</td>
+<td align="right"><b>23,464</b></td>
+<td align="right">2,540</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/mongoose"><b>cesanta/mongoose</b></a><br><sub>Embedded web server, with TCP/IP network stack, MQTT and Websocket</sub></td>
-<td align="right"><b>13,171</b></td>
-<td align="right">2,958</td>
+<td align="right"><b>13,179</b></td>
+<td align="right">2,956</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ttroy50.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ttroy50/cmake-examples"><b>ttroy50/cmake-examples</b></a><br><sub>Useful CMake Examples</sub></td>
 <td align="right"><b>13,075</b></td>
-<td align="right">2,505</td>
+<td align="right">2,503</td>
 <td>CMake</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/inversify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversify/InversifyJS"><b>inversify/InversifyJS</b></a><br><sub>Powerful and lightweight inversion of control container. Moved to https://github.com/inversify/monorepo</sub></td>
-<td align="right"><b>12,038</b></td>
-<td align="right">707</td>
+<td align="right"><b>12,039</b></td>
+<td align="right">706</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/flasky"><b>miguelgrinberg/flasky</b></a><br><sub>Companion code to my O&#39;Reilly book &quot;Flask Web Development&quot;, second edition.</sub></td>
-<td align="right"><b>8,723</b></td>
-<td align="right">4,245</td>
+<td align="right"><b>8,722</b></td>
+<td align="right">4,242</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/garmeeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garmeeh/next-seo"><b>garmeeh/next-seo</b></a><br><sub>Next SEO is a plug in that makes managing your SEO easier in Next.js projects.</sub></td>
-<td align="right"><b>8,550</b></td>
-<td align="right">467</td>
+<td align="right"><b>8,549</b></td>
+<td align="right">466</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/goenning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goenning/google-indexing-script"><b>goenning/google-indexing-script</b></a><br><sub>Script to get your site indexed on Google in less than 48 hours</sub></td>
-<td align="right"><b>7,722</b></td>
+<td align="right"><b>7,723</b></td>
 <td align="right">552</td>
 <td>TypeScript</td>
 </tr>
@@ -101,35 +101,35 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/techfort.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techfort/LokiJS"><b>techfort/LokiJS</b></a><br><sub>javascript embeddable / in-memory database</sub></td>
-<td align="right"><b>6,816</b></td>
+<td align="right"><b>6,815</b></td>
 <td align="right">476</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/arp242.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arp242/goatcounter"><b>arp242/goatcounter</b></a><br><sub>Easy web analytics. No tracking of personal data.</sub></td>
-<td align="right"><b>6,235</b></td>
+<td align="right"><b>6,243</b></td>
 <td align="right">287</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/Flask-SocketIO"><b>miguelgrinberg/Flask-SocketIO</b></a><br><sub>Socket.IO integration for Flask applications.</sub></td>
-<td align="right"><b>5,503</b></td>
-<td align="right">900</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><img src="https://github.com/Tapadoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tapadoo/Alerter"><b>Tapadoo/Alerter</b></a><br><sub>An Android Alerting Library</sub></td>
-<td align="right"><b>5,503</b></td>
+<td align="right"><b>5,504</b></td>
 <td align="right">625</td>
 <td>Kotlin</td>
 </tr>
 <tr>
+<td align="right">15</td>
+<td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/Flask-SocketIO"><b>miguelgrinberg/Flask-SocketIO</b></a><br><sub>Socket.IO integration for Flask applications.</sub></td>
+<td align="right"><b>5,503</b></td>
+<td align="right">899</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">16</td>
 <td><img src="https://github.com/butlerx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/butlerx/wetty"><b>butlerx/wetty</b></a><br><sub>Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)</sub></td>
-<td align="right"><b>5,494</b></td>
+<td align="right"><b>5,495</b></td>
 <td align="right">772</td>
 <td>TypeScript</td>
 </tr>

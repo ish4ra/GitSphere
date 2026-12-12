@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 08 Dec 2026 | <a href="../data/PY.json">JSON</a> |
+| 🟡 Provisional | **38** | 09 Dec 2026 | <a href="../data/PY.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/PavelDoGreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PavelDoGreat/WebGL-Fluid-Simulation"><b>PavelDoGreat/WebGL-Fluid-Simulation</b></a><br><sub>Play with fluids in your browser (works even on mobile)</sub></td>
-<td align="right"><b>17,006</b></td>
-<td align="right">1,942</td>
+<td align="right"><b>17,014</b></td>
+<td align="right">1,944</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Karlheinzniebuhr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karlheinzniebuhr/LiquidityMapperFast"><b>Karlheinzniebuhr/LiquidityMapperFast</b></a><br><sub>Free, open-source live liquidity heatmap, order book and footprint for Bitcoin and ~150 coins across 11 spot and perpet…</sub></td>
-<td align="right"><b>176</b></td>
+<td align="right"><b>178</b></td>
 <td align="right">87</td>
 <td>TypeScript</td>
 </tr>
@@ -259,6 +259,34 @@
 <td align="right">12</td>
 <td>Zig</td>
 </tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/mathiasgrimm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathiasgrimm/laravel-env-validator"><b>mathiasgrimm/laravel-env-validator</b></a><br><sub>Laravel Env Validator</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">4</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/matiasinsaurralde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasinsaurralde/go-wasm3"><b>matiasinsaurralde/go-wasm3</b></a><br><sub>Golang wrapper for WASM3 (https://github.com/wasm3/wasm3)</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">9</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/ARYA-mgc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ARYA-mgc/NavCore-Pixhawk"><b>ARYA-mgc/NavCore-Pixhawk</b></a><br><sub>The estimated navigation solution is published to ArduPilot through the MAVLink External Navigation interface (VISION&#95;P…</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">6</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/Karlheinzniebuhr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karlheinzniebuhr/pythonbenchmark"><b>Karlheinzniebuhr/pythonbenchmark</b></a><br><sub>A simple Python Benchmark Library</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
 </tbody>
 </table>
 
@@ -267,7 +295,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 84 stars; 34 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 80 stars; 38 attributed candidates are tracked.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

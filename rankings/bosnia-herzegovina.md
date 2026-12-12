@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **84** | 08 Dec 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **85** | 09 Dec 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/adnanh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanh/webhook"><b>adnanh/webhook</b></a><br><sub>webhook is a lightweight incoming webhook server to run shell commands</sub></td>
-<td align="right"><b>12,255</b></td>
-<td align="right">887</td>
+<td align="right"><b>12,265</b></td>
+<td align="right">888</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/inputsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inputsh/awesome-linux"><b>inputsh/awesome-linux</b></a> <sub>archived</sub><br><sub>:penguin: A list of awesome projects and resources that make Linux even more awesome. :penguin:</sub></td>
-<td align="right"><b>5,226</b></td>
+<td align="right"><b>5,228</b></td>
 <td align="right">425</td>
 <td>—</td>
 </tr>
@@ -172,7 +172,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/vladotesanovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladotesanovic/angular2-express-starter"><b>vladotesanovic/angular2-express-starter</b></a><br><sub>Angular 8 and Express :family: ( Heroku ready )</sub></td>
 <td align="right"><b>535</b></td>
-<td align="right">226</td>
+<td align="right">227</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -394,17 +394,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/adnanrahic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanrahic/a-crash-course-on-serverless-auth"><b>adnanrahic/a-crash-course-on-serverless-auth</b></a><br><sub>A short and easy boilerplate showcasing JWT auth with Nodejs, the Serverless framework, MongoDB and AWS Lambda.</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">38</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/xiprox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiprox/SimpleRatingView"><b>xiprox/SimpleRatingView</b></a><br><sub>A rating toggle for Android which switches between 3 rating levels: positive, neutral, and negative.</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">27</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><img src="https://github.com/adnanrahic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanrahic/a-crash-course-on-serverless-auth"><b>adnanrahic/a-crash-course-on-serverless-auth</b></a><br><sub>A short and easy boilerplate showcasing JWT auth with Nodejs, the Serverless framework, MongoDB and AWS Lambda.</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">38</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -609,6 +609,13 @@
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/vernes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vernes/YiiMailer"><b>vernes/YiiMailer</b></a><br><sub>Yii extension for sending emails with layouts using PHPMailer</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">36</td>
+<td>PHP</td>
+</tr>
 </tbody>
 </table>
 
@@ -617,7 +624,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 82 stars; 84 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 80 stars; 85 attributed candidates are tracked.
 - 1 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

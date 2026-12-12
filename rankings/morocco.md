@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 09 Dec 2026 | <a href="../data/MA.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/MA.json">JSON</a> |
 
 </div>
 
@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/NawfalMotii79.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NawfalMotii79/PLFM_RADAR"><b>NawfalMotii79/PLFM&#95;RADAR</b></a><br><sub>Open-source, low-cost 10.5 GHz PLFM phased array RADAR system</sub></td>
-<td align="right"><b>27,620</b></td>
-<td align="right">6,173</td>
+<td align="right"><b>27,645</b></td>
+<td align="right">6,171</td>
 <td>PLSQL</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/benweet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benweet/stackedit"><b>benweet/stackedit</b></a><br><sub>In-browser Markdown editor</sub></td>
-<td align="right"><b>23,115</b></td>
-<td align="right">2,815</td>
+<td align="right"><b>23,119</b></td>
+<td align="right">2,817</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Abdenasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdenasser/neohtop"><b>Abdenasser/neohtop</b></a><br><sub>💪🏻 Blazing-fast system monitoring for your desktop (built with Rust, Tauri &amp; Svelte)</sub></td>
-<td align="right"><b>9,614</b></td>
-<td align="right">323</td>
+<td align="right"><b>9,624</b></td>
+<td align="right">324</td>
 <td>Svelte</td>
 </tr>
 <tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/elhizazi1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhizazi1/ShizuCoreFetch"><b>elhizazi1/ShizuCoreFetch</b></a><br><sub>An advanced centralized platform for fetching and managing applications requiring core permissions.</sub></td>
-<td align="right"><b>584</b></td>
+<td align="right"><b>586</b></td>
 <td align="right">11</td>
 <td>Kotlin</td>
 </tr>
@@ -641,7 +641,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/medbounaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medbounaga/deftERP"><b>medbounaga/deftERP</b></a><br><sub>deftERP - Jakarta EE Web Profile (Java EE 7 : JSF, JPA, EJB, CDI, Bean Validation)</sub></td>
 <td align="right"><b>234</b></td>
-<td align="right">122</td>
+<td align="right">121</td>
 <td>HTML</td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **42** | 08 Dec 2026 | <a href="../data/LB.json">JSON</a> |
+| 🟡 Provisional | **43** | 09 Dec 2026 | <a href="../data/LB.json">JSON</a> |
 
 </div>
 
@@ -128,24 +128,24 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><img src="https://github.com/1homsi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1homsi/thehumanbox"><b>1homsi/thehumanbox</b></a><br><sub>Civilization sandbox. Tribes invent their own languages, cultures and wars, from the stone age to computers. Built in R…</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">18</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><img src="https://github.com/jihadkhawaja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jihadkhawaja/Egroo"><b>jihadkhawaja/Egroo</b></a><br><sub>A refined social platform for humans and AI agents. Private by default. Yours by design.</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">31</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><img src="https://github.com/omarchouman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarchouman/lara-util-x"><b>omarchouman/lara-util-x</b></a><br><sub>Lightweight Laravel utility package that provides helpful tools and shortcuts to speed up development and simplify comm…</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">6</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><img src="https://github.com/1homsi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1homsi/thehumanbox"><b>1homsi/thehumanbox</b></a><br><sub>Civilization sandbox. Tribes invent their own languages, cultures and wars, from the stone age to computers. Built in R…</sub></td>
-<td align="right"><b>169</b></td>
-<td align="right">15</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -254,17 +254,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/YasserShkeir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserShkeir/django-smart-ratelimit"><b>YasserShkeir/django-smart-ratelimit</b></a><br><sub>A flexible and efficient rate limiting library for Django applications</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">5</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/shahednasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahednasser/quran-extension"><b>shahednasser/quran-extension</b></a><br><sub>Replace the new tab page with Quran verses and beautiful nature pictures.</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">20</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><img src="https://github.com/YasserShkeir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserShkeir/django-smart-ratelimit"><b>YasserShkeir/django-smart-ratelimit</b></a><br><sub>A flexible and efficient rate limiting library for Django applications</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">5</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -315,6 +315,13 @@
 <td align="right">10</td>
 <td>Swift</td>
 </tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/Mahmoud7Osman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmoud7Osman/rlpclib"><b>Mahmoud7Osman/rlpclib</b></a><br><sub>Library For Creating Local &amp; Remote Procedure Calls Between Different Running Processes</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">27</td>
+<td>C</td>
+</tr>
 </tbody>
 </table>
 
@@ -323,7 +330,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 82 stars; 42 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 79 stars; 43 attributed candidates are tracked.
 - 65 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

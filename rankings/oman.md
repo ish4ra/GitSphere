@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | 08 Dec 2026 | <a href="../data/OM.json">JSON</a> |
+| 🟡 Provisional | **19** | 10 Dec 2026 | <a href="../data/OM.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/shihabal3amri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shihabal3amri/DiPlay"><b>shihabal3amri/DiPlay</b></a><br><sub>Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.</sub></td>
-<td align="right"><b>14,577</b></td>
-<td align="right">1,871</td>
+<td align="right"><b>14,644</b></td>
+<td align="right">1,878</td>
 <td>Kotlin</td>
 </tr>
 <tr>

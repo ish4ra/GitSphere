@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **83** | 08 Dec 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **88** | 09 Dec 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/free-for-dev"><b>ripienaar/free-for-dev</b></a><br><sub>A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev</sub></td>
-<td align="right"><b>145,149</b></td>
-<td align="right">15,740</td>
+<td align="right"><b>145,340</b></td>
+<td align="right">15,783</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/crabnebula-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crabnebula-dev/cargo-packager"><b>crabnebula-dev/cargo-packager</b></a><br><sub>Rust executable packager, bundler and updater.</sub></td>
-<td align="right"><b>517</b></td>
+<td align="right"><b>521</b></td>
 <td align="right">54</td>
 <td>Rust</td>
 </tr>
@@ -443,17 +443,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/schembriaiden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schembriaiden/helium-browser-nix-flake"><b>schembriaiden/helium-browser-nix-flake</b></a><br><sub>Nix Flake for Helium Browser</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">13</td>
+<td>Nix</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/amidos2006.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amidos2006/Mario-AI-Framework"><b>amidos2006/Mario-AI-Framework</b></a><br><sub>10th Anniversary Edition (Not endorsed by Nintendo)</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">93</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/schembriaiden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schembriaiden/helium-browser-nix-flake"><b>schembriaiden/helium-browser-nix-flake</b></a><br><sub>Nix Flake for Helium Browser</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">13</td>
-<td>Nix</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -602,6 +602,41 @@
 <td align="right">13</td>
 <td>Shell</td>
 </tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/DanieleGravina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanieleGravina/divergence-and-quality-diversity"><b>DanieleGravina/divergence-and-quality-diversity</b></a><br><sub>A collection of papers on divergence and quality diversity</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">5</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/CM2Walki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CM2Walki/TF2"><b>CM2Walki/TF2</b></a><br><sub>Dockerfile for automated build of a TF2 gameserver: https://hub.docker.com/r/cm2network/tf2/</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">31</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/mysql-dump-split"><b>ripienaar/mysql-dump-split</b></a> <sub>archived</sub><br><sub>Ruby script that splits a MySQL dump into a file per table.</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">28</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/ChintanTrivedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChintanTrivedi/football_ai_commentary"><b>ChintanTrivedi/football&#95;ai&#95;commentary</b></a><br><sub>AI generating real-time football commentary</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/dalerank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalerank/tutankhamun"><b>dalerank/tutankhamun</b></a><br><sub>Open-source re-implementation of Pharaoh + Cleopatra (Impressions Games, 2000) in C: same game logic, original saves, n…</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">9</td>
+<td>C</td>
+</tr>
 </tbody>
 </table>
 
@@ -610,7 +645,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 81 stars; 83 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 78 stars; 88 attributed candidates are tracked.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

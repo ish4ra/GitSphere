@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/ndoubismarck"><img src="https://avatars.githubusercontent.com/u/33604641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndoubismarck"><b>Bismarck Ndou</b></a><br><sub>&#64;ndoubismarck</sub></td>
-<td align="right"><b>55</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">20</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>

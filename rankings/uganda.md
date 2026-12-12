@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 08 Dec 2026 | <a href="../data/UG.json">JSON</a> |
+| 🟡 Provisional | **27** | 09 Dec 2026 | <a href="../data/UG.json">JSON</a> |
 
 </div>
 
@@ -128,17 +128,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><img src="https://github.com/Carthigan-Open-Source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Carthigan-Open-Source/terminalphone"><b>Carthigan-Open-Source/terminalphone</b></a></td>
+<td align="right"><b>129</b></td>
+<td align="right">7</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><img src="https://github.com/kernel-extenders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kernel-extenders/nt61"><b>kernel-extenders/nt61</b></a><br><sub>kernel update for windows 7 (nt 6.1)</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">5</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><img src="https://github.com/Carthigan-Open-Source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Carthigan-Open-Source/terminalphone"><b>Carthigan-Open-Source/terminalphone</b></a></td>
-<td align="right"><b>128</b></td>
-<td align="right">7</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">18</td>

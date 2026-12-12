@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 08 Dec 2026 | <a href="../data/XK.json">JSON</a> |
+| 🟡 Provisional | **21** | 09 Dec 2026 | <a href="../data/XK.json">JSON</a> |
 
 </div>
 
@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/amiranagram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amiranagram/localizator"><b>amiranagram/localizator</b></a><br><sub>Scan your Laravel project and generate language files ready to translate in language(s) of choosing.</sub></td>
 <td align="right"><b>244</b></td>
-<td align="right">32</td>
+<td align="right">33</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/majlindavdylaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majlindavdylaj/ChatAppTutorial"><b>majlindavdylaj/ChatAppTutorial</b></a></td>
 <td align="right"><b>126</b></td>
-<td align="right">96</td>
+<td align="right">97</td>
 <td>Java</td>
 </tr>
 <tr>

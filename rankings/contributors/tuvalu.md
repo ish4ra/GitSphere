@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 04 Dec 2026 | <a href="../../data/contributors/TV.json">JSON</a> |
+| 🟡 Provisional | **8** | 05 Dec 2026 | <a href="../../data/contributors/TV.json">JSON</a> |
 
 </div>
 

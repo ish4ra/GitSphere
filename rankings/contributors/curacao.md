@@ -134,11 +134,11 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/mvdgun"><img src="https://avatars.githubusercontent.com/u/51729581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mvdgun"><b>Mauro van der Gun</b></a><br><sub>&#64;mvdgun · 3 followers</sub></td>
-<td align="right"><b>20</b></td>
+<td align="right"><b>19</b></td>
 <td align="right">12</td>
 <td align="right">7</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">14</td>
