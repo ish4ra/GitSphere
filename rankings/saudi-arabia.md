@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/orangci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orangci/walls-catppuccin-mocha"><b>orangci/walls-catppuccin-mocha</b></a><br><sub>orangc&#39;s catppuccin wallpaper repository.</sub></td>
-<td align="right"><b>3,011</b></td>
+<td align="right"><b>3,014</b></td>
 <td align="right">123</td>
 <td>—</td>
 </tr>
@@ -32,20 +32,20 @@
 <td align="right">2</td>
 <td><img src="https://github.com/BandarHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BandarHL/BHTwitter"><b>BandarHL/BHTwitter</b></a><br><sub>Awesome tweak for Twitter</sub></td>
 <td align="right"><b>2,603</b></td>
-<td align="right">849</td>
+<td align="right">848</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Matrix07ksa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matrix07ksa/Brute_Force"><b>Matrix07ksa/Brute&#95;Force</b></a><br><sub>Brute&#95;Force&#95;Attack Gmail Hotmail Twitter Facebook Netflix</sub></td>
 <td align="right"><b>1,847</b></td>
-<td align="right">272</td>
+<td align="right">271</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ialhashim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ialhashim/DenseDepth"><b>ialhashim/DenseDepth</b></a><br><sub>High Quality Monocular Depth Estimation via Transfer Learning</sub></td>
-<td align="right"><b>1,609</b></td>
+<td align="right"><b>1,608</b></td>
 <td align="right">345</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -178,21 +178,21 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/KAUST-Academy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KAUST-Academy/Artificial-Intelligence-Courses"><b>KAUST-Academy/Artificial-Intelligence-Courses</b></a></td>
-<td align="right"><b>493</b></td>
-<td align="right">89</td>
+<td align="right"><b>494</b></td>
+<td align="right">91</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/az7rb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/az7rb/crt.sh"><b>az7rb/crt.sh</b></a><br><sub>A fast, parallel subdomain enumeration tool that queries 4 Certificate Transparency log sources simultaneously.</sub></td>
-<td align="right"><b>489</b></td>
+<td align="right"><b>491</b></td>
 <td align="right">54</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/orangci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orangci/walls"><b>orangci/walls</b></a><br><sub>orangc&#39;s wallpaper repository.</sub></td>
-<td align="right"><b>469</b></td>
+<td align="right"><b>470</b></td>
 <td align="right">29</td>
 <td>Shell</td>
 </tr>
@@ -436,17 +436,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/Dream1Works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dream1Works/Re-TeleVIP"><b>Dream1Works/Re-TeleVIP</b></a><br><sub>Revived: TeleVIP. Module that adds Premium and Ad-Blocking features to Telegram. Educational.</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">5</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/alhazmy13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alhazmy13/Synology-NAS-monitoring"><b>alhazmy13/Synology-NAS-monitoring</b></a><br><sub>influxDB, Grafana, snmp and telegraf</sub></td>
 <td align="right"><b>238</b></td>
 <td align="right">29</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/Dream1Works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dream1Works/Re-TeleVIP"><b>Dream1Works/Re-TeleVIP</b></a><br><sub>Revived: TeleVIP. Module that adds Premium and Ad-Blocking features to Telegram. Educational.</sub></td>
-<td align="right"><b>237</b></td>
-<td align="right">5</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
-- 76 multi-repository owners are queued for expansion.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

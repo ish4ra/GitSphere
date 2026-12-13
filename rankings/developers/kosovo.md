@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **403** | 04 Dec 2026 | <a href="../../data/developers/XK.json">JSON</a> |
+| 🟡 Provisional | **403** | 05 Dec 2026 | <a href="../../data/developers/XK.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/vjanz"><img src="https://avatars.githubusercontent.com/u/25842655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjanz"><b>Valon Januzaj</b></a><br><sub>&#64;vjanz</sub></td>
-<td align="right"><b>8,982</b></td>
+<td align="right"><b>8,979</b></td>
 <td align="right">20</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/ledjon-behluli"><img src="https://avatars.githubusercontent.com/u/46324828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ledjon-behluli"><b>Ledjon Behluli</b></a><br><sub>&#64;ledjon-behluli</sub></td>
-<td align="right"><b>70</b></td>
+<td align="right"><b>71</b></td>
 <td align="right">24</td>
 <td><sub>Kosovo</sub></td>
 </tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/TopazTK"><img src="https://avatars.githubusercontent.com/u/95656963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TopazTK"><b>Topaz Whitelock</b></a><br><sub>&#64;TopazTK</sub></td>
-<td align="right"><b>49</b></td>
+<td align="right"><b>50</b></td>
 <td align="right">43</td>
 <td><sub>Prizren, Kosovo</sub></td>
 </tr>
@@ -1416,10 +1416,10 @@
 </tr>
 <tr>
 <td align="right">200</td>
-<td><a href="https://github.com/ergini"><img src="https://avatars.githubusercontent.com/u/113962607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ergini"><b>Ergini</b></a><br><sub>&#64;ergini</sub></td>
+<td><a href="https://github.com/ergini"><img src="https://avatars.githubusercontent.com/u/113962607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ergini"><b>Ergin K</b></a><br><sub>&#64;ergini</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">23</td>
-<td><sub>Kosovo</sub></td>
+<td><sub>Pristina, Kosovo</sub></td>
 </tr>
 <tr>
 <td align="right">201</td>

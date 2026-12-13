@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **173** | 22 Nov 2026 | <a href="../../data/contributors/AR.json">JSON</a> |
+| 🟡 Provisional | **173** | 22 Nov 2026 | <a href="../../data/contributors/AR.json">JSON</a> |
 
 </div>
 
@@ -160,20 +160,20 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/HectorDanielAyarachiFuentes"><img src="https://avatars.githubusercontent.com/u/135895299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HectorDanielAyarachiFuentes"><b>Ayarachi Fuentes Hector Daniel</b></a><br><sub>&#64;HectorDanielAyarachiFuentes · 2,225 followers</sub></td>
+<td align="right"><b>1,954</b></td>
+<td align="right">1,853</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/franleplant"><img src="https://avatars.githubusercontent.com/u/1852455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franleplant"><b>Fran Guijarro</b></a><br><sub>&#64;franleplant · 120 followers</sub></td>
 <td align="right"><b>1,888</b></td>
 <td align="right">1,877</td>
 <td align="right">4</td>
 <td align="right">3</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/HectorDanielAyarachiFuentes"><img src="https://avatars.githubusercontent.com/u/135895299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HectorDanielAyarachiFuentes"><b>Ayarachi Fuentes Hector Daniel</b></a><br><sub>&#64;HectorDanielAyarachiFuentes · 2,225 followers</sub></td>
-<td align="right"><b>1,835</b></td>
-<td align="right">1,734</td>
-<td align="right">0</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/AugustoL"><img src="https://avatars.githubusercontent.com/u/7763867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AugustoL"><b>Augusto Lemble</b></a><br><sub>&#64;AugustoL · 133 followers</sub></td>
+<td><a href="https://github.com/AugustoL"><img src="https://avatars.githubusercontent.com/u/7763867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AugustoL"><b>Augusto Lemble</b></a><br><sub>&#64;AugustoL · 132 followers</sub></td>
 <td align="right"><b>901</b></td>
 <td align="right">621</td>
 <td align="right">146</td>
@@ -394,7 +394,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/linuxmobile"><img src="https://avatars.githubusercontent.com/u/10554636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxmobile"><b>リナックス (LINUX)</b></a><br><sub>&#64;linuxmobile · 467 followers</sub></td>
+<td><a href="https://github.com/linuxmobile"><img src="https://avatars.githubusercontent.com/u/10554636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxmobile"><b>リナックス (LINUX)</b></a><br><sub>&#64;linuxmobile · 468 followers</sub></td>
 <td align="right"><b>750</b></td>
 <td align="right">610</td>
 <td align="right">69</td>
@@ -403,7 +403,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/seppo0010"><img src="https://avatars.githubusercontent.com/u/223776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seppo0010"><b>Sebastian Waisbrot</b></a><br><sub>&#64;seppo0010 · 327 followers</sub></td>
+<td><a href="https://github.com/seppo0010"><img src="https://avatars.githubusercontent.com/u/223776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seppo0010"><b>Sebastian Waisbrot</b></a><br><sub>&#64;seppo0010 · 326 followers</sub></td>
 <td align="right"><b>736</b></td>
 <td align="right">731</td>
 <td align="right">0</td>
@@ -853,7 +853,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/mmontone"><img src="https://avatars.githubusercontent.com/u/436110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmontone"><b>Mariano Montone</b></a><br><sub>&#64;mmontone · 249 followers</sub></td>
+<td><a href="https://github.com/mmontone"><img src="https://avatars.githubusercontent.com/u/436110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmontone"><b>Mariano Montone</b></a><br><sub>&#64;mmontone · 250 followers</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">168</td>
 <td align="right">1</td>
@@ -907,7 +907,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/martinribelotta"><img src="https://avatars.githubusercontent.com/u/692175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinribelotta"><b>Martin Ribelotta</b></a><br><sub>&#64;martinribelotta · 136 followers</sub></td>
+<td><a href="https://github.com/martinribelotta"><img src="https://avatars.githubusercontent.com/u/692175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinribelotta"><b>Martin Ribelotta</b></a><br><sub>&#64;martinribelotta · 135 followers</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">153</td>
 <td align="right">0</td>
@@ -943,7 +943,7 @@
 </tr>
 <tr>
 <td align="right">103</td>
-<td><a href="https://github.com/goncy"><img src="https://avatars.githubusercontent.com/u/6494462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goncy"><b>Gonzalo Pozzo</b></a><br><sub>&#64;goncy · 5,122 followers</sub></td>
+<td><a href="https://github.com/goncy"><img src="https://avatars.githubusercontent.com/u/6494462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goncy"><b>Gonzalo Pozzo</b></a><br><sub>&#64;goncy · 5,123 followers</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">118</td>
 <td align="right">8</td>
@@ -1586,8 +1586,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 188 of 1,193 discovered developers (1,005 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 188 of 1,201 discovered developers (1,013 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 109 in round 1.

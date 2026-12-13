@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **119** | 22 Nov 2026 | <a href="../../data/contributors/OM.json">JSON</a> |
+| 🟡 Provisional | **119** | 22 Nov 2026 | <a href="../../data/contributors/OM.json">JSON</a> |
 
 </div>
 
@@ -79,6 +79,15 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/shihabal3amri"><img src="https://avatars.githubusercontent.com/u/42039842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shihabal3amri"><b>Shihab</b></a><br><sub>&#64;shihabal3amri · 732 followers</sub></td>
+<td align="right"><b>2,137</b></td>
+<td align="right">1,728</td>
+<td align="right">170</td>
+<td align="right">235</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/6qzr"><img src="https://avatars.githubusercontent.com/u/128884534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/6qzr"><b>Mohammed Al Abri</b></a><br><sub>&#64;6qzr · 10 followers</sub></td>
 <td align="right"><b>1,521</b></td>
 <td align="right">1,132</td>
@@ -87,21 +96,12 @@
 <td align="right">134</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/73ink"><img src="https://avatars.githubusercontent.com/u/108574901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/73ink"><b>Aaisha A. Al Rubaie</b></a><br><sub>&#64;73ink · 4 followers</sub></td>
 <td align="right"><b>1,333</b></td>
 <td align="right">1,290</td>
 <td align="right">12</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/shihabal3amri"><img src="https://avatars.githubusercontent.com/u/42039842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shihabal3amri"><b>Shihab</b></a><br><sub>&#64;shihabal3amri · 732 followers</sub></td>
-<td align="right"><b>1,264</b></td>
-<td align="right">915</td>
-<td align="right">114</td>
-<td align="right">231</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -151,7 +151,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/foxoman"><img src="https://avatars.githubusercontent.com/u/5356677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foxoman"><b>Sultan Al Isaiee</b></a><br><sub>&#64;foxoman · 104 followers</sub></td>
+<td><a href="https://github.com/foxoman"><img src="https://avatars.githubusercontent.com/u/5356677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foxoman"><b>Sultan Al Isaiee</b></a><br><sub>&#64;foxoman · 106 followers</sub></td>
 <td align="right"><b>657</b></td>
 <td align="right">651</td>
 <td align="right">1</td>
@@ -286,7 +286,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/anamendocoder"><img src="https://avatars.githubusercontent.com/u/321398923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anamendocoder"><b>Ahmed AlSalman</b></a><br><sub>&#64;anamendocoder · 128 followers</sub></td>
+<td><a href="https://github.com/anamendocoder"><img src="https://avatars.githubusercontent.com/u/321398923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anamendocoder"><b>Ahmed AlSalman</b></a><br><sub>&#64;anamendocoder · 139 followers</sub></td>
 <td align="right"><b>305</b></td>
 <td align="right">244</td>
 <td align="right">30</td>
@@ -952,7 +952,7 @@
 </tr>
 <tr>
 <td align="right">104</td>
-<td><a href="https://github.com/alguerocode"><img src="https://avatars.githubusercontent.com/u/75932477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alguerocode"><b>salah alhashmi</b></a><br><sub>&#64;alguerocode · 47 followers</sub></td>
+<td><a href="https://github.com/alguerocode"><img src="https://avatars.githubusercontent.com/u/75932477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alguerocode"><b>salah alhashmi</b></a><br><sub>&#64;alguerocode · 48 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
@@ -1100,8 +1100,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 159 of 401 discovered developers (242 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 159 of 402 discovered developers (243 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 46 in round 2.

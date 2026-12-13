@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **290** | 04 Dec 2026 | <a href="../../data/developers/MM.json">JSON</a> |
+| 🟡 Provisional | **290** | 05 Dec 2026 | <a href="../../data/developers/MM.json">JSON</a> |
 
 </div>
 
@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/eimg"><img src="https://avatars.githubusercontent.com/u/339304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eimg"><b>Ei Maung</b></a><br><sub>&#64;eimg</sub></td>
-<td align="right"><b>4,405</b></td>
-<td align="right">109</td>
+<td align="right"><b>4,407</b></td>
+<td align="right">111</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><a href="https://github.com/sannlynnhtun-coding"><img src="https://avatars.githubusercontent.com/u/70505132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sannlynnhtun-coding"><b>Sann Lynn Htun</b></a><br><sub>&#64;sannlynnhtun-coding</sub></td>
 <td align="right"><b>1,085</b></td>
-<td align="right">458</td>
+<td align="right">462</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/heinhtetzaw949"><img src="https://avatars.githubusercontent.com/u/83506573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heinhtetzaw949"><b>Hein Htet Zaw</b></a><br><sub>&#64;heinhtetzaw949</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>136</b></td>
 <td align="right">14</td>
 <td><sub>Yangon</sub></td>
 </tr>
@@ -451,7 +451,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/MrZXN777"><img src="https://avatars.githubusercontent.com/u/182260354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrZXN777"><b>zxn</b></a><br><sub>&#64;MrZXN777</sub></td>
-<td align="right"><b>41</b></td>
+<td align="right"><b>42</b></td>
 <td align="right">0</td>
 <td><sub>myanmar</sub></td>
 </tr>
@@ -1122,7 +1122,7 @@
 </tr>
 <tr>
 <td align="right">158</td>
-<td><a href="https://github.com/snowladygirl2013"><img src="https://avatars.githubusercontent.com/u/51580585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snowladygirl2013"><b>snowladygirl2013&#64;gmail.com</b></a><br><sub>&#64;snowladygirl2013</sub></td>
+<td><a href="https://github.com/snowladygirl2013"><img src="https://avatars.githubusercontent.com/u/51580585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snowladygirl2013"><b>&#91;email&#93;</b></a><br><sub>&#64;snowladygirl2013</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">43</td>
 <td><sub>Mu-Se, Shan State, Burma</sub></td>

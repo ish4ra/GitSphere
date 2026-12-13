@@ -66,42 +66,42 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_web3.0"><b>adrianhajdin/project&#95;web3.0</b></a><br><sub>This is a code repository for the corresponding video tutorial. In this video, we&#39;re going to build a Web 3.0 React Sol…</sub></td>
-<td align="right"><b>4,243</b></td>
-<td align="right">1,174</td>
+<td align="right"><b>4,242</b></td>
+<td align="right">1,173</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_chat_application"><b>adrianhajdin/project&#95;chat&#95;application</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a real…</sub></td>
 <td align="right"><b>4,126</b></td>
-<td align="right">1,855</td>
+<td align="right">1,854</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_modern_ui_ux_gpt3"><b>adrianhajdin/project&#95;modern&#95;ui&#95;ux&#95;gpt3</b></a><br><sub>Master the creation of Modern UX/UI Websites</sub></td>
-<td align="right"><b>3,847</b></td>
+<td align="right"><b>3,846</b></td>
 <td align="right">865</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/portfolio"><b>adrianhajdin/portfolio</b></a><br><sub>Modern &amp; Minimal JS Mastery Portfolio</sub></td>
-<td align="right"><b>3,656</b></td>
-<td align="right">787</td>
+<td align="right"><b>3,654</b></td>
+<td align="right">786</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Source-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm"><b>Source-Robotics/PAROL6-Desktop-robot-arm</b></a><br><sub>PAROL6: open-source 3D-printed 6-axis desktop robot arm. BOM, STL files, firmware and build instructions.</sub></td>
-<td align="right"><b>3,549</b></td>
-<td align="right">421</td>
+<td align="right"><b>3,562</b></td>
+<td align="right">423</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Megabit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Megabit/Blazorise"><b>Megabit/Blazorise</b></a><br><sub>Blazorise is a component library built on top of Blazor with support for CSS frameworks like Bootstrap, Tailwind, Bulma…</sub></td>
-<td align="right"><b>3,537</b></td>
+<td align="right"><b>3,538</b></td>
 <td align="right">531</td>
 <td>C#</td>
 </tr>
@@ -109,13 +109,13 @@
 <td align="right">13</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/portfolio_website"><b>adrianhajdin/portfolio&#95;website</b></a><br><sub>Tutorial created by Enyel Sequeira, taught by JavaScript Mastery</sub></td>
 <td align="right"><b>3,489</b></td>
-<td align="right">718</td>
+<td align="right">719</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Tinche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tinche/aiofiles"><b>Tinche/aiofiles</b></a><br><sub>File support for asyncio</sub></td>
-<td align="right"><b>3,273</b></td>
+<td align="right"><b>3,272</b></td>
 <td align="right">188</td>
 <td>Python</td>
 </tr>
@@ -137,7 +137,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_syncfusion_dashboard"><b>adrianhajdin/project&#95;syncfusion&#95;dashboard</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a an a…</sub></td>
 <td align="right"><b>3,118</b></td>
-<td align="right">1,058</td>
+<td align="right">1,057</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -158,13 +158,13 @@
 <td align="right">20</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_hoobank"><b>adrianhajdin/project&#95;hoobank</b></a><br><sub>Modern UI/UX website using React.js &amp; Tailwind CSS</sub></td>
 <td align="right"><b>2,614</b></td>
-<td align="right">897</td>
+<td align="right">896</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/stamparm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stamparm/ipsum"><b>stamparm/ipsum</b></a><br><sub>Daily feed of bad IPs (with blacklist hit scores)</sub></td>
-<td align="right"><b>2,439</b></td>
+<td align="right"><b>2,442</b></td>
 <td align="right">181</td>
 <td>—</td>
 </tr>
@@ -185,15 +185,15 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/uber"><b>adrianhajdin/uber</b></a><br><sub>Build a full-stack Uber Clone Application with Expo’s latest features and lightning-fast edge-ready Postgres database i…</sub></td>
-<td align="right"><b>2,221</b></td>
-<td align="right">761</td>
+<td align="right"><b>2,220</b></td>
+<td align="right">762</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/dmilicic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmilicic/Android-Clean-Boilerplate"><b>dmilicic/Android-Clean-Boilerplate</b></a><br><sub>This is starter template for writing Android apps using Clean architecture</sub></td>
-<td align="right"><b>2,170</b></td>
-<td align="right">443</td>
+<td align="right"><b>2,169</b></td>
+<td align="right">442</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -213,14 +213,14 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/eez-open.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eez-open/studio"><b>eez-open/studio</b></a><br><sub>Cross-platform low-code GUI and automation</sub></td>
-<td align="right"><b>1,903</b></td>
-<td align="right">271</td>
+<td align="right"><b>1,910</b></td>
+<td align="right">272</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/brainwave"><b>adrianhajdin/brainwave</b></a><br><sub>Learn to create modern websites with sleek parallax effects and bento box layouts. This course covers everything from s…</sub></td>
-<td align="right"><b>1,889</b></td>
+<td align="right"><b>1,888</b></td>
 <td align="right">557</td>
 <td>JavaScript</td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/react-movies"><b>adrianhajdin/react-movies</b></a><br><sub>Dive straight into React—from basic JSX to advanced hooks—and build a real, modern app in this hands-on crash course!</sub></td>
-<td align="right"><b>1,845</b></td>
+<td align="right"><b>1,847</b></td>
 <td align="right">177</td>
 <td>JavaScript</td>
 </tr>
@@ -249,34 +249,34 @@
 <td align="right">33</td>
 <td><img src="https://github.com/aerkalov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aerkalov/ebooklib"><b>aerkalov/ebooklib</b></a><br><sub>A versatile Python library for EPUB2/EPUB3 manipulation and processing.</sub></td>
 <td align="right"><b>1,827</b></td>
-<td align="right">277</td>
+<td align="right">278</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/kost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kost/dvcs-ripper"><b>kost/dvcs-ripper</b></a><br><sub>Rip web accessible (distributed) version control systems: SVN/GIT/HG...</sub></td>
-<td align="right"><b>1,788</b></td>
+<td align="right"><b>1,790</b></td>
 <td align="right">314</td>
 <td>Perl</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_shareme_social_media"><b>adrianhajdin/project&#95;shareme&#95;social&#95;media</b></a><br><sub>Image Sharing Social Media App</sub></td>
-<td align="right"><b>1,726</b></td>
+<td align="right"><b>1,725</b></td>
 <td align="right">427</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/iphone"><b>adrianhajdin/iphone</b></a><br><sub>Recreate the Apple iPhone 15 Pro website, combining GSAP animations and Three.js 3D effects. From custom animations to…</sub></td>
-<td align="right"><b>1,664</b></td>
-<td align="right">314</td>
+<td align="right"><b>1,665</b></td>
+<td align="right">315</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/PentestPad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PentestPad/subzy"><b>PentestPad/subzy</b></a><br><sub>Subdomain takeover vulnerability checker</sub></td>
-<td align="right"><b>1,620</b></td>
+<td align="right"><b>1,626</b></td>
 <td align="right">204</td>
 <td>Go</td>
 </tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/hudikhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hudikhq/hoodik"><b>hudikhq/hoodik</b></a><br><sub>Self hosted, easy to install end to end encrypted storage drive</sub></td>
-<td align="right"><b>1,574</b></td>
+<td align="right"><b>1,578</b></td>
 <td align="right">75</td>
 <td>Rust</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 759 stars; 150 attributed candidates are tracked.
-- 102 multi-repository owners are queued for expansion.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

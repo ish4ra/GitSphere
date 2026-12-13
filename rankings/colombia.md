@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/nodesource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodesource/distributions"><b>nodesource/distributions</b></a><br><sub>NodeSource Node.js Binary Distributions</sub></td>
-<td align="right"><b>13,862</b></td>
-<td align="right">3,087</td>
+<td align="right"><b>13,863</b></td>
+<td align="right">3,086</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/tomasr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomasr/molokai"><b>tomasr/molokai</b></a><br><sub>Molokai color scheme for Vim</sub></td>
 <td align="right"><b>3,618</b></td>
-<td align="right">1,627</td>
+<td align="right">1,626</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/openfold"><b>aqlaboratory/openfold</b></a><br><sub>Trainable, memory-efficient, and GPU-friendly PyTorch reproduction of AlphaFold 2</sub></td>
-<td align="right"><b>3,461</b></td>
-<td align="right">706</td>
+<td align="right"><b>3,465</b></td>
+<td align="right">707</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/GTRONICK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GTRONICK/QSS"><b>GTRONICK/QSS</b></a><br><sub>QT Style Sheets templates</sub></td>
-<td align="right"><b>1,651</b></td>
-<td align="right">462</td>
+<td align="right"><b>1,650</b></td>
+<td align="right">461</td>
 <td>—</td>
 </tr>
 <tr>
@@ -184,17 +184,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>A new lease on life for your vehicle’s Android screen.</sub></td>
+<td align="right"><b>713</b></td>
+<td align="right">100</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/savq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/savq/paq-nvim"><b>savq/paq-nvim</b></a><br><sub>🌚 Neovim package manager</sub></td>
 <td align="right"><b>703</b></td>
 <td align="right">45</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>A new lease on life for your vehicle’s Android screen.</sub></td>
-<td align="right"><b>696</b></td>
-<td align="right">97</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -339,8 +339,8 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/asanchezyali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asanchezyali/talking-avatar-with-ai"><b>asanchezyali/talking-avatar-with-ai</b></a><br><sub>This project is a digital human that can talk and listen to you. It uses OpenAI&#39;s GPT to generate responses, OpenAI&#39;s W…</sub></td>
-<td align="right"><b>478</b></td>
-<td align="right">112</td>
+<td align="right"><b>479</b></td>
+<td align="right">113</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -373,24 +373,24 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/sld-columbia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sld-columbia/esp"><b>sld-columbia/esp</b></a><br><sub>Embedded Scalable Platforms: Heterogeneous SoC architecture and IP integration made easy</sub></td>
-<td align="right"><b>442</b></td>
-<td align="right">147</td>
-<td>C</td>
+<td><img src="https://github.com/DragonJAR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DragonJAR/Android-Pentesting-Skill"><b>DragonJAR/Android-Pentesting-Skill</b></a><br><sub>Skill de Pentesting para Android</sub></td>
+<td align="right"><b>444</b></td>
+<td align="right">69</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/shontauro-zz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shontauro-zz/android-pulltorefresh-and-loadmore"><b>shontauro-zz/android-pulltorefresh-and-loadmore</b></a><br><sub>android custom listview,with interaction pattern load more and pull to refresh to load data dinamically</sub></td>
-<td align="right"><b>440</b></td>
-<td align="right">187</td>
-<td>Java</td>
+<td><img src="https://github.com/sld-columbia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sld-columbia/esp"><b>sld-columbia/esp</b></a><br><sub>Embedded Scalable Platforms: Heterogeneous SoC architecture and IP integration made easy</sub></td>
+<td align="right"><b>442</b></td>
+<td align="right">148</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/DragonJAR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DragonJAR/Android-Pentesting-Skill"><b>DragonJAR/Android-Pentesting-Skill</b></a><br><sub>Skill de Pentesting para Android</sub></td>
-<td align="right"><b>438</b></td>
-<td align="right">70</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/shontauro-zz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shontauro-zz/android-pulltorefresh-and-loadmore"><b>shontauro-zz/android-pulltorefresh-and-loadmore</b></a><br><sub>android custom listview,with interaction pattern load more and pull to refresh to load data dinamically</sub></td>
+<td align="right"><b>439</b></td>
+<td align="right">187</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -409,7 +409,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/juanluisbaptiste.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanluisbaptiste/docker-postfix"><b>juanluisbaptiste/docker-postfix</b></a><br><sub>Simple SMTP relay docker image.</sub></td>
-<td align="right"><b>422</b></td>
+<td align="right"><b>421</b></td>
 <td align="right">179</td>
 <td>Shell</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 265 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

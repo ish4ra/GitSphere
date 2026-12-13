@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **135** | 22 Nov 2026 | <a href="../../data/contributors/AF.json">JSON</a> |
+| 🟡 Provisional | **135** | 22 Nov 2026 | <a href="../../data/contributors/AF.json">JSON</a> |
 
 </div>
 
@@ -421,7 +421,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/TheHadiAhmadi"><img src="https://avatars.githubusercontent.com/u/42554876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheHadiAhmadi"><b>Hadi Ahmadi</b></a><br><sub>&#64;TheHadiAhmadi · 110 followers</sub></td>
+<td><a href="https://github.com/TheHadiAhmadi"><img src="https://avatars.githubusercontent.com/u/42554876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheHadiAhmadi"><b>Hadi Ahmadi</b></a><br><sub>&#64;TheHadiAhmadi · 109 followers</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">52</td>
 <td align="right">2</td>
@@ -1096,7 +1096,7 @@
 </tr>
 <tr>
 <td align="right">120</td>
-<td><a href="https://github.com/SaadullahKarimi"><img src="https://avatars.githubusercontent.com/u/79996938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaadullahKarimi"><b>Sadullah Karimi</b></a><br><sub>&#64;SaadullahKarimi · 80 followers</sub></td>
+<td><a href="https://github.com/SaadullahKarimi"><img src="https://avatars.githubusercontent.com/u/79996938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaadullahKarimi"><b>Sadullah Karimi</b></a><br><sub>&#64;SaadullahKarimi · 79 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td align="right">0</td>
@@ -1150,7 +1150,7 @@
 </tr>
 <tr>
 <td align="right">126</td>
-<td><a href="https://github.com/SaeqaSultani"><img src="https://avatars.githubusercontent.com/u/74806645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaeqaSultani"><b>Saeqa Sultani</b></a><br><sub>&#64;SaeqaSultani · 130 followers</sub></td>
+<td><a href="https://github.com/SaeqaSultani"><img src="https://avatars.githubusercontent.com/u/74806645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaeqaSultani"><b>Saeqa Sultani</b></a><br><sub>&#64;SaeqaSultani · 131 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td align="right">1</td>
@@ -1244,7 +1244,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 191 of 535 discovered developers (344 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

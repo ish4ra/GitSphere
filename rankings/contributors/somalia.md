@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **120** | 22 Nov 2026 | <a href="../../data/contributors/SO.json">JSON</a> |
+| 🟡 Provisional | **120** | 22 Nov 2026 | <a href="../../data/contributors/SO.json">JSON</a> |
 
 </div>
 
@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/omartood"><img src="https://avatars.githubusercontent.com/u/129175570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omartood"><b>Omar Tood</b></a><br><sub>&#64;omartood · 607 followers</sub></td>
+<td><a href="https://github.com/omartood"><img src="https://avatars.githubusercontent.com/u/129175570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omartood"><b>Omar Tood</b></a><br><sub>&#64;omartood · 608 followers</sub></td>
 <td align="right"><b>920</b></td>
 <td align="right">526</td>
 <td align="right">12</td>
@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Joseph-Abdullaah"><img src="https://avatars.githubusercontent.com/u/197768955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joseph-Abdullaah"><b>Joseph Abdullaahi</b></a><br><sub>&#64;Joseph-Abdullaah · 22 followers</sub></td>
+<td><a href="https://github.com/Joseph-Abdullaah"><img src="https://avatars.githubusercontent.com/u/197768955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joseph-Abdullaah"><b>Joseph Abdullaahi</b></a><br><sub>&#64;Joseph-Abdullaah · 20 followers</sub></td>
 <td align="right"><b>883</b></td>
 <td align="right">816</td>
 <td align="right">32</td>
@@ -277,7 +277,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/engabdullah-2024"><img src="https://avatars.githubusercontent.com/u/173546517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engabdullah-2024"><b>Abdullah Ali</b></a><br><sub>&#64;engabdullah-2024 · 126 followers</sub></td>
+<td><a href="https://github.com/engabdullah-2024"><img src="https://avatars.githubusercontent.com/u/173546517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engabdullah-2024"><b>Abdullah Ali</b></a><br><sub>&#64;engabdullah-2024 · 136 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">92</td>
 <td align="right">1</td>
@@ -1051,7 +1051,7 @@
 </tr>
 <tr>
 <td align="right">115</td>
-<td><a href="https://github.com/baabale"><img src="https://avatars.githubusercontent.com/u/59535592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baabale"><b>Abdirahman Baabale</b></a><br><sub>&#64;baabale · 165 followers</sub></td>
+<td><a href="https://github.com/baabale"><img src="https://avatars.githubusercontent.com/u/59535592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baabale"><b>Abdirahman Baabale</b></a><br><sub>&#64;baabale · 166 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1060,7 +1060,7 @@
 </tr>
 <tr>
 <td align="right">116</td>
-<td><a href="https://github.com/baaslaawe"><img src="https://avatars.githubusercontent.com/u/13794466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baaslaawe"><b>Abdalla Hassan Awale</b></a><br><sub>&#64;baaslaawe · 48 followers</sub></td>
+<td><a href="https://github.com/baaslaawe"><img src="https://avatars.githubusercontent.com/u/13794466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baaslaawe"><b>Abdalla Hassan Awale</b></a><br><sub>&#64;baaslaawe · 49 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1109,7 +1109,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 154 of 405 discovered developers (251 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

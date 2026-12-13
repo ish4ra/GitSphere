@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/NawfalMotii79.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NawfalMotii79/PLFM_RADAR"><b>NawfalMotii79/PLFM&#95;RADAR</b></a><br><sub>Open-source, low-cost 10.5 GHz PLFM phased array RADAR system</sub></td>
-<td align="right"><b>27,645</b></td>
-<td align="right">6,171</td>
+<td align="right"><b>27,657</b></td>
+<td align="right">6,170</td>
 <td>PLSQL</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/benweet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benweet/stackedit"><b>benweet/stackedit</b></a><br><sub>In-browser Markdown editor</sub></td>
-<td align="right"><b>23,119</b></td>
-<td align="right">2,817</td>
+<td align="right"><b>23,120</b></td>
+<td align="right">2,816</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -45,14 +45,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/wassim249.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template"><b>wassim249/fastapi-langgraph-agent-production-ready-template</b></a><br><sub>A production-ready FastAPI template for building AI agent applications with LangGraph integration. This template provid…</sub></td>
-<td align="right"><b>2,772</b></td>
-<td align="right">652</td>
+<td align="right"><b>2,777</b></td>
+<td align="right">656</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/yassinebenaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassinebenaid/bunster"><b>yassinebenaid/bunster</b></a><br><sub>Compile shell scripts to static binaries.</sub></td>
-<td align="right"><b>2,681</b></td>
+<td align="right"><b>2,679</b></td>
 <td align="right">71</td>
 <td>Go</td>
 </tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/chadi0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chadi0x/TheBigBrother"><b>chadi0x/TheBigBrother</b></a><br><sub>The Big Brother is a weaponized OSINT platform featuring username enumeration (473+ platforms), quad-vector visual inte…</sub></td>
-<td align="right"><b>798</b></td>
+<td align="right"><b>799</b></td>
 <td align="right">119</td>
 <td>Python</td>
 </tr>
@@ -255,28 +255,28 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/AmineSoukara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmineSoukara/amazon-music"><b>AmineSoukara/amazon-music</b></a><br><sub>Amazon Music API, offering metadata, playback, search, and lookups for tracks, albums, artists, playlists, and podcasts…</sub></td>
-<td align="right"><b>502</b></td>
-<td align="right">40</td>
+<td align="right"><b>503</b></td>
+<td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/yassir-jeraidi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassir-jeraidi/full-calendar"><b>yassir-jeraidi/full-calendar</b></a><br><sub>A feature-rich calendar application built with React, TypeScript, and ShadCN UI components. This project provides a cus…</sub></td>
-<td align="right"><b>487</b></td>
+<td align="right"><b>488</b></td>
 <td align="right">57</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/yezz123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezz123/SoIG"><b>yezz123/SoIG</b></a><br><sub>OSINT Tool gets a range of information from an Instagram account 🛠</sub></td>
-<td align="right"><b>466</b></td>
+<td align="right"><b>467</b></td>
 <td align="right">44</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/ayoub0x1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoub0x1/C-Piscine-exam"><b>ayoub0x1/C-Piscine-exam</b></a><br><sub>Get ready for your 1337/42 exams</sub></td>
-<td align="right"><b>465</b></td>
+<td align="right"><b>466</b></td>
 <td align="right">47</td>
 <td>C</td>
 </tr>
@@ -296,17 +296,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/mouadessalim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouadessalim/CookedGrabber"><b>mouadessalim/CookedGrabber</b></a> <sub>archived</sub><br><sub>Discord, Twitter, Instagram, Netflix cookies, token grabber and also password grabber. Grabbing from all web browsers !</sub></td>
+<td align="right"><b>444</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/Zakarialabib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zakarialabib/myStockMaster"><b>Zakarialabib/myStockMaster</b></a><br><sub>Your All-in-One Inventory and ERP Management with Laravel TALLSTACK</sub></td>
 <td align="right"><b>443</b></td>
 <td align="right">169</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/mouadessalim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouadessalim/CookedGrabber"><b>mouadessalim/CookedGrabber</b></a> <sub>archived</sub><br><sub>Discord, Twitter, Instagram, Netflix cookies, token grabber and also password grabber. Grabbing from all web browsers !</sub></td>
-<td align="right"><b>443</b></td>
-<td align="right">1</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -689,7 +689,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/elghazal-a.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elghazal-a/autowire"><b>elghazal-a/autowire</b></a><br><sub>Automatically configure Wireguard interfaces in distributed system. It supports Consul as backend.</sub></td>
-<td align="right"><b>217</b></td>
+<td align="right"><b>216</b></td>
 <td align="right">20</td>
 <td>Go</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 210 stars; 150 attributed candidates are tracked.
-- 89 multi-repository owners are queued for expansion.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

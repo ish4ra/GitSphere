@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **437** | 04 Dec 2026 | <a href="../../data/developers/CV.json">JSON</a> |
+| 🟡 Provisional | **437** | 05 Dec 2026 | <a href="../../data/developers/CV.json">JSON</a> |
 
 </div>
 

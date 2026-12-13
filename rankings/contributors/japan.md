@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **167** | 22 Nov 2026 | <a href="../../data/contributors/JP.json">JSON</a> |
+| 🟡 Provisional | **167** | 22 Nov 2026 | <a href="../../data/contributors/JP.json">JSON</a> |
 
 </div>
 
@@ -260,11 +260,11 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/mattn"><img src="https://avatars.githubusercontent.com/u/10111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattn"><b>mattn</b></a><br><sub>&#64;mattn · 13,524 followers</sub></td>
-<td align="right"><b>8,204</b></td>
-<td align="right">6,214</td>
-<td align="right">1,825</td>
-<td align="right">48</td>
-<td align="right">16</td>
+<td align="right"><b>8,173</b></td>
+<td align="right">6,117</td>
+<td align="right">1,889</td>
+<td align="right">52</td>
+<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -349,7 +349,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/babarot"><img src="https://avatars.githubusercontent.com/u/4442708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babarot"><b>Masaki ISHIYAMA</b></a><br><sub>&#64;babarot · 734 followers</sub></td>
+<td><a href="https://github.com/babarot"><img src="https://avatars.githubusercontent.com/u/4442708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babarot"><b>Masaki ISHIYAMA</b></a><br><sub>&#64;babarot · 735 followers</sub></td>
 <td align="right"><b>6,189</b></td>
 <td align="right">4,957</td>
 <td align="right">1,097</td>
@@ -376,7 +376,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/skanehira"><img src="https://avatars.githubusercontent.com/u/7888591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skanehira"><b>skanehira</b></a><br><sub>&#64;skanehira · 743 followers</sub></td>
+<td><a href="https://github.com/skanehira"><img src="https://avatars.githubusercontent.com/u/7888591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skanehira"><b>skanehira</b></a><br><sub>&#64;skanehira · 747 followers</sub></td>
 <td align="right"><b>5,500</b></td>
 <td align="right">4,903</td>
 <td align="right">322</td>
@@ -448,7 +448,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antfu"><b>Anthony Fu</b></a><br><sub>&#64;antfu · 41,000 followers</sub></td>
+<td><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antfu"><b>Anthony Fu</b></a><br><sub>&#64;antfu · 41,001 followers</sub></td>
 <td align="right"><b>4,078</b></td>
 <td align="right">3,090</td>
 <td align="right">384</td>
@@ -583,7 +583,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/keijiro"><img src="https://avatars.githubusercontent.com/u/343936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keijiro"><b>Keijiro Takahashi</b></a><br><sub>&#64;keijiro · 23,995 followers</sub></td>
+<td><a href="https://github.com/keijiro"><img src="https://avatars.githubusercontent.com/u/343936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keijiro"><b>Keijiro Takahashi</b></a><br><sub>&#64;keijiro · 23,996 followers</sub></td>
 <td align="right"><b>2,639</b></td>
 <td align="right">2,569</td>
 <td align="right">8</td>
@@ -754,7 +754,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/kahirokunn"><img src="https://avatars.githubusercontent.com/u/22343391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kahirokunn"><b>kahirokunn</b></a><br><sub>&#64;kahirokunn · 134 followers</sub></td>
+<td><a href="https://github.com/kahirokunn"><img src="https://avatars.githubusercontent.com/u/22343391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kahirokunn"><b>kahirokunn</b></a><br><sub>&#64;kahirokunn · 135 followers</sub></td>
 <td align="right"><b>1,506</b></td>
 <td align="right">665</td>
 <td align="right">657</td>
@@ -1024,7 +1024,7 @@
 </tr>
 <tr>
 <td align="right">112</td>
-<td><a href="https://github.com/hyoshioka0128"><img src="https://avatars.githubusercontent.com/u/40815708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hyoshioka0128"><b>Hiroshi Yoshioka</b></a><br><sub>&#64;hyoshioka0128 · 133 followers</sub></td>
+<td><a href="https://github.com/hyoshioka0128"><img src="https://avatars.githubusercontent.com/u/40815708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hyoshioka0128"><b>Hiroshi Yoshioka</b></a><br><sub>&#64;hyoshioka0128 · 137 followers</sub></td>
 <td align="right"><b>870</b></td>
 <td align="right">384</td>
 <td align="right">442</td>
@@ -1078,7 +1078,7 @@
 </tr>
 <tr>
 <td align="right">118</td>
-<td><a href="https://github.com/giginet"><img src="https://avatars.githubusercontent.com/u/147051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giginet"><b>Kohki Miki</b></a><br><sub>&#64;giginet · 666 followers</sub></td>
+<td><a href="https://github.com/giginet"><img src="https://avatars.githubusercontent.com/u/147051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giginet"><b>Kohki Miki</b></a><br><sub>&#64;giginet · 667 followers</sub></td>
 <td align="right"><b>816</b></td>
 <td align="right">694</td>
 <td align="right">76</td>
@@ -1096,7 +1096,7 @@
 </tr>
 <tr>
 <td align="right">120</td>
-<td><a href="https://github.com/Code-Hex"><img src="https://avatars.githubusercontent.com/u/6500104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Code-Hex"><b>Kei Kamikawa</b></a><br><sub>&#64;Code-Hex · 427 followers</sub></td>
+<td><a href="https://github.com/Code-Hex"><img src="https://avatars.githubusercontent.com/u/6500104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Code-Hex"><b>Kei Kamikawa</b></a><br><sub>&#64;Code-Hex · 428 followers</sub></td>
 <td align="right"><b>772</b></td>
 <td align="right">562</td>
 <td align="right">174</td>
@@ -1312,7 +1312,7 @@
 </tr>
 <tr>
 <td align="right">144</td>
-<td><a href="https://github.com/nkitamuraQC"><img src="https://avatars.githubusercontent.com/u/108145660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nkitamuraQC"><b>Naoki Kitamura</b></a><br><sub>&#64;nkitamuraQC · 126 followers</sub></td>
+<td><a href="https://github.com/nkitamuraQC"><img src="https://avatars.githubusercontent.com/u/108145660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nkitamuraQC"><b>Naoki Kitamura</b></a><br><sub>&#64;nkitamuraQC · 136 followers</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">115</td>
 <td align="right">3</td>
@@ -1532,8 +1532,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 170 of 1,752 discovered developers (1,582 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 170 of 1,757 discovered developers (1,587 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 162 in round 1.

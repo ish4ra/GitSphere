@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **145** | 22 Nov 2026 | <a href="../../data/contributors/MW.json">JSON</a> |
+| 🟡 Provisional | **145** | 22 Nov 2026 | <a href="../../data/contributors/MW.json">JSON</a> |
 
 </div>
 
@@ -43,9 +43,9 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/Iankulani"><img src="https://avatars.githubusercontent.com/u/161088906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iankulani"><b>Ian Carter Kulani</b></a><br><sub>&#64;Iankulani · 2,799 followers</sub></td>
-<td align="right"><b>1,716</b></td>
-<td align="right">1,629</td>
+<td><a href="https://github.com/Iankulani"><img src="https://avatars.githubusercontent.com/u/161088906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iankulani"><b>Ian Carter Kulani</b></a><br><sub>&#64;Iankulani · 2,835 followers</sub></td>
+<td align="right"><b>1,849</b></td>
+<td align="right">1,762</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -250,7 +250,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/gulo-martin"><img src="https://avatars.githubusercontent.com/u/161010199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gulo-martin"><b>Martin Gulo</b></a><br><sub>&#64;gulo-martin · 15 followers</sub></td>
+<td><a href="https://github.com/gulo-martin"><img src="https://avatars.githubusercontent.com/u/161010199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gulo-martin"><b>Martin Gulo</b></a><br><sub>&#64;gulo-martin · 16 followers</sub></td>
 <td align="right"><b>281</b></td>
 <td align="right">258</td>
 <td align="right">0</td>
@@ -340,7 +340,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/JimmyXtesla"><img src="https://avatars.githubusercontent.com/u/152719966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JimmyXtesla"><b>Jimmy Banda</b></a><br><sub>&#64;JimmyXtesla · 81 followers</sub></td>
+<td><a href="https://github.com/JimmyXtesla"><img src="https://avatars.githubusercontent.com/u/152719966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JimmyXtesla"><b>Jimmy Banda</b></a><br><sub>&#64;JimmyXtesla · 82 followers</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">189</td>
 <td align="right">0</td>
@@ -385,7 +385,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/Mzota2"><img src="https://avatars.githubusercontent.com/u/103681065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mzota2"><b>Emmanuel Chirambo</b></a><br><sub>&#64;Mzota2 · 21 followers</sub></td>
+<td><a href="https://github.com/Mzota2"><img src="https://avatars.githubusercontent.com/u/103681065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mzota2"><b>Emmanuel Chirambo</b></a><br><sub>&#64;Mzota2 · 20 followers</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">158</td>
 <td align="right">0</td>
@@ -448,7 +448,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/riley071"><img src="https://avatars.githubusercontent.com/u/81653537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riley071"><b>Riley matewere</b></a><br><sub>&#64;riley071 · 21 followers</sub></td>
+<td><a href="https://github.com/riley071"><img src="https://avatars.githubusercontent.com/u/81653537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riley071"><b>Immanuel matewere</b></a><br><sub>&#64;riley071 · 21 followers</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">121</td>
 <td align="right">1</td>
@@ -691,7 +691,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/ACT91"><img src="https://avatars.githubusercontent.com/u/123127143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ACT91"><b>Stanley Gersom</b></a><br><sub>&#64;ACT91 · 759 followers</sub></td>
+<td><a href="https://github.com/ACT91"><img src="https://avatars.githubusercontent.com/u/123127143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ACT91"><b>Stanley Gersom</b></a><br><sub>&#64;ACT91 · 756 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">54</td>
 <td align="right">1</td>
@@ -871,7 +871,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/StevenKamwaza"><img src="https://avatars.githubusercontent.com/u/48084787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StevenKamwaza"><b>Steven Kamwaza</b></a><br><sub>&#64;StevenKamwaza · 1,430 followers</sub></td>
+<td><a href="https://github.com/StevenKamwaza"><img src="https://avatars.githubusercontent.com/u/48084787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StevenKamwaza"><b>Steven Kamwaza</b></a><br><sub>&#64;StevenKamwaza · 1,432 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">32</td>
 <td align="right">0</td>
@@ -1087,7 +1087,7 @@
 </tr>
 <tr>
 <td align="right">119</td>
-<td><a href="https://github.com/PreciousNyasulu"><img src="https://avatars.githubusercontent.com/u/62704803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PreciousNyasulu"><b>Precious Nyasulu</b></a><br><sub>&#64;PreciousNyasulu · 202 followers</sub></td>
+<td><a href="https://github.com/PreciousNyasulu"><img src="https://avatars.githubusercontent.com/u/62704803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PreciousNyasulu"><b>Precious Nyasulu</b></a><br><sub>&#64;PreciousNyasulu · 201 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">9</td>
 <td align="right">0</td>
@@ -1132,7 +1132,7 @@
 </tr>
 <tr>
 <td align="right">124</td>
-<td><a href="https://github.com/Twapa"><img src="https://avatars.githubusercontent.com/u/23131413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Twapa"><b>Mathews</b></a><br><sub>&#64;Twapa · 10 followers</sub></td>
+<td><a href="https://github.com/Twapa"><img src="https://avatars.githubusercontent.com/u/23131413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Twapa"><b>Mathews</b></a><br><sub>&#64;Twapa · 9 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
 <td align="right">0</td>
@@ -1285,7 +1285,7 @@
 </tr>
 <tr>
 <td align="right">141</td>
-<td><a href="https://github.com/Metro13"><img src="https://avatars.githubusercontent.com/u/59763043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Metro13"><b>Noel Phiri</b></a><br><sub>&#64;Metro13 · 18 followers</sub></td>
+<td><a href="https://github.com/Metro13"><img src="https://avatars.githubusercontent.com/u/59763043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Metro13"><b>Noel Phiri</b></a><br><sub>&#64;Metro13 · 19 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1334,8 +1334,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 164 of 423 discovered developers (259 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 164 of 519 discovered developers (355 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 46 in round 1.

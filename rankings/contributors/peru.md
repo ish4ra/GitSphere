@@ -14,31 +14,31 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **133** | 22 Nov 2026 | <a href="../../data/contributors/PE.json">JSON</a> |
+| 🟡 Provisional | **133** | 22 Nov 2026 | <a href="../../data/contributors/PE.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>06 Dec 2025</b> to <b>06 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
+<td><a href="https://github.com/sergiodxa"><img src="https://avatars.githubusercontent.com/u/1312018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiodxa"><b>Sergio Xalambrí</b></a><br><sub>&#64;sergiodxa · 2,200 followers</sub></td>
+<td align="right"><b>6,953</b></td>
+<td align="right">6,763</td>
+<td align="right">144</td>
+<td align="right">28</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">2</td>
 <td><a href="https://github.com/jhonsferg"><img src="https://avatars.githubusercontent.com/u/148557075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhonsferg"><b>Jhon Samuel</b></a><br><sub>&#64;jhonsferg · 135 followers</sub></td>
 <td align="right"><b>6,226</b></td>
 <td align="right">5,739</td>
 <td align="right">446</td>
 <td align="right">13</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">2</td>
-<td><a href="https://github.com/sergiodxa"><img src="https://avatars.githubusercontent.com/u/1312018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiodxa"><b>Sergio Xalambrí</b></a><br><sub>&#64;sergiodxa · 2,200 followers</sub></td>
-<td align="right"><b>6,099</b></td>
-<td align="right">5,963</td>
-<td align="right">95</td>
-<td align="right">25</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/cuevaio"><img src="https://avatars.githubusercontent.com/u/83598208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuevaio"><b>anthony</b></a><br><sub>&#64;cuevaio · 131 followers</sub></td>
+<td><a href="https://github.com/cuevaio"><img src="https://avatars.githubusercontent.com/u/83598208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuevaio"><b>anthony</b></a><br><sub>&#64;cuevaio · 130 followers</sub></td>
 <td align="right"><b>5,441</b></td>
 <td align="right">4,304</td>
 <td align="right">593</td>
@@ -97,7 +97,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/CristianOlivera1"><img src="https://avatars.githubusercontent.com/u/171596250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CristianOlivera1"><b>Cristian Olivera Chávez</b></a><br><sub>&#64;CristianOlivera1 · 172 followers</sub></td>
+<td><a href="https://github.com/CristianOlivera1"><img src="https://avatars.githubusercontent.com/u/171596250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CristianOlivera1"><b>Cristian Olivera Chávez</b></a><br><sub>&#64;CristianOlivera1 · 174 followers</sub></td>
 <td align="right"><b>1,917</b></td>
 <td align="right">1,707</td>
 <td align="right">168</td>
@@ -169,7 +169,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/santiagourdaneta"><img src="https://avatars.githubusercontent.com/u/11304918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/santiagourdaneta"><b>Santiago Urdaneta</b></a><br><sub>&#64;santiagourdaneta · 136 followers</sub></td>
+<td><a href="https://github.com/santiagourdaneta"><img src="https://avatars.githubusercontent.com/u/11304918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/santiagourdaneta"><b>Santiago Urdaneta</b></a><br><sub>&#64;santiagourdaneta · 138 followers</sub></td>
 <td align="right"><b>966</b></td>
 <td align="right">822</td>
 <td align="right">68</td>
@@ -223,7 +223,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/jgcamiloaga"><img src="https://avatars.githubusercontent.com/u/99489785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgcamiloaga"><b>Johann Camiloaga</b></a><br><sub>&#64;jgcamiloaga · 128 followers</sub></td>
+<td><a href="https://github.com/jgcamiloaga"><img src="https://avatars.githubusercontent.com/u/99489785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgcamiloaga"><b>Johann Camiloaga</b></a><br><sub>&#64;jgcamiloaga · 131 followers</sub></td>
 <td align="right"><b>762</b></td>
 <td align="right">670</td>
 <td align="right">87</td>
@@ -295,7 +295,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/joelibaceta"><img src="https://avatars.githubusercontent.com/u/864790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joelibaceta"><b>Joel Ibaceta</b></a><br><sub>&#64;joelibaceta · 672 followers</sub></td>
+<td><a href="https://github.com/joelibaceta"><img src="https://avatars.githubusercontent.com/u/864790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joelibaceta"><b>Joel Ibaceta</b></a><br><sub>&#64;joelibaceta · 673 followers</sub></td>
 <td align="right"><b>565</b></td>
 <td align="right">505</td>
 <td align="right">16</td>
@@ -673,7 +673,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/HackUnderway"><img src="https://avatars.githubusercontent.com/u/75584352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HackUnderway"><b>Hack Underway</b></a><br><sub>&#64;HackUnderway · 577 followers</sub></td>
+<td><a href="https://github.com/HackUnderway"><img src="https://avatars.githubusercontent.com/u/75584352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HackUnderway"><b>Hack Underway</b></a><br><sub>&#64;HackUnderway · 581 followers</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">55</td>
 <td align="right">2</td>
@@ -709,7 +709,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/JuanAlva"><img src="https://avatars.githubusercontent.com/u/73912276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuanAlva"><b>Juan Esteban Alva Mejía</b></a><br><sub>&#64;JuanAlva · 135 followers</sub></td>
+<td><a href="https://github.com/JuanAlva"><img src="https://avatars.githubusercontent.com/u/73912276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuanAlva"><b>Juan Esteban Alva Mejía</b></a><br><sub>&#64;JuanAlva · 136 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">45</td>
 <td align="right">1</td>
@@ -1226,8 +1226,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 160 of 638 discovered developers (478 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 160 of 858 discovered developers (698 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 118 in round 1.

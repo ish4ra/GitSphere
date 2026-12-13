@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **144** | 22 Nov 2026 | <a href="../../data/contributors/KH.json">JSON</a> |
+| 🟡 Provisional | **144** | 22 Nov 2026 | <a href="../../data/contributors/KH.json">JSON</a> |
 
 </div>
 
@@ -160,7 +160,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/MuyleangIng"><img src="https://avatars.githubusercontent.com/u/116934056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuyleangIng"><b>Muyleang Ing</b></a><br><sub>&#64;MuyleangIng · 82 followers</sub></td>
+<td><a href="https://github.com/MuyleangIng"><img src="https://avatars.githubusercontent.com/u/116934056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuyleangIng"><b>Muyleang Ing</b></a><br><sub>&#64;MuyleangIng · 83 followers</sub></td>
 <td align="right"><b>684</b></td>
 <td align="right">610</td>
 <td align="right">8</td>
@@ -205,7 +205,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/KimangKhenng"><img src="https://avatars.githubusercontent.com/u/27796486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KimangKhenng"><b>Kheang Kimang</b></a><br><sub>&#64;KimangKhenng · 267 followers</sub></td>
+<td><a href="https://github.com/KimangKhenng"><img src="https://avatars.githubusercontent.com/u/27796486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KimangKhenng"><b>Kheang Kimang</b></a><br><sub>&#64;KimangKhenng · 268 followers</sub></td>
 <td align="right"><b>463</b></td>
 <td align="right">389</td>
 <td align="right">41</td>
@@ -385,15 +385,6 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/DJ-Raven"><img src="https://avatars.githubusercontent.com/u/58245926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DJ-Raven"><b>Raven Laing</b></a><br><sub>&#64;DJ-Raven · 1,209 followers</sub></td>
-<td align="right"><b>270</b></td>
-<td align="right">249</td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/degero"><img src="https://avatars.githubusercontent.com/u/1627575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/degero"><b>Chad</b></a><br><sub>&#64;degero · 4 followers</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">197</td>
@@ -402,13 +393,22 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Sothiphak"><img src="https://avatars.githubusercontent.com/u/158464083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sothiphak"><b>Sopheap Sothiphak</b></a><br><sub>&#64;Sothiphak · 0 followers</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">235</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/DJ-Raven"><img src="https://avatars.githubusercontent.com/u/58245926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DJ-Raven"><b>Raven Laing</b></a><br><sub>&#64;DJ-Raven · 1,209 followers</sub></td>
+<td align="right"><b>249</b></td>
+<td align="right">228</td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -511,7 +511,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/bsthen"><img src="https://avatars.githubusercontent.com/u/67461012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bsthen"><b>BAN Sothen</b></a><br><sub>&#64;bsthen · 63 followers</sub></td>
+<td><a href="https://github.com/bsthen"><img src="https://avatars.githubusercontent.com/u/67461012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bsthen"><b>BAN Sothen</b></a><br><sub>&#64;bsthen · 64 followers</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">161</td>
 <td align="right">0</td>
@@ -916,7 +916,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/tfd-ed"><img src="https://avatars.githubusercontent.com/u/88570637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tfd-ed"><b>tfd-ed</b></a><br><sub>&#64;tfd-ed · 226 followers</sub></td>
+<td><a href="https://github.com/tfd-ed"><img src="https://avatars.githubusercontent.com/u/88570637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tfd-ed"><b>tfd-ed</b></a><br><sub>&#64;tfd-ed · 227 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">25</td>
 <td align="right">1</td>
@@ -1325,7 +1325,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 185 of 434 discovered developers (249 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

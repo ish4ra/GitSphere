@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **127** | 22 Nov 2026 | <a href="../../data/contributors/XK.json">JSON</a> |
+| 🟡 Provisional | **127** | 22 Nov 2026 | <a href="../../data/contributors/XK.json">JSON</a> |
 
 </div>
 
@@ -178,7 +178,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/TopazTK"><img src="https://avatars.githubusercontent.com/u/95656963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TopazTK"><b>Topaz Whitelock</b></a><br><sub>&#64;TopazTK · 49 followers</sub></td>
+<td><a href="https://github.com/TopazTK"><img src="https://avatars.githubusercontent.com/u/95656963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TopazTK"><b>Topaz Whitelock</b></a><br><sub>&#64;TopazTK · 50 followers</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">243</td>
 <td align="right">11</td>
@@ -358,7 +358,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/ledjon-behluli"><img src="https://avatars.githubusercontent.com/u/46324828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ledjon-behluli"><b>Ledjon Behluli</b></a><br><sub>&#64;ledjon-behluli · 70 followers</sub></td>
+<td><a href="https://github.com/ledjon-behluli"><img src="https://avatars.githubusercontent.com/u/46324828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ledjon-behluli"><b>Ledjon Behluli</b></a><br><sub>&#64;ledjon-behluli · 71 followers</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">106</td>
 <td align="right">7</td>
@@ -754,7 +754,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/ergini"><img src="https://avatars.githubusercontent.com/u/113962607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ergini"><b>Ergini</b></a><br><sub>&#64;ergini · 5 followers</sub></td>
+<td><a href="https://github.com/ergini"><img src="https://avatars.githubusercontent.com/u/113962607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ergini"><b>Ergin K</b></a><br><sub>&#64;ergini · 5 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">14</td>
 <td align="right">1</td>
@@ -1132,7 +1132,7 @@
 </tr>
 <tr>
 <td align="right">124</td>
-<td><a href="https://github.com/vjanz"><img src="https://avatars.githubusercontent.com/u/25842655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjanz"><b>Valon Januzaj</b></a><br><sub>&#64;vjanz · 8,982 followers</sub></td>
+<td><a href="https://github.com/vjanz"><img src="https://avatars.githubusercontent.com/u/25842655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjanz"><b>Valon Januzaj</b></a><br><sub>&#64;vjanz · 8,979 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1172,7 +1172,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 168 of 403 discovered developers (235 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

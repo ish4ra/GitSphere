@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **413** | 04 Dec 2026 | <a href="../../data/developers/BS.json">JSON</a> |
+| 🟡 Provisional | **413** | 05 Dec 2026 | <a href="../../data/developers/BS.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/steveWDamesJr"><img src="https://avatars.githubusercontent.com/u/81635839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steveWDamesJr"><b>Steve</b></a><br><sub>&#64;steveWDamesJr</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">77</td>
 <td><sub>The Bahamas</sub></td>
 </tr>

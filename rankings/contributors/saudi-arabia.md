@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **127** | 22 Nov 2026 | <a href="../../data/contributors/SA.json">JSON</a> |
+| 🟡 Provisional | **127** | 22 Nov 2026 | <a href="../../data/contributors/SA.json">JSON</a> |
 
 </div>
 
@@ -142,10 +142,10 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/shakiliitju"><img src="https://avatars.githubusercontent.com/u/84621547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakiliitju"><b>Md. Shakil Hossain</b></a><br><sub>&#64;shakiliitju · 1,383 followers</sub></td>
-<td align="right"><b>710</b></td>
-<td align="right">678</td>
-<td align="right">27</td>
+<td><a href="https://github.com/shakiliitju"><img src="https://avatars.githubusercontent.com/u/84621547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakiliitju"><b>Md. Shakil Hossain</b></a><br><sub>&#64;shakiliitju · 1,382 followers</sub></td>
+<td align="right"><b>741</b></td>
+<td align="right">708</td>
+<td align="right">28</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -250,7 +250,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/ALLIA12"><img src="https://avatars.githubusercontent.com/u/64721459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALLIA12"><b>Ali Habibullah</b></a><br><sub>&#64;ALLIA12 · 138 followers</sub></td>
+<td><a href="https://github.com/ALLIA12"><img src="https://avatars.githubusercontent.com/u/64721459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALLIA12"><b>Ali Habibullah</b></a><br><sub>&#64;ALLIA12 · 139 followers</sub></td>
 <td align="right"><b>384</b></td>
 <td align="right">377</td>
 <td align="right">1</td>
@@ -259,7 +259,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/Abobkeryousif"><img src="https://avatars.githubusercontent.com/u/102430706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abobkeryousif"><b>Abobker Yousif</b></a><br><sub>&#64;Abobkeryousif · 126 followers</sub></td>
+<td><a href="https://github.com/Abobkeryousif"><img src="https://avatars.githubusercontent.com/u/102430706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abobkeryousif"><b>Abobker Yousif</b></a><br><sub>&#64;Abobkeryousif · 131 followers</sub></td>
 <td align="right"><b>357</b></td>
 <td align="right">308</td>
 <td align="right">33</td>
@@ -934,7 +934,7 @@
 </tr>
 <tr>
 <td align="right">102</td>
-<td><a href="https://github.com/BandarHL"><img src="https://avatars.githubusercontent.com/u/31299470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BandarHL"><b>Bandar Alruwaili</b></a><br><sub>&#64;BandarHL · 1,314 followers</sub></td>
+<td><a href="https://github.com/BandarHL"><img src="https://avatars.githubusercontent.com/u/31299470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BandarHL"><b>Bandar Alruwaili</b></a><br><sub>&#64;BandarHL · 1,315 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td align="right">2</td>
@@ -1051,7 +1051,7 @@
 </tr>
 <tr>
 <td align="right">115</td>
-<td><a href="https://github.com/alhazmy13"><img src="https://avatars.githubusercontent.com/u/4659608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alhazmy13"><b>Abdullah Alhazmy</b></a><br><sub>&#64;alhazmy13 · 476 followers</sub></td>
+<td><a href="https://github.com/alhazmy13"><img src="https://avatars.githubusercontent.com/u/4659608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alhazmy13"><b>Abdullah Alhazmy</b></a><br><sub>&#64;alhazmy13 · 477 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -1172,8 +1172,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 157 of 566 discovered developers (409 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 157 of 569 discovered developers (412 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 141 in round 1.

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **133** | 22 Nov 2026 | <a href="../../data/contributors/UA.json">JSON</a> |
+| 🟡 Provisional | **133** | 22 Nov 2026 | <a href="../../data/contributors/UA.json">JSON</a> |
 
 </div>
 
@@ -79,7 +79,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/rashevskyv"><img src="https://avatars.githubusercontent.com/u/18294541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rashevskyv"><b>xHR</b></a><br><sub>&#64;rashevskyv · 505 followers</sub></td>
+<td><a href="https://github.com/rashevskyv"><img src="https://avatars.githubusercontent.com/u/18294541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rashevskyv"><b>xHR</b></a><br><sub>&#64;rashevskyv · 508 followers</sub></td>
 <td align="right"><b>4,857</b></td>
 <td align="right">4,763</td>
 <td align="right">13</td>
@@ -214,7 +214,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/makasim"><img src="https://avatars.githubusercontent.com/u/143206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makasim"><b>Max Kotliar</b></a><br><sub>&#64;makasim · 431 followers</sub></td>
+<td><a href="https://github.com/makasim"><img src="https://avatars.githubusercontent.com/u/143206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makasim"><b>Max Kotliar</b></a><br><sub>&#64;makasim · 432 followers</sub></td>
 <td align="right"><b>1,727</b></td>
 <td align="right">991</td>
 <td align="right">216</td>
@@ -223,7 +223,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/mourner"><img src="https://avatars.githubusercontent.com/u/25395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mourner"><b>Volodymyr Agafonkin</b></a><br><sub>&#64;mourner · 6,308 followers</sub></td>
+<td><a href="https://github.com/mourner"><img src="https://avatars.githubusercontent.com/u/25395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mourner"><b>Volodymyr Agafonkin</b></a><br><sub>&#64;mourner · 6,313 followers</sub></td>
 <td align="right"><b>1,493</b></td>
 <td align="right">1,106</td>
 <td align="right">128</td>
@@ -286,7 +286,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/serhii-londar"><img src="https://avatars.githubusercontent.com/u/15808174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serhii-londar"><b>Serhii Londar</b></a><br><sub>&#64;serhii-londar · 869 followers</sub></td>
+<td><a href="https://github.com/serhii-londar"><img src="https://avatars.githubusercontent.com/u/15808174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serhii-londar"><b>Serhii Londar</b></a><br><sub>&#64;serhii-londar · 875 followers</sub></td>
 <td align="right"><b>1,079</b></td>
 <td align="right">706</td>
 <td align="right">339</td>
@@ -349,7 +349,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/denysdovhan"><img src="https://avatars.githubusercontent.com/u/3459374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denysdovhan"><b>Denys Dovhan</b></a><br><sub>&#64;denysdovhan · 3,021 followers</sub></td>
+<td><a href="https://github.com/denysdovhan"><img src="https://avatars.githubusercontent.com/u/3459374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denysdovhan"><b>Denys Dovhan</b></a><br><sub>&#64;denysdovhan · 3,022 followers</sub></td>
 <td align="right"><b>827</b></td>
 <td align="right">649</td>
 <td align="right">126</td>
@@ -385,7 +385,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/dimaportenko"><img src="https://avatars.githubusercontent.com/u/6594232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimaportenko"><b>Dima Portenko</b></a><br><sub>&#64;dimaportenko · 139 followers</sub></td>
+<td><a href="https://github.com/dimaportenko"><img src="https://avatars.githubusercontent.com/u/6594232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimaportenko"><b>Dima Portenko</b></a><br><sub>&#64;dimaportenko · 138 followers</sub></td>
 <td align="right"><b>719</b></td>
 <td align="right">689</td>
 <td align="right">9</td>
@@ -1024,7 +1024,7 @@
 </tr>
 <tr>
 <td align="right">112</td>
-<td><a href="https://github.com/zverok"><img src="https://avatars.githubusercontent.com/u/129656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zverok"><b>Victor Shepelev</b></a><br><sub>&#64;zverok · 550 followers</sub></td>
+<td><a href="https://github.com/zverok"><img src="https://avatars.githubusercontent.com/u/129656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zverok"><b>Victor Shepelev</b></a><br><sub>&#64;zverok · 549 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">11</td>
 <td align="right">9</td>
@@ -1132,7 +1132,7 @@
 </tr>
 <tr>
 <td align="right">124</td>
-<td><a href="https://github.com/vadimdemedes"><img src="https://avatars.githubusercontent.com/u/697676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vadimdemedes"><b>Vadim Demedes</b></a><br><sub>&#64;vadimdemedes · 2,738 followers</sub></td>
+<td><a href="https://github.com/vadimdemedes"><img src="https://avatars.githubusercontent.com/u/697676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vadimdemedes"><b>Vadim Demedes</b></a><br><sub>&#64;vadimdemedes · 2,737 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td align="right">2</td>
@@ -1226,8 +1226,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 146 of 1,348 discovered developers (1,202 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 146 of 1,347 discovered developers (1,201 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 178 in round 2.

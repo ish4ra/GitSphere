@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **144** | 22 Nov 2026 | <a href="../../data/contributors/LK.json">JSON</a> |
+| 🟡 Provisional | **144** | 22 Nov 2026 | <a href="../../data/contributors/LK.json">JSON</a> |
 
 </div>
 
@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/sameerasw"><img src="https://avatars.githubusercontent.com/u/68902530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameerasw"><b>sameerasw.com</b></a><br><sub>&#64;sameerasw · 1,111 followers</sub></td>
+<td><a href="https://github.com/sameerasw"><img src="https://avatars.githubusercontent.com/u/68902530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameerasw"><b>sameerasw.com</b></a><br><sub>&#64;sameerasw · 1,115 followers</sub></td>
 <td align="right"><b>12,869</b></td>
 <td align="right">11,891</td>
 <td align="right">614</td>
@@ -70,7 +70,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/ravindu644"><img src="https://avatars.githubusercontent.com/u/126038496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ravindu644"><b>Ravindu Deshan</b></a><br><sub>&#64;ravindu644 · 545 followers</sub></td>
+<td><a href="https://github.com/ravindu644"><img src="https://avatars.githubusercontent.com/u/126038496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ravindu644"><b>Ravindu Deshan</b></a><br><sub>&#64;ravindu644 · 548 followers</sub></td>
 <td align="right"><b>4,122</b></td>
 <td align="right">3,864</td>
 <td align="right">47</td>
@@ -133,7 +133,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/arunoda"><img src="https://avatars.githubusercontent.com/u/50838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arunoda"><b>Arunoda Susiripala</b></a><br><sub>&#64;arunoda · 2,629 followers</sub></td>
+<td><a href="https://github.com/arunoda"><img src="https://avatars.githubusercontent.com/u/50838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arunoda"><b>Arunoda Susiripala</b></a><br><sub>&#64;arunoda · 2,630 followers</sub></td>
 <td align="right"><b>2,140</b></td>
 <td align="right">2,127</td>
 <td align="right">1</td>
@@ -250,7 +250,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/ish4ra"><img src="https://avatars.githubusercontent.com/u/31559535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ish4ra"><b>Ishara Lakshan</b></a><br><sub>&#64;ish4ra · 136 followers</sub></td>
+<td><a href="https://github.com/ish4ra"><img src="https://avatars.githubusercontent.com/u/31559535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ish4ra"><b>Ishara Lakshan</b></a><br><sub>&#64;ish4ra · 137 followers</sub></td>
 <td align="right"><b>970</b></td>
 <td align="right">785</td>
 <td align="right">146</td>
@@ -826,7 +826,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/uchamod"><img src="https://avatars.githubusercontent.com/u/128582580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uchamod"><b>Chamod Udara</b></a><br><sub>&#64;uchamod · 129 followers</sub></td>
+<td><a href="https://github.com/uchamod"><img src="https://avatars.githubusercontent.com/u/128582580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uchamod"><b>Chamod Udara</b></a><br><sub>&#64;uchamod · 139 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">64</td>
 <td align="right">9</td>
@@ -1042,7 +1042,7 @@
 </tr>
 <tr>
 <td align="right">114</td>
-<td><a href="https://github.com/rockz5555"><img src="https://avatars.githubusercontent.com/u/6379379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rockz5555"><b>Nijoo</b></a><br><sub>&#64;rockz5555 · 119 followers</sub></td>
+<td><a href="https://github.com/rockz5555"><img src="https://avatars.githubusercontent.com/u/6379379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rockz5555"><b>Nijoo</b></a><br><sub>&#64;rockz5555 · 118 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">32</td>
 <td align="right">1</td>
@@ -1325,8 +1325,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 155 of 928 discovered developers (773 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 155 of 960 discovered developers (805 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 95 in round 1.

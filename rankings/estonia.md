@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Avalonia"><b>AvaloniaUI/Avalonia</b></a><br><sub>Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI</sub></td>
-<td align="right"><b>31,931</b></td>
-<td align="right">2,932</td>
+<td align="right"><b>31,930</b></td>
+<td align="right">2,933</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/organicmaps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/organicmaps/organicmaps"><b>organicmaps/organicmaps</b></a><br><sub>🍃 Organic Maps is a free Android &amp; iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. I…</sub></td>
-<td align="right"><b>16,301</b></td>
-<td align="right">1,782</td>
+<td align="right"><b>16,313</b></td>
+<td align="right">1,784</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/egonelbre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egonelbre/gophers"><b>egonelbre/gophers</b></a><br><sub>Free gophers</sub></td>
-<td align="right"><b>3,866</b></td>
+<td align="right"><b>3,867</b></td>
 <td align="right">180</td>
 <td>Go</td>
 </tr>
@@ -116,13 +116,13 @@
 <td align="right">14</td>
 <td><img src="https://github.com/aerokube.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aerokube/selenoid"><b>aerokube/selenoid</b></a> <sub>archived</sub><br><sub>Selenium Hub successor running browsers within containers. Scalable, immutable, self hosted Selenium-Grid on any platfo…</sub></td>
 <td align="right"><b>2,650</b></td>
-<td align="right">366</td>
+<td align="right">365</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/erengy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erengy/taiga"><b>erengy/taiga</b></a><br><sub>A lightweight anime tracker for Windows</sub></td>
-<td align="right"><b>2,346</b></td>
+<td align="right"><b>2,351</b></td>
 <td align="right">266</td>
 <td>C++</td>
 </tr>
@@ -136,14 +136,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Wirasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wirasm/prp"><b>Wirasm/prp</b></a><br><sub>Prompts, workflows and more for agentic engineering</sub></td>
-<td align="right"><b>2,271</b></td>
+<td align="right"><b>2,273</b></td>
 <td align="right">592</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/emailengine"><b>postalsys/emailengine</b></a><br><sub>Headless email client</sub></td>
-<td align="right"><b>2,259</b></td>
+<td align="right"><b>2,258</b></td>
 <td align="right">229</td>
 <td>JavaScript</td>
 </tr>
@@ -164,14 +164,14 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/LumePart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LumePart/Explo"><b>LumePart/Explo</b></a><br><sub>Spotify&#39;s &quot;Discover Weekly&quot; for self-hosted music systems</sub></td>
-<td align="right"><b>2,133</b></td>
+<td align="right"><b>2,135</b></td>
 <td align="right">62</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/zone-eu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zone-eu/wildduck"><b>zone-eu/wildduck</b></a><br><sub>Opinionated email server</sub></td>
-<td align="right"><b>2,116</b></td>
+<td align="right"><b>2,115</b></td>
 <td align="right">287</td>
 <td>JavaScript</td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/carlrobertoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlrobertoh/ProxyAI"><b>carlrobertoh/ProxyAI</b></a><br><sub>The leading open-source AI copilot for JetBrains. Connect to any model in any environment, and customize your coding ex…</sub></td>
-<td align="right"><b>1,940</b></td>
+<td align="right"><b>1,942</b></td>
 <td align="right">406</td>
 <td>Kotlin</td>
 </tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/mailparser"><b>nodemailer/mailparser</b></a><br><sub>Decode mime formatted e-mails</sub></td>
-<td align="right"><b>1,675</b></td>
+<td align="right"><b>1,676</b></td>
 <td align="right">289</td>
 <td>TypeScript</td>
 </tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Avalonia.Samples"><b>AvaloniaUI/Avalonia.Samples</b></a><br><sub>Avalonia.Samples aims to provide some minimal samples focusing on a particular issue at a time. This should help gettin…</sub></td>
-<td align="right"><b>1,180</b></td>
+<td align="right"><b>1,181</b></td>
 <td align="right">221</td>
 <td>HTML</td>
 </tr>
@@ -710,15 +710,15 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/dennwc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dennwc/dom"><b>dennwc/dom</b></a><br><sub>DOM library for Go and WASM</sub></td>
-<td align="right"><b>506</b></td>
-<td align="right">62</td>
+<td align="right"><b>505</b></td>
+<td align="right">61</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/ilyachch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilyachch/django-rest-framework-rusdoc"><b>ilyachch/django-rest-framework-rusdoc</b></a><br><sub>Russian Translation of official Django REST Framework documentation / Русский перевод документации Django REST Framework</sub></td>
 <td align="right"><b>487</b></td>
-<td align="right">161</td>
+<td align="right">160</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 487 stars; 150 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

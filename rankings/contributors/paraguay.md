@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **117** | 22 Nov 2026 | <a href="../../data/contributors/PY.json">JSON</a> |
+| 🟡 Provisional | **117** | 22 Nov 2026 | <a href="../../data/contributors/PY.json">JSON</a> |
 
 </div>
 
@@ -53,10 +53,10 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/matiasinsaurralde"><img src="https://avatars.githubusercontent.com/u/20110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiasinsaurralde"><b>Matías Insaurralde</b></a><br><sub>&#64;matiasinsaurralde · 2,060 followers</sub></td>
-<td align="right"><b>1,042</b></td>
-<td align="right">460</td>
-<td align="right">346</td>
-<td align="right">154</td>
+<td align="right"><b>1,051</b></td>
+<td align="right">459</td>
+<td align="right">345</td>
+<td align="right">165</td>
 <td align="right">13</td>
 </tr>
 <tr>
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/juanhuttemann"><img src="https://avatars.githubusercontent.com/u/6674725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanhuttemann"><b>Juan Hüttemann</b></a><br><sub>&#64;juanhuttemann · 86 followers</sub></td>
+<td><a href="https://github.com/juanhuttemann"><img src="https://avatars.githubusercontent.com/u/6674725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanhuttemann"><b>Juan Hüttemann</b></a><br><sub>&#64;juanhuttemann · 84 followers</sub></td>
 <td align="right"><b>829</b></td>
 <td align="right">819</td>
 <td align="right">1</td>
@@ -1082,7 +1082,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 157 of 435 discovered developers (278 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

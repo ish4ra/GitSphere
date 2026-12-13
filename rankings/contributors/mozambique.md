@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **117** | 22 Nov 2026 | <a href="../../data/contributors/MZ.json">JSON</a> |
+| 🟡 Provisional | **117** | 22 Nov 2026 | <a href="../../data/contributors/MZ.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/DandelionSprout"><img src="https://avatars.githubusercontent.com/u/22780683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DandelionSprout"><b>Imre Eilertsen</b></a><br><sub>&#64;DandelionSprout · 454 followers</sub></td>
+<td><a href="https://github.com/DandelionSprout"><img src="https://avatars.githubusercontent.com/u/22780683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DandelionSprout"><b>Imre Eilertsen</b></a><br><sub>&#64;DandelionSprout · 455 followers</sub></td>
 <td align="right"><b>6,436</b></td>
 <td align="right">3,603</td>
 <td align="right">2,278</td>
@@ -124,7 +124,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/itsgaspr"><img src="https://avatars.githubusercontent.com/u/145218296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsgaspr"><b>Gaspar Mario Chichava</b></a><br><sub>&#64;itsgaspr · 27 followers</sub></td>
+<td><a href="https://github.com/itsgaspr"><img src="https://avatars.githubusercontent.com/u/145218296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsgaspr"><b>Gaspar Mario Chichava</b></a><br><sub>&#64;itsgaspr · 26 followers</sub></td>
 <td align="right"><b>478</b></td>
 <td align="right">463</td>
 <td align="right">2</td>
@@ -142,7 +142,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/AghastyGD"><img src="https://avatars.githubusercontent.com/u/95558305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AghastyGD"><b>Augusto Domingos</b></a><br><sub>&#64;AghastyGD · 50 followers</sub></td>
+<td><a href="https://github.com/AghastyGD"><img src="https://avatars.githubusercontent.com/u/95558305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AghastyGD"><b>Augusto Domingos</b></a><br><sub>&#64;AghastyGD · 51 followers</sub></td>
 <td align="right"><b>411</b></td>
 <td align="right">300</td>
 <td align="right">32</td>
@@ -340,7 +340,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/EusebioSimango"><img src="https://avatars.githubusercontent.com/u/56705157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EusebioSimango"><b>Eusebio Simango</b></a><br><sub>&#64;EusebioSimango · 40 followers</sub></td>
+<td><a href="https://github.com/EusebioSimango"><img src="https://avatars.githubusercontent.com/u/56705157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EusebioSimango"><b>Eusebio Simango</b></a><br><sub>&#64;EusebioSimango · 41 followers</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">78</td>
 <td align="right">11</td>
@@ -394,7 +394,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/Jay-Ubisse"><img src="https://avatars.githubusercontent.com/u/80850402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jay-Ubisse"><b>Jay Ubisse</b></a><br><sub>&#64;Jay-Ubisse · 44 followers</sub></td>
+<td><a href="https://github.com/Jay-Ubisse"><img src="https://avatars.githubusercontent.com/u/80850402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jay-Ubisse"><b>Jay Ubisse</b></a><br><sub>&#64;Jay-Ubisse · 45 followers</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">65</td>
 <td align="right">10</td>
@@ -421,7 +421,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/GraHms"><img src="https://avatars.githubusercontent.com/u/12021468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GraHms"><b>Ismael GraHms</b></a><br><sub>&#64;GraHms · 132 followers</sub></td>
+<td><a href="https://github.com/GraHms"><img src="https://avatars.githubusercontent.com/u/12021468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GraHms"><b>Ismael GraHms</b></a><br><sub>&#64;GraHms · 133 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">65</td>
 <td align="right">5</td>
@@ -619,7 +619,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/samjamsh"><img src="https://avatars.githubusercontent.com/u/75454542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samjamsh"><b>Al Yasir</b></a><br><sub>&#64;samjamsh · 16 followers</sub></td>
+<td><a href="https://github.com/samjamsh"><img src="https://avatars.githubusercontent.com/u/75454542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samjamsh"><b>Al Yasir</b></a><br><sub>&#64;samjamsh · 17 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">27</td>
 <td align="right">0</td>
@@ -682,7 +682,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/ctivir"><img src="https://avatars.githubusercontent.com/u/14822477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ctivir"><b>&#64;jaguar</b></a><br><sub>&#64;ctivir · 29 followers</sub></td>
+<td><a href="https://github.com/ctivir"><img src="https://avatars.githubusercontent.com/u/14822477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ctivir"><b>&#64;jaguar</b></a><br><sub>&#64;ctivir · 31 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">6</td>
 <td align="right">4</td>
@@ -1082,8 +1082,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 164 of 404 discovered developers (240 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 164 of 458 discovered developers (294 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 92 in round 1.

@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T01:03:46.046Z",
 "terms": {"count":65,"fingerprint":"65:d3bcff9a"},
-"termIndex": 18,
-"specIndex": 1,
-"active": null,
+"termIndex": 20,
+"specIndex": 0,
+"active": {"term":"North Province","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-13T04:05:44.573Z","stats":{"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":42,"pages":42,"accounts":319},
-"updatedAt": "2026-12-09T11:33:32.682Z"
+"stats": {"requests":48,"pages":48,"accounts":469},
+"updatedAt": "2026-12-13T04:05:44.573Z"
 }

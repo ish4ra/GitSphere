@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **423** | 04 Dec 2026 | <a href="../../data/developers/FJ.json">JSON</a> |
+| 🟡 Provisional | **423** | 05 Dec 2026 | <a href="../../data/developers/FJ.json">JSON</a> |
 
 </div>
 
@@ -1731,31 +1731,31 @@
 </tr>
 <tr>
 <td align="right">245</td>
+<td><a href="https://github.com/micahamd"><img src="https://avatars.githubusercontent.com/u/76642328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micahamd"><b>Micah Amd</b></a><br><sub>&#64;micahamd</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">20</td>
+<td><sub>Fiji</sub></td>
+</tr>
+<tr>
+<td align="right">246</td>
 <td><a href="https://github.com/wangxiaohuiboy"><img src="https://avatars.githubusercontent.com/u/70336164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wangxiaohuiboy"><b>wangyaohui</b></a><br><sub>&#64;wangxiaohuiboy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">20</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">246</td>
+<td align="right">247</td>
 <td><a href="https://github.com/cockyleon"><img src="https://avatars.githubusercontent.com/u/128571444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cockyleon"><b>CockyLeon</b></a><br><sub>&#64;cockyleon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">247</td>
+<td align="right">248</td>
 <td><a href="https://github.com/dejunDev"><img src="https://avatars.githubusercontent.com/u/70690974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dejunDev"><b>ZCoder</b></a><br><sub>&#64;dejunDev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>1323 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
-</tr>
-<tr>
-<td align="right">248</td>
-<td><a href="https://github.com/micahamd"><img src="https://avatars.githubusercontent.com/u/76642328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micahamd"><b>Micah Amd</b></a><br><sub>&#64;micahamd</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">19</td>
-<td><sub>Fiji</sub></td>
 </tr>
 <tr>
 <td align="right">249</td>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **149** | 22 Nov 2026 | <a href="../../data/contributors/EE.json">JSON</a> |
+| 🟡 Provisional | **149** | 22 Nov 2026 | <a href="../../data/contributors/EE.json">JSON</a> |
 
 </div>
 
@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/Wirasm"><img src="https://avatars.githubusercontent.com/u/152263317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wirasm"><b>Rasmus Widing</b></a><br><sub>&#64;Wirasm · 427 followers</sub></td>
+<td><a href="https://github.com/Wirasm"><img src="https://avatars.githubusercontent.com/u/152263317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wirasm"><b>Rasmus Widing</b></a><br><sub>&#64;Wirasm · 429 followers</sub></td>
 <td align="right"><b>13,316</b></td>
 <td align="right">7,221</td>
 <td align="right">3,210</td>
@@ -133,7 +133,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/azdanov"><img src="https://avatars.githubusercontent.com/u/6123841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azdanov"><b>Anton Ždanov</b></a><br><sub>&#64;azdanov · 126 followers</sub></td>
+<td><a href="https://github.com/azdanov"><img src="https://avatars.githubusercontent.com/u/6123841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azdanov"><b>Anton Ždanov</b></a><br><sub>&#64;azdanov · 124 followers</sub></td>
 <td align="right"><b>2,820</b></td>
 <td align="right">2,238</td>
 <td align="right">382</td>
@@ -403,15 +403,6 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/visualGravitySense"><img src="https://avatars.githubusercontent.com/u/26278690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/visualGravitySense"><b>Dmitri Gornakov</b></a><br><sub>&#64;visualGravitySense · 3,900 followers</sub></td>
-<td align="right"><b>578</b></td>
-<td align="right">412</td>
-<td align="right">120</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/ieviev"><img src="https://avatars.githubusercontent.com/u/36763595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ieviev"><b>ieviev</b></a><br><sub>&#64;ieviev · 79 followers</sub></td>
 <td align="right"><b>547</b></td>
 <td align="right">533</td>
@@ -420,7 +411,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/MartinEesmaa"><img src="https://avatars.githubusercontent.com/u/88035011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MartinEesmaa"><b>Martin Eesmaa</b></a><br><sub>&#64;MartinEesmaa · 40 followers</sub></td>
 <td align="right"><b>537</b></td>
 <td align="right">421</td>
@@ -429,7 +420,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/valgur"><img src="https://avatars.githubusercontent.com/u/1778160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valgur"><b>Martin Valgur</b></a><br><sub>&#64;valgur · 139 followers</sub></td>
 <td align="right"><b>512</b></td>
 <td align="right">509</td>
@@ -438,7 +429,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/ly0va"><img src="https://avatars.githubusercontent.com/u/44246068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ly0va"><b>Lyova Potyomkin</b></a><br><sub>&#64;ly0va · 153 followers</sub></td>
 <td align="right"><b>511</b></td>
 <td align="right">473</td>
@@ -447,13 +438,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/aiqualitylab"><img src="https://avatars.githubusercontent.com/u/221746275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aiqualitylab"><b>Sreekanth Harigovindan</b></a><br><sub>&#64;aiqualitylab · 99 followers</sub></td>
 <td align="right"><b>482</b></td>
 <td align="right">340</td>
 <td align="right">53</td>
 <td align="right">67</td>
 <td align="right">11</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/visualGravitySense"><img src="https://avatars.githubusercontent.com/u/26278690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/visualGravitySense"><b>Dmitri Gornakov</b></a><br><sub>&#64;visualGravitySense · 3,912 followers</sub></td>
+<td align="right"><b>468</b></td>
+<td align="right">323</td>
+<td align="right">100</td>
+<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -1370,8 +1370,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 179 of 765 discovered developers (586 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 179 of 768 discovered developers (589 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

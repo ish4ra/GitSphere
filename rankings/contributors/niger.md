@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **106** | 22 Nov 2026 | <a href="../../data/contributors/NE.json">JSON</a> |
+| 🟡 Provisional | **106** | 22 Nov 2026 | <a href="../../data/contributors/NE.json">JSON</a> |
 
 </div>
 
@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/akaletekoffilevis"><img src="https://avatars.githubusercontent.com/u/194287490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akaletekoffilevis"><b>akaletekoffilevis</b></a><br><sub>&#64;akaletekoffilevis · 63 followers</sub></td>
+<td><a href="https://github.com/akaletekoffilevis"><img src="https://avatars.githubusercontent.com/u/194287490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akaletekoffilevis"><b>akaletekoffilevis</b></a><br><sub>&#64;akaletekoffilevis · 62 followers</sub></td>
 <td align="right"><b>2,047</b></td>
 <td align="right">1,857</td>
 <td align="right">88</td>
@@ -983,11 +983,11 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 160 of 412 discovered developers (252 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 160 of 504 discovered developers (344 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 13 of 65 in round 1.
+- **Location discovery:** term 14 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

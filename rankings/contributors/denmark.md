@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **176** | 22 Nov 2026 | <a href="../../data/contributors/DK.json">JSON</a> |
+| 🟡 Provisional | **176** | 22 Nov 2026 | <a href="../../data/contributors/DK.json">JSON</a> |
 
 </div>
 
@@ -178,7 +178,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/mikker"><img src="https://avatars.githubusercontent.com/u/2819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikker"><b>Mikkel Malmberg</b></a><br><sub>&#64;mikker · 971 followers</sub></td>
+<td><a href="https://github.com/mikker"><img src="https://avatars.githubusercontent.com/u/2819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikker"><b>Mikkel Malmberg</b></a><br><sub>&#64;mikker · 972 followers</sub></td>
 <td align="right"><b>3,209</b></td>
 <td align="right">3,031</td>
 <td align="right">116</td>
@@ -223,7 +223,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/sepandhaghighi"><img src="https://avatars.githubusercontent.com/u/7515099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sepandhaghighi"><b>Sepand Haghighi</b></a><br><sub>&#64;sepandhaghighi · 929 followers</sub></td>
+<td><a href="https://github.com/sepandhaghighi"><img src="https://avatars.githubusercontent.com/u/7515099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sepandhaghighi"><b>Sepand Haghighi</b></a><br><sub>&#64;sepandhaghighi · 931 followers</sub></td>
 <td align="right"><b>2,745</b></td>
 <td align="right">1,072</td>
 <td align="right">1,179</td>
@@ -295,7 +295,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/sorenlouv"><img src="https://avatars.githubusercontent.com/u/209966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sorenlouv"><b>Søren Louv-Jansen</b></a><br><sub>&#64;sorenlouv · 251 followers</sub></td>
+<td><a href="https://github.com/sorenlouv"><img src="https://avatars.githubusercontent.com/u/209966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sorenlouv"><b>Søren Louv-Jansen</b></a><br><sub>&#64;sorenlouv · 250 followers</sub></td>
 <td align="right"><b>2,103</b></td>
 <td align="right">582</td>
 <td align="right">1,426</td>
@@ -457,7 +457,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/thomasp85"><img src="https://avatars.githubusercontent.com/u/1775316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasp85"><b>Thomas Lin Pedersen</b></a><br><sub>&#64;thomasp85 · 3,291 followers</sub></td>
+<td><a href="https://github.com/thomasp85"><img src="https://avatars.githubusercontent.com/u/1775316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasp85"><b>Thomas Lin Pedersen</b></a><br><sub>&#64;thomasp85 · 3,293 followers</sub></td>
 <td align="right"><b>1,483</b></td>
 <td align="right">959</td>
 <td align="right">152</td>
@@ -466,15 +466,6 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/yoshuawuyts"><img src="https://avatars.githubusercontent.com/u/2467194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yoshuawuyts"><b>Yosh</b></a><br><sub>&#64;yoshuawuyts · 3,431 followers</sub></td>
-<td align="right"><b>1,457</b></td>
-<td align="right">682</td>
-<td align="right">259</td>
-<td align="right">248</td>
-<td align="right">259</td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/abrudz"><img src="https://avatars.githubusercontent.com/u/10961427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abrudz"><b>Adám Brudzewsky</b></a><br><sub>&#64;abrudz · 144 followers</sub></td>
 <td align="right"><b>1,454</b></td>
 <td align="right">787</td>
@@ -483,13 +474,22 @@
 <td align="right">297</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/david-christiansen"><img src="https://avatars.githubusercontent.com/u/115330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david-christiansen"><b>David Thrane Christiansen</b></a><br><sub>&#64;david-christiansen · 589 followers</sub></td>
 <td align="right"><b>1,451</b></td>
 <td align="right">704</td>
 <td align="right">627</td>
 <td align="right">98</td>
 <td align="right">15</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/yoshuawuyts"><img src="https://avatars.githubusercontent.com/u/2467194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yoshuawuyts"><b>Yosh</b></a><br><sub>&#64;yoshuawuyts · 3,418 followers</sub></td>
+<td align="right"><b>1,416</b></td>
+<td align="right">667</td>
+<td align="right">245</td>
+<td align="right">242</td>
+<td align="right">256</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -556,7 +556,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/klauspost"><img src="https://avatars.githubusercontent.com/u/5663952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klauspost"><b>Klaus Post</b></a><br><sub>&#64;klauspost · 3,972 followers</sub></td>
+<td><a href="https://github.com/klauspost"><img src="https://avatars.githubusercontent.com/u/5663952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klauspost"><b>Klaus Post</b></a><br><sub>&#64;klauspost · 3,974 followers</sub></td>
 <td align="right"><b>1,085</b></td>
 <td align="right">359</td>
 <td align="right">281</td>
@@ -1438,7 +1438,7 @@
 </tr>
 <tr>
 <td align="right">158</td>
-<td><a href="https://github.com/SebLague"><img src="https://avatars.githubusercontent.com/u/4266663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebLague"><b>Sebastian Lague</b></a><br><sub>&#64;SebLague · 24,656 followers</sub></td>
+<td><a href="https://github.com/SebLague"><img src="https://avatars.githubusercontent.com/u/4266663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebLague"><b>Sebastian Lague</b></a><br><sub>&#64;SebLague · 24,659 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">14</td>
 <td align="right">1</td>
@@ -1613,8 +1613,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 183 of 1,305 discovered developers (1,122 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 183 of 1,310 discovered developers (1,127 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

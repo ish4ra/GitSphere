@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **130** | 22 Nov 2026 | <a href="../../data/contributors/ME.json">JSON</a> |
+| 🟡 Provisional | **130** | 22 Nov 2026 | <a href="../../data/contributors/ME.json">JSON</a> |
 
 </div>
 
@@ -394,7 +394,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/3x6dll9ff"><img src="https://avatars.githubusercontent.com/u/103842703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3x6dll9ff"><b>Danila</b></a><br><sub>&#64;3x6dll9ff · 16 followers</sub></td>
+<td><a href="https://github.com/3x6dll9ff"><img src="https://avatars.githubusercontent.com/u/103842703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3x6dll9ff"><b>Danila</b></a><br><sub>&#64;3x6dll9ff · 15 followers</sub></td>
 <td align="right"><b>200</b></td>
 <td align="right">170</td>
 <td align="right">26</td>
@@ -961,7 +961,7 @@
 </tr>
 <tr>
 <td align="right">105</td>
-<td><a href="https://github.com/r0pe-12"><img src="https://avatars.githubusercontent.com/u/103515806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r0pe-12"><b>Petar Simonovic</b></a><br><sub>&#64;r0pe-12 · 22 followers</sub></td>
+<td><a href="https://github.com/r0pe-12"><img src="https://avatars.githubusercontent.com/u/103515806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r0pe-12"><b>Petar Simonovic</b></a><br><sub>&#64;r0pe-12 · 23 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -1015,7 +1015,7 @@
 </tr>
 <tr>
 <td align="right">111</td>
-<td><a href="https://github.com/janisivanoov"><img src="https://avatars.githubusercontent.com/u/85873435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janisivanoov"><b>Ivan</b></a><br><sub>&#64;janisivanoov · 11 followers</sub></td>
+<td><a href="https://github.com/janisivanoov"><img src="https://avatars.githubusercontent.com/u/85873435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janisivanoov"><b>Ivan</b></a><br><sub>&#64;janisivanoov · 12 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td align="right">0</td>
@@ -1141,7 +1141,7 @@
 </tr>
 <tr>
 <td align="right">125</td>
-<td><a href="https://github.com/outoftardis"><img src="https://avatars.githubusercontent.com/u/17865025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/outoftardis"><b>Ekaterina Mekhnetsova</b></a><br><sub>&#64;outoftardis · 18 followers</sub></td>
+<td><a href="https://github.com/outoftardis"><img src="https://avatars.githubusercontent.com/u/17865025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/outoftardis"><b>Ekaterina Mekhnetsova</b></a><br><sub>&#64;outoftardis · 19 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -1199,8 +1199,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 163 of 398 discovered developers (235 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 163 of 428 discovered developers (265 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 44 in round 1.

@@ -25,14 +25,14 @@
 <td align="right">1</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/AdminLTE"><b>ColorlibHQ/AdminLTE</b></a><br><sub>AdminLTE - Free admin dashboard template based on Bootstrap 5</sub></td>
 <td align="right"><b>45,722</b></td>
-<td align="right">18,056</td>
+<td align="right">18,055</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/gentelella"><b>ColorlibHQ/gentelella</b></a><br><sub>Free admin dashboard template — vanilla JS, SCSS, Vite 8. No Bootstrap, no jQuery.</sub></td>
-<td align="right"><b>21,596</b></td>
-<td align="right">6,817</td>
+<td align="right"><b>21,597</b></td>
+<td align="right">6,816</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -87,22 +87,22 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/CommunityServer"><b>ONLYOFFICE/CommunityServer</b></a><br><sub>Free open source office suite with business productivity tools: document and project management, CRM, mail aggregator.</sub></td>
-<td align="right"><b>3,187</b></td>
+<td align="right"><b>3,188</b></td>
 <td align="right">671</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/arthepsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arthepsy/ssh-audit"><b>arthepsy/ssh-audit</b></a><br><sub>SSH server auditing (banner, key exchange, encryption, mac, compression, compatibility, security, etc)</sub></td>
-<td align="right"><b>2,990</b></td>
-<td align="right">259</td>
+<td align="right"><b>2,991</b></td>
+<td align="right">260</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/Bootstrap-Admin-Template"><b>puikinsh/Bootstrap-Admin-Template</b></a><br><sub>Metis - Free Bootstrap 5 Admin Dashboard Template</sub></td>
 <td align="right"><b>2,860</b></td>
-<td align="right">1,317</td>
+<td align="right">1,316</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -115,21 +115,21 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/YahnisElsts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahnisElsts/plugin-update-checker"><b>YahnisElsts/plugin-update-checker</b></a><br><sub>A custom update checker for WordPress plugins. Useful if you don&#39;t want to host your project in the official WP reposit…</sub></td>
-<td align="right"><b>2,585</b></td>
-<td align="right">434</td>
+<td align="right"><b>2,586</b></td>
+<td align="right">435</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/Docker-DocumentServer"><b>ONLYOFFICE/Docker-DocumentServer</b></a><br><sub>ONLYOFFICE Document Server is an online office suite comprising viewers and editors for texts, spreadsheets and present…</sub></td>
-<td align="right"><b>2,570</b></td>
+<td align="right"><b>2,576</b></td>
 <td align="right">715</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/nezvers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nezvers/Godot-GameTemplate"><b>nezvers/Godot-GameTemplate</b></a><br><sub>Template for top-down shooter, with solutions for tough problems.</sub></td>
-<td align="right"><b>1,680</b></td>
+<td align="right"><b>1,681</b></td>
 <td align="right">106</td>
 <td>GDScript</td>
 </tr>
@@ -374,14 +374,14 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/kube-mods.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kube-mods/kubejs"><b>kube-mods/kubejs</b></a></td>
-<td align="right"><b>486</b></td>
+<td align="right"><b>487</b></td>
 <td align="right">133</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/denis-g.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denis-g/steam-deck-optimization-guide"><b>denis-g/steam-deck-optimization-guide</b></a><br><sub>🎮 This guide contains descriptions of settings and utilities for safely improving the performance, and useful informat…</sub></td>
-<td align="right"><b>455</b></td>
+<td align="right"><b>456</b></td>
 <td align="right">14</td>
 <td>—</td>
 </tr>
@@ -396,13 +396,13 @@
 <td align="right">54</td>
 <td><img src="https://github.com/bakape.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bakape/shamichan"><b>bakape/shamichan</b></a> <sub>archived</sub><br><sub>anonymous realtime imageboard focused on high performance and transparent moderation</sub></td>
 <td align="right"><b>444</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/netxms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netxms/netxms"><b>netxms/netxms</b></a><br><sub>NetXMS - Open Source network and infrastructure monitoring and management</sub></td>
-<td align="right"><b>442</b></td>
+<td align="right"><b>441</b></td>
 <td align="right">87</td>
 <td>C++</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 253 stars; 150 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

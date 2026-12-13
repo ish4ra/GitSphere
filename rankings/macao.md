@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **51** | 10 Dec 2026 | <a href="../data/MO.json">JSON</a> |
+| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MO.json">JSON</a> |
 
 </div>
 
@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/ecs"><b>spiritLHLS/ecs</b></a><br><sub>VPS 融合怪服务器测评脚本 —— 更推荐使用无环境依赖的 Go 版本：https://github.com/oneclickvirt/ecs VPS Fusion Monster Server Test Script — we now…</sub></td>
-<td align="right"><b>7,382</b></td>
-<td align="right">559</td>
+<td align="right"><b>7,385</b></td>
+<td align="right">560</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/Oracle-server-keep-alive-script"><b>spiritLHLS/Oracle-server-keep-alive-script</b></a><br><sub>服务器资源占用脚本(甲骨文服务器保活脚本)(Oracle Server Keep Alive Script)</sub></td>
-<td align="right"><b>2,599</b></td>
-<td align="right">525</td>
+<td align="right"><b>2,607</b></td>
+<td align="right">524</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -129,14 +129,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/kenischu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kenischu/ReSource"><b>kenischu/ReSource</b></a></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/ecsspeed"><b>spiritLHLS/ecsspeed</b></a><br><sub>自动更新测试服务器节点列表的网络基准测试脚本(Network benchmarking script that automatically updates the list of the measurement server nodes)</sub></td>
-<td align="right"><b>215</b></td>
+<td align="right"><b>216</b></td>
 <td align="right">25</td>
 <td>Shell</td>
 </tr>
@@ -378,6 +378,349 @@
 <td align="right">9</td>
 <td>Go</td>
 </tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/doesprintfwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doesprintfwork/All-in-one-Vanilla-AMD-Hackintosh-Guide"><b>doesprintfwork/All-in-one-Vanilla-AMD-Hackintosh-Guide</b></a><br><sub>The Github Repo of the All-in-one Vanilla AMD Hackintosh Guide</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">13</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/chenjy16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chenjy16/gts"><b>chenjy16/gts</b></a><br><sub>全局事务管理</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">37</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/RyanKung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RyanKung/stack"><b>RyanKung/stack</b></a><br><sub>The Python Tool stack (unstable)</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/chunyangnet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chunyangnet/ComicPlus_Pure"><b>chunyangnet/ComicPlus&#95;Pure</b></a> <sub>archived</sub><br><sub>A local-first Android comic reader built with Jetpack Compose.</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">8</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/HansiChan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HansiChan/SoccerPredictor"><b>HansiChan/SoccerPredictor</b></a><br><sub>A goals prediction model based on Big-data and machine learning.</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/Ruiyang-061X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruiyang-061X/Awesome-MLLM-Uncertainty"><b>Ruiyang-061X/Awesome-MLLM-Uncertainty</b></a><br><sub>✨A curated list of papers on the uncertainty in multi-modal large language model (MLLM).</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/zhiyzuo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhiyzuo/python-tutorial"><b>zhiyzuo/python-tutorial</b></a><br><sub>Python tutorial series</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">57</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/yangfengzzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yangfengzzz/Arche-webgpu"><b>yangfengzzz/Arche-webgpu</b></a><br><sub>Entity-Component Based Graphics Engine rendered by WebGPU(Dawn)</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">10</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/NetherXiaoYu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NetherXiaoYu/CloudTowerIDC"><b>NetherXiaoYu/CloudTowerIDC</b></a><br><sub>A highly customisable, open-sourced billing and management software for hosting business written in PHP</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">19</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/disanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disanda/Deep-GAN-Encoders"><b>disanda/Deep-GAN-Encoders</b></a><br><sub>GAN encoders in PyTorch that could match PGGAN, StyleGAN v1/v2, and BigGAN. Code also integrates the implementation of…</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">10</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/ChickenD233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChickenD233/harmonica-auto-player"><b>ChickenD233/harmonica-auto-player</b></a><br><sub>《三角洲行动》口琴自动演奏器：导入 MIDI 并自动按键/鼠标吹奏（含钢琴测试页）</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">7</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/hominsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hominsu/freegpt35"><b>hominsu/freegpt35</b></a> <sub>archived</sub><br><sub>Unlimited free GPT-3.5 turbo API service.</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">13</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/UM-Tao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UM-Tao/ADFCNN-MI"><b>UM-Tao/ADFCNN-MI</b></a></td>
+<td align="right"><b>41</b></td>
+<td align="right">5</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/Shihang-Wang-58.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shihang-Wang-58/DeepSA"><b>Shihang-Wang-58/DeepSA</b></a><br><sub>A Deep-learning Driven Predictor of Compound Synthesis Accessibility</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">9</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/Pandede.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pandede/WPODNet-Pytorch"><b>Pandede/WPODNet-Pytorch</b></a><br><sub>The implementation of ECCV 2018 paper &quot;License Plate Detection and Recognition in Unconstrained Scenarios&quot; in PyTorch</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/wangshanwen001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wangshanwen001/Reservation"><b>wangshanwen001/Reservation</b></a><br><sub>基于SpringBoot的网上订餐系统</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">3</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/FinalDes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FinalDes/apollo-express-ts-server-boilerplate"><b>FinalDes/apollo-express-ts-server-boilerplate</b></a></td>
+<td align="right"><b>33</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/LostClue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LostClue/nike_purchase_system"><b>LostClue/nike&#95;purchase&#95;system</b></a><br><sub>A software that can automatic login and purchase the limited distribution products in nike official website</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">12</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/liu-mengyang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liu-mengyang/trt-elan"><b>liu-mengyang/trt-elan</b></a><br><sub>该项目实现了图像超分辨率算法ELAN的TensorRT版本。</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/zerong7777-boop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zerong7777-boop/gtcrn-light"><b>zerong7777-boop/gtcrn-light</b></a><br><sub>Operator-level compressed GTCRN with ERB-CRM pipeline preserved and DPGRNN intact, ready for edge deployment.</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/yuzhang-zhong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuzhang-zhong/mcd-fries-architect"><b>yuzhang-zhong/mcd-fries-architect</b></a><br><sub>🍟 薯条建筑师 FriesCraft：真·物理重力的麦当劳薯条 3D 搭建游戏（麦当劳程序员节创意开发大赛参赛作品）</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/JipZeonGit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JipZeonGit/workbuddy-linux"><b>JipZeonGit/workbuddy-linux</b></a> <sub>archived</sub><br><sub>WorkBuddy 的非官方 Linux 自动化移植与安装构建脚本工具</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">22</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/gestadieu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gestadieu/sfAdminThemejRollerPlugin"><b>gestadieu/sfAdminThemejRollerPlugin</b></a><br><sub>Symfony admin generator with jQuery UI Theme Roller integration</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">9</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/csjunjun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/csjunjun/DifAttack"><b>csjunjun/DifAttack</b></a><br><sub>AAAI 2024 &quot;DifAttack: Query-Efficient Black-Box Attack via Disentangled Feature Space&quot;.</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/nintreesssss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nintreesssss/World2HOSI-release"><b>nintreesssss/World2HOSI-release</b></a><br><sub>Official release repository for World2HOSI.</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/MUST-panxiao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUST-panxiao/claude-hud-fix"><b>MUST-panxiao/claude-hud-fix</b></a><br><sub>Fix the 0% context display issue in Claude-HUD when using non-standard models (e.g., GLM, DeepSeek via Anthropic-compat…</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/Xelio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xelio/requestly"><b>Xelio/requestly</b></a><br><sub>Requestly - A Chrome extension to play with network requests</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">26</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/WarriorXu0302.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WarriorXu0302/SlideGen"><b>WarriorXu0302/SlideGen</b></a><br><sub>AI 驱动的 HTML 演示文稿编辑器 · 支持 AI 生成 PPT、可视化编辑、PPTX 导入导出</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">5</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/LockedFlysher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LockedFlysher/ros2_workspace_manager"><b>LockedFlysher/ros2&#95;workspace&#95;manager</b></a><br><sub>ros2&#39;s workspace manager</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/Zhiwuli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zhiwuli/Zhiwu-must"><b>Zhiwuli/Zhiwu-must</b></a></td>
+<td align="right"><b>20</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/hongbo-yao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hongbo-yao/BayesMTGDS"><b>hongbo-yao/BayesMTGDS</b></a><br><sub>Trans-dimensional Bayesian joint inversion of magnetotelluric and geomagnetic depth sounding responses to constrain man…</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">8</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/Sunhaha520.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sunhaha520/NJFU-WiFi-Tools"><b>Sunhaha520/NJFU-WiFi-Tools</b></a><br><sub>南京林业大学校园网连接，可不办校园套餐享受宿舍校园网WiFi服务。</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/ShirleyWISiu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ShirleyWISiu/LigTMap"><b>ShirleyWISiu/LigTMap</b></a><br><sub>LigTMap currently supports prediction for 17 protein target classes that include 6000+ protein targets.</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">12</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/sh06y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sh06y/xgj-helper"><b>sh06y/xgj-helper</b></a> <sub>archived</sub><br><sub>班级小管家辅助系统</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/ZenMule.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZenMule/Praat_Scripting_Tutorial"><b>ZenMule/Praat&#95;Scripting&#95;Tutorial</b></a><br><sub>Praat scripting入门</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">1</td>
+<td>Praat</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/maxium0526.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxium0526/category-wise-fine-tuning"><b>maxium0526/category-wise-fine-tuning</b></a></td>
+<td align="right"><b>15</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/siucaan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siucaan/ML0120EN_Course"><b>siucaan/ML0120EN&#95;Course</b></a><br><sub>course labratory</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/negbook.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/negbook/yvr_recorder"><b>negbook/yvr&#95;recorder</b></a><br><sub>a ovr writer script for FiveM.</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">9</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/ngsiolei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ngsiolei/macau-map-data"><b>ngsiolei/macau-map-data</b></a><br><sub>Macau outline</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">7</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/alemonmk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alemonmk/pytgasu"><b>alemonmk/pytgasu</b></a><br><sub>Automatic Telegram sticker uploader in Python3</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/002301.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/002301/SequenceFrames"><b>002301/SequenceFrames</b></a></td>
+<td align="right"><b>14</b></td>
+<td align="right">3</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/yoyoong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yoyoong/mHapSuite"><b>yoyoong/mHapSuite</b></a></td>
+<td align="right"><b>14</b></td>
+<td align="right">2</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/GuoliangLI1998.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GuoliangLI1998/EARN"><b>GuoliangLI1998/EARN</b></a><br><sub>Edge Accelerated Robot Navigation With Collaborative Motion Planning</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/Liu-Yinlong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Liu-Yinlong/Globally-optimal-vertical-direction-estimation-in-Atlanta-world"><b>Liu-Yinlong/Globally-optimal-vertical-direction-estimation-in-Atlanta-world</b></a><br><sub>Globally optimal vertical direction estimation in Atlanta world</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">0</td>
+<td>MATLAB</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/MaxyLee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaxyLee/3AM"><b>MaxyLee/3AM</b></a><br><sub>Official code and data of &quot;3AM: An Ambiguity-Aware Multi-Modal Machine Translation Dataset&quot;</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/umgeotech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umgeotech/Algorithm"><b>umgeotech/Algorithm</b></a><br><sub>This repository contains the algorithms for conducting various analyses related to geotechnical engineering.</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">3</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/XilinGuo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XilinGuo/AIoT-Smart-Breeding-Box"><b>XilinGuo/AIoT-Smart-Breeding-Box</b></a><br><sub>这是一个基于AIot技术的智能育种箱，集成了温湿度、光照、浇灌、气体等一系列环境参数的监控和控制功能。</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">2</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/drei3stein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drei3stein/CCPD2YOLO"><b>drei3stein/CCPD2YOLO</b></a><br><sub>Process CCPD picture filenames, translate car plate into readable Chinese, draw bounding boxes and make corresponding t…</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/samsonhoi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samsonhoi/kangxi-dictionary"><b>samsonhoi/kangxi-dictionary</b></a><br><sub>提供康熙字典數據集，包括48710筆記錄，繁體中文，xlsx格式</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -386,7 +729,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 79 stars; 51 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 12 stars; 150 attributed candidates are tracked.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

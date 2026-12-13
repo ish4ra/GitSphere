@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **153** | 22 Nov 2026 | <a href="../../data/contributors/HR.json">JSON</a> |
+| 🟡 Provisional | **153** | 22 Nov 2026 | <a href="../../data/contributors/HR.json">JSON</a> |
 
 </div>
 
@@ -79,7 +79,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/stamparm"><img src="https://avatars.githubusercontent.com/u/921555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stamparm"><b>Miroslav Stampar</b></a><br><sub>&#64;stamparm · 2,959 followers</sub></td>
+<td><a href="https://github.com/stamparm"><img src="https://avatars.githubusercontent.com/u/921555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stamparm"><b>Miroslav Stampar</b></a><br><sub>&#64;stamparm · 2,960 followers</sub></td>
 <td align="right"><b>2,936</b></td>
 <td align="right">2,931</td>
 <td align="right">0</td>
@@ -349,10 +349,10 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/adrianhajdin"><img src="https://avatars.githubusercontent.com/u/24898559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a><br><sub>&#64;adrianhajdin · 37,594 followers</sub></td>
-<td align="right"><b>496</b></td>
-<td align="right">348</td>
-<td align="right">123</td>
+<td><a href="https://github.com/adrianhajdin"><img src="https://avatars.githubusercontent.com/u/24898559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a><br><sub>&#64;adrianhajdin · 37,597 followers</sub></td>
+<td align="right"><b>499</b></td>
+<td align="right">349</td>
+<td align="right">124</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -754,7 +754,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/tkrajina"><img src="https://avatars.githubusercontent.com/u/379243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tkrajina"><b>Tomo Krajina</b></a><br><sub>&#64;tkrajina · 292 followers</sub></td>
+<td><a href="https://github.com/tkrajina"><img src="https://avatars.githubusercontent.com/u/379243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tkrajina"><b>Tomo Krajina</b></a><br><sub>&#64;tkrajina · 293 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">100</td>
 <td align="right">0</td>
@@ -1285,7 +1285,7 @@
 </tr>
 <tr>
 <td align="right">141</td>
-<td><a href="https://github.com/ivandoric"><img src="https://avatars.githubusercontent.com/u/6043540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivandoric"><b>Ivan Dorić</b></a><br><sub>&#64;ivandoric · 770 followers</sub></td>
+<td><a href="https://github.com/ivandoric"><img src="https://avatars.githubusercontent.com/u/6043540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivandoric"><b>Ivan Dorić</b></a><br><sub>&#64;ivandoric · 769 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td align="right">0</td>
@@ -1406,8 +1406,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 182 of 784 discovered developers (602 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 182 of 786 discovered developers (604 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 145 in round 1.

@@ -5,13 +5,14 @@
 "country": {"code":"GS","name":"South Georgia & South Sandwich Islands","slug":"south-georgia-south-sandwich-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":148,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":9,"candidates":2,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":22,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":1,"ownerExpansionBacklog":15,"candidates":3,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":22,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzNTQwMzg5NjY=","name":"autossh","nameWithOwner":"Autossh/autossh","url":"https://github.com/Autossh/autossh","description":"This is an unofficial image,If you are the owner, you can apply for ownership.","stars":635,"forks":46,"primaryLanguage":"C","license":null,"createdAt":"2021-04-02T14:13:00Z","pushedAt":"2024-07-20T14:21:49Z","archived":false,"owner":{"login":"Autossh","name":"Autossh","type":"Organization","url":"https://github.com/Autossh","location":"South Georgia and South Sandwich Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
-  {"rank":2,"id":"R_kgDOMhLxVg","name":"pyjailbreaker","nameWithOwner":"jailctf/pyjailbreaker","url":"https://github.com/jailctf/pyjailbreaker","description":"Python sandbox escape wiki + payload generator","stars":148,"forks":4,"primaryLanguage":"Python","license":null,"createdAt":"2024-08-09T01:26:02Z","pushedAt":"2024-09-18T05:35:54Z","archived":false,"owner":{"login":"jailctf","name":"jailctf","type":"Organization","url":"https://github.com/jailctf","location":"South Georgia and South Sandwich Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"}
+  {"rank":2,"id":"R_kgDOMhLxVg","name":"pyjailbreaker","nameWithOwner":"jailctf/pyjailbreaker","url":"https://github.com/jailctf/pyjailbreaker","description":"Python sandbox escape wiki + payload generator","stars":148,"forks":4,"primaryLanguage":"Python","license":null,"createdAt":"2024-08-09T01:26:02Z","pushedAt":"2024-09-18T05:35:54Z","archived":false,"owner":{"login":"jailctf","name":"jailctf","type":"Organization","url":"https://github.com/jailctf","location":"South Georgia and South Sandwich Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
+  {"rank":3,"id":null,"name":"Mainstay_interest","nameWithOwner":"60928375092815/Mainstay_interest","url":"https://github.com/60928375092815/Mainstay_interest","description":null,"stars":0,"forks":0,"primaryLanguage":"Roff","license":null,"createdAt":"2024-02-21T09:24:40Z","pushedAt":"2024-02-21T09:48:39Z","archived":false,"owner":{"login":"60928375092815","name":"60928375092815","type":"User","url":"https://github.com/60928375092815","location":"Grytviken","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-10-27","pendingRevalidation":true}
 ],
-"contentHash": "bcd5b0f0bc301ed4",
-"updatedAt": "2026-12-12T03:14:53.627Z",
-"verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-12T03:14:53.627Z"
+"contentHash": "c49378f02536fdc8",
+"updatedAt": "2026-12-13T04:28:55.038Z",
+"verifiedOn": "2026-12-11",
+"generatedAt": "2026-12-13T04:28:55.038Z"
 }

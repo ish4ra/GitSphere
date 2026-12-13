@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/asgeirtj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asgeirtj/system_prompts_leaks"><b>asgeirtj/system&#95;prompts&#95;leaks</b></a><br><sub>Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full,…</sub></td>
-<td align="right"><b>74,509</b></td>
-<td align="right">12,229</td>
+<td align="right"><b>74,572</b></td>
+<td align="right">12,208</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -52,28 +52,28 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/EhViewer-NekoInverter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EhViewer-NekoInverter/EhViewer"><b>EhViewer-NekoInverter/EhViewer</b></a><br><sub>🥥 A fork of EhViewer, feature requests are not accepted. Forked from https://gitlab.com/NekoInverter/EhViewer</sub></td>
-<td align="right"><b>3,867</b></td>
-<td align="right">180</td>
+<td align="right"><b>3,882</b></td>
+<td align="right">181</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/sveinbjornt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sveinbjornt/Platypus"><b>sveinbjornt/Platypus</b></a><br><sub>Create native macOS applications from command line scripts.</sub></td>
-<td align="right"><b>3,468</b></td>
+<td align="right"><b>3,470</b></td>
 <td align="right">200</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/imbue-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbue-bit/AlphaGPT"><b>imbue-bit/AlphaGPT</b></a><br><sub>基于深度强化学习的开源自动因子工厂。</sub></td>
-<td align="right"><b>3,317</b></td>
+<td align="right"><b>3,319</b></td>
 <td align="right">3,227</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/unidoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unidoc/unipdf"><b>unidoc/unipdf</b></a><br><sub>Golang PDF library for creating and processing PDF files (pure go)</sub></td>
-<td align="right"><b>3,139</b></td>
+<td align="right"><b>3,138</b></td>
 <td align="right">279</td>
 <td>Go</td>
 </tr>
@@ -88,20 +88,20 @@
 <td align="right">10</td>
 <td><img src="https://github.com/technomancy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technomancy/emacs-starter-kit"><b>technomancy/emacs-starter-kit</b></a> <sub>archived</sub><br><sub>&#91;ARCHIVED&#93; this is ancient history</sub></td>
 <td align="right"><b>2,841</b></td>
-<td align="right">859</td>
+<td align="right">860</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/HermannBjorgvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HermannBjorgvin/Clawdmeter"><b>HermannBjorgvin/Clawdmeter</b></a><br><sub>ESP32 display that shows you your Claude Code usage</sub></td>
-<td align="right"><b>2,411</b></td>
+<td align="right"><b>2,422</b></td>
 <td align="right">432</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/einaregilsson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/einaregilsson/Redirector"><b>einaregilsson/Redirector</b></a><br><sub>Browser extension (Firefox, Chrome, Opera, Edge) to redirect urls based on regex patterns, like a client side mod&#95;rewri…</sub></td>
-<td align="right"><b>2,113</b></td>
+<td align="right"><b>2,116</b></td>
 <td align="right">200</td>
 <td>JavaScript</td>
 </tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/AShujiao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AShujiao/vscode-background-cover"><b>AShujiao/vscode-background-cover</b></a><br><sub>vscode扩展，添加一张你喜欢的图片铺满整个vscode ..</sub></td>
-<td align="right"><b>466</b></td>
+<td align="right"><b>468</b></td>
 <td align="right">45</td>
 <td>HTML</td>
 </tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/LSafer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LSafer/edgeseek"><b>LSafer/edgeseek</b></a><br><sub>The Source Code of Edge Seek</sub></td>
-<td align="right"><b>441</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
@@ -578,7 +578,7 @@
 <td align="right">80</td>
 <td><img src="https://github.com/carbonengine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carbonengine/destiny"><b>carbonengine/destiny</b></a><br><sub>Core game world simulation engine for MMOs whose titles start with Eve.</sub></td>
 <td align="right"><b>228</b></td>
-<td align="right">59</td>
+<td align="right">60</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 189 stars; 150 attributed candidates are tracked.
-- 71 multi-repository owners are queued for expansion.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

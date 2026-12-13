@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **127** | 22 Nov 2026 | <a href="../../data/contributors/SK.json">JSON</a> |
+| 🟡 Provisional | **127** | 22 Nov 2026 | <a href="../../data/contributors/SK.json">JSON</a> |
 
 </div>
 
@@ -142,7 +142,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/xhyrom"><img src="https://avatars.githubusercontent.com/u/56601352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xhyrom"><b>Jozef Steinhübl</b></a><br><sub>&#64;xhyrom · 324 followers</sub></td>
+<td><a href="https://github.com/xhyrom"><img src="https://avatars.githubusercontent.com/u/56601352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xhyrom"><b>Jozef Steinhübl</b></a><br><sub>&#64;xhyrom · 323 followers</sub></td>
 <td align="right"><b>1,054</b></td>
 <td align="right">867</td>
 <td align="right">98</td>
@@ -214,7 +214,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/michalkvasnicak"><img src="https://avatars.githubusercontent.com/u/174716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michalkvasnicak"><b>Michal Kvasničák</b></a><br><sub>&#64;michalkvasnicak · 126 followers</sub></td>
+<td><a href="https://github.com/michalkvasnicak"><img src="https://avatars.githubusercontent.com/u/174716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michalkvasnicak"><b>Michal Kvasničák</b></a><br><sub>&#64;michalkvasnicak · 125 followers</sub></td>
 <td align="right"><b>777</b></td>
 <td align="right">558</td>
 <td align="right">143</td>
@@ -601,7 +601,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/ckissi"><img src="https://avatars.githubusercontent.com/u/5107590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ckissi"><b>Csaba Kissi</b></a><br><sub>&#64;ckissi · 327 followers</sub></td>
+<td><a href="https://github.com/ckissi"><img src="https://avatars.githubusercontent.com/u/5107590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ckissi"><b>Csaba Kissi</b></a><br><sub>&#64;ckissi · 328 followers</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">178</td>
 <td align="right">3</td>
@@ -1172,8 +1172,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 156 of 607 discovered developers (451 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 156 of 610 discovered developers (454 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **361** | 04 Dec 2026 | <a href="../../data/developers/IM.json">JSON</a> |
+| 🟡 Provisional | **361** | 05 Dec 2026 | <a href="../../data/developers/IM.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/bengris32"><img src="https://avatars.githubusercontent.com/u/74118785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bengris32"><b>Ben</b></a><br><sub>&#64;bengris32</sub></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>242</b></td>
 <td align="right">47</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/shyrz"><img src="https://avatars.githubusercontent.com/u/5728981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shyrz"><b>Shyrz</b></a><br><sub>&#64;shyrz</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>128</b></td>
 <td align="right">90</td>
 <td><sub>Terra, Imperium of Man</sub></td>
 </tr>
@@ -184,23 +184,23 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/stavinski"><img src="https://avatars.githubusercontent.com/u/1149116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stavinski"><b>Mike</b></a><br><sub>&#64;stavinski</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">44</td>
+<td><sub>Isle of Man</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/AndrewIOM"><img src="https://avatars.githubusercontent.com/u/6905338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrewIOM"><b>Andrew Martin</b></a><br><sub>&#64;AndrewIOM</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">36</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/DanAnkers"><img src="https://avatars.githubusercontent.com/u/1213353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanAnkers"><b>Daniel Ankers</b></a><br><sub>&#64;DanAnkers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">17</td>
-<td><sub>Isle of Man</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/stavinski"><img src="https://avatars.githubusercontent.com/u/1149116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stavinski"><b>Mike</b></a><br><sub>&#64;stavinski</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">44</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>

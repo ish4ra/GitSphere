@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **538** | 04 Dec 2026 | <a href="../../data/developers/KZ.json">JSON</a> |
+| 🟡 Provisional | **538** | 05 Dec 2026 | <a href="../../data/developers/KZ.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/Kairatzh"><img src="https://avatars.githubusercontent.com/u/148870880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kairatzh"><b>kirtzh</b></a><br><sub>&#64;Kairatzh</sub></td>
-<td align="right"><b>2,767</b></td>
+<td align="right"><b>2,788</b></td>
 <td align="right">71</td>
 <td><sub>Aktobe, Kazakhstan</sub></td>
 </tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/amirassov"><img src="https://avatars.githubusercontent.com/u/14277430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirassov"><b>Miras Amir</b></a><br><sub>&#64;amirassov</sub></td>
-<td align="right"><b>228</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">18</td>
 <td><sub>Astana</sub></td>
 </tr>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/rodion-m"><img src="https://avatars.githubusercontent.com/u/36400912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodion-m"><b>Rodion Mostovoi</b></a><br><sub>&#64;rodion-m</sub></td>
-<td align="right"><b>161</b></td>
+<td align="right"><b>162</b></td>
 <td align="right">142</td>
 <td><sub>Almaty</sub></td>
 </tr>
@@ -338,24 +338,24 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/zborodayev1"><img src="https://avatars.githubusercontent.com/u/177352028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zborodayev1"><b>Zakhar Borodayev</b></a><br><sub>&#64;zborodayev1</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">3</td>
+<td><sub>Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/milanjrodd"><img src="https://avatars.githubusercontent.com/u/121220673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milanjrodd"><b>Milan Rodd</b></a><br><sub>&#64;milanjrodd</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">28</td>
 <td><sub>Kazakhstan, Almaty</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/alimbekovKZ"><img src="https://avatars.githubusercontent.com/u/2087546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alimbekovKZ"><b>Renat Alimbekov</b></a><br><sub>&#64;alimbekovKZ</sub></td>
 <td align="right"><b>133</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><sub>Almaty</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/zborodayev1"><img src="https://avatars.githubusercontent.com/u/177352028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zborodayev1"><b>Zakhar Borodayev</b></a><br><sub>&#64;zborodayev1</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">3</td>
-<td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -632,44 +632,44 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/bivlked"><img src="https://avatars.githubusercontent.com/u/50226185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bivlked"><b>Ivan Bondarev</b></a><br><sub>&#64;bivlked</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">23</td>
+<td><sub>Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/anfragment"><img src="https://avatars.githubusercontent.com/u/63124320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anfragment"><b>Ansar Smagul</b></a><br><sub>&#64;anfragment</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">16</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/justadlet"><img src="https://avatars.githubusercontent.com/u/54316639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justadlet"><b>Adlet Zeineken</b></a><br><sub>&#64;justadlet</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">14</td>
 <td><sub>Nur-Sultan, Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/iyandiyev"><img src="https://avatars.githubusercontent.com/u/64599248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iyandiyev"><b>Ibragim Yandiyev</b></a><br><sub>&#64;iyandiyev</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">177</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/dark-tulip"><img src="https://avatars.githubusercontent.com/u/89765480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dark-tulip"><b>dark-tulip</b></a><br><sub>&#64;dark-tulip</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">33</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/sidigi"><img src="https://avatars.githubusercontent.com/u/1765748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidigi"><b>Evgeny Mikulich</b></a><br><sub>&#64;sidigi</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">45</td>
-<td><sub>Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><a href="https://github.com/bivlked"><img src="https://avatars.githubusercontent.com/u/50226185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bivlked"><b>Ivan Bondarev</b></a><br><sub>&#64;bivlked</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">23</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
@@ -1080,17 +1080,17 @@
 </tr>
 <tr>
 <td align="right">152</td>
+<td><a href="https://github.com/Shaddix"><img src="https://avatars.githubusercontent.com/u/1249513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shaddix"><b>Artur Drobinskiy</b></a><br><sub>&#64;Shaddix</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">74</td>
+<td><sub>Ust-Kamenogorsk, Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">153</td>
 <td><a href="https://github.com/Madi-S"><img src="https://avatars.githubusercontent.com/u/72963376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Madi-S"><b>Madi S</b></a><br><sub>&#64;Madi-S</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td><sub>Kazakhstan, Astana</sub></td>
-</tr>
-<tr>
-<td align="right">153</td>
-<td><a href="https://github.com/Shaddix"><img src="https://avatars.githubusercontent.com/u/1249513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shaddix"><b>Artur Drobinskiy</b></a><br><sub>&#64;Shaddix</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">0</td>
-<td><sub>Ust-Kamenogorsk, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">154</td>
@@ -3600,7 +3600,7 @@
 </tr>
 <tr>
 <td align="right">512</td>
-<td><a href="https://github.com/Baur021"><img src="https://avatars.githubusercontent.com/u/19311105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baur021"><b>baurzhan94.bz&#64;gmail.com</b></a><br><sub>&#64;Baur021</sub></td>
+<td><a href="https://github.com/Baur021"><img src="https://avatars.githubusercontent.com/u/19311105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baur021"><b>&#91;email&#93;</b></a><br><sub>&#64;Baur021</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kazakhstan, Almaty city</sub></td>

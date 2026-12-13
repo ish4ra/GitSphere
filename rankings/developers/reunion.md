@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **435** | 04 Dec 2026 | <a href="../../data/developers/RE.json">JSON</a> |
+| 🟡 Provisional | **435** | 05 Dec 2026 | <a href="../../data/developers/RE.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/edouard-claude"><img src="https://avatars.githubusercontent.com/u/1480035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edouard-claude"><b>Edouard CLAUDE</b></a><br><sub>&#64;edouard-claude</sub></td>
-<td align="right"><b>38</b></td>
+<td align="right"><b>39</b></td>
 <td align="right">70</td>
 <td><sub>La Réunion</sub></td>
 </tr>

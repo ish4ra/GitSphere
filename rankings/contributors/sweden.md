@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **151** | 22 Nov 2026 | <a href="../../data/contributors/SE.json">JSON</a> |
+| 🟡 Provisional | **151** | 22 Nov 2026 | <a href="../../data/contributors/SE.json">JSON</a> |
 
 </div>
 
@@ -232,7 +232,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/Tobbe"><img src="https://avatars.githubusercontent.com/u/30793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tobbe"><b>Tobbe Lundberg</b></a><br><sub>&#64;Tobbe · 132 followers</sub></td>
+<td><a href="https://github.com/Tobbe"><img src="https://avatars.githubusercontent.com/u/30793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tobbe"><b>Tobbe Lundberg</b></a><br><sub>&#64;Tobbe · 133 followers</sub></td>
 <td align="right"><b>3,767</b></td>
 <td align="right">2,418</td>
 <td align="right">1,036</td>
@@ -736,7 +736,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/emilybache"><img src="https://avatars.githubusercontent.com/u/48844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emilybache"><b>Emily Bache</b></a><br><sub>&#64;emilybache · 3,235 followers</sub></td>
+<td><a href="https://github.com/emilybache"><img src="https://avatars.githubusercontent.com/u/48844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emilybache"><b>Emily Bache</b></a><br><sub>&#64;emilybache · 3,237 followers</sub></td>
 <td align="right"><b>600</b></td>
 <td align="right">574</td>
 <td align="right">3</td>
@@ -1267,7 +1267,7 @@
 </tr>
 <tr>
 <td align="right">139</td>
-<td><a href="https://github.com/thinkverse"><img src="https://avatars.githubusercontent.com/u/2221746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thinkverse"><b>Kim Hallberg</b></a><br><sub>&#64;thinkverse · 133 followers</sub></td>
+<td><a href="https://github.com/thinkverse"><img src="https://avatars.githubusercontent.com/u/2221746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thinkverse"><b>Kim Hallberg</b></a><br><sub>&#64;thinkverse · 134 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">7</td>
 <td align="right">3</td>
@@ -1388,7 +1388,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 154 of 1,303 discovered developers (1,149 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **81** | 04 Dec 2026 | <a href="../../data/developers/GF.json">JSON</a> |
+| 🟡 Provisional | **81** | 05 Dec 2026 | <a href="../../data/developers/GF.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Equim-chan"><img src="https://avatars.githubusercontent.com/u/17795845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Equim-chan"><b>Equim</b></a><br><sub>&#64;Equim-chan</sub></td>
-<td align="right"><b>451</b></td>
+<td align="right"><b>452</b></td>
 <td align="right">84</td>
 <td><sub>GF(2)</sub></td>
 </tr>

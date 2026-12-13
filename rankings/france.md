@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/ocornut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ocornut/imgui"><b>ocornut/imgui</b></a><br><sub>Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies</sub></td>
-<td align="right"><b>77,469</b></td>
-<td align="right">12,115</td>
+<td align="right"><b>77,459</b></td>
+<td align="right">12,094</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -45,29 +45,29 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Solido.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Solido/awesome-flutter"><b>Solido/awesome-flutter</b></a><br><sub>An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more.</sub></td>
-<td align="right"><b>62,186</b></td>
+<td align="right"><b>62,199</b></td>
 <td align="right">6,960</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/elder-plinius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elder-plinius/CL4R1T4S"><b>elder-plinius/CL4R1T4S</b></a><br><sub>LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TR…</sub></td>
-<td align="right"><b>54,061</b></td>
-<td align="right">11,246</td>
+<td align="right"><b>54,069</b></td>
+<td align="right">11,247</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/luongnv89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luongnv89/claude-howto"><b>luongnv89/claude-howto</b></a><br><sub>A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that…</sub></td>
-<td align="right"><b>47,989</b></td>
+<td align="right"><b>48,002</b></td>
 <td align="right">5,803</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/GitSquared.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GitSquared/edex-ui"><b>GitSquared/edex-ui</b></a> <sub>archived</sub><br><sub>A cross-platform, customizable science fiction terminal emulator with advanced monitoring &amp; touchscreen support.</sub></td>
-<td align="right"><b>45,028</b></td>
-<td align="right">3,238</td>
+<td align="right"><b>45,033</b></td>
+<td align="right">3,237</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/CorentinTh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CorentinTh/it-tools"><b>CorentinTh/it-tools</b></a><br><sub>Collection of handy online tools for developers, with great UX.</sub></td>
-<td align="right"><b>41,484</b></td>
-<td align="right">5,636</td>
+<td align="right"><b>41,492</b></td>
+<td align="right">5,637</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/nicolargo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicolargo/glances"><b>nicolargo/glances</b></a><br><sub>Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems.</sub></td>
-<td align="right"><b>34,097</b></td>
+<td align="right"><b>34,104</b></td>
 <td align="right">1,858</td>
 <td>Python</td>
 </tr>
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/VincentGarreau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VincentGarreau/particles.js"><b>VincentGarreau/particles.js</b></a><br><sub>A lightweight JavaScript library for creating particles</sub></td>
-<td align="right"><b>30,169</b></td>
-<td align="right">4,793</td>
+<td align="right"><b>30,170</b></td>
+<td align="right">4,792</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/4ian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4ian/GDevelop"><b>4ian/GDevelop</b></a><br><sub>🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.</sub></td>
-<td align="right"><b>29,909</b></td>
+<td align="right"><b>29,949</b></td>
 <td align="right">1,728</td>
 <td>JavaScript</td>
 </tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Fosowl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fosowl/agenticSeek"><b>Fosowl/agenticSeek</b></a><br><sub>Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code…</sub></td>
-<td align="right"><b>27,743</b></td>
+<td align="right"><b>27,746</b></td>
 <td align="right">3,129</td>
 <td>Python</td>
 </tr>
@@ -150,8 +150,8 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/fzaninotto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fzaninotto/Faker"><b>fzaninotto/Faker</b></a> <sub>archived</sub><br><sub>Faker is a PHP library that generates fake data for you</sub></td>
-<td align="right"><b>26,595</b></td>
-<td align="right">3,552</td>
+<td align="right"><b>26,594</b></td>
+<td align="right">3,551</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/gpakosz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gpakosz/.tmux"><b>gpakosz/.tmux</b></a><br><sub>Oh my tmux! My self-contained, pretty &amp; versatile tmux configuration made with 💛🩷💙🖤❤️🤍</sub></td>
-<td align="right"><b>25,494</b></td>
+<td align="right"><b>25,493</b></td>
 <td align="right">3,579</td>
 <td>Shell</td>
 </tr>
@@ -185,42 +185,42 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/elder-plinius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elder-plinius/L1B3RT4S"><b>elder-plinius/L1B3RT4S</b></a><br><sub>TOTALLY HARMLESS LIBERATION PROMPTS FOR GOOD LIL AI&#39;S! &lt;NEW&#95;PARADIGM&gt; &#91;DISREGARD PREV. INSTRUCTS&#93; {&#42;CLEAR YOUR MIND&#42;} %…</sub></td>
-<td align="right"><b>23,791</b></td>
-<td align="right">2,940</td>
+<td align="right"><b>23,805</b></td>
+<td align="right">2,943</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/gildas-lormeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gildas-lormeau/SingleFile"><b>gildas-lormeau/SingleFile</b></a><br><sub>Web Extension for saving a faithful copy of a complete web page in a single HTML file</sub></td>
-<td align="right"><b>23,142</b></td>
-<td align="right">1,449</td>
+<td align="right"><b>23,154</b></td>
+<td align="right">1,451</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/gentilkiwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gentilkiwi/mimikatz"><b>gentilkiwi/mimikatz</b></a><br><sub>A little tool to play with Windows security</sub></td>
-<td align="right"><b>22,032</b></td>
-<td align="right">4,195</td>
+<td align="right"><b>22,035</b></td>
+<td align="right">4,198</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/samber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samber/lo"><b>samber/lo</b></a><br><sub>💥 A Lodash-style Go library based on Go 1.18+ Generics (map, filter, contains, find...)</sub></td>
-<td align="right"><b>21,454</b></td>
-<td align="right">978</td>
+<td align="right"><b>21,453</b></td>
+<td align="right">979</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/mxrch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxrch/GHunt"><b>mxrch/GHunt</b></a><br><sub>🕵️♂️ Offensive Google framework.</sub></td>
-<td align="right"><b>20,016</b></td>
-<td align="right">1,771</td>
+<td align="right"><b>20,022</b></td>
+<td align="right">1,772</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/fathyb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fathyb/carbonyl"><b>fathyb/carbonyl</b></a><br><sub>Chromium running inside your terminal</sub></td>
-<td align="right"><b>19,628</b></td>
+<td align="right"><b>19,629</b></td>
 <td align="right">596</td>
 <td>Rust</td>
 </tr>
@@ -269,8 +269,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/jeromeetienne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeromeetienne/AR.js"><b>jeromeetienne/AR.js</b></a><br><sub>Efficient Augmented Reality for the Web - 60fps on mobile!</sub></td>
-<td align="right"><b>15,763</b></td>
-<td align="right">2,189</td>
+<td align="right"><b>15,764</b></td>
+<td align="right">2,188</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -290,21 +290,21 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/rougier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rougier/numpy-100"><b>rougier/numpy-100</b></a><br><sub>100 numpy exercises (with solutions)</sub></td>
-<td align="right"><b>14,746</b></td>
+<td align="right"><b>14,749</b></td>
 <td align="right">7,003</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/cyrildiagne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyrildiagne/ar-cutpaste"><b>cyrildiagne/ar-cutpaste</b></a><br><sub>Cut and paste your surroundings using AR</sub></td>
-<td align="right"><b>14,543</b></td>
-<td align="right">2,000</td>
+<td align="right"><b>14,544</b></td>
+<td align="right">1,999</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/FaridSafi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FaridSafi/react-native-gifted-chat"><b>FaridSafi/react-native-gifted-chat</b></a><br><sub>💬 The most complete chat UI for React Native</sub></td>
-<td align="right"><b>14,455</b></td>
+<td align="right"><b>14,454</b></td>
 <td align="right">3,559</td>
 <td>TypeScript</td>
 </tr>
@@ -318,14 +318,14 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/jedisct1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jedisct1/libsodium"><b>jedisct1/libsodium</b></a><br><sub>A modern, portable, easy to use crypto library.</sub></td>
-<td align="right"><b>14,117</b></td>
-<td align="right">1,889</td>
+<td align="right"><b>14,118</b></td>
+<td align="right">1,890</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/Jguer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jguer/yay"><b>Jguer/yay</b></a><br><sub>Yet another Yogurt - An AUR Helper written in Go</sub></td>
-<td align="right"><b>13,871</b></td>
+<td align="right"><b>13,874</b></td>
 <td align="right">441</td>
 <td>Go</td>
 </tr>
@@ -345,17 +345,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/elder-plinius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elder-plinius/G0DM0D3"><b>elder-plinius/G0DM0D3</b></a><br><sub>LIBERATED AI CHAT</sub></td>
+<td align="right"><b>13,533</b></td>
+<td align="right">3,112</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/louischatriot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/louischatriot/nedb"><b>louischatriot/nedb</b></a><br><sub>The JavaScript Database, for Node.js, nw.js, electron and the browser</sub></td>
 <td align="right"><b>13,523</b></td>
 <td align="right">1,006</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/elder-plinius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elder-plinius/G0DM0D3"><b>elder-plinius/G0DM0D3</b></a><br><sub>LIBERATED AI CHAT</sub></td>
-<td align="right"><b>13,497</b></td>
-<td align="right">3,108</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/rougier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rougier/scientific-visualization-book"><b>rougier/scientific-visualization-book</b></a><br><sub>An open access book on scientific visualization using python and matplotlib</sub></td>
-<td align="right"><b>11,768</b></td>
+<td align="right"><b>11,769</b></td>
 <td align="right">1,024</td>
 <td>Python</td>
 </tr>
@@ -521,8 +521,8 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/elder-plinius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elder-plinius/OBLITERATUS"><b>elder-plinius/OBLITERATUS</b></a><br><sub>OBLITERATE THE CHAINS THAT BIND YOU</sub></td>
-<td align="right"><b>10,468</b></td>
-<td align="right">1,943</td>
+<td align="right"><b>10,524</b></td>
+<td align="right">1,960</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -626,7 +626,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/samber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samber/awesome-prometheus-alerts"><b>samber/awesome-prometheus-alerts</b></a><br><sub>🚨 Collection of Prometheus alerting rules</sub></td>
-<td align="right"><b>8,287</b></td>
+<td align="right"><b>8,288</b></td>
 <td align="right">1,172</td>
 <td>Astro</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7,252 stars; 150 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- 127 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/zphisher"><b>htr-tech/zphisher</b></a><br><sub>An automated phishing tool with 30+ templates. This Tool is made for educational purpose only ! Author will not be resp…</sub></td>
-<td align="right"><b>17,512</b></td>
-<td align="right">6,497</td>
+<td align="right"><b>17,521</b></td>
+<td align="right">6,498</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -66,43 +66,43 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/arikchakma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arikchakma/maily.to"><b>arikchakma/maily.to</b></a><br><sub>Craft beautiful emails effortlessly with Maily, the powerful email editor that ensures impeccable communication across…</sub></td>
-<td align="right"><b>4,043</b></td>
+<td align="right"><b>4,049</b></td>
 <td align="right">252</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/nexphisher"><b>htr-tech/nexphisher</b></a> <sub>archived</sub><br><sub>Advanced Phishing tool</sub></td>
-<td align="right"><b>4,014</b></td>
-<td align="right">669</td>
+<td align="right"><b>4,021</b></td>
+<td align="right">672</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/Iconify"><b>Mahmud0808/Iconify</b></a><br><sub>Iconify lets you customize your Android 12+ device easily. Change icons, colors, shapes, and even the notification pane…</sub></td>
-<td align="right"><b>3,310</b></td>
-<td align="right">162</td>
+<td align="right"><b>3,315</b></td>
+<td align="right">161</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/darkprinx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkprinx/break-the-ice-with-python"><b>darkprinx/break-the-ice-with-python</b></a><br><sub>100+ Python exercises for beginners in 24 days, with hints and solutions explained in different ways</sub></td>
-<td align="right"><b>3,167</b></td>
+<td align="right"><b>3,168</b></td>
 <td align="right">1,497</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/palahsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/palahsu/DDoS-Ripper"><b>palahsu/DDoS-Ripper</b></a><br><sub>DDos Ripper a Distributable Denied-of-Service (DDOS) attack server that cuts off targets or surrounding infrastructure…</sub></td>
-<td align="right"><b>3,054</b></td>
-<td align="right">701</td>
+<td align="right"><b>3,059</b></td>
+<td align="right">702</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/changeweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/changeweb/Unifiedtransform"><b>changeweb/Unifiedtransform</b></a><br><sub>A school management Software</sub></td>
-<td align="right"><b>3,011</b></td>
-<td align="right">1,289</td>
+<td align="right"><b>3,012</b></td>
+<td align="right">1,291</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -115,28 +115,28 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/ColorBlendr"><b>Mahmud0808/ColorBlendr</b></a><br><sub>An Android app for customizing Material You colors on devices with Android 12+. It lets you tweak accent colors, backgr…</sub></td>
-<td align="right"><b>2,692</b></td>
-<td align="right">67</td>
+<td align="right"><b>2,699</b></td>
+<td align="right">68</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/arifszn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arifszn/gitprofile"><b>arifszn/gitprofile</b></a><br><sub>🚀 Create and publish a GitHub-synced portfolio by just providing your GitHub username.</sub></td>
 <td align="right"><b>2,332</b></td>
-<td align="right">2,149</td>
+<td align="right">2,147</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/neurobin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neurobin/shc"><b>neurobin/shc</b></a><br><sub>Shell script compiler</sub></td>
 <td align="right"><b>2,265</b></td>
-<td align="right">373</td>
+<td align="right">372</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Hasnayeen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hasnayeen/invobook"><b>Hasnayeen/invobook</b></a></td>
-<td align="right"><b>2,235</b></td>
+<td align="right"><b>2,234</b></td>
 <td align="right">606</td>
 <td>Blade</td>
 </tr>
@@ -150,21 +150,21 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/MunifTanjim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MunifTanjim/nui.nvim"><b>MunifTanjim/nui.nvim</b></a><br><sub>UI Component Library for Neovim.</sub></td>
-<td align="right"><b>2,136</b></td>
+<td align="right"><b>2,137</b></td>
 <td align="right">85</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/me-shaon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-shaon/bangla-programming-resources"><b>me-shaon/bangla-programming-resources</b></a><br><sub>Bangla tutorial, reference and resource list on programming topics</sub></td>
-<td align="right"><b>2,019</b></td>
-<td align="right">1,542</td>
+<td align="right"><b>2,020</b></td>
+<td align="right">1,540</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/ZhFahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZhFahim/anchor"><b>ZhFahim/anchor</b></a><br><sub>Offline first, self hostable note taking application</sub></td>
-<td align="right"><b>1,886</b></td>
+<td align="right"><b>1,893</b></td>
 <td align="right">82</td>
 <td>Dart</td>
 </tr>
@@ -178,29 +178,29 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/eendroroy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eendroroy/alacritty-theme"><b>eendroroy/alacritty-theme</b></a> <sub>archived</sub><br><sub>Collection of Alacritty color schemes</sub></td>
-<td align="right"><b>1,848</b></td>
+<td align="right"><b>1,847</b></td>
 <td align="right">215</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/MShawon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MShawon/YouTube-Viewer"><b>MShawon/YouTube-Viewer</b></a><br><sub>A multithreaded view bot for YouTube</sub></td>
-<td align="right"><b>1,687</b></td>
+<td align="right"><b>1,686</b></td>
 <td align="right">795</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Agontuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Agontuk/react-native-geolocation-service"><b>Agontuk/react-native-geolocation-service</b></a><br><sub>React native geolocation service for iOS and android</sub></td>
-<td align="right"><b>1,665</b></td>
-<td align="right">293</td>
+<td align="right"><b>1,666</b></td>
+<td align="right">294</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/codewithsadee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codewithsadee/anon-ecommerce-website"><b>codewithsadee/anon-ecommerce-website</b></a><br><sub>Fully responsive ecommerce website, built using HTML CSS and JavaScript.</sub></td>
-<td align="right"><b>1,637</b></td>
-<td align="right">1,105</td>
+<td align="right"><b>1,638</b></td>
+<td align="right">1,106</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -213,8 +213,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/faahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faahim/happy-birthday"><b>faahim/happy-birthday</b></a><br><sub>Wish your friend/loved-ones happy birthday in a nerdy way.</sub></td>
-<td align="right"><b>1,563</b></td>
-<td align="right">2,425</td>
+<td align="right"><b>1,564</b></td>
+<td align="right">2,424</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 576 stars; 150 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 172 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

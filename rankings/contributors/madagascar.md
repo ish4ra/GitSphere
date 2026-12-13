@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **144** | 22 Nov 2026 | <a href="../../data/contributors/MG.json">JSON</a> |
+| 🟡 Provisional | **144** | 22 Nov 2026 | <a href="../../data/contributors/MG.json">JSON</a> |
 
 </div>
 
@@ -124,7 +124,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/RivoLink"><img src="https://avatars.githubusercontent.com/u/18447177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RivoLink"><b>Rivo Link</b></a><br><sub>&#64;RivoLink · 67 followers</sub></td>
+<td><a href="https://github.com/RivoLink"><img src="https://avatars.githubusercontent.com/u/18447177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RivoLink"><b>Rivo Link</b></a><br><sub>&#64;RivoLink · 68 followers</sub></td>
 <td align="right"><b>985</b></td>
 <td align="right">680</td>
 <td align="right">258</td>
@@ -205,7 +205,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/hatixntsoa"><img src="https://avatars.githubusercontent.com/u/76181981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hatixntsoa"><b>Hatix Ntsoa</b></a><br><sub>&#64;hatixntsoa · 393 followers</sub></td>
+<td><a href="https://github.com/hatixntsoa"><img src="https://avatars.githubusercontent.com/u/76181981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hatixntsoa"><b>Hatix Ntsoa</b></a><br><sub>&#64;hatixntsoa · 389 followers</sub></td>
 <td align="right"><b>566</b></td>
 <td align="right">525</td>
 <td align="right">6</td>
@@ -331,7 +331,16 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/LizkaRyan"><img src="https://avatars.githubusercontent.com/u/168926850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LizkaRyan"><b>Ryan</b></a><br><sub>&#64;LizkaRyan · 137 followers</sub></td>
+<td><a href="https://github.com/Kenainy-aizen"><img src="https://avatars.githubusercontent.com/u/212337443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenainy-aizen"><b>RAVELOMANANA Mahasoa Kelly</b></a><br><sub>&#64;Kenainy-aizen · 1,175 followers</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">197</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/LizkaRyan"><img src="https://avatars.githubusercontent.com/u/168926850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LizkaRyan"><b>Ryan</b></a><br><sub>&#64;LizkaRyan · 148 followers</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">185</td>
 <td align="right">41</td>
@@ -339,7 +348,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Nandrianinaraobelina"><img src="https://avatars.githubusercontent.com/u/196411582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nandrianinaraobelina"><b>&#64;Nandrianina</b></a><br><sub>&#64;Nandrianinaraobelina · 55 followers</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">192</td>
@@ -348,7 +357,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/fab0verflow"><img src="https://avatars.githubusercontent.com/u/146536609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fab0verflow"><b>itzfab</b></a><br><sub>&#64;fab0verflow · 2 followers</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">183</td>
@@ -357,7 +366,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/adh-studio"><img src="https://avatars.githubusercontent.com/u/270907014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adh-studio"><b>ADH Studio</b></a><br><sub>&#64;adh-studio · 0 followers</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">181</td>
@@ -366,7 +375,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Diary-Di"><img src="https://avatars.githubusercontent.com/u/160383397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diary-Di"><b>Diary</b></a><br><sub>&#64;Diary-Di · 6 followers</sub></td>
 <td align="right"><b>210</b></td>
 <td align="right">196</td>
@@ -375,22 +384,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/alain-nambi"><img src="https://avatars.githubusercontent.com/u/82823217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alain-nambi"><b>Alain Nambi</b></a><br><sub>&#64;alain-nambi · 64 followers</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">196</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/Kenainy-aizen"><img src="https://avatars.githubusercontent.com/u/212337443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenainy-aizen"><b>RAVELOMANANA Mahasoa Kelly</b></a><br><sub>&#64;Kenainy-aizen · 1,161 followers</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">162</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -430,7 +430,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/YumeT023"><img src="https://avatars.githubusercontent.com/u/96466759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YumeT023"><b>Yumii</b></a><br><sub>&#64;YumeT023 · 48 followers</sub></td>
+<td><a href="https://github.com/YumeT023"><img src="https://avatars.githubusercontent.com/u/96466759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YumeT023"><b>Yumii</b></a><br><sub>&#64;YumeT023 · 47 followers</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">150</td>
 <td align="right">18</td>
@@ -1325,8 +1325,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 165 of 437 discovered developers (272 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 165 of 625 discovered developers (460 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 174 in round 1.

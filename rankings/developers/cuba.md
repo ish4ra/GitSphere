@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **459** | 04 Dec 2026 | <a href="../../data/developers/CU.json">JSON</a> |
+| 🟡 Provisional | **459** | 05 Dec 2026 | <a href="../../data/developers/CU.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/jr20xx"><img src="https://avatars.githubusercontent.com/u/72922477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jr20xx"><b>José Ricardo</b></a><br><sub>&#64;jr20xx</sub></td>
-<td align="right"><b>390</b></td>
+<td align="right"><b>394</b></td>
 <td align="right">20</td>
 <td><sub>Cuba</sub></td>
 </tr>
@@ -73,15 +73,15 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/herbertDev12"><img src="https://avatars.githubusercontent.com/u/168047070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/herbertDev12"><b>Herbert L. Navarro</b></a><br><sub>&#64;herbertDev12</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">22</td>
 <td><sub>La Habana, Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/rodnye"><img src="https://avatars.githubusercontent.com/u/89946391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodnye"><b>Rodny Estrada León</b></a><br><sub>&#64;rodnye</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">106</td>
+<td align="right"><b>131</b></td>
+<td align="right">107</td>
 <td><sub>La Habana, Cuba</sub></td>
 </tr>
 <tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/kurokykun"><img src="https://avatars.githubusercontent.com/u/54726872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurokykun"><b>Miguel Angel Nápoles Molina</b></a><br><sub>&#64;kurokykun</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>68</b></td>
 <td align="right">14</td>
 <td><sub>Habana,Cuba</sub></td>
 </tr>

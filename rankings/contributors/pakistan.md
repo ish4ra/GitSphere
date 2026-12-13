@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **144** | 22 Nov 2026 | <a href="../../data/contributors/PK.json">JSON</a> |
+| 🟡 Provisional | **144** | 22 Nov 2026 | <a href="../../data/contributors/PK.json">JSON</a> |
 
 </div>
 
@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/SufiyanShahidDev"><img src="https://avatars.githubusercontent.com/u/224948898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SufiyanShahidDev"><b>Sufiyan Shahid</b></a><br><sub>&#64;SufiyanShahidDev · 139 followers</sub></td>
+<td><a href="https://github.com/SufiyanShahidDev"><img src="https://avatars.githubusercontent.com/u/224948898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SufiyanShahidDev"><b>Sufiyan Shahid</b></a><br><sub>&#64;SufiyanShahidDev · 138 followers</sub></td>
 <td align="right"><b>140,754</b></td>
 <td align="right">140,654</td>
 <td align="right">0</td>
@@ -205,10 +205,10 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/syed-ghufran-hassan"><img src="https://avatars.githubusercontent.com/u/20126545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syed-ghufran-hassan"><b>Syed Ghufran Hassan</b></a><br><sub>&#64;syed-ghufran-hassan · 1,292 followers</sub></td>
-<td align="right"><b>1,310</b></td>
-<td align="right">538</td>
-<td align="right">635</td>
+<td><a href="https://github.com/syed-ghufran-hassan"><img src="https://avatars.githubusercontent.com/u/20126545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syed-ghufran-hassan"><b>Syed Ghufran Hassan</b></a><br><sub>&#64;syed-ghufran-hassan · 1,348 followers</sub></td>
+<td align="right"><b>1,347</b></td>
+<td align="right">579</td>
+<td align="right">632</td>
 <td align="right">11</td>
 <td align="right">26</td>
 </tr>
@@ -250,7 +250,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/FareedKhan-dev"><img src="https://avatars.githubusercontent.com/u/63067900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FareedKhan-dev"><b>Fareed Khan</b></a><br><sub>&#64;FareedKhan-dev · 3,275 followers</sub></td>
+<td><a href="https://github.com/FareedKhan-dev"><img src="https://avatars.githubusercontent.com/u/63067900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FareedKhan-dev"><b>Fareed Khan</b></a><br><sub>&#64;FareedKhan-dev · 3,276 followers</sub></td>
 <td align="right"><b>851</b></td>
 <td align="right">788</td>
 <td align="right">20</td>
@@ -367,7 +367,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/OmarMWarraich"><img src="https://avatars.githubusercontent.com/u/57269872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarMWarraich"><b>Remo</b></a><br><sub>&#64;OmarMWarraich · 136 followers</sub></td>
+<td><a href="https://github.com/OmarMWarraich"><img src="https://avatars.githubusercontent.com/u/57269872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarMWarraich"><b>Remo</b></a><br><sub>&#64;OmarMWarraich · 138 followers</sub></td>
 <td align="right"><b>471</b></td>
 <td align="right">411</td>
 <td align="right">35</td>
@@ -1042,7 +1042,7 @@
 </tr>
 <tr>
 <td align="right">114</td>
-<td><a href="https://github.com/JunaidQadirB"><img src="https://avatars.githubusercontent.com/u/642353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JunaidQadirB"><b>Junaid Qadir</b></a><br><sub>&#64;JunaidQadirB · 134 followers</sub></td>
+<td><a href="https://github.com/JunaidQadirB"><img src="https://avatars.githubusercontent.com/u/642353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JunaidQadirB"><b>Junaid Qadir</b></a><br><sub>&#64;JunaidQadirB · 133 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">28</td>
 <td align="right">4</td>
@@ -1105,7 +1105,7 @@
 </tr>
 <tr>
 <td align="right">121</td>
-<td><a href="https://github.com/AliAzaz"><img src="https://avatars.githubusercontent.com/u/12116478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliAzaz"><b>Ali Azaz Alam</b></a><br><sub>&#64;AliAzaz · 137 followers</sub></td>
+<td><a href="https://github.com/AliAzaz"><img src="https://avatars.githubusercontent.com/u/12116478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliAzaz"><b>Ali Azaz Alam</b></a><br><sub>&#64;AliAzaz · 138 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">17</td>
 <td align="right">1</td>
@@ -1325,8 +1325,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 159 of 1,250 discovered developers (1,091 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 159 of 1,252 discovered developers (1,093 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 147 in round 2.

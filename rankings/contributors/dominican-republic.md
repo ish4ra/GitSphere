@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **138** | 22 Nov 2026 | <a href="../../data/contributors/DO.json">JSON</a> |
+| 🟡 Provisional | **138** | 22 Nov 2026 | <a href="../../data/contributors/DO.json">JSON</a> |
 
 </div>
 
@@ -124,7 +124,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Rudxain"><img src="https://avatars.githubusercontent.com/u/76864299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rudxain"><b>Ricardo Fernández Serrata</b></a><br><sub>&#64;Rudxain · 90 followers</sub></td>
+<td><a href="https://github.com/Rudxain"><img src="https://avatars.githubusercontent.com/u/76864299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rudxain"><b>Ricardo Fernández Serrata</b></a><br><sub>&#64;Rudxain · 91 followers</sub></td>
 <td align="right"><b>955</b></td>
 <td align="right">754</td>
 <td align="right">59</td>
@@ -457,7 +457,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/rmariuzzo"><img src="https://avatars.githubusercontent.com/u/439839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmariuzzo"><b>Rubens Mariuzzo</b></a><br><sub>&#64;rmariuzzo · 426 followers</sub></td>
+<td><a href="https://github.com/rmariuzzo"><img src="https://avatars.githubusercontent.com/u/439839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmariuzzo"><b>Rubens Mariuzzo</b></a><br><sub>&#64;rmariuzzo · 427 followers</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">120</td>
 <td align="right">4</td>
@@ -664,6 +664,15 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/gavilanch"><img src="https://avatars.githubusercontent.com/u/2516407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gavilanch"><b>Felipe Gavilán</b></a><br><sub>&#64;gavilanch · 1,276 followers</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">50</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/erickmosh"><img src="https://avatars.githubusercontent.com/u/130385729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erickmosh"><b>erickmosh</b></a><br><sub>&#64;erickmosh · 0 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">37</td>
@@ -672,7 +681,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/ricardo-rod"><img src="https://avatars.githubusercontent.com/u/3892590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricardo-rod"><b>Ricardo Rodriguez</b></a><br><sub>&#64;ricardo-rod · 0 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">35</td>
@@ -681,7 +690,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Reymer10"><img src="https://avatars.githubusercontent.com/u/120352140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Reymer10"><b>Reymer Jimenez</b></a><br><sub>&#64;Reymer10 · 0 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">42</td>
@@ -690,7 +699,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/minimiidev"><img src="https://avatars.githubusercontent.com/u/49106044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minimiidev"><b>Javier Peralta</b></a><br><sub>&#64;minimiidev · 4 followers</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">40</td>
@@ -699,7 +708,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/NojovenNo"><img src="https://avatars.githubusercontent.com/u/113195223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NojovenNo"><b>Maximo Espinal</b></a><br><sub>&#64;NojovenNo · 0 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">33</td>
@@ -708,7 +717,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/Hanseruu"><img src="https://avatars.githubusercontent.com/u/140970839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanseruu"><b>Hansell Dev</b></a><br><sub>&#64;Hanseruu · 0 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">35</td>
@@ -717,7 +726,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/CarlosA21"><img src="https://avatars.githubusercontent.com/u/48720295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlosA21"><b>Carlos de los santos</b></a><br><sub>&#64;CarlosA21 · 0 followers</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">45</td>
@@ -726,20 +735,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/josuegrullon"><img src="https://avatars.githubusercontent.com/u/11460967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josuegrullon"><b>Josue Grullon</b></a><br><sub>&#64;josuegrullon · 80 followers</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">42</td>
 <td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/gavilanch"><img src="https://avatars.githubusercontent.com/u/2516407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gavilanch"><b>Felipe Gavilán</b></a><br><sub>&#64;gavilanch · 1,276 followers</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">40</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1271,7 +1271,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 182 of 620 discovered developers (438 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

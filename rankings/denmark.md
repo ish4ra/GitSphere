@@ -24,22 +24,22 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/ml-agents"><b>Unity-Technologies/ml-agents</b></a><br><sub>The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simulations to s…</sub></td>
-<td align="right"><b>19,947</b></td>
+<td align="right"><b>19,946</b></td>
 <td align="right">4,524</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/SubtitleEdit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SubtitleEdit/subtitleedit"><b>SubtitleEdit/subtitleedit</b></a><br><sub>the subtitle editor :)</sub></td>
-<td align="right"><b>15,297</b></td>
-<td align="right">1,431</td>
+<td align="right"><b>15,311</b></td>
+<td align="right">1,433</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/UnityCsReference"><b>Unity-Technologies/UnityCsReference</b></a><br><sub>Unity C# reference source code.</sub></td>
 <td align="right"><b>13,096</b></td>
-<td align="right">2,543</td>
+<td align="right">2,542</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -192,8 +192,8 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/firecow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/firecow/gitlab-ci-local"><b>firecow/gitlab-ci-local</b></a><br><sub>Tired of pushing to test your .gitlab-ci.yml?</sub></td>
-<td align="right"><b>4,180</b></td>
-<td align="right">224</td>
+<td align="right"><b>4,179</b></td>
+<td align="right">225</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -207,28 +207,28 @@
 <td align="right">27</td>
 <td><img src="https://github.com/electricitymaps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/electricitymaps/electricitymaps-contrib"><b>electricitymaps/electricitymaps-contrib</b></a><br><sub>The open source repository for some of the Electricity Maps data parsers</sub></td>
 <td align="right"><b>4,059</b></td>
-<td align="right">1,077</td>
+<td align="right">1,082</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/release-drafter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/release-drafter/release-drafter"><b>release-drafter/release-drafter</b></a><br><sub>Drafts your next release notes as pull requests are merged into master.</sub></td>
-<td align="right"><b>3,956</b></td>
+<td align="right"><b>3,957</b></td>
 <td align="right">388</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/Ruben2776.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruben2776/PicView"><b>Ruben2776/PicView</b></a><br><sub>Fast, free and customizable picture viewer</sub></td>
-<td align="right"><b>3,889</b></td>
-<td align="right">215</td>
+<td align="right"><b>3,917</b></td>
+<td align="right">217</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/ly4k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ly4k/Certipy"><b>ly4k/Certipy</b></a><br><sub>Tool for Active Directory Certificate Services enumeration and abuse</sub></td>
-<td align="right"><b>3,762</b></td>
-<td align="right">505</td>
+<td align="right"><b>3,766</b></td>
+<td align="right">507</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -241,29 +241,29 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/PostProcessing"><b>Unity-Technologies/PostProcessing</b></a> <sub>archived</sub><br><sub>Post Processing Stack</sub></td>
-<td align="right"><b>3,742</b></td>
+<td align="right"><b>3,743</b></td>
 <td align="right">733</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/ramokz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramokz/phantom-camera"><b>ramokz/phantom-camera</b></a><br><sub>A Camera addon for Godot 4. Inspired by Cinemachine.</sub></td>
-<td align="right"><b>3,702</b></td>
-<td align="right">150</td>
+<td align="right"><b>3,712</b></td>
+<td align="right">152</td>
 <td>GDScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/SebLague.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SebLague/Geographical-Adventures"><b>SebLague/Geographical-Adventures</b></a></td>
-<td align="right"><b>3,678</b></td>
-<td align="right">545</td>
+<td align="right"><b>3,679</b></td>
+<td align="right">546</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/emilbaehr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emilbaehr/automatic-app-landing-page"><b>emilbaehr/automatic-app-landing-page</b></a><br><sub>A Jekyll theme for automatically generating and deploying landing page sites for mobile apps.</sub></td>
 <td align="right"><b>3,621</b></td>
-<td align="right">1,777</td>
+<td align="right">1,778</td>
 <td>SCSS</td>
 </tr>
 <tr>
@@ -276,21 +276,21 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/mortbopet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mortbopet/Ripes"><b>mortbopet/Ripes</b></a><br><sub>A graphical processor simulator and assembly editor for the RISC-V ISA</sub></td>
-<td align="right"><b>3,535</b></td>
-<td align="right">392</td>
+<td align="right"><b>3,542</b></td>
+<td align="right">394</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/firasdib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/firasdib/Regex101"><b>firasdib/Regex101</b></a><br><sub>This repository is currently only used for issue tracking for www.regex101.com</sub></td>
-<td align="right"><b>3,532</b></td>
+<td align="right"><b>3,534</b></td>
 <td align="right">259</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/n3d1117.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n3d1117/chatgpt-telegram-bot"><b>n3d1117/chatgpt-telegram-bot</b></a><br><sub>🤖 A Telegram bot that integrates with OpenAI&#39;s official ChatGPT APIs to provide answers, written in Python</sub></td>
-<td align="right"><b>3,467</b></td>
+<td align="right"><b>3,469</b></td>
 <td align="right">1,528</td>
 <td>Python</td>
 </tr>
@@ -298,70 +298,70 @@
 <td align="right">40</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/arfoundation-samples"><b>Unity-Technologies/arfoundation-samples</b></a><br><sub>Example content for Unity projects based on AR Foundation</sub></td>
 <td align="right"><b>3,435</b></td>
-<td align="right">1,249</td>
+<td align="right">1,251</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/thomasahle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thomasahle/sunfish"><b>thomasahle/sunfish</b></a><br><sub>Sunfish: a Python Chess Engine in 111 lines of code</sub></td>
-<td align="right"><b>3,322</b></td>
-<td align="right">582</td>
+<td align="right"><b>3,324</b></td>
+<td align="right">584</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/simonbs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simonbs/Runestone"><b>simonbs/Runestone</b></a><br><sub>📝 Performant plain text editor for iOS with syntax highlighting, line numbers, invisible characters and much more.</sub></td>
-<td align="right"><b>3,264</b></td>
+<td align="right"><b>3,268</b></td>
 <td align="right">231</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/open-rpa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-rpa/openrpa"><b>open-rpa/openrpa</b></a><br><sub>Free Open Source Enterprise Grade RPA</sub></td>
-<td align="right"><b>3,137</b></td>
+<td align="right"><b>3,139</b></td>
 <td align="right">667</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/mjebrahimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mjebrahimi/Awesome-Microservices-DotNet"><b>mjebrahimi/Awesome-Microservices-DotNet</b></a><br><sub>💎 A collection of awesome training series, articles, videos, books, courses, sample projects, and tools for Microservi…</sub></td>
-<td align="right"><b>3,094</b></td>
+<td align="right"><b>3,095</b></td>
 <td align="right">388</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/NavMeshComponents"><b>Unity-Technologies/NavMeshComponents</b></a><br><sub>High Level API Components for Runtime NavMesh Building</sub></td>
-<td align="right"><b>3,086</b></td>
+<td align="right"><b>3,087</b></td>
 <td align="right">1,078</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/Graphics"><b>Unity-Technologies/Graphics</b></a><br><sub>Unity Graphics - Including Scriptable Render Pipeline</sub></td>
-<td align="right"><b>3,035</b></td>
-<td align="right">884</td>
+<td align="right"><b>3,037</b></td>
+<td align="right">885</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/watson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/watson/awesome-computer-history"><b>watson/awesome-computer-history</b></a><br><sub>An Awesome List of computer history videos, documentaries and related folklore</sub></td>
 <td align="right"><b>2,982</b></td>
-<td align="right">159</td>
+<td align="right">158</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/keleshev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keleshev/schema"><b>keleshev/schema</b></a><br><sub>Schema validation just got Pythonic</sub></td>
 <td align="right"><b>2,937</b></td>
-<td align="right">237</td>
+<td align="right">241</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/syv-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syv-ai/HyperQwen"><b>syv-ai/HyperQwen</b></a><br><sub>Serve large Qwen models fast on the GPUs you actually own. Qwen3.8-27B on a single 24 GB card with vLLM: 127 tok/s sing…</sub></td>
-<td align="right"><b>2,869</b></td>
-<td align="right">364</td>
+<td align="right"><b>2,882</b></td>
+<td align="right">367</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -382,7 +382,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/bitfieldaudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitfieldaudio/OTTO"><b>bitfieldaudio/OTTO</b></a><br><sub>Sampler, Sequencer, Multi-engine synth and effects - in a box! &#91;WIP&#93;</sub></td>
 <td align="right"><b>2,759</b></td>
-<td align="right">152</td>
+<td align="right">151</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -409,14 +409,14 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/Unity-Robotics-Hub"><b>Unity-Technologies/Unity-Robotics-Hub</b></a><br><sub>Central repository for tools, tutorials, resources, and documentation for robotics simulation in Unity.</sub></td>
-<td align="right"><b>2,623</b></td>
+<td align="right"><b>2,625</b></td>
 <td align="right">476</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/thomasp85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thomasp85/patchwork"><b>thomasp85/patchwork</b></a><br><sub>The Composer of ggplots</sub></td>
-<td align="right"><b>2,623</b></td>
+<td align="right"><b>2,622</b></td>
 <td align="right">170</td>
 <td>R</td>
 </tr>
@@ -424,21 +424,21 @@
 <td align="right">58</td>
 <td><img src="https://github.com/eventflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eventflow/EventFlow"><b>eventflow/EventFlow</b></a><br><sub>Async/await first CQRS+ES and DDD framework for .NET</sub></td>
 <td align="right"><b>2,566</b></td>
-<td align="right">463</td>
+<td align="right">465</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/SimonVT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimonVT/android-menudrawer"><b>SimonVT/android-menudrawer</b></a><br><sub>&#42;DEPRECATED&#42; A slide-out menu implementation, which allows users to navigate between views in your app.</sub></td>
 <td align="right"><b>2,565</b></td>
-<td align="right">1,092</td>
+<td align="right">1,089</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/sepandhaghighi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sepandhaghighi/art"><b>sepandhaghighi/art</b></a><br><sub>🎨 ASCII art library for Python</sub></td>
-<td align="right"><b>2,531</b></td>
-<td align="right">174</td>
+<td align="right"><b>2,533</b></td>
+<td align="right">176</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -479,29 +479,29 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/com.unity.netcode.gameobjects"><b>Unity-Technologies/com.unity.netcode.gameobjects</b></a><br><sub>Netcode for GameObjects is a high-level netcode SDK that provides networking capabilities to GameObject/MonoBehaviour w…</sub></td>
-<td align="right"><b>2,336</b></td>
+<td align="right"><b>2,338</b></td>
 <td align="right">465</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/Bottelet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bottelet/DaybydayCRM"><b>Bottelet/DaybydayCRM</b></a><br><sub>DaybydayCRM an open-source CRM, to help you keep track of your daily workflow.</sub></td>
-<td align="right"><b>2,329</b></td>
-<td align="right">764</td>
+<td align="right"><b>2,330</b></td>
+<td align="right">763</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/mikker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikker/LeaderKey"><b>mikker/LeaderKey</b></a><br><sub>The &#42;faster than your launcher&#42; launcher</sub></td>
-<td align="right"><b>2,321</b></td>
-<td align="right">102</td>
+<td align="right"><b>2,322</b></td>
+<td align="right">103</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/UniversalRenderingExamples"><b>Unity-Technologies/UniversalRenderingExamples</b></a><br><sub>This project contains a collection of Custom Renderer examples. This will be updated as we refine the feature and add m…</sub></td>
-<td align="right"><b>2,320</b></td>
-<td align="right">405</td>
+<td align="right"><b>2,321</b></td>
+<td align="right">406</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -514,14 +514,14 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/MarcSkovMadsen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarcSkovMadsen/awesome-streamlit"><b>MarcSkovMadsen/awesome-streamlit</b></a><br><sub>The purpose of this project is to share knowledge on how awesome Streamlit is and can be</sub></td>
-<td align="right"><b>2,280</b></td>
+<td align="right"><b>2,281</b></td>
 <td align="right">357</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/lkarlslund.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lkarlslund/Adalanche"><b>lkarlslund/Adalanche</b></a><br><sub>Attack Graph Visualizer and Explorer (Active Directory) ...Who&#39;s &#42;really&#42; Domain Admin?</sub></td>
-<td align="right"><b>2,231</b></td>
+<td align="right"><b>2,234</b></td>
 <td align="right">202</td>
 <td>Go</td>
 </tr>
@@ -535,7 +535,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/andsens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andsens/homeshick"><b>andsens/homeshick</b></a><br><sub>git dotfiles synchronizer written in bash</sub></td>
-<td align="right"><b>2,198</b></td>
+<td align="right"><b>2,200</b></td>
 <td align="right">146</td>
 <td>Shell</td>
 </tr>
@@ -549,15 +549,15 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/VisualEffectGraph-Samples"><b>Unity-Technologies/VisualEffectGraph-Samples</b></a><br><sub>Visual Effect Graph - Samples Project</sub></td>
-<td align="right"><b>2,151</b></td>
+<td align="right"><b>2,152</b></td>
 <td align="right">434</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/terrymun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terrymun/Fluidbox"><b>terrymun/Fluidbox</b></a> <sub>archived</sub><br><sub>Replicating and improving the lightbox module seen on Medium with fluid transitions.</sub></td>
-<td align="right"><b>2,129</b></td>
-<td align="right">163</td>
+<td align="right"><b>2,130</b></td>
+<td align="right">162</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -570,14 +570,14 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/rosenbjerg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rosenbjerg/FFMpegCore"><b>rosenbjerg/FFMpegCore</b></a><br><sub>A .NET FFMpeg/FFProbe wrapper for easily integrating media analysis and conversion into your C# applications</sub></td>
-<td align="right"><b>2,110</b></td>
+<td align="right"><b>2,109</b></td>
 <td align="right">347</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/mountebank-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mountebank-testing/mountebank"><b>mountebank-testing/mountebank</b></a><br><sub>Over the wire test doubles</sub></td>
-<td align="right"><b>2,110</b></td>
+<td align="right"><b>2,109</b></td>
 <td align="right">295</td>
 <td>JavaScript</td>
 </tr>
@@ -605,21 +605,21 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/AutoLOD"><b>Unity-Technologies/AutoLOD</b></a><br><sub>Automatic LOD generation + scene optimization</sub></td>
-<td align="right"><b>2,058</b></td>
+<td align="right"><b>2,059</b></td>
 <td align="right">224</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop"><b>Unity-Technologies/com.unity.multiplayer.samples.coop</b></a><br><sub>A small-scale cooperative game sample built on the new, Unity networking framework to teach developers about creating a…</sub></td>
-<td align="right"><b>2,012</b></td>
+<td align="right"><b>2,013</b></td>
 <td align="right">605</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/thomasp85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thomasp85/gganimate"><b>thomasp85/gganimate</b></a><br><sub>A Grammar of Animated Graphics</sub></td>
-<td align="right"><b>1,986</b></td>
+<td align="right"><b>1,984</b></td>
 <td align="right">317</td>
 <td>R</td>
 </tr>
@@ -640,15 +640,15 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/maragudk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maragudk/gomponents"><b>maragudk/gomponents</b></a><br><sub>HTML components in pure Go.</sub></td>
-<td align="right"><b>1,928</b></td>
-<td align="right">61</td>
+<td align="right"><b>1,930</b></td>
+<td align="right">62</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/DanielLavrushin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanielLavrushin/b4"><b>DanielLavrushin/b4</b></a><br><sub>Network packet processor with a friendly UI for circumventing Deep Packet Inspection (DPI) systems.</sub></td>
-<td align="right"><b>1,923</b></td>
-<td align="right">87</td>
+<td align="right"><b>1,929</b></td>
+<td align="right">86</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -661,21 +661,21 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/Inochi2D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Inochi2D/inochi2d"><b>Inochi2D/inochi2d</b></a><br><sub>Inochi2D SDK - Bring your characters to life</sub></td>
-<td align="right"><b>1,904</b></td>
-<td align="right">83</td>
+<td align="right"><b>1,906</b></td>
+<td align="right">85</td>
 <td>D</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/larsenwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/larsenwork/Gidole"><b>larsenwork/Gidole</b></a><br><sub>Gidole - Open Source Modern DIN</sub></td>
-<td align="right"><b>1,894</b></td>
+<td align="right"><b>1,893</b></td>
 <td align="right">70</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/mickhansen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mickhansen/graphql-sequelize"><b>mickhansen/graphql-sequelize</b></a><br><sub>GraphQL &amp; Relay for MySQL &amp; Postgres via Sequelize</sub></td>
-<td align="right"><b>1,881</b></td>
+<td align="right"><b>1,880</b></td>
 <td align="right">156</td>
 <td>JavaScript</td>
 </tr>
@@ -689,28 +689,28 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/pixop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pixop/video-compare"><b>pixop/video-compare</b></a><br><sub>Split-screen video comparison tool using FFmpeg and SDL2</sub></td>
-<td align="right"><b>1,839</b></td>
+<td align="right"><b>1,844</b></td>
 <td align="right">80</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/ashleydw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ashleydw/lightbox"><b>ashleydw/lightbox</b></a> <sub>archived</sub><br><sub>A lightbox gallery plugin for Bootstrap</sub></td>
-<td align="right"><b>1,817</b></td>
+<td align="right"><b>1,816</b></td>
 <td align="right">1,242</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/VolumetricLighting"><b>Unity-Technologies/VolumetricLighting</b></a><br><sub>Lighting effects implemented for the Adam demo: volumetric fog, area lights and tube lights</sub></td>
-<td align="right"><b>1,796</b></td>
+<td align="right"><b>1,797</b></td>
 <td align="right">252</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/troldal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/troldal/OpenXLSX"><b>troldal/OpenXLSX</b></a><br><sub>A C++ library for reading, writing, creating and modifying Microsoft Excel® (.xlsx) files.</sub></td>
-<td align="right"><b>1,790</b></td>
+<td align="right"><b>1,789</b></td>
 <td align="right">389</td>
 <td>C++</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,788 stars; 150 attributed candidates are tracked.
-- 110 multi-repository owners are queued for expansion.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

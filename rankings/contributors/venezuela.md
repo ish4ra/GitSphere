@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **79** | 22 Nov 2026 | <a href="../../data/contributors/VE.json">JSON</a> |
+| 🟡 Provisional | **79** | 22 Nov 2026 | <a href="../../data/contributors/VE.json">JSON</a> |
 
 </div>
 
@@ -196,7 +196,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/ZITZ-bit"><img src="https://avatars.githubusercontent.com/u/191728792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZITZ-bit"><b>Andrew Carrero</b></a><br><sub>&#64;ZITZ-bit · 133 followers</sub></td>
+<td><a href="https://github.com/ZITZ-bit"><img src="https://avatars.githubusercontent.com/u/191728792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZITZ-bit"><b>Andrew Carrero</b></a><br><sub>&#64;ZITZ-bit · 134 followers</sub></td>
 <td align="right"><b>267</b></td>
 <td align="right">246</td>
 <td align="right">16</td>
@@ -205,7 +205,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/bl4tcz"><img src="https://avatars.githubusercontent.com/u/90587911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bl4tcz"><b>Bryant Caballero</b></a><br><sub>&#64;bl4tcz · 230 followers</sub></td>
+<td><a href="https://github.com/bl4tcz"><img src="https://avatars.githubusercontent.com/u/90587911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bl4tcz"><b>Bryant Caballero</b></a><br><sub>&#64;bl4tcz · 228 followers</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">256</td>
 <td align="right">1</td>
@@ -664,7 +664,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/fcoagz"><img src="https://avatars.githubusercontent.com/u/103836660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fcoagz"><b>Francisco Griman</b></a><br><sub>&#64;fcoagz · 123 followers</sub></td>
+<td><a href="https://github.com/fcoagz"><img src="https://avatars.githubusercontent.com/u/103836660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fcoagz"><b>Francisco Griman</b></a><br><sub>&#64;fcoagz · 124 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -740,8 +740,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 145 of 485 discovered developers (340 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 145 of 486 discovered developers (341 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 127 in round 1.

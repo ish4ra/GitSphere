@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 04 Dec 2026 | <a href="../../data/developers/ER.json">JSON</a> |
+| 🟡 Provisional | **27** | 06 Dec 2026 | <a href="../../data/developers/ER.json">JSON</a> |
 
 </div>
 
@@ -86,7 +86,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/teszen"><img src="https://avatars.githubusercontent.com/u/22429766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teszen"><b>eaglerise&#64;gmail.com</b></a><br><sub>&#64;teszen</sub></td>
+<td><a href="https://github.com/teszen"><img src="https://avatars.githubusercontent.com/u/22429766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teszen"><b>&#91;email&#93;</b></a><br><sub>&#64;teszen</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Asmara, Eritrea</sub></td>

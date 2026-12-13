@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/casualsnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casualsnek/waydroid_script"><b>casualsnek/waydroid&#95;script</b></a><br><sub>Python Script to add OpenGapps, Magisk, libhoudini translation library and libndk translation library to waydroid !</sub></td>
-<td align="right"><b>3,938</b></td>
-<td align="right">290</td>
+<td align="right"><b>3,942</b></td>
+<td align="right">291</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/codse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codse/animata"><b>codse/animata</b></a><br><sub>Bring your site to life with easy to use animation &amp; interaction code. Copy. Paste. Animate.</sub></td>
-<td align="right"><b>3,043</b></td>
+<td align="right"><b>3,059</b></td>
 <td align="right">250</td>
 <td>TypeScript</td>
 </tr>
@@ -59,14 +59,14 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/xandemon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xandemon/developer-icons"><b>xandemon/developer-icons</b></a><br><sub>A collection of well-optimized SVG tech logos for developers and designers—customizable, scalable, and free.</sub></td>
-<td align="right"><b>2,695</b></td>
-<td align="right">214</td>
+<td align="right"><b>2,698</b></td>
+<td align="right">215</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/prajwalch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prajwalch/TorrentSearch"><b>prajwalch/TorrentSearch</b></a><br><sub>An Android app for searching torrents across multiple providers with fast search speed, detailed results, and packed wi…</sub></td>
-<td align="right"><b>2,284</b></td>
+<td align="right"><b>2,288</b></td>
 <td align="right">78</td>
 <td>Kotlin</td>
 </tr>
@@ -191,31 +191,31 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><img src="https://github.com/shishir0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shishir0x/GoogleUnlimited"><b>shishir0x/GoogleUnlimited</b></a><br><sub>Unlimited Google Photos auto-sync on Windows with Pixel original quality spoofing,native, portable, and zero-quota.</sub></td>
+<td align="right"><b>446</b></td>
+<td align="right">71</td>
+<td>PowerShell</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/vijaythapa333.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vijaythapa333/django-student-management-system"><b>vijaythapa333/django-student-management-system</b></a><br><sub>This is a Simple Student Management System Developed for Educational Purpose using Python (Django).</sub></td>
 <td align="right"><b>443</b></td>
 <td align="right">278</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">26</td>
-<td><img src="https://github.com/shishir0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shishir0x/GoogleUnlimited"><b>shishir0x/GoogleUnlimited</b></a><br><sub>Unlimited Google Photos auto-sync on Windows with Pixel original quality spoofing,native, portable, and zero-quota.</sub></td>
-<td align="right"><b>440</b></td>
-<td align="right">71</td>
-<td>PowerShell</td>
-</tr>
-<tr>
 <td align="right">27</td>
-<td><img src="https://github.com/mesaugat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesaugat/tech-companies-in-nepal"><b>mesaugat/tech-companies-in-nepal</b></a><br><sub>List of tech companies based or working in Nepal. 🇳🇵</sub></td>
-<td align="right"><b>434</b></td>
-<td align="right">294</td>
-<td>—</td>
+<td><img src="https://github.com/rubiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubiin/ultimate-nest"><b>rubiin/ultimate-nest</b></a><br><sub>Starter template with blog clone as project</sub></td>
+<td align="right"><b>435</b></td>
+<td align="right">56</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/rubiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubiin/ultimate-nest"><b>rubiin/ultimate-nest</b></a><br><sub>Starter template with blog clone as project</sub></td>
+<td><img src="https://github.com/mesaugat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesaugat/tech-companies-in-nepal"><b>mesaugat/tech-companies-in-nepal</b></a><br><sub>List of tech companies based or working in Nepal. 🇳🇵</sub></td>
 <td align="right"><b>434</b></td>
-<td align="right">55</td>
-<td>TypeScript</td>
+<td align="right">293</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/sujit-baniya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sujit-baniya/fiber-boilerplate"><b>sujit-baniya/fiber-boilerplate</b></a><br><sub>This is the go boilerplate on the top of fiber web framework. With simple setup you can use many features out of the box</sub></td>
-<td align="right"><b>432</b></td>
+<td align="right"><b>431</b></td>
 <td align="right">52</td>
 <td>Go</td>
 </tr>
@@ -248,23 +248,23 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/AbhishekBarali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbhishekBarali/SpeakoFlow"><b>AbhishekBarali/SpeakoFlow</b></a><br><sub>Free, open-source offline voice dictation for Windows, macOS, and Linux. A Wispr Flow alternative with an AI assistant…</sub></td>
-<td align="right"><b>418</b></td>
+<td align="right"><b>419</b></td>
 <td align="right">48</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/dearhive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dearhive/dearflip-js-flipbook"><b>dearhive/dearflip-js-flipbook</b></a><br><sub>DearFlip - 3D FlipBook JS/jQuery Plugin. Create 3D Flipbook or PDF Flipbook using JavaScript / jQuery</sub></td>
+<td align="right"><b>411</b></td>
+<td align="right">95</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/hemanta212.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hemanta212/blogger-cli"><b>hemanta212/blogger-cli</b></a><br><sub>A cli tool to convert and manage jupyter notebook blogs. Proudly host your notebooks even as a static site.</sub></td>
 <td align="right"><b>411</b></td>
 <td align="right">15</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><img src="https://github.com/dearhive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dearhive/dearflip-js-flipbook"><b>dearhive/dearflip-js-flipbook</b></a><br><sub>DearFlip - 3D FlipBook JS/jQuery Plugin. Create 3D Flipbook or PDF Flipbook using JavaScript / jQuery</sub></td>
-<td align="right"><b>410</b></td>
-<td align="right">95</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -312,7 +312,7 @@
 <td align="right">42</td>
 <td><img src="https://github.com/sajxraj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sajxraj/InventoryManagementSystem"><b>sajxraj/InventoryManagementSystem</b></a><br><sub>A software developed using Java SE which provides as easy way to track the products, suppliers, customers as well as pu…</sub></td>
 <td align="right"><b>348</b></td>
-<td align="right">154</td>
+<td align="right">153</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -451,8 +451,8 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/rajendra7169.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rajendra7169/blazify"><b>rajendra7169/blazify</b></a><br><sub>Blazify. A free, open-source music player and YouTube Music client for Android: millions of songs, offline downloads, w…</sub></td>
-<td align="right"><b>244</b></td>
-<td align="right">13</td>
+<td align="right"><b>252</b></td>
+<td align="right">15</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -479,7 +479,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/neplextech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neplextech/vectorizer"><b>neplextech/vectorizer</b></a><br><sub>Fast JavaScript library to convert and optimize raster images to svg using vtracer</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">13</td>
 <td>Rust</td>
 </tr>
@@ -633,7 +633,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/aashish254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aashish254/Aniflow"><b>aashish254/Aniflow</b></a><br><sub>🎬 Autonomous AI Studio for Manhwa &amp; Webtoon Recaps — Vision Pipeline (YOLOv8 + Magi v2), Multi-Voice TTS &amp; Video Synth…</sub></td>
-<td align="right"><b>168</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 155 stars; 150 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

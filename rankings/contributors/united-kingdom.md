@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **140** | 22 Nov 2026 | <a href="../../data/contributors/GB.json">JSON</a> |
+| 🟡 Provisional | **140** | 22 Nov 2026 | <a href="../../data/contributors/GB.json">JSON</a> |
 
 </div>
 
@@ -133,7 +133,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/ryoppippi"><img src="https://avatars.githubusercontent.com/u/1560508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryoppippi"><b>ryoppippi</b></a><br><sub>&#64;ryoppippi · 946 followers</sub></td>
+<td><a href="https://github.com/ryoppippi"><img src="https://avatars.githubusercontent.com/u/1560508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryoppippi"><b>ryoppippi</b></a><br><sub>&#64;ryoppippi · 947 followers</sub></td>
 <td align="right"><b>7,105</b></td>
 <td align="right">4,422</td>
 <td align="right">1,988</td>
@@ -187,7 +187,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/aspiers"><img src="https://avatars.githubusercontent.com/u/100738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aspiers"><b>Adam Spiers</b></a><br><sub>&#64;aspiers · 410 followers</sub></td>
+<td><a href="https://github.com/aspiers"><img src="https://avatars.githubusercontent.com/u/100738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aspiers"><b>Adam Spiers</b></a><br><sub>&#64;aspiers · 411 followers</sub></td>
 <td align="right"><b>4,622</b></td>
 <td align="right">3,787</td>
 <td align="right">380</td>
@@ -295,7 +295,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Wilfred"><img src="https://avatars.githubusercontent.com/u/70800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wilfred"><b>Wilfred Hughes</b></a><br><sub>&#64;Wilfred · 1,254 followers</sub></td>
+<td><a href="https://github.com/Wilfred"><img src="https://avatars.githubusercontent.com/u/70800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wilfred"><b>Wilfred Hughes</b></a><br><sub>&#64;Wilfred · 1,255 followers</sub></td>
 <td align="right"><b>2,951</b></td>
 <td align="right">1,924</td>
 <td align="right">915</td>
@@ -304,7 +304,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/manics"><img src="https://avatars.githubusercontent.com/u/1644105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manics"><b>Simon Li</b></a><br><sub>&#64;manics · 136 followers</sub></td>
+<td><a href="https://github.com/manics"><img src="https://avatars.githubusercontent.com/u/1644105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manics"><b>Simon Li</b></a><br><sub>&#64;manics · 137 followers</sub></td>
 <td align="right"><b>2,919</b></td>
 <td align="right">2,199</td>
 <td align="right">345</td>
@@ -358,7 +358,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/Robinlovelace"><img src="https://avatars.githubusercontent.com/u/1825120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Robinlovelace"><b>Robin Lovelace</b></a><br><sub>&#64;Robinlovelace · 1,400 followers</sub></td>
+<td><a href="https://github.com/Robinlovelace"><img src="https://avatars.githubusercontent.com/u/1825120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Robinlovelace"><b>Robin Lovelace</b></a><br><sub>&#64;Robinlovelace · 1,401 followers</sub></td>
 <td align="right"><b>2,721</b></td>
 <td align="right">2,198</td>
 <td align="right">256</td>
@@ -385,7 +385,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/lpil"><img src="https://avatars.githubusercontent.com/u/6134406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lpil"><b>Louis Pilfold</b></a><br><sub>&#64;lpil · 2,572 followers</sub></td>
+<td><a href="https://github.com/lpil"><img src="https://avatars.githubusercontent.com/u/6134406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lpil"><b>Louis Pilfold</b></a><br><sub>&#64;lpil · 2,574 followers</sub></td>
 <td align="right"><b>2,337</b></td>
 <td align="right">1,235</td>
 <td align="right">176</td>
@@ -511,7 +511,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/Blockchains"><img src="https://avatars.githubusercontent.com/u/11951015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blockchains"><b>Blockchain Lab</b></a><br><sub>&#64;Blockchains · 133 followers</sub></td>
+<td><a href="https://github.com/Blockchains"><img src="https://avatars.githubusercontent.com/u/11951015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blockchains"><b>Blockchain Lab</b></a><br><sub>&#64;Blockchains · 132 followers</sub></td>
 <td align="right"><b>1,515</b></td>
 <td align="right">1,160</td>
 <td align="right">214</td>
@@ -961,7 +961,7 @@
 </tr>
 <tr>
 <td align="right">105</td>
-<td><a href="https://github.com/mattdesl"><img src="https://avatars.githubusercontent.com/u/1383811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattdesl"><b>Matt DesLauriers</b></a><br><sub>&#64;mattdesl · 7,414 followers</sub></td>
+<td><a href="https://github.com/mattdesl"><img src="https://avatars.githubusercontent.com/u/1383811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattdesl"><b>Matt DesLauriers</b></a><br><sub>&#64;mattdesl · 7,416 followers</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">114</td>
 <td align="right">31</td>
@@ -1213,7 +1213,7 @@
 </tr>
 <tr>
 <td align="right">133</td>
-<td><a href="https://github.com/jmcabandara"><img src="https://avatars.githubusercontent.com/u/1744817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmcabandara"><b>Chaminda Bandara</b></a><br><sub>&#64;jmcabandara · 138 followers</sub></td>
+<td><a href="https://github.com/jmcabandara"><img src="https://avatars.githubusercontent.com/u/1744817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmcabandara"><b>Chaminda Bandara</b></a><br><sub>&#64;jmcabandara · 137 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">5</td>
 <td align="right">0</td>
@@ -1249,7 +1249,7 @@
 </tr>
 <tr>
 <td align="right">137</td>
-<td><a href="https://github.com/sbcshop"><img src="https://avatars.githubusercontent.com/u/20628922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sbcshop"><b>SB Components</b></a><br><sub>&#64;sbcshop · 286 followers</sub></td>
+<td><a href="https://github.com/sbcshop"><img src="https://avatars.githubusercontent.com/u/20628922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sbcshop"><b>SB Components</b></a><br><sub>&#64;sbcshop · 288 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -1289,8 +1289,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 145 of 1,927 discovered developers (1,782 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 145 of 1,928 discovered developers (1,783 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 192 in round 1.

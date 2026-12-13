@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **610** | 04 Dec 2026 | <a href="../../data/developers/LA.json">JSON</a> |
+| 🟡 Provisional | **610** | 05 Dec 2026 | <a href="../../data/developers/LA.json">JSON</a> |
 
 </div>
 
@@ -65,17 +65,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/barluscuda"><img src="https://avatars.githubusercontent.com/u/146638751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barluscuda"><b>BarlusCuda</b></a><br><sub>&#64;barluscuda</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">23</td>
+<td><sub>Laos</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/tinbotu"><img src="https://avatars.githubusercontent.com/u/666730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinbotu"><b>Akira KUMAGAI</b></a><br><sub>&#64;tinbotu</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">17</td>
 <td><sub>ວຽງຈັນ, Laos</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/barluscuda"><img src="https://avatars.githubusercontent.com/u/146638751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barluscuda"><b>BarlusCuda</b></a><br><sub>&#64;barluscuda</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">21</td>
-<td><sub>Laos</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>

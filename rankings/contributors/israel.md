@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **157** | 22 Nov 2026 | <a href="../../data/contributors/IL.json">JSON</a> |
+| 🟡 Provisional | **157** | 22 Nov 2026 | <a href="../../data/contributors/IL.json">JSON</a> |
 
 </div>
 
@@ -79,12 +79,12 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lirantal"><b>Liran Tal</b></a><br><sub>&#64;lirantal · 2,585 followers</sub></td>
-<td align="right"><b>7,465</b></td>
-<td align="right">6,205</td>
-<td align="right">988</td>
-<td align="right">142</td>
-<td align="right">80</td>
+<td><a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lirantal"><b>Liran Tal</b></a><br><sub>&#64;lirantal · 2,584 followers</sub></td>
+<td align="right"><b>7,767</b></td>
+<td align="right">6,365</td>
+<td align="right">1,100</td>
+<td align="right">145</td>
+<td align="right">107</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -205,7 +205,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/ealush"><img src="https://avatars.githubusercontent.com/u/11255103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ealush"><b>Evyatar Alush</b></a><br><sub>&#64;ealush · 319 followers</sub></td>
+<td><a href="https://github.com/ealush"><img src="https://avatars.githubusercontent.com/u/11255103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ealush"><b>Evyatar Alush</b></a><br><sub>&#64;ealush · 321 followers</sub></td>
 <td align="right"><b>2,535</b></td>
 <td align="right">1,729</td>
 <td align="right">753</td>
@@ -889,7 +889,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/iddan"><img src="https://avatars.githubusercontent.com/u/12671072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iddan"><b>Iddan Aaronsohn</b></a><br><sub>&#64;iddan · 326 followers</sub></td>
+<td><a href="https://github.com/iddan"><img src="https://avatars.githubusercontent.com/u/12671072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iddan"><b>Iddan Aaronsohn</b></a><br><sub>&#64;iddan · 327 followers</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">162</td>
 <td align="right">35</td>
@@ -1339,7 +1339,7 @@
 </tr>
 <tr>
 <td align="right">147</td>
-<td><a href="https://github.com/bbenzikry"><img src="https://avatars.githubusercontent.com/u/1993348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbenzikry"><b>Beni Ben zikry</b></a><br><sub>&#64;bbenzikry · 133 followers</sub></td>
+<td><a href="https://github.com/bbenzikry"><img src="https://avatars.githubusercontent.com/u/1993348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbenzikry"><b>Beni Ben zikry</b></a><br><sub>&#64;bbenzikry · 132 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1442,8 +1442,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 166 of 1,193 discovered developers (1,027 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 166 of 1,200 discovered developers (1,034 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

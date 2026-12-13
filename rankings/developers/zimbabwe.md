@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **419** | 04 Dec 2026 | <a href="../../data/developers/ZW.json">JSON</a> |
+| 🟡 Provisional | **419** | 05 Dec 2026 | <a href="../../data/developers/ZW.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/sehmaluva"><img src="https://avatars.githubusercontent.com/u/136622726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sehmaluva"><b>Malvin T. Machingura</b></a><br><sub>&#64;sehmaluva</sub></td>
-<td align="right"><b>1,295</b></td>
+<td align="right"><b>1,294</b></td>
 <td align="right">39</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/mrxdking"><img src="https://avatars.githubusercontent.com/u/206045384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrxdking"><b>Malvin King</b></a><br><sub>&#64;mrxdking</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">40</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/DonnC"><img src="https://avatars.githubusercontent.com/u/47761288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DonnC"><b>Donald Chinhuru</b></a><br><sub>&#64;DonnC</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>168</b></td>
 <td align="right">107</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>

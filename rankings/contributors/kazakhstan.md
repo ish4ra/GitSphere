@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **96** | 22 Nov 2026 | <a href="../../data/contributors/KZ.json">JSON</a> |
+| 🟡 Provisional | **96** | 22 Nov 2026 | <a href="../../data/contributors/KZ.json">JSON</a> |
 
 </div>
 
@@ -106,7 +106,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/rodion-m"><img src="https://avatars.githubusercontent.com/u/36400912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodion-m"><b>Rodion Mostovoi</b></a><br><sub>&#64;rodion-m · 161 followers</sub></td>
+<td><a href="https://github.com/rodion-m"><img src="https://avatars.githubusercontent.com/u/36400912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodion-m"><b>Rodion Mostovoi</b></a><br><sub>&#64;rodion-m · 162 followers</sub></td>
 <td align="right"><b>1,200</b></td>
 <td align="right">1,093</td>
 <td align="right">41</td>
@@ -232,8 +232,8 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/Kairatzh"><img src="https://avatars.githubusercontent.com/u/148870880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kairatzh"><b>kirtzh</b></a><br><sub>&#64;Kairatzh · 2,767 followers</sub></td>
-<td align="right"><b>352</b></td>
+<td><a href="https://github.com/Kairatzh"><img src="https://avatars.githubusercontent.com/u/148870880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kairatzh"><b>kirtzh</b></a><br><sub>&#64;Kairatzh · 2,788 followers</sub></td>
+<td align="right"><b>353</b></td>
 <td align="right">301</td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -394,7 +394,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/zborodayev1"><img src="https://avatars.githubusercontent.com/u/177352028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zborodayev1"><b>Zakhar Borodayev</b></a><br><sub>&#64;zborodayev1 · 133 followers</sub></td>
+<td><a href="https://github.com/zborodayev1"><img src="https://avatars.githubusercontent.com/u/177352028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zborodayev1"><b>Zakhar Borodayev</b></a><br><sub>&#64;zborodayev1 · 138 followers</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">93</td>
 <td align="right">49</td>
@@ -893,7 +893,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 167 of 538 discovered developers (371 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

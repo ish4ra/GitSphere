@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **87** | 22 Nov 2026 | <a href="../../data/contributors/GT.json">JSON</a> |
+| 🟡 Provisional | **87** | 22 Nov 2026 | <a href="../../data/contributors/GT.json">JSON</a> |
 
 </div>
 
@@ -241,7 +241,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/luislopez-dev"><img src="https://avatars.githubusercontent.com/u/48783255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luislopez-dev"><b>Luis René López</b></a><br><sub>&#64;luislopez-dev · 121 followers</sub></td>
+<td><a href="https://github.com/luislopez-dev"><img src="https://avatars.githubusercontent.com/u/48783255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luislopez-dev"><b>Luis René López</b></a><br><sub>&#64;luislopez-dev · 122 followers</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">151</td>
 <td align="right">1</td>
@@ -394,7 +394,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/elmergustavo"><img src="https://avatars.githubusercontent.com/u/42653934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmergustavo"><b>Gustavo (tavcode)</b></a><br><sub>&#64;elmergustavo · 117 followers</sub></td>
+<td><a href="https://github.com/elmergustavo"><img src="https://avatars.githubusercontent.com/u/42653934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmergustavo"><b>Gustavo (tavcode)</b></a><br><sub>&#64;elmergustavo · 116 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">35</td>
 <td align="right">3</td>
@@ -484,7 +484,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/robertodevs"><img src="https://avatars.githubusercontent.com/u/48741699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertodevs"><b>Roberto Juarez</b></a><br><sub>&#64;robertodevs · 304 followers</sub></td>
+<td><a href="https://github.com/robertodevs"><img src="https://avatars.githubusercontent.com/u/48741699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertodevs"><b>Roberto Juarez</b></a><br><sub>&#64;robertodevs · 305 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">22</td>
 <td align="right">6</td>
@@ -812,7 +812,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 169 of 562 discovered developers (393 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

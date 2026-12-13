@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/colima"><b>abiosoft/colima</b></a><br><sub>Container runtimes on macOS (and Linux) with minimal setup</sub></td>
-<td align="right"><b>32,017</b></td>
+<td align="right"><b>32,026</b></td>
 <td align="right">658</td>
 <td>Go</td>
 </tr>
@@ -66,29 +66,29 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/AIEraDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AIEraDev/Clypra"><b>AIEraDev/Clypra</b></a><br><sub>A hardware-accelerated video editor built on Rust, Tauri v2, and React 19. Sub-10ms frame decoding, GPU-native renderin…</sub></td>
-<td align="right"><b>3,420</b></td>
+<td align="right"><b>3,418</b></td>
 <td align="right">352</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/calistus-igwilo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calistus-igwilo/nitda-blockchain-scholarship"><b>calistus-igwilo/nitda-blockchain-scholarship</b></a><br><sub>Course materials for the NITDA Blockchain Scholarship</sub></td>
-<td align="right"><b>3,086</b></td>
+<td align="right"><b>3,087</b></td>
 <td align="right">2,765</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ayoisaiah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoisaiah/f2"><b>ayoisaiah/f2</b></a><br><sub>F2 is a cross-platform command-line tool for batch renaming files and directories quickly and safely. Written in Go!</sub></td>
-<td align="right"><b>2,459</b></td>
-<td align="right">68</td>
+<td align="right"><b>2,462</b></td>
+<td align="right">72</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/BolajiAyodeji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BolajiAyodeji/awesome-technical-writing"><b>BolajiAyodeji/awesome-technical-writing</b></a><br><sub>:books: A curated list of awesome resources: articles, books, videos, tools, podcasts about technical writing.</sub></td>
-<td align="right"><b>2,339</b></td>
-<td align="right">413</td>
+<td align="right"><b>2,340</b></td>
+<td align="right">416</td>
 <td>—</td>
 </tr>
 <tr>
@@ -109,20 +109,20 @@
 <td align="right">13</td>
 <td><img src="https://github.com/panshak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panshak/accountill"><b>panshak/accountill</b></a><br><sub>Fullstack open source Invoicing application made with MongoDB, Express, React &amp; Nodejs (MERN)</sub></td>
 <td align="right"><b>1,693</b></td>
-<td align="right">502</td>
+<td align="right">500</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/JayWebtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JayWebtech/autoshorts"><b>JayWebtech/autoshorts</b></a><br><sub>AutoShorts is a local-first desktop application for turning long-form video or audio recordings into high-impact, verti…</sub></td>
-<td align="right"><b>1,611</b></td>
-<td align="right">286</td>
+<td align="right"><b>1,613</b></td>
+<td align="right">287</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/avnac"><b>xt42io/avnac</b></a><br><sub>Free browser-based design software.</sub></td>
-<td align="right"><b>1,604</b></td>
+<td align="right"><b>1,606</b></td>
 <td align="right">200</td>
 <td>TypeScript</td>
 </tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/damms005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damms005/devdb-vscode"><b>damms005/devdb-vscode</b></a><br><sub>A zero-config VS Code database extension with affordances to aid development and debugging.</sub></td>
-<td align="right"><b>1,466</b></td>
+<td align="right"><b>1,467</b></td>
 <td align="right">40</td>
 <td>TypeScript</td>
 </tr>
@@ -366,360 +366,360 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/EliteProTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliteProTech/ELITE-PRO-V1"><b>EliteProTech/ELITE-PRO-V1</b></a><br><sub>A rich-feature WhatsApp bot built for speed and versatility.</sub></td>
+<td align="right"><b>369</b></td>
+<td align="right">1,706</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/adeolaadeoti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adeolaadeoti/adeolaadeoti-portfolio"><b>adeolaadeoti/adeolaadeoti-portfolio</b></a><br><sub>My personal website</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">74</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Temitayo-spec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Temitayo-spec/Raft-Landing-Page"><b>Temitayo-spec/Raft-Landing-Page</b></a><br><sub>A landing page built with, Next.js, Styled-Components, GSAP and Framer-Motion 😎✨</sub></td>
 <td align="right"><b>355</b></td>
 <td align="right">59</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/DavidCyrilTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidCyrilTech/Anita-V5"><b>DavidCyrilTech/Anita-V5</b></a><br><sub>Powered by David Cyril Tech</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">1,007</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/dhatGuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhatGuy/PERN-Store"><b>dhatGuy/PERN-Store</b></a><br><sub>A full-stack e-commerce project built with Postgres, Express, React and Node.</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">135</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Godofbrowser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Godofbrowser/vuejs-dialog"><b>Godofbrowser/vuejs-dialog</b></a><br><sub>A lightweight, promise based alert, prompt and confirm dialog</sub></td>
 <td align="right"><b>346</b></td>
 <td align="right">102</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/preciousokwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/preciousokwu/developer-roadmap-guide-2018"><b>preciousokwu/developer-roadmap-guide-2018</b></a></td>
 <td align="right"><b>346</b></td>
 <td align="right">76</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/nkowaokwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nkowaokwu/igbo_api"><b>nkowaokwu/igbo&#95;api</b></a><br><sub>An API exposing Igbo words, definitions, and more</sub></td>
 <td align="right"><b>336</b></td>
 <td align="right">144</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/pathwatch"><b>xt42io/pathwatch</b></a><br><sub>API observability from the future.</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">32</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/Temidtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Temidtech/Flutter-Cheat-Sheet"><b>Temidtech/Flutter-Cheat-Sheet</b></a><br><sub>You need to get started quickly with Flutter? Here are some cheats that will help you build your next billion dollar ap…</sub></td>
 <td align="right"><b>323</b></td>
 <td align="right">81</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/bolorundurowb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bolorundurowb/dotenv.net"><b>bolorundurowb/dotenv.net</b></a><br><sub>🔐 A library to read .env files in a .NET Core environment</sub></td>
 <td align="right"><b>305</b></td>
 <td align="right">26</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/steinathan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/steinathan/reelsmaker"><b>steinathan/reelsmaker</b></a><br><sub>ReelsMaker is a Python-based/streamlit application designed to create captivating faceless videos for social media plat…</sub></td>
 <td align="right"><b>304</b></td>
 <td align="right">66</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/4g3nt47.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4g3nt47/Striker"><b>4g3nt47/Striker</b></a><br><sub>A Command and Control (C2)</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">41</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/aeroplane"><b>xt42io/aeroplane</b></a><br><sub>Deploy apps and databases on your own server.</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">50</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/gazuntype.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gazuntype/graphQL-client-unity"><b>gazuntype/graphQL-client-unity</b></a><br><sub>This repository houses a unitypackage that can be included in your Unity Project to enable it communicate with a graphQ…</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">50</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/coderatio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coderatio/phpconsole"><b>coderatio/phpconsole</b></a><br><sub>An elegant PHP code writer, reader and executor.</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">15</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/hisabimbola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hisabimbola/slack-history-export"><b>hisabimbola/slack-history-export</b></a> <sub>archived</sub><br><sub>A NPM module that allows slack users export their history</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">42</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Xor-el.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xor-el/HashLib4Pascal"><b>Xor-el/HashLib4Pascal</b></a><br><sub>Hashing for Modern Object Pascal</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">93</td>
 <td>Assembly</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/davepartner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davepartner/pmanager"><b>davepartner/pmanager</b></a><br><sub>A project management system built using laravel. Watch full video here</sub></td>
 <td align="right"><b>273</b></td>
 <td align="right">101</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Xor-el.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xor-el/CryptoLib4Pascal"><b>Xor-el/CryptoLib4Pascal</b></a><br><sub>Crypto for Modern Object Pascal</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">78</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/stephenjude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenjude/laravel-wallet"><b>stephenjude/laravel-wallet</b></a><br><sub>A simple wallet implementation for Laravel.</sub></td>
 <td align="right"><b>265</b></td>
 <td align="right">24</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/omnirexflora-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omnirexflora-labs/omnicoreagent"><b>omnirexflora-labs/omnicoreagent</b></a><br><sub>An agent runtime for Python. Give your agent real work. Keep control: every action checked before it runs, every run su…</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">58</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/bolorundurowb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bolorundurowb/shortid"><b>bolorundurowb/shortid</b></a><br><sub>🆔 A csharp library to generate short id&#39;s. they can be used as primary keys or unique identifiers</sub></td>
 <td align="right"><b>250</b></td>
 <td align="right">37</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/react-serve"><b>xt42io/react-serve</b></a><br><sub>The missing backend framework for React.</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">20</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/ikechukwukalu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikechukwukalu/requirepin"><b>ikechukwukalu/requirepin</b></a><br><sub>A laravel package for pin confirmation and validation before processing requests to a specified route</sub></td>
 <td align="right"><b>248</b></td>
 <td align="right">17</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/calistus-igwilo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calistus-igwilo/html-css-javascript-website"><b>calistus-igwilo/html-css-javascript-website</b></a><br><sub>A basic E-commerce website built with HTML, CSS, and Javascript</sub></td>
 <td align="right"><b>247</b></td>
 <td align="right">115</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/victorcodess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/victorcodess/folio-v1"><b>victorcodess/folio-v1</b></a><br><sub>The first version of my portfolio website. Launched in March, 2023.</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">36</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/amirsanni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amirsanni/Video-Call-App"><b>amirsanni/Video-Call-App</b></a><br><sub>A text, audio and video chat application built with webRTC and Ratchet (PHP WebSocket)</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">140</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/dharmelolar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dharmelolar/technical-writing-resources"><b>dharmelolar/technical-writing-resources</b></a><br><sub>A compilation of technical writing resources</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">59</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/ncjoes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncjoes/office-converter"><b>ncjoes/office-converter</b></a><br><sub>PHP Wrapper for LibreOffice</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">86</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/timigod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timigod/android-chat-ui"><b>timigod/android-chat-ui</b></a><br><sub>A messages UI library for Android</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">101</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/FreeAccHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FreeAccHub/qaa-airtype"><b>FreeAccHub/qaa-airtype</b></a><br><sub>QAA AirType 是一个轻量级的局域网输入板，让你可以通过手机端的输入法（如豆包语音输入）来实现电脑端的文字输入（与Agent对话）。</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Bennykillua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bennykillua/Getting-started-in-Technical-Writing"><b>Bennykillua/Getting-started-in-Technical-Writing</b></a><br><sub>A compilation of useful resources for anyone who wants to get started in technical writing.</sub></td>
 <td align="right"><b>238</b></td>
 <td align="right">71</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/TheNoobInventor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheNoobInventor/lidarbot"><b>TheNoobInventor/lidarbot</b></a><br><sub>A differential drive robot is controlled using ROS2 Jazzy running on a Raspberry Pi 4 (running Ubuntu Server 24.04). Th…</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">36</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Seunope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Seunope/aloc-endpoints"><b>Seunope/aloc-endpoints</b></a><br><sub>⚡ Evolved into ALOC Station (v1): Verified WAEC, JAMB (up to 2026), NECO &amp; Post-UTME API, L2 Curriculum Metadata, L3 AI…</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">74</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/adeolaadeoti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adeolaadeoti/adeolaadeoti-v2"><b>adeolaadeoti/adeolaadeoti-v2</b></a><br><sub>The second iteration of my portfolio</sub></td>
 <td align="right"><b>221</b></td>
-<td align="right">42</td>
+<td align="right">41</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/BrightDaniel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrightDaniel/alx-low_level_programming"><b>BrightDaniel/alx-low&#95;level&#95;programming</b></a></td>
 <td align="right"><b>218</b></td>
 <td align="right">318</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/db-thing"><b>xt42io/db-thing</b></a></td>
 <td align="right"><b>211</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/caddy-git"><b>abiosoft/caddy-git</b></a><br><sub>git middleware for Caddy</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">41</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/stephenjude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenjude/filament-blog"><b>stephenjude/filament-blog</b></a><br><sub>A faceless blog content manager with configurable richtext and markdown support for filament admin panel</sub></td>
 <td align="right"><b>206</b></td>
 <td align="right">44</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
+<td><img src="https://github.com/cicerothoma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cicerothoma/memhogs-android"><b>cicerothoma/memhogs-android</b></a><br><sub>Which apps are eating your phone&#39;s memory. Per-app breakdown via Shizuku, helpers grouped under the app that owns them.</sub></td>
+<td align="right"><b>204</b></td>
+<td align="right">4</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/AlienUI-Org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlienUI-Org/AlienUI"><b>AlienUI-Org/AlienUI</b></a><br><sub>A lightweight open-source UI component library that provides free Nativewind UI components for react native mobile apps.</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
-<td><img src="https://github.com/cicerothoma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cicerothoma/memhogs-android"><b>cicerothoma/memhogs-android</b></a><br><sub>Which apps are eating your phone&#39;s memory. Per-app breakdown via Shizuku, helpers grouped under the app that owns them.</sub></td>
-<td align="right"><b>201</b></td>
-<td align="right">4</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/domains-lookup"><b>xt42io/domains-lookup</b></a></td>
 <td align="right"><b>200</b></td>
 <td align="right">34</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/GoodyOG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoodyOG/Iceraven-OLED"><b>GoodyOG/Iceraven-OLED</b></a><br><sub>CI script that builds patched apks of Iceraven browser to have OLED dark mode support.</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">15</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/codehakase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codehakase/golang-gin"><b>codehakase/golang-gin</b></a><br><sub>Build a Golang app with the Gin framework, and authenticate with Auth0 + JWT</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">63</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/bolorundurowb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bolorundurowb/Open-Exam-Suite"><b>bolorundurowb/Open-Exam-Suite</b></a><br><sub>🎓 Open-source exam creator &amp; simulator - design, build, and take computer-based practice tests. A free alternative to…</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">55</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/ayodelekehinde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayodelekehinde/Kicks"><b>ayodelekehinde/Kicks</b></a><br><sub>A Kotlin Multiplatform Mobile simple music streaming app</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">10</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/stephenjude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenjude/filament-jetstream"><b>stephenjude/filament-jetstream</b></a><br><sub>A Laravel starter kit built with Filament inspired by Jetstream.</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">33</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/olawanlejoel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olawanlejoel/Awesome-Javascript-resources"><b>olawanlejoel/Awesome-Javascript-resources</b></a><br><sub>A Curated list of Awesome JavaScript Resources</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">22</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/mtellect.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mtellect/Flutter-Ecommerce-App"><b>mtellect/Flutter-Ecommerce-App</b></a></td>
 <td align="right"><b>176</b></td>
 <td align="right">112</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/envii"><b>xt42io/envii</b></a><br><sub>Backup and restore environment variables across machines in seconds</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Temidtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Temidtech/dart-cheat-sheet"><b>Temidtech/dart-cheat-sheet</b></a><br><sub>A curated list of awesome cheats needed to quickly get started with flutter development.</sub></td>
-<td align="right"><b>170</b></td>
-<td align="right">42</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 170 stars; 150 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 174 stars; 150 attributed candidates are tracked.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

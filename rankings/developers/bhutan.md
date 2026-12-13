@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **632** | 04 Dec 2026 | <a href="../../data/developers/BT.json">JSON</a> |
+| 🟡 Provisional | **632** | 05 Dec 2026 | <a href="../../data/developers/BT.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/Joi"><img src="https://avatars.githubusercontent.com/u/19930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joi"><b>Joi Ito</b></a><br><sub>&#64;Joi</sub></td>
-<td align="right"><b>131</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">49</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **498** | 04 Dec 2026 | <a href="../../data/developers/AD.json">JSON</a> |
+| 🟡 Provisional | **498** | 05 Dec 2026 | <a href="../../data/developers/AD.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco</sub></td>
-<td align="right"><b>279</b></td>
+<td align="right"><b>281</b></td>
 <td align="right">52</td>
 <td><sub>Andorra</sub></td>
 </tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/matchilling"><img src="https://avatars.githubusercontent.com/u/9844253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matchilling"><b>Matías J. Schilling</b></a><br><sub>&#64;matchilling</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>129</b></td>
 <td align="right">85</td>
 <td><sub>Andorra</sub></td>
 </tr>
@@ -171,14 +171,14 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/znat"><img src="https://avatars.githubusercontent.com/u/3694634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/znat"><b>Nathan Zylbersztejn</b></a><br><sub>&#64;znat</sub></td>
-<td align="right"><b>52</b></td>
+<td align="right"><b>53</b></td>
 <td align="right">70</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/alexcastano"><img src="https://avatars.githubusercontent.com/u/1745859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexcastano"><b>Alex Castaño</b></a><br><sub>&#64;alexcastano</sub></td>
-<td align="right"><b>50</b></td>
+<td align="right"><b>51</b></td>
 <td align="right">34</td>
 <td><sub>Andorra</sub></td>
 </tr>

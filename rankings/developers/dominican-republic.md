@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **620** | 04 Dec 2026 | <a href="../../data/developers/DO.json">JSON</a> |
+| 🟡 Provisional | **620** | 05 Dec 2026 | <a href="../../data/developers/DO.json">JSON</a> |
 
 </div>
 
@@ -32,13 +32,13 @@
 <td align="right">2</td>
 <td><a href="https://github.com/gavilanch"><img src="https://avatars.githubusercontent.com/u/2516407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gavilanch"><b>Felipe Gavilán</b></a><br><sub>&#64;gavilanch</sub></td>
 <td align="right"><b>1,276</b></td>
-<td align="right">169</td>
+<td align="right">171</td>
 <td><sub>República Dominicana</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/johansitoweb"><img src="https://avatars.githubusercontent.com/u/147890607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johansitoweb"><b>Johan Antonio</b></a><br><sub>&#64;johansitoweb</sub></td>
-<td align="right"><b>940</b></td>
+<td align="right"><b>939</b></td>
 <td align="right">1,024</td>
 <td><sub>Dominican republic</sub></td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/rmariuzzo"><img src="https://avatars.githubusercontent.com/u/439839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmariuzzo"><b>Rubens Mariuzzo</b></a><br><sub>&#64;rmariuzzo</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">197</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/Rudxain"><img src="https://avatars.githubusercontent.com/u/76864299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rudxain"><b>Ricardo Fernández Serrata</b></a><br><sub>&#64;Rudxain</sub></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>91</b></td>
 <td align="right">52</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>

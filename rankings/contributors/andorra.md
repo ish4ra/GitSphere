@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **124** | 22 Nov 2026 | <a href="../../data/contributors/AD.json">JSON</a> |
+| 🟡 Provisional | **124** | 22 Nov 2026 | <a href="../../data/contributors/AD.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco · 279 followers</sub></td>
+<td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco · 281 followers</sub></td>
 <td align="right"><b>59,699</b></td>
 <td align="right">59,194</td>
 <td align="right">488</td>
@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/znat"><img src="https://avatars.githubusercontent.com/u/3694634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/znat"><b>Nathan Zylbersztejn</b></a><br><sub>&#64;znat · 52 followers</sub></td>
+<td><a href="https://github.com/znat"><img src="https://avatars.githubusercontent.com/u/3694634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/znat"><b>Nathan Zylbersztejn</b></a><br><sub>&#64;znat · 53 followers</sub></td>
 <td align="right"><b>1,259</b></td>
 <td align="right">777</td>
 <td align="right">425</td>
@@ -331,7 +331,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/alexcastano"><img src="https://avatars.githubusercontent.com/u/1745859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexcastano"><b>Alex Castaño</b></a><br><sub>&#64;alexcastano · 50 followers</sub></td>
+<td><a href="https://github.com/alexcastano"><img src="https://avatars.githubusercontent.com/u/1745859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexcastano"><b>Alex Castaño</b></a><br><sub>&#64;alexcastano · 51 followers</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">137</td>
 <td align="right">1</td>
@@ -691,7 +691,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/matchilling"><img src="https://avatars.githubusercontent.com/u/9844253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matchilling"><b>Matías J. Schilling</b></a><br><sub>&#64;matchilling · 128 followers</sub></td>
+<td><a href="https://github.com/matchilling"><img src="https://avatars.githubusercontent.com/u/9844253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matchilling"><b>Matías J. Schilling</b></a><br><sub>&#64;matchilling · 129 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">23</td>
 <td align="right">0</td>
@@ -1145,7 +1145,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 188 of 498 discovered developers (310 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

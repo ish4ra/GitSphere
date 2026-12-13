@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **206** | 04 Dec 2026 | <a href="../../data/developers/LC.json">JSON</a> |
+| 🟡 Provisional | **206** | 05 Dec 2026 | <a href="../../data/developers/LC.json">JSON</a> |
 
 </div>
 
@@ -130,7 +130,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/wilsonwolf"><img src="https://avatars.githubusercontent.com/u/9029443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilsonwolf"><b>wilsonwolf</b></a><br><sub>&#64;wilsonwolf</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><sub>Castries, Saint Lucia</sub></td>
 </tr>
 <tr>

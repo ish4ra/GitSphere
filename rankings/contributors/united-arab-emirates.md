@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **136** | 23 Nov 2026 | <a href="../../data/contributors/AE.json">JSON</a> |
+| 🟡 Provisional | **136** | 23 Nov 2026 | <a href="../../data/contributors/AE.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/onsails"><img src="https://avatars.githubusercontent.com/u/107261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onsails"><b>Andrey Kuznetsov</b></a><br><sub>&#64;onsails · 273 followers</sub></td>
+<td><a href="https://github.com/onsails"><img src="https://avatars.githubusercontent.com/u/107261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onsails"><b>Andrey Kuznetsov</b></a><br><sub>&#64;onsails · 274 followers</sub></td>
 <td align="right"><b>6,405</b></td>
 <td align="right">6,211</td>
 <td align="right">104</td>
@@ -367,7 +367,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/framiere"><img src="https://avatars.githubusercontent.com/u/505565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/framiere"><b>Florent Ramière</b></a><br><sub>&#64;framiere · 131 followers</sub></td>
+<td><a href="https://github.com/framiere"><img src="https://avatars.githubusercontent.com/u/505565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/framiere"><b>Florent Ramière</b></a><br><sub>&#64;framiere · 132 followers</sub></td>
 <td align="right"><b>647</b></td>
 <td align="right">634</td>
 <td align="right">4</td>
@@ -727,7 +727,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/TarrySingh"><img src="https://avatars.githubusercontent.com/u/7202199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TarrySingh"><b>tarry.singh</b></a><br><sub>&#64;TarrySingh · 1,429 followers</sub></td>
+<td><a href="https://github.com/TarrySingh"><img src="https://avatars.githubusercontent.com/u/7202199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TarrySingh"><b>tarry.singh</b></a><br><sub>&#64;TarrySingh · 1,430 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">71</td>
 <td align="right">1</td>
@@ -826,7 +826,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/techwithtim"><img src="https://avatars.githubusercontent.com/u/35348871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techwithtim"><b>Tim Ruscica</b></a><br><sub>&#64;techwithtim · 25,337 followers</sub></td>
+<td><a href="https://github.com/techwithtim"><img src="https://avatars.githubusercontent.com/u/35348871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techwithtim"><b>Tim Ruscica</b></a><br><sub>&#64;techwithtim · 25,340 followers</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">26</td>
 <td align="right">1</td>
@@ -1222,7 +1222,7 @@
 </tr>
 <tr>
 <td align="right">134</td>
-<td><a href="https://github.com/bakoorahnin"><img src="https://avatars.githubusercontent.com/u/46295417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bakoorahnin"><b>Hnin Diab Singer</b></a><br><sub>&#64;bakoorahnin · 134 followers</sub></td>
+<td><a href="https://github.com/bakoorahnin"><img src="https://avatars.githubusercontent.com/u/46295417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bakoorahnin"><b>Hnin Diab Singer</b></a><br><sub>&#64;bakoorahnin · 133 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1240,7 +1240,7 @@
 </tr>
 <tr>
 <td align="right">136</td>
-<td><a href="https://github.com/vishnuatrai"><img src="https://avatars.githubusercontent.com/u/111473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vishnuatrai"><b>Vishnu Atrai</b></a><br><sub>&#64;vishnuatrai · 133 followers</sub></td>
+<td><a href="https://github.com/vishnuatrai"><img src="https://avatars.githubusercontent.com/u/111473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vishnuatrai"><b>Vishnu Atrai</b></a><br><sub>&#64;vishnuatrai · 134 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1253,8 +1253,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 148 of 1,176 discovered developers (1,028 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 148 of 1,180 discovered developers (1,032 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 98 in round 1.

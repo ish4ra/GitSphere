@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **549** | 04 Dec 2026 | <a href="../../data/developers/PG.json">JSON</a> |
+| 🟡 Provisional | **549** | 05 Dec 2026 | <a href="../../data/developers/PG.json">JSON</a> |
 
 </div>
 
@@ -800,31 +800,31 @@
 </tr>
 <tr>
 <td align="right">112</td>
-<td><a href="https://github.com/gtuges"><img src="https://avatars.githubusercontent.com/u/10139954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gtuges"><b>George Tuges</b></a><br><sub>&#64;gtuges</sub></td>
+<td><a href="https://github.com/emscodex"><img src="https://avatars.githubusercontent.com/u/253862117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emscodex"><b>Emma-Roseanne Amini</b></a><br><sub>&#64;emscodex</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">113</td>
-<td><a href="https://github.com/narahkaruna"><img src="https://avatars.githubusercontent.com/u/29080201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/narahkaruna"><b>Narah Karuna</b></a><br><sub>&#64;narahkaruna</sub></td>
+<td><a href="https://github.com/gtuges"><img src="https://avatars.githubusercontent.com/u/10139954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gtuges"><b>George Tuges</b></a><br><sub>&#64;gtuges</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">114</td>
+<td><a href="https://github.com/narahkaruna"><img src="https://avatars.githubusercontent.com/u/29080201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/narahkaruna"><b>Narah Karuna</b></a><br><sub>&#64;narahkaruna</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">7</td>
+<td><sub>Port Moresby, Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">115</td>
 <td><a href="https://github.com/WCSPNG"><img src="https://avatars.githubusercontent.com/u/11916156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WCSPNG"><b>Nathan Whitmore</b></a><br><sub>&#64;WCSPNG</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Papua New Guinea</sub></td>
-</tr>
-<tr>
-<td align="right">115</td>
-<td><a href="https://github.com/emscodex"><img src="https://avatars.githubusercontent.com/u/253862117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emscodex"><b>Emma-Roseanne Amini</b></a><br><sub>&#64;emscodex</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">116</td>
@@ -3873,7 +3873,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 549 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 15 of 68 in round 1.
+- **Location discovery:** term 18 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

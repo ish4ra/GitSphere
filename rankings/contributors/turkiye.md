@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **134** | 22 Nov 2026 | <a href="../../data/contributors/TR.json">JSON</a> |
+| 🟡 Provisional | **134** | 22 Nov 2026 | <a href="../../data/contributors/TR.json">JSON</a> |
 
 </div>
 
@@ -97,7 +97,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/f"><img src="https://avatars.githubusercontent.com/u/196477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f"><b>Fatih Kadir Akın</b></a><br><sub>&#64;f · 11,939 followers</sub></td>
+<td><a href="https://github.com/f"><img src="https://avatars.githubusercontent.com/u/196477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f"><b>Fatih Kadir Akın</b></a><br><sub>&#64;f · 11,947 followers</sub></td>
 <td align="right"><b>4,180</b></td>
 <td align="right">3,893</td>
 <td align="right">191</td>
@@ -250,7 +250,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/huseyinbabal"><img src="https://avatars.githubusercontent.com/u/1237982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseyinbabal"><b>Hüseyin BABAL</b></a><br><sub>&#64;huseyinbabal · 2,238 followers</sub></td>
+<td><a href="https://github.com/huseyinbabal"><img src="https://avatars.githubusercontent.com/u/1237982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseyinbabal"><b>Hüseyin BABAL</b></a><br><sub>&#64;huseyinbabal · 2,245 followers</sub></td>
 <td align="right"><b>1,413</b></td>
 <td align="right">1,047</td>
 <td align="right">187</td>
@@ -448,7 +448,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/VB10"><img src="https://avatars.githubusercontent.com/u/17102578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VB10"><b>Veli Bacik</b></a><br><sub>&#64;VB10 · 3,435 followers</sub></td>
+<td><a href="https://github.com/VB10"><img src="https://avatars.githubusercontent.com/u/17102578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VB10"><b>Veli Bacik</b></a><br><sub>&#64;VB10 · 3,436 followers</sub></td>
 <td align="right"><b>495</b></td>
 <td align="right">295</td>
 <td align="right">50</td>
@@ -682,7 +682,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/aksamlan"><img src="https://avatars.githubusercontent.com/u/154274674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aksamlan"><b>HusoNode</b></a><br><sub>&#64;aksamlan · 136 followers</sub></td>
+<td><a href="https://github.com/aksamlan"><img src="https://avatars.githubusercontent.com/u/154274674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aksamlan"><b>HusoNode</b></a><br><sub>&#64;aksamlan · 137 followers</sub></td>
 <td align="right"><b>200</b></td>
 <td align="right">124</td>
 <td align="right">13</td>
@@ -1168,7 +1168,7 @@
 </tr>
 <tr>
 <td align="right">128</td>
-<td><a href="https://github.com/ibrahimaljarad"><img src="https://avatars.githubusercontent.com/u/67765520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimaljarad"><b>ibrahimaljarad</b></a><br><sub>&#64;ibrahimaljarad · 129 followers</sub></td>
+<td><a href="https://github.com/ibrahimaljarad"><img src="https://avatars.githubusercontent.com/u/67765520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimaljarad"><b>ibrahimaljarad</b></a><br><sub>&#64;ibrahimaljarad · 132 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td align="right">0</td>
@@ -1235,8 +1235,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 149 of 1,653 discovered developers (1,504 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 149 of 1,654 discovered developers (1,505 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 169 in round 2.

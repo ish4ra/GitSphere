@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **145** | 22 Nov 2026 | <a href="../../data/contributors/TW.json">JSON</a> |
+| 🟡 Provisional | **145** | 22 Nov 2026 | <a href="../../data/contributors/TW.json">JSON</a> |
 
 </div>
 
@@ -187,7 +187,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/audreyt"><img src="https://avatars.githubusercontent.com/u/20723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/audreyt"><b>唐鳳</b></a><br><sub>&#64;audreyt · 9,011 followers</sub></td>
+<td><a href="https://github.com/audreyt"><img src="https://avatars.githubusercontent.com/u/20723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/audreyt"><b>唐鳳</b></a><br><sub>&#64;audreyt · 9,009 followers</sub></td>
 <td align="right"><b>5,010</b></td>
 <td align="right">4,477</td>
 <td align="right">359</td>
@@ -196,7 +196,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/htlin222"><img src="https://avatars.githubusercontent.com/u/61491860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/htlin222"><b>Hsieh-Ting Lin (林協霆)</b></a><br><sub>&#64;htlin222 · 421 followers</sub></td>
+<td><a href="https://github.com/htlin222"><img src="https://avatars.githubusercontent.com/u/61491860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/htlin222"><b>Hsieh-Ting Lin (林協霆)</b></a><br><sub>&#64;htlin222 · 422 followers</sub></td>
 <td align="right"><b>4,459</b></td>
 <td align="right">3,494</td>
 <td align="right">569</td>
@@ -232,7 +232,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/appleboy"><b>Bo-Yi Wu</b></a><br><sub>&#64;appleboy · 7,583 followers</sub></td>
+<td><a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/appleboy"><b>Bo-Yi Wu</b></a><br><sub>&#64;appleboy · 7,587 followers</sub></td>
 <td align="right"><b>3,687</b></td>
 <td align="right">2,865</td>
 <td align="right">671</td>
@@ -403,7 +403,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/kkdai"><img src="https://avatars.githubusercontent.com/u/2252691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kkdai"><b>Evan Lin</b></a><br><sub>&#64;kkdai · 1,703 followers</sub></td>
+<td><a href="https://github.com/kkdai"><img src="https://avatars.githubusercontent.com/u/2252691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kkdai"><b>Evan Lin</b></a><br><sub>&#64;kkdai · 1,704 followers</sub></td>
 <td align="right"><b>1,541</b></td>
 <td align="right">1,091</td>
 <td align="right">187</td>
@@ -520,7 +520,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/c9s"><img src="https://avatars.githubusercontent.com/u/50894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c9s"><b>c9s</b></a><br><sub>&#64;c9s · 2,774 followers</sub></td>
+<td><a href="https://github.com/c9s"><img src="https://avatars.githubusercontent.com/u/50894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c9s"><b>c9s</b></a><br><sub>&#64;c9s · 2,775 followers</sub></td>
 <td align="right"><b>962</b></td>
 <td align="right">471</td>
 <td align="right">112</td>
@@ -988,7 +988,7 @@
 </tr>
 <tr>
 <td align="right">108</td>
-<td><a href="https://github.com/maple3142"><img src="https://avatars.githubusercontent.com/u/9370547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maple3142"><b>maple</b></a><br><sub>&#64;maple3142 · 1,124 followers</sub></td>
+<td><a href="https://github.com/maple3142"><img src="https://avatars.githubusercontent.com/u/9370547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maple3142"><b>maple</b></a><br><sub>&#64;maple3142 · 1,125 followers</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">111</td>
 <td align="right">1</td>
@@ -1033,7 +1033,7 @@
 </tr>
 <tr>
 <td align="right">113</td>
-<td><a href="https://github.com/jack51706"><img src="https://avatars.githubusercontent.com/u/5326169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jack51706"><b>Keybo&#64;rd007</b></a><br><sub>&#64;jack51706 · 128 followers</sub></td>
+<td><a href="https://github.com/jack51706"><img src="https://avatars.githubusercontent.com/u/5326169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jack51706"><b>Keybo&#64;rd007</b></a><br><sub>&#64;jack51706 · 127 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">93</td>
 <td align="right">15</td>
@@ -1334,8 +1334,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 153 of 1,430 discovered developers (1,277 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 153 of 1,431 discovered developers (1,278 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 57 in round 1.

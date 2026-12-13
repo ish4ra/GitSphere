@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **151** | 22 Nov 2026 | <a href="../../data/contributors/KR.json">JSON</a> |
+| 🟡 Provisional | **151** | 22 Nov 2026 | <a href="../../data/contributors/KR.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/devxoul"><img src="https://avatars.githubusercontent.com/u/931655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devxoul"><b>Jeon Suyeol</b></a><br><sub>&#64;devxoul · 4,042 followers</sub></td>
+<td><a href="https://github.com/devxoul"><img src="https://avatars.githubusercontent.com/u/931655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devxoul"><b>Jeon Suyeol</b></a><br><sub>&#64;devxoul · 4,043 followers</sub></td>
 <td align="right"><b>13,139</b></td>
 <td align="right">10,471</td>
 <td align="right">2,523</td>
@@ -160,7 +160,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/utilForever"><img src="https://avatars.githubusercontent.com/u/5622661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utilForever"><b>Chris Ohk</b></a><br><sub>&#64;utilForever · 4,155 followers</sub></td>
+<td><a href="https://github.com/utilForever"><img src="https://avatars.githubusercontent.com/u/5622661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utilForever"><b>Chris Ohk</b></a><br><sub>&#64;utilForever · 4,156 followers</sub></td>
 <td align="right"><b>7,828</b></td>
 <td align="right">5,673</td>
 <td align="right">777</td>
@@ -1150,7 +1150,7 @@
 </tr>
 <tr>
 <td align="right">126</td>
-<td><a href="https://github.com/mingrammer"><img src="https://avatars.githubusercontent.com/u/6178510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mingrammer"><b>MinJae Kwon</b></a><br><sub>&#64;mingrammer · 2,415 followers</sub></td>
+<td><a href="https://github.com/mingrammer"><img src="https://avatars.githubusercontent.com/u/6178510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mingrammer"><b>MinJae Kwon</b></a><br><sub>&#64;mingrammer · 2,416 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">65</td>
 <td align="right">14</td>
@@ -1388,8 +1388,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 154 of 1,578 discovered developers (1,424 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 154 of 1,581 discovered developers (1,427 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 152 in round 1.

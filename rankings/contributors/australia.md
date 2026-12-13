@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **187** | 22 Nov 2026 | <a href="../../data/contributors/AU.json">JSON</a> |
+| 🟡 Provisional | **187** | 22 Nov 2026 | <a href="../../data/contributors/AU.json">JSON</a> |
 
 </div>
 
@@ -277,7 +277,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/DonJayamanne"><img src="https://avatars.githubusercontent.com/u/1948812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DonJayamanne"><b>Don Jayamanne</b></a><br><sub>&#64;DonJayamanne · 2,155 followers</sub></td>
+<td><a href="https://github.com/DonJayamanne"><img src="https://avatars.githubusercontent.com/u/1948812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DonJayamanne"><b>Don Jayamanne</b></a><br><sub>&#64;DonJayamanne · 2,161 followers</sub></td>
 <td align="right"><b>3,314</b></td>
 <td align="right">987</td>
 <td align="right">870</td>
@@ -430,7 +430,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/luispedro"><img src="https://avatars.githubusercontent.com/u/79334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luispedro"><b>Luis Pedro Coelho</b></a><br><sub>&#64;luispedro · 767 followers</sub></td>
+<td><a href="https://github.com/luispedro"><img src="https://avatars.githubusercontent.com/u/79334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luispedro"><b>Luis Pedro Coelho</b></a><br><sub>&#64;luispedro · 768 followers</sub></td>
 <td align="right"><b>2,113</b></td>
 <td align="right">2,034</td>
 <td align="right">29</td>
@@ -682,7 +682,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/jpillora"><img src="https://avatars.githubusercontent.com/u/633843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpillora"><b>Jaime Pillora</b></a><br><sub>&#64;jpillora · 1,769 followers</sub></td>
+<td><a href="https://github.com/jpillora"><img src="https://avatars.githubusercontent.com/u/633843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpillora"><b>Jaime Pillora</b></a><br><sub>&#64;jpillora · 1,770 followers</sub></td>
 <td align="right"><b>1,006</b></td>
 <td align="right">970</td>
 <td align="right">10</td>
@@ -736,6 +736,15 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/johndpope"><img src="https://avatars.githubusercontent.com/u/289994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johndpope"><b>John D. Pope</b></a><br><sub>&#64;johndpope · 1,337 followers</sub></td>
+<td align="right"><b>867</b></td>
+<td align="right">596</td>
+<td align="right">67</td>
+<td align="right">1</td>
+<td align="right">99</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/devlato"><img src="https://avatars.githubusercontent.com/u/1210210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devlato"><b>Denis Tokarev</b></a><br><sub>&#64;devlato · 106 followers</sub></td>
 <td align="right"><b>865</b></td>
 <td align="right">431</td>
@@ -744,22 +753,13 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/maks"><img src="https://avatars.githubusercontent.com/u/71999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maks"><b>Maksim Lin</b></a><br><sub>&#64;maks · 227 followers</sub></td>
 <td align="right"><b>854</b></td>
 <td align="right">420</td>
 <td align="right">213</td>
 <td align="right">52</td>
 <td align="right">126</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/johndpope"><img src="https://avatars.githubusercontent.com/u/289994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johndpope"><b>John D. Pope</b></a><br><sub>&#64;johndpope · 1,337 followers</sub></td>
-<td align="right"><b>842</b></td>
-<td align="right">563</td>
-<td align="right">73</td>
-<td align="right">1</td>
-<td align="right">100</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -808,7 +808,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/torifat"><img src="https://avatars.githubusercontent.com/u/208544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/torifat"><b>Rifat Nabi</b></a><br><sub>&#64;torifat · 940 followers</sub></td>
+<td><a href="https://github.com/torifat"><img src="https://avatars.githubusercontent.com/u/208544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/torifat"><b>Rifat Nabi</b></a><br><sub>&#64;torifat · 941 followers</sub></td>
 <td align="right"><b>729</b></td>
 <td align="right">645</td>
 <td align="right">10</td>
@@ -1042,7 +1042,7 @@
 </tr>
 <tr>
 <td align="right">114</td>
-<td><a href="https://github.com/puffnfresh"><img src="https://avatars.githubusercontent.com/u/37715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/puffnfresh"><b>Brian McKenna</b></a><br><sub>&#64;puffnfresh · 1,292 followers</sub></td>
+<td><a href="https://github.com/puffnfresh"><img src="https://avatars.githubusercontent.com/u/37715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/puffnfresh"><b>Brian McKenna</b></a><br><sub>&#64;puffnfresh · 1,293 followers</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">229</td>
 <td align="right">30</td>
@@ -1402,7 +1402,7 @@
 </tr>
 <tr>
 <td align="right">154</td>
-<td><a href="https://github.com/nicknochnack"><img src="https://avatars.githubusercontent.com/u/5948934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicknochnack"><b>Nicholas Renotte</b></a><br><sub>&#64;nicknochnack · 13,156 followers</sub></td>
+<td><a href="https://github.com/nicknochnack"><img src="https://avatars.githubusercontent.com/u/5948934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicknochnack"><b>Nicholas Renotte</b></a><br><sub>&#64;nicknochnack · 13,158 followers</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">58</td>
 <td align="right">0</td>
@@ -1627,7 +1627,7 @@
 </tr>
 <tr>
 <td align="right">179</td>
-<td><a href="https://github.com/basarat"><img src="https://avatars.githubusercontent.com/u/874898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/basarat"><b>Basarat Ali Syed</b></a><br><sub>&#64;basarat · 4,123 followers</sub></td>
+<td><a href="https://github.com/basarat"><img src="https://avatars.githubusercontent.com/u/874898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/basarat"><b>Basarat Ali Syed</b></a><br><sub>&#64;basarat · 4,124 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
 <td align="right">0</td>
@@ -1712,7 +1712,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 190 of 1,482 discovered developers (1,292 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

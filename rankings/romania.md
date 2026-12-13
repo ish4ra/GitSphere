@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/florinpop17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/florinpop17/app-ideas"><b>florinpop17/app-ideas</b></a><br><sub>A Collection of application ideas which can be used to improve your coding skills.</sub></td>
-<td align="right"><b>98,891</b></td>
-<td align="right">10,668</td>
+<td align="right"><b>98,901</b></td>
+<td align="right">10,667</td>
 <td>—</td>
 </tr>
 <tr>
@@ -38,22 +38,22 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/eugenp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eugenp/tutorials"><b>eugenp/tutorials</b></a><br><sub>Getting Started with Spring Boot 3:</sub></td>
-<td align="right"><b>37,300</b></td>
-<td align="right">52,955</td>
+<td align="right"><b>37,301</b></td>
+<td align="right">52,953</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/valinet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valinet/ExplorerPatcher"><b>valinet/ExplorerPatcher</b></a><br><sub>This project aims to enhance the working environment on Windows</sub></td>
-<td align="right"><b>34,535</b></td>
+<td align="right"><b>34,546</b></td>
 <td align="right">1,405</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ntdevlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntdevlabs/tiny11builder"><b>ntdevlabs/tiny11builder</b></a><br><sub>WinUI app for building smaller, customized Windows 11 images.</sub></td>
-<td align="right"><b>22,945</b></td>
-<td align="right">1,729</td>
+<td align="right"><b>22,971</b></td>
+<td align="right">1,733</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -156,17 +156,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/micku7zu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micku7zu/vanilla-tilt.js"><b>micku7zu/vanilla-tilt.js</b></a><br><sub>A smooth 3D tilt javascript library.</sub></td>
-<td align="right"><b>4,012</b></td>
-<td align="right">181</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/awesome-design-skills"><b>bergside/awesome-design-skills</b></a><br><sub>List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex…</sub></td>
+<td align="right"><b>4,036</b></td>
+<td align="right">377</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/awesome-design-skills"><b>bergside/awesome-design-skills</b></a><br><sub>List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex…</sub></td>
-<td align="right"><b>3,979</b></td>
-<td align="right">368</td>
-<td>—</td>
+<td><img src="https://github.com/micku7zu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micku7zu/vanilla-tilt.js"><b>micku7zu/vanilla-tilt.js</b></a><br><sub>A smooth 3D tilt javascript library.</sub></td>
+<td align="right"><b>4,012</b></td>
+<td align="right">182</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -186,20 +186,20 @@
 <td align="right">24</td>
 <td><img src="https://github.com/cristianbote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cristianbote/goober"><b>cristianbote/goober</b></a><br><sub>🥜 goober, a less than 1KB 🎉 css-in-js alternative with a familiar API</sub></td>
 <td align="right"><b>3,275</b></td>
-<td align="right">132</td>
+<td align="right">131</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/design-md-chrome"><b>bergside/design-md-chrome</b></a><br><sub>Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on Type…</sub></td>
-<td align="right"><b>3,262</b></td>
+<td align="right"><b>3,266</b></td>
 <td align="right">348</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Bogdanp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bogdanp/awesome-advent-of-code"><b>Bogdanp/awesome-advent-of-code</b></a> <sub>archived</sub><br><sub>A collection of awesome resources related to the yearly Advent of Code challenge.</sub></td>
-<td align="right"><b>3,237</b></td>
+<td align="right"><b>3,238</b></td>
 <td align="right">946</td>
 <td>Markdown</td>
 </tr>
@@ -220,15 +220,15 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/ovidiuch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovidiuch/illustrated-algorithms"><b>ovidiuch/illustrated-algorithms</b></a> <sub>archived</sub><br><sub>Interactive algorithm visualizations</sub></td>
-<td align="right"><b>2,752</b></td>
+<td align="right"><b>2,751</b></td>
 <td align="right">160</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/aistrate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aistrate/AlgorithmsSedgewick"><b>aistrate/AlgorithmsSedgewick</b></a><br><sub>Code from the book &quot;Algorithms&quot; (4th ed.) by Robert Sedgewick and Kevin Wayne (original, and my solutions to exercises).</sub></td>
-<td align="right"><b>2,748</b></td>
-<td align="right">934</td>
+<td align="right"><b>2,749</b></td>
+<td align="right">933</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -248,56 +248,56 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/react-ui-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/react-ui-kit/dribbble2react"><b>react-ui-kit/dribbble2react</b></a><br><sub>Transform Dribbble designs to React-Native code &#124; Shop UI Kit &gt;&gt;</sub></td>
-<td align="right"><b>2,553</b></td>
+<td align="right"><b>2,554</b></td>
 <td align="right">1,336</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/typeui"><b>bergside/typeui</b></a><br><sub>Build better UI with AI</sub></td>
-<td align="right"><b>2,302</b></td>
-<td align="right">160</td>
+<td align="right"><b>2,310</b></td>
+<td align="right">162</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/cthackers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cthackers/adm-zip"><b>cthackers/adm-zip</b></a><br><sub>A Javascript implementation of zip for nodejs. Allows user to create or extract zip files both in memory or to/from disk</sub></td>
 <td align="right"><b>2,189</b></td>
-<td align="right">438</td>
+<td align="right">441</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/3rd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3rd/image.nvim"><b>3rd/image.nvim</b></a><br><sub>🖼️ Bringing images to Neovim.</sub></td>
-<td align="right"><b>2,121</b></td>
+<td align="right"><b>2,123</b></td>
 <td align="right">117</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/razvandimescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/razvandimescu/numa"><b>razvandimescu/numa</b></a><br><sub>Portable DNS resolver in Rust: .numa local domains, ad blocking, developer overrides, DoT/DoH/ODoH and DNSSEC</sub></td>
-<td align="right"><b>2,009</b></td>
-<td align="right">147</td>
+<td align="right"><b>2,024</b></td>
+<td align="right">151</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/rdragos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdragos/awesome-mpc"><b>rdragos/awesome-mpc</b></a><br><sub>A curated list of multi party computation resources and links.</sub></td>
 <td align="right"><b>1,998</b></td>
-<td align="right">284</td>
+<td align="right">285</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/filipdutescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filipdutescu/modern-cpp-template"><b>filipdutescu/modern-cpp-template</b></a><br><sub>A template for modern C++ projects using CMake, Clang-Format, CI, unit testing and more, with support for downstream in…</sub></td>
-<td align="right"><b>1,924</b></td>
-<td align="right">224</td>
+<td align="right"><b>1,925</b></td>
+<td align="right">222</td>
 <td>CMake</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/FuzzyIdeas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FuzzyIdeas/Clop"><b>FuzzyIdeas/Clop</b></a><br><sub>Clipboard optimizer for macOS</sub></td>
-<td align="right"><b>1,910</b></td>
+<td align="right"><b>1,914</b></td>
 <td align="right">85</td>
 <td>Swift</td>
 </tr>
@@ -319,13 +319,13 @@
 <td align="right">43</td>
 <td><img src="https://github.com/florinpop17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/florinpop17/10-projects-10-hours"><b>florinpop17/10-projects-10-hours</b></a></td>
 <td align="right"><b>1,724</b></td>
-<td align="right">630</td>
+<td align="right">629</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/RoliSoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RoliSoft/WSL-Distribution-Switcher"><b>RoliSoft/WSL-Distribution-Switcher</b></a><br><sub>Scripts to replace the distribution behind Windows Subsystem for Linux with any other Linux distribution published on D…</sub></td>
-<td align="right"><b>1,662</b></td>
+<td align="right"><b>1,661</b></td>
 <td align="right">177</td>
 <td>Python</td>
 </tr>
@@ -333,7 +333,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/stefangabos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefangabos/world_countries"><b>stefangabos/world&#95;countries</b></a><br><sub>Constantly updated lists of world countries and their associated alpha-2, alpha-3 and numeric country codes as defined…</sub></td>
 <td align="right"><b>1,591</b></td>
-<td align="right">385</td>
+<td align="right">384</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -534,7 +534,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/laravel-enso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laravel-enso/enso"><b>laravel-enso/enso</b></a><br><sub>Laravel Vue SPA, Bulma themed. For demo login use &#96;admin&#64;laravel-enso.com&#96; &amp; &#96;password&#96; -</sub></td>
+<td><img src="https://github.com/laravel-enso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laravel-enso/enso"><b>laravel-enso/enso</b></a><br><sub>Laravel Vue SPA, Bulma themed. For demo login use &#96;&#91;email&#93;&#96; &amp; &#96;password&#96; -</sub></td>
 <td align="right"><b>1,091</b></td>
 <td align="right">270</td>
 <td>PHP</td>
@@ -542,7 +542,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/valinet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valinet/Win11DisableRoundedCorners"><b>valinet/Win11DisableRoundedCorners</b></a><br><sub>A simple utility that cold patches dwm (uDWM.dll) in order to disable window rounded corners in Windows 11</sub></td>
-<td align="right"><b>1,064</b></td>
+<td align="right"><b>1,066</b></td>
 <td align="right">46</td>
 <td>C</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 782 stars; 150 attributed candidates are tracked.
-- 109 multi-repository owners are queued for expansion.
+- 146 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

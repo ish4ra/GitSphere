@@ -14,23 +14,23 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **134** | 22 Nov 2026 | <a href="../../data/contributors/AZ.json">JSON</a> |
+| 🟡 Provisional | **134** | 22 Nov 2026 | <a href="../../data/contributors/AZ.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>22 Nov 2025</b> to <b>22 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56 · 2,061 followers</sub></td>
-<td align="right"><b>10,117</b></td>
-<td align="right">7,613</td>
-<td align="right">1,303</td>
-<td align="right">126</td>
-<td align="right">991</td>
+<td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56 · 2,072 followers</sub></td>
+<td align="right"><b>11,010</b></td>
+<td align="right">8,096</td>
+<td align="right">1,500</td>
+<td align="right">177</td>
+<td align="right">1,148</td>
 </tr>
 <tr>
 <td align="right">2</td>
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/qafaraz"><img src="https://avatars.githubusercontent.com/u/135150451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qafaraz"><b>Qafar Qəmbərzadə</b></a><br><sub>&#64;qafaraz · 674 followers</sub></td>
+<td><a href="https://github.com/qafaraz"><img src="https://avatars.githubusercontent.com/u/135150451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qafaraz"><b>Qafar Qəmbərzadə</b></a><br><sub>&#64;qafaraz · 684 followers</sub></td>
 <td align="right"><b>907</b></td>
 <td align="right">878</td>
 <td align="right">14</td>
@@ -232,7 +232,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/KhanbalaRashidov"><img src="https://avatars.githubusercontent.com/u/50279392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhanbalaRashidov"><b>Khanbala Rashidov</b></a><br><sub>&#64;KhanbalaRashidov · 358 followers</sub></td>
+<td><a href="https://github.com/KhanbalaRashidov"><img src="https://avatars.githubusercontent.com/u/50279392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhanbalaRashidov"><b>Khanbala Rashidov</b></a><br><sub>&#64;KhanbalaRashidov · 360 followers</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">208</td>
 <td align="right">5</td>
@@ -385,7 +385,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/capwan"><img src="https://avatars.githubusercontent.com/u/56510976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/capwan"><b>Rahman Samadzada</b></a><br><sub>&#64;capwan · 182 followers</sub></td>
+<td><a href="https://github.com/capwan"><img src="https://avatars.githubusercontent.com/u/56510976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/capwan"><b>Rahman Samadzada</b></a><br><sub>&#64;capwan · 181 followers</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">74</td>
 <td align="right">17</td>
@@ -394,7 +394,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/orkhan-huseyn"><img src="https://avatars.githubusercontent.com/u/21221412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orkhan-huseyn"><b>Orkhan Huseynli</b></a><br><sub>&#64;orkhan-huseyn · 165 followers</sub></td>
+<td><a href="https://github.com/orkhan-huseyn"><img src="https://avatars.githubusercontent.com/u/21221412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orkhan-huseyn"><b>Orkhan Huseynli</b></a><br><sub>&#64;orkhan-huseyn · 166 followers</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">55</td>
 <td align="right">6</td>
@@ -736,7 +736,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/NijatZeynalov"><img src="https://avatars.githubusercontent.com/u/31247506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NijatZeynalov"><b>Nijat Zeynalov</b></a><br><sub>&#64;NijatZeynalov · 331 followers</sub></td>
+<td><a href="https://github.com/NijatZeynalov"><img src="https://avatars.githubusercontent.com/u/31247506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NijatZeynalov"><b>Nijat Zeynalov</b></a><br><sub>&#64;NijatZeynalov · 332 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">23</td>
 <td align="right">0</td>
@@ -1069,7 +1069,7 @@
 </tr>
 <tr>
 <td align="right">117</td>
-<td><a href="https://github.com/nurlanvalizada"><img src="https://avatars.githubusercontent.com/u/7676162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nurlanvalizada"><b>Nurlan Valizada</b></a><br><sub>&#64;nurlanvalizada · 202 followers</sub></td>
+<td><a href="https://github.com/nurlanvalizada"><img src="https://avatars.githubusercontent.com/u/7676162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nurlanvalizada"><b>Nurlan Valizada</b></a><br><sub>&#64;nurlanvalizada · 203 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
@@ -1235,8 +1235,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 188 of 713 discovered developers (525 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 188 of 715 discovered developers (527 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

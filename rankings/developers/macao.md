@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **534** | 04 Dec 2026 | <a href="../../data/developers/MO.json">JSON</a> |
+| 🟡 Provisional | **534** | 05 Dec 2026 | <a href="../../data/developers/MO.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/QingbiaoLi"><img src="https://avatars.githubusercontent.com/u/10966548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QingbiaoLi"><b>Qingbiao Li</b></a><br><sub>&#64;QingbiaoLi</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">31</td>
 <td><sub>Macau</sub></td>
 </tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/manesec"><img src="https://avatars.githubusercontent.com/u/42072997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manesec"><b>Mane</b></a><br><sub>&#64;manesec</sub></td>
-<td align="right"><b>126</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">47</td>
 <td><sub>Macau</sub></td>
 </tr>
@@ -108,14 +108,14 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/mengguyi"><img src="https://avatars.githubusercontent.com/u/73788063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mengguyi"><b>孟古一</b></a><br><sub>&#64;mengguyi</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">34</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/laochonlam"><img src="https://avatars.githubusercontent.com/u/14297310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laochonlam"><b>Chon Lam Lao</b></a><br><sub>&#64;laochonlam</sub></td>
-<td align="right"><b>103</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">75</td>
 <td><sub>Macau</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <td align="right">15</td>
 <td><a href="https://github.com/wahengchang"><img src="https://avatars.githubusercontent.com/u/5538753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wahengchang"><b>peterchang</b></a><br><sub>&#64;wahengchang</sub></td>
 <td align="right"><b>97</b></td>
-<td align="right">325</td>
+<td align="right">323</td>
 <td><sub>macau</sub></td>
 </tr>
 <tr>
@@ -268,31 +268,31 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/Shihang-Wang-58"><img src="https://avatars.githubusercontent.com/u/53704527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shihang-Wang-58"><b>Shihang Wang</b></a><br><sub>&#64;Shihang-Wang-58</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">27</td>
+<td><sub>Macao</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/lyz05"><img src="https://avatars.githubusercontent.com/u/11796777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lyz05"><b>Yuanzhe Liu</b></a><br><sub>&#64;lyz05</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">23</td>
 <td><sub>Macao</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/jarvisaoieong"><img src="https://avatars.githubusercontent.com/u/195635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jarvisaoieong"><b>Jarvis Ao Ieong</b></a><br><sub>&#64;jarvisaoieong</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">92</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/kinman0224"><img src="https://avatars.githubusercontent.com/u/22775665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinman0224"><b>Kinman Lei</b></a><br><sub>&#64;kinman0224</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">16</td>
 <td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/Shihang-Wang-58"><img src="https://avatars.githubusercontent.com/u/53704527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shihang-Wang-58"><b>Shihang Wang</b></a><br><sub>&#64;Shihang-Wang-58</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">27</td>
-<td><sub>Macao</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -345,17 +345,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/negbook"><img src="https://avatars.githubusercontent.com/u/12590261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/negbook"><b>negbook</b></a><br><sub>&#64;negbook</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">115</td>
+<td><sub>Macao City</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/chenjy16"><img src="https://avatars.githubusercontent.com/u/16555453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chenjy16"><b>chen</b></a><br><sub>&#64;chenjy16</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">28</td>
 <td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/negbook"><img src="https://avatars.githubusercontent.com/u/12590261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/negbook"><b>negbook</b></a><br><sub>&#64;negbook</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">115</td>
-<td><sub>Macao City</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -1031,7 +1031,7 @@
 </tr>
 <tr>
 <td align="right">145</td>
-<td><a href="https://github.com/DominguitoLamo"><img src="https://avatars.githubusercontent.com/u/32754897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DominguitoLamo"><b>Chon Lam 1685020647&#64;qq.com</b></a><br><sub>&#64;DominguitoLamo</sub></td>
+<td><a href="https://github.com/DominguitoLamo"><img src="https://avatars.githubusercontent.com/u/32754897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DominguitoLamo"><b>Chon Lam &#91;email&#93;</b></a><br><sub>&#64;DominguitoLamo</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">78</td>
 <td><sub>Macau</sub></td>

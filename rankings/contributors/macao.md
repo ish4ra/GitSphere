@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **136** | 22 Nov 2026 | <a href="../../data/contributors/MO.json">JSON</a> |
+| 🟡 Provisional | **136** | 22 Nov 2026 | <a href="../../data/contributors/MO.json">JSON</a> |
 
 </div>
 
@@ -44,11 +44,11 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/spiritLHLS"><img src="https://avatars.githubusercontent.com/u/103393591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spiritLHLS"><b>spiritlhl</b></a><br><sub>&#64;spiritLHLS · 406 followers</sub></td>
-<td align="right"><b>5,053</b></td>
-<td align="right">5,039</td>
+<td align="right"><b>4,936</b></td>
+<td align="right">4,921</td>
 <td align="right">4</td>
 <td align="right">0</td>
-<td align="right">4</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -421,7 +421,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/manesec"><img src="https://avatars.githubusercontent.com/u/42072997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manesec"><b>Mane</b></a><br><sub>&#64;manesec · 126 followers</sub></td>
+<td><a href="https://github.com/manesec"><img src="https://avatars.githubusercontent.com/u/42072997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manesec"><b>Mane</b></a><br><sub>&#64;manesec · 127 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">108</td>
 <td align="right">0</td>
@@ -565,7 +565,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/laochonlam"><img src="https://avatars.githubusercontent.com/u/14297310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laochonlam"><b>Chon Lam Lao</b></a><br><sub>&#64;laochonlam · 103 followers</sub></td>
+<td><a href="https://github.com/laochonlam"><img src="https://avatars.githubusercontent.com/u/14297310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laochonlam"><b>Chon Lam Lao</b></a><br><sub>&#64;laochonlam · 104 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">46</td>
 <td align="right">8</td>
@@ -619,7 +619,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/Shihang-Wang-58"><img src="https://avatars.githubusercontent.com/u/53704527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shihang-Wang-58"><b>Shihang Wang</b></a><br><sub>&#64;Shihang-Wang-58 · 32 followers</sub></td>
+<td><a href="https://github.com/Shihang-Wang-58"><img src="https://avatars.githubusercontent.com/u/53704527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shihang-Wang-58"><b>Shihang Wang</b></a><br><sub>&#64;Shihang-Wang-58 · 35 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">35</td>
 <td align="right">3</td>
@@ -745,7 +745,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/QingbiaoLi"><img src="https://avatars.githubusercontent.com/u/10966548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QingbiaoLi"><b>Qingbiao Li</b></a><br><sub>&#64;QingbiaoLi · 130 followers</sub></td>
+<td><a href="https://github.com/QingbiaoLi"><img src="https://avatars.githubusercontent.com/u/10966548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QingbiaoLi"><b>Qingbiao Li</b></a><br><sub>&#64;QingbiaoLi · 131 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">23</td>
 <td align="right">0</td>
@@ -862,7 +862,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/mengguyi"><img src="https://avatars.githubusercontent.com/u/73788063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mengguyi"><b>孟古一</b></a><br><sub>&#64;mengguyi · 105 followers</sub></td>
+<td><a href="https://github.com/mengguyi"><img src="https://avatars.githubusercontent.com/u/73788063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mengguyi"><b>孟古一</b></a><br><sub>&#64;mengguyi · 106 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -1253,7 +1253,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 165 of 534 discovered developers (369 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

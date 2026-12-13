@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **109** | 22 Nov 2026 | <a href="../../data/contributors/GA.json">JSON</a> |
+| 🟡 Provisional | **109** | 22 Nov 2026 | <a href="../../data/contributors/GA.json">JSON</a> |
 
 </div>
 
@@ -44,8 +44,8 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/Crazynotdev"><img src="https://avatars.githubusercontent.com/u/186198574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Crazynotdev"><b>ZynXx</b></a><br><sub>&#64;Crazynotdev · 16 followers</sub></td>
-<td align="right"><b>880</b></td>
-<td align="right">817</td>
+<td align="right"><b>755</b></td>
+<td align="right">699</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -736,7 +736,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/stone-hackingod"><img src="https://avatars.githubusercontent.com/u/191920186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stone-hackingod"><b>Bayani Stone</b></a><br><sub>&#64;stone-hackingod · 35 followers</sub></td>
+<td><a href="https://github.com/stone-hackingod"><img src="https://avatars.githubusercontent.com/u/191920186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stone-hackingod"><b>Bayani Stone</b></a><br><sub>&#64;stone-hackingod · 36 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td align="right">0</td>
@@ -1010,7 +1010,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 174 of 361 discovered developers (187 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

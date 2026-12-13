@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ivbeg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivbeg/awesome-status-pages"><b>ivbeg/awesome-status-pages</b></a><br><sub>Awesome list of status page open source software, services and public status pages of major internet companies</sub></td>
-<td align="right"><b>3,858</b></td>
+<td align="right"><b>3,861</b></td>
 <td align="right">321</td>
 <td>—</td>
 </tr>
@@ -53,28 +53,28 @@
 <td align="right">5</td>
 <td><img src="https://github.com/screeps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/screeps/screeps"><b>screeps/screeps</b></a><br><sub>A standalone server for programming game Screeps</sub></td>
 <td align="right"><b>3,365</b></td>
-<td align="right">236</td>
+<td align="right">237</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/khoren93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khoren93/SwiftHub"><b>khoren93/SwiftHub</b></a><br><sub>GitHub iOS client in RxSwift and MVVM-C clean architecture</sub></td>
 <td align="right"><b>3,116</b></td>
-<td align="right">539</td>
+<td align="right">540</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/modularcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/modularcode/modular-admin-html"><b>modularcode/modular-admin-html</b></a><br><sub>ModularAdmin - Free Dashboard Theme Built On Bootstrap 4 &#124; HTML Version</sub></td>
 <td align="right"><b>2,967</b></td>
-<td align="right">793</td>
+<td align="right">792</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/NarHakobyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NarHakobyan/awesome-nest-boilerplate"><b>NarHakobyan/awesome-nest-boilerplate</b></a><br><sub>Awesome NestJS Boilerplate 😍, Typescript 💪, Postgres 🎉, TypeORM 🥳</sub></td>
-<td align="right"><b>2,824</b></td>
-<td align="right">520</td>
+<td align="right"><b>2,825</b></td>
+<td align="right">521</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -87,8 +87,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/vtereshkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vtereshkov/umka-lang"><b>vtereshkov/umka-lang</b></a><br><sub>Umka: a statically typed embeddable scripting language</sub></td>
-<td align="right"><b>2,149</b></td>
-<td align="right">83</td>
+<td align="right"><b>2,151</b></td>
+<td align="right">84</td>
 <td>C</td>
 </tr>
 <tr>
@@ -318,8 +318,8 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/donbarbos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donbarbos/telegram-bot-template"><b>donbarbos/telegram-bot-template</b></a><br><sub>🤖 Template for telegram bot using postgres, pgbouncer, redis, docker, amplitude, prometheus, grafana, CI with admin pa…</sub></td>
-<td align="right"><b>483</b></td>
-<td align="right">83</td>
+<td align="right"><b>481</b></td>
+<td align="right">82</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 227 stars; 150 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

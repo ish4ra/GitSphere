@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **195** | 04 Dec 2026 | <a href="../../data/developers/SC.json">JSON</a> |
+| 🟡 Provisional | **195** | 05 Dec 2026 | <a href="../../data/developers/SC.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/mirailovers"><img src="https://avatars.githubusercontent.com/u/102229863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirailovers"><b>Mirai Botnet Lovers</b></a><br><sub>&#64;mirailovers</sub></td>
-<td align="right"><b>45</b></td>
+<td align="right"><b>44</b></td>
 <td align="right">7</td>
 <td><sub>Seychelles</sub></td>
 </tr>

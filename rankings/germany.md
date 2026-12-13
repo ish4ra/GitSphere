@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/n8n-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n8n-io/n8n"><b>n8n-io/n8n</b></a><br><sub>Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host…</sub></td>
-<td align="right"><b>213,885</b></td>
-<td align="right">61,823</td>
+<td align="right"><b>213,979</b></td>
+<td align="right">61,832</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/tonsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonsky/FiraCode"><b>tonsky/FiraCode</b></a><br><sub>Free monospaced font with programming ligatures</sub></td>
-<td align="right"><b>82,237</b></td>
+<td align="right"><b>82,239</b></td>
 <td align="right">3,196</td>
 <td>Clojure</td>
 </tr>
@@ -66,15 +66,15 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/CompVis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CompVis/stable-diffusion"><b>CompVis/stable-diffusion</b></a><br><sub>A latent text-to-image diffusion model</sub></td>
-<td align="right"><b>73,626</b></td>
-<td align="right">10,593</td>
+<td align="right"><b>73,625</b></td>
+<td align="right">10,594</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/sharkdp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sharkdp/bat"><b>sharkdp/bat</b></a><br><sub>A cat(1) clone with wings.</sub></td>
-<td align="right"><b>61,843</b></td>
-<td align="right">2,311</td>
+<td align="right"><b>61,828</b></td>
+<td align="right">2,238</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -87,15 +87,15 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/nlohmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nlohmann/json"><b>nlohmann/json</b></a><br><sub>JSON for Modern C++</sub></td>
-<td align="right"><b>51,186</b></td>
-<td align="right">7,618</td>
+<td align="right"><b>51,181</b></td>
+<td align="right">7,621</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/mastodon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mastodon/mastodon"><b>mastodon/mastodon</b></a><br><sub>Your self-hosted, globally interconnected microblogging community</sub></td>
-<td align="right"><b>50,652</b></td>
-<td align="right">7,564</td>
+<td align="right"><b>50,657</b></td>
+<td align="right">7,566</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -108,14 +108,14 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/brillout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brillout/awesome-react-components"><b>brillout/awesome-react-components</b></a><br><sub>Curated List of React Components &amp; Libraries.</sub></td>
-<td align="right"><b>49,072</b></td>
-<td align="right">3,905</td>
+<td align="right"><b>49,082</b></td>
+<td align="right">3,907</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/sharkdp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sharkdp/fd"><b>sharkdp/fd</b></a><br><sub>A simple, fast and user-friendly alternative to &#39;find&#39;</sub></td>
-<td align="right"><b>45,431</b></td>
+<td align="right"><b>45,436</b></td>
 <td align="right">1,375</td>
 <td>Rust</td>
 </tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/LAION-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LAION-AI/Open-Assistant"><b>LAION-AI/Open-Assistant</b></a><br><sub>OpenAssistant is a chat-based assistant that understands tasks, can interact with third-party systems, and retrieve inf…</sub></td>
-<td align="right"><b>37,337</b></td>
+<td align="right"><b>37,338</b></td>
 <td align="right">3,254</td>
 <td>Python</td>
 </tr>
@@ -199,14 +199,14 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/herrbischoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/herrbischoff/awesome-macos-command-line"><b>herrbischoff/awesome-macos-command-line</b></a> <sub>archived</sub><br><sub>Use your macOS terminal shell to do awesome things.</sub></td>
-<td align="right"><b>31,171</b></td>
+<td align="right"><b>31,176</b></td>
 <td align="right">1,422</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/hagezi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hagezi/dns-blocklists"><b>hagezi/dns-blocklists</b></a><br><sub>DNS-Blocklists: For a better internet - keep the internet clean!</sub></td>
-<td align="right"><b>29,657</b></td>
+<td align="right"><b>29,693</b></td>
 <td align="right">901</td>
 <td>Text</td>
 </tr>
@@ -220,8 +220,8 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/sharkdp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sharkdp/hyperfine"><b>sharkdp/hyperfine</b></a><br><sub>A command-line benchmarking tool</sub></td>
-<td align="right"><b>29,569</b></td>
-<td align="right">661</td>
+<td align="right"><b>29,561</b></td>
+<td align="right">660</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -249,7 +249,7 @@
 <td align="right">33</td>
 <td><img src="https://github.com/changkun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/changkun/modern-cpp-tutorial"><b>changkun/modern-cpp-tutorial</b></a><br><sub>📚 Modern C++ Tutorial: C++11 to C++26 On the Fly &#124; https://changkun.de/modern-cpp/</sub></td>
 <td align="right"><b>25,998</b></td>
-<td align="right">3,118</td>
+<td align="right">3,119</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -283,8 +283,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/mementum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mementum/backtrader"><b>mementum/backtrader</b></a><br><sub>Python Backtesting library for trading strategies</sub></td>
-<td align="right"><b>23,901</b></td>
-<td align="right">5,331</td>
+<td align="right"><b>23,906</b></td>
+<td align="right">5,330</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -297,7 +297,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/pubkey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pubkey/rxdb"><b>pubkey/rxdb</b></a><br><sub>The local-first database that runs on every JS runtime and replicates with your existing backend - no vendor, no lock-i…</sub></td>
-<td align="right"><b>23,454</b></td>
+<td align="right"><b>23,459</b></td>
 <td align="right">1,185</td>
 <td>TypeScript</td>
 </tr>
@@ -325,15 +325,15 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/mikf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikf/gallery-dl"><b>mikf/gallery-dl</b></a><br><sub>Command-line program to download image galleries and collections from several image hosting sites</sub></td>
-<td align="right"><b>20,852</b></td>
+<td align="right"><b>20,868</b></td>
 <td align="right">1,550</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/sebastianbergmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebastianbergmann/phpunit"><b>sebastianbergmann/phpunit</b></a><br><sub>The PHP Unit Testing framework.</sub></td>
-<td align="right"><b>20,068</b></td>
-<td align="right">2,211</td>
+<td align="right"><b>20,067</b></td>
+<td align="right">2,212</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -346,8 +346,8 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/doitsujin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doitsujin/dxvk"><b>doitsujin/dxvk</b></a><br><sub>Vulkan-based implementation of D3D8, 9, 10 and 11 for Linux / Wine</sub></td>
-<td align="right"><b>18,704</b></td>
-<td align="right">1,386</td>
+<td align="right"><b>18,712</b></td>
+<td align="right">1,389</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/Prinzhorn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Prinzhorn/skrollr"><b>Prinzhorn/skrollr</b></a> <sub>archived</sub><br><sub>Stand-alone parallax scrolling library for mobile (Android + iOS) and desktop. No jQuery. Just plain JavaScript (and so…</sub></td>
-<td align="right"><b>18,381</b></td>
+<td align="right"><b>18,380</b></td>
 <td align="right">3,366</td>
 <td>HTML</td>
 </tr>
@@ -381,7 +381,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/phil-opp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phil-opp/blog_os"><b>phil-opp/blog&#95;os</b></a><br><sub>Writing an OS in Rust</sub></td>
-<td align="right"><b>17,873</b></td>
+<td align="right"><b>17,871</b></td>
 <td align="right">1,205</td>
 <td>HTML</td>
 </tr>
@@ -410,20 +410,20 @@
 <td align="right">56</td>
 <td><img src="https://github.com/nikic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nikic/PHP-Parser"><b>nikic/PHP-Parser</b></a><br><sub>A PHP parser written in PHP</sub></td>
 <td align="right"><b>17,476</b></td>
-<td align="right">1,148</td>
+<td align="right">1,151</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/julienschmidt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/julienschmidt/httprouter"><b>julienschmidt/httprouter</b></a><br><sub>A high performance HTTP request router that scales well</sub></td>
-<td align="right"><b>17,139</b></td>
+<td align="right"><b>17,140</b></td>
 <td align="right">1,470</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/janl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janl/mustache.js"><b>janl/mustache.js</b></a><br><sub>Minimal templating with {{mustaches}} in JavaScript</sub></td>
-<td align="right"><b>16,721</b></td>
+<td align="right"><b>16,723</b></td>
 <td align="right">2,332</td>
 <td>JavaScript</td>
 </tr>
@@ -437,8 +437,8 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/lukas-blecher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukas-blecher/LaTeX-OCR"><b>lukas-blecher/LaTeX-OCR</b></a><br><sub>pix2tex: Using a ViT to convert images of equations into LaTeX code.</sub></td>
-<td align="right"><b>16,652</b></td>
-<td align="right">1,299</td>
+<td align="right"><b>16,653</b></td>
+<td align="right">1,301</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -458,8 +458,8 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/budtmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/budtmo/docker-android"><b>budtmo/docker-android</b></a><br><sub>Android in docker solution with noVNC supported, video recording, mcp server and AI-agent</sub></td>
-<td align="right"><b>16,289</b></td>
-<td align="right">1,800</td>
+<td align="right"><b>16,292</b></td>
+<td align="right">1,801</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -479,7 +479,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/n8n-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n8n-io/self-hosted-ai-starter-kit"><b>n8n-io/self-hosted-ai-starter-kit</b></a><br><sub>The Self-hosted AI Starter Kit is an open-source template that quickly sets up a local AI environment. Curated by n8n,…</sub></td>
-<td align="right"><b>15,441</b></td>
+<td align="right"><b>15,445</b></td>
 <td align="right">3,819</td>
 <td>—</td>
 </tr>
@@ -501,7 +501,7 @@
 <td align="right">69</td>
 <td><img src="https://github.com/aleju.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aleju/imgaug"><b>aleju/imgaug</b></a><br><sub>Image augmentation for machine learning experiments.</sub></td>
 <td align="right"><b>14,745</b></td>
-<td align="right">2,444</td>
+<td align="right">2,445</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -528,15 +528,15 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/visenger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/visenger/awesome-mlops"><b>visenger/awesome-mlops</b></a><br><sub>A curated list of references for MLOps</sub></td>
-<td align="right"><b>14,306</b></td>
-<td align="right">2,138</td>
+<td align="right"><b>14,307</b></td>
+<td align="right">2,139</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/CompVis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CompVis/latent-diffusion"><b>CompVis/latent-diffusion</b></a><br><sub>High-Resolution Image Synthesis with Latent Diffusion Models</sub></td>
-<td align="right"><b>14,194</b></td>
-<td align="right">1,724</td>
+<td align="right"><b>14,193</b></td>
+<td align="right">1,725</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 12,306 stars; 150 attributed candidates are tracked.
-- 114 multi-repository owners are queued for expansion.
+- 121 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 137 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

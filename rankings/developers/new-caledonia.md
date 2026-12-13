@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **247** | 04 Dec 2026 | <a href="../../data/developers/NC.json">JSON</a> |
+| 🟡 Provisional | **247** | 05 Dec 2026 | <a href="../../data/developers/NC.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/adriens"><img src="https://avatars.githubusercontent.com/u/5235127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adriens"><b>SALES</b></a><br><sub>&#64;adriens</sub></td>
-<td align="right"><b>81</b></td>
+<td align="right"><b>82</b></td>
 <td align="right">306</td>
 <td><sub>Nouméa, New-Caledonia</sub></td>
 </tr>
@@ -1759,7 +1759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 247 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 18 of 65 in round 1.
+- **Location discovery:** term 20 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

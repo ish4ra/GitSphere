@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **49** | 23 Nov 2026 | <a href="../../data/contributors/GL.json">JSON</a> |
+| 🟡 Provisional | **49** | 23 Nov 2026 | <a href="../../data/contributors/GL.json">JSON</a> |
 
 </div>
 
@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/filzehoka"><img src="https://avatars.githubusercontent.com/u/85108412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filzehoka"><b>Filze</b></a><br><sub>&#64;filzehoka · 1,241 followers</sub></td>
+<td><a href="https://github.com/filzehoka"><img src="https://avatars.githubusercontent.com/u/85108412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filzehoka"><b>Filze</b></a><br><sub>&#64;filzehoka · 1,240 followers</sub></td>
 <td align="right"><b>899</b></td>
 <td align="right">754</td>
 <td align="right">73</td>
@@ -470,7 +470,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 163 of 163 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

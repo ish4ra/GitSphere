@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **129** | 04 Dec 2026 | <a href="../../data/developers/SM.json">JSON</a> |
+| 🟡 Provisional | **129** | 05 Dec 2026 | <a href="../../data/developers/SM.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/agustingianni"><img src="https://avatars.githubusercontent.com/u/102623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agustingianni"><b>Agustin Gianni</b></a><br><sub>&#64;agustingianni</sub></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">60</td>
 <td><sub>San Marino</sub></td>
 </tr>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/stefanoRSM"><img src="https://avatars.githubusercontent.com/u/47416492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanoRSM"><b>info&#64;stefanomorganti.net</b></a><br><sub>&#64;stefanoRSM</sub></td>
+<td><a href="https://github.com/stefanoRSM"><img src="https://avatars.githubusercontent.com/u/47416492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanoRSM"><b>&#91;email&#93;</b></a><br><sub>&#64;stefanoRSM</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>San Marino</sub></td>

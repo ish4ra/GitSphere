@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **130** | 22 Nov 2026 | <a href="../../data/contributors/MV.json">JSON</a> |
+| 🟡 Provisional | **130** | 23 Nov 2026 | <a href="../../data/contributors/MV.json">JSON</a> |
 
 </div>
 
@@ -529,7 +529,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/reallynattu"><img src="https://avatars.githubusercontent.com/u/2539454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reallynattu"><b>Nattu Adnan</b></a><br><sub>&#64;reallynattu · 131 followers</sub></td>
+<td><a href="https://github.com/reallynattu"><img src="https://avatars.githubusercontent.com/u/2539454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reallynattu"><b>Nattu Adnan</b></a><br><sub>&#64;reallynattu · 133 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">26</td>
 <td align="right">47</td>
@@ -880,7 +880,7 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/muawwaz"><img src="https://avatars.githubusercontent.com/u/5165168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muawwaz"><b>Muawwaz</b></a><br><sub>&#64;muawwaz · 25 followers</sub></td>
+<td><a href="https://github.com/muawwaz"><img src="https://avatars.githubusercontent.com/u/5165168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muawwaz"><b>Muawwaz</b></a><br><sub>&#64;muawwaz · 26 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1199,11 +1199,11 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 164 of 884 discovered developers (720 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 10 of 68 in round 1.
+- **Location discovery:** term 13 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **111** | 22 Nov 2026 | <a href="../../data/contributors/IQ.json">JSON</a> |
+| 🟡 Provisional | **111** | 22 Nov 2026 | <a href="../../data/contributors/IQ.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/sajjad-salam"><img src="https://avatars.githubusercontent.com/u/110976991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sajjad-salam"><b>sajjad&#95;salam</b></a><br><sub>&#64;sajjad-salam · 2,984 followers</sub></td>
+<td><a href="https://github.com/sajjad-salam"><img src="https://avatars.githubusercontent.com/u/110976991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sajjad-salam"><b>sajjad&#95;salam</b></a><br><sub>&#64;sajjad-salam · 2,988 followers</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">124</td>
 <td align="right">25</td>
@@ -340,7 +340,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/Aziz-AXG"><img src="https://avatars.githubusercontent.com/u/74980212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aziz-AXG"><b>Aziz falah</b></a><br><sub>&#64;Aziz-AXG · 3,594 followers</sub></td>
+<td><a href="https://github.com/Aziz-AXG"><img src="https://avatars.githubusercontent.com/u/74980212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aziz-AXG"><b>Aziz falah</b></a><br><sub>&#64;Aziz-AXG · 3,591 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">28</td>
 <td align="right">2</td>
@@ -394,7 +394,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/McDaived"><img src="https://avatars.githubusercontent.com/u/18085492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/McDaived"><b>Daived</b></a><br><sub>&#64;McDaived · 75 followers</sub></td>
+<td><a href="https://github.com/McDaived"><img src="https://avatars.githubusercontent.com/u/18085492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/McDaived"><b>Daived</b></a><br><sub>&#64;McDaived · 76 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">25</td>
 <td align="right">0</td>
@@ -421,7 +421,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/engsafaaj"><img src="https://avatars.githubusercontent.com/u/51041648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engsafaaj"><b>U تكنو</b></a><br><sub>&#64;engsafaaj · 782 followers</sub></td>
+<td><a href="https://github.com/engsafaaj"><img src="https://avatars.githubusercontent.com/u/51041648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engsafaaj"><b>U تكنو</b></a><br><sub>&#64;engsafaaj · 784 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">16</td>
 <td align="right">0</td>
@@ -520,7 +520,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/laith43d"><img src="https://avatars.githubusercontent.com/u/868008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laith43d"><b>Layth Zahid</b></a><br><sub>&#64;laith43d · 129 followers</sub></td>
+<td><a href="https://github.com/laith43d"><img src="https://avatars.githubusercontent.com/u/868008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laith43d"><b>Layth Zahid</b></a><br><sub>&#64;laith43d · 130 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">14</td>
 <td align="right">1</td>
@@ -601,7 +601,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/RawandDev"><img src="https://avatars.githubusercontent.com/u/82733587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RawandDev"><b>Rawand</b></a><br><sub>&#64;RawandDev · 89 followers</sub></td>
+<td><a href="https://github.com/RawandDev"><img src="https://avatars.githubusercontent.com/u/82733587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RawandDev"><b>Rawand</b></a><br><sub>&#64;RawandDev · 90 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">4</td>
 <td align="right">4</td>
@@ -799,7 +799,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/Mohammadkrd1"><img src="https://avatars.githubusercontent.com/u/142540681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammadkrd1"><b>Mohamed Krd</b></a><br><sub>&#64;Mohammadkrd1 · 1,765 followers</sub></td>
+<td><a href="https://github.com/Mohammadkrd1"><img src="https://avatars.githubusercontent.com/u/142540681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammadkrd1"><b>Mohamed Krd</b></a><br><sub>&#64;Mohammadkrd1 · 1,762 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td align="right">0</td>
@@ -1028,8 +1028,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 170 of 459 discovered developers (289 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 170 of 461 discovered developers (291 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 149 in round 2.

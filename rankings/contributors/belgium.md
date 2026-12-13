@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **177** | 22 Nov 2026 | <a href="../../data/contributors/BE.json">JSON</a> |
+| 🟡 Provisional | **177** | 22 Nov 2026 | <a href="../../data/contributors/BE.json">JSON</a> |
 
 </div>
 
@@ -124,21 +124,21 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/erikdubois"><img src="https://avatars.githubusercontent.com/u/10594806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erikdubois"><b>Erik Dubois</b></a><br><sub>&#64;erikdubois · 1,204 followers</sub></td>
+<td align="right"><b>6,067</b></td>
+<td align="right">5,959</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/rmdes"><img src="https://avatars.githubusercontent.com/u/12155003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmdes"><b>Ricardo</b></a><br><sub>&#64;rmdes · 117 followers</sub></td>
 <td align="right"><b>5,895</b></td>
 <td align="right">5,562</td>
 <td align="right">156</td>
 <td align="right">4</td>
 <td align="right">75</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/erikdubois"><img src="https://avatars.githubusercontent.com/u/10594806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erikdubois"><b>Erik Dubois</b></a><br><sub>&#64;erikdubois · 1,204 followers</sub></td>
-<td align="right"><b>5,821</b></td>
-<td align="right">5,713</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -295,7 +295,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/JanDeDobbeleer"><img src="https://avatars.githubusercontent.com/u/2492783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JanDeDobbeleer"><b>Jan De Dobbeleer</b></a><br><sub>&#64;JanDeDobbeleer · 4,094 followers</sub></td>
+<td><a href="https://github.com/JanDeDobbeleer"><img src="https://avatars.githubusercontent.com/u/2492783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JanDeDobbeleer"><b>Jan De Dobbeleer</b></a><br><sub>&#64;JanDeDobbeleer · 4,096 followers</sub></td>
 <td align="right"><b>2,584</b></td>
 <td align="right">2,006</td>
 <td align="right">440</td>
@@ -376,7 +376,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/folke"><img src="https://avatars.githubusercontent.com/u/292349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/folke"><b>Folke Lemaitre</b></a><br><sub>&#64;folke · 10,657 followers</sub></td>
+<td><a href="https://github.com/folke"><img src="https://avatars.githubusercontent.com/u/292349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/folke"><b>Folke Lemaitre</b></a><br><sub>&#64;folke · 10,658 followers</sub></td>
 <td align="right"><b>2,074</b></td>
 <td align="right">2,057</td>
 <td align="right">8</td>
@@ -421,7 +421,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/sleeyax"><img src="https://avatars.githubusercontent.com/u/30344294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sleeyax"><b>Sleeyax</b></a><br><sub>&#64;sleeyax · 504 followers</sub></td>
+<td><a href="https://github.com/sleeyax"><img src="https://avatars.githubusercontent.com/u/30344294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sleeyax"><b>Sleeyax</b></a><br><sub>&#64;sleeyax · 505 followers</sub></td>
 <td align="right"><b>1,736</b></td>
 <td align="right">1,314</td>
 <td align="right">229</td>
@@ -628,7 +628,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/lrq3000"><img src="https://avatars.githubusercontent.com/u/1118942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lrq3000"><b>Stephen Karl Larroque</b></a><br><sub>&#64;lrq3000 · 299 followers</sub></td>
+<td><a href="https://github.com/lrq3000"><img src="https://avatars.githubusercontent.com/u/1118942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lrq3000"><b>Stephen Karl Larroque</b></a><br><sub>&#64;lrq3000 · 298 followers</sub></td>
 <td align="right"><b>990</b></td>
 <td align="right">845</td>
 <td align="right">75</td>
@@ -682,7 +682,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/wimdeblauwe"><img src="https://avatars.githubusercontent.com/u/1115823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wimdeblauwe"><b>Wim Deblauwe</b></a><br><sub>&#64;wimdeblauwe · 408 followers</sub></td>
+<td><a href="https://github.com/wimdeblauwe"><img src="https://avatars.githubusercontent.com/u/1115823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wimdeblauwe"><b>Wim Deblauwe</b></a><br><sub>&#64;wimdeblauwe · 410 followers</sub></td>
 <td align="right"><b>846</b></td>
 <td align="right">651</td>
 <td align="right">98</td>
@@ -754,7 +754,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/AndrewRadev"><img src="https://avatars.githubusercontent.com/u/124255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrewRadev"><b>Andrew Radev</b></a><br><sub>&#64;AndrewRadev · 617 followers</sub></td>
+<td><a href="https://github.com/AndrewRadev"><img src="https://avatars.githubusercontent.com/u/124255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrewRadev"><b>Andrew Radev</b></a><br><sub>&#64;AndrewRadev · 619 followers</sub></td>
 <td align="right"><b>592</b></td>
 <td align="right">542</td>
 <td align="right">28</td>
@@ -1186,7 +1186,7 @@
 </tr>
 <tr>
 <td align="right">130</td>
-<td><a href="https://github.com/darobin"><img src="https://avatars.githubusercontent.com/u/38491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darobin"><b>Robin Berjon</b></a><br><sub>&#64;darobin · 354 followers</sub></td>
+<td><a href="https://github.com/darobin"><img src="https://avatars.githubusercontent.com/u/38491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darobin"><b>Robin Berjon</b></a><br><sub>&#64;darobin · 352 followers</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">77</td>
 <td align="right">9</td>
@@ -1591,7 +1591,7 @@
 </tr>
 <tr>
 <td align="right">175</td>
-<td><a href="https://github.com/anthdm"><img src="https://avatars.githubusercontent.com/u/4670056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthdm"><b>Anthony De Meulemeester</b></a><br><sub>&#64;anthdm · 6,315 followers</sub></td>
+<td><a href="https://github.com/anthdm"><img src="https://avatars.githubusercontent.com/u/4670056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthdm"><b>Anthony De Meulemeester</b></a><br><sub>&#64;anthdm · 6,316 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -1622,8 +1622,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 188 of 1,305 discovered developers (1,117 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 188 of 1,311 discovered developers (1,123 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 151 in round 1.

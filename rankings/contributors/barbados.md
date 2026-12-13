@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **97** | 22 Nov 2026 | <a href="../../data/contributors/BB.json">JSON</a> |
+| 🟡 Provisional | **97** | 22 Nov 2026 | <a href="../../data/contributors/BB.json">JSON</a> |
 
 </div>
 
@@ -88,10 +88,10 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/daley-mottley"><img src="https://avatars.githubusercontent.com/u/30247770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daley-mottley"><b>Daley Mottley</b></a><br><sub>&#64;daley-mottley · 542 followers</sub></td>
-<td align="right"><b>285</b></td>
-<td align="right">158</td>
-<td align="right">40</td>
+<td><a href="https://github.com/daley-mottley"><img src="https://avatars.githubusercontent.com/u/30247770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daley-mottley"><b>Daley Mottley</b></a><br><sub>&#64;daley-mottley · 543 followers</sub></td>
+<td align="right"><b>260</b></td>
+<td align="right">137</td>
+<td align="right">41</td>
 <td align="right">53</td>
 <td align="right">15</td>
 </tr>
@@ -142,7 +142,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/dario-j-c"><img src="https://avatars.githubusercontent.com/u/70281924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dario-j-c"><b>Dario J C</b></a><br><sub>&#64;dario-j-c · 6 followers</sub></td>
+<td><a href="https://github.com/dario-j-c"><img src="https://avatars.githubusercontent.com/u/70281924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dario-j-c"><b>Dario J C</b></a><br><sub>&#64;dario-j-c · 7 followers</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">115</td>
 <td align="right">21</td>
@@ -902,7 +902,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 188 of 367 discovered developers (179 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

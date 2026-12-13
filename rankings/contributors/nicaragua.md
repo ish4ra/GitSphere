@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **128** | 22 Nov 2026 | <a href="../../data/contributors/NI.json">JSON</a> |
+| 🟡 Provisional | **128** | 22 Nov 2026 | <a href="../../data/contributors/NI.json">JSON</a> |
 
 </div>
 
@@ -151,12 +151,12 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrisLottz"><b>Cris Lottz</b></a><br><sub>&#64;CrisLottz · 2,088 followers</sub></td>
-<td align="right"><b>483</b></td>
-<td align="right">289</td>
-<td align="right">107</td>
+<td><a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrisLottz"><b>Cris Lottz</b></a><br><sub>&#64;CrisLottz · 2,074 followers</sub></td>
+<td align="right"><b>499</b></td>
+<td align="right">302</td>
+<td align="right">112</td>
 <td align="right">0</td>
-<td align="right">78</td>
+<td align="right">77</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -916,7 +916,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/soymegh"><img src="https://avatars.githubusercontent.com/u/65799738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soymegh"><b>Marvin Ezequiel Gonzáles Hernández</b></a><br><sub>&#64;soymegh · 39 followers</sub></td>
+<td><a href="https://github.com/soymegh"><img src="https://avatars.githubusercontent.com/u/65799738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soymegh"><b>Marvin Ezequiel Gonzáles Hernández</b></a><br><sub>&#64;soymegh · 40 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
@@ -1181,8 +1181,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 160 of 410 discovered developers (250 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 160 of 564 discovered developers (404 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 112 in round 1.

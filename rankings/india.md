@@ -24,28 +24,28 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/TheAlgorithms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAlgorithms/Python"><b>TheAlgorithms/Python</b></a><br><sub>All Algorithms implemented in Python</sub></td>
-<td align="right"><b>226,765</b></td>
-<td align="right">51,373</td>
+<td align="right"><b>226,784</b></td>
+<td align="right">51,376</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/Hack-with-Github.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hack-with-Github/Awesome-Hacking"><b>Hack-with-Github/Awesome-Hacking</b></a><br><sub>A collection of various awesome lists for hackers, pentesters and security researchers</sub></td>
-<td align="right"><b>127,932</b></td>
-<td align="right">11,150</td>
+<td align="right"><b>128,025</b></td>
+<td align="right">11,158</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/debpalash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debpalash/VoiceStudio"><b>debpalash/VoiceStudio</b></a><br><sub>VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictat…</sub></td>
-<td align="right"><b>126,113</b></td>
-<td align="right">14,191</td>
+<td align="right"><b>126,518</b></td>
+<td align="right">14,229</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Z4nzu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Z4nzu/hackingtool"><b>Z4nzu/hackingtool</b></a><br><sub>ALL IN ONE Hacking Tool For Hackers</sub></td>
-<td align="right"><b>82,609</b></td>
+<td align="right"><b>82,645</b></td>
 <td align="right">9,327</td>
 <td>Python</td>
 </tr>
@@ -59,21 +59,21 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/TheAlgorithms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAlgorithms/Java"><b>TheAlgorithms/Java</b></a><br><sub>All Algorithms implemented in Java</sub></td>
-<td align="right"><b>67,481</b></td>
-<td align="right">21,557</td>
+<td align="right"><b>67,483</b></td>
+<td align="right">21,556</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Gathin23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gathin23/cleanyourtv"><b>Gathin23/cleanyourtv</b></a><br><sub>Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.</sub></td>
-<td align="right"><b>64,348</b></td>
-<td align="right">8,548</td>
+<td align="right"><b>64,495</b></td>
+<td align="right">8,571</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/abhigyanpatwari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abhigyanpatwari/GitNexus"><b>abhigyanpatwari/GitNexus</b></a><br><sub>GitNexus: The Zero-Server Code Intelligence Engine</sub></td>
-<td align="right"><b>49,145</b></td>
+<td align="right"><b>49,156</b></td>
 <td align="right">5,488</td>
 <td>TypeScript</td>
 </tr>
@@ -87,8 +87,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/frappe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frappe/erpnext"><b>frappe/erpnext</b></a><br><sub>Free and Open Source Enterprise Resource Planning (ERP)</sub></td>
-<td align="right"><b>42,087</b></td>
-<td align="right">13,782</td>
+<td align="right"><b>42,121</b></td>
+<td align="right">13,795</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -108,22 +108,22 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/elementalsouls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elementalsouls/Claude-BugHunter"><b>elementalsouls/Claude-BugHunter</b></a><br><sub>A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-rep…</sub></td>
-<td align="right"><b>37,643</b></td>
-<td align="right">3,523</td>
+<td align="right"><b>37,914</b></td>
+<td align="right">3,544</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/kovidgoyal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kovidgoyal/kitty"><b>kovidgoyal/kitty</b></a><br><sub>If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.</sub></td>
-<td align="right"><b>36,133</b></td>
-<td align="right">1,657</td>
+<td align="right"><b>36,140</b></td>
+<td align="right">1,658</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/TheAlgorithms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAlgorithms/C-Plus-Plus"><b>TheAlgorithms/C-Plus-Plus</b></a><br><sub>Collection of various algorithms in mathematics, machine learning, computer science and physics implemented in C++ for…</sub></td>
-<td align="right"><b>34,964</b></td>
-<td align="right">7,936</td>
+<td align="right"><b>34,969</b></td>
+<td align="right">7,935</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -136,8 +136,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/TheAlgorithms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAlgorithms/JavaScript"><b>TheAlgorithms/JavaScript</b></a><br><sub>Algorithms and Data Structures implemented in JavaScript for beginners, following best practices.</sub></td>
-<td align="right"><b>34,287</b></td>
-<td align="right">5,830</td>
+<td align="right"><b>34,289</b></td>
+<td align="right">5,829</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -150,15 +150,15 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/kovidgoyal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kovidgoyal/calibre"><b>kovidgoyal/calibre</b></a><br><sub>The official source code repository for the calibre ebook manager</sub></td>
-<td align="right"><b>26,699</b></td>
+<td align="right"><b>26,711</b></td>
 <td align="right">2,798</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/TheAlgorithms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAlgorithms/Rust"><b>TheAlgorithms/Rust</b></a><br><sub>All Algorithms implemented in Rust</sub></td>
-<td align="right"><b>26,256</b></td>
-<td align="right">2,601</td>
+<td align="right"><b>26,265</b></td>
+<td align="right">2,600</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -171,8 +171,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/rahuldkjain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahuldkjain/github-profile-readme-generator"><b>rahuldkjain/github-profile-readme-generator</b></a><br><sub>🚀 Generate GitHub profile README easily with the latest add-ons like visitors count, GitHub stats, etc using minimal U…</sub></td>
-<td align="right"><b>24,506</b></td>
-<td align="right">8,409</td>
+<td align="right"><b>24,503</b></td>
+<td align="right">8,408</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -199,15 +199,15 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/TheAlgorithms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAlgorithms/C"><b>TheAlgorithms/C</b></a><br><sub>Collection of various algorithms in mathematics, machine learning, computer science, physics, etc implemented in C for…</sub></td>
-<td align="right"><b>22,714</b></td>
+<td align="right"><b>22,719</b></td>
 <td align="right">4,815</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/dipakkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dipakkr/awesome-ai-engineering"><b>dipakkr/awesome-ai-engineering</b></a><br><sub>🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP,…</sub></td>
-<td align="right"><b>22,713</b></td>
-<td align="right">4,894</td>
+<td align="right"><b>22,717</b></td>
+<td align="right">4,895</td>
 <td>—</td>
 </tr>
 <tr>
@@ -262,8 +262,8 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/TheAlgorithms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAlgorithms/Go"><b>TheAlgorithms/Go</b></a><br><sub>Algorithms and Data Structures implemented in Go for beginners, following best practices.</sub></td>
-<td align="right"><b>18,295</b></td>
-<td align="right">2,833</td>
+<td align="right"><b>18,298</b></td>
+<td align="right">2,832</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -276,8 +276,8 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/Arindam200.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arindam200/awesome-ai-apps"><b>Arindam200/awesome-ai-apps</b></a><br><sub>A collection of projects showcasing RAG, agents, workflows, and other AI use cases</sub></td>
-<td align="right"><b>17,308</b></td>
-<td align="right">1,970</td>
+<td align="right"><b>17,324</b></td>
+<td align="right">1,973</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/s0md3v.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s0md3v/XSStrike"><b>s0md3v/XSStrike</b></a><br><sub>Most advanced XSS scanner.</sub></td>
-<td align="right"><b>15,306</b></td>
+<td align="right"><b>15,307</b></td>
 <td align="right">2,103</td>
 <td>Python</td>
 </tr>
@@ -333,7 +333,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/frappe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frappe/charts"><b>frappe/charts</b></a><br><sub>Simple, responsive, modern SVG Charts with zero dependencies</sub></td>
 <td align="right"><b>15,115</b></td>
-<td align="right">756</td>
+<td align="right">757</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/janishar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janishar/mit-deep-learning-book-pdf"><b>janishar/mit-deep-learning-book-pdf</b></a><br><sub>MIT Deep Learning Book in PDF format (complete and parts) by Ian Goodfellow, Yoshua Bengio and Aaron Courville</sub></td>
-<td align="right"><b>14,325</b></td>
+<td align="right"><b>14,324</b></td>
 <td align="right">2,906</td>
 <td>Java</td>
 </tr>
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/s0md3v.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s0md3v/Photon"><b>s0md3v/Photon</b></a><br><sub>Incredibly fast crawler designed for OSINT.</sub></td>
-<td align="right"><b>13,470</b></td>
+<td align="right"><b>13,474</b></td>
 <td align="right">1,716</td>
 <td>Python</td>
 </tr>
@@ -422,17 +422,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/frappe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frappe/frappe"><b>frappe/frappe</b></a><br><sub>Low code web framework for real world applications, in Python and Javascript</sub></td>
+<td align="right"><b>11,245</b></td>
+<td align="right">5,614</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/unopim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unopim/unopim"><b>unopim/unopim</b></a><br><sub>Open source Product Information Management (PIM) and Digital Asset Management (DAM) platform built on Laravel — manage,…</sub></td>
 <td align="right"><b>11,242</b></td>
 <td align="right">202</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><img src="https://github.com/frappe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frappe/frappe"><b>frappe/frappe</b></a><br><sub>Low code web framework for real world applications, in Python and Javascript</sub></td>
-<td align="right"><b>11,241</b></td>
-<td align="right">5,609</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -535,8 +535,8 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/frappe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frappe/hrms"><b>frappe/hrms</b></a><br><sub>Open Source HR and Payroll Software</sub></td>
-<td align="right"><b>9,242</b></td>
-<td align="right">2,971</td>
+<td align="right"><b>9,251</b></td>
+<td align="right">2,973</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -626,8 +626,8 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/TheAlgorithms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAlgorithms/C-Sharp"><b>TheAlgorithms/C-Sharp</b></a><br><sub>All algorithms implemented in C#.</sub></td>
-<td align="right"><b>8,225</b></td>
-<td align="right">1,701</td>
+<td align="right"><b>8,227</b></td>
+<td align="right">1,702</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7,343 stars; 150 attributed candidates are tracked.
-- 116 multi-repository owners are queued for expansion.
+- 131 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 184 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

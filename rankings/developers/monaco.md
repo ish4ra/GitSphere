@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **384** | 04 Dec 2026 | <a href="../../data/developers/MC.json">JSON</a> |
+| 🟡 Provisional | **384** | 05 Dec 2026 | <a href="../../data/developers/MC.json">JSON</a> |
 
 </div>
 
@@ -44,16 +44,16 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/laurentqro"><img src="https://avatars.githubusercontent.com/u/3141541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurentqro"><b>Laurent Curau</b></a><br><sub>&#64;laurentqro</sub></td>
+<td><a href="https://github.com/vjandrea"><img src="https://avatars.githubusercontent.com/u/1639757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjandrea"><b>Andrea Bergamasco</b></a><br><sub>&#64;vjandrea</sub></td>
 <td align="right"><b>39</b></td>
-<td align="right">60</td>
+<td align="right">190</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/vjandrea"><img src="https://avatars.githubusercontent.com/u/1639757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjandrea"><b>Andrea Bergamasco</b></a><br><sub>&#64;vjandrea</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">190</td>
+<td><a href="https://github.com/laurentqro"><img src="https://avatars.githubusercontent.com/u/3141541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurentqro"><b>Laurent Curau</b></a><br><sub>&#64;laurentqro</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">60</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
@@ -2718,7 +2718,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 384 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 16 of 23 in round 1.
+- **Location discovery:** term 19 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

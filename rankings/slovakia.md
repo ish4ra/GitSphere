@@ -59,35 +59,35 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Gallery"><b>SimpleMobileTools/Simple-Gallery</b></a><br><sub>A premium app for managing and editing your photos, videos, GIFs without ads</sub></td>
-<td align="right"><b>4,036</b></td>
-<td align="right">809</td>
+<td align="right"><b>4,040</b></td>
+<td align="right">810</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/nem0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nem0/LumixEngine"><b>nem0/LumixEngine</b></a><br><sub>3D C++ Game Engine - yet another open source game engine</sub></td>
 <td align="right"><b>3,926</b></td>
-<td align="right">448</td>
+<td align="right">447</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Calendar"><b>SimpleMobileTools/Simple-Calendar</b></a><br><sub>A simple calendar with events, tasks, customizable colors, widgets and no ads.</sub></td>
 <td align="right"><b>3,648</b></td>
-<td align="right">1,158</td>
+<td align="right">1,159</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/tomasklaen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomasklaen/uosc"><b>tomasklaen/uosc</b></a><br><sub>Feature-rich minimalist proximity-based UI for MPV player.</sub></td>
-<td align="right"><b>3,562</b></td>
+<td align="right"><b>3,564</b></td>
 <td align="right">120</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/dorny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorny/paths-filter"><b>dorny/paths-filter</b></a><br><sub>Conditionally run actions based on files modified by PR, feature branch or pushed commits</sub></td>
-<td align="right"><b>3,416</b></td>
+<td align="right"><b>3,415</b></td>
 <td align="right">394</td>
 <td>TypeScript</td>
 </tr>
@@ -101,8 +101,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/HomeAssistant-Tapo-Control"><b>JurajNyiri/HomeAssistant-Tapo-Control</b></a><br><sub>Control for Tapo cameras as a Home Assistant component</sub></td>
-<td align="right"><b>2,096</b></td>
-<td align="right">175</td>
+<td align="right"><b>2,098</b></td>
+<td align="right">178</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ckissi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckissi/Learn-by-projects"><b>ckissi/Learn-by-projects</b></a><br><sub>Programming tutorials for C, C#, Python, Javascript, Typescript, React, Go, HTML/CSS, Java. PHP and more</sub></td>
-<td align="right"><b>1,670</b></td>
+<td align="right"><b>1,671</b></td>
 <td align="right">192</td>
 <td>—</td>
 </tr>
@@ -443,17 +443,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/pytapo"><b>JurajNyiri/pytapo</b></a><br><sub>Python library for communication with Tapo Cameras</sub></td>
+<td align="right"><b>507</b></td>
+<td align="right">109</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/igm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/igm/sockjs-go"><b>igm/sockjs-go</b></a><br><sub>WebSocket emulation - Go server library</sub></td>
 <td align="right"><b>505</b></td>
 <td align="right">98</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/pytapo"><b>JurajNyiri/pytapo</b></a><br><sub>Python library for communication with Tapo Cameras</sub></td>
-<td align="right"><b>503</b></td>
-<td align="right">109</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -472,7 +472,7 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/matus-chochlik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matus-chochlik/oglplus"><b>matus-chochlik/oglplus</b></a><br><sub>OGLplus is a collection of open-source, cross-platform libraries which implement an object-oriented facade over the Ope…</sub></td>
-<td align="right"><b>496</b></td>
+<td align="right"><b>497</b></td>
 <td align="right">70</td>
 <td>C++</td>
 </tr>
@@ -493,14 +493,14 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/xhyrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhyrom/zed-discord-presence"><b>xhyrom/zed-discord-presence</b></a><br><sub>extension for zed that adds support for discord rich presence using lsp</sub></td>
-<td align="right"><b>488</b></td>
+<td align="right"><b>492</b></td>
 <td align="right">48</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/sneakyevil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sneakyevil/IL2CPP_Resolver"><b>sneakyevil/IL2CPP&#95;Resolver</b></a><br><sub>A run-time API resolver for IL2CPP Unity.</sub></td>
-<td align="right"><b>481</b></td>
+<td align="right"><b>480</b></td>
 <td align="right">89</td>
 <td>C++</td>
 </tr>
@@ -514,14 +514,14 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/ckissi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckissi/responsive-html-email-templates"><b>ckissi/responsive-html-email-templates</b></a><br><sub>Collection of Free responsive HTML templates for Startups</sub></td>
-<td align="right"><b>460</b></td>
+<td align="right"><b>459</b></td>
 <td align="right">106</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/michalkvasnicak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michalkvasnicak/aws-lambda-graphql"><b>michalkvasnicak/aws-lambda-graphql</b></a><br><sub>Use AWS Lambda + AWS API Gateway v2 for GraphQL subscriptions over WebSocket and AWS API Gateway v1 for HTTP</sub></td>
-<td align="right"><b>459</b></td>
+<td align="right"><b>458</b></td>
 <td align="right">92</td>
 <td>TypeScript</td>
 </tr>
@@ -550,22 +550,22 @@
 <td align="right">76</td>
 <td><img src="https://github.com/AndraxDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndraxDev/speak-gpt"><b>AndraxDev/speak-gpt</b></a><br><sub>Your personal voice assistant based on OpenAI ChatGPT.</sub></td>
 <td align="right"><b>449</b></td>
-<td align="right">81</td>
+<td align="right">82</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/Electry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Electry/VitaGrafix"><b>Electry/VitaGrafix</b></a><br><sub>VitaGrafix - taiHEN plugin that allows you to change resolution and FPS cap of PS Vita games</sub></td>
-<td align="right"><b>449</b></td>
-<td align="right">25</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><img src="https://github.com/totaljs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/totaljs/examples"><b>totaljs/examples</b></a><br><sub>Total.js examples</sub></td>
 <td align="right"><b>448</b></td>
 <td align="right">290</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/Electry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Electry/VitaGrafix"><b>Electry/VitaGrafix</b></a><br><sub>VitaGrafix - taiHEN plugin that allows you to change resolution and FPS cap of PS Vita games</sub></td>
+<td align="right"><b>448</b></td>
+<td align="right">25</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -591,7 +591,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/yanokusnir-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yanokusnir-ai/one-node-flux-2-klein"><b>yanokusnir-ai/one-node-flux-2-klein</b></a><br><sub>ComfyUI custom node for Flux 2 Klein: image generation, image editing, inpainting, outpainting, faceswap and more. All…</sub></td>
-<td align="right"><b>423</b></td>
+<td align="right"><b>422</b></td>
 <td align="right">32</td>
 <td>JavaScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 349 stars; 150 attributed candidates are tracked.
-- 96 multi-repository owners are queued for expansion.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

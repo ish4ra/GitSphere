@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **374** | 04 Dec 2026 | <a href="../../data/developers/BZ.json">JSON</a> |
+| 🟡 Provisional | **374** | 05 Dec 2026 | <a href="../../data/developers/BZ.json">JSON</a> |
 
 </div>
 
@@ -2522,7 +2522,7 @@
 </tr>
 <tr>
 <td align="right">358</td>
-<td><a href="https://github.com/shaiibze"><img src="https://avatars.githubusercontent.com/u/44289488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaiibze"><b>orbigo.usa&#64;gmail.com</b></a><br><sub>&#64;shaiibze</sub></td>
+<td><a href="https://github.com/shaiibze"><img src="https://avatars.githubusercontent.com/u/44289488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaiibze"><b>&#91;email&#93;</b></a><br><sub>&#64;shaiibze</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Belize</sub></td>

@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/vxcontrol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vxcontrol/pentagi"><b>vxcontrol/pentagi</b></a><br><sub>Fully autonomous AI Agents system capable of performing complex penetration testing tasks</sub></td>
-<td align="right"><b>36,082</b></td>
-<td align="right">5,927</td>
+<td align="right"><b>36,126</b></td>
+<td align="right">5,940</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/0x4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4m4/hexstrike-ai"><b>0x4m4/hexstrike-ai</b></a><br><sub>HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150…</sub></td>
-<td align="right"><b>14,376</b></td>
-<td align="right">3,022</td>
+<td align="right"><b>14,422</b></td>
+<td align="right">3,032</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -129,43 +129,43 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/garylab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garylab/dnmp"><b>garylab/dnmp</b></a><br><sub>Docker LNMP (Nginx, PHP7/PHP5, MySQL, Redis)</sub></td>
-<td align="right"><b>4,077</b></td>
+<td align="right"><b>4,076</b></td>
 <td align="right">1,399</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/TarrySingh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials"><b>TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials</b></a><br><sub>Synapsa Commons: free, hands-on AI courses that run anywhere (Colab, Kaggle, Binder, Codespaces, Jupyter). EU AI Act co…</sub></td>
-<td align="right"><b>4,038</b></td>
+<td align="right"><b>4,039</b></td>
 <td align="right">1,616</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/anmol098.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anmol098/waka-readme-stats"><b>anmol098/waka-readme-stats</b></a><br><sub>This GitHub action helps to add cool dev metrics to your github profile Readme</sub></td>
-<td align="right"><b>4,009</b></td>
-<td align="right">657</td>
+<td align="right"><b>4,010</b></td>
+<td align="right">659</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/wa0x6e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wa0x6e/cal-heatmap"><b>wa0x6e/cal-heatmap</b></a><br><sub>Cal-Heatmap is a javascript charting library to create a time-series calendar heatmap</sub></td>
-<td align="right"><b>3,128</b></td>
+<td align="right"><b>3,126</b></td>
 <td align="right">304</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/themsaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/themsaid/wink"><b>themsaid/wink</b></a><br><sub>A Laravel-based publishing platform</sub></td>
-<td align="right"><b>2,923</b></td>
+<td align="right"><b>2,924</b></td>
 <td align="right">395</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/morethanwords.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morethanwords/tweb"><b>morethanwords/tweb</b></a><br><sub>Telegram Web K, GPL v3</sub></td>
-<td align="right"><b>2,755</b></td>
-<td align="right">1,065</td>
+<td align="right"><b>2,756</b></td>
+<td align="right">1,064</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -178,21 +178,21 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/saleem-hadad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saleem-hadad/larecipe"><b>saleem-hadad/larecipe</b></a><br><sub>✏️ LaRecipe lives inside your Laravel app. Your coding agents write the docs and update them with every change. People…</sub></td>
-<td align="right"><b>2,529</b></td>
-<td align="right">268</td>
+<td align="right"><b>2,530</b></td>
+<td align="right">267</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/Dive-into-Claude-Code"><b>VILA-Lab/Dive-into-Claude-Code</b></a><br><sub>A Systematic Analysis and Discussion of Claude Code for Designing Today&#39;s and Future AI Agent Systems</sub></td>
-<td align="right"><b>2,279</b></td>
-<td align="right">340</td>
+<td align="right"><b>2,283</b></td>
+<td align="right">341</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/fityanos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fityanos/awesome-quality-assurance-roadmap"><b>fityanos/awesome-quality-assurance-roadmap</b></a><br><sub>:books: The starting point of your career as a Software Quality Assurance Engineer &#124; Quality Automation Engineer :books:</sub></td>
-<td align="right"><b>2,218</b></td>
+<td align="right"><b>2,220</b></td>
 <td align="right">363</td>
 <td>—</td>
 </tr>
@@ -213,8 +213,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/maddada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maddada/Ghostex"><b>maddada/Ghostex</b></a><br><sub>The Best Native Agents Workspace. Fully Rust &amp; GPUI based. Mobile apps. 20+ agents. Native Ghostty.</sub></td>
-<td align="right"><b>1,857</b></td>
-<td align="right">151</td>
+<td align="right"><b>1,871</b></td>
+<td align="right">154</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/kumailht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kumailht/flakes"><b>kumailht/flakes</b></a><br><sub>Flakes is an Admin Template Framework. A combination of CSS Libraries, JavaScript Libraries and Design files that help…</sub></td>
-<td align="right"><b>1,806</b></td>
+<td align="right"><b>1,805</b></td>
 <td align="right">79</td>
 <td>CSS</td>
 </tr>
@@ -241,14 +241,14 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/miromannino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miromannino/Justified-Gallery"><b>miromannino/Justified-Gallery</b></a><br><sub>Javascript library to help creating high quality justified galleries of images. Used by thousands of websites as well a…</sub></td>
-<td align="right"><b>1,746</b></td>
+<td align="right"><b>1,747</b></td>
 <td align="right">288</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/rinvex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rinvex/countries"><b>rinvex/countries</b></a><br><sub>Rinvex Country is a simple and lightweight package for retrieving country details with flexibility. A whole bunch of da…</sub></td>
-<td align="right"><b>1,741</b></td>
+<td align="right"><b>1,740</b></td>
 <td align="right">211</td>
 <td>PHP</td>
 </tr>
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/perlin-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/perlin-network/life"><b>perlin-network/life</b></a><br><sub>A secure WebAssembly VM catered for decentralized applications.</sub></td>
-<td align="right"><b>1,691</b></td>
+<td align="right"><b>1,692</b></td>
 <td align="right">112</td>
 <td>Go</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 654 stars; 150 attributed candidates are tracked.
-- 116 multi-repository owners are queued for expansion.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 98 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

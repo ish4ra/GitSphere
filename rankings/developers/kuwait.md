@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **429** | 04 Dec 2026 | <a href="../../data/developers/KW.json">JSON</a> |
+| 🟡 Provisional | **429** | 05 Dec 2026 | <a href="../../data/developers/KW.json">JSON</a> |
 
 </div>
 

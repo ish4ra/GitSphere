@@ -73,14 +73,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Profiles4limbo"><b>limbopro/Profiles4limbo</b></a><br><sub>毒奶自用，懒人配置文件（Quantumult X）：去广告分流规则、blackmatrix7分流规则，Clash订阅转换。</sub></td>
-<td align="right"><b>3,579</b></td>
+<td align="right"><b>3,584</b></td>
 <td align="right">243</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Trixarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trixarian/NetherSX2-patch"><b>Trixarian/NetherSX2-patch</b></a><br><sub>Continuation of NetherSX2 based on AetherSX2 4248</sub></td>
-<td align="right"><b>2,856</b></td>
+<td align="right"><b>2,860</b></td>
 <td align="right">108</td>
 <td>HTML</td>
 </tr>
@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/sannies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sannies/mp4parser"><b>sannies/mp4parser</b></a><br><sub>A Java API to read, write and create MP4 files</sub></td>
 <td align="right"><b>2,794</b></td>
-<td align="right">569</td>
+<td align="right">568</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/TCNOco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TCNOco/TcNo-Acc-Switcher"><b>TCNOco/TcNo-Acc-Switcher</b></a><br><sub>A Super-fast account switcher for Steam, Battle.net, Epic Games, Origin, Riot, Ubisoft and many others!</sub></td>
-<td align="right"><b>2,421</b></td>
+<td align="right"><b>2,422</b></td>
 <td align="right">169</td>
 <td>Go</td>
 </tr>
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/snaplet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snaplet/postgres-wasm"><b>snaplet/postgres-wasm</b></a> <sub>archived</sub><br><sub>A PostgresQL server running in your browser</sub></td>
 <td align="right"><b>2,317</b></td>
-<td align="right">83</td>
+<td align="right">84</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -129,8 +129,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/rossmacarthur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rossmacarthur/sheldon"><b>rossmacarthur/sheldon</b></a><br><sub>:bowtie: Fast, configurable, shell plugin manager</sub></td>
-<td align="right"><b>1,613</b></td>
-<td align="right">26</td>
+<td align="right"><b>1,617</b></td>
+<td align="right">25</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -473,7 +473,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/czue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/czue/django-wedding-website"><b>czue/django-wedding-website</b></a><br><sub>A django-powered wedding website and guest-management system</sub></td>
 <td align="right"><b>503</b></td>
-<td align="right">287</td>
+<td align="right">288</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -486,7 +486,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/fluffypony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fluffypony/nsh"><b>fluffypony/nsh</b></a><br><sub>your terminal, but it talks back</sub></td>
-<td align="right"><b>498</b></td>
+<td align="right"><b>499</b></td>
 <td align="right">187</td>
 <td>Rust</td>
 </tr>
@@ -500,14 +500,14 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/Trixarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trixarian/EtherealSX2"><b>Trixarian/EtherealSX2</b></a><br><sub>Port of PCSX2 for mobile platforms</sub></td>
-<td align="right"><b>496</b></td>
+<td align="right"><b>497</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/FilledStacks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FilledStacks/expression-ui"><b>FilledStacks/expression-ui</b></a><br><sub>A framework that allows you to build UI&#39;s using animation software</sub></td>
-<td align="right"><b>467</b></td>
+<td align="right"><b>466</b></td>
 <td align="right">23</td>
 <td>Dart</td>
 </tr>
@@ -521,7 +521,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/dsfsi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsfsi/textaugment"><b>dsfsi/textaugment</b></a><br><sub>TextAugment: Text Augmentation Library</sub></td>
-<td align="right"><b>447</b></td>
+<td align="right"><b>446</b></td>
 <td align="right">61</td>
 <td>Python</td>
 </tr>
@@ -548,17 +548,17 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/leonjza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonjza/awesome-nmap-grep"><b>leonjza/awesome-nmap-grep</b></a><br><sub>Awesome Nmap Grep</sub></td>
+<td align="right"><b>430</b></td>
+<td align="right">57</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/sorcery"><b>alexmojaki/sorcery</b></a><br><sub>Dark magic delights in Python</sub></td>
 <td align="right"><b>430</b></td>
 <td align="right">22</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/leonjza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonjza/awesome-nmap-grep"><b>leonjza/awesome-nmap-grep</b></a><br><sub>Awesome Nmap Grep</sub></td>
-<td align="right"><b>428</b></td>
-<td align="right">57</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 338 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

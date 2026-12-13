@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **148** | 22 Nov 2026 | <a href="../../data/contributors/GH.json">JSON</a> |
+| 🟡 Provisional | **148** | 22 Nov 2026 | <a href="../../data/contributors/GH.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/Mmabiaa"><img src="https://avatars.githubusercontent.com/u/163312213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mmabiaa"><b>Boateng Prince Agyenim</b></a><br><sub>&#64;Mmabiaa · 327 followers</sub></td>
+<td><a href="https://github.com/Mmabiaa"><img src="https://avatars.githubusercontent.com/u/163312213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mmabiaa"><b>Boateng Prince Agyenim</b></a><br><sub>&#64;Mmabiaa · 328 followers</sub></td>
 <td align="right"><b>1,639</b></td>
 <td align="right">1,327</td>
 <td align="right">265</td>
@@ -268,7 +268,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/Clifftech123"><img src="https://avatars.githubusercontent.com/u/89735381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Clifftech123"><b>Isaiah Clifford Opoku</b></a><br><sub>&#64;Clifftech123 · 192 followers</sub></td>
+<td><a href="https://github.com/Clifftech123"><img src="https://avatars.githubusercontent.com/u/89735381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Clifftech123"><b>Isaiah Clifford Opoku</b></a><br><sub>&#64;Clifftech123 · 191 followers</sub></td>
 <td align="right"><b>619</b></td>
 <td align="right">493</td>
 <td align="right">100</td>
@@ -313,7 +313,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/evansachie"><img src="https://avatars.githubusercontent.com/u/102630199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evansachie"><b>Evans Acheampong</b></a><br><sub>&#64;evansachie · 224 followers</sub></td>
+<td><a href="https://github.com/evansachie"><img src="https://avatars.githubusercontent.com/u/102630199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evansachie"><b>Evans Acheampong</b></a><br><sub>&#64;evansachie · 227 followers</sub></td>
 <td align="right"><b>464</b></td>
 <td align="right">358</td>
 <td align="right">101</td>
@@ -439,7 +439,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/qbentil"><img src="https://avatars.githubusercontent.com/u/55560024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qbentil"><b>Bentil Shadrack</b></a><br><sub>&#64;qbentil · 460 followers</sub></td>
+<td><a href="https://github.com/qbentil"><img src="https://avatars.githubusercontent.com/u/55560024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qbentil"><b>Bentil Shadrack</b></a><br><sub>&#64;qbentil · 461 followers</sub></td>
 <td align="right"><b>251</b></td>
 <td align="right">164</td>
 <td align="right">83</td>
@@ -475,7 +475,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/kojowiafe-dev"><img src="https://avatars.githubusercontent.com/u/214446241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kojowiafe-dev"><b>𐌊ꝊᏝꝊ...〄</b></a><br><sub>&#64;kojowiafe-dev · 135 followers</sub></td>
+<td><a href="https://github.com/kojowiafe-dev"><img src="https://avatars.githubusercontent.com/u/214446241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kojowiafe-dev"><b>𐌊ꝊᏝꝊ...〄</b></a><br><sub>&#64;kojowiafe-dev · 137 followers</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">203</td>
 <td align="right">11</td>
@@ -916,15 +916,6 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/ortonb110"><img src="https://avatars.githubusercontent.com/u/32983314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ortonb110"><b>Bright Kobe Orton</b></a><br><sub>&#64;ortonb110 · 1,575 followers</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">101</td>
 <td><a href="https://github.com/majestyjnr"><img src="https://avatars.githubusercontent.com/u/52694138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majestyjnr"><b>Developer Majesty</b></a><br><sub>&#64;majestyjnr · 106 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">2</td>
@@ -933,7 +924,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">101</td>
 <td><a href="https://github.com/ksowah"><img src="https://avatars.githubusercontent.com/u/80095257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ksowah"><b>Kelvin Sowah</b></a><br><sub>&#64;ksowah · 129 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">30</td>
@@ -942,7 +933,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">102</td>
 <td><a href="https://github.com/mk-milly02"><img src="https://avatars.githubusercontent.com/u/93048580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mk-milly02"><b>Jonas Ababio</b></a><br><sub>&#64;mk-milly02 · 204 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">29</td>
@@ -951,10 +942,19 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">103</td>
 <td><a href="https://github.com/Arhin27emma"><img src="https://avatars.githubusercontent.com/u/91164223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arhin27emma"><b>Emmanuel Arhinful</b></a><br><sub>&#64;Arhin27emma · 4 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">28</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">104</td>
+<td><a href="https://github.com/ortonb110"><img src="https://avatars.githubusercontent.com/u/32983314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ortonb110"><b>Bright Kobe Orton</b></a><br><sub>&#64;ortonb110 · 1,578 followers</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1361,8 +1361,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 173 of 546 discovered developers (373 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 173 of 548 discovered developers (375 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 108 in round 2.

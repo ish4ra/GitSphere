@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **169** | 22 Nov 2026 | <a href="../../data/contributors/FR.json">JSON</a> |
+| 🟡 Provisional | **169** | 23 Nov 2026 | <a href="../../data/contributors/FR.json">JSON</a> |
 
 </div>
 
@@ -160,7 +160,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/jedisct1"><img src="https://avatars.githubusercontent.com/u/124872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jedisct1"><b>Frank Denis</b></a><br><sub>&#64;jedisct1 · 4,473 followers</sub></td>
+<td><a href="https://github.com/jedisct1"><img src="https://avatars.githubusercontent.com/u/124872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jedisct1"><b>Frank Denis</b></a><br><sub>&#64;jedisct1 · 4,474 followers</sub></td>
 <td align="right"><b>7,583</b></td>
 <td align="right">7,276</td>
 <td align="right">136</td>
@@ -187,7 +187,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/moul"><img src="https://avatars.githubusercontent.com/u/94029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moul"><b>moul</b></a><br><sub>&#64;moul · 1,655 followers</sub></td>
+<td><a href="https://github.com/moul"><img src="https://avatars.githubusercontent.com/u/94029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moul"><b>moul</b></a><br><sub>&#64;moul · 1,657 followers</sub></td>
 <td align="right"><b>7,120</b></td>
 <td align="right">5,151</td>
 <td align="right">1,462</td>
@@ -340,7 +340,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/albertvillanova"><img src="https://avatars.githubusercontent.com/u/8515462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albertvillanova"><b>Albert Villanova del Moral</b></a><br><sub>&#64;albertvillanova · 675 followers</sub></td>
+<td><a href="https://github.com/albertvillanova"><img src="https://avatars.githubusercontent.com/u/8515462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albertvillanova"><b>Albert Villanova del Moral</b></a><br><sub>&#64;albertvillanova · 680 followers</sub></td>
 <td align="right"><b>3,221</b></td>
 <td align="right">1,157</td>
 <td align="right">1,206</td>
@@ -520,7 +520,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/gre"><img src="https://avatars.githubusercontent.com/u/211411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gre"><b>&#64;greweb</b></a><br><sub>&#64;gre · 1,957 followers</sub></td>
+<td><a href="https://github.com/gre"><img src="https://avatars.githubusercontent.com/u/211411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gre"><b>&#64;greweb</b></a><br><sub>&#64;gre · 1,958 followers</sub></td>
 <td align="right"><b>2,185</b></td>
 <td align="right">1,398</td>
 <td align="right">680</td>
@@ -583,7 +583,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/padenot"><img src="https://avatars.githubusercontent.com/u/270485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/padenot"><b>Paul Adenot</b></a><br><sub>&#64;padenot · 484 followers</sub></td>
+<td><a href="https://github.com/padenot"><img src="https://avatars.githubusercontent.com/u/270485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/padenot"><b>Paul Adenot</b></a><br><sub>&#64;padenot · 485 followers</sub></td>
 <td align="right"><b>1,902</b></td>
 <td align="right">1,574</td>
 <td align="right">131</td>
@@ -817,6 +817,15 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/noraj"><img src="https://avatars.githubusercontent.com/u/16578570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noraj"><b>Alexandre ZANNI</b></a><br><sub>&#64;noraj · 2,430 followers</sub></td>
+<td align="right"><b>884</b></td>
+<td align="right">452</td>
+<td align="right">108</td>
+<td align="right">212</td>
+<td align="right">89</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/PonteIneptique"><img src="https://avatars.githubusercontent.com/u/1929830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PonteIneptique"><b>Thibault Clérice</b></a><br><sub>&#64;PonteIneptique · 204 followers</sub></td>
 <td align="right"><b>867</b></td>
 <td align="right">763</td>
@@ -825,7 +834,7 @@
 <td align="right">15</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/aiekick"><img src="https://avatars.githubusercontent.com/u/1434736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aiekick"><b>Aiekick</b></a><br><sub>&#64;aiekick · 322 followers</sub></td>
 <td align="right"><b>864</b></td>
 <td align="right">834</td>
@@ -834,7 +843,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Barbapapazes"><img src="https://avatars.githubusercontent.com/u/45267552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Barbapapazes"><b>Estéban</b></a><br><sub>&#64;Barbapapazes · 368 followers</sub></td>
 <td align="right"><b>847</b></td>
 <td align="right">636</td>
@@ -843,7 +852,7 @@
 <td align="right">80</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/progval"><img src="https://avatars.githubusercontent.com/u/406946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/progval"><b>Val Lorentz</b></a><br><sub>&#64;progval · 229 followers</sub></td>
 <td align="right"><b>831</b></td>
 <td align="right">552</td>
@@ -852,22 +861,13 @@
 <td align="right">25</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/barais"><img src="https://avatars.githubusercontent.com/u/598311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barais"><b>Barais</b></a><br><sub>&#64;barais · 113 followers</sub></td>
 <td align="right"><b>828</b></td>
 <td align="right">664</td>
 <td align="right">119</td>
 <td align="right">0</td>
 <td align="right">9</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/noraj"><img src="https://avatars.githubusercontent.com/u/16578570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noraj"><b>Alexandre ZANNI</b></a><br><sub>&#64;noraj · 2,430 followers</sub></td>
-<td align="right"><b>823</b></td>
-<td align="right">426</td>
-<td align="right">87</td>
-<td align="right">199</td>
-<td align="right">87</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -1033,7 +1033,7 @@
 </tr>
 <tr>
 <td align="right">113</td>
-<td><a href="https://github.com/fepitre"><img src="https://avatars.githubusercontent.com/u/26125607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fepitre"><b>Frédéric Pierret</b></a><br><sub>&#64;fepitre · 138 followers</sub></td>
+<td><a href="https://github.com/fepitre"><img src="https://avatars.githubusercontent.com/u/26125607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fepitre"><b>Frédéric Pierret</b></a><br><sub>&#64;fepitre · 139 followers</sub></td>
 <td align="right"><b>459</b></td>
 <td align="right">348</td>
 <td align="right">96</td>
@@ -1168,7 +1168,7 @@
 </tr>
 <tr>
 <td align="right">128</td>
-<td><a href="https://github.com/rougier"><img src="https://avatars.githubusercontent.com/u/327203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rougier"><b>Nicolas P. Rougier</b></a><br><sub>&#64;rougier · 8,027 followers</sub></td>
+<td><a href="https://github.com/rougier"><img src="https://avatars.githubusercontent.com/u/327203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rougier"><b>Nicolas P. Rougier</b></a><br><sub>&#64;rougier · 8,032 followers</sub></td>
 <td align="right"><b>230</b></td>
 <td align="right">220</td>
 <td align="right">0</td>
@@ -1177,7 +1177,7 @@
 </tr>
 <tr>
 <td align="right">129</td>
-<td><a href="https://github.com/Arkshine"><img src="https://avatars.githubusercontent.com/u/360640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arkshine"><b>Arkshine</b></a><br><sub>&#64;Arkshine · 133 followers</sub></td>
+<td><a href="https://github.com/Arkshine"><img src="https://avatars.githubusercontent.com/u/360640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arkshine"><b>Arkshine</b></a><br><sub>&#64;Arkshine · 134 followers</sub></td>
 <td align="right"><b>219</b></td>
 <td align="right">171</td>
 <td align="right">31</td>
@@ -1550,8 +1550,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 177 of 1,740 discovered developers (1,563 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 177 of 1,743 discovered developers (1,566 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 195 in round 1.

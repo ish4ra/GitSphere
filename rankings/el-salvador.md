@@ -66,14 +66,14 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/Xpatch"><b>WindySha/Xpatch</b></a><br><sub>This is a tool to repackage apk file, then the apk can load any xposed modules installed in the device. It is another w…</sub></td>
-<td align="right"><b>3,069</b></td>
-<td align="right">427</td>
+<td align="right"><b>3,070</b></td>
+<td align="right">428</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvp/uhubctl"><b>mvp/uhubctl</b></a><br><sub>uhubctl - USB hub per-port power control</sub></td>
-<td align="right"><b>2,903</b></td>
+<td align="right"><b>2,904</b></td>
 <td align="right">268</td>
 <td>C</td>
 </tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/leosuncin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leosuncin/nest-auth-example"><b>leosuncin/nest-auth-example</b></a><br><sub>Nest.js authentication with Passport. Realworld example</sub></td>
-<td align="right"><b>488</b></td>
+<td align="right"><b>489</b></td>
 <td align="right">59</td>
 <td>TypeScript</td>
 </tr>
@@ -424,7 +424,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-music-bot"><b>Androz2091/discord-music-bot</b></a><br><sub>The perfect music bot for your Discord server! 🤘</sub></td>
 <td align="right"><b>232</b></td>
-<td align="right">120</td>
+<td align="right">118</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -571,7 +571,7 @@
 <td align="right">79</td>
 <td><img src="https://github.com/bitgetwallet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitgetwallet/download"><b>bitgetwallet/download</b></a><br><sub>Bitget Wallet Logos</sub></td>
 <td align="right"><b>150</b></td>
-<td align="right">65</td>
+<td align="right">66</td>
 <td>—</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 119 stars; 150 attributed candidates are tracked.
-- 79 multi-repository owners are queued for expansion.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

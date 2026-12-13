@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **149** | 04 Dec 2026 | <a href="../../data/developers/GG.json">JSON</a> |
+| 🟡 Provisional | **149** | 05 Dec 2026 | <a href="../../data/developers/GG.json">JSON</a> |
 
 </div>
 

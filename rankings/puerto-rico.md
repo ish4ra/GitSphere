@@ -14,7 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **69** | 10 Dec 2026 | <a href="../data/PR.json">JSON</a> |
+| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/PR.json">JSON</a> |
+
+> **Not yet re-verified.** 11 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -45,15 +47,15 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/josean-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josean-dev/dev-environment-files"><b>josean-dev/dev-environment-files</b></a></td>
-<td align="right"><b>4,148</b></td>
+<td align="right"><b>4,149</b></td>
 <td align="right">884</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/dnsrecon"><b>darkoperator/dnsrecon</b></a><br><sub>DNS Enumeration Script</sub></td>
-<td align="right"><b>3,100</b></td>
-<td align="right">574</td>
+<td align="right"><b>3,102</b></td>
+<td align="right">575</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -192,7 +194,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Keinta15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Keinta15/Magisk-iOS-Emoji"><b>Keinta15/Magisk-iOS-Emoji</b></a><br><sub>Systemlessly replaces emoji font with iOS Emoji</sub></td>
-<td align="right"><b>417</b></td>
+<td align="right"><b>418</b></td>
 <td align="right">54</td>
 <td>Shell</td>
 </tr>
@@ -255,7 +257,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/clawdbrunner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clawdbrunner/captcha-solver"><b>clawdbrunner/captcha-solver</b></a><br><sub>CAPTCHA solver: CloakBrowser prevention + 2Captcha/CapSolver fallback. 30+ types supported.</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
@@ -276,7 +278,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/egmtm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egmtm/EGM-Downloader"><b>egmtm/EGM-Downloader</b></a><br><sub>Free, open source video and audio downloader for 1000+ sites. Native desktop apps for Windows, macOS and Linux, built o…</sub></td>
-<td align="right"><b>207</b></td>
+<td align="right"><b>208</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
@@ -504,6 +506,223 @@
 <td align="right">20</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/LuisMontejo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuisMontejo/REQPY"><b>LuisMontejo/REQPY</b></a><br><sub>A comprehensive Python module for spectral matching of earthquake records, supporting single-component, RotDnn, and PSD…</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">29</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/ajy0127.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajy0127/grc_portfolio"><b>ajy0127/grc&#95;portfolio</b></a><br><sub>This GRC Portfolio Hub is my initiative to empower GRC professionals in showcasing their practical AWS GRC engineering…</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">39</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/danysantiago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danysantiago/hilt-install-binding"><b>danysantiago/hilt-install-binding</b></a></td>
+<td align="right"><b>58</b></td>
+<td align="right">5</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/rebelinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebelinux/Veeam.Diagrammer"><b>rebelinux/Veeam.Diagrammer</b></a> <sub>archived</sub><br><sub>Veeam Diagrammer: A #powershell module to automatically generate Veeam Backup &amp; Replication resource topology diagrams…</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">7</td>
+<td>PowerShell</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/mattvv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattvv/angular-optimizely"><b>mattvv/angular-optimizely</b></a><br><sub>A/B Testing in Angular with Optmizely</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">8</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/doqmeat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doqmeat/doqmeat.com"><b>doqmeat/doqmeat.com</b></a><br><sub>repository of my personal website</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/oliuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliuz/teamwork"><b>oliuz/teamwork</b></a><br><sub>User to Team associations with invitation system for the Laravel Framework</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">10</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/Jaxelr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jaxelr/VueSimpleTemplate"><b>Jaxelr/VueSimpleTemplate</b></a> <sub>archived</sub><br><sub>A minimal dotnet template for Vuejs 3.X using Single File Component.</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">6</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/EnderOksam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EnderOksam/GSGW-Reader"><b>EnderOksam/GSGW-Reader</b></a><br><sub>Passion project for hosting and reading GSGW translations</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">28</td>
+<td>Svelte</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/emily883.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emily883/crafting-interpreter-es"><b>emily883/crafting-interpreter-es</b></a><br><sub>Libro Crafting Interpreter de Robert Nystrom traducido al español</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/rnegron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rnegron/dino-gb"><b>rnegron/dino-gb</b></a><br><sub>Game Boy port of Google Chrome&#39;s Dino browser game</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">1</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/jonahoffline.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonahoffline/filepreviews-ruby"><b>jonahoffline/filepreviews-ruby</b></a><br><sub>Ruby gem and Command-Line App for Filepreviews.io</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">9</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/bombillazo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bombillazo/python-lambda-monorepo"><b>bombillazo/python-lambda-monorepo</b></a><br><sub>A microservice monorepo example project using AWS Lambdas and Python</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">5</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/eecheve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eecheve/Gaussian-2-Blender"><b>eecheve/Gaussian-2-Blender</b></a><br><sub>Tool to convert &#39;.com&#39; Gaussian files into files supported by 3D rendering programs, such as Blender, Maya, and others.</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/PaulCapestany.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PaulCapestany/centos-haproxy-terraform"><b>PaulCapestany/centos-haproxy-terraform</b></a><br><sub>Example of simplified (automated) HAProxy load-balanced web server cluster deployment to AWS with Terraform</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">11</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/fyordan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fyordan/AndroidGaze"><b>fyordan/AndroidGaze</b></a><br><sub>Project for Smartphone Vision. Android app that tracks your gaze.</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">8</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/Superxwolf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Superxwolf/JavascriptCorePP"><b>Superxwolf/JavascriptCorePP</b></a><br><sub>JavaScriptCore++ - A simple C++ 17 wrapper for JavaScriptCore</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">3</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/SolAZDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SolAZDev/waydroid-eOS"><b>SolAZDev/waydroid-eOS</b></a><br><sub>eOS for Waydroid</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/Waasi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Waasi/text_2_sign"><b>Waasi/text&#95;2&#95;sign</b></a><br><sub>Text2Sign is a library to fetch the equivalent video for words in sign language.</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">4</td>
+<td>Elixir</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/larod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/larod/FileCopyDemo"><b>larod/FileCopyDemo</b></a><br><sub>FileCopyManager</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">2</td>
+<td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/vectorhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vectorhacker/goro"><b>vectorhacker/goro</b></a></td>
+<td align="right"><b>11</b></td>
+<td align="right">2</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/nemesis312.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nemesis312/OnePieceTCGEngCardList"><b>nemesis312/OnePieceTCGEngCardList</b></a></td>
+<td align="right"><b>10</b></td>
+<td align="right">3</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/albertchon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/albertchon/ERC-1178"><b>albertchon/ERC-1178</b></a></td>
+<td align="right"><b>9</b></td>
+<td align="right">7</td>
+<td>Solidity</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/armandojimenez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/armandojimenez/banking_app_flutter"><b>armandojimenez/banking&#95;app&#95;flutter</b></a></td>
+<td align="right"><b>9</b></td>
+<td align="right">4</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/jamesxv7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jamesxv7/embalses"><b>jamesxv7/embalses</b></a></td>
+<td align="right"><b>8</b></td>
+<td align="right">3</td>
+<td>Vue</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/MagdielM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MagdielM/GDLog"><b>MagdielM/GDLog</b></a></td>
+<td align="right"><b>8</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/np3ir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/np3ir/tiddl-elvigilante"><b>np3ir/tiddl-elvigilante</b></a></td>
+<td align="right"><b>8</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/aryxns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aryxns/NFT-for-youtube-frontend"><b>aryxns/NFT-for-youtube-frontend</b></a></td>
+<td align="right"><b>7</b></td>
+<td align="right">4</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/jonabox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonabox/CyberBattleSimWebUI"><b>jonabox/CyberBattleSimWebUI</b></a></td>
+<td align="right"><b>7</b></td>
+<td align="right">2</td>
+<td>Vue</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/adamb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adamb/opencv-samples"><b>adamb/opencv-samples</b></a></td>
+<td align="right"><b>6</b></td>
+<td align="right">3</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/dangermendez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dangermendez/JosefinSansExt"><b>dangermendez/JosefinSansExt</b></a></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -512,7 +731,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 77 stars; 69 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 6 stars; 149 attributed candidates are tracked.
+- 11 entries were carried over from the previous dataset and are pending revalidation.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

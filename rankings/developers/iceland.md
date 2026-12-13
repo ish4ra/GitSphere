@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **720** | 04 Dec 2026 | <a href="../../data/developers/IS.json">JSON</a> |
+| 🟡 Provisional | **720** | 05 Dec 2026 | <a href="../../data/developers/IS.json">JSON</a> |
 
 </div>
 
@@ -31,14 +31,14 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/jh3y"><img src="https://avatars.githubusercontent.com/u/842246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jh3y"><b>Jhey Tompkins</b></a><br><sub>&#64;jh3y</sub></td>
-<td align="right"><b>3,460</b></td>
+<td align="right"><b>3,459</b></td>
 <td align="right">145</td>
 <td><sub>Null Island</sub></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/asgeirtj"><img src="https://avatars.githubusercontent.com/u/27446620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asgeirtj"><b>Ásgeir Thor Johnson</b></a><br><sub>&#64;asgeirtj</sub></td>
-<td align="right"><b>2,465</b></td>
+<td align="right"><b>2,467</b></td>
 <td align="right">8</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -521,37 +521,37 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/Vanillayuri"><img src="https://avatars.githubusercontent.com/u/195929156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vanillayuri"><b>‘ V ANILLA Y a o I ‚ ට ̫ ට</b></a><br><sub>&#64;Vanillayuri</sub></td>
-<td align="right"><b>132</b></td>
+<td align="right"><b>133</b></td>
 <td align="right">4</td>
 <td><sub>Island, osc, forsaken area</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/Abbe98"><img src="https://avatars.githubusercontent.com/u/2631719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abbe98"><b>Albin Larsson</b></a><br><sub>&#64;Abbe98</sub></td>
-<td align="right"><b>131</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">161</td>
 <td><sub>Null island</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/baldurbjarnason"><img src="https://avatars.githubusercontent.com/u/1508412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baldurbjarnason"><b>Baldur Bjarnason</b></a><br><sub>&#64;baldurbjarnason</sub></td>
-<td align="right"><b>131</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">33</td>
 <td><sub>Hveragerði, Iceland</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/AngelsCloverr"><img src="https://avatars.githubusercontent.com/u/254310511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelsCloverr"><b>﹒ 𐙚┆ Zιρρყ . Mιησ┆໒꒱ ⸝⸝</b></a><br><sub>&#64;AngelsCloverr</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">6</td>
+<td><sub>✦ . Pjsk/vocaloid area • by the CRK area • isla…</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/osk"><img src="https://avatars.githubusercontent.com/u/115105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osk"><b>Ólafur Sverrir Kjartansson</b></a><br><sub>&#64;osk</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">32</td>
 <td><sub>Reykjavík, Iceland</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/AngelsCloverr"><img src="https://avatars.githubusercontent.com/u/254310511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelsCloverr"><b>﹒ 𐙚┆ Zιρρყ . Mιησ┆໒꒱ ⸝⸝</b></a><br><sub>&#64;AngelsCloverr</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">5</td>
-<td><sub>✦ . Pjsk/vocaloid area • by the CRK area • isla…</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -1864,45 +1864,45 @@
 </tr>
 <tr>
 <td align="right">264</td>
+<td><a href="https://github.com/nauzethc"><img src="https://avatars.githubusercontent.com/u/3968079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nauzethc"><b>Nauzet Hernández</b></a><br><sub>&#64;nauzethc</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">43</td>
+<td><sub>Canary Island</sub></td>
+</tr>
+<tr>
+<td align="right">265</td>
 <td><a href="https://github.com/gzur"><img src="https://avatars.githubusercontent.com/u/1550229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gzur"><b>Gissur</b></a><br><sub>&#64;gzur</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">39</td>
 <td><sub>Reykjavík, Iceland</sub></td>
 </tr>
 <tr>
-<td align="right">265</td>
+<td align="right">266</td>
 <td><a href="https://github.com/codehugger"><img src="https://avatars.githubusercontent.com/u/615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codehugger"><b>Bjarki Gudlaugsson</b></a><br><sub>&#64;codehugger</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">26</td>
 <td><sub>Iceland</sub></td>
 </tr>
 <tr>
-<td align="right">266</td>
+<td align="right">267</td>
 <td><a href="https://github.com/krummi"><img src="https://avatars.githubusercontent.com/u/331083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krummi"><b>Hrafn Eiríksson</b></a><br><sub>&#64;krummi</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">15</td>
 <td><sub>Reykjavik, Iceland</sub></td>
 </tr>
 <tr>
-<td align="right">267</td>
+<td align="right">268</td>
 <td><a href="https://github.com/TomWinder"><img src="https://avatars.githubusercontent.com/u/40000578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomWinder"><b>Tom Winder</b></a><br><sub>&#64;TomWinder</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">5</td>
 <td><sub>Reykjavík, Iceland</sub></td>
 </tr>
 <tr>
-<td align="right">268</td>
+<td align="right">269</td>
 <td><a href="https://github.com/baering"><img src="https://avatars.githubusercontent.com/u/6312838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baering"><b>Bæring Gunnar Steinþórsson</b></a><br><sub>&#64;baering</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">4</td>
 <td><sub>Iceland</sub></td>
-</tr>
-<tr>
-<td align="right">269</td>
-<td><a href="https://github.com/nauzethc"><img src="https://avatars.githubusercontent.com/u/3968079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nauzethc"><b>Nauzet Hernández</b></a><br><sub>&#64;nauzethc</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">0</td>
-<td><sub>Canary Island</sub></td>
 </tr>
 <tr>
 <td align="right">270</td>

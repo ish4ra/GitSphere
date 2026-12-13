@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **286** | 04 Dec 2026 | <a href="../../data/developers/LI.json">JSON</a> |
+| 🟡 Provisional | **286** | 05 Dec 2026 | <a href="../../data/developers/LI.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/mrmotchy"><img src="https://avatars.githubusercontent.com/u/72343164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrmotchy"><b>mr.motchy</b></a><br><sub>&#64;mrmotchy</sub></td>
-<td align="right"><b>336</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">40</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
@@ -128,52 +128,52 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/oscardvs"><img src="https://avatars.githubusercontent.com/u/59517821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscardvs"><b>Oscar Devos</b></a><br><sub>&#64;oscardvs</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">26</td>
+<td><sub>Liechtenstein</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/fabiankeller"><img src="https://avatars.githubusercontent.com/u/9975255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabiankeller"><b>Fabian Keller</b></a><br><sub>&#64;fabiankeller</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">19</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/anonymouslyanonymous1"><img src="https://avatars.githubusercontent.com/u/99310000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anonymouslyanonymous1"><b>Anonymously Anonymous</b></a><br><sub>&#64;anonymouslyanonymous1</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">11</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/PhilippHGerber"><img src="https://avatars.githubusercontent.com/u/6642798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhilippHGerber"><b>Philipp H. Gerber</b></a><br><sub>&#64;PhilippHGerber</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">21</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/michi-dev"><img src="https://avatars.githubusercontent.com/u/60227869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michi-dev"><b>Michael Schädler</b></a><br><sub>&#64;michi-dev</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">9</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/peterbeck"><img src="https://avatars.githubusercontent.com/u/561186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peterbeck"><b>Peter Beck</b></a><br><sub>&#64;peterbeck</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">45</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/IncredibleAaron"><img src="https://avatars.githubusercontent.com/u/13446113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IncredibleAaron"><b>Aaron</b></a><br><sub>&#64;IncredibleAaron</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">36</td>
 <td><sub>Vaduz</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/oscardvs"><img src="https://avatars.githubusercontent.com/u/59517821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscardvs"><b>Oscar Devos</b></a><br><sub>&#64;oscardvs</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">26</td>
-<td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>

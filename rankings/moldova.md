@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **86** | 10 Dec 2026 | <a href="../data/MD.json">JSON</a> |
+| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
 
@@ -39,14 +39,14 @@
 <td align="right">3</td>
 <td><img src="https://github.com/vmihailenco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vmihailenco/msgpack"><b>vmihailenco/msgpack</b></a><br><sub>msgpack.org&#91;Go&#93; MessagePack encoding for Golang</sub></td>
 <td align="right"><b>2,675</b></td>
-<td align="right">270</td>
+<td align="right">271</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Rudolf-Barbu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rudolf-Barbu/Ward"><b>Rudolf-Barbu/Ward</b></a><br><sub>Server dashboard that enables you to monitor and track the status of your server.</sub></td>
 <td align="right"><b>2,308</b></td>
-<td align="right">219</td>
+<td align="right">218</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/CyberShadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberShadow/aconfmgr"><b>CyberShadow/aconfmgr</b></a><br><sub>A configuration manager for Arch Linux</sub></td>
-<td align="right"><b>1,693</b></td>
+<td align="right"><b>1,692</b></td>
 <td align="right">49</td>
 <td>Shell</td>
 </tr>
@@ -623,6 +623,104 @@
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/johnsmithm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnsmithm/handwritten-tf-1.0"><b>johnsmithm/handwritten-tf-1.0</b></a><br><sub>Handwritten recognition with slice+cnn+lstm/multidimentional lstm/cnn+lstm</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">38</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/vmihailenco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vmihailenco/go-cache-benchmark"><b>vmihailenco/go-cache-benchmark</b></a><br><sub>Cache benchmark for Golang</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">14</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/0xbj"><b>face-hh/0xbj</b></a></td>
+<td align="right"><b>74</b></td>
+<td align="right">7</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/egor-n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egor-n/gunnner"><b>egor-n/gunnner</b></a><br><sub>A handy Dribbble client for Android.</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">9</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/Borutsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Borutsky/neumorphism-android"><b>Borutsky/neumorphism-android</b></a><br><sub>Neumorphic components for Android</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">11</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/Aragas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aragas/Bannerlord.MBOptionScreen"><b>Aragas/Bannerlord.MBOptionScreen</b></a><br><sub>Mod Configuration Menu. A Module for easy Setting integration. Documentation available.</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">18</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/vfarafonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarafonov/idea-intent-sender-plugin"><b>vfarafonov/idea-intent-sender-plugin</b></a><br><sub>Idea/AndroidStudio plugin for common operation that typically performed via adb shell</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">4</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/Smekalisty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smekalisty/JustWebRTC"><b>Smekalisty/JustWebRTC</b></a><br><sub>WebRTC without signaling server for Android</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">6</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/mxm-mrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxm-mrz/backend_failure_lab"><b>mxm-mrz/backend&#95;failure&#95;lab</b></a><br><sub>Learn backend engineering through real production failure cases.</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">12</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/texpert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/texpert/shrine-lambda"><b>texpert/shrine-lambda</b></a> <sub>archived</sub><br><sub>AWS Lambda integration for Shrine File Attachment toolkit for Ruby applications</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">0</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/jadenpeek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jadenpeek/ProcessX"><b>jadenpeek/ProcessX</b></a></td>
+<td align="right"><b>19</b></td>
+<td align="right">5</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/kron4eg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kron4eg/django-localize"><b>kron4eg/django-localize</b></a><br><sub>localize URLs (and reverse URLs) (app is no more maintable, please use django-localeurl)</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/evisoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evisoft/council"><b>evisoft/council</b></a></td>
+<td align="right"><b>17</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/Ernest96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ernest96/Network_Programming_Course"><b>Ernest96/Network&#95;Programming&#95;Course</b></a><br><sub>Network Programming Course code examples</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
 </tbody>
 </table>
 
@@ -631,8 +729,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 77 stars; 86 attributed candidates are tracked.
-- **Location discovery:** term 0 of 84 in round 1.
+- **Cutoff:** the last listed repository has 17 stars; 150 attributed candidates are tracked.
+- 150 multi-repository owners are queued for expansion.
+- **Location discovery:** term 0 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

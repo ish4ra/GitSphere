@@ -14,19 +14,75 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| ⚪ No attributable results | **0** | — | <a href="../data/CC.json">JSON</a> |
+| 🟡 Provisional | **7** | — | <a href="../data/CC.json">JSON</a> |
+
+> **Not yet re-verified.** 7 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
-> Discovery finished without finding any public GitHub profile whose location attributes unambiguously to this country. GitSphere does not fabricate or guess results.
+<table>
+<thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
+<tbody>
+<tr>
+<td align="right">1</td>
+<td><img src="https://github.com/rohwid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohwid/auto-nvidia-cuda-driver"><b>rohwid/auto-nvidia-cuda-driver</b></a></td>
+<td align="right"><b>6</b></td>
+<td align="right">3</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td><img src="https://github.com/Justct.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Justct/justct.github.io"><b>Justct/justct.github.io</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td><img src="https://github.com/ImminentDisasterTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ImminentDisasterTeam/gmtk-jam-2021-project"><b>ImminentDisasterTeam/gmtk-jam-2021-project</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td><img src="https://github.com/zklaunch-app.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zklaunch-app/data-handler"><b>zklaunch-app/data-handler</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/defiocean-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/defiocean-io/bell-platforms"><b>defiocean-io/bell-platforms</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><img src="https://github.com/epichelloguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epichelloguy/deepjazz"><b>epichelloguy/deepjazz</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/funproxy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/funproxy/Documents"><b>funproxy/Documents</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** No attributable results. 
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has — stars; 0 attributed candidates are tracked.
-- 3 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 7 attributed candidates are tracked.
+- 7 entries were carried over from the previous dataset and are pending revalidation.
+- 8 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 11 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

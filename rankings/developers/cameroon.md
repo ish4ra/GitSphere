@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **515** | 04 Dec 2026 | <a href="../../data/developers/CM.json">JSON</a> |
+| 🟡 Provisional | **515** | 05 Dec 2026 | <a href="../../data/developers/CM.json">JSON</a> |
 
 </div>
 
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/djonmaila"><img src="https://avatars.githubusercontent.com/u/165961723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djonmaila"><b>DJONMAILA PYTHAGORE</b></a><br><sub>&#64;djonmaila</sub></td>
-<td align="right"><b>487</b></td>
+<td align="right"><b>499</b></td>
 <td align="right">14</td>
 <td><sub>Cameroon</sub></td>
 </tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/xSavitar"><img src="https://avatars.githubusercontent.com/u/4872561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xSavitar"><b>Derick Alangi</b></a><br><sub>&#64;xSavitar</sub></td>
-<td align="right"><b>223</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">26</td>
 <td><sub>Buea, Cameroon</sub></td>
 </tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/BorisGautier"><img src="https://avatars.githubusercontent.com/u/26621264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BorisGautier"><b>Boris Gautier</b></a><br><sub>&#64;BorisGautier</sub></td>
-<td align="right"><b>134</b></td>
+<td align="right"><b>133</b></td>
 <td align="right">63</td>
 <td><sub>Douala,Cameroun</sub></td>
 </tr>
@@ -338,17 +338,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/Starland9"><img src="https://avatars.githubusercontent.com/u/86841267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Starland9"><b>Landry Simo</b></a><br><sub>&#64;Starland9</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">148</td>
-<td><sub>Douala, Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/Awambeng"><img src="https://avatars.githubusercontent.com/u/114798938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awambeng"><b>Awambeng</b></a><br><sub>&#64;Awambeng</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">76</td>
 <td><sub>West, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/Starland9"><img src="https://avatars.githubusercontent.com/u/86841267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Starland9"><b>Landry Simo</b></a><br><sub>&#64;Starland9</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">148</td>
+<td><sub>Douala, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -1829,7 +1829,7 @@
 </tr>
 <tr>
 <td align="right">259</td>
-<td><a href="https://github.com/Karidivine"><img src="https://avatars.githubusercontent.com/u/146670060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karidivine"><b>karidivine65&#64;gmail.com</b></a><br><sub>&#64;Karidivine</sub></td>
+<td><a href="https://github.com/Karidivine"><img src="https://avatars.githubusercontent.com/u/146670060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karidivine"><b>&#91;email&#93;</b></a><br><sub>&#64;Karidivine</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Bafoussam Cameroon</sub></td>

@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/ArnasDon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArnasDon/wacrm"><b>ArnasDon/wacrm</b></a><br><sub>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations.…</sub></td>
-<td align="right"><b>4,131</b></td>
-<td align="right">7,762</td>
+<td align="right"><b>4,599</b></td>
+<td align="right">7,935</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -52,14 +52,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/epicmaxco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epicmaxco/vuestic-ui"><b>epicmaxco/vuestic-ui</b></a><br><sub>Vuestic UI is an open-source Vue 3 component library designed for rapid development, easy maintenance, and high accessi…</sub></td>
-<td align="right"><b>3,747</b></td>
+<td align="right"><b>3,748</b></td>
 <td align="right">351</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/viliusle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viliusle/miniPaint"><b>viliusle/miniPaint</b></a><br><sub>online image editor</sub></td>
-<td align="right"><b>3,512</b></td>
+<td align="right"><b>3,515</b></td>
 <td align="right">821</td>
 <td>JavaScript</td>
 </tr>
@@ -67,21 +67,21 @@
 <td align="right">7</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/UnityGaussianSplatting"><b>aras-p/UnityGaussianSplatting</b></a><br><sub>Gaussian Splatting visualization for Unity</sub></td>
 <td align="right"><b>3,490</b></td>
-<td align="right">489</td>
+<td align="right">490</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/justinas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justinas/alice"><b>justinas/alice</b></a><br><sub>Painless middleware chaining for Go</sub></td>
-<td align="right"><b>3,378</b></td>
+<td align="right"><b>3,379</b></td>
 <td align="right">150</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/supercorp-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/supercorp-ai/supergateway"><b>supercorp-ai/supergateway</b></a><br><sub>Run MCP stdio servers over HTTP streamable, SSE and SSE over stdio. AI gateway.</sub></td>
-<td align="right"><b>3,038</b></td>
-<td align="right">275</td>
+<td align="right"><b>3,057</b></td>
+<td align="right">280</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -94,8 +94,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/LiveHelperChat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LiveHelperChat/livehelperchat"><b>LiveHelperChat/livehelperchat</b></a><br><sub>Live Helper Chat - live support for your website. Featuring web and mobile apps, Voice &amp; Video &amp; ScreenShare. Supports…</sub></td>
-<td align="right"><b>2,260</b></td>
-<td align="right">743</td>
+<td align="right"><b>2,261</b></td>
+<td align="right">744</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rkkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rkkr/simple-keyboard"><b>rkkr/simple-keyboard</b></a></td>
-<td align="right"><b>1,627</b></td>
+<td align="right"><b>1,629</b></td>
 <td align="right">375</td>
 <td>Java</td>
 </tr>
@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/norkunas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/norkunas/youtube-dl-php"><b>norkunas/youtube-dl-php</b></a><br><sub>A PHP wrapper for youtube-dl or yt-dlp.</sub></td>
-<td align="right"><b>508</b></td>
+<td align="right"><b>507</b></td>
 <td align="right">154</td>
 <td>PHP</td>
 </tr>
@@ -459,7 +459,7 @@
 <td align="right">63</td>
 <td><img src="https://github.com/erkexzcx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erkexzcx/stoppropaganda"><b>erkexzcx/stoppropaganda</b></a> <sub>archived</sub><br><sub>A special DOS application to stop pro-Russian aggression websites. Support Ukraine!</sub></td>
 <td align="right"><b>439</b></td>
-<td align="right">64</td>
+<td align="right">62</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 293 stars; 150 attributed candidates are tracked.
-- 76 multi-repository owners are queued for expansion.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

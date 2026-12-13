@@ -14,7 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **53** | 10 Dec 2026 | <a href="../data/JM.json">JSON</a> |
+| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/JM.json">JSON</a> |
+
+> **Not yet re-verified.** 25 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -31,8 +33,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/ntfargo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntfargo/Relapse-Exploit"><b>ntfargo/Relapse-Exploit</b></a> <sub>archived</sub><br><sub>Exploit chain for PS5 7.00 - 13.60</sub></td>
-<td align="right"><b>2,757</b></td>
-<td align="right">658</td>
+<td align="right"><b>2,756</b></td>
+<td align="right">659</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -59,7 +61,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/WorldEdit-BE"><b>SIsilicon/WorldEdit-BE</b></a><br><sub>A Minecraft Bedrock addon port of the famous WorldEdit mod for Minecraft: Java Edition.</sub></td>
-<td align="right"><b>437</b></td>
+<td align="right"><b>436</b></td>
 <td align="right">62</td>
 <td>TypeScript</td>
 </tr>
@@ -392,6 +394,335 @@
 <td align="right">24</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/JasonHinds13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JasonHinds13/hackable"><b>JasonHinds13/hackable</b></a><br><sub>A python flask app that is purposefully vulnerable to SQL injection and XSS attacks. To be used for demonstrating attac…</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">63</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/alexstewartja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexstewartja/laravel-attribute-observer"><b>alexstewartja/laravel-attribute-observer</b></a><br><sub>Observe (and react to) attribute changes made on Eloquent models.</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">7</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/NyronW.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NyronW/MinimalEndpoints"><b>NyronW/MinimalEndpoints</b></a><br><sub>A light weight abstraction over ASP.NET minimal API</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">3</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/IceDragon200.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IceDragon200/oui-blendish"><b>IceDragon200/oui-blendish</b></a><br><sub>Fork of the duangle/oui-blendish, with a few fixes</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">7</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/VektorTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VektorTech/jones-store"><b>VektorTech/jones-store</b></a><br><sub>An e-commerce application for purchasing Nike Jordan Ones — Built with Next.js &amp; Typescript.</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">16</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/Fortnite-API.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fortnite-API/py-wrapper"><b>Fortnite-API/py-wrapper</b></a><br><sub>Python implementation for https://fortnite-api.com</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">16</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/JavonDavis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JavonDavis/Android-View-Controller"><b>JavonDavis/Android-View-Controller</b></a><br><sub>An Android library for changing views through animations.</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">7</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/jondoescoding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jondoescoding/awesome-ai-agents"><b>jondoescoding/awesome-ai-agents</b></a><br><sub>A collection of awesome web2 and web3 AI agents and workflows using OpenAI compatible LLMs.</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/dons20.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dons20/steam-review-editor"><b>dons20/steam-review-editor</b></a><br><sub>Easily create, format and preview your Steam reviews in real-time</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">7</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/marcamillion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcamillion/craigslist-ruby-crawler"><b>marcamillion/craigslist-ruby-crawler</b></a><br><sub>Ruby Crawler that crawls Craigslist for specific keywords and returns HTML output with a list of links</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">11</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/W-A-James.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/W-A-James/cellular"><b>W-A-James/cellular</b></a><br><sub>A simple command-line tool that generates gif images and animations from elementary cellular automata</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">1</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/chenshuiluke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chenshuiluke/jresume"><b>chenshuiluke/jresume</b></a><br><sub>A simple program that uses JSON to generate web resumes.</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">11</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/frazras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frazras/contentscribe"><b>frazras/contentscribe</b></a><br><sub>Interactive AI Content Creation platform</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">6</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/JamarTG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JamarTG/litrainer"><b>JamarTG/litrainer</b></a><br><sub>Open-source tool using Chess.com’s error classification to correct Lichess game mistakes</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/Kode4Hue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kode4Hue/Plugin.Maui.TvDPad"><b>Kode4Hue/Plugin.Maui.TvDPad</b></a></td>
+<td align="right"><b>21</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/NickgotGitHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NickgotGitHub/notebooklm-watermark-remover"><b>NickgotGitHub/notebooklm-watermark-remover</b></a></td>
+<td align="right"><b>20</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/tunecrew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tunecrew/apc40-mode"><b>tunecrew/apc40-mode</b></a><br><sub>A utility to switch firmware modes on the Akai APC40</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">3</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/harry-sm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harry-sm/BittrexRx"><b>harry-sm/BittrexRx</b></a><br><sub>BittrexRx is a rxjs node wrapper for the Bittrex Api</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/m-oniqu3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-oniqu3/bookmark-app"><b>m-oniqu3/bookmark-app</b></a><br><sub>Your online bookshelf. Keep track of the books you&#39;ve read and the books you want to read. Bookmark is a bookmarking ap…</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">2</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/jasminetracey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasminetracey/lara8auth"><b>jasminetracey/lara8auth</b></a><br><sub>This is a simple auth starter setup for laravel 8 projects using bootstrap and laravel fortify</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">5</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/mdennis10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mdennis10/EasyLite-Orm"><b>mdennis10/EasyLite-Orm</b></a><br><sub>A simple android orm</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">5</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/shamar-morrison.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shamar-morrison/suburbia-skate"><b>shamar-morrison/suburbia-skate</b></a></td>
+<td align="right"><b>11</b></td>
+<td align="right">4</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/iCosmosNeuroverse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iCosmosNeuroverse/Cryptosynth"><b>iCosmosNeuroverse/Cryptosynth</b></a></td>
+<td align="right"><b>11</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/dimitriharding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimitriharding/supacoin"><b>dimitriharding/supacoin</b></a><br><sub>A Web3 project that&#39;s supported by Supabase storage and database.⚡️🪙⚡️</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/AnthonyLatty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnthonyLatty/Covid19.Forms"><b>AnthonyLatty/Covid19.Forms</b></a></td>
+<td align="right"><b>10</b></td>
+<td align="right">4</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/Berks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Berks/python_erc"><b>Berks/python&#95;erc</b></a></td>
+<td align="right"><b>10</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/jordan-barrett-jm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jordan-barrett-jm/ollama-tts-assistant"><b>jordan-barrett-jm/ollama-tts-assistant</b></a></td>
+<td align="right"><b>10</b></td>
+<td align="right">1</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/ettalin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ettalin/life-structure"><b>ettalin/life-structure</b></a></td>
+<td align="right"><b>10</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/skillbobby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skillbobby/Spiggle-Form-Builder-Core"><b>skillbobby/Spiggle-Form-Builder-Core</b></a></td>
+<td align="right"><b>9</b></td>
+<td align="right">2</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/Teino1978-Corp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Teino1978-Corp/Teino1978-Corp-High-Frequency-Trading-Model-with-IB"><b>Teino1978-Corp/Teino1978-Corp-High-Frequency-Trading-Model-with-IB</b></a></td>
+<td align="right"><b>9</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/chadstewart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chadstewart/ts-node-executable-article-example"><b>chadstewart/ts-node-executable-article-example</b></a></td>
+<td align="right"><b>9</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/heyjordn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyjordn/gatsby-slide-example"><b>heyjordn/gatsby-slide-example</b></a></td>
+<td align="right"><b>9</b></td>
+<td align="right">1</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/pigeonflight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pigeonflight/web2py-unpacker"><b>pigeonflight/web2py-unpacker</b></a></td>
+<td align="right"><b>9</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/sdclarkelab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdclarkelab/jamstockex-api"><b>sdclarkelab/jamstockex-api</b></a></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/kareypowell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kareypowell/CakePHP-InPlace-Editing"><b>kareypowell/CakePHP-InPlace-Editing</b></a></td>
+<td align="right"><b>8</b></td>
+<td align="right">6</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/b4oshany.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/b4oshany/fabric-annotator"><b>b4oshany/fabric-annotator</b></a></td>
+<td align="right"><b>8</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/RizPur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RizPur/LucidLogs"><b>RizPur/LucidLogs</b></a></td>
+<td align="right"><b>8</b></td>
+<td align="right">2</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/Rickodesea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rickodesea/ValgrindSuppression"><b>Rickodesea/ValgrindSuppression</b></a> <sub>archived</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">1</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/taslangraham.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/taslangraham/tode-cli"><b>taslangraham/tode-cli</b></a></td>
+<td align="right"><b>8</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/helium876.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/helium876/ThymeTable"><b>helium876/ThymeTable</b></a> <sub>archived</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">6</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/kharysharpe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kharysharpe/wpsaaskit"><b>kharysharpe/wpsaaskit</b></a> <sub>archived</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">6</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/raheem81kg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raheem81kg/docsurf"><b>raheem81kg/docsurf</b></a></td>
+<td align="right"><b>7</b></td>
+<td align="right">6</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/shawn-grant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shawn-grant/caribbean-microsoft-internship"><b>shawn-grant/caribbean-microsoft-internship</b></a></td>
+<td align="right"><b>7</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/Alexcmad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alexcmad/virtual-assistant"><b>Alexcmad/virtual-assistant</b></a></td>
+<td align="right"><b>7</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/dev-murphy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dev-murphy/formjam"><b>dev-murphy/formjam</b></a></td>
+<td align="right"><b>7</b></td>
+<td align="right">1</td>
+<td>Vue</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/yerodin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yerodin/bfuzz"><b>yerodin/bfuzz</b></a></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/Rift3000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rift3000/Jamaican-Portfolio"><b>Rift3000/Jamaican-Portfolio</b></a></td>
+<td align="right"><b>6</b></td>
+<td align="right">5</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -400,7 +731,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 77 stars; 53 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
+- 25 entries were carried over from the previous dataset and are pending revalidation.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

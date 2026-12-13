@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/amir1376.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amir1376/ab-download-manager"><b>amir1376/ab-download-manager</b></a><br><sub>A Download Manager that speeds up your downloads</sub></td>
-<td align="right"><b>19,827</b></td>
-<td align="right">1,056</td>
+<td align="right"><b>19,850</b></td>
+<td align="right">1,057</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -52,28 +52,28 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/IRNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNova/NovaWorker"><b>IRNova/NovaWorker</b></a><br><sub>Nova — A self-hosted Cloudflare Worker proxy with a web panel, subscription management, and Telegram bot integration.</sub></td>
-<td align="right"><b>3,466</b></td>
-<td align="right">843</td>
+<td align="right"><b>3,471</b></td>
+<td align="right">845</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Hameds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hameds/APIs-made-in-Iran"><b>Hameds/APIs-made-in-Iran</b></a><br><sub>A list of APIs from Iran</sub></td>
-<td align="right"><b>2,173</b></td>
+<td align="right"><b>2,172</b></td>
 <td align="right">227</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/The404Hacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/The404Hacking/AndroRAT"><b>The404Hacking/AndroRAT</b></a><br><sub>AndroRAT &#124; Remote Administrator Tool for Android OS Hacking</sub></td>
-<td align="right"><b>1,768</b></td>
-<td align="right">391</td>
+<td align="right"><b>1,771</b></td>
+<td align="right">394</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/bezzad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bezzad/Downloader"><b>bezzad/Downloader</b></a><br><sub>Fast, cross-platform and reliable multipart downloader with asynchronous progress events for .NET applications.</sub></td>
-<td align="right"><b>1,734</b></td>
+<td align="right"><b>1,735</b></td>
 <td align="right">253</td>
 <td>C#</td>
 </tr>
@@ -423,8 +423,8 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/Incognito-Coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Incognito-Coder/tx-ui"><b>Incognito-Coder/tx-ui</b></a><br><sub>Advanced Xray Panel Support Multi Protocols and External Nodes</sub></td>
-<td align="right"><b>505</b></td>
-<td align="right">93</td>
+<td align="right"><b>502</b></td>
+<td align="right">91</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -451,44 +451,44 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/Dashboard-Design.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dashboard-Design/Power-BI-Design-Files"><b>Dashboard-Design/Power-BI-Design-Files</b></a><br><sub>A library of Power BI dashboards, design files, datasets, and visualization resources. Learn dashboard design, explore…</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>467</b></td>
 <td align="right">134</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/AzadNetCH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzadNetCH/Clash"><b>AzadNetCH/Clash</b></a><br><sub>Free ShadowSocks &amp; V2ray Config</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>464</b></td>
 <td align="right">56</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">64</td>
+<td><img src="https://github.com/mnwato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mnwato/tradingview-scraper"><b>mnwato/tradingview-scraper</b></a><br><sub>This is a tool to scrape everything on https://tradingview.com &lt;Thank to contributers&gt;</sub></td>
+<td align="right"><b>462</b></td>
+<td align="right">105</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/a-shygun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-shygun/Terrascope"><b>a-shygun/Terrascope</b></a><br><sub>Braille-rendered terminal world map with live weather, aircraft, earthquakes, and day/night layers.</sub></td>
 <td align="right"><b>462</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
-<td><img src="https://github.com/mnwato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mnwato/tradingview-scraper"><b>mnwato/tradingview-scraper</b></a><br><sub>This is a tool to scrape everything on https://tradingview.com &lt;Thank to contributers&gt;</sub></td>
-<td align="right"><b>459</b></td>
-<td align="right">105</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">66</td>
-<td><img src="https://github.com/ultrasecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultrasecurity/TeleKiller"><b>ultrasecurity/TeleKiller</b></a> <sub>archived</sub><br><sub>A Tools Session Hijacking And Stealer Local Passcode Telegram Windows</sub></td>
+<td><img src="https://github.com/ErfanRht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ErfanRht/MovieLab"><b>ErfanRht/MovieLab</b></a><br><sub>An open source movie tracker and movie finder.</sub></td>
 <td align="right"><b>457</b></td>
 <td align="right">103</td>
-<td>Python</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/ErfanRht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ErfanRht/MovieLab"><b>ErfanRht/MovieLab</b></a><br><sub>An open source movie tracker and movie finder.</sub></td>
-<td align="right"><b>456</b></td>
-<td align="right">103</td>
-<td>Dart</td>
+<td><img src="https://github.com/ultrasecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultrasecurity/TeleKiller"><b>ultrasecurity/TeleKiller</b></a> <sub>archived</sub><br><sub>A Tools Session Hijacking And Stealer Local Passcode Telegram Windows</sub></td>
+<td align="right"><b>457</b></td>
+<td align="right">102</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -506,43 +506,43 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/mmnaderi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmnaderi/antigravity-rtl"><b>mmnaderi/antigravity-rtl</b></a><br><sub>Smart RTL (Right-to-Left) UI patcher for Antigravity &amp; Antigravity IDE with Persian, Arabic, and Hebrew typography supp…</sub></td>
+<td align="right"><b>450</b></td>
+<td align="right">23</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/GoFarsi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoFarsi/book"><b>GoFarsi/book</b></a><br><sub>کتاب آزاد (آنلاین/آفلاین) زبان برنامهنویسی گو فارسی</sub></td>
 <td align="right"><b>448</b></td>
 <td align="right">113</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/MatrixTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatrixTM/OutlookGen"><b>MatrixTM/OutlookGen</b></a><br><sub>✨ Outlook Account Generator Written in Python ✨</sub></td>
 <td align="right"><b>444</b></td>
 <td align="right">96</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/mehdi-fathi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mehdi-fathi/eloquent-filter"><b>mehdi-fathi/eloquent-filter</b></a><br><sub>Eloquent Filter is a package for filter data of models by the query strings. Easy to use and fully dynamic.</sub></td>
 <td align="right"><b>444</b></td>
 <td align="right">41</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">73</td>
-<td><img src="https://github.com/mmnaderi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmnaderi/antigravity-rtl"><b>mmnaderi/antigravity-rtl</b></a><br><sub>Smart RTL (Right-to-Left) UI patcher for Antigravity &amp; Antigravity IDE with Persian, Arabic, and Hebrew typography supp…</sub></td>
-<td align="right"><b>444</b></td>
-<td align="right">23</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">74</td>
 <td><img src="https://github.com/saeedmasoudie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saeedmasoudie/pywarp"><b>saeedmasoudie/pywarp</b></a><br><sub>Pywarp is a powerful replacement for the official Cloudflare WARP app, offering an intuitive UI and extended options, i…</sub></td>
 <td align="right"><b>432</b></td>
-<td align="right">36</td>
+<td align="right">35</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/maktoobgar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maktoobgar/scene_manager"><b>maktoobgar/scene&#95;manager</b></a><br><sub>A tool to manage, organize and ease transitions between different scenes.</sub></td>
-<td align="right"><b>432</b></td>
+<td align="right"><b>431</b></td>
 <td align="right">21</td>
 <td>GDScript</td>
 </tr>
@@ -557,7 +557,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/B3hnamR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B3hnamR/XHTTPRelayECO"><b>B3hnamR/XHTTPRelayECO</b></a><br><sub>Low-overhead hardened XHTTP relay on Vercel Node runtime</sub></td>
 <td align="right"><b>414</b></td>
-<td align="right">202</td>
+<td align="right">201</td>
 <td>PowerShell</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 351 stars; 150 attributed candidates are tracked.
-- 96 multi-repository owners are queued for expansion.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

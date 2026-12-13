@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **350** | 04 Dec 2026 | <a href="../../data/developers/BN.json">JSON</a> |
+| 🟡 Provisional | **350** | 05 Dec 2026 | <a href="../../data/developers/BN.json">JSON</a> |
 
 </div>
 
@@ -1885,7 +1885,7 @@
 </tr>
 <tr>
 <td align="right">267</td>
-<td><a href="https://github.com/unjust26"><img src="https://avatars.githubusercontent.com/u/248025272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unjust26"><b>iqbalhisyam&#64;digitalsage.agency</b></a><br><sub>&#64;unjust26</sub></td>
+<td><a href="https://github.com/unjust26"><img src="https://avatars.githubusercontent.com/u/248025272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unjust26"><b>&#91;email&#93;</b></a><br><sub>&#64;unjust26</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Brunei</sub></td>

@@ -14,7 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **91** | 10 Dec 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/EC.json">JSON</a> |
+
+> **Not yet re-verified.** 1 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -24,29 +26,29 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/eythaann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eythaann/Seelen-UI"><b>eythaann/Seelen-UI</b></a><br><sub>The Fully Customizable Desktop Environment for Windows 10/11.</sub></td>
-<td align="right"><b>18,924</b></td>
-<td align="right">712</td>
+<td align="right"><b>18,947</b></td>
+<td align="right">715</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/kiosk-satellite"><b>jxlarrea/kiosk-satellite</b></a><br><sub>Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the gro…</sub></td>
-<td align="right"><b>3,342</b></td>
-<td align="right">112</td>
+<td align="right"><b>3,386</b></td>
+<td align="right">113</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Carlos487.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Carlos487/awesome-wpf"><b>Carlos487/awesome-wpf</b></a><br><sub>A collection of awesome WPF resources, libraries and UI controls.</sub></td>
-<td align="right"><b>2,176</b></td>
+<td align="right"><b>2,177</b></td>
 <td align="right">210</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/bayasdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bayasdev/envycontrol"><b>bayasdev/envycontrol</b></a> <sub>archived</sub><br><sub>Easy GPU switching for Nvidia Optimus laptops under Linux</sub></td>
-<td align="right"><b>1,876</b></td>
-<td align="right">117</td>
+<td align="right"><b>1,875</b></td>
+<td align="right">116</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -241,7 +243,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/CondorCoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CondorCoders/github-readme-profile"><b>CondorCoders/github-readme-profile</b></a></td>
-<td align="right"><b>231</b></td>
+<td align="right"><b>229</b></td>
 <td align="right">19</td>
 <td>—</td>
 </tr>
@@ -277,7 +279,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/Andiveli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andiveli/wptui"><b>Andiveli/wptui</b></a><br><sub>Keyboard-driven WhatsApp client for the terminal (Rust/Ratatui + Go/whatsmeow)</sub></td>
 <td align="right"><b>209</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -290,8 +292,8 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/mikehardy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikehardy/react-native-update-apk"><b>mikehardy/react-native-update-apk</b></a><br><sub>Update apk from non-play store servers, and update ios from app store in React Native.</sub></td>
-<td align="right"><b>204</b></td>
-<td align="right">62</td>
+<td align="right"><b>205</b></td>
+<td align="right">65</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -613,7 +615,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-show-camera"><b>jxlarrea/lineageos-echo-show-camera</b></a> <sub>archived</sub><br><sub>Full camera and bluetooth enablement for LineageOS 18.1 on the Amazon Echo Show 5 (1st/2nd gen) and Echo Show 8 (1st ge…</sub></td>
 <td align="right"><b>87</b></td>
-<td align="right">5</td>
+<td align="right">4</td>
 <td>C</td>
 </tr>
 <tr>
@@ -627,7 +629,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/BlassGO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlassGO/Android-FlagSecure-Disabler"><b>BlassGO/Android-FlagSecure-Disabler</b></a><br><sub>Magisk - KSU module to disable FLAG&#95;SECURE and Screenshot Observer of any Android device</sub></td>
 <td align="right"><b>86</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -658,6 +660,69 @@
 <td align="right">1</td>
 <td>Makefile</td>
 </tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/Davichobits.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davichobits/Challenge-31-social-media-dashboard-with-theme-switcher"><b>Davichobits/Challenge-31-social-media-dashboard-with-theme-switcher</b></a><br><sub>Social media dashboard with theme switcher using React and Tailwind</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/monster555.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/monster555/flutter_elastic_list_view"><b>monster555/flutter&#95;elastic&#95;list&#95;view</b></a><br><sub>A Flutter package providing elastic scrolling effect in ListView.builder with enhanced functionality and customization.</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">9</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/elkuku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elkuku/EasyCreator"><b>elkuku/EasyCreator</b></a> <sub>archived</sub><br><sub>EasyCreator helps creating extensions for the Joomla! CMS</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">20</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/Alcatraz2033.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alcatraz2033/Phone-dox"><b>Alcatraz2033/Phone-dox</b></a><br><sub>Doxea información pública de un número de teléfono</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/vasanza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasanza/MSI-VHDL"><b>vasanza/MSI-VHDL</b></a></td>
+<td align="right"><b>23</b></td>
+<td align="right">3</td>
+<td>VHDL</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/cromewar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cromewar/DAO-Full-Stack"><b>cromewar/DAO-Full-Stack</b></a><br><sub>A full Stack DAO using the standards of the industry and building a fully functional frontend.</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">23</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/karlavdelgadof.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karlavdelgadof/ToDo-list-app"><b>karlavdelgadof/ToDo-list-app</b></a><br><sub>A simple HTML list of To Do tasks built using webpack, JS ES6 and CSS. This app allows users to add and delete tasks to…</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/Danii2020.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Danii2020/whisper-python-assistant"><b>Danii2020/whisper-python-assistant</b></a><br><sub>This is the repository for the Whisper Python virtual assistant series of videos</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">5</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/devrchancay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devrchancay/gatsby-starter-tailpress"><b>devrchancay/gatsby-starter-tailpress</b></a></td>
+<td align="right"><b>9</b></td>
+<td align="right">1</td>
+<td>CSS</td>
+</tr>
 </tbody>
 </table>
 
@@ -666,7 +731,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 77 stars; 91 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 9 stars; 150 attributed candidates are tracked.
+- 1 entries were carried over from the previous dataset and are pending revalidation.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

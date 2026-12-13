@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/json-schema-faker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/json-schema-faker/json-schema-faker"><b>json-schema-faker/json-schema-faker</b></a><br><sub>JSON-Schema + fake data generators</sub></td>
-<td align="right"><b>3,449</b></td>
+<td align="right"><b>3,450</b></td>
 <td align="right">342</td>
 <td>JavaScript</td>
 </tr>
@@ -109,20 +109,20 @@
 <td align="right">13</td>
 <td><img src="https://github.com/AdrMXR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrMXR/KitHack"><b>AdrMXR/KitHack</b></a><br><sub>Hacking tools pack &amp; backdoors generator.</sub></td>
 <td align="right"><b>2,118</b></td>
-<td align="right">267</td>
+<td align="right">266</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Sweet"><b>EliverLara/Sweet</b></a><br><sub>A beautiful theme with neon vibes for GNOME</sub></td>
-<td align="right"><b>1,718</b></td>
-<td align="right">103</td>
+<td align="right"><b>1,719</b></td>
+<td align="right">104</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/sstephenson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sstephenson/eco"><b>sstephenson/eco</b></a> <sub>archived</sub><br><sub>Embedded CoffeeScript templates</sub></td>
-<td align="right"><b>1,692</b></td>
+<td align="right"><b>1,691</b></td>
 <td align="right">68</td>
 <td>CoffeeScript</td>
 </tr>
@@ -389,7 +389,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/andresaraujo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andresaraujo/timeago.dart"><b>andresaraujo/timeago.dart</b></a><br><sub>A library useful for creating fuzzy timestamps. (e.g. &quot;5 minutes ago&quot;)</sub></td>
 <td align="right"><b>674</b></td>
-<td align="right">232</td>
+<td align="right">233</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -598,7 +598,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/ivam3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivam3/termux-packages"><b>ivam3/termux-packages</b></a><br><sub>Set of open source tools adapted to the Android OS packaged in a .deb extension for exclusive use in Termux.</sub></td>
-<td align="right"><b>477</b></td>
+<td align="right"><b>478</b></td>
 <td align="right">74</td>
 <td>—</td>
 </tr>
@@ -606,7 +606,7 @@
 <td align="right">84</td>
 <td><img src="https://github.com/PhantomInsights.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhantomInsights/mexican-government-report"><b>PhantomInsights/mexican-government-report</b></a><br><sub>Text Mining on the 2019 Mexican Government Report, covering from extracting text from a PDF file to plotting the result…</sub></td>
 <td align="right"><b>475</b></td>
-<td align="right">81</td>
+<td align="right">80</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -640,7 +640,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/plasma-audio-visualizer"><b>luisbocanegra/plasma-audio-visualizer</b></a><br><sub>Audio visualizer widget powered by CAVA for the KDE Plasma Desktop</sub></td>
-<td align="right"><b>440</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">23</td>
 <td>QML</td>
 </tr>
@@ -668,7 +668,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/aMarCruz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aMarCruz/react-native-text-size"><b>aMarCruz/react-native-text-size</b></a><br><sub>Measure text accurately before laying it out and get font information from your App.</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>417</b></td>
 <td align="right">107</td>
 <td>Java</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 395 stars; 150 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

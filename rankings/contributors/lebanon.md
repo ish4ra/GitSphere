@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **107** | 22 Nov 2026 | <a href="../../data/contributors/LB.json">JSON</a> |
+| 🟡 Provisional | **107** | 22 Nov 2026 | <a href="../../data/contributors/LB.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/KhaledSaeed18"><img src="https://avatars.githubusercontent.com/u/147975926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhaledSaeed18"><b>Khaled Saeed</b></a><br><sub>&#64;KhaledSaeed18 · 406 followers</sub></td>
+<td><a href="https://github.com/KhaledSaeed18"><img src="https://avatars.githubusercontent.com/u/147975926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhaledSaeed18"><b>Khaled Saeed</b></a><br><sub>&#64;KhaledSaeed18 · 412 followers</sub></td>
 <td align="right"><b>5,579</b></td>
 <td align="right">5,076</td>
 <td align="right">399</td>
@@ -35,10 +35,10 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/shahednasser"><img src="https://avatars.githubusercontent.com/u/27354907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shahednasser"><b>Shahed Nasser</b></a><br><sub>&#64;shahednasser · 2,911 followers</sub></td>
-<td align="right"><b>3,424</b></td>
+<td align="right"><b>3,435</b></td>
 <td align="right">1,486</td>
-<td align="right">1,145</td>
-<td align="right">778</td>
+<td align="right">1,137</td>
+<td align="right">798</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/mhdhaidarah"><img src="https://avatars.githubusercontent.com/u/204281022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhdhaidarah"><b>Mohammed Haidar</b></a><br><sub>&#64;mhdhaidarah · 343 followers</sub></td>
+<td><a href="https://github.com/mhdhaidarah"><img src="https://avatars.githubusercontent.com/u/204281022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhdhaidarah"><b>Mohammed Haidar</b></a><br><sub>&#64;mhdhaidarah · 345 followers</sub></td>
 <td align="right"><b>449</b></td>
 <td align="right">428</td>
 <td align="right">5</td>
@@ -992,8 +992,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 167 of 576 discovered developers (409 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 167 of 577 discovered developers (410 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 61 in round 1.

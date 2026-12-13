@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/bobeff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobeff/open-source-games"><b>bobeff/open-source-games</b></a><br><sub>A list of open source games.</sub></td>
-<td align="right"><b>19,046</b></td>
-<td align="right">1,918</td>
+<td align="right"><b>19,060</b></td>
+<td align="right">1,920</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/erusev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erusev/parsedown"><b>erusev/parsedown</b></a><br><sub>Better Markdown Parser in PHP</sub></td>
-<td align="right"><b>15,048</b></td>
+<td align="right"><b>15,049</b></td>
 <td align="right">1,132</td>
 <td>PHP</td>
 </tr>
@@ -115,42 +115,42 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/projectile"><b>bbatsov/projectile</b></a><br><sub>Project Interaction Library for Emacs</sub></td>
-<td align="right"><b>4,256</b></td>
+<td align="right"><b>4,255</b></td>
 <td align="right">592</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/clojure-style-guide"><b>bbatsov/clojure-style-guide</b></a><br><sub>A community coding style guide for the Clojure programming language</sub></td>
-<td align="right"><b>4,097</b></td>
+<td align="right"><b>4,099</b></td>
 <td align="right">281</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/shanalikhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanalikhan/code-settings-sync"><b>shanalikhan/code-settings-sync</b></a><br><sub>🌴💪 Synchronize your Visual Studio Code Settings Across Multiple Machines using GitHub GIST 💪🌴</sub></td>
-<td align="right"><b>4,093</b></td>
+<td align="right"><b>4,094</b></td>
 <td align="right">434</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/me-no-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-no-dev/ESPAsyncWebServer"><b>me-no-dev/ESPAsyncWebServer</b></a> <sub>archived</sub><br><sub>Async Web Server for ESP8266 and ESP32</sub></td>
-<td align="right"><b>4,043</b></td>
-<td align="right">1,392</td>
+<td align="right"><b>4,042</b></td>
+<td align="right">1,393</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/sebaxakerhtc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebaxakerhtc/rdpwrap.ini"><b>sebaxakerhtc/rdpwrap.ini</b></a><br><sub>RDPWrap.ini for RDP Wrapper Library by Stas&#39;M</sub></td>
-<td align="right"><b>4,000</b></td>
+<td align="right"><b>4,010</b></td>
 <td align="right">873</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/nakov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nakov/Practical-Cryptography-for-Developers-Book"><b>nakov/Practical-Cryptography-for-Developers-Book</b></a><br><sub>Practical Cryptography for Developers: Hashes, MAC, Key Derivation, DHKE, Symmetric and Asymmetric Ciphers, Public Key…</sub></td>
-<td align="right"><b>3,856</b></td>
+<td align="right"><b>3,858</b></td>
 <td align="right">472</td>
 <td>CSS</td>
 </tr>
@@ -171,22 +171,22 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/deepsyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deepsyx/home-automation"><b>deepsyx/home-automation</b></a><br><sub>Raspberry Pi 3 based home automation with NodeJS and React Native.</sub></td>
-<td align="right"><b>3,375</b></td>
+<td align="right"><b>3,372</b></td>
 <td align="right">242</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/Ivy-Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ivy-Apps/ivy-wallet"><b>Ivy-Apps/ivy-wallet</b></a> <sub>archived</sub><br><sub>Ivy Wallet is an open-source money manager app for Android, no longer maintained. You can fork the code or download the…</sub></td>
-<td align="right"><b>3,184</b></td>
-<td align="right">1,055</td>
+<td align="right"><b>3,185</b></td>
+<td align="right">1,056</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/presmihaylov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/presmihaylov/booknotes"><b>presmihaylov/booknotes</b></a><br><sub>A collection of my book notes on various subjects, mainly computer science</sub></td>
-<td align="right"><b>3,102</b></td>
-<td align="right">821</td>
+<td align="right"><b>3,105</b></td>
+<td align="right">819</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/telerik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telerik/kendo-ui-core"><b>telerik/kendo-ui-core</b></a><br><sub>An HTML5, jQuery-based widget library for building modern web apps.</sub></td>
-<td align="right"><b>2,582</b></td>
+<td align="right"><b>2,581</b></td>
 <td align="right">1,870</td>
 <td>JavaScript</td>
 </tr>
@@ -241,15 +241,15 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/radi-cho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/radi-cho/awesome-gpt4"><b>radi-cho/awesome-gpt4</b></a><br><sub>A curated list of prompts, tools, and resources regarding the GPT-4 language model.</sub></td>
-<td align="right"><b>2,232</b></td>
+<td align="right"><b>2,233</b></td>
 <td align="right">137</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Tavris1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tavris1/ComfyUI-Easy-Install"><b>Tavris1/ComfyUI-Easy-Install</b></a><br><sub>One-click Portable ComfyUI with EZi Desktop - install, manage and customize ComfyUI in one place. 🔹 Nvidia GPU support…</sub></td>
-<td align="right"><b>2,166</b></td>
-<td align="right">194</td>
+<td align="right"><b>2,173</b></td>
+<td align="right">193</td>
 <td>PowerShell</td>
 </tr>
 <tr>
@@ -269,8 +269,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/gsamokovarov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamokovarov/jump"><b>gsamokovarov/jump</b></a><br><sub>Jump helps you navigate faster by learning your habits. ✌️</sub></td>
-<td align="right"><b>1,954</b></td>
-<td align="right">65</td>
+<td align="right"><b>1,955</b></td>
+<td align="right">66</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -297,14 +297,14 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/asteasolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asteasolutions/zod-to-openapi"><b>asteasolutions/zod-to-openapi</b></a><br><sub>A library that generates OpenAPI (Swagger) docs from Zod schemas</sub></td>
-<td align="right"><b>1,636</b></td>
+<td align="right"><b>1,637</b></td>
 <td align="right">110</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/gigobyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gigobyte/purify"><b>gigobyte/purify</b></a><br><sub>Functional programming library for TypeScript - https://gigobyte.github.io/purify/</sub></td>
-<td align="right"><b>1,603</b></td>
+<td align="right"><b>1,602</b></td>
 <td align="right">62</td>
 <td>TypeScript</td>
 </tr>
@@ -312,13 +312,13 @@
 <td align="right">42</td>
 <td><img src="https://github.com/htmlburger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htmlburger/carbon-fields"><b>htmlburger/carbon-fields</b></a><br><sub>WordPress Custom Fields Library ✨</sub></td>
 <td align="right"><b>1,541</b></td>
-<td align="right">258</td>
+<td align="right">259</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/OLIMEX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OLIMEX/OLINUXINO"><b>OLIMEX/OLINUXINO</b></a><br><sub>OLINUXINO is Open Source / Open Hardware, low cost from EUR 24 Linux Industrial grade Single Board Computer capable to…</sub></td>
-<td align="right"><b>1,507</b></td>
+<td align="right"><b>1,506</b></td>
 <td align="right">767</td>
 <td>C</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 691 stars; 150 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **149** | 22 Nov 2026 | <a href="../../data/contributors/PL.json">JSON</a> |
+| 🟡 Provisional | **149** | 22 Nov 2026 | <a href="../../data/contributors/PL.json">JSON</a> |
 
 </div>
 
@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/pr0d1r2"><img src="https://avatars.githubusercontent.com/u/31430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pr0d1r2"><b>Marcin Nowicki</b></a><br><sub>&#64;pr0d1r2 · 226 followers</sub></td>
+<td><a href="https://github.com/pr0d1r2"><img src="https://avatars.githubusercontent.com/u/31430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pr0d1r2"><b>Marcin Nowicki</b></a><br><sub>&#64;pr0d1r2 · 227 followers</sub></td>
 <td align="right"><b>19,295</b></td>
 <td align="right">11,474</td>
 <td align="right">6,666</td>
@@ -142,7 +142,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/piecioshka"><img src="https://avatars.githubusercontent.com/u/244935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/piecioshka"><b>Piotr Kowalski</b></a><br><sub>&#64;piecioshka · 553 followers</sub></td>
+<td><a href="https://github.com/piecioshka"><img src="https://avatars.githubusercontent.com/u/244935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/piecioshka"><b>Piotr Kowalski</b></a><br><sub>&#64;piecioshka · 552 followers</sub></td>
 <td align="right"><b>3,720</b></td>
 <td align="right">2,612</td>
 <td align="right">1,002</td>
@@ -188,11 +188,11 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/mrexodia"><img src="https://avatars.githubusercontent.com/u/2458265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrexodia"><b>Duncan Ogilvie</b></a><br><sub>&#64;mrexodia · 4,077 followers</sub></td>
-<td align="right"><b>3,234</b></td>
-<td align="right">2,639</td>
-<td align="right">305</td>
+<td align="right"><b>3,250</b></td>
+<td align="right">2,641</td>
+<td align="right">324</td>
 <td align="right">57</td>
-<td align="right">133</td>
+<td align="right">128</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -385,7 +385,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/kubukoz"><img src="https://avatars.githubusercontent.com/u/894884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kubukoz"><b>Jakub Kozłowski</b></a><br><sub>&#64;kubukoz · 516 followers</sub></td>
+<td><a href="https://github.com/kubukoz"><img src="https://avatars.githubusercontent.com/u/894884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kubukoz"><b>Jakub Kozłowski</b></a><br><sub>&#64;kubukoz · 515 followers</sub></td>
 <td align="right"><b>1,354</b></td>
 <td align="right">923</td>
 <td align="right">201</td>
@@ -619,7 +619,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/roma-glushko"><img src="https://avatars.githubusercontent.com/u/9402690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roma-glushko"><b>Roma Hlushko</b></a><br><sub>&#64;roma-glushko · 219 followers</sub></td>
+<td><a href="https://github.com/roma-glushko"><img src="https://avatars.githubusercontent.com/u/9402690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roma-glushko"><b>Roma Hlushko</b></a><br><sub>&#64;roma-glushko · 220 followers</sub></td>
 <td align="right"><b>713</b></td>
 <td align="right">278</td>
 <td align="right">111</td>
@@ -628,7 +628,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/pplonski"><img src="https://avatars.githubusercontent.com/u/6959032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pplonski"><b>Piotr</b></a><br><sub>&#64;pplonski · 538 followers</sub></td>
+<td><a href="https://github.com/pplonski"><img src="https://avatars.githubusercontent.com/u/6959032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pplonski"><b>Piotr</b></a><br><sub>&#64;pplonski · 540 followers</sub></td>
 <td align="right"><b>708</b></td>
 <td align="right">594</td>
 <td align="right">0</td>
@@ -691,7 +691,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/wiktor-k"><img src="https://avatars.githubusercontent.com/u/1718963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wiktor-k"><b>Wiktor Kwapisiewicz</b></a><br><sub>&#64;wiktor-k · 132 followers</sub></td>
+<td><a href="https://github.com/wiktor-k"><img src="https://avatars.githubusercontent.com/u/1718963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wiktor-k"><b>Wiktor Kwapisiewicz</b></a><br><sub>&#64;wiktor-k · 133 followers</sub></td>
 <td align="right"><b>582</b></td>
 <td align="right">398</td>
 <td align="right">58</td>
@@ -835,7 +835,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/swistaczek"><img src="https://avatars.githubusercontent.com/u/13238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swistaczek"><b>Ernest Bursa</b></a><br><sub>&#64;swistaczek · 133 followers</sub></td>
+<td><a href="https://github.com/swistaczek"><img src="https://avatars.githubusercontent.com/u/13238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swistaczek"><b>Ernest Bursa</b></a><br><sub>&#64;swistaczek · 132 followers</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">252</td>
 <td align="right">93</td>
@@ -1132,7 +1132,7 @@
 </tr>
 <tr>
 <td align="right">124</td>
-<td><a href="https://github.com/TeMPOraL"><img src="https://avatars.githubusercontent.com/u/330616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TeMPOraL"><b>Jacek Złydach</b></a><br><sub>&#64;TeMPOraL · 136 followers</sub></td>
+<td><a href="https://github.com/TeMPOraL"><img src="https://avatars.githubusercontent.com/u/330616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TeMPOraL"><b>Jacek Złydach</b></a><br><sub>&#64;TeMPOraL · 135 followers</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">65</td>
 <td align="right">19</td>
@@ -1370,8 +1370,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 159 of 1,346 discovered developers (1,187 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 159 of 1,347 discovered developers (1,188 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 170 in round 1.

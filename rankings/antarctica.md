@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Marlin"><b>MarlinFirmware/Marlin</b></a><br><sub>Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers. Marlin supports all commo…</sub></td>
-<td align="right"><b>17,709</b></td>
-<td align="right">19,733</td>
+<td align="right"><b>17,708</b></td>
+<td align="right">19,738</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -59,22 +59,22 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/lingdojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lingdojo/kana-dojo"><b>lingdojo/kana-dojo</b></a><br><sub>Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype, built with Next.js and sponso…</sub></td>
-<td align="right"><b>3,976</b></td>
-<td align="right">4,116</td>
+<td align="right"><b>3,985</b></td>
+<td align="right">4,141</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/octopus"><b>bestruirui/octopus</b></a><br><sub>One Hub All LLMs For You &#124; 为个人打造的 LLM API 聚合网关</sub></td>
-<td align="right"><b>2,768</b></td>
-<td align="right">450</td>
+<td align="right"><b>2,766</b></td>
+<td align="right">453</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bluefin"><b>ublue-os/bluefin</b></a><br><sub>The next generation Linux workstation, designed for reliability, performance, and sustainability.</sub></td>
-<td align="right"><b>2,654</b></td>
-<td align="right">264</td>
+<td align="right"><b>2,659</b></td>
+<td align="right">265</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -87,21 +87,21 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/BestSub"><b>bestruirui/BestSub</b></a><br><sub>Best Sub, Best for Your Net</sub></td>
-<td align="right"><b>2,143</b></td>
-<td align="right">1,423</td>
+<td align="right"><b>2,142</b></td>
+<td align="right">1,424</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Amog-OS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Amog-OS/AmogOS"><b>Amog-OS/AmogOS</b></a><br><sub>ඞ Among-us themed OS.</sub></td>
-<td align="right"><b>1,826</b></td>
+<td align="right"><b>1,828</b></td>
 <td align="right">79</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/nvk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvk/llm-wiki"><b>nvk/llm-wiki</b></a><br><sub>LLM-compiled knowledge bases for any AI agent. Parallel multi-agent research, thesis-driven investigation, source inges…</sub></td>
-<td align="right"><b>1,601</b></td>
+<td align="right"><b>1,609</b></td>
 <td align="right">148</td>
 <td>Python</td>
 </tr>
@@ -206,14 +206,14 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/Alle"><b>bestruirui/Alle</b></a><br><sub>AI Powered Email Aggregation Client &#124; AI识别的邮件聚合客户端</sub></td>
-<td align="right"><b>465</b></td>
-<td align="right">157</td>
+<td align="right"><b>461</b></td>
+<td align="right">156</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/zirconium-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zirconium-dev/zirconium"><b>zirconium-dev/zirconium</b></a><br><sub>Opinionated Niri bootc image</sub></td>
-<td align="right"><b>450</b></td>
+<td align="right"><b>459</b></td>
 <td align="right">52</td>
 <td>Shell</td>
 </tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/DawVert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DawVert/DawVert"><b>DawVert/DawVert</b></a><br><sub>DawVert - The DAW ConVERTer</sub></td>
-<td align="right"><b>439</b></td>
+<td align="right"><b>441</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/projectbluefin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/projectbluefin/dakota"><b>projectbluefin/dakota</b></a><br><sub>The buildstream for making Bluefin.</sub></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>223</b></td>
 <td align="right">43</td>
 <td>Python</td>
 </tr>
@@ -508,13 +508,13 @@
 <td align="right">70</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/kopiur"><b>home-operations/kopiur</b></a><br><sub>A Kopia-native Kubernetes backup operator written in Rust</sub></td>
 <td align="right"><b>154</b></td>
-<td align="right">14</td>
+<td align="right">15</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/token-list"><b>pancakeswap/token-list</b></a></td>
-<td align="right"><b>150</b></td>
+<td align="right"><b>149</b></td>
 <td align="right">363</td>
 <td>TypeScript</td>
 </tr>
@@ -662,7 +662,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/akmods"><b>ublue-os/akmods</b></a><br><sub>A caching layer for pre-built Fedora akmod RPMs</sub></td>
 <td align="right"><b>111</b></td>
-<td align="right">87</td>
+<td align="right">88</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -709,16 +709,16 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/emre1393.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emre1393/xtreamui_mirror"><b>emre1393/xtreamui&#95;mirror</b></a><br><sub>This is an installation mirror for xtream ui software.</sub></td>
+<td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Moviebox-API"><b>walterwhite-69/Moviebox-API</b></a> <sub>archived</sub><br><sub>High-performance, asynchronous REST API for MovieBox Featuring real-time metadata scraping, search suggestions, and dir…</sub></td>
 <td align="right"><b>108</b></td>
-<td align="right">152</td>
+<td align="right">194</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Moviebox-API"><b>walterwhite-69/Moviebox-API</b></a> <sub>archived</sub><br><sub>High-performance, asynchronous REST API for MovieBox Featuring real-time metadata scraping, search suggestions, and dir…</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">193</td>
+<td><img src="https://github.com/emre1393.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emre1393/xtreamui_mirror"><b>emre1393/xtreamui&#95;mirror</b></a><br><sub>This is an installation mirror for xtream ui software.</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">152</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 107 stars; 125 attributed candidates are tracked.
-- 1 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 108 stars; 150 attributed candidates are tracked.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

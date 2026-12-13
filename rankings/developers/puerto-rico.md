@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **420** | 04 Dec 2026 | <a href="../../data/developers/PR.json">JSON</a> |
+| 🟡 Provisional | **420** | 05 Dec 2026 | <a href="../../data/developers/PR.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/darkoperator"><img src="https://avatars.githubusercontent.com/u/521246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkoperator"><b>Carlos Perez</b></a><br><sub>&#64;darkoperator</sub></td>
-<td align="right"><b>2,206</b></td>
+<td align="right"><b>2,207</b></td>
 <td align="right">97</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/josean-dev"><img src="https://avatars.githubusercontent.com/u/114825290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josean-dev"><b>Josean Martinez</b></a><br><sub>&#64;josean-dev</sub></td>
-<td align="right"><b>1,395</b></td>
+<td align="right"><b>1,396</b></td>
 <td align="right">8</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>

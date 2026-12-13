@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **290** | 04 Dec 2026 | <a href="../../data/developers/KY.json">JSON</a> |
+| 🟡 Provisional | **290** | 05 Dec 2026 | <a href="../../data/developers/KY.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/andreogle"><img src="https://avatars.githubusercontent.com/u/4114009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreogle"><b>André Ogle</b></a><br><sub>&#64;andreogle</sub></td>
-<td align="right"><b>76</b></td>
+<td align="right"><b>77</b></td>
 <td align="right">20</td>
 <td><sub>🇰🇾 Cayman Islands</sub></td>
 </tr>
@@ -114,16 +114,16 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/HamoonSoleimani"><img src="https://avatars.githubusercontent.com/u/24842101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HamoonSoleimani"><b>Hamoon Soleimani</b></a><br><sub>&#64;HamoonSoleimani</sub></td>
+<td><a href="https://github.com/garthhumphreys"><img src="https://avatars.githubusercontent.com/u/1590401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garthhumphreys"><b>Garth Humphreys</b></a><br><sub>&#64;garthhumphreys</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">27</td>
+<td align="right">21</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/garthhumphreys"><img src="https://avatars.githubusercontent.com/u/1590401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garthhumphreys"><b>Garth Humphreys</b></a><br><sub>&#64;garthhumphreys</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">21</td>
+<td><a href="https://github.com/HamoonSoleimani"><img src="https://avatars.githubusercontent.com/u/24842101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HamoonSoleimani"><b>Hamoon Soleimani</b></a><br><sub>&#64;HamoonSoleimani</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">27</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **564** | 04 Dec 2026 | <a href="../../data/developers/LS.json">JSON</a> |
+| 🟡 Provisional | **564** | 05 Dec 2026 | <a href="../../data/developers/LS.json">JSON</a> |
 
 </div>
 
@@ -184,45 +184,45 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/KuenaMahase"><img src="https://avatars.githubusercontent.com/u/116767569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KuenaMahase"><b>Kuena Mahase</b></a><br><sub>&#64;KuenaMahase</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">15</td>
+<td><sub>Lesotho</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/bonzysalesman"><img src="https://avatars.githubusercontent.com/u/818828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonzysalesman"><b>Bonzy Salesman</b></a><br><sub>&#64;bonzysalesman</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">14</td>
 <td><sub>Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/malungamahlo"><img src="https://avatars.githubusercontent.com/u/82961735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malungamahlo"><b>Malunga Mahlo</b></a><br><sub>&#64;malungamahlo</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td><sub>Morija Maseru Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/kgatman"><img src="https://avatars.githubusercontent.com/u/2890883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kgatman"><b>kgatman</b></a><br><sub>&#64;kgatman</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">44</td>
 <td><sub>Maseru,Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/lefahla"><img src="https://avatars.githubusercontent.com/u/17886654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lefahla"><b>Thabo Nthako</b></a><br><sub>&#64;lefahla</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">35</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/MaqhobelaKao"><img src="https://avatars.githubusercontent.com/u/111080777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaqhobelaKao"><b>Maqhobela Justins Kao</b></a><br><sub>&#64;MaqhobelaKao</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">18</td>
 <td><sub>Maseru Lesotho</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/KuenaMahase"><img src="https://avatars.githubusercontent.com/u/116767569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KuenaMahase"><b>Kuena Mahase</b></a><br><sub>&#64;KuenaMahase</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">15</td>
-<td><sub>Lesotho</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>

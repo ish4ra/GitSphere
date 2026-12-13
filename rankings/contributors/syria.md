@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **117** | 22 Nov 2026 | <a href="../../data/contributors/SY.json">JSON</a> |
+| 🟡 Provisional | **117** | 22 Nov 2026 | <a href="../../data/contributors/SY.json">JSON</a> |
 
 </div>
 
@@ -70,7 +70,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/ahmed-alnassif"><img src="https://avatars.githubusercontent.com/u/106261231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-alnassif"><b>Ahmed Al-Nassif</b></a><br><sub>&#64;ahmed-alnassif · 134 followers</sub></td>
+<td><a href="https://github.com/ahmed-alnassif"><img src="https://avatars.githubusercontent.com/u/106261231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-alnassif"><b>Ahmed Al-Nassif</b></a><br><sub>&#64;ahmed-alnassif · 135 followers</sub></td>
 <td align="right"><b>977</b></td>
 <td align="right">893</td>
 <td align="right">43</td>
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/Eng-Hasan-Hajjar"><img src="https://avatars.githubusercontent.com/u/110938732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-Hasan-Hajjar"><b>Eng Hasan Hajjar</b></a><br><sub>&#64;Eng-Hasan-Hajjar · 123 followers</sub></td>
+<td><a href="https://github.com/Eng-Hasan-Hajjar"><img src="https://avatars.githubusercontent.com/u/110938732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-Hasan-Hajjar"><b>Eng Hasan Hajjar</b></a><br><sub>&#64;Eng-Hasan-Hajjar · 125 followers</sub></td>
 <td align="right"><b>631</b></td>
 <td align="right">590</td>
 <td align="right">0</td>
@@ -322,7 +322,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/jamilhelal37"><img src="https://avatars.githubusercontent.com/u/239214190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamilhelal37"><b>Jamil Helal</b></a><br><sub>&#64;jamilhelal37 · 357 followers</sub></td>
+<td><a href="https://github.com/jamilhelal37"><img src="https://avatars.githubusercontent.com/u/239214190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamilhelal37"><b>Jamil Helal</b></a><br><sub>&#64;jamilhelal37 · 367 followers</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">92</td>
 <td align="right">24</td>
@@ -772,7 +772,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/MuhammadSulaiman001"><img src="https://avatars.githubusercontent.com/u/36730723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuhammadSulaiman001"><b>Muhammad Sulaiman</b></a><br><sub>&#64;MuhammadSulaiman001 · 129 followers</sub></td>
+<td><a href="https://github.com/MuhammadSulaiman001"><img src="https://avatars.githubusercontent.com/u/36730723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuhammadSulaiman001"><b>Muhammad Sulaiman</b></a><br><sub>&#64;MuhammadSulaiman001 · 128 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">17</td>
 <td align="right">0</td>
@@ -1082,8 +1082,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 153 of 416 discovered developers (263 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 153 of 417 discovered developers (264 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 136 in round 1.

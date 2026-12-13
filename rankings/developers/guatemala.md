@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **562** | 04 Dec 2026 | <a href="../../data/developers/GT.json">JSON</a> |
+| 🟡 Provisional | **562** | 05 Dec 2026 | <a href="../../data/developers/GT.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/robertodevs"><img src="https://avatars.githubusercontent.com/u/48741699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertodevs"><b>Roberto Juarez</b></a><br><sub>&#64;robertodevs</sub></td>
-<td align="right"><b>304</b></td>
+<td align="right"><b>305</b></td>
 <td align="right">24</td>
 <td><sub>Guatemala</sub></td>
 </tr>
@@ -121,16 +121,16 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Alvaro-SP"><img src="https://avatars.githubusercontent.com/u/82612644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alvaro-SP"><b>Alvaro Socop</b></a><br><sub>&#64;Alvaro-SP</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">89</td>
+<td><a href="https://github.com/luislopez-dev"><img src="https://avatars.githubusercontent.com/u/48783255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luislopez-dev"><b>Luis René López</b></a><br><sub>&#64;luislopez-dev</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">16</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/luislopez-dev"><img src="https://avatars.githubusercontent.com/u/48783255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luislopez-dev"><b>Luis René López</b></a><br><sub>&#64;luislopez-dev</sub></td>
+<td><a href="https://github.com/Alvaro-SP"><img src="https://avatars.githubusercontent.com/u/82612644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alvaro-SP"><b>Alvaro Socop</b></a><br><sub>&#64;Alvaro-SP</sub></td>
 <td align="right"><b>121</b></td>
-<td align="right">16</td>
+<td align="right">89</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
@@ -142,17 +142,17 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/elmergustavo"><img src="https://avatars.githubusercontent.com/u/42653934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmergustavo"><b>Gustavo (tavcode)</b></a><br><sub>&#64;elmergustavo</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">112</td>
-<td><sub>Quetzaltenango, Guatemala</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/cms"><img src="https://avatars.githubusercontent.com/u/130128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cms"><b>Christian C. Salvadó</b></a><br><sub>&#64;cms</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">31</td>
 <td><sub>Guatemala</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/elmergustavo"><img src="https://avatars.githubusercontent.com/u/42653934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmergustavo"><b>Gustavo (tavcode)</b></a><br><sub>&#64;elmergustavo</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">112</td>
+<td><sub>Quetzaltenango, Guatemala</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>

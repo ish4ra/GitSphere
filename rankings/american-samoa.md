@@ -14,7 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 10 Dec 2026 | <a href="../data/AS.json">JSON</a> |
+| 🟡 Provisional | **44** | 10 Dec 2026 | <a href="../data/AS.json">JSON</a> |
+
+> **Not yet re-verified.** 3 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -24,7 +26,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc.nvim"><b>neoclide/coc.nvim</b></a><br><sub>Nodejs extension host for vim &amp; neovim, load extensions like VSCode and host language servers.</sub></td>
-<td align="right"><b>25,131</b></td>
+<td align="right"><b>25,133</b></td>
 <td align="right">946</td>
 <td>TypeScript</td>
 </tr>
@@ -88,7 +90,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/NLPOptimize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLPOptimize/flash-tokenizer"><b>NLPOptimize/flash-tokenizer</b></a><br><sub>EFFICIENT AND OPTIMIZED TOKENIZER ENGINE FOR LLM INFERENCE SERVING</sub></td>
 <td align="right"><b>457</b></td>
-<td align="right">11</td>
+<td align="right">10</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -151,7 +153,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-yaml"><b>neoclide/coc-yaml</b></a><br><sub>Yaml language server extension for coc.nvim</sub></td>
 <td align="right"><b>245</b></td>
-<td align="right">26</td>
+<td align="right">25</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -266,6 +268,69 @@
 <td align="right">38</td>
 <td>Java</td>
 </tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/denite-git"><b>neoclide/denite-git</b></a><br><sub>Manger list of git objects with interface of denite.nvim</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">10</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-smartf"><b>neoclide/coc-smartf</b></a><br><sub>Make jump to character easier.</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">6</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/jsonc.vim"><b>neoclide/jsonc.vim</b></a><br><sub>jsonc syntax support for vim</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">13</td>
+<td>Vim Script</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-toml"><b>neoclide/coc-toml</b></a><br><sub>Toml extension for coc-nvim, using taplo for lsp engine</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/vim-node-rpc"><b>neoclide/vim-node-rpc</b></a><br><sub>Make vim behavior like neovim rpc server by use node server in the middle.</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/denite-extra"><b>neoclide/denite-extra</b></a><br><sub>extra useful sources for denite.nvim</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/breepinkpiggys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/breepinkpiggys/breepinkpiggys"><b>breepinkpiggys/breepinkpiggys</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/https-example.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/https-example/sturdy-octo-tribble"><b>https-example/sturdy-octo-tribble</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/sweetypieredhulk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sweetypieredhulk/sweetypieredhulk"><b>sweetypieredhulk/sweetypieredhulk</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -274,8 +339,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 92 stars; 35 attributed candidates are tracked.
-- 38 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 44 attributed candidates are tracked.
+- 3 entries were carried over from the previous dataset and are pending revalidation.
+- 61 multi-repository owners are queued for expansion.
 - **Location discovery:** term 22 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

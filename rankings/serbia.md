@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/DevOps-Roadmap"><b>milanm/DevOps-Roadmap</b></a><br><sub>DevOps Roadmap for 2026. with learning resources</sub></td>
 <td align="right"><b>21,105</b></td>
-<td align="right">3,580</td>
+<td align="right">3,579</td>
 <td>—</td>
 </tr>
 <tr>
@@ -52,21 +52,21 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/oblac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oblac/jodd"><b>oblac/jodd</b></a><br><sub>Jodd! Lightweight. Java. Zero dependencies. Use what you like.</sub></td>
-<td align="right"><b>4,031</b></td>
-<td align="right">711</td>
+<td align="right"><b>4,032</b></td>
+<td align="right">710</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/DotNet-Developer-Roadmap"><b>milanm/DotNet-Developer-Roadmap</b></a><br><sub>The comprehensive .NET Developer Roadmap for 2026 by seniority level.</sub></td>
 <td align="right"><b>3,781</b></td>
-<td align="right">441</td>
+<td align="right">440</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/pamburus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pamburus/hl"><b>pamburus/hl</b></a><br><sub>A fast and powerful log viewer and processor that converts JSON logs or logfmt logs into a clear human-readable format.</sub></td>
-<td align="right"><b>3,352</b></td>
+<td align="right"><b>3,356</b></td>
 <td align="right">83</td>
 <td>Rust</td>
 </tr>
@@ -81,21 +81,21 @@
 <td align="right">9</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/hakchi2"><b>ClusterM/hakchi2</b></a> <sub>archived</sub><br><sub>Tool that allows you to add more games to your NES/SNES Classic Mini. WARNING: hakchi2 is no longer supported. Please u…</sub></td>
 <td align="right"><b>2,925</b></td>
-<td align="right">483</td>
+<td align="right">484</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/orangehill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orangehill/iseed"><b>orangehill/iseed</b></a><br><sub>Laravel Inverse Seed Generator</sub></td>
-<td align="right"><b>2,894</b></td>
+<td align="right"><b>2,895</b></td>
 <td align="right">384</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/s3rius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s3rius/FastAPI-template"><b>s3rius/FastAPI-template</b></a><br><sub>Feature rich robust FastAPI template.</sub></td>
-<td align="right"><b>2,836</b></td>
-<td align="right">239</td>
+<td align="right"><b>2,837</b></td>
+<td align="right">241</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -116,20 +116,20 @@
 <td align="right">14</td>
 <td><img src="https://github.com/nemanjarogic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nemanjarogic/DesignPatternsLibrary"><b>nemanjarogic/DesignPatternsLibrary</b></a><br><sub>A comprehensive design patterns library implemented in C#, which covers various design patterns from the most commonly…</sub></td>
 <td align="right"><b>2,142</b></td>
-<td align="right">219</td>
+<td align="right">218</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/kristijanhusak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kristijanhusak/vim-dadbod-ui"><b>kristijanhusak/vim-dadbod-ui</b></a><br><sub>Simple UI for https://github.com/tpope/vim-dadbod</sub></td>
-<td align="right"><b>2,059</b></td>
+<td align="right"><b>2,060</b></td>
 <td align="right">141</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/nklmilojevic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nklmilojevic/sofka"><b>nklmilojevic/sofka</b></a><br><sub>A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up.</sub></td>
-<td align="right"><b>1,970</b></td>
+<td align="right"><b>1,982</b></td>
 <td align="right">91</td>
 <td>Rust</td>
 </tr>
@@ -144,27 +144,27 @@
 <td align="right">18</td>
 <td><img src="https://github.com/Arturus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arturus/kaggle-web-traffic"><b>Arturus/kaggle-web-traffic</b></a><br><sub>1st place solution</sub></td>
 <td align="right"><b>1,850</b></td>
-<td align="right">654</td>
+<td align="right">653</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/beeep"><b>gen2brain/beeep</b></a><br><sub>Go cross-platform library for sending desktop notifications, alerts and beeps</sub></td>
-<td align="right"><b>1,779</b></td>
-<td align="right">105</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><img src="https://github.com/morhetz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morhetz/gruvbox-contrib"><b>morhetz/gruvbox-contrib</b></a><br><sub>Ports of the gruvbox colorscheme</sub></td>
-<td align="right"><b>1,778</b></td>
+<td align="right"><b>1,779</b></td>
 <td align="right">349</td>
 <td>SCSS</td>
 </tr>
 <tr>
+<td align="right">20</td>
+<td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/beeep"><b>gen2brain/beeep</b></a><br><sub>Go cross-platform library for sending desktop notifications, alerts and beeps</sub></td>
+<td align="right"><b>1,779</b></td>
+<td align="right">106</td>
+<td>Go</td>
+</tr>
+<tr>
 <td align="right">21</td>
 <td><img src="https://github.com/wiresock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wiresock/proxifyre"><b>wiresock/proxifyre</b></a><br><sub>ProxiFyre: A Windows SOCKS5 proxifier leveraging NDISAPI to transparently route TCP and UDP traffic on a per-app basis.</sub></td>
-<td align="right"><b>1,718</b></td>
+<td align="right"><b>1,723</b></td>
 <td align="right">138</td>
 <td>C++</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 465 stars; 150 attributed candidates are tracked.
-- 14 multi-repository owners are queued for expansion.
+- 22 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **156** | 22 Nov 2026 | <a href="../../data/contributors/HU.json">JSON</a> |
+| 🟡 Provisional | **156** | 22 Nov 2026 | <a href="../../data/contributors/HU.json">JSON</a> |
 
 </div>
 
@@ -35,11 +35,11 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/sagikazarmark"><img src="https://avatars.githubusercontent.com/u/1226384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sagikazarmark"><b>Márk Sági-Kazár</b></a><br><sub>&#64;sagikazarmark · 1,406 followers</sub></td>
-<td align="right"><b>10,943</b></td>
-<td align="right">7,738</td>
-<td align="right">728</td>
-<td align="right">917</td>
-<td align="right">1,507</td>
+<td align="right"><b>9,736</b></td>
+<td align="right">6,773</td>
+<td align="right">787</td>
+<td align="right">852</td>
+<td align="right">1,271</td>
 </tr>
 <tr>
 <td align="right">3</td>
@@ -295,7 +295,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Aylur"><img src="https://avatars.githubusercontent.com/u/104676705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aylur"><b>Kristóf Demeter</b></a><br><sub>&#64;Aylur · 577 followers</sub></td>
+<td><a href="https://github.com/Aylur"><img src="https://avatars.githubusercontent.com/u/104676705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aylur"><b>Kristóf Demeter</b></a><br><sub>&#64;Aylur · 578 followers</sub></td>
 <td align="right"><b>733</b></td>
 <td align="right">713</td>
 <td align="right">3</td>
@@ -331,7 +331,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/kissgyorgy"><img src="https://avatars.githubusercontent.com/u/244203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kissgyorgy"><b>György Kiss</b></a><br><sub>&#64;kissgyorgy · 140 followers</sub></td>
+<td><a href="https://github.com/kissgyorgy"><img src="https://avatars.githubusercontent.com/u/244203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kissgyorgy"><b>György Kiss</b></a><br><sub>&#64;kissgyorgy · 139 followers</sub></td>
 <td align="right"><b>612</b></td>
 <td align="right">590</td>
 <td align="right">2</td>
@@ -340,7 +340,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/renatahodovan"><img src="https://avatars.githubusercontent.com/u/3356404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renatahodovan"><b>Renáta Hodován</b></a><br><sub>&#64;renatahodovan · 138 followers</sub></td>
+<td><a href="https://github.com/renatahodovan"><img src="https://avatars.githubusercontent.com/u/3356404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renatahodovan"><b>Renáta Hodován</b></a><br><sub>&#64;renatahodovan · 139 followers</sub></td>
 <td align="right"><b>598</b></td>
 <td align="right">390</td>
 <td align="right">83</td>
@@ -691,7 +691,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/PumpkinSeed"><img src="https://avatars.githubusercontent.com/u/5867522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PumpkinSeed"><b>Ferenc Fabian</b></a><br><sub>&#64;PumpkinSeed · 134 followers</sub></td>
+<td><a href="https://github.com/PumpkinSeed"><img src="https://avatars.githubusercontent.com/u/5867522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PumpkinSeed"><b>Ferenc Fabian</b></a><br><sub>&#64;PumpkinSeed · 135 followers</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">91</td>
 <td align="right">27</td>
@@ -1231,7 +1231,7 @@
 </tr>
 <tr>
 <td align="right">135</td>
-<td><a href="https://github.com/kovacsv"><img src="https://avatars.githubusercontent.com/u/2034315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kovacsv"><b>Viktor Kovacs</b></a><br><sub>&#64;kovacsv · 406 followers</sub></td>
+<td><a href="https://github.com/kovacsv"><img src="https://avatars.githubusercontent.com/u/2034315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kovacsv"><b>Viktor Kovacs</b></a><br><sub>&#64;kovacsv · 405 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">16</td>
 <td align="right">0</td>
@@ -1433,8 +1433,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 170 of 910 discovered developers (740 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 170 of 919 discovered developers (749 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

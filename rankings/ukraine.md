@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/serhii-londar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serhii-londar/open-source-mac-os-apps"><b>serhii-londar/open-source-mac-os-apps</b></a><br><sub>🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://…</sub></td>
-<td align="right"><b>52,261</b></td>
-<td align="right">3,706</td>
+<td align="right"><b>52,291</b></td>
+<td align="right">3,724</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/vadimdemedes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vadimdemedes/ink"><b>vadimdemedes/ink</b></a><br><sub>🌈 React for interactive command-line apps</sub></td>
-<td align="right"><b>40,386</b></td>
+<td align="right"><b>40,388</b></td>
 <td align="right">1,076</td>
 <td>TypeScript</td>
 </tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/dimsemenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimsemenov/PhotoSwipe"><b>dimsemenov/PhotoSwipe</b></a><br><sub>JavaScript image gallery for mobile and desktop, modular, framework independent</sub></td>
-<td align="right"><b>25,319</b></td>
+<td align="right"><b>25,322</b></td>
 <td align="right">3,260</td>
 <td>JavaScript</td>
 </tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/YoutubeDownloader"><b>Tyrrrz/YoutubeDownloader</b></a><br><sub>Downloads videos and playlists from YouTube</sub></td>
-<td align="right"><b>16,905</b></td>
+<td align="right"><b>16,907</b></td>
 <td align="right">2,127</td>
 <td>C#</td>
 </tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/DiscordChatExporter"><b>Tyrrrz/DiscordChatExporter</b></a><br><sub>Saves Discord chat logs to a file</sub></td>
-<td align="right"><b>12,556</b></td>
+<td align="right"><b>12,558</b></td>
 <td align="right">1,055</td>
 <td>C#</td>
 </tr>
@@ -101,8 +101,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/dimsemenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimsemenov/Magnific-Popup"><b>dimsemenov/Magnific-Popup</b></a><br><sub>Light and responsive lightbox script with focus on performance.</sub></td>
-<td align="right"><b>11,289</b></td>
-<td align="right">3,324</td>
+<td align="right"><b>11,290</b></td>
+<td align="right">3,323</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/CliWrap"><b>Tyrrrz/CliWrap</b></a><br><sub>Library for interacting with command-line interfaces</sub></td>
-<td align="right"><b>5,020</b></td>
+<td align="right"><b>5,021</b></td>
 <td align="right">289</td>
 <td>C#</td>
 </tr>
@@ -277,57 +277,57 @@
 <td align="right">37</td>
 <td><img src="https://github.com/vadimdemedes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vadimdemedes/tailwind-rn"><b>vadimdemedes/tailwind-rn</b></a><br><sub>🦎 Use Tailwind CSS in React Native projects</sub></td>
 <td align="right"><b>4,261</b></td>
-<td align="right">170</td>
+<td align="right">169</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/Phoenix"><b>Yalantis/Phoenix</b></a><br><sub>Phoenix Pull-to-Refresh</sub></td>
-<td align="right"><b>3,964</b></td>
-<td align="right">893</td>
+<td align="right"><b>3,963</b></td>
+<td align="right">891</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/hxehex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hxehex/russia-mobile-internet-whitelist"><b>hxehex/russia-mobile-internet-whitelist</b></a><br><sub>a list of domains and ips that stay live in russia when the mobile internet gets restricted</sub></td>
-<td align="right"><b>3,853</b></td>
+<td align="right"><b>3,851</b></td>
 <td align="right">108</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/Context-Menu.Android"><b>Yalantis/Context-Menu.Android</b></a><br><sub>You can easily add awesome animated context menu to your app.</sub></td>
-<td align="right"><b>3,814</b></td>
-<td align="right">952</td>
+<td align="right"><b>3,813</b></td>
+<td align="right">951</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/denji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denji/awesome-http-benchmark"><b>denji/awesome-http-benchmark</b></a><br><sub>HTTP(S) benchmark tools, testing/debugging, &amp; restAPI (RESTful)</sub></td>
-<td align="right"><b>3,797</b></td>
-<td align="right">265</td>
+<td align="right"><b>3,798</b></td>
+<td align="right">266</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/YoutubeExplode"><b>Tyrrrz/YoutubeExplode</b></a><br><sub>Abstraction layer over YouTube&#39;s internal API</sub></td>
-<td align="right"><b>3,766</b></td>
-<td align="right">605</td>
+<td align="right"><b>3,770</b></td>
+<td align="right">604</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/StarWars.iOS"><b>Yalantis/StarWars.iOS</b></a><br><sub>This component implements transition animation to crumble view-controller into tiny pieces.</sub></td>
-<td align="right"><b>3,756</b></td>
-<td align="right">355</td>
-<td>Swift</td>
+<td><img src="https://github.com/AChep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AChep/keyguard-app"><b>AChep/keyguard-app</b></a><br><sub>A password manager that supports Bitwarden platform and KeePass (KDBX) files. It autofills your logins, supports passke…</sub></td>
+<td align="right"><b>3,763</b></td>
+<td align="right">134</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/AChep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AChep/keyguard-app"><b>AChep/keyguard-app</b></a><br><sub>A password manager that supports Bitwarden platform and KeePass (KDBX) files. It autofills your logins, supports passke…</sub></td>
-<td align="right"><b>3,752</b></td>
-<td align="right">133</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/StarWars.iOS"><b>Yalantis/StarWars.iOS</b></a><br><sub>This component implements transition animation to crumble view-controller into tiny pieces.</sub></td>
+<td align="right"><b>3,755</b></td>
+<td align="right">355</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -353,14 +353,14 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/RevenantX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RevenantX/LiteNetLib"><b>RevenantX/LiteNetLib</b></a><br><sub>Lite reliable UDP library for Mono and .NET</sub></td>
-<td align="right"><b>3,650</b></td>
+<td align="right"><b>3,651</b></td>
 <td align="right">536</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/web-padawan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/web-padawan/awesome-web-components"><b>web-padawan/awesome-web-components</b></a><br><sub>A curated list of awesome Web Components resources.</sub></td>
-<td align="right"><b>3,638</b></td>
+<td align="right"><b>3,639</b></td>
 <td align="right">232</td>
 <td>—</td>
 </tr>
@@ -374,8 +374,8 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/mourner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mourner/suncalc"><b>mourner/suncalc</b></a><br><sub>A tiny JavaScript library for calculating sun/moon positions and phases.</sub></td>
-<td align="right"><b>3,522</b></td>
-<td align="right">443</td>
+<td align="right"><b>3,523</b></td>
+<td align="right">444</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -388,8 +388,8 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/croffasia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/croffasia/itsaplan"><b>croffasia/itsaplan</b></a><br><sub>⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and…</sub></td>
-<td align="right"><b>3,296</b></td>
-<td align="right">429</td>
+<td align="right"><b>3,348</b></td>
+<td align="right">440</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -402,14 +402,14 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/easymodo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/easymodo/qimgv"><b>easymodo/qimgv</b></a><br><sub>Image viewer. Fast, easy to use. Optional video support.</sub></td>
-<td align="right"><b>3,177</b></td>
+<td align="right"><b>3,178</b></td>
 <td align="right">227</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/danylovolokh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danylovolokh/VideoPlayerManager"><b>danylovolokh/VideoPlayerManager</b></a><br><sub>This is a project designed to help controlling Android MediaPlayer class. It makes it easier to use MediaPlayer ListVie…</sub></td>
-<td align="right"><b>3,145</b></td>
+<td align="right"><b>3,144</b></td>
 <td align="right">737</td>
 <td>Java</td>
 </tr>
@@ -423,28 +423,28 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/rashevskyv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rashevskyv/dbi"><b>rashevskyv/dbi</b></a><br><sub>Author is duckbill</sub></td>
-<td align="right"><b>3,013</b></td>
-<td align="right">136</td>
+<td align="right"><b>3,017</b></td>
+<td align="right">137</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/kozakdenys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kozakdenys/qr-code-styling"><b>kozakdenys/qr-code-styling</b></a><br><sub>Automaticly generate your styled QR code in your web app.</sub></td>
+<td align="right"><b>3,003</b></td>
+<td align="right">699</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/boo1ean.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boo1ean/casual"><b>boo1ean/casual</b></a><br><sub>Fake data generator for javascript</sub></td>
 <td align="right"><b>3,002</b></td>
 <td align="right">147</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
-<td><img src="https://github.com/kozakdenys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kozakdenys/qr-code-styling"><b>kozakdenys/qr-code-styling</b></a><br><sub>Automaticly generate your styled QR code in your web app.</sub></td>
-<td align="right"><b>3,001</b></td>
-<td align="right">699</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">61</td>
 <td><img src="https://github.com/cawa-93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cawa-93/vite-electron-builder"><b>cawa-93/vite-electron-builder</b></a><br><sub>Secure boilerplate for Electron app based on Vite. TypeScript + Vue/React/Angular/Svelte/Vanilla</sub></td>
-<td align="right"><b>2,992</b></td>
+<td align="right"><b>2,994</b></td>
 <td align="right">299</td>
 <td>TypeScript</td>
 </tr>
@@ -465,8 +465,8 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/LimerBoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LimerBoy/Impulse"><b>LimerBoy/Impulse</b></a><br><sub>:bomb: Impulse Denial-of-service ToolKit</sub></td>
-<td align="right"><b>2,891</b></td>
-<td align="right">537</td>
+<td align="right"><b>2,893</b></td>
+<td align="right">539</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -479,43 +479,43 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/LightBulb"><b>Tyrrrz/LightBulb</b></a><br><sub>Reduces eye strain by adjusting screen gamma based on the current time</sub></td>
-<td align="right"><b>2,850</b></td>
-<td align="right">179</td>
+<td align="right"><b>2,854</b></td>
+<td align="right">178</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/mourner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mourner/rbush"><b>mourner/rbush</b></a><br><sub>RBush — a high-performance JavaScript R-tree-based 2D spatial index for points and rectangles</sub></td>
 <td align="right"><b>2,792</b></td>
-<td align="right">253</td>
+<td align="right">254</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/RazrFalcon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RazrFalcon/cargo-bloat"><b>RazrFalcon/cargo-bloat</b></a><br><sub>Find out what takes most of the space in your executable.</sub></td>
 <td align="right"><b>2,783</b></td>
-<td align="right">59</td>
+<td align="right">60</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/NeXTs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NeXTs/Jets.js"><b>NeXTs/Jets.js</b></a><br><sub>Native CSS search engine</sub></td>
-<td align="right"><b>2,764</b></td>
-<td align="right">105</td>
+<td><img src="https://github.com/le0pard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/le0pard/pgtune"><b>le0pard/pgtune</b></a><br><sub>Pgtune - tuning PostgreSQL config by your hardware</sub></td>
+<td align="right"><b>2,763</b></td>
+<td align="right">248</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/le0pard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/le0pard/pgtune"><b>le0pard/pgtune</b></a><br><sub>Pgtune - tuning PostgreSQL config by your hardware</sub></td>
-<td align="right"><b>2,761</b></td>
-<td align="right">247</td>
+<td><img src="https://github.com/NeXTs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NeXTs/Jets.js"><b>NeXTs/Jets.js</b></a><br><sub>Native CSS search engine</sub></td>
+<td align="right"><b>2,763</b></td>
+<td align="right">105</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/esvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/esvit/ng-table"><b>esvit/ng-table</b></a><br><sub>Simple table with sorting and filtering on AngularJS</sub></td>
 <td align="right"><b>2,734</b></td>
-<td align="right">827</td>
+<td align="right">826</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -528,7 +528,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/APIs-guru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APIs-guru/graphql-faker"><b>APIs-guru/graphql-faker</b></a><br><sub>🎲 Mock or extend your GraphQL API with faked data. No coding required.</sub></td>
-<td align="right"><b>2,707</b></td>
+<td align="right"><b>2,706</b></td>
 <td align="right">228</td>
 <td>TypeScript</td>
 </tr>
@@ -542,36 +542,36 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/GuillotineMenu-Android"><b>Yalantis/GuillotineMenu-Android</b></a><br><sub>Neat library, that provides a simple way to implement guillotine-styled animation</sub></td>
-<td align="right"><b>2,690</b></td>
+<td align="right"><b>2,689</b></td>
 <td align="right">483</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/SnosMe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SnosMe/awakened-poe-trade"><b>SnosMe/awakened-poe-trade</b></a><br><sub>:heavy&#95;dollar&#95;sign: :hammer: Path of Exile app for price checking</sub></td>
-<td align="right"><b>2,642</b></td>
-<td align="right">817</td>
+<td align="right"><b>2,646</b></td>
+<td align="right">829</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/dkrivoruchko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dkrivoruchko/ScreenStream"><b>dkrivoruchko/ScreenStream</b></a><br><sub>ScreenStream Android App</sub></td>
-<td align="right"><b>2,616</b></td>
-<td align="right">522</td>
+<td align="right"><b>2,620</b></td>
+<td align="right">523</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/SergiusTheBest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergiusTheBest/plog"><b>SergiusTheBest/plog</b></a><br><sub>Portable, simple and extensible C++ logging library</sub></td>
-<td align="right"><b>2,605</b></td>
+<td align="right"><b>2,608</b></td>
 <td align="right">409</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/nortikin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nortikin/sverchok"><b>nortikin/sverchok</b></a><br><sub>Node-based visual programming for parametric 3D modeling and computational geometry in Blender</sub></td>
-<td align="right"><b>2,601</b></td>
-<td align="right">252</td>
+<td align="right"><b>2,607</b></td>
+<td align="right">253</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -584,7 +584,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/semanser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semanser/codel"><b>semanser/codel</b></a><br><sub>✨ Fully autonomous AI Agent that can perform complicated tasks and projects using terminal, browser, and editor.</sub></td>
-<td align="right"><b>2,477</b></td>
+<td align="right"><b>2,475</b></td>
 <td align="right">201</td>
 <td>TypeScript</td>
 </tr>
@@ -612,7 +612,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/samoshkin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samoshkin/tmux-config"><b>samoshkin/tmux-config</b></a><br><sub>Tmux configuration, that supercharges your tmux to build cozy and cool terminal environment</sub></td>
-<td align="right"><b>2,310</b></td>
+<td align="right"><b>2,311</b></td>
 <td align="right">514</td>
 <td>Shell</td>
 </tr>
@@ -640,14 +640,14 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/dedoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dedoc/scramble"><b>dedoc/scramble</b></a><br><sub>Modern Laravel OpenAPI (Swagger) documentation generator. No PHPDoc annotations required.</sub></td>
-<td align="right"><b>2,238</b></td>
+<td align="right"><b>2,237</b></td>
 <td align="right">224</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/vshymanskyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vshymanskyy/TinyGSM"><b>vshymanskyy/TinyGSM</b></a><br><sub>A small Arduino library for GSM modules, that just works</sub></td>
-<td align="right"><b>2,232</b></td>
+<td align="right"><b>2,234</b></td>
 <td align="right">795</td>
 <td>C++</td>
 </tr>
@@ -661,28 +661,28 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/sersavan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sersavan/shadcn-multi-select-component"><b>sersavan/shadcn-multi-select-component</b></a><br><sub>A multi-select component designed with shadcn/ui</sub></td>
-<td align="right"><b>2,207</b></td>
+<td align="right"><b>2,208</b></td>
 <td align="right">95</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/Euclid"><b>Yalantis/Euclid</b></a><br><sub>User Profile Interface Animation</sub></td>
-<td align="right"><b>2,206</b></td>
-<td align="right">542</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><img src="https://github.com/Devlight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devlight/NavigationTabStrip"><b>Devlight/NavigationTabStrip</b></a><br><sub>Navigation tab strip with smooth interaction.</sub></td>
 <td align="right"><b>2,205</b></td>
 <td align="right">309</td>
 <td>Java</td>
 </tr>
 <tr>
+<td align="right">94</td>
+<td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/Euclid"><b>Yalantis/Euclid</b></a><br><sub>User Profile Interface Animation</sub></td>
+<td align="right"><b>2,204</b></td>
+<td align="right">542</td>
+<td>Java</td>
+</tr>
+<tr>
 <td align="right">95</td>
 <td><img src="https://github.com/MasterDevX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MasterDevX/Termux-ADB"><b>MasterDevX/Termux-ADB</b></a><br><sub>Install ADB &amp; FastBoot Tools in Termux!</sub></td>
-<td align="right"><b>2,200</b></td>
+<td align="right"><b>2,202</b></td>
 <td align="right">336</td>
 <td>Shell</td>
 </tr>
@@ -695,30 +695,30 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/SergeyPirogov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergeyPirogov/webdriver_manager"><b>SergeyPirogov/webdriver&#95;manager</b></a></td>
+<td><img src="https://github.com/Mak5er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mak5er/AirCard-iOS"><b>Mak5er/AirCard-iOS</b></a><br><sub>Apple Wallet card skins and lock screen passcode themes on iOS 27.</sub></td>
 <td align="right"><b>2,176</b></td>
+<td align="right">286</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/SergeyPirogov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergeyPirogov/webdriver_manager"><b>SergeyPirogov/webdriver&#95;manager</b></a></td>
+<td align="right"><b>2,174</b></td>
 <td align="right">483</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/VolodymyrBaydalka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VolodymyrBaydalka/docxjs"><b>VolodymyrBaydalka/docxjs</b></a><br><sub>Docx rendering library</sub></td>
-<td align="right"><b>2,169</b></td>
+<td align="right"><b>2,170</b></td>
 <td align="right">305</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Mak5er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mak5er/AirCard-iOS"><b>Mak5er/AirCard-iOS</b></a><br><sub>Apple Wallet card skins and lock screen passcode themes on iOS 27.</sub></td>
-<td align="right"><b>2,162</b></td>
-<td align="right">285</td>
-<td>Swift</td>
-</tr>
-<tr>
 <td align="right">100</td>
 <td><img src="https://github.com/trunkmaster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trunkmaster/nextspace"><b>trunkmaster/nextspace</b></a><br><sub>NeXTSTEP-like desktop environment for Linux</sub></td>
-<td align="right"><b>2,142</b></td>
-<td align="right">89</td>
+<td align="right"><b>2,144</b></td>
+<td align="right">90</td>
 <td>Objective-C</td>
 </tr>
 </tbody>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2,142 stars; 150 attributed candidates are tracked.
-- 126 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 2,144 stars; 150 attributed candidates are tracked.
+- 145 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

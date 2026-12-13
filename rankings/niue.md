@@ -14,19 +14,96 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| ⚪ No attributable results | **0** | — | <a href="../data/NU.json">JSON</a> |
+| 🟡 Provisional | **10** | — | <a href="../data/NU.json">JSON</a> |
+
+> **Not yet re-verified.** 10 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
-> Discovery finished without finding any public GitHub profile whose location attributes unambiguously to this country. GitSphere does not fabricate or guess results.
+<table>
+<thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
+<tbody>
+<tr>
+<td align="right">1</td>
+<td><img src="https://github.com/ggai3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggai3/contrib-pool-3-346"><b>ggai3/contrib-pool-3-346</b></a></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td><img src="https://github.com/duckls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duckls/learning"><b>duckls/learning</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td><img src="https://github.com/Kasp42.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kasp42/Steam-Fast-Farm-Card"><b>Kasp42/Steam-Fast-Farm-Card</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td><img src="https://github.com/Fusion-Perception-Group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fusion-Perception-Group/AeroPointer"><b>Fusion-Perception-Group/AeroPointer</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/404joe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/404joe/csharp"><b>404joe/csharp</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><img src="https://github.com/Nuggetinator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nuggetinator/docco"><b>Nuggetinator/docco</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/numbultrascream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/numbultrascream/numbultrascream"><b>numbultrascream/numbultrascream</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><img src="https://github.com/rothbloodfire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rothbloodfire/rothbloodfire"><b>rothbloodfire/rothbloodfire</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/Sherdkull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sherdkull/Sherdkull"><b>Sherdkull/Sherdkull</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/zninjazibookscore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zninjazibookscore/zninjazibookscore"><b>zninjazibookscore/zninjazibookscore</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** No attributable results. 
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has — stars; 0 attributed candidates are tracked.
-- 7 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 10 attributed candidates are tracked.
+- 10 entries were carried over from the previous dataset and are pending revalidation.
+- 10 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 10 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **58** | 23 Nov 2026 | <a href="../../data/contributors/SM.json">JSON</a> |
+| 🟡 Provisional | **58** | 23 Nov 2026 | <a href="../../data/contributors/SM.json">JSON</a> |
 
 </div>
 
@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/agustingianni"><img src="https://avatars.githubusercontent.com/u/102623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agustingianni"><b>Agustin Gianni</b></a><br><sub>&#64;agustingianni · 220 followers</sub></td>
+<td><a href="https://github.com/agustingianni"><img src="https://avatars.githubusercontent.com/u/102623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agustingianni"><b>Agustin Gianni</b></a><br><sub>&#64;agustingianni · 219 followers</sub></td>
 <td align="right"><b>1,324</b></td>
 <td align="right">575</td>
 <td align="right">426</td>
@@ -551,7 +551,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 129 of 129 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

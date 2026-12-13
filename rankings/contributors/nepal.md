@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **146** | 22 Nov 2026 | <a href="../../data/contributors/NP.json">JSON</a> |
+| 🟡 Provisional | **146** | 22 Nov 2026 | <a href="../../data/contributors/NP.json">JSON</a> |
 
 </div>
 
@@ -340,7 +340,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/realsudarshan"><img src="https://avatars.githubusercontent.com/u/128029723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/realsudarshan"><b>Sudarshan Dhakal</b></a><br><sub>&#64;realsudarshan · 131 followers</sub></td>
+<td><a href="https://github.com/realsudarshan"><img src="https://avatars.githubusercontent.com/u/128029723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/realsudarshan"><b>Sudarshan Dhakal</b></a><br><sub>&#64;realsudarshan · 133 followers</sub></td>
 <td align="right"><b>506</b></td>
 <td align="right">410</td>
 <td align="right">71</td>
@@ -619,7 +619,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/Aayushstha1"><img src="https://avatars.githubusercontent.com/u/128682092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aayushstha1"><b>Aayush Shrestha</b></a><br><sub>&#64;Aayushstha1 · 123 followers</sub></td>
+<td><a href="https://github.com/Aayushstha1"><img src="https://avatars.githubusercontent.com/u/128682092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aayushstha1"><b>Aayush Shrestha</b></a><br><sub>&#64;Aayushstha1 · 137 followers</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">119</td>
 <td align="right">5</td>
@@ -1343,8 +1343,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 161 of 624 discovered developers (463 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 161 of 853 discovered developers (692 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 69 in round 1.

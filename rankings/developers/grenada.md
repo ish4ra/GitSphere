@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **123** | 04 Dec 2026 | <a href="../../data/developers/GD.json">JSON</a> |
+| 🟡 Provisional | **123** | 05 Dec 2026 | <a href="../../data/developers/GD.json">JSON</a> |
 
 </div>
 

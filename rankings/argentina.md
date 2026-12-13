@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/aseprite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aseprite/aseprite"><b>aseprite/aseprite</b></a><br><sub>Animated sprite editor &amp; pixel art tool (Windows, macOS, Linux)</sub></td>
-<td align="right"><b>41,506</b></td>
-<td align="right">9,698</td>
+<td align="right"><b>41,529</b></td>
+<td align="right">9,704</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/maurosoria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maurosoria/dirsearch"><b>maurosoria/dirsearch</b></a><br><sub>Web path scanner</sub></td>
-<td align="right"><b>15,165</b></td>
+<td align="right"><b>15,167</b></td>
 <td align="right">2,467</td>
 <td>Python</td>
 </tr>
@@ -136,15 +136,15 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/pazguille.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pazguille/offline-first"><b>pazguille/offline-first</b></a><br><sub>:electric&#95;plug: Everything you need to know to create offline-first web apps.</sub></td>
-<td align="right"><b>3,331</b></td>
+<td align="right"><b>3,332</b></td>
 <td align="right">197</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/google-play-scraper"><b>facundoolano/google-play-scraper</b></a><br><sub>Node.js scraper to get data from Google Play</sub></td>
-<td align="right"><b>3,018</b></td>
-<td align="right">727</td>
+<td align="right"><b>3,019</b></td>
+<td align="right">726</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/rome"><b>bevacqua/rome</b></a><br><sub>:calendar: Customizable date (and time) picker. Opt-in UI, no jQuery!</sub></td>
 <td align="right"><b>2,892</b></td>
-<td align="right">216</td>
+<td align="right">217</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -171,14 +171,14 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/gmoral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gmoral/Books"><b>gmoral/Books</b></a></td>
-<td align="right"><b>2,247</b></td>
-<td align="right">630</td>
+<td align="right"><b>2,251</b></td>
+<td align="right">631</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/alitto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alitto/pond"><b>alitto/pond</b></a><br><sub>🔘 Minimalistic and High-performance goroutine worker pool written in Go</sub></td>
-<td align="right"><b>2,204</b></td>
+<td align="right"><b>2,205</b></td>
 <td align="right">96</td>
 <td>Go</td>
 </tr>
@@ -192,15 +192,15 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/snowarch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snowarch/iNiR"><b>snowarch/iNiR</b></a><br><sub>// A Shell // now with less bloat and more stuff!</sub></td>
-<td align="right"><b>2,052</b></td>
+<td align="right"><b>2,063</b></td>
 <td align="right">121</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Axenide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axenide/Ambxst"><b>Axenide/Ambxst</b></a><br><sub>An Axtremely customizable shell.</sub></td>
-<td align="right"><b>1,922</b></td>
-<td align="right">132</td>
+<td align="right"><b>1,927</b></td>
+<td align="right">131</td>
 <td>QML</td>
 </tr>
 <tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/cosme12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cosme12/SimpleCoin"><b>cosme12/SimpleCoin</b></a><br><sub>Just a really simple, insecure and incomplete implementation of a blockchain for a cryptocurrency made in Python as edu…</sub></td>
-<td align="right"><b>1,780</b></td>
+<td align="right"><b>1,779</b></td>
 <td align="right">388</td>
 <td>Python</td>
 </tr>
@@ -227,28 +227,28 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/SpartanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SpartanJ/ecode"><b>SpartanJ/ecode</b></a><br><sub>Lightweight multi-platform code editor designed for modern hardware with a focus on responsiveness and performance.</sub></td>
-<td align="right"><b>1,712</b></td>
+<td align="right"><b>1,713</b></td>
 <td align="right">34</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/linuxmobile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxmobile/hyprland-dots"><b>linuxmobile/hyprland-dots</b></a> <sub>archived</sub><br><sub>A soft-spoken desktop environment. Harmonizing Hyprland’s logic with a gentle, minimalist aesthetic.</sub></td>
-<td align="right"><b>1,697</b></td>
+<td align="right"><b>1,696</b></td>
 <td align="right">86</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/rpg-cli"><b>facundoolano/rpg-cli</b></a><br><sub>Your filesystem as a dungeon!</sub></td>
-<td align="right"><b>1,678</b></td>
+<td align="right"><b>1,679</b></td>
 <td align="right">41</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/chinoogawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chinoogawa/fbht"><b>chinoogawa/fbht</b></a><br><sub>Facebook Hacking Tool</sub></td>
-<td align="right"><b>1,643</b></td>
+<td align="right"><b>1,644</b></td>
 <td align="right">496</td>
 <td>Python</td>
 </tr>
@@ -270,13 +270,13 @@
 <td align="right">36</td>
 <td><img src="https://github.com/jknack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jknack/handlebars.java"><b>jknack/handlebars.java</b></a><br><sub>Logic-less and semantic Mustache templates with Java</sub></td>
 <td align="right"><b>1,564</b></td>
-<td align="right">404</td>
+<td align="right">403</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/Axenide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axenide/Ax-Shell"><b>Axenide/Ax-Shell</b></a> <sub>archived</sub><br><sub>A hackable shell for Hyprland, powered by Fabric.</sub></td>
-<td align="right"><b>1,559</b></td>
+<td align="right"><b>1,558</b></td>
 <td align="right">128</td>
 <td>Python</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 707 stars; 150 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- 147 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

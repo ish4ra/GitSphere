@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **365** | 04 Dec 2026 | <a href="../../data/developers/MR.json">JSON</a> |
+| 🟡 Provisional | **365** | 05 Dec 2026 | <a href="../../data/developers/MR.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/MamadouAlySy"><img src="https://avatars.githubusercontent.com/u/80212571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MamadouAlySy"><b>Mamadou Aly Sy</b></a><br><sub>&#64;MamadouAlySy</sub></td>
-<td align="right"><b>82</b></td>
+<td align="right"><b>81</b></td>
 <td align="right">14</td>
 <td><sub>Nouakchoot, Mauritanie</sub></td>
 </tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/aziz0x00"><img src="https://avatars.githubusercontent.com/u/42474471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aziz0x00"><b>Aziz</b></a><br><sub>&#64;aziz0x00</sub></td>
-<td align="right"><b>60</b></td>
+<td align="right"><b>61</b></td>
 <td align="right">12</td>
 <td><sub>Mauritania</sub></td>
 </tr>
@@ -93,17 +93,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/LeminEly"><img src="https://avatars.githubusercontent.com/u/208537302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeminEly"><b>Lemin</b></a><br><sub>&#64;LeminEly</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">46</td>
+<td><sub>Mauritania</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/ahmed-abdat"><img src="https://avatars.githubusercontent.com/u/102254583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-abdat"><b>Ahmed Abdellahi Abdat</b></a><br><sub>&#64;ahmed-abdat</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">10</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/LeminEly"><img src="https://avatars.githubusercontent.com/u/208537302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeminEly"><b>Lemin</b></a><br><sub>&#64;LeminEly</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">46</td>
-<td><sub>Mauritania</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -977,7 +977,7 @@
 <td align="right">137</td>
 <td><a href="https://github.com/12ahm-c"><img src="https://avatars.githubusercontent.com/u/206128620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/12ahm-c"><b>ahmed ismail</b></a><br><sub>&#64;12ahm-c</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">45</td>
+<td align="right">49</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
@@ -2585,7 +2585,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 365 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 17 of 104 in round 1.
+- **Location discovery:** term 20 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

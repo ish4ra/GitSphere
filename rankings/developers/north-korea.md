@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **443** | 04 Dec 2026 | <a href="../../data/developers/KP.json">JSON</a> |
+| 🟡 Provisional | **443** | 05 Dec 2026 | <a href="../../data/developers/KP.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/x1hy9"><img src="https://avatars.githubusercontent.com/u/67219887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x1hy9"><b>MyeongGun Kim</b></a><br><sub>&#64;x1hy9</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">22</td>
 <td><sub>Pyongyang</sub></td>
 </tr>
@@ -345,30 +345,30 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/PookiePepelsss"><img src="https://avatars.githubusercontent.com/u/125786325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PookiePepelsss"><b>Pookie</b></a><br><sub>&#64;PookiePepelsss</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">4</td>
+<td><sub>North Korea</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/Clandestinos2C1"><img src="https://avatars.githubusercontent.com/u/271503802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Clandestinos2C1"><b>Clandestinos2C1</b></a><br><sub>&#64;Clandestinos2C1</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td><sub>Pyongyang, North Korea</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Meresye"><img src="https://avatars.githubusercontent.com/u/121928773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Meresye"><b>Meresye</b></a><br><sub>&#64;Meresye</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">55</td>
 <td><sub>North Korea</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/andrewlee1807"><img src="https://avatars.githubusercontent.com/u/63452676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewlee1807"><b>Andrew</b></a><br><sub>&#64;andrewlee1807</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">34</td>
-<td><sub>North Korea</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/PookiePepelsss"><img src="https://avatars.githubusercontent.com/u/125786325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PookiePepelsss"><b>Pookie</b></a><br><sub>&#64;PookiePepelsss</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">4</td>
 <td><sub>North Korea</sub></td>
 </tr>
 <tr>

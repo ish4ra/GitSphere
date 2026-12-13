@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **420** | 04 Dec 2026 | <a href="../../data/developers/AQ.json">JSON</a> |
+| 🟡 Provisional | **420** | 05 Dec 2026 | <a href="../../data/developers/AQ.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/bestruirui"><img src="https://avatars.githubusercontent.com/u/89796393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bestruirui"><b>BESTRUI</b></a><br><sub>&#64;bestruirui</sub></td>
-<td align="right"><b>126</b></td>
+<td align="right"><b>128</b></td>
 <td align="right">25</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -121,17 +121,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/r4sas"><img src="https://avatars.githubusercontent.com/u/7023612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r4sas"><b>R4SAS</b></a><br><sub>&#64;r4sas</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">54</td>
+<td><sub>Vostok Station, Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/pkasila"><img src="https://avatars.githubusercontent.com/u/17158860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pkasila"><b>Pavel Kasila</b></a><br><sub>&#64;pkasila</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">50</td>
 <td><sub>Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/r4sas"><img src="https://avatars.githubusercontent.com/u/7023612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r4sas"><b>R4SAS</b></a><br><sub>&#64;r4sas</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">54</td>
-<td><sub>Vostok Station, Antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -163,16 +163,16 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/SevenworksDev"><img src="https://avatars.githubusercontent.com/u/91027492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SevenworksDev"><b>Sevenworks</b></a><br><sub>&#64;SevenworksDev</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">8</td>
-<td><sub>Antarctica</sub></td>
+<td><a href="https://github.com/Amriez"><img src="https://avatars.githubusercontent.com/u/36630911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amriez"><b>AMRiezz</b></a><br><sub>&#64;Amriez</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">0</td>
+<td><sub>Antartika</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/IcingTomato"><img src="https://avatars.githubusercontent.com/u/24474531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IcingTomato"><b>icing&#64;tomato:~#</b></a><br><sub>&#64;IcingTomato</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">84</td>
+<td><a href="https://github.com/SevenworksDev"><img src="https://avatars.githubusercontent.com/u/91027492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SevenworksDev"><b>Sevenworks</b></a><br><sub>&#64;SevenworksDev</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">8</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>

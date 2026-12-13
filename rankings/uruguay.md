@@ -31,14 +31,14 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/davidmonterocrespo24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidmonterocrespo24/velxio"><b>davidmonterocrespo24/velxio</b></a><br><sub>Emulate Arduino, ESP32 &amp; Raspberry Pi. in your browser. Write code, compile, and run on 19 real boards — Arduino Uno, E…</sub></td>
-<td align="right"><b>4,390</b></td>
-<td align="right">498</td>
+<td align="right"><b>4,468</b></td>
+<td align="right">509</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/omab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omab/python-social-auth"><b>omab/python-social-auth</b></a><br><sub>Social auth made simple</sub></td>
-<td align="right"><b>2,798</b></td>
+<td align="right"><b>2,797</b></td>
 <td align="right">1,056</td>
 <td>Python</td>
 </tr>
@@ -59,14 +59,14 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/itaybre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itaybre/CameraController"><b>itaybre/CameraController</b></a><br><sub>📷 Control USB Cameras from an app</sub></td>
-<td align="right"><b>1,774</b></td>
+<td align="right"><b>1,776</b></td>
 <td align="right">106</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/yossdotpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yossdotpro/removerized"><b>yossdotpro/removerized</b></a><br><sub>AI Image Toolkit that runs fully in your browser — free, private, and offline-first.</sub></td>
-<td align="right"><b>1,637</b></td>
+<td align="right"><b>1,635</b></td>
 <td align="right">163</td>
 <td>TypeScript</td>
 </tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/CreateThrive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CreateThrive/react-firebase-admin"><b>CreateThrive/react-firebase-admin</b></a><br><sub>React ⚛️ starter kit with Firebase 🔥 and Bulma for setting up an admin dashboard - Highly scalable, PWA, Serverless</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>415</b></td>
 <td align="right">99</td>
 <td>JavaScript</td>
 </tr>
@@ -465,7 +465,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/carlosplanchon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlosplanchon/spidercreator"><b>carlosplanchon/spidercreator</b></a><br><sub>Automated web scraping spider generation using Browser Use and LLMs. Streamline the creation of Playwright-based spider…</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 153 stars; 150 attributed candidates are tracked.
-- 73 multi-repository owners are queued for expansion.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

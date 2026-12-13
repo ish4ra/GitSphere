@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **829** | 04 Dec 2026 | <a href="../../data/developers/LR.json">JSON</a> |
+| 🟡 Provisional | **829** | 05 Dec 2026 | <a href="../../data/developers/LR.json">JSON</a> |
 
 </div>
 
@@ -5763,7 +5763,7 @@
 </tr>
 <tr>
 <td align="right">821</td>
-<td><a href="https://github.com/wleador"><img src="https://avatars.githubusercontent.com/u/106312081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wleador"><b>broleador&#64;gmail.com</b></a><br><sub>&#64;wleador</sub></td>
+<td><a href="https://github.com/wleador"><img src="https://avatars.githubusercontent.com/u/106312081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wleador"><b>&#91;email&#93;</b></a><br><sub>&#64;wleador</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Liberia</sub></td>

@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardHome"><b>AdguardTeam/AdGuardHome</b></a><br><sub>Network-wide ads &amp; trackers blocking DNS server</sub></td>
-<td align="right"><b>39,250</b></td>
-<td align="right">2,667</td>
+<td align="right"><b>39,265</b></td>
+<td align="right">2,670</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/zloirock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zloirock/core-js"><b>zloirock/core-js</b></a><br><sub>Standard Library</sub></td>
 <td align="right"><b>25,513</b></td>
-<td align="right">1,669</td>
+<td align="right">1,668</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -87,22 +87,22 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/zakirullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirullin/files.md"><b>zakirullin/files.md</b></a><br><sub>🌱 Private, quiet space for thinking. Simple app for .md files.</sub></td>
-<td align="right"><b>4,204</b></td>
+<td align="right"><b>4,206</b></td>
 <td align="right">221</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/TrustTunnel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TrustTunnel/TrustTunnel"><b>TrustTunnel/TrustTunnel</b></a><br><sub>Modern, fast and obfuscated VPN protocol</sub></td>
-<td align="right"><b>3,653</b></td>
+<td align="right"><b>3,658</b></td>
 <td align="right">262</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/dnsproxy"><b>AdguardTeam/dnsproxy</b></a><br><sub>Simple DNS proxy with DoH, DoT, DoQ and DNSCrypt support</sub></td>
-<td align="right"><b>3,431</b></td>
-<td align="right">351</td>
+<td align="right"><b>3,435</b></td>
+<td align="right">352</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -115,21 +115,21 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForAndroid"><b>AdguardTeam/AdguardForAndroid</b></a><br><sub>Open bug tracker for Android version of AdGuard.</sub></td>
-<td align="right"><b>1,990</b></td>
+<td align="right"><b>1,991</b></td>
 <td align="right">123</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/GreenmaskIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GreenmaskIO/greenmask"><b>GreenmaskIO/greenmask</b></a><br><sub>Database anonymization and test data management</sub></td>
-<td align="right"><b>1,821</b></td>
+<td align="right"><b>1,823</b></td>
 <td align="right">89</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForiOS"><b>AdguardTeam/AdguardForiOS</b></a><br><sub>The most advanced ad blocker for iOS</sub></td>
-<td align="right"><b>1,734</b></td>
+<td align="right"><b>1,736</b></td>
 <td align="right">253</td>
 <td>Swift</td>
 </tr>
@@ -157,14 +157,14 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardSDNSFilter"><b>AdguardTeam/AdGuardSDNSFilter</b></a><br><sub>AdGuard DNS filter</sub></td>
-<td align="right"><b>1,452</b></td>
-<td align="right">204</td>
+<td align="right"><b>1,456</b></td>
+<td align="right">206</td>
 <td>Adblock Filter List</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardExtra"><b>AdguardTeam/AdGuardExtra</b></a><br><sub>AdGuard Extra is designed to solve complicated cases when regular ad blocking rules aren&#39;t enough.</sub></td>
-<td align="right"><b>1,421</b></td>
+<td align="right"><b>1,426</b></td>
 <td align="right">35</td>
 <td>—</td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardMiniForMac"><b>AdguardTeam/AdGuardMiniForMac</b></a><br><sub>AdGuard Mini for macOS</sub></td>
-<td align="right"><b>1,195</b></td>
+<td align="right"><b>1,196</b></td>
 <td align="right">84</td>
 <td>TypeScript</td>
 </tr>
@@ -206,23 +206,23 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardDNS"><b>AdguardTeam/AdGuardDNS</b></a><br><sub>Public DNS resolver that protects you from ad trackers</sub></td>
-<td align="right"><b>975</b></td>
-<td align="right">84</td>
+<td align="right"><b>976</b></td>
+<td align="right">85</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">28</td>
+<td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForWindows"><b>AdguardTeam/AdguardForWindows</b></a><br><sub>AdGuard for Windows open bug tracker</sub></td>
+<td align="right"><b>921</b></td>
+<td align="right">87</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/modus-themes"><b>protesilaos/modus-themes</b></a><br><sub>Highly accessible themes for GNU Emacs, conforming with the highest standard for colour contrast between background and…</sub></td>
 <td align="right"><b>921</b></td>
 <td align="right">79</td>
 <td>Emacs Lisp</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForWindows"><b>AdguardTeam/AdguardForWindows</b></a><br><sub>AdGuard for Windows open bug tracker</sub></td>
-<td align="right"><b>919</b></td>
-<td align="right">87</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/PopupBlocker"><b>AdguardTeam/PopupBlocker</b></a><br><sub>Popup blocking userscript</sub></td>
-<td align="right"><b>475</b></td>
+<td align="right"><b>477</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
@@ -444,7 +444,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/alexanderskulikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts"><b>alexanderskulikov/discrete-math-python-scripts</b></a><br><sub>Python code snippets from Discrete Mathematics for Computer Science specialization at Coursera</sub></td>
-<td align="right"><b>464</b></td>
+<td align="right"><b>465</b></td>
 <td align="right">175</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -459,7 +459,7 @@
 <td align="right">63</td>
 <td><img src="https://github.com/lisachenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lisachenko/z-engine"><b>lisachenko/z-engine</b></a><br><sub>:zap: PHP Engine Direct API</sub></td>
 <td align="right"><b>464</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td>C</td>
 </tr>
 <tr>
@@ -472,21 +472,21 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/Xiaohan-Chen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xiaohan-Chen/bear_fault_diagnosis"><b>Xiaohan-Chen/bear&#95;fault&#95;diagnosis</b></a><br><sub>Bearing fault diagnosis model based on MCNN-LSTM</sub></td>
-<td align="right"><b>454</b></td>
+<td align="right"><b>455</b></td>
 <td align="right">53</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/debut-js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debut-js/Indicators"><b>debut-js/Indicators</b></a><br><sub>Technical indicators for cryptocurrencies, stocks and forex. To work with historical and real price data. One of the mo…</sub></td>
-<td align="right"><b>447</b></td>
+<td align="right"><b>448</b></td>
 <td align="right">59</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/NikAshanin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NikAshanin/Solution-Architect-Road-Map"><b>NikAshanin/Solution-Architect-Road-Map</b></a></td>
-<td align="right"><b>437</b></td>
+<td align="right"><b>438</b></td>
 <td align="right">95</td>
 <td>—</td>
 </tr>
@@ -500,35 +500,35 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/adguardcert"><b>AdguardTeam/adguardcert</b></a><br><sub>Magisk module that allows using AdGuard&#39;s HTTPS filtering for all apps</sub></td>
-<td align="right"><b>431</b></td>
+<td align="right"><b>434</b></td>
 <td align="right">37</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/HostlistsRegistry"><b>AdguardTeam/HostlistsRegistry</b></a><br><sub>Known hosts blocklists that are made available to the users of AdGuard products</sub></td>
-<td align="right"><b>426</b></td>
-<td align="right">115</td>
+<td align="right"><b>427</b></td>
+<td align="right">116</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/frangoud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frangoud/ZoteroDuplicatesMerger"><b>frangoud/ZoteroDuplicatesMerger</b></a><br><sub>A zotero plugin to automatically merge duplicate items</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>415</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/Bearle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bearle/django-private-chat"><b>Bearle/django-private-chat</b></a><br><sub>(Deprecated - Please check out https://github.com/Bearle/django&#95;private&#95;chat2) Django one-to-one Websocket-based Asynci…</sub></td>
-<td align="right"><b>415</b></td>
+<td align="right"><b>414</b></td>
 <td align="right">130</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/rock88.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rock88/moonlight-nx"><b>rock88/moonlight-nx</b></a><br><sub>Moonlight port for Horizon OS</sub></td>
-<td align="right"><b>410</b></td>
+<td align="right"><b>411</b></td>
 <td align="right">42</td>
 <td>C++</td>
 </tr>
@@ -604,17 +604,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/FiltersRegistry"><b>AdguardTeam/FiltersRegistry</b></a><br><sub>Known filters subscriptions transformed for better compatibility with AdGuard</sub></td>
+<td align="right"><b>374</b></td>
+<td align="right">75</td>
+<td>Adblock Filter List</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/onegray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onegray/RadioButton-ios"><b>onegray/RadioButton-ios</b></a><br><sub>Lightweight RadioButton class for iOS</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">67</td>
 <td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/FiltersRegistry"><b>AdguardTeam/FiltersRegistry</b></a><br><sub>Known filters subscriptions transformed for better compatibility with AdGuard</sub></td>
-<td align="right"><b>371</b></td>
-<td align="right">75</td>
-<td>Adblock Filter List</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -655,7 +655,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/gomitmproxy"><b>AdguardTeam/gomitmproxy</b></a><br><sub>Simple golang mitm proxy implementation</sub></td>
 <td align="right"><b>350</b></td>
-<td align="right">71</td>
+<td align="right">70</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -703,7 +703,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForMac"><b>AdguardTeam/AdguardForMac</b></a><br><sub>Open bug tracker for Mac version of AdGuard</sub></td>
-<td align="right"><b>333</b></td>
+<td align="right"><b>332</b></td>
 <td align="right">18</td>
 <td>—</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 328 stars; 150 attributed candidates are tracked.
-- 84 multi-repository owners are queued for expansion.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

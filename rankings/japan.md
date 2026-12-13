@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/wasabeef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasabeef/awesome-android-ui"><b>wasabeef/awesome-android-ui</b></a><br><sub>A curated list of awesome Android UI/UX libraries</sub></td>
-<td align="right"><b>58,913</b></td>
+<td align="right"><b>58,926</b></td>
 <td align="right">10,233</td>
 <td>—</td>
 </tr>
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/AtsushiSakai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AtsushiSakai/PythonRobotics"><b>AtsushiSakai/PythonRobotics</b></a><br><sub>Python sample codes and textbook for robotics algorithms.</sub></td>
-<td align="right"><b>31,093</b></td>
-<td align="right">7,466</td>
+<td align="right"><b>31,103</b></td>
+<td align="right">7,467</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -59,29 +59,29 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/yamadashy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yamadashy/repomix"><b>yamadashy/repomix</b></a><br><sub>📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you n…</sub></td>
-<td align="right"><b>29,834</b></td>
-<td align="right">1,689</td>
+<td align="right"><b>29,862</b></td>
+<td align="right">1,691</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/nagadomi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nagadomi/waifu2x"><b>nagadomi/waifu2x</b></a><br><sub>Image Super-Resolution for Anime-Style Art</sub></td>
-<td align="right"><b>28,237</b></td>
+<td align="right"><b>28,238</b></td>
 <td align="right">2,646</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/ruby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruby/ruby"><b>ruby/ruby</b></a><br><sub>The Ruby Programming Language</sub></td>
-<td align="right"><b>23,895</b></td>
-<td align="right">5,725</td>
+<td align="right"><b>23,898</b></td>
+<td align="right">5,726</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/dennybritz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dennybritz/reinforcement-learning"><b>dennybritz/reinforcement-learning</b></a><br><sub>Implementation of Reinforcement Learning Algorithms. Python, OpenAI Gym, Tensorflow. Exercises and Solutions to accompa…</sub></td>
-<td align="right"><b>22,192</b></td>
-<td align="right">6,092</td>
+<td align="right"><b>22,193</b></td>
+<td align="right">6,091</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/kitao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kitao/pyxel"><b>kitao/pyxel</b></a><br><sub>A retro game engine for Python</sub></td>
-<td align="right"><b>18,728</b></td>
+<td align="right"><b>18,730</b></td>
 <td align="right">982</td>
 <td>Rust</td>
 </tr>
@@ -130,7 +130,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/Mikubill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mikubill/sd-webui-controlnet"><b>Mikubill/sd-webui-controlnet</b></a><br><sub>WebUI extension for ControlNet</sub></td>
 <td align="right"><b>17,773</b></td>
-<td align="right">1,991</td>
+<td align="right">1,990</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/mame.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mame/quine-relay"><b>mame/quine-relay</b></a><br><sub>An uroboros program with 100+ programming languages</sub></td>
 <td align="right"><b>14,634</b></td>
-<td align="right">567</td>
+<td align="right">566</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -347,7 +347,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/wasabeef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasabeef/android-gpuimage"><b>wasabeef/android-gpuimage</b></a><br><sub>Android filters based on OpenGL (idea from GPUImage for iOS)</sub></td>
 <td align="right"><b>9,149</b></td>
-<td align="right">2,287</td>
+<td align="right">2,286</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -584,7 +584,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/wasabeef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasabeef/richeditor-android"><b>wasabeef/richeditor-android</b></a><br><sub>RichEditor for Android is a beautiful Rich Text WYSIWYG Editor for Android.</sub></td>
-<td align="right"><b>6,346</b></td>
+<td align="right"><b>6,345</b></td>
 <td align="right">1,203</td>
 <td>Java</td>
 </tr>
@@ -696,7 +696,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/wasabeef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasabeef/Blurry"><b>wasabeef/Blurry</b></a><br><sub>Blurry is an easy blur library for Android</sub></td>
-<td align="right"><b>5,642</b></td>
+<td align="right"><b>5,640</b></td>
 <td align="right">601</td>
 <td>Java</td>
 </tr>
@@ -717,7 +717,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/wasabeef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasabeef/awesome-android-libraries"><b>wasabeef/awesome-android-libraries</b></a><br><sub>This is an alphabetical list of libraries for Android development, the majority being actively maintained.</sub></td>
-<td align="right"><b>5,532</b></td>
+<td align="right"><b>5,531</b></td>
 <td align="right">1,220</td>
 <td>—</td>
 </tr>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 5,532 stars; 150 attributed candidates are tracked.
-- 102 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 5,531 stars; 150 attributed candidates are tracked.
+- 139 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

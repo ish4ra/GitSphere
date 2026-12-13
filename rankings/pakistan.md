@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/claude-code-best-practice"><b>shanraisshan/claude-code-best-practice</b></a><br><sub>from vibe coding to agentic engineering - practice makes claude perfect</sub></td>
-<td align="right"><b>69,834</b></td>
-<td align="right">6,916</td>
+<td align="right"><b>69,844</b></td>
+<td align="right">6,915</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/farhanashrafdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/farhanashrafdev/90DaysOfCyberSecurity"><b>farhanashrafdev/90DaysOfCyberSecurity</b></a><br><sub>This repository contains a 90-day cybersecurity study plan, along with resources and materials for learning various cyb…</sub></td>
-<td align="right"><b>22,068</b></td>
-<td align="right">2,646</td>
+<td align="right"><b>22,085</b></td>
+<td align="right">2,649</td>
 <td>—</td>
 </tr>
 <tr>
@@ -241,71 +241,71 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/JinaClip"><b>AhmadHassan-BTed/JinaClip</b></a><br><sub>Professional-grade, local-first browser extension that transforms any webpage into high-fidelity, LLM-friendly Markdown…</sub></td>
-<td align="right"><b>4,133</b></td>
+<td align="right"><b>4,130</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/r0oth3x49.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0oth3x49/ghauri"><b>r0oth3x49/ghauri</b></a><br><sub>An advanced cross-platform tool that automates the process of detecting and exploiting SQL injection security flaws</sub></td>
-<td align="right"><b>4,109</b></td>
+<td align="right"><b>4,113</b></td>
 <td align="right">425</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Darkument"><b>AhmadHassan-BTed/Darkument</b></a><br><sub>A sleek, privacy-focused browser extension that brings a native dark mode experience to online documents. Built with cl…</sub></td>
-<td align="right"><b>3,987</b></td>
+<td align="right"><b>3,984</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/.github"><b>byted-technologies/.github</b></a></td>
-<td align="right"><b>3,958</b></td>
+<td align="right"><b>3,954</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Attendify"><b>AhmadHassan-BTed/Attendify</b></a><br><sub>A human-centric Attendance &amp; Leave Management Portal built with PHP, MySQL, and ag-Grid. #php #mysql #javascript #css #…</sub></td>
-<td align="right"><b>3,939</b></td>
+<td align="right"><b>3,937</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/PortfolioWebsite"><b>AhmadHassan-BTed/PortfolioWebsite</b></a><br><sub>My personal website showcasing my work in Software Engineering and Graphic Design. A simple, multi-page static site bui…</sub></td>
-<td align="right"><b>3,928</b></td>
+<td align="right"><b>3,926</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/EQAI"><b>AhmadHassan-BTed/EQAI</b></a><br><sub>A highly specialized reverse-engineering pipeline designed to structurally transplant original Vanilla character models…</sub></td>
-<td align="right"><b>3,925</b></td>
+<td align="right"><b>3,923</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Parchment"><b>AhmadHassan-BTed/Parchment</b></a><br><sub>A soulful, production-grade PDF reader for Android featuring a &quot;Warm Paper&quot; aesthetic, gesture-driven interface, and a…</sub></td>
-<td align="right"><b>3,577</b></td>
+<td align="right"><b>3,575</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/tkarim45.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tkarim45/Beginner-Data-Science-Projects"><b>tkarim45/Beginner-Data-Science-Projects</b></a><br><sub>This repository is a curated collection of hands-on data science projects tailored for beginners. Whether you&#39;re just s…</sub></td>
-<td align="right"><b>3,417</b></td>
-<td align="right">615</td>
+<td align="right"><b>3,423</b></td>
+<td align="right">616</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/Ovi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ovi/DummyJSON"><b>Ovi/DummyJSON</b></a><br><sub>DummyJSON.com provides different types of REST Endpoints filled with JSON data which you can use in developing the fron…</sub></td>
-<td align="right"><b>3,003</b></td>
-<td align="right">316</td>
+<td align="right"><b>3,005</b></td>
+<td align="right">317</td>
 <td>EJS</td>
 </tr>
 <tr>
@@ -318,63 +318,63 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/ScrollToPrompt"><b>AhmadHassan-BTed/ScrollToPrompt</b></a><br><sub>Navigation minimap extension for modern AI chat interfaces, injecting responsive scrollbar indicators via Shadow DOM is…</sub></td>
-<td align="right"><b>2,759</b></td>
-<td align="right">1</td>
+<td align="right"><b>2,757</b></td>
+<td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/GardenPulse"><b>AhmadHassan-BTed/GardenPulse</b></a><br><sub>Method-agnostic smart garden companion built with React Native, Expo, and TypeScript. Adapts to soil, hydro, container,…</sub></td>
-<td align="right"><b>2,745</b></td>
+<td align="right"><b>2,743</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/AuraEconomy"><b>AhmadHassan-BTed/AuraEconomy</b></a><br><sub>Interactive Twitch gamification engine combining C# Streamer.bot pipelines, WAL-mode SQLite, and visual WebSockets over…</sub></td>
-<td align="right"><b>2,734</b></td>
+<td align="right"><b>2,732</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/saifyxpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saifyxpro/HeadlessX"><b>saifyxpro/HeadlessX</b></a><br><sub>The undetected self-hosted browser automation platform. Powered by Camoufox (Firefox) for 0% detection rates. Built for…</sub></td>
-<td align="right"><b>2,372</b></td>
+<td align="right"><b>2,374</b></td>
 <td align="right">285</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/ammarahm-ed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ammarahm-ed/react-native-actions-sheet"><b>ammarahm-ed/react-native-actions-sheet</b></a><br><sub>A Cross Platform(Android, iOS &amp; Web) ActionSheet with a flexible api, native performance for react native. Create anyth…</sub></td>
-<td align="right"><b>2,201</b></td>
+<td align="right"><b>2,202</b></td>
 <td align="right">158</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/mrsaeeddev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrsaeeddev/free-ai-resources"><b>mrsaeeddev/free-ai-resources</b></a><br><sub>🚀 FREE AI Resources - 🎓 Courses, 👷 Jobs, 📝 Blogs, 🔬 AI Research, and many more - for everyone!</sub></td>
-<td align="right"><b>2,041</b></td>
+<td align="right"><b>2,042</b></td>
 <td align="right">332</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/all-rl-algorithms"><b>FareedKhan-dev/all-rl-algorithms</b></a><br><sub>Implementation of all RL algorithms in a simpler way</sub></td>
-<td align="right"><b>2,010</b></td>
-<td align="right">382</td>
+<td align="right"><b>2,011</b></td>
+<td align="right">384</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/evildevill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evildevill/instahack"><b>evildevill/instahack</b></a><br><sub>instahack is a bash &amp; python based script which is officially made to test password strength of Instagram account from…</sub></td>
-<td align="right"><b>1,967</b></td>
-<td align="right">381</td>
+<td align="right"><b>1,969</b></td>
+<td align="right">380</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/shahraizali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahraizali/awesome-django"><b>shahraizali/awesome-django</b></a><br><sub>The Best Django Resource, Awesome Django for mature packages.</sub></td>
-<td align="right"><b>1,920</b></td>
+<td align="right"><b>1,924</b></td>
 <td align="right">288</td>
 <td>—</td>
 </tr>
@@ -395,15 +395,15 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/MTK911.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MTK911/Attiny85"><b>MTK911/Attiny85</b></a><br><sub>RubberDucky like payloads for DigiSpark Attiny85</sub></td>
-<td align="right"><b>1,653</b></td>
+<td align="right"><b>1,652</b></td>
 <td align="right">406</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/RainGen-RainGenerator"><b>AhmadHassan-BTed/RainGen-RainGenerator</b></a><br><sub>This repository will be used to develop a rain generator, actually it use white noises to simulate wind and have an int…</sub></td>
-<td align="right"><b>1,633</b></td>
-<td align="right">1</td>
+<td align="right"><b>1,635</b></td>
+<td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -500,7 +500,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/codex-cli-best-practice"><b>shanraisshan/codex-cli-best-practice</b></a><br><sub>from vibe coding to agentic engineering - practice makes codex perfect</sub></td>
-<td align="right"><b>1,045</b></td>
+<td align="right"><b>1,053</b></td>
 <td align="right">69</td>
 <td>Python</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 577 stars; 150 attributed candidates are tracked.
-- 121 multi-repository owners are queued for expansion.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **88** | 10 Dec 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -38,21 +38,21 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/borisdj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borisdj/EFCore.BulkExtensions"><b>borisdj/EFCore.BulkExtensions</b></a><br><sub>Entity Framework EF Core efcore Bulk Batch Extensions with BulkCopy in .Net for Insert Update Delete Read (CRUD), Trunc…</sub></td>
-<td align="right"><b>3,996</b></td>
-<td align="right">634</td>
+<td align="right"><b>3,995</b></td>
+<td align="right">632</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/elvirbrk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elvirbrk/NoteHighlight2016"><b>elvirbrk/NoteHighlight2016</b></a><br><sub>Source code syntax highlighting for OneNote 2016 and OneNote for O365 . NoteHighlight 2013 port for OneNote 2016 (32-bi…</sub></td>
-<td align="right"><b>3,929</b></td>
-<td align="right">390</td>
+<td align="right"><b>3,930</b></td>
+<td align="right">389</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/inputsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inputsh/awesome-c"><b>inputsh/awesome-c</b></a> <sub>archived</sub><br><sub>Continuing the development of awesome-c list on GitHub</sub></td>
-<td align="right"><b>3,862</b></td>
+<td align="right"><b>3,863</b></td>
 <td align="right">365</td>
 <td>—</td>
 </tr>
@@ -67,7 +67,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/Kodiqa-Solutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kodiqa-Solutions/VaultS3"><b>Kodiqa-Solutions/VaultS3</b></a><br><sub>Lightweight, S3-compatible object storage server with built-in web dashboard. Single binary, low memory, encryption at…</sub></td>
 <td align="right"><b>1,749</b></td>
-<td align="right">104</td>
+<td align="right">105</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -219,16 +219,16 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/MS-WEB-BN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MS-WEB-BN/t14m4t"><b>MS-WEB-BN/t14m4t</b></a><br><sub>Automated brute-forcing attack tool.</sub></td>
-<td align="right"><b>423</b></td>
-<td align="right">83</td>
+<td><img src="https://github.com/vladimir-cicovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladimir-cicovic/wifi_pass"><b>vladimir-cicovic/wifi&#95;pass</b></a><br><sub>Collection of passwords from torrents/dumps/others - uniq, sorted, removed length bellow 8 for wifi cracking</sub></td>
+<td align="right"><b>425</b></td>
+<td align="right">57</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/vladimir-cicovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladimir-cicovic/wifi_pass"><b>vladimir-cicovic/wifi&#95;pass</b></a><br><sub>Collection of passwords from torrents/dumps/others - uniq, sorted, removed length bellow 8 for wifi cracking</sub></td>
+<td><img src="https://github.com/MS-WEB-BN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MS-WEB-BN/t14m4t"><b>MS-WEB-BN/t14m4t</b></a><br><sub>Automated brute-forcing attack tool.</sub></td>
 <td align="right"><b>423</b></td>
-<td align="right">57</td>
+<td align="right">83</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/MS-WEB-BN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MS-WEB-BN/c41n"><b>MS-WEB-BN/c41n</b></a><br><sub>Automated rogue access point setup tool.</sub></td>
 <td align="right"><b>204</b></td>
-<td align="right">37</td>
+<td align="right">36</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -637,6 +637,90 @@
 <td align="right">16</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/sake92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sake92/nand2tetris"><b>sake92/nand2tetris</b></a><br><sub>Nand2Tetris course solutions</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">26</td>
+<td>Scala</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/miroslavvidovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miroslavvidovic/rofi-scripts"><b>miroslavvidovic/rofi-scripts</b></a><br><sub>Small scripts for rofi</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">7</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/inelpandzic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inelpandzic/imdgo"><b>inelpandzic/imdgo</b></a><br><sub>A simple In-Memory Data Grid in Go</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">2</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/BenjaminMahmic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenjaminMahmic/Chat-App-UI"><b>BenjaminMahmic/Chat-App-UI</b></a></td>
+<td align="right"><b>74</b></td>
+<td align="right">30</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/zoran-petrovic-87.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zoran-petrovic-87/WebApiBoilerplate"><b>zoran-petrovic-87/WebApiBoilerplate</b></a><br><sub>Boilerplate project for ASP.NET Core WebAPI: user registration and authentication, localization, logging, sending email…</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">14</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/awsbosnia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awsbosnia/devops-aws-mentorship-program"><b>awsbosnia/devops-aws-mentorship-program</b></a><br><sub>Repository used for AWS Community Bosnia DevOps Mentorship program</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">26</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/edinSahbaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edinSahbaz/clean-api-template"><b>edinSahbaz/clean-api-template</b></a><br><sub>Template for Asp.Net Core Web API with CLEAN architecture and CQRS Pattern.</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">26</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/amarsahinovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amarsahinovic/django-zurb-foundation"><b>amarsahinovic/django-zurb-foundation</b></a><br><sub>Django Zurb Foundation 5 package</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">20</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/emchooo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emchooo/mailness"><b>emchooo/mailness</b></a><br><sub>Mailness - self hosted email marketing platform</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">23</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/Admer456.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Admer456/halflife-adm"><b>Admer456/halflife-adm</b></a> <sub>archived</sub><br><sub>Half-Life: Advanced Development Mod</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">1</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/hernad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hernad/easyrec"><b>hernad/easyrec</b></a> <sub>archived</sub><br><sub>easyrec</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">31</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/Seekiii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Seekiii/nv_loadingscreen"><b>Seekiii/nv&#95;loadingscreen</b></a><br><sub>The FiveM Loading Screen Script is designed to enhance the player&#39;s experience while waiting to join the server. This s…</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">18</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -645,8 +729,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 77 stars; 88 attributed candidates are tracked.
-- 1 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 44 stars; 150 attributed candidates are tracked.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

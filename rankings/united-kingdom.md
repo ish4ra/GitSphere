@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/nilbuild.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nilbuild/developer-roadmap"><b>nilbuild/developer-roadmap</b></a><br><sub>Interactive roadmaps, guides and other educational content to help developers grow in their careers.</sub></td>
-<td align="right"><b>373,706</b></td>
-<td align="right">45,504</td>
+<td align="right"><b>373,758</b></td>
+<td align="right">45,508</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/nilbuild.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nilbuild/design-patterns-for-humans"><b>nilbuild/design-patterns-for-humans</b></a><br><sub>An ultra-simplified explanation to design patterns</sub></td>
-<td align="right"><b>48,993</b></td>
+<td align="right"><b>48,995</b></td>
 <td align="right">5,558</td>
 <td>—</td>
 </tr>
@@ -171,8 +171,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/abhisheknaiidu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme"><b>abhisheknaiidu/awesome-github-profile-readme</b></a><br><sub>😎 A curated list of awesome GitHub Profile which updates in real time</sub></td>
-<td align="right"><b>31,765</b></td>
-<td align="right">4,600</td>
+<td align="right"><b>31,780</b></td>
+<td align="right">4,598</td>
 <td>—</td>
 </tr>
 <tr>
@@ -185,8 +185,8 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/MichaelCade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MichaelCade/90DaysOfDevOps"><b>MichaelCade/90DaysOfDevOps</b></a><br><sub>This repository started out as a learning in public project for myself and has now become a structured learning map for…</sub></td>
-<td align="right"><b>31,012</b></td>
-<td align="right">6,816</td>
+<td align="right"><b>31,013</b></td>
+<td align="right">6,815</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -227,8 +227,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/dwmkerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwmkerr/hacker-laws"><b>dwmkerr/hacker-laws</b></a><br><sub>🧠 Laws, Theories, Principles and Patterns for developers and technologists.</sub></td>
-<td align="right"><b>27,961</b></td>
-<td align="right">1,594</td>
+<td align="right"><b>27,964</b></td>
+<td align="right">1,595</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -387,17 +387,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/owainlewis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owainlewis/awesome-artificial-intelligence"><b>owainlewis/awesome-artificial-intelligence</b></a><br><sub>A curated list of Artificial Intelligence (AI) courses, books, video lectures and papers.</sub></td>
+<td align="right"><b>16,949</b></td>
+<td align="right">2,586</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/triggerdotdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triggerdotdev/trigger.dev"><b>triggerdotdev/trigger.dev</b></a><br><sub>Trigger.dev – build and deploy durable AI agents and workflows</sub></td>
 <td align="right"><b>16,947</b></td>
 <td align="right">1,575</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><img src="https://github.com/owainlewis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owainlewis/awesome-artificial-intelligence"><b>owainlewis/awesome-artificial-intelligence</b></a><br><sub>A curated list of Artificial Intelligence (AI) courses, books, video lectures and papers.</sub></td>
-<td align="right"><b>16,943</b></td>
-<td align="right">2,585</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 10,026 stars; 150 attributed candidates are tracked.
-- 140 multi-repository owners are queued for expansion.
+- 146 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 192 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

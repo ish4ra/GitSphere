@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **405** | 04 Dec 2026 | <a href="../../data/developers/SO.json">JSON</a> |
+| 🟡 Provisional | **405** | 05 Dec 2026 | <a href="../../data/developers/SO.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/omartood"><img src="https://avatars.githubusercontent.com/u/129175570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omartood"><b>Omar Tood</b></a><br><sub>&#64;omartood</sub></td>
-<td align="right"><b>607</b></td>
+<td align="right"><b>608</b></td>
 <td align="right">137</td>
 <td><sub>Somalia</sub></td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/baabale"><img src="https://avatars.githubusercontent.com/u/59535592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baabale"><b>Abdirahman Baabale</b></a><br><sub>&#64;baabale</sub></td>
-<td align="right"><b>165</b></td>
+<td align="right"><b>166</b></td>
 <td align="right">70</td>
 <td><sub>Mogadishu, Somalia</sub></td>
 </tr>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/engabdullah-2024"><img src="https://avatars.githubusercontent.com/u/173546517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engabdullah-2024"><b>Abdullah Ali</b></a><br><sub>&#64;engabdullah-2024</sub></td>
-<td align="right"><b>126</b></td>
+<td align="right"><b>136</b></td>
 <td align="right">169</td>
 <td><sub>Somalia</sub></td>
 </tr>
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/baaslaawe"><img src="https://avatars.githubusercontent.com/u/13794466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baaslaawe"><b>Abdalla Hassan Awale</b></a><br><sub>&#64;baaslaawe</sub></td>
-<td align="right"><b>48</b></td>
+<td align="right"><b>49</b></td>
 <td align="right">415</td>
 <td><sub>somalia</sub></td>
 </tr>
@@ -443,17 +443,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/Joseph-Abdullaah"><img src="https://avatars.githubusercontent.com/u/197768955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joseph-Abdullaah"><b>Joseph Abdullaahi</b></a><br><sub>&#64;Joseph-Abdullaah</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">63</td>
-<td><sub>somalia</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/Hodan-dev"><img src="https://avatars.githubusercontent.com/u/207054247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hodan-dev"><b>Hodan Ibrahim</b></a><br><sub>&#64;Hodan-dev</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">30</td>
 <td><sub>Somalia,Mogadishu</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/Joseph-Abdullaah"><img src="https://avatars.githubusercontent.com/u/197768955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joseph-Abdullaah"><b>Joseph Abdullaahi</b></a><br><sub>&#64;Joseph-Abdullaah</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">63</td>
+<td><sub>somalia</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -480,7 +480,7 @@
 <td align="right">66</td>
 <td><a href="https://github.com/Sir-ayuub"><img src="https://avatars.githubusercontent.com/u/183042137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sir-ayuub"><b>Sir Ayub</b></a><br><sub>&#64;Sir-ayuub</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">42</td>
+<td align="right">45</td>
 <td><sub>Somalia</sub></td>
 </tr>
 <tr>
@@ -2013,7 +2013,7 @@
 <td align="right">285</td>
 <td><a href="https://github.com/Maamaanka12"><img src="https://avatars.githubusercontent.com/u/208848269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maamaanka12"><b>Abdirahman Mohamed Abdirahman</b></a><br><sub>&#64;Maamaanka12</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><sub>Mogadisho, Somalia</sub></td>
 </tr>
 <tr>

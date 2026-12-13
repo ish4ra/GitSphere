@@ -31,28 +31,28 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/thedaviddias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedaviddias/Front-End-Checklist"><b>thedaviddias/Front-End-Checklist</b></a><br><sub>🗂 The essential checklist for modern web development, for humans and AI agents</sub></td>
-<td align="right"><b>74,984</b></td>
-<td align="right">6,770</td>
+<td align="right"><b>74,998</b></td>
+<td align="right">6,767</td>
 <td>MDX</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/gorhill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gorhill/uBlock"><b>gorhill/uBlock</b></a><br><sub>uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.</sub></td>
-<td align="right"><b>70,158</b></td>
-<td align="right">4,482</td>
+<td align="right"><b>70,187</b></td>
+<td align="right">4,484</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/adam-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adam-p/markdown-here"><b>adam-p/markdown-here</b></a><br><sub>Google Chrome, Firefox, and Thunderbird extension that lets you write email in Markdown and render it before sending.</sub></td>
-<td align="right"><b>60,239</b></td>
-<td align="right">10,945</td>
+<td align="right"><b>60,237</b></td>
+<td align="right">10,943</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ziishaned.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ziishaned/learn-regex"><b>ziishaned/learn-regex</b></a><br><sub>Learn regex the easy way</sub></td>
-<td align="right"><b>46,025</b></td>
+<td align="right"><b>46,026</b></td>
 <td align="right">6,075</td>
 <td>Python</td>
 </tr>
@@ -73,35 +73,35 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/tailscale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tailscale/tailscale"><b>tailscale/tailscale</b></a><br><sub>The easiest, most secure way to use WireGuard and 2FA.</sub></td>
-<td align="right"><b>40,704</b></td>
-<td align="right">3,689</td>
+<td align="right"><b>40,732</b></td>
+<td align="right">3,665</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ibraheemdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibraheemdev/modern-unix"><b>ibraheemdev/modern-unix</b></a><br><sub>A collection of modern/faster/saner alternatives to common unix commands.</sub></td>
-<td align="right"><b>33,045</b></td>
-<td align="right">821</td>
+<td align="right"><b>33,046</b></td>
+<td align="right">822</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/tobi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tobi/qmd"><b>tobi/qmd</b></a><br><sub>mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while…</sub></td>
-<td align="right"><b>32,000</b></td>
-<td align="right">2,024</td>
+<td align="right"><b>32,015</b></td>
+<td align="right">2,025</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/StevenBlack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevenBlack/hosts"><b>StevenBlack/hosts</b></a><br><sub>🔒 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, soci…</sub></td>
-<td align="right"><b>31,585</b></td>
-<td align="right">2,466</td>
+<td align="right"><b>31,597</b></td>
+<td align="right">2,467</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/realpython.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realpython/python-guide"><b>realpython/python-guide</b></a><br><sub>Python best practices guidebook, written for humans.</sub></td>
-<td align="right"><b>29,962</b></td>
+<td align="right"><b>29,963</b></td>
 <td align="right">5,869</td>
 <td>Batchfile</td>
 </tr>
@@ -129,14 +129,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/eyaltoledano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyaltoledano/claude-task-master"><b>eyaltoledano/claude-task-master</b></a><br><sub>An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.</sub></td>
-<td align="right"><b>28,617</b></td>
-<td align="right">2,644</td>
+<td align="right"><b>28,618</b></td>
+<td align="right">2,646</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/CamDavidsonPilon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers"><b>CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers</b></a><br><sub>aka &quot;Bayesian Methods for Hackers&quot;: An introduction to Bayesian methods + probabilistic programming with a computation/…</sub></td>
-<td align="right"><b>28,224</b></td>
+<td align="right"><b>28,223</b></td>
 <td align="right">7,899</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -178,8 +178,8 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/k4yt3x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4yt3x/video2x"><b>k4yt3x/video2x</b></a><br><sub>A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018.</sub></td>
-<td align="right"><b>23,073</b></td>
-<td align="right">2,022</td>
+<td align="right"><b>23,081</b></td>
+<td align="right">2,021</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -206,8 +206,8 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/bloc97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bloc97/Anime4K"><b>bloc97/Anime4K</b></a><br><sub>A High-Quality Real Time Upscaler for Anime Video</sub></td>
-<td align="right"><b>21,733</b></td>
-<td align="right">1,409</td>
+<td align="right"><b>21,745</b></td>
+<td align="right">1,410</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/stas00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stas00/ml-engineering"><b>stas00/ml-engineering</b></a><br><sub>Machine Learning Engineering Open Book</sub></td>
-<td align="right"><b>19,857</b></td>
+<td align="right"><b>19,858</b></td>
 <td align="right">1,325</td>
 <td>Python</td>
 </tr>
@@ -298,7 +298,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/clauderic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clauderic/dnd-kit"><b>clauderic/dnd-kit</b></a><br><sub>The modern toolkit for building drag and drop interfaces</sub></td>
 <td align="right"><b>17,936</b></td>
-<td align="right">964</td>
+<td align="right">965</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/thedaviddias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedaviddias/Front-End-Performance-Checklist"><b>thedaviddias/Front-End-Performance-Checklist</b></a><br><sub>🎮 The only Front-End Performance Checklist that runs faster than the others</sub></td>
-<td align="right"><b>17,401</b></td>
+<td align="right"><b>17,400</b></td>
 <td align="right">1,245</td>
 <td>—</td>
 </tr>
@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/benfred.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benfred/py-spy"><b>benfred/py-spy</b></a><br><sub>Sampling profiler for Python programs</sub></td>
 <td align="right"><b>15,687</b></td>
-<td align="right">565</td>
+<td align="right">566</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -402,15 +402,15 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/ClementTsang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClementTsang/bottom"><b>ClementTsang/bottom</b></a><br><sub>Yet another cross-platform graphical process/system monitor.</sub></td>
-<td align="right"><b>14,472</b></td>
-<td align="right">414</td>
+<td align="right"><b>14,465</b></td>
+<td align="right">413</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/ajayyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajayyy/SponsorBlock"><b>ajayyy/SponsorBlock</b></a><br><sub>Skip YouTube video sponsors (browser extension)</sub></td>
-<td align="right"><b>14,325</b></td>
-<td align="right">496</td>
+<td align="right"><b>14,345</b></td>
+<td align="right">497</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -493,8 +493,8 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/tailscale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tailscale/tailcat"><b>tailscale/tailcat</b></a><br><sub>like netcat, but over Tailscale&#39;s data plane, without Tailscale&#39;s control plane</sub></td>
-<td align="right"><b>12,440</b></td>
-<td align="right">601</td>
+<td align="right"><b>12,456</b></td>
+<td align="right">602</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -577,7 +577,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/clauderic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clauderic/react-sortable-hoc"><b>clauderic/react-sortable-hoc</b></a><br><sub>A set of higher-order components to turn any list into an animated, accessible and touch-friendly sortable list✌️</sub></td>
-<td align="right"><b>10,872</b></td>
+<td align="right"><b>10,873</b></td>
 <td align="right">953</td>
 <td>JavaScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 8,188 stars; 150 attributed candidates are tracked.
-- 117 multi-repository owners are queued for expansion.
+- 130 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 102 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

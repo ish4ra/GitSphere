@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/codecrafters-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codecrafters-io/build-your-own-x"><b>codecrafters-io/build-your-own-x</b></a><br><sub>Master programming by recreating your favorite technologies from scratch.</sub></td>
-<td align="right"><b>568,750</b></td>
+<td align="right"><b>568,952</b></td>
 <td align="right">53,094</td>
 <td>Markdown</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/freeCodeCamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/freeCodeCamp/freeCodeCamp"><b>freeCodeCamp/freeCodeCamp</b></a><br><sub>freeCodeCamp.org&#39;s open-source codebase and curriculum. Learn math, programming, and computer science for free.</sub></td>
-<td align="right"><b>460,190</b></td>
-<td align="right">47,419</td>
+<td align="right"><b>460,208</b></td>
+<td align="right">47,288</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/jwasham.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jwasham/coding-interview-university"><b>jwasham/coding-interview-university</b></a><br><sub>A complete computer science study plan to become a software engineer.</sub></td>
-<td align="right"><b>365,656</b></td>
-<td align="right">85,233</td>
+<td align="right"><b>365,700</b></td>
+<td align="right">85,231</td>
 <td>—</td>
 </tr>
 <tr>
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/anthropics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anthropics/skills"><b>anthropics/skills</b></a><br><sub>Public repository for Agent Skills</sub></td>
-<td align="right"><b>207,131</b></td>
-<td align="right">24,263</td>
+<td align="right"><b>207,487</b></td>
+<td align="right">24,302</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -122,8 +122,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/github.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/github/gitignore"><b>github/gitignore</b></a><br><sub>A collection of useful .gitignore templates</sub></td>
-<td align="right"><b>176,508</b></td>
-<td align="right">81,928</td>
+<td align="right"><b>176,515</b></td>
+<td align="right">81,925</td>
 <td>—</td>
 </tr>
 <tr>
@@ -157,22 +157,22 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/anthropics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anthropics/claude-code"><b>anthropics/claude-code</b></a><br><sub>Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster…</sub></td>
-<td align="right"><b>159,015</b></td>
-<td align="right">25,301</td>
+<td align="right"><b>159,110</b></td>
+<td align="right">25,148</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/github.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/github/spec-kit"><b>github/spec-kit</b></a><br><sub>💫 Toolkit to help you get started with SDD or any other process!</sub></td>
-<td align="right"><b>155,198</b></td>
-<td align="right">13,926</td>
+<td align="right"><b>155,355</b></td>
+<td align="right">13,940</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/langchain-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/langchain-ai/langchain"><b>langchain-ai/langchain</b></a><br><sub>The agent engineering platform.</sub></td>
-<td align="right"><b>150,673</b></td>
-<td align="right">25,281</td>
+<td align="right"><b>150,722</b></td>
+<td align="right">25,288</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -227,15 +227,15 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/browser-use.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/browser-use/browser-use"><b>browser-use/browser-use</b></a><br><sub>Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.</sub></td>
-<td align="right"><b>123,262</b></td>
-<td align="right">13,808</td>
+<td align="right"><b>123,333</b></td>
+<td align="right">13,819</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/rust-lang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rust-lang/rust"><b>rust-lang/rust</b></a><br><sub>Empowering everyone to build reliable and efficient software.</sub></td>
-<td align="right"><b>122,537</b></td>
-<td align="right">16,676</td>
+<td align="right"><b>122,571</b></td>
+<td align="right">16,540</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -248,8 +248,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/supabase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/supabase/supabase"><b>supabase/supabase</b></a><br><sub>The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI a…</sub></td>
-<td align="right"><b>115,905</b></td>
-<td align="right">15,183</td>
+<td align="right"><b>115,921</b></td>
+<td align="right">15,066</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -276,8 +276,8 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/google-gemini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/google-gemini/gemini-cli"><b>google-gemini/gemini-cli</b></a><br><sub>An open-source AI agent that brings the power of Gemini directly into your terminal.</sub></td>
-<td align="right"><b>109,913</b></td>
-<td align="right">15,135</td>
+<td align="right"><b>109,931</b></td>
+<td align="right">15,149</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -290,8 +290,8 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/NationalSecurityAgency.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NationalSecurityAgency/ghidra"><b>NationalSecurityAgency/ghidra</b></a><br><sub>Ghidra is a software reverse engineering (SRE) framework</sub></td>
-<td align="right"><b>102,796</b></td>
-<td align="right">11,756</td>
+<td align="right"><b>102,899</b></td>
+<td align="right">11,775</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -304,8 +304,8 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/angular.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angular/angular"><b>angular/angular</b></a><br><sub>Deliver web apps with confidence 🚀</sub></td>
-<td align="right"><b>101,597</b></td>
-<td align="right">28,046</td>
+<td align="right"><b>101,564</b></td>
+<td align="right">27,902</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -346,8 +346,8 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/astral-sh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/astral-sh/uv"><b>astral-sh/uv</b></a><br><sub>An extremely fast Python package and project manager, written in Rust.</sub></td>
-<td align="right"><b>93,210</b></td>
-<td align="right">3,977</td>
+<td align="right"><b>93,238</b></td>
+<td align="right">3,981</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -388,8 +388,8 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/spring-projects.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spring-projects/spring-boot"><b>spring-projects/spring-boot</b></a><br><sub>Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.</sub></td>
-<td align="right"><b>81,927</b></td>
-<td align="right">42,572</td>
+<td align="right"><b>81,902</b></td>
+<td align="right">42,404</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -416,8 +416,8 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/chrislgarry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrislgarry/Apollo-11"><b>chrislgarry/Apollo-11</b></a><br><sub>Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.</sub></td>
-<td align="right"><b>77,397</b></td>
-<td align="right">8,341</td>
+<td align="right"><b>77,424</b></td>
+<td align="right">8,343</td>
 <td>Assembly</td>
 </tr>
 <tr>
@@ -458,7 +458,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/unionlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unionlabs/union"><b>unionlabs/union</b></a><br><sub>The trust-minimized, zero-knowledge bridging protocol, designed for censorship resistance, extremely high security, and…</sub></td>
-<td align="right"><b>73,689</b></td>
+<td align="right"><b>73,691</b></td>
 <td align="right">3,888</td>
 <td>Rust</td>
 </tr>
@@ -584,8 +584,8 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/ghostty-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghostty-org/ghostty"><b>ghostty-org/ghostty</b></a><br><sub>👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU accelerat…</sub></td>
-<td align="right"><b>65,159</b></td>
-<td align="right">4,052</td>
+<td align="right"><b>65,177</b></td>
+<td align="right">4,055</td>
 <td>Zig</td>
 </tr>
 <tr>
@@ -598,15 +598,15 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/rust-lang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rust-lang/rustlings"><b>rust-lang/rustlings</b></a><br><sub>:crab: Small exercises to get you used to reading and writing Rust code!</sub></td>
-<td align="right"><b>65,002</b></td>
-<td align="right">11,297</td>
+<td align="right"><b>65,021</b></td>
+<td align="right">11,298</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/withastro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/withastro/astro"><b>withastro/astro</b></a><br><sub>The web framework for content-driven websites.</sub></td>
-<td align="right"><b>64,633</b></td>
-<td align="right">3,980</td>
+<td align="right"><b>64,635</b></td>
+<td align="right">3,978</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -619,7 +619,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/ultralytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultralytics/ultralytics"><b>ultralytics/ultralytics</b></a><br><sub>Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image clas…</sub></td>
-<td align="right"><b>64,199</b></td>
+<td align="right"><b>64,215</b></td>
 <td align="right">12,092</td>
 <td>Python</td>
 </tr>
@@ -668,8 +668,8 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/spring-projects.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spring-projects/spring-framework"><b>spring-projects/spring-framework</b></a><br><sub>Spring Framework</sub></td>
-<td align="right"><b>60,349</b></td>
-<td align="right">39,299</td>
+<td align="right"><b>60,354</b></td>
+<td align="right">39,500</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -682,14 +682,14 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/angular.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angular/angular.js"><b>angular/angular.js</b></a> <sub>archived</sub><br><sub>AngularJS - HTML enhanced for web apps!</sub></td>
-<td align="right"><b>58,398</b></td>
+<td align="right"><b>58,397</b></td>
 <td align="right">26,865</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/ultralytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultralytics/yolov5"><b>ultralytics/yolov5</b></a><br><sub>Ultralytics YOLOv5 in PyTorch for object detection, instance segmentation, classification, training, and export.</sub></td>
-<td align="right"><b>58,381</b></td>
+<td align="right"><b>58,376</b></td>
 <td align="right">17,419</td>
 <td>Python</td>
 </tr>
@@ -710,8 +710,8 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/anthropics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anthropics/claude-cookbooks"><b>anthropics/claude-cookbooks</b></a><br><sub>A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.</sub></td>
-<td align="right"><b>56,141</b></td>
-<td align="right">6,878</td>
+<td align="right"><b>56,215</b></td>
+<td align="right">6,890</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

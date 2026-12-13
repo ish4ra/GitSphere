@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **454** | 04 Dec 2026 | <a href="../../data/developers/PS.json">JSON</a> |
+| 🟡 Provisional | **454** | 05 Dec 2026 | <a href="../../data/developers/PS.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/sondosaabed"><img src="https://avatars.githubusercontent.com/u/65151701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sondosaabed"><b>Sondos Ahmad Aabed</b></a><br><sub>&#64;sondosaabed</sub></td>
-<td align="right"><b>813</b></td>
+<td align="right"><b>823</b></td>
 <td align="right">127</td>
 <td><sub>Code for Palestine, Al-Bireh</sub></td>
 </tr>
@@ -352,17 +352,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/DoaaOsamaK"><img src="https://avatars.githubusercontent.com/u/147305995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DoaaOsamaK"><b>DoaaOsamaK</b></a><br><sub>&#64;DoaaOsamaK</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">41</td>
+<td><sub>Palestine-Tulkarm</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/abdalazeezS"><img src="https://avatars.githubusercontent.com/u/78351407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdalazeezS"><b>Abdalazeez Shahateet</b></a><br><sub>&#64;abdalazeezS</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">10</td>
 <td><sub>Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/DoaaOsamaK"><img src="https://avatars.githubusercontent.com/u/147305995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DoaaOsamaK"><b>DoaaOsamaK</b></a><br><sub>&#64;DoaaOsamaK</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">41</td>
-<td><sub>Palestine-Tulkarm</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -877,73 +877,73 @@
 </tr>
 <tr>
 <td align="right">123</td>
+<td><a href="https://github.com/tr4cex"><img src="https://avatars.githubusercontent.com/u/173740265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tr4cex"><b>Abdallah</b></a><br><sub>&#64;tr4cex</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td><sub>Palestine</sub></td>
+</tr>
+<tr>
+<td align="right">124</td>
 <td><a href="https://github.com/leenazzam"><img src="https://avatars.githubusercontent.com/u/174670300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leenazzam"><b>Leen Azzam</b></a><br><sub>&#64;leenazzam</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">20</td>
 <td><sub>palestine</sub></td>
 </tr>
 <tr>
-<td align="right">124</td>
+<td align="right">125</td>
 <td><a href="https://github.com/omar-dahdouh"><img src="https://avatars.githubusercontent.com/u/41539949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omar-dahdouh"><b>omar dahdouh</b></a><br><sub>&#64;omar-dahdouh</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td><sub>gaza, palestine</sub></td>
 </tr>
 <tr>
-<td align="right">125</td>
+<td align="right">126</td>
 <td><a href="https://github.com/reemNqunnies"><img src="https://avatars.githubusercontent.com/u/127191414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reemNqunnies"><b>Reem Qunnies</b></a><br><sub>&#64;reemNqunnies</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">126</td>
+<td align="right">127</td>
 <td><a href="https://github.com/atiani"><img src="https://avatars.githubusercontent.com/u/78841476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atiani"><b>Moaz Atiani</b></a><br><sub>&#64;atiani</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">127</td>
+<td align="right">128</td>
 <td><a href="https://github.com/dtwam"><img src="https://avatars.githubusercontent.com/u/201610715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dtwam"><b>Duha Twam</b></a><br><sub>&#64;dtwam</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td><sub>palestine</sub></td>
 </tr>
 <tr>
-<td align="right">128</td>
+<td align="right">129</td>
 <td><a href="https://github.com/QussayAgbaria"><img src="https://avatars.githubusercontent.com/u/125213820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QussayAgbaria"><b>Qussay Agbaria</b></a><br><sub>&#64;QussayAgbaria</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><a href="https://github.com/AhmadJebril"><img src="https://avatars.githubusercontent.com/u/45145302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadJebril"><b>Ahmad F. Jebril</b></a><br><sub>&#64;AhmadJebril</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>Occupied Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">130</td>
+<td align="right">131</td>
 <td><a href="https://github.com/ferasragheb"><img src="https://avatars.githubusercontent.com/u/226923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferasragheb"><b>feras ragheb abu nemreh</b></a><br><sub>&#64;ferasragheb</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>palestine - ramallah</sub></td>
 </tr>
 <tr>
-<td align="right">131</td>
+<td align="right">132</td>
 <td><a href="https://github.com/mohammaddaghlas"><img src="https://avatars.githubusercontent.com/u/185962585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammaddaghlas"><b>Mohammad Daghlas</b></a><br><sub>&#64;mohammaddaghlas</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>Palestine, Nablus, Burqa</sub></td>
-</tr>
-<tr>
-<td align="right">132</td>
-<td><a href="https://github.com/tr4cex"><img src="https://avatars.githubusercontent.com/u/173740265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tr4cex"><b>Abdallah</b></a><br><sub>&#64;tr4cex</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td><sub>Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">133</td>

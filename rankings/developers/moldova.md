@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **423** | 04 Dec 2026 | <a href="../../data/developers/MD.json">JSON</a> |
+| 🟡 Provisional | **423** | 05 Dec 2026 | <a href="../../data/developers/MD.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/face-hh"><img src="https://avatars.githubusercontent.com/u/69168154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/face-hh"><b>Face</b></a><br><sub>&#64;face-hh</sub></td>
-<td align="right"><b>2,308</b></td>
+<td align="right"><b>2,307</b></td>
 <td align="right">40</td>
 <td><sub>Moldova</sub></td>
 </tr>
@@ -527,16 +527,16 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/Graidenix"><img src="https://avatars.githubusercontent.com/u/1109809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Graidenix"><b>Grigore Odajiu</b></a><br><sub>&#64;Graidenix</sub></td>
+<td><a href="https://github.com/Angroys"><img src="https://avatars.githubusercontent.com/u/120798951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Angroys"><b>Angroys</b></a><br><sub>&#64;Angroys</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">0</td>
+<td align="right">17</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/Angroys"><img src="https://avatars.githubusercontent.com/u/120798951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Angroys"><b>Angroys</b></a><br><sub>&#64;Angroys</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">17</td>
+<td><a href="https://github.com/Graidenix"><img src="https://avatars.githubusercontent.com/u/1109809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Graidenix"><b>Grigore Odajiu</b></a><br><sub>&#64;Graidenix</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
@@ -2991,7 +2991,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 423 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 0 of 84 in round 1.
+- **Location discovery:** term 0 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

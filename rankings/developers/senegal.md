@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **416** | 04 Dec 2026 | <a href="../../data/developers/SN.json">JSON</a> |
+| 🟡 Provisional | **416** | 05 Dec 2026 | <a href="../../data/developers/SN.json">JSON</a> |
 
 </div>
 
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/takanome-dev"><img src="https://avatars.githubusercontent.com/u/79809121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/takanome-dev"><b>El Hadji Malick Seck</b></a><br><sub>&#64;takanome-dev</sub></td>
-<td align="right"><b>196</b></td>
+<td align="right"><b>195</b></td>
 <td align="right">140</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/aliounekanoute"><img src="https://avatars.githubusercontent.com/u/32100236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliounekanoute"><b>Alioune Kanoute</b></a><br><sub>&#64;aliounekanoute</sub></td>
-<td align="right"><b>70</b></td>
+<td align="right"><b>71</b></td>
 <td align="right">33</td>
 <td><sub>Senegal, Dakar</sub></td>
 </tr>
@@ -940,17 +940,17 @@
 </tr>
 <tr>
 <td align="right">132</td>
-<td><a href="https://github.com/dmx1254"><img src="https://avatars.githubusercontent.com/u/50179354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmx1254"><b>mamadou SY</b></a><br><sub>&#64;dmx1254</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">64</td>
-<td><sub>dakar, senegal</sub></td>
-</tr>
-<tr>
-<td align="right">133</td>
 <td><a href="https://github.com/JAC0164"><img src="https://avatars.githubusercontent.com/u/67079666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JAC0164"><b>jules jacques Girelle coly</b></a><br><sub>&#64;JAC0164</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">39</td>
 <td><sub>Dakar, Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">133</td>
+<td><a href="https://github.com/dmx1254"><img src="https://avatars.githubusercontent.com/u/50179354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmx1254"><b>mamadou SY</b></a><br><sub>&#64;dmx1254</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">64</td>
+<td><sub>dakar, senegal</sub></td>
 </tr>
 <tr>
 <td align="right">134</td>

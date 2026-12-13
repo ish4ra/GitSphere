@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **187** | 22 Nov 2026 | <a href="../../data/contributors/AT.json">JSON</a> |
+| 🟡 Provisional | **187** | 22 Nov 2026 | <a href="../../data/contributors/AT.json">JSON</a> |
 
 </div>
 
@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitsuhiko"><b>Armin Ronacher</b></a><br><sub>&#64;mitsuhiko · 26,858 followers</sub></td>
+<td><a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitsuhiko"><b>Armin Ronacher</b></a><br><sub>&#64;mitsuhiko · 26,863 followers</sub></td>
 <td align="right"><b>9,178</b></td>
 <td align="right">8,838</td>
 <td align="right">207</td>
@@ -106,7 +106,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/nefarius"><img src="https://avatars.githubusercontent.com/u/286631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nefarius"><b>Benjamin Höglinger-Stelzer</b></a><br><sub>&#64;nefarius · 1,653 followers</sub></td>
+<td><a href="https://github.com/nefarius"><img src="https://avatars.githubusercontent.com/u/286631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nefarius"><b>Benjamin Höglinger-Stelzer</b></a><br><sub>&#64;nefarius · 1,652 followers</sub></td>
 <td align="right"><b>5,962</b></td>
 <td align="right">4,976</td>
 <td align="right">932</td>
@@ -277,7 +277,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/nezhar"><img src="https://avatars.githubusercontent.com/u/4420927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nezhar"><b>Harald Nezbeda</b></a><br><sub>&#64;nezhar · 116 followers</sub></td>
+<td><a href="https://github.com/nezhar"><img src="https://avatars.githubusercontent.com/u/4420927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nezhar"><b>Harald Nezbeda</b></a><br><sub>&#64;nezhar · 117 followers</sub></td>
 <td align="right"><b>2,625</b></td>
 <td align="right">1,893</td>
 <td align="right">521</td>
@@ -745,7 +745,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/imsnif"><img src="https://avatars.githubusercontent.com/u/795598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imsnif"><b>Aram Drevekenin</b></a><br><sub>&#64;imsnif · 1,564 followers</sub></td>
+<td><a href="https://github.com/imsnif"><img src="https://avatars.githubusercontent.com/u/795598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imsnif"><b>Aram Drevekenin</b></a><br><sub>&#64;imsnif · 1,566 followers</sub></td>
 <td align="right"><b>666</b></td>
 <td align="right">403</td>
 <td align="right">234</td>
@@ -772,7 +772,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/abcsds"><img src="https://avatars.githubusercontent.com/u/2694381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abcsds"><b>Alberto Barradas</b></a><br><sub>&#64;abcsds · 137 followers</sub></td>
+<td><a href="https://github.com/abcsds"><img src="https://avatars.githubusercontent.com/u/2694381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abcsds"><b>Alberto Barradas</b></a><br><sub>&#64;abcsds · 136 followers</sub></td>
 <td align="right"><b>611</b></td>
 <td align="right">561</td>
 <td align="right">8</td>
@@ -889,21 +889,21 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/manfredsteyer"><img src="https://avatars.githubusercontent.com/u/1573728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manfredsteyer"><b>Manfred Steyer</b></a><br><sub>&#64;manfredsteyer · 2,696 followers</sub></td>
-<td align="right"><b>462</b></td>
-<td align="right">410</td>
-<td align="right">11</td>
-<td align="right">1</td>
-<td align="right">23</td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/mandrasch"><img src="https://avatars.githubusercontent.com/u/777278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandrasch"><b>Matthias Andrasch</b></a><br><sub>&#64;mandrasch · 106 followers</sub></td>
 <td align="right"><b>456</b></td>
 <td align="right">387</td>
 <td align="right">43</td>
 <td align="right">2</td>
 <td align="right">16</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><a href="https://github.com/manfredsteyer"><img src="https://avatars.githubusercontent.com/u/1573728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manfredsteyer"><b>Manfred Steyer</b></a><br><sub>&#64;manfredsteyer · 2,697 followers</sub></td>
+<td align="right"><b>446</b></td>
+<td align="right">387</td>
+<td align="right">16</td>
+<td align="right">1</td>
+<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -943,7 +943,7 @@
 </tr>
 <tr>
 <td align="right">103</td>
-<td><a href="https://github.com/ShalokShalom"><img src="https://avatars.githubusercontent.com/u/6344099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShalokShalom"><b>ShalokShalom</b></a><br><sub>&#64;ShalokShalom · 136 followers</sub></td>
+<td><a href="https://github.com/ShalokShalom"><img src="https://avatars.githubusercontent.com/u/6344099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShalokShalom"><b>ShalokShalom</b></a><br><sub>&#64;ShalokShalom · 138 followers</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">138</td>
 <td align="right">66</td>
@@ -1195,7 +1195,7 @@
 </tr>
 <tr>
 <td align="right">131</td>
-<td><a href="https://github.com/atong01"><img src="https://avatars.githubusercontent.com/u/3826612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atong01"><b>Alexander Tong</b></a><br><sub>&#64;atong01 · 326 followers</sub></td>
+<td><a href="https://github.com/atong01"><img src="https://avatars.githubusercontent.com/u/3826612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atong01"><b>Alexander Tong</b></a><br><sub>&#64;atong01 · 327 followers</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">100</td>
 <td align="right">21</td>
@@ -1240,7 +1240,7 @@
 </tr>
 <tr>
 <td align="right">136</td>
-<td><a href="https://github.com/Swatinem"><img src="https://avatars.githubusercontent.com/u/580492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Swatinem"><b>Arpad Borsos</b></a><br><sub>&#64;Swatinem · 483 followers</sub></td>
+<td><a href="https://github.com/Swatinem"><img src="https://avatars.githubusercontent.com/u/580492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Swatinem"><b>Arpad Borsos</b></a><br><sub>&#64;Swatinem · 484 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">50</td>
 <td align="right">1</td>
@@ -1249,7 +1249,7 @@
 </tr>
 <tr>
 <td align="right">137</td>
-<td><a href="https://github.com/christophrumpel"><img src="https://avatars.githubusercontent.com/u/1394539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christophrumpel"><b>Christoph Rumpel</b></a><br><sub>&#64;christophrumpel · 626 followers</sub></td>
+<td><a href="https://github.com/christophrumpel"><img src="https://avatars.githubusercontent.com/u/1394539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christophrumpel"><b>Christoph Rumpel</b></a><br><sub>&#64;christophrumpel · 627 followers</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">92</td>
 <td align="right">6</td>
@@ -1384,7 +1384,7 @@
 </tr>
 <tr>
 <td align="right">152</td>
-<td><a href="https://github.com/apacha"><img src="https://avatars.githubusercontent.com/u/594497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apacha"><b>Alexander Pacha</b></a><br><sub>&#64;apacha · 138 followers</sub></td>
+<td><a href="https://github.com/apacha"><img src="https://avatars.githubusercontent.com/u/594497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apacha"><b>Alexander Pacha</b></a><br><sub>&#64;apacha · 139 followers</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">57</td>
 <td align="right">0</td>
@@ -1510,7 +1510,7 @@
 </tr>
 <tr>
 <td align="right">166</td>
-<td><a href="https://github.com/Yepoleb"><img src="https://avatars.githubusercontent.com/u/5777580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yepoleb"><b>Gabriel Huber</b></a><br><sub>&#64;Yepoleb · 80 followers</sub></td>
+<td><a href="https://github.com/Yepoleb"><img src="https://avatars.githubusercontent.com/u/5777580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yepoleb"><b>Gabriel Huber</b></a><br><sub>&#64;Yepoleb · 79 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">18</td>
 <td align="right">3</td>
@@ -1712,8 +1712,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 190 of 1,408 discovered developers (1,218 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 190 of 1,419 discovered developers (1,229 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 147 in round 2.

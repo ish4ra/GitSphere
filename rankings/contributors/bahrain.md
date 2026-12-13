@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **154** | 22 Nov 2026 | <a href="../../data/contributors/BH.json">JSON</a> |
+| 🟡 Provisional | **154** | 22 Nov 2026 | <a href="../../data/contributors/BH.json">JSON</a> |
 
 </div>
 
@@ -70,7 +70,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/meshahid973"><img src="https://avatars.githubusercontent.com/u/141939170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meshahid973"><b>meshahid.973</b></a><br><sub>&#64;meshahid973 · 5 followers</sub></td>
+<td><a href="https://github.com/meshahid973"><img src="https://avatars.githubusercontent.com/u/141939170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meshahid973"><b>meshahid.973</b></a><br><sub>&#64;meshahid973 · 6 followers</sub></td>
 <td align="right"><b>1,799</b></td>
 <td align="right">1,513</td>
 <td align="right">247</td>
@@ -1042,7 +1042,7 @@
 </tr>
 <tr>
 <td align="right">114</td>
-<td><a href="https://github.com/haqbany"><img src="https://avatars.githubusercontent.com/u/20121451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haqbany"><b>Rashid Al Haqbany</b></a><br><sub>&#64;haqbany · 33 followers</sub></td>
+<td><a href="https://github.com/haqbany"><img src="https://avatars.githubusercontent.com/u/20121451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haqbany"><b>Rashid Al Haqbany</b></a><br><sub>&#64;haqbany · 34 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -1159,21 +1159,21 @@
 </tr>
 <tr>
 <td align="right">127</td>
+<td><a href="https://github.com/walidshaari"><img src="https://avatars.githubusercontent.com/u/1757428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walidshaari"><b>Walid Shaari CNJ</b></a><br><sub>&#64;walidshaari · 722 followers</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">128</td>
 <td><a href="https://github.com/SouvikChoudhury360"><img src="https://avatars.githubusercontent.com/u/72061687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SouvikChoudhury360"><b>Souvik Choudhury</b></a><br><sub>&#64;SouvikChoudhury360 · 81 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">128</td>
-<td><a href="https://github.com/walidshaari"><img src="https://avatars.githubusercontent.com/u/1757428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walidshaari"><b>Walid Shaari CNJ</b></a><br><sub>&#64;walidshaari · 722 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">129</td>
@@ -1415,7 +1415,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 189 of 415 discovered developers (226 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

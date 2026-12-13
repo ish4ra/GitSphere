@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **424** | 04 Dec 2026 | <a href="../../data/developers/YE.json">JSON</a> |
+| 🟡 Provisional | **424** | 05 Dec 2026 | <a href="../../data/developers/YE.json">JSON</a> |
 
 </div>
 
@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/mbahomaid"><img src="https://avatars.githubusercontent.com/u/178747862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbahomaid"><b>Mustafa Bahomaid</b></a><br><sub>&#64;mbahomaid</sub></td>
-<td align="right"><b>7,516</b></td>
+<td align="right"><b>7,513</b></td>
 <td align="right">75</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/OsamaAlmamri"><img src="https://avatars.githubusercontent.com/u/43526628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OsamaAlmamri"><b>Osama Al-mamari</b></a><br><sub>&#64;OsamaAlmamri</sub></td>
-<td align="right"><b>919</b></td>
+<td align="right"><b>930</b></td>
 <td align="right">131</td>
 <td><sub>Sana&#39;a ,Yemen</sub></td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/disini"><img src="https://avatars.githubusercontent.com/u/5233769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/disini"><b>GiGi</b></a><br><sub>&#64;disini</sub></td>
-<td align="right"><b>85</b></td>
+<td align="right"><b>86</b></td>
 <td align="right">1,631</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -500,7 +500,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/O2sa"><img src="https://avatars.githubusercontent.com/u/99215291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/O2sa"><b>Osama Mabkhot</b></a><br><sub>&#64;O2sa</sub></td>
-<td align="right"><b>27</b></td>
+<td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td><sub>Yemen</sub></td>
 </tr>

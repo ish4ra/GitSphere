@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **825** | 04 Dec 2026 | <a href="../../data/developers/TT.json">JSON</a> |
+| 🟡 Provisional | **825** | 05 Dec 2026 | <a href="../../data/developers/TT.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/trinib"><img src="https://avatars.githubusercontent.com/u/18756975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trinib"><b>☣┌͜∩͜┐͜(͜◣͜&#95;͜◢͜)͜┌͜∩͜┐☣</b></a><br><sub>&#64;trinib</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>356</b></td>
 <td align="right">37</td>
 <td><sub>❤Trinidad &amp; Tobago❤</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <td align="right">11</td>
 <td><a href="https://github.com/dwayne"><img src="https://avatars.githubusercontent.com/u/319231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dwayne"><b>Dwayne Crooks</b></a><br><sub>&#64;dwayne</sub></td>
 <td align="right"><b>137</b></td>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
@@ -331,23 +331,23 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/YuvrajM108"><img src="https://avatars.githubusercontent.com/u/70488620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YuvrajM108"><b>Yuvraj Manoo</b></a><br><sub>&#64;YuvrajM108</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">28</td>
-<td><sub>Trinidad and Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/rezziemaven"><img src="https://avatars.githubusercontent.com/u/31511822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rezziemaven"><b>Sherezz Grant</b></a><br><sub>&#64;rezziemaven</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">22</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/aundrae"><img src="https://avatars.githubusercontent.com/u/36115062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aundrae"><b>Justin Ramjattan</b></a><br><sub>&#64;aundrae</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">31</td>
+<td><sub>Trinidad and Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/YuvrajM108"><img src="https://avatars.githubusercontent.com/u/70488620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YuvrajM108"><b>Yuvraj Manoo</b></a><br><sub>&#64;YuvrajM108</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">28</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
@@ -1068,7 +1068,7 @@
 <td align="right">150</td>
 <td><a href="https://github.com/shawnklewis"><img src="https://avatars.githubusercontent.com/u/6971127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shawnklewis"><b>Shawn K. Lewis</b></a><br><sub>&#64;shawnklewis</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Port of Spain, Trinidad and Tobago</sub></td>
 </tr>
 <tr>

@@ -24,29 +24,29 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/trimstray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trimstray/the-book-of-secret-knowledge"><b>trimstray/the-book-of-secret-knowledge</b></a><br><sub>A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.</sub></td>
-<td align="right"><b>265,329</b></td>
-<td align="right">15,090</td>
+<td align="right"><b>265,560</b></td>
+<td align="right">15,091</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/exelban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exelban/stats"><b>exelban/stats</b></a><br><sub>macOS system monitor in your menu bar</sub></td>
-<td align="right"><b>43,967</b></td>
-<td align="right">1,692</td>
+<td align="right"><b>43,980</b></td>
+<td align="right">1,690</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/tabler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tabler/tabler"><b>tabler/tabler</b></a><br><sub>Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 6,500+ icons, dark mode, RTL.</sub></td>
-<td align="right"><b>42,242</b></td>
-<td align="right">4,459</td>
+<td align="right"><b>42,249</b></td>
+<td align="right">4,460</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/qarmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qarmin/czkawka"><b>qarmin/czkawka</b></a><br><sub>Multi functional app to find duplicates, empty folders, similar images etc.</sub></td>
-<td align="right"><b>36,068</b></td>
-<td align="right">1,305</td>
+<td align="right"><b>36,104</b></td>
+<td align="right">1,306</td>
 <td>Fluent</td>
 </tr>
 <tr>
@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/tabler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tabler/tabler-icons"><b>tabler/tabler-icons</b></a><br><sub>A set of over 6500 free MIT-licensed high-quality SVG icons for you to use in your web projects.</sub></td>
-<td align="right"><b>23,008</b></td>
-<td align="right">1,303</td>
+<td align="right"><b>23,020</b></td>
+<td align="right">1,302</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -73,8 +73,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/trimstray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trimstray/nginx-admins-handbook"><b>trimstray/nginx-admins-handbook</b></a><br><sub>How to improve NGINX performance, security, and other important things.</sub></td>
-<td align="right"><b>14,352</b></td>
-<td align="right">1,141</td>
+<td align="right"><b>14,353</b></td>
+<td align="right">1,142</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -165,7 +165,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/trimstray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trimstray/the-practical-linux-hardening-guide"><b>trimstray/the-practical-linux-hardening-guide</b></a><br><sub>This guide details creating a secure Linux production system. OpenSCAP (C2S/CIS, STIG).</sub></td>
 <td align="right"><b>10,931</b></td>
-<td align="right">700</td>
+<td align="right">701</td>
 <td>—</td>
 </tr>
 <tr>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/alufers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alufers/mitmproxy2swagger"><b>alufers/mitmproxy2swagger</b></a><br><sub>Automagically reverse-engineer REST APIs via capturing traffic</sub></td>
-<td align="right"><b>9,756</b></td>
+<td align="right"><b>9,757</b></td>
 <td align="right">388</td>
 <td>HTML</td>
 </tr>
@@ -437,7 +437,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/mimecorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mimecorg/vuido"><b>mimecorg/vuido</b></a><br><sub>Native desktop applications using Vue.js.</sub></td>
-<td align="right"><b>6,036</b></td>
+<td align="right"><b>6,035</b></td>
 <td align="right">229</td>
 <td>JavaScript</td>
 </tr>
@@ -570,14 +570,14 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/owu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owu/wsl-dashboard"><b>owu/wsl-dashboard</b></a><br><sub>A GUI manager for WSL featuring a modern UI — a lightweight, low‑memory, high‑performance dashboard to manage WSL insta…</sub></td>
-<td align="right"><b>4,256</b></td>
-<td align="right">198</td>
+<td align="right"><b>4,264</b></td>
+<td align="right">200</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/bblimke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bblimke/webmock"><b>bblimke/webmock</b></a><br><sub>Library for stubbing and setting expectations on HTTP requests in Ruby.</sub></td>
-<td align="right"><b>4,046</b></td>
+<td align="right"><b>4,045</b></td>
 <td align="right">589</td>
 <td>Ruby</td>
 </tr>
@@ -592,7 +592,7 @@
 <td align="right">82</td>
 <td><img src="https://github.com/hasherezade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasherezade/pe-sieve"><b>hasherezade/pe-sieve</b></a><br><sub>Scans a given process. Recognizes and dumps a variety of potentially malicious implants (replaced/injected PEs, shellco…</sub></td>
 <td align="right"><b>3,974</b></td>
-<td align="right">493</td>
+<td align="right">494</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -605,28 +605,28 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/hasherezade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasherezade/pe-bear"><b>hasherezade/pe-bear</b></a><br><sub>Portable Executable reversing tool with a friendly GUI</sub></td>
-<td align="right"><b>3,925</b></td>
-<td align="right">256</td>
+<td align="right"><b>3,928</b></td>
+<td align="right">258</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/the-moonwitch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the-moonwitch/Cozette"><b>the-moonwitch/Cozette</b></a><br><sub>A bitmap programming font optimized for coziness 💜</sub></td>
-<td align="right"><b>3,908</b></td>
+<td align="right"><b>3,913</b></td>
 <td align="right">59</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/notscuffed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/notscuffed/repkg"><b>notscuffed/repkg</b></a><br><sub>Wallpaper engine PKG extractor/TEX to image converter</sub></td>
-<td align="right"><b>3,901</b></td>
+<td align="right"><b>3,904</b></td>
 <td align="right">307</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/fcambus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcambus/nginx-resources"><b>fcambus/nginx-resources</b></a><br><sub>A collection of resources covering Nginx, Nginx + Lua, OpenResty and Tengine</sub></td>
-<td align="right"><b>3,876</b></td>
+<td align="right"><b>3,877</b></td>
 <td align="right">329</td>
 <td>—</td>
 </tr>
@@ -648,48 +648,48 @@
 <td align="right">90</td>
 <td><img src="https://github.com/kirillzyusko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kirillzyusko/react-native-keyboard-controller"><b>kirillzyusko/react-native-keyboard-controller</b></a><br><sub>⌨️ Keyboard manager which works in identical way on both iOS and Android</sub></td>
 <td align="right"><b>3,770</b></td>
-<td align="right">233</td>
+<td align="right">236</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/software-mansion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/software-mansion/react-native-screens"><b>software-mansion/react-native-screens</b></a><br><sub>Native navigation primitives for your React Native app.</sub></td>
-<td align="right"><b>3,760</b></td>
-<td align="right">823</td>
+<td align="right"><b>3,762</b></td>
+<td align="right">826</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/mciastek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mciastek/sal"><b>mciastek/sal</b></a><br><sub>🚀 Performance focused, lightweight scroll animation library 🚀</sub></td>
-<td align="right"><b>3,692</b></td>
+<td align="right"><b>3,691</b></td>
 <td align="right">169</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/oskardudycz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oskardudycz/EventSourcing.NetCore"><b>oskardudycz/EventSourcing.NetCore</b></a><br><sub>Examples and Tutorials of Event Sourcing in .NET</sub></td>
-<td align="right"><b>3,685</b></td>
+<td align="right"><b>3,687</b></td>
 <td align="right">545</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/krzjoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krzjoa/awesome-python-data-science"><b>krzjoa/awesome-python-data-science</b></a><br><sub>Probably the best curated list of data science software in Python.</sub></td>
-<td align="right"><b>3,668</b></td>
-<td align="right">477</td>
+<td align="right"><b>3,674</b></td>
+<td align="right">478</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/neuronetio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neuronetio/gantt-schedule-timeline-calendar"><b>neuronetio/gantt-schedule-timeline-calendar</b></a><br><sub>Gantt Gantt Gantt Timeline Schedule Calendar &#91; javascript gantt, js gantt, projects gantt, timeline, scheduler, gantt t…</sub></td>
-<td align="right"><b>3,644</b></td>
+<td align="right"><b>3,643</b></td>
 <td align="right">385</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/mikolajdobrucki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikolajdobrucki/ikonate"><b>mikolajdobrucki/ikonate</b></a><br><sub>Fully customisable &amp; accessible vector icons</sub></td>
-<td align="right"><b>3,585</b></td>
+<td align="right"><b>3,584</b></td>
 <td align="right">187</td>
 <td>JavaScript</td>
 </tr>
@@ -703,7 +703,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/veelenga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/veelenga/awesome-crystal"><b>veelenga/awesome-crystal</b></a><br><sub>:gem: A collection of awesome Crystal libraries, tools, frameworks and software</sub></td>
-<td align="right"><b>3,575</b></td>
+<td align="right"><b>3,577</b></td>
 <td align="right">332</td>
 <td>Crystal</td>
 </tr>
@@ -711,15 +711,15 @@
 <td align="right">99</td>
 <td><img src="https://github.com/wojciech-kulik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wojciech-kulik/FlashSpace"><b>wojciech-kulik/FlashSpace</b></a><br><sub>FlashSpace is a blazingly fast virtual workspace manager for macOS ⚡</sub></td>
 <td align="right"><b>3,575</b></td>
-<td align="right">66</td>
+<td align="right">67</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Legcord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Legcord/Legcord"><b>Legcord/Legcord</b></a><br><sub>Legcord is a custom client designed to enhance your Discord experience while keeping everything lightweight.</sub></td>
-<td align="right"><b>3,528</b></td>
-<td align="right">161</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/Kruszoneq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kruszoneq/macUSB"><b>Kruszoneq/macUSB</b></a><br><sub>The all-in-one bootable USB creator for Mac</sub></td>
+<td align="right"><b>3,533</b></td>
+<td align="right">168</td>
+<td>Swift</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,528 stars; 150 attributed candidates are tracked.
-- 111 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 3,533 stars; 150 attributed candidates are tracked.
+- 145 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

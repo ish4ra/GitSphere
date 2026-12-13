@@ -24,64 +24,64 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/JuliusBrussee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JuliusBrussee/caveman"><b>JuliusBrussee/caveman</b></a><br><sub>why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output…</sub></td>
-<td align="right"><b>126,234</b></td>
-<td align="right">7,410</td>
+<td align="right"><b>126,418</b></td>
+<td align="right">7,391</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/nvbn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvbn/thefuck"><b>nvbn/thefuck</b></a><br><sub>Magnificent app which corrects your previous console command.</sub></td>
-<td align="right"><b>98,202</b></td>
+<td align="right"><b>98,221</b></td>
 <td align="right">3,975</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Raphire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raphire/Win11Debloat"><b>Raphire/Win11Debloat</b></a><br><sub>A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as per…</sub></td>
-<td align="right"><b>65,303</b></td>
-<td align="right">2,926</td>
+<td align="right"><b>65,404</b></td>
+<td align="right">2,929</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/JetBrains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JetBrains/kotlin"><b>JetBrains/kotlin</b></a><br><sub>The Kotlin Programming Language.</sub></td>
-<td align="right"><b>53,793</b></td>
+<td align="right"><b>53,789</b></td>
 <td align="right">6,508</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/juanfont.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanfont/headscale"><b>juanfont/headscale</b></a><br><sub>An open source, self-hosted implementation of the Tailscale control server</sub></td>
-<td align="right"><b>46,803</b></td>
-<td align="right">2,726</td>
+<td align="right"><b>46,810</b></td>
+<td align="right">2,700</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/duckdb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duckdb/duckdb"><b>duckdb/duckdb</b></a><br><sub>DuckDB is a high-performance analytical database system</sub></td>
-<td align="right"><b>43,935</b></td>
-<td align="right">4,303</td>
+<td align="right"><b>43,955</b></td>
+<td align="right">4,309</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/faif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faif/python-patterns"><b>faif/python-patterns</b></a><br><sub>A collection of design patterns/idioms in Python</sub></td>
-<td align="right"><b>43,133</b></td>
+<td align="right"><b>43,135</b></td>
 <td align="right">6,947</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/soxoj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soxoj/maigret"><b>soxoj/maigret</b></a><br><sub>🕵️♂️ Collect a dossier on a person by username from 6K websites</sub></td>
-<td align="right"><b>41,833</b></td>
-<td align="right">3,428</td>
+<td align="right"><b>41,910</b></td>
+<td align="right">3,436</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/can1357.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/can1357/oh-my-pi"><b>can1357/oh-my-pi</b></a><br><sub>⌥ Coding agent with the IDE wired in. Built by Stencil Labs.</sub></td>
-<td align="right"><b>41,010</b></td>
-<td align="right">4,844</td>
+<td align="right"><b>41,066</b></td>
+<td align="right">4,865</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -108,22 +108,22 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/nvie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvie/gitflow"><b>nvie/gitflow</b></a> <sub>archived</sub><br><sub>Git extensions to provide high-level repository operations for Vincent Driessen&#39;s branching model.</sub></td>
-<td align="right"><b>26,748</b></td>
-<td align="right">2,600</td>
+<td align="right"><b>26,747</b></td>
+<td align="right">2,601</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/HarisIqbal88.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HarisIqbal88/PlotNeuralNet"><b>HarisIqbal88/PlotNeuralNet</b></a><br><sub>Latex code for making neural networks diagrams</sub></td>
 <td align="right"><b>25,145</b></td>
-<td align="right">3,057</td>
+<td align="right">3,056</td>
 <td>TeX</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/arendst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arendst/Tasmota"><b>arendst/Tasmota</b></a><br><sub>Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation u…</sub></td>
-<td align="right"><b>25,076</b></td>
-<td align="right">5,240</td>
+<td align="right"><b>25,079</b></td>
+<td align="right">5,241</td>
 <td>C</td>
 </tr>
 <tr>
@@ -136,8 +136,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/nikitabobko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nikitabobko/AeroSpace"><b>nikitabobko/AeroSpace</b></a><br><sub>AeroSpace is an i3-like tiling window manager for macOS</sub></td>
-<td align="right"><b>24,107</b></td>
-<td align="right">865</td>
+<td align="right"><b>24,113</b></td>
+<td align="right">869</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -150,21 +150,21 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/JetBrains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JetBrains/intellij-community"><b>JetBrains/intellij-community</b></a><br><sub>IntelliJ IDEA &amp; IntelliJ Platform</sub></td>
-<td align="right"><b>20,799</b></td>
+<td align="right"><b>20,800</b></td>
 <td align="right">6,187</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/MoienTajik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoienTajik/AspNetCore-Developer-Roadmap"><b>MoienTajik/AspNetCore-Developer-Roadmap</b></a><br><sub>Roadmap to becoming an ASP.NET Core developer in 2026</sub></td>
-<td align="right"><b>19,672</b></td>
+<td align="right"><b>19,674</b></td>
 <td align="right">2,512</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/JetBrains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JetBrains/compose-multiplatform"><b>JetBrains/compose-multiplatform</b></a><br><sub>Compose Multiplatform, a modern UI framework for Kotlin that makes building performant and beautiful user interfaces ea…</sub></td>
-<td align="right"><b>19,529</b></td>
+<td align="right"><b>19,525</b></td>
 <td align="right">1,444</td>
 <td>Kotlin</td>
 </tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Koenkk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Koenkk/zigbee2mqtt"><b>Koenkk/zigbee2mqtt</b></a><br><sub>Zigbee 🐝 to MQTT bridge 🌉, get rid of your proprietary Zigbee bridges 🔨</sub></td>
-<td align="right"><b>15,918</b></td>
+<td align="right"><b>15,921</b></td>
 <td align="right">2,076</td>
 <td>TypeScript</td>
 </tr>
@@ -234,8 +234,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/barryvdh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barryvdh/laravel-ide-helper"><b>barryvdh/laravel-ide-helper</b></a><br><sub>IDE Helper for Laravel</sub></td>
-<td align="right"><b>14,975</b></td>
-<td align="right">1,192</td>
+<td align="right"><b>14,974</b></td>
+<td align="right">1,193</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/JetBrains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JetBrains/JetBrainsMono"><b>JetBrains/JetBrainsMono</b></a><br><sub>JetBrains Mono – the free and open-source typeface for developers</sub></td>
-<td align="right"><b>13,257</b></td>
+<td align="right"><b>13,258</b></td>
 <td align="right">385</td>
 <td>Shell</td>
 </tr>
@@ -297,7 +297,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/JetBrains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JetBrains/ideavim"><b>JetBrains/ideavim</b></a><br><sub>IdeaVim – A Vim engine for JetBrains IDEs</sub></td>
-<td align="right"><b>10,300</b></td>
+<td align="right"><b>10,301</b></td>
 <td align="right">816</td>
 <td>Kotlin</td>
 </tr>
@@ -333,7 +333,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/mac-cain13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mac-cain13/R.swift"><b>mac-cain13/R.swift</b></a><br><sub>Strong typed, autocompleted resources like images, fonts and segues in Swift projects</sub></td>
 <td align="right"><b>9,546</b></td>
-<td align="right">772</td>
+<td align="right">773</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -381,8 +381,8 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/JetBrains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JetBrains/thinkrail"><b>JetBrains/thinkrail</b></a><br><sub>ThinkRail is the agentic IDE that gets better every time you use it</sub></td>
-<td align="right"><b>8,589</b></td>
-<td align="right">561</td>
+<td align="right"><b>8,590</b></td>
+<td align="right">562</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -507,8 +507,8 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/mjl-.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mjl-/mox"><b>mjl-/mox</b></a><br><sub>modern full-featured open source secure mail server for low-maintenance self-hosted email</sub></td>
-<td align="right"><b>5,999</b></td>
-<td align="right">256</td>
+<td align="right"><b>6,002</b></td>
+<td align="right">257</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -542,7 +542,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/mislav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mislav/will_paginate"><b>mislav/will&#95;paginate</b></a><br><sub>Pagination library for Rails and other Ruby applications</sub></td>
-<td align="right"><b>5,673</b></td>
+<td align="right"><b>5,674</b></td>
 <td align="right">849</td>
 <td>Ruby</td>
 </tr>
@@ -647,8 +647,8 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/joe-shenouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joe-shenouda/awesome-cyber-skills"><b>joe-shenouda/awesome-cyber-skills</b></a><br><sub>Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security s…</sub></td>
-<td align="right"><b>4,854</b></td>
-<td align="right">562</td>
+<td align="right"><b>4,855</b></td>
+<td align="right">564</td>
 <td>—</td>
 </tr>
 <tr>
@@ -682,7 +682,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/JetBrains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JetBrains/koog"><b>JetBrains/koog</b></a><br><sub>Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents acros…</sub></td>
-<td align="right"><b>4,691</b></td>
+<td align="right"><b>4,690</b></td>
 <td align="right">526</td>
 <td>Kotlin</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4,427 stars; 150 attributed candidates are tracked.
-- 108 multi-repository owners are queued for expansion.
+- 133 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

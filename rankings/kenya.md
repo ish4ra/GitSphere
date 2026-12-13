@@ -45,22 +45,22 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/st3v3nmw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/st3v3nmw/obsidian-spaced-repetition"><b>st3v3nmw/obsidian-spaced-repetition</b></a><br><sub>Fight the forgetting curve by reviewing flashcards &amp; entire notes on Obsidian</sub></td>
-<td align="right"><b>2,635</b></td>
-<td align="right">329</td>
+<td align="right"><b>2,639</b></td>
+<td align="right">331</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/larymak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/larymak/Python-project-Scripts"><b>larymak/Python-project-Scripts</b></a><br><sub>This repositories contains a list of python scripts projects from beginner level advancing slowly. More code snippets t…</sub></td>
-<td align="right"><b>2,549</b></td>
-<td align="right">1,159</td>
+<td align="right"><b>2,550</b></td>
+<td align="right">1,158</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Njengah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Njengah/claude-code-cheat-sheet"><b>Njengah/claude-code-cheat-sheet</b></a><br><sub>Ultimate collection of Claude Code tips, tricks, hacks, and workflows that you can use to master Claude Code in minutes</sub></td>
 <td align="right"><b>2,003</b></td>
-<td align="right">279</td>
+<td align="right">278</td>
 <td>—</td>
 </tr>
 <tr>
@@ -73,14 +73,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/franceking1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franceking1/Flash-Md-V3"><b>franceking1/Flash-Md-V3</b></a><br><sub>Feel Free To Use FLASH-MD, Remember To STAR🌟 The Repo before Forking</sub></td>
-<td align="right"><b>1,789</b></td>
-<td align="right">6,407</td>
+<td align="right"><b>1,788</b></td>
+<td align="right">6,406</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Benexl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Benexl/yt-x"><b>Benexl/yt-x</b></a> <sub>archived</sub><br><sub>Posix script to browse youtube plus other yt-dlp supported sites from your terminal (fzf) or app launcher (rofi) with o…</sub></td>
-<td align="right"><b>1,696</b></td>
+<td align="right"><b>1,695</b></td>
 <td align="right">83</td>
 <td>Shell</td>
 </tr>
@@ -228,7 +228,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/SilvaTechB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SilvaTechB/silva-md-bot"><b>SilvaTechB/silva-md-bot</b></a><br><sub>Silva MD Bot is a smart tool that enhances your WhatsApp experience by automating interactions and offering useful feat…</sub></td>
 <td align="right"><b>432</b></td>
-<td align="right">1,928</td>
+<td align="right">1,930</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/JohnTroony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnTroony/Blisqy"><b>JohnTroony/Blisqy</b></a><br><sub>Version 0.2 - Exploit Time-based blind-SQL injection in HTTP-Headers (MySQL/MariaDB).</sub></td>
-<td align="right"><b>413</b></td>
+<td align="right"><b>412</b></td>
 <td align="right">109</td>
 <td>Python</td>
 </tr>
@@ -577,7 +577,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/Rogendo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rogendo/Mental-health-Chatbot"><b>Rogendo/Mental-health-Chatbot</b></a><br><sub>This is a MULTILINGUAL bot designed to provide emotional support and assistance to individuals struggling with mental h…</sub></td>
-<td align="right"><b>215</b></td>
+<td align="right"><b>214</b></td>
 <td align="right">93</td>
 <td>CSS</td>
 </tr>
@@ -591,7 +591,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/danvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danvick/flutter_boilerplate"><b>danvick/flutter&#95;boilerplate</b></a><br><sub>My starter template for Flutter Android and iOS apps.</sub></td>
-<td align="right"><b>214</b></td>
+<td align="right"><b>213</b></td>
 <td align="right">42</td>
 <td>Dart</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 182 stars; 150 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

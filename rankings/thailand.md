@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/elysiajs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elysiajs/elysia"><b>elysiajs/elysia</b></a><br><sub>Ergonomic Framework for Humans</sub></td>
-<td align="right"><b>19,563</b></td>
+<td align="right"><b>19,548</b></td>
 <td align="right">634</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/shadcn-admin"><b>satnaing/shadcn-admin</b></a><br><sub>Admin Dashboard UI built with Shadcn and Vite.</sub></td>
-<td align="right"><b>17,303</b></td>
-<td align="right">2,584</td>
+<td align="right"><b>17,316</b></td>
+<td align="right">2,587</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -66,21 +66,21 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/astro-paper"><b>satnaing/astro-paper</b></a><br><sub>A minimal, accessible and SEO-friendly Astro blog theme.</sub></td>
-<td align="right"><b>5,249</b></td>
+<td align="right"><b>5,248</b></td>
 <td align="right">1,145</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/claraverse-space.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/claraverse-space/ClaraVerse"><b>claraverse-space/ClaraVerse</b></a><br><sub>Claraverse is a opesource privacy focused ecosystem to replace ChatGPT, Claude, N8N, ImageGen with your own hosted llm,…</sub></td>
-<td align="right"><b>3,901</b></td>
-<td align="right">439</td>
+<td align="right"><b>3,903</b></td>
+<td align="right">438</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/parnurzeal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/parnurzeal/gorequest"><b>parnurzeal/gorequest</b></a><br><sub>GoRequest -- Simplified HTTP client ( inspired by nodejs SuperAgent )</sub></td>
-<td align="right"><b>3,507</b></td>
+<td align="right"><b>3,506</b></td>
 <td align="right">416</td>
 <td>Go</td>
 </tr>
@@ -88,14 +88,14 @@
 <td align="right">10</td>
 <td><img src="https://github.com/waf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waf/CSharpRepl"><b>waf/CSharpRepl</b></a><br><sub>A command line C# REPL with syntax highlighting – explore the language, libraries and nuget packages interactively.</sub></td>
 <td align="right"><b>3,370</b></td>
-<td align="right">126</td>
+<td align="right">127</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/plugin87.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plugin87/ux-ui-agent-skills"><b>plugin87/ux-ui-agent-skills</b></a><br><sub>Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 des…</sub></td>
-<td align="right"><b>3,301</b></td>
-<td align="right">321</td>
+<td align="right"><b>3,306</b></td>
+<td align="right">322</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -115,15 +115,15 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/blutter"><b>worawit/blutter</b></a><br><sub>Flutter Mobile Application Reverse Engineering Tool</sub></td>
-<td align="right"><b>2,868</b></td>
-<td align="right">410</td>
+<td align="right"><b>2,878</b></td>
+<td align="right">413</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/insthync.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/insthync/awesome-unity3d"><b>insthync/awesome-unity3d</b></a><br><sub>A categorized collection of awesome opensource unity3d repos</sub></td>
 <td align="right"><b>2,756</b></td>
-<td align="right">301</td>
+<td align="right">304</td>
 <td>—</td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/siriwatknp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siriwatknp/mui-treasury"><b>siriwatknp/mui-treasury</b></a><br><sub>A collection of ready-to-use components based on Material-UI</sub></td>
 <td align="right"><b>2,442</b></td>
-<td align="right">148</td>
+<td align="right">147</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -164,14 +164,14 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/kittinan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kittinan/spotify-github-profile"><b>kittinan/spotify-github-profile</b></a><br><sub>Show your Spotify playing on your Github profile</sub></td>
-<td align="right"><b>2,298</b></td>
+<td align="right"><b>2,301</b></td>
 <td align="right">894</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/MS17-010"><b>worawit/MS17-010</b></a><br><sub>MS17-010</sub></td>
-<td align="right"><b>2,265</b></td>
+<td align="right"><b>2,264</b></td>
 <td align="right">1,070</td>
 <td>Python</td>
 </tr>
@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/JustFly1984.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JustFly1984/react-google-maps-api"><b>JustFly1984/react-google-maps-api</b></a><br><sub>React Google Maps API</sub></td>
 <td align="right"><b>1,977</b></td>
-<td align="right">444</td>
+<td align="right">443</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/akexorcist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akexorcist/BluetoothSPPLibrary"><b>akexorcist/BluetoothSPPLibrary</b></a> <sub>archived</sub><br><sub>&#91;UNMAINTAINED&#93;&#91;Android&#93; Bluetooth Serial Port Profile which comfortable to developer application to communication with…</sub></td>
-<td align="right"><b>1,699</b></td>
+<td align="right"><b>1,698</b></td>
 <td align="right">561</td>
 <td>Java</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 547 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

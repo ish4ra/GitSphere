@@ -31,14 +31,14 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/Adembc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adembc/lazyssh"><b>Adembc/lazyssh</b></a><br><sub>A terminal-based SSH manager inspired by lazydocker and k9s - Written in go</sub></td>
-<td align="right"><b>4,033</b></td>
+<td align="right"><b>4,041</b></td>
 <td align="right">161</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/carthage-software.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carthage-software/mago"><b>carthage-software/mago</b></a><br><sub>Mago is a toolchain for PHP that aims to provide a set of tools to help developers write better code.</sub></td>
-<td align="right"><b>3,602</b></td>
+<td align="right"><b>3,606</b></td>
 <td align="right">235</td>
 <td>Rust</td>
 </tr>
@@ -52,8 +52,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/SocialBox"><b>Cyb0r9/SocialBox</b></a><br><sub>SocialBox is a Bruteforce Attack Framework &#91; Facebook , Gmail , Instagram ,Twitter &#93; , Coded By Belahsan Ouerghi</sub></td>
-<td align="right"><b>2,111</b></td>
-<td align="right">543</td>
+<td align="right"><b>2,115</b></td>
+<td align="right">545</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/compose-rich-editor"><b>MohamedRejeb/compose-rich-editor</b></a><br><sub>A Rich text editor library for both Jetpack Compose and Compose Multiplatform, fully customizable, supports HTML and Ma…</sub></td>
-<td align="right"><b>1,873</b></td>
+<td align="right"><b>1,874</b></td>
 <td align="right">161</td>
 <td>Kotlin</td>
 </tr>
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/MD-This-Page"><b>Ademking/MD-This-Page</b></a><br><sub>Convert any web page to clean, readable Markdown with just one click.</sub></td>
-<td align="right"><b>1,674</b></td>
-<td align="right">174</td>
+<td align="right"><b>1,676</b></td>
+<td align="right">173</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -199,8 +199,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Loukious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loukious/StreamLabsTikTokStreamKeyGenerator"><b>Loukious/StreamLabsTikTokStreamKeyGenerator</b></a><br><sub>TikTok Live Stream Key Generator for OBS Studio using Streamlabs API</sub></td>
-<td align="right"><b>457</b></td>
-<td align="right">91</td>
+<td align="right"><b>458</b></td>
+<td align="right">92</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -522,7 +522,7 @@
 <td align="right">72</td>
 <td><img src="https://github.com/youssefbrr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youssefbrr/self-hosted-runner"><b>youssefbrr/self-hosted-runner</b></a><br><sub>Dockerized solution for setting up a self-hosted GitHub Actions runner. Easily deploy and scale your runners using Dock…</sub></td>
 <td align="right"><b>152</b></td>
-<td align="right">53</td>
+<td align="right">52</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 112 stars; 144 attributed candidates are tracked.
-- 59 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 112 stars; 150 attributed candidates are tracked.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

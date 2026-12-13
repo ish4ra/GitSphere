@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **884** | 04 Dec 2026 | <a href="../../data/developers/MV.json">JSON</a> |
+| 🟡 Provisional | **884** | 05 Dec 2026 | <a href="../../data/developers/MV.json">JSON</a> |
 
 </div>
 
@@ -38,8 +38,8 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/reallynattu"><img src="https://avatars.githubusercontent.com/u/2539454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reallynattu"><b>Nattu Adnan</b></a><br><sub>&#64;reallynattu</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">48</td>
+<td align="right"><b>133</b></td>
+<td align="right">49</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -366,38 +366,38 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/muawwaz"><img src="https://avatars.githubusercontent.com/u/5165168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muawwaz"><b>Muawwaz</b></a><br><sub>&#64;muawwaz</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">118</td>
+<td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/mfzl"><img src="https://avatars.githubusercontent.com/u/1782950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfzl"><b>Fazal</b></a><br><sub>&#64;mfzl</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">75</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/mismaah"><img src="https://avatars.githubusercontent.com/u/48324626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mismaah"><b>mismaah</b></a><br><sub>&#64;mismaah</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">21</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/naxeem"><img src="https://avatars.githubusercontent.com/u/1323610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naxeem"><b>Ahmed Naxeem</b></a><br><sub>&#64;naxeem</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">13</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/hilarl"><img src="https://avatars.githubusercontent.com/u/683555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hilarl"><b>Hilal Agil</b></a><br><sub>&#64;hilarl</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">2</td>
 <td><sub>Male&#39;, Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/muawwaz"><img src="https://avatars.githubusercontent.com/u/5165168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muawwaz"><b>Muawwaz</b></a><br><sub>&#64;muawwaz</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">118</td>
-<td><sub>Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -6218,7 +6218,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 884 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 10 of 68 in round 1.
+- **Location discovery:** term 13 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

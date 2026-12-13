@@ -31,29 +31,29 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/agucova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agucova/awesome-esp"><b>agucova/awesome-esp</b></a><br><sub>📶 A curated list of awesome ESP8266/32 projects and code</sub></td>
-<td align="right"><b>2,848</b></td>
-<td align="right">198</td>
+<td align="right"><b>2,854</b></td>
+<td align="right">199</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/michelson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michelson/Dante"><b>michelson/Dante</b></a><br><sub>Just another Medium wysiwyg editor clone</sub></td>
-<td align="right"><b>2,037</b></td>
+<td align="right"><b>2,036</b></td>
 <td align="right">190</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/nicolaslopezj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicolaslopezj/searchable"><b>nicolaslopezj/searchable</b></a><br><sub>A php trait to search laravel models</sub></td>
-<td align="right"><b>1,990</b></td>
+<td align="right"><b>1,988</b></td>
 <td align="right">290</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ignaciocastro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciocastro/a-dove-is-dumb"><b>ignaciocastro/a-dove-is-dumb</b></a><br><sub>Easily block Adobe telemetry checking domains. Continuously Updated. Useful for HostsMan / SwitchHosts / Pi-hole users ✨</sub></td>
-<td align="right"><b>1,945</b></td>
-<td align="right">75</td>
+<td align="right"><b>1,947</b></td>
+<td align="right">76</td>
 <td>—</td>
 </tr>
 <tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/tomas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomas/needle"><b>tomas/needle</b></a><br><sub>Nimble, streamable HTTP client for Node.js. With proxy, iconv, cookie, deflate &amp; multipart support.</sub></td>
-<td align="right"><b>1,634</b></td>
+<td align="right"><b>1,635</b></td>
 <td align="right">239</td>
 <td>JavaScript</td>
 </tr>
@@ -374,14 +374,14 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/rodyherrera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodyherrera/Quantum"><b>rodyherrera/Quantum</b></a><br><sub>🚀 Hackable &amp; Self-hosted Open-Source alternative to Vercel, Heroku, Netlify, etc. All your applications, just in one p…</sub></td>
-<td align="right"><b>484</b></td>
+<td align="right"><b>483</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/CleoMenezesJr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CleoMenezesJr/MosaicWM"><b>CleoMenezesJr/MosaicWM</b></a><br><sub>Rethinking window management for GNOME Shell</sub></td>
-<td align="right"><b>458</b></td>
+<td align="right"><b>461</b></td>
 <td align="right">25</td>
 <td>JavaScript</td>
 </tr>
@@ -410,7 +410,7 @@
 <td align="right">56</td>
 <td><img src="https://github.com/juribeparada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juribeparada/MMDVM_HS"><b>juribeparada/MMDVM&#95;HS</b></a><br><sub>MMDVM HotSpot: firmware for ZUMspot or MMDVM&#95;HS based boards (D-Star, DMR, YSF, P25, NXDN and POCSAG)</sub></td>
 <td align="right"><b>414</b></td>
-<td align="right">181</td>
+<td align="right">182</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/rhobuild.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhobuild/runpool"><b>rhobuild/runpool</b></a><br><sub>Docker-native control plane for autoscaling ephemeral CI runners on a single host—without Kubernetes.</sub></td>
-<td align="right"><b>410</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 259 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

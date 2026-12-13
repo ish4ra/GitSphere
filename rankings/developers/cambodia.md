@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **434** | 04 Dec 2026 | <a href="../../data/developers/KH.json">JSON</a> |
+| 🟡 Provisional | **434** | 05 Dec 2026 | <a href="../../data/developers/KH.json">JSON</a> |
 
 </div>
 
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/KimangKhenng"><img src="https://avatars.githubusercontent.com/u/27796486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KimangKhenng"><b>Kheang Kimang</b></a><br><sub>&#64;KimangKhenng</sub></td>
-<td align="right"><b>267</b></td>
+<td align="right"><b>268</b></td>
 <td align="right">134</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/tfd-ed"><img src="https://avatars.githubusercontent.com/u/88570637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tfd-ed"><b>tfd-ed</b></a><br><sub>&#64;tfd-ed</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">23</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
@@ -269,7 +269,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/MuyleangIng"><img src="https://avatars.githubusercontent.com/u/116934056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuyleangIng"><b>Muyleang Ing</b></a><br><sub>&#64;MuyleangIng</sub></td>
-<td align="right"><b>82</b></td>
+<td align="right"><b>83</b></td>
 <td align="right">238</td>
 <td><sub>Phnom Penh City ,Cambodia</sub></td>
 </tr>
@@ -346,7 +346,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/bsthen"><img src="https://avatars.githubusercontent.com/u/67461012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bsthen"><b>BAN Sothen</b></a><br><sub>&#64;bsthen</sub></td>
-<td align="right"><b>63</b></td>
+<td align="right"><b>64</b></td>
 <td align="right">23</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>

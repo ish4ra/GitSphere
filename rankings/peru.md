@@ -45,14 +45,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/rafaelmardojai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelmardojai/firefox-gnome-theme"><b>rafaelmardojai/firefox-gnome-theme</b></a><br><sub>A GNOME👣 theme for Firefox🔥</sub></td>
-<td align="right"><b>3,929</b></td>
-<td align="right">178</td>
+<td align="right"><b>3,928</b></td>
+<td align="right">179</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/mriscoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mriscoc/Ender3V2S1"><b>mriscoc/Ender3V2S1</b></a><br><sub>This is optimized firmware for Ender3 V2/S1 3D printers.</sub></td>
-<td align="right"><b>3,207</b></td>
+<td align="right"><b>3,210</b></td>
 <td align="right">445</td>
 <td>C++</td>
 </tr>
@@ -80,15 +80,15 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/rafaelmardojai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelmardojai/blanket"><b>rafaelmardojai/blanket</b></a><br><sub>Listen to different sounds</sub></td>
-<td align="right"><b>2,260</b></td>
+<td align="right"><b>2,262</b></td>
 <td align="right">138</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/SearchPhone"><b>HackUnderway/SearchPhone</b></a><br><sub>Phone number OSINT toolkit with multi-API search (Google, GitHub, Numverify, Reddit, DuckDuckGo), Hudson Rock infosteal…</sub></td>
-<td align="right"><b>2,215</b></td>
-<td align="right">292</td>
+<td align="right"><b>2,219</b></td>
+<td align="right">294</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -241,30 +241,30 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/desdelinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desdelinux/awesome-odoo"><b>desdelinux/awesome-odoo</b></a><br><sub>A curated list of awesome Odoo resources</sub></td>
-<td align="right"><b>437</b></td>
-<td align="right">122</td>
+<td align="right"><b>436</b></td>
+<td align="right">123</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/openhero"><b>CristianOlivera1/openhero</b></a><br><sub>The free, open collection of cinematic video hero sections Browse, preview, copy &amp; download production-ready background…</sub></td>
+<td align="right"><b>434</b></td>
+<td align="right">39</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/flagged"><b>sergiodxa/flagged</b></a><br><sub>Feature Flags for React made easy with hooks, HOC and Render Props</sub></td>
 <td align="right"><b>434</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/jpsca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpsca/jinjax"><b>jpsca/jinjax</b></a><br><sub>Server-Side Components with Jinja</sub></td>
 <td align="right"><b>433</b></td>
 <td align="right">26</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/openhero"><b>CristianOlivera1/openhero</b></a><br><sub>The free, open collection of cinematic video hero sections Browse, preview, copy &amp; download production-ready background…</sub></td>
-<td align="right"><b>430</b></td>
-<td align="right">39</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -283,8 +283,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 27-billion-parameter AI running on a PS4. Offline.</sub></td>
-<td align="right"><b>398</b></td>
-<td align="right">52</td>
+<td align="right"><b>407</b></td>
+<td align="right">55</td>
 <td>C</td>
 </tr>
 <tr>
@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/elbereth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elbereth/DragonUnPACKer"><b>elbereth/DragonUnPACKer</b></a><br><sub>Free/Open source game file resource explorer/unpacking tool made easy!</sub></td>
-<td align="right"><b>263</b></td>
+<td align="right"><b>264</b></td>
 <td align="right">23</td>
 <td>Pascal</td>
 </tr>
@@ -647,14 +647,14 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/yova03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yova03/kui-lang"><b>yova03/kui-lang</b></a><br><sub>KUI academic Markdown compiler with native PDF rendering.</sub></td>
-<td align="right"><b>152</b></td>
+<td align="right"><b>151</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/hadez8877.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadez8877/awesome-opensource"><b>hadez8877/awesome-opensource</b></a><br><sub>Looking for an open-source alternative? Read me.</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>150</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 139 stars; 150 attributed candidates are tracked.
-- 87 multi-repository owners are queued for expansion.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

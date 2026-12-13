@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/Jeffser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeffser/Alpaca"><b>Jeffser/Alpaca</b></a><br><sub>🦙 Local and online AI hub</sub></td>
-<td align="right"><b>1,674</b></td>
+<td align="right"><b>1,676</b></td>
 <td align="right">152</td>
 <td>Python</td>
 </tr>
@@ -72,17 +72,17 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/tito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tito/2048"><b>tito/2048</b></a> <sub>archived</sub><br><sub>2048 Game with Kivy</sub></td>
-<td align="right"><b>473</b></td>
-<td align="right">198</td>
-<td>Java</td>
+<td><img src="https://github.com/r0r0x-xx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity"><b>r0r0x-xx/AeroSpace-Cybersecurity</b></a></td>
+<td align="right"><b>481</b></td>
+<td align="right">49</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/r0r0x-xx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity"><b>r0r0x-xx/AeroSpace-Cybersecurity</b></a></td>
-<td align="right"><b>473</b></td>
-<td align="right">49</td>
-<td>—</td>
+<td><img src="https://github.com/tito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tito/2048"><b>tito/2048</b></a> <sub>archived</sub><br><sub>2048 Game with Kivy</sub></td>
+<td align="right"><b>472</b></td>
+<td align="right">198</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -93,17 +93,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/fernando-skills"><b>Klerith/fernando-skills</b></a><br><sub>Spec-driven development skills for Claude Code, Cursor, Codex, and Antigravity. By Fernando Herrera.</sub></td>
+<td align="right"><b>441</b></td>
+<td align="right">69</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/improbabilidades.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/improbabilidades/PyX"><b>improbabilidades/PyX</b></a><br><sub>Tutoriales de Python para el análisis de datos en el curso IE0405 - &quot;Modelos Probabilísticos de Señales y Sistemas&quot; de…</sub></td>
 <td align="right"><b>437</b></td>
 <td align="right">162</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/fernando-skills"><b>Klerith/fernando-skills</b></a><br><sub>Spec-driven development skills for Claude Code, Cursor, Codex, and Antigravity. By Fernando Herrera.</sub></td>
-<td align="right"><b>437</b></td>
-<td align="right">69</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -431,7 +431,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/JoanEsquivel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoanEsquivel/cypress-cucumber-boilerplate"><b>JoanEsquivel/cypress-cucumber-boilerplate</b></a><br><sub>Cypress.IO Project using Javascript and Cucumber to start automating E2E tests just cloning it and installing dependenc…</sub></td>
 <td align="right"><b>109</b></td>
-<td align="right">122</td>
+<td align="right">123</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 81 stars; 109 attributed candidates are tracked.
-- 74 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 81 stars; 149 attributed candidates are tracked.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

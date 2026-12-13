@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **618** | 04 Dec 2026 | <a href="../../data/developers/TM.json">JSON</a> |
+| 🟡 Provisional | **618** | 05 Dec 2026 | <a href="../../data/developers/TM.json">JSON</a> |
 
 </div>
 
@@ -65,24 +65,24 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orazchollaev"><b>Oraznyýaz Çollaýew</b></a><br><sub>&#64;orazchollaev</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">18</td>
+<td><sub>Turkmenistan, Ashgabat</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/narlyyev"><img src="https://avatars.githubusercontent.com/u/86417132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/narlyyev"><b>Arslan Narlyyev</b></a><br><sub>&#64;narlyyev</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">21</td>
 <td><sub>Turkmenistan, Ashgabat</sub></td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/resulshm"><img src="https://avatars.githubusercontent.com/u/85562280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/resulshm"><b>Resul Shamuhammedov</b></a><br><sub>&#64;resulshm</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">19</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orazchollaev"><b>Oraznyýaz Çollaýew</b></a><br><sub>&#64;orazchollaev</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">18</td>
-<td><sub>Turkmenistan, Ashgabat</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -4174,7 +4174,7 @@
 </tr>
 <tr>
 <td align="right">594</td>
-<td><a href="https://github.com/milayasolnyshka"><img src="https://avatars.githubusercontent.com/u/72496605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milayasolnyshka"><b>milayasolnyshka&#64;gmail.com</b></a><br><sub>&#64;milayasolnyshka</sub></td>
+<td><a href="https://github.com/milayasolnyshka"><img src="https://avatars.githubusercontent.com/u/72496605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milayasolnyshka"><b>&#91;email&#93;</b></a><br><sub>&#64;milayasolnyshka</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Туркменистан</sub></td>

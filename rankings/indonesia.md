@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/HunxByts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HunxByts/GhostTrack"><b>HunxByts/GhostTrack</b></a> <sub>archived</sub><br><sub>Useful tool to track location or mobile number</sub></td>
-<td align="right"><b>21,140</b></td>
+<td align="right"><b>21,145</b></td>
 <td align="right">2,864</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/rmyndharis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmyndharis/OpenWA"><b>rmyndharis/OpenWA</b></a><br><sub>Free, Open Source, Self-Hosted WhatsApp API Gateway</sub></td>
-<td align="right"><b>17,810</b></td>
-<td align="right">4,166</td>
+<td align="right"><b>17,827</b></td>
+<td align="right">4,173</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ericc-ch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericc-ch/copilot-api"><b>ericc-ch/copilot-api</b></a><br><sub>Turn GitHub Copilot into OpenAI/Anthropic API compatible server. Usable with Claude Code!</sub></td>
-<td align="right"><b>4,162</b></td>
+<td align="right"><b>4,166</b></td>
 <td align="right">671</td>
 <td>TypeScript</td>
 </tr>
@@ -136,8 +136,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/bangtutorial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bangtutorial/bang-motion"><b>bangtutorial/bang-motion</b></a><br><sub>Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that…</sub></td>
-<td align="right"><b>3,653</b></td>
-<td align="right">444</td>
+<td align="right"><b>3,745</b></td>
+<td align="right">449</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -164,15 +164,15 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/tegal1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tegal1337/CiLocks"><b>tegal1337/CiLocks</b></a><br><sub>Crack Interface lockscreen, Metasploit and More Android/IOS Hacking</sub></td>
-<td align="right"><b>3,439</b></td>
-<td align="right">628</td>
+<td align="right"><b>3,447</b></td>
+<td align="right">631</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/theodorusclarence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theodorusclarence/ts-nextjs-tailwind-starter"><b>theodorusclarence/ts-nextjs-tailwind-starter</b></a><br><sub>🔋 Next.js + Tailwind CSS + TypeScript starter and boilerplate packed with useful development features</sub></td>
 <td align="right"><b>3,403</b></td>
-<td align="right">610</td>
+<td align="right">612</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -192,71 +192,71 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/zuramai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zuramai/mazer"><b>zuramai/mazer</b></a><br><sub>Free and Open-source Bootstrap 5 Admin Dashboard Template and Landing Page</sub></td>
-<td align="right"><b>3,110</b></td>
-<td align="right">922</td>
+<td align="right"><b>3,113</b></td>
+<td align="right">985</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/teler-sh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teler-sh/teler"><b>teler-sh/teler</b></a> <sub>archived</sub><br><sub>Real-time HTTP Intrusion Detection</sub></td>
-<td align="right"><b>3,081</b></td>
+<td align="right"><b>3,080</b></td>
 <td align="right">249</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/zakirkun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirkun/deep-eye"><b>zakirkun/deep-eye</b></a><br><sub>Deep Eye orchestrates multiple AI providers (OpenAI, Claude, Grok, Gemini, OLLAMA, Groq, Mistral, OpenRouter, LiteLLM,…</sub></td>
-<td align="right"><b>2,920</b></td>
-<td align="right">562</td>
+<td align="right"><b>2,936</b></td>
+<td align="right">566</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/mubeng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mubeng/mubeng"><b>mubeng/mubeng</b></a><br><sub>An incredibly fast proxy checker &amp; IP rotator with ease.</sub></td>
-<td align="right"><b>2,819</b></td>
+<td align="right"><b>2,818</b></td>
 <td align="right">282</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/novalagung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/novalagung/dasarpemrogramangolang"><b>novalagung/dasarpemrogramangolang</b></a><br><sub>📖 Source Code Website/Ebook Dasar Pemrograman Golang</sub></td>
-<td align="right"><b>2,661</b></td>
+<td align="right"><b>2,660</b></td>
 <td align="right">420</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/subosito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/subosito/flutter-action"><b>subosito/flutter-action</b></a><br><sub>Flutter environment for use in GitHub Actions. It works on Linux, Windows, and macOS.</sub></td>
-<td align="right"><b>2,625</b></td>
-<td align="right">275</td>
+<td align="right"><b>2,627</b></td>
+<td align="right">276</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/rmyndharis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmyndharis/antigravity-skills"><b>rmyndharis/antigravity-skills</b></a><br><sub>A curated collection of Agent Skills for Google Antigravity</sub></td>
-<td align="right"><b>2,263</b></td>
-<td align="right">313</td>
+<td align="right"><b>2,294</b></td>
+<td align="right">314</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/mgilangjanuar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mgilangjanuar/teledrive"><b>mgilangjanuar/teledrive</b></a> <sub>archived</sub><br><sub>The Google Drive/OneDrive/etc alternative using Telegram API</sub></td>
-<td align="right"><b>2,033</b></td>
-<td align="right">895</td>
+<td align="right"><b>2,035</b></td>
+<td align="right">896</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Ranginang67.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ranginang67/DarkFly-Tool"><b>Ranginang67/DarkFly-Tool</b></a><br><sub>DarkFly tool V.4.0</sub></td>
-<td align="right"><b>2,029</b></td>
-<td align="right">415</td>
+<td align="right"><b>2,030</b></td>
+<td align="right">416</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/hilmanski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hilmanski/freeStuffDev"><b>hilmanski/freeStuffDev</b></a><br><sub>Complete list of free stuff for developer</sub></td>
 <td align="right"><b>1,983</b></td>
-<td align="right">1,385</td>
+<td align="right">1,392</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -283,23 +283,23 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/zakirkun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirkun/guardian-cli"><b>zakirkun/guardian-cli</b></a><br><sub>Guardian is a production-ready AI-powered penetration testing automation CLI tool that leverages Google Gemini and Lang…</sub></td>
-<td align="right"><b>1,952</b></td>
+<td align="right"><b>1,953</b></td>
 <td align="right">380</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/null2264.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/null2264/yokai"><b>null2264/yokai</b></a><br><sub>Free and open source manga reader for Android</sub></td>
-<td align="right"><b>1,932</b></td>
-<td align="right">145</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/tickernelz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tickernelz/opencode-mem"><b>tickernelz/opencode-mem</b></a><br><sub>OpenCode plugin that gives coding agents persistent memory using local vector database</sub></td>
+<td align="right"><b>1,937</b></td>
+<td align="right">215</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/tickernelz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tickernelz/opencode-mem"><b>tickernelz/opencode-mem</b></a><br><sub>OpenCode plugin that gives coding agents persistent memory using local vector database</sub></td>
-<td align="right"><b>1,929</b></td>
-<td align="right">210</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/null2264.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/null2264/yokai"><b>null2264/yokai</b></a><br><sub>Free and open source manga reader for Android</sub></td>
+<td align="right"><b>1,934</b></td>
+<td align="right">146</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/gloeyisk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gloeyisk/universal-gms-doze"><b>gloeyisk/universal-gms-doze</b></a><br><sub>Patches Google Play services app and certain processes/services to be able to use battery optimization</sub></td>
-<td align="right"><b>1,889</b></td>
+<td align="right"><b>1,890</b></td>
 <td align="right">42</td>
 <td>Shell</td>
 </tr>
@@ -333,7 +333,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/Aslam97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aslam97/minimal-tiptap"><b>Aslam97/minimal-tiptap</b></a><br><sub>Minimal Tiptap Editor</sub></td>
 <td align="right"><b>1,799</b></td>
-<td align="right">110</td>
+<td align="right">109</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 929 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 183 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

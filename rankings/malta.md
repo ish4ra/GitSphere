@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **90** | 10 Dec 2026 | <a href="../data/MT.json">JSON</a> |
+| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MT.json">JSON</a> |
 
 </div>
 
@@ -24,21 +24,21 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/free-for-dev"><b>ripienaar/free-for-dev</b></a><br><sub>A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev</sub></td>
-<td align="right"><b>145,340</b></td>
-<td align="right">15,783</td>
+<td align="right"><b>145,416</b></td>
+<td align="right">15,791</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/mbj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbj/mutant"><b>mbj/mutant</b></a><br><sub>Mutation testing for Ruby. AI writes your code. AI writes your tests. But who tests the tests?</sub></td>
-<td align="right"><b>2,218</b></td>
+<td align="right"><b>2,219</b></td>
 <td align="right">163</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/xiaocong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiaocong/uiautomator"><b>xiaocong/uiautomator</b></a><br><sub>Python wrapper of Android uiautomator test tool.</sub></td>
-<td align="right"><b>2,097</b></td>
+<td align="right"><b>2,096</b></td>
 <td align="right">626</td>
 <td>Python</td>
 </tr>
@@ -240,10 +240,10 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/jonathan-vella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonathan-vella/apex"><b>jonathan-vella/apex</b></a><br><sub>APEX turns Azure platform engineering requirements into verified, deploy-ready IaC — powered by GitHub Copilot agents,…</sub></td>
+<td><img src="https://github.com/jonathan-vella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonathan-vella/apex"><b>jonathan-vella/apex</b></a><br><sub>APEX: Agentic Platform Engineering eXperience for Azure — Agent Plugins 1.0.0 workflow for GitHub Copilot with real-tim…</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">77</td>
-<td>JavaScript</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -651,6 +651,76 @@
 <td align="right">3</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/wlabatey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wlabatey/computer_networking_a_top_down_approach"><b>wlabatey/computer&#95;networking&#95;a&#95;top&#95;down&#95;approach</b></a><br><sub>Assignments and wireshark labs for Computer Networking: A Top Down Approach 7th Edition</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">25</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/LukeVassallo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LukeVassallo/RL_PCB"><b>LukeVassallo/RL&#95;PCB</b></a><br><sub>RL&#95;PCB is a novel learning-based method for optimising the placement of circuit components on a Printed Circuit Board (…</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">27</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/ruby-nagios"><b>ripienaar/ruby-nagios</b></a> <sub>archived</sub><br><sub>A CLI tool and Ruby library that parses your status log file and let you query it for information or create external co…</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">27</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/dalerank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalerank/imlottie"><b>dalerank/imlottie</b></a><br><sub>lottie renderer for imgui based on rlottie library</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">13</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/puppet-module-data"><b>ripienaar/puppet-module-data</b></a> <sub>archived</sub><br><sub>Hiera backend that stores data in a module</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">39</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/colinvella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/colinvella/phaser-tilemap-plus"><b>colinvella/phaser-tilemap-plus</b></a><br><sub>Tilemap animations, physics, events and custom property enhancements for Tiled JSON map files</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">5</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/dfroberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dfroberg/cluster"><b>dfroberg/cluster</b></a><br><sub>Lab Cluster - Kubernetes (k3s) cluster managed by GitOps (Flux). Built on Proxmox using Terraform amd Ansible.</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">13</td>
+<td>HCL</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/drmenguin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drmenguin/minilang-interpreter"><b>drmenguin/minilang-interpreter</b></a><br><sub>Interpreter and Read-Eval-Print-Loop for a simple programming language called &quot;MiniLang&quot;, written in C++</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">12</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/novatechflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/novatechflow/bacnet-mqtt-gateway"><b>novatechflow/bacnet-mqtt-gateway</b></a><br><sub>Production-ready BACnet to MQTT gateway with REST API, web UI, bounded polling, writes, and observability.</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">33</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/xontab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xontab/chrome-virtual-keyboard"><b>xontab/chrome-virtual-keyboard</b></a><br><sub>Touch-friendly Virtual Keyboard for Chrome browser</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">69</td>
+<td>JavaScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -659,7 +729,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 78 stars; 90 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 65 stars; 150 attributed candidates are tracked.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

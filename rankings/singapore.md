@@ -24,29 +24,29 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/rustdesk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustdesk/rustdesk"><b>rustdesk/rustdesk</b></a><br><sub>An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.</sub></td>
-<td align="right"><b>134,708</b></td>
-<td align="right">22,135</td>
+<td align="right"><b>134,964</b></td>
+<td align="right">22,173</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/unclecode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unclecode/crawl4ai"><b>unclecode/crawl4ai</b></a><br><sub>Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a…</sub></td>
-<td align="right"><b>88,880</b></td>
-<td align="right">9,304</td>
+<td align="right"><b>88,921</b></td>
+<td align="right">9,311</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/bytedance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytedance/deer-flow"><b>bytedance/deer-flow</b></a><br><sub>An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memorie…</sub></td>
-<td align="right"><b>86,377</b></td>
-<td align="right">12,231</td>
+<td align="right"><b>86,402</b></td>
+<td align="right">12,238</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/security-audit-skill"><b>cloudflare/security-audit-skill</b></a><br><sub>A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings</sub></td>
-<td align="right"><b>85,343</b></td>
-<td align="right">5,882</td>
+<td align="right"><b>86,386</b></td>
+<td align="right">6,270</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -59,28 +59,28 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/shareAI-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shareAI-lab/learn-claude-code"><b>shareAI-lab/learn-claude-code</b></a><br><sub>Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1</sub></td>
-<td align="right"><b>81,588</b></td>
-<td align="right">12,981</td>
+<td align="right"><b>81,616</b></td>
+<td align="right">12,979</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/NanmiCoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NanmiCoder/MediaCrawler"><b>NanmiCoder/MediaCrawler</b></a> <sub>archived</sub><br><sub>该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted.</sub></td>
-<td align="right"><b>72,039</b></td>
+<td align="right"><b>72,021</b></td>
 <td align="right">13,580</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/DIYgod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DIYgod/RSSHub"><b>DIYgod/RSSHub</b></a><br><sub>🧡 Everything is RSSible</sub></td>
-<td align="right"><b>47,648</b></td>
-<td align="right">10,339</td>
+<td align="right"><b>47,661</b></td>
+<td align="right">10,336</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/bytedance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytedance/UI-TARS-desktop"><b>bytedance/UI-TARS-desktop</b></a> <sub>archived</sub><br><sub>The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra</sub></td>
-<td align="right"><b>39,606</b></td>
+<td align="right"><b>39,599</b></td>
 <td align="right">4,080</td>
 <td>TypeScript</td>
 </tr>
@@ -88,21 +88,21 @@
 <td align="right">10</td>
 <td><img src="https://github.com/XingangPan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XingangPan/DragGAN"><b>XingangPan/DragGAN</b></a><br><sub>Official Code for DragGAN (SIGGRAPH 2023)</sub></td>
 <td align="right"><b>35,817</b></td>
-<td align="right">3,405</td>
+<td align="right">3,404</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/niklasvh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niklasvh/html2canvas"><b>niklasvh/html2canvas</b></a><br><sub>Screenshots with JavaScript</sub></td>
-<td align="right"><b>31,921</b></td>
+<td align="right"><b>31,919</b></td>
 <td align="right">4,852</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/pingora"><b>cloudflare/pingora</b></a><br><sub>A library for building fast, reliable and evolvable network services.</sub></td>
-<td align="right"><b>28,447</b></td>
-<td align="right">1,880</td>
+<td align="right"><b>28,452</b></td>
+<td align="right">1,884</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Vonng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vonng/ddia"><b>Vonng/ddia</b></a><br><sub>《Designing Data-Intensive Application》DDIA 第一版 / 第二版 中文翻译</sub></td>
-<td align="right"><b>24,045</b></td>
+<td align="right"><b>24,053</b></td>
 <td align="right">4,566</td>
 <td>Python</td>
 </tr>
@@ -143,14 +143,14 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/izackwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/izackwu/TeachYourselfCS-CN"><b>izackwu/TeachYourselfCS-CN</b></a><br><sub>TeachYourselfCS 的中文翻译 &#124; A Chinese translation of TeachYourselfCS</sub></td>
-<td align="right"><b>22,231</b></td>
-<td align="right">3,308</td>
+<td align="right"><b>22,229</b></td>
+<td align="right">3,307</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/matiassingers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiassingers/awesome-readme"><b>matiassingers/awesome-readme</b></a><br><sub>A curated list of awesome READMEs</sub></td>
-<td align="right"><b>21,835</b></td>
+<td align="right"><b>21,837</b></td>
 <td align="right">3,958</td>
 <td>—</td>
 </tr>
@@ -164,8 +164,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/iCHAIT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iCHAIT/awesome-macOS"><b>iCHAIT/awesome-macOS</b></a><br><sub> A curated list of awesome applications, softwares, tools and shiny things for macOS.</sub></td>
-<td align="right"><b>19,593</b></td>
-<td align="right">1,971</td>
+<td align="right"><b>19,598</b></td>
+<td align="right">1,974</td>
 <td>—</td>
 </tr>
 <tr>
@@ -185,8 +185,8 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/sczhou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sczhou/CodeFormer"><b>sczhou/CodeFormer</b></a><br><sub>&#91;NeurIPS 2022&#93; Towards Robust Blind Face Restoration with Codebook Lookup Transformer</sub></td>
-<td align="right"><b>18,287</b></td>
-<td align="right">3,730</td>
+<td align="right"><b>18,288</b></td>
+<td align="right">3,731</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -199,8 +199,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/cloudflared"><b>cloudflare/cloudflared</b></a><br><sub>Cloudflare Tunnel client</sub></td>
-<td align="right"><b>17,046</b></td>
-<td align="right">1,579</td>
+<td align="right"><b>17,054</b></td>
+<td align="right">1,581</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -213,8 +213,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/GreyDGL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GreyDGL/PentestGPT"><b>GreyDGL/PentestGPT</b></a><br><sub>Automated Penetration Testing Agentic Framework Powered by Large Language Models</sub></td>
-<td align="right"><b>16,843</b></td>
-<td align="right">2,993</td>
+<td align="right"><b>16,860</b></td>
+<td align="right">3,001</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -227,15 +227,15 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/DIYgod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DIYgod/DPlayer"><b>DIYgod/DPlayer</b></a><br><sub>:lollipop: Wow, such a lovely HTML5 danmaku video player</sub></td>
-<td align="right"><b>16,564</b></td>
-<td align="right">2,480</td>
+<td align="right"><b>16,566</b></td>
+<td align="right">2,482</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/NanmiCoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NanmiCoder/cc-haha"><b>NanmiCoder/cc-haha</b></a><br><sub>本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。…</sub></td>
-<td align="right"><b>15,804</b></td>
-<td align="right">8,617</td>
+<td align="right"><b>15,819</b></td>
+<td align="right">8,614</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -248,8 +248,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/moonD4rk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moonD4rk/HackBrowserData"><b>moonD4rk/HackBrowserData</b></a><br><sub>Decrypt and export passwords, cookies, history and more from 20 browsers on Windows, macOS and Linux. For authorized se…</sub></td>
-<td align="right"><b>14,886</b></td>
-<td align="right">1,830</td>
+<td align="right"><b>14,964</b></td>
+<td align="right">1,849</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -283,8 +283,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/quiche"><b>cloudflare/quiche</b></a><br><sub>🥧 Savoury implementation of the QUIC transport protocol and HTTP/3</sub></td>
-<td align="right"><b>12,921</b></td>
-<td align="right">1,209</td>
+<td align="right"><b>12,923</b></td>
+<td align="right">1,210</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -304,8 +304,8 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/bytedance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytedance/trae-agent"><b>bytedance/trae-agent</b></a><br><sub>Trae Agent is an LLM-based agent for general purpose software engineering tasks.</sub></td>
-<td align="right"><b>12,242</b></td>
-<td align="right">1,376</td>
+<td align="right"><b>12,244</b></td>
+<td align="right">1,377</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -318,15 +318,15 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/cloudflare-os"><b>cloudflare/cloudflare-os</b></a><br><sub>Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company…</sub></td>
-<td align="right"><b>11,961</b></td>
-<td align="right">1,498</td>
+<td align="right"><b>11,969</b></td>
+<td align="right">1,499</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/bytedance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytedance/UI-TARS"><b>bytedance/UI-TARS</b></a> <sub>archived</sub><br><sub>Pioneering Automated GUI Interaction with Native Agents</sub></td>
-<td align="right"><b>11,709</b></td>
-<td align="right">911</td>
+<td align="right"><b>11,712</b></td>
+<td align="right">912</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -367,8 +367,8 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/rustdesk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustdesk/rustdesk-server"><b>rustdesk/rustdesk-server</b></a><br><sub>RustDesk Server Program</sub></td>
-<td align="right"><b>10,945</b></td>
-<td align="right">2,909</td>
+<td align="right"><b>10,955</b></td>
+<td align="right">2,911</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -402,14 +402,14 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/computer"><b>cloudflare/computer</b></a><br><sub>Give your agent a computer 👾</sub></td>
-<td align="right"><b>10,012</b></td>
-<td align="right">606</td>
+<td align="right"><b>10,014</b></td>
+<td align="right">607</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/moltworker"><b>cloudflare/moltworker</b></a><br><sub>Run OpenClaw, (formerly Moltbot, formerly Clawdbot) on Cloudflare Workers</sub></td>
-<td align="right"><b>9,942</b></td>
+<td align="right"><b>9,943</b></td>
 <td align="right">1,689</td>
 <td>TypeScript</td>
 </tr>
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/workerd"><b>cloudflare/workerd</b></a><br><sub>The JavaScript / Wasm runtime that powers Cloudflare Workers</sub></td>
-<td align="right"><b>9,783</b></td>
+<td align="right"><b>9,805</b></td>
 <td align="right">871</td>
 <td>C++</td>
 </tr>
@@ -437,22 +437,22 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/bytedance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytedance/sonic"><b>bytedance/sonic</b></a><br><sub>A blazingly fast JSON serializing &amp; deserializing library</sub></td>
-<td align="right"><b>9,681</b></td>
+<td align="right"><b>9,683</b></td>
 <td align="right">489</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/cfssl"><b>cloudflare/cfssl</b></a><br><sub>CFSSL: Cloudflare&#39;s PKI and TLS toolkit</sub></td>
-<td align="right"><b>9,538</b></td>
-<td align="right">1,158</td>
+<td align="right"><b>9,539</b></td>
+<td align="right">1,159</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/vinext"><b>cloudflare/vinext</b></a><br><sub>Vite plugin that reimplements the Next.js API surface — deploy anywhere</sub></td>
-<td align="right"><b>9,467</b></td>
-<td align="right">510</td>
+<td align="right"><b>9,470</b></td>
+<td align="right">514</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -500,14 +500,14 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/agentic-inbox"><b>cloudflare/agentic-inbox</b></a><br><sub>A self-hosted email client with an AI agent, running entirely on Cloudflare Workers</sub></td>
-<td align="right"><b>8,991</b></td>
-<td align="right">1,182</td>
+<td align="right"><b>9,001</b></td>
+<td align="right">1,184</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/bytedance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytedance/flowgram.ai"><b>bytedance/flowgram.ai</b></a><br><sub>FlowGram is an extensible workflow development framework with built-in canvas, form, variable, and materials that helps…</sub></td>
-<td align="right"><b>8,647</b></td>
+<td align="right"><b>8,649</b></td>
 <td align="right">802</td>
 <td>TypeScript</td>
 </tr>
@@ -591,7 +591,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/DIYgod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DIYgod/APlayer"><b>DIYgod/APlayer</b></a><br><sub>:lollipop: Wow, such a beautiful HTML5 music player</sub></td>
-<td align="right"><b>7,696</b></td>
+<td align="right"><b>7,695</b></td>
 <td align="right">1,046</td>
 <td>JavaScript</td>
 </tr>
@@ -613,7 +613,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/DIYgod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DIYgod/RSSHub-Radar"><b>DIYgod/RSSHub-Radar</b></a><br><sub>🧡 Browser extension that simplifies finding and subscribing RSS and RSSHub</sub></td>
 <td align="right"><b>7,449</b></td>
-<td align="right">425</td>
+<td align="right">424</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -626,23 +626,23 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/boringtun"><b>cloudflare/boringtun</b></a><br><sub>Userspace WireGuard® Implementation in Rust</sub></td>
-<td align="right"><b>7,295</b></td>
+<td align="right"><b>7,297</b></td>
 <td align="right">546</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/sczhou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sczhou/ProPainter"><b>sczhou/ProPainter</b></a><br><sub>&#91;ICCV 2023&#93; ProPainter: Improving Propagation and Transformer for Video Inpainting</sub></td>
-<td align="right"><b>7,162</b></td>
-<td align="right">837</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><img src="https://github.com/grab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grab/cursor-talk-to-figma-mcp"><b>grab/cursor-talk-to-figma-mcp</b></a><br><sub>TalkToFigma: MCP integration between AI Agent (Cursor, Claude Code, Codex) and Figma, allowing Agentic AI to communicat…</sub></td>
 <td align="right"><b>7,162</b></td>
 <td align="right">808</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/sczhou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sczhou/ProPainter"><b>sczhou/ProPainter</b></a><br><sub>&#91;ICCV 2023&#93; ProPainter: Improving Propagation and Transformer for Video Inpainting</sub></td>
+<td align="right"><b>7,160</b></td>
+<td align="right">837</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -675,8 +675,8 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/bytedance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytedance/LatentSync"><b>bytedance/LatentSync</b></a><br><sub>Taming Stable Diffusion for Lip Sync!</sub></td>
-<td align="right"><b>6,395</b></td>
-<td align="right">1,023</td>
+<td align="right"><b>6,397</b></td>
+<td align="right">1,024</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -703,8 +703,8 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/agents"><b>cloudflare/agents</b></a><br><sub>Build and deploy AI Agents on Cloudflare</sub></td>
-<td align="right"><b>6,259</b></td>
-<td align="right">905</td>
+<td align="right"><b>6,261</b></td>
+<td align="right">906</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 6,248 stars; 150 attributed candidates are tracked.
-- 109 multi-repository owners are queued for expansion.
+- 132 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

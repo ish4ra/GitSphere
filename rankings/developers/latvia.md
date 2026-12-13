@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **657** | 04 Dec 2026 | <a href="../../data/developers/LV.json">JSON</a> |
+| 🟡 Provisional | **657** | 05 Dec 2026 | <a href="../../data/developers/LV.json">JSON</a> |
 
 </div>
 
@@ -409,8 +409,8 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/Vilsol"><img src="https://avatars.githubusercontent.com/u/1759390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vilsol"><b>Vilsol</b></a><br><sub>&#64;Vilsol</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">0</td>
+<td align="right"><b>96</b></td>
+<td align="right">204</td>
 <td><sub>Riga, LV</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **87** | 10 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/AHEKOT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHEKOT/ComfyUI_VNCCS"><b>AHEKOT/ComfyUI&#95;VNCCS</b></a><br><sub>Visual Novel Character Creation Suite is a comprehensive tool for creating character sprites for visual novels. It allo…</sub></td>
-<td align="right"><b>1,830</b></td>
-<td align="right">121</td>
+<td align="right"><b>1,837</b></td>
+<td align="right">122</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -115,8 +115,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/iota-uz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iota-uz/iota-sdk"><b>iota-uz/iota-sdk</b></a><br><sub>IOTA-SDK - is an open-source modular ERP. An alternative to SAP, Oracle, Odoo written in Go with modern look &amp; feel</sub></td>
-<td align="right"><b>489</b></td>
-<td align="right">86</td>
+<td align="right"><b>491</b></td>
+<td align="right">87</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/humanizer-ru"><b>smixs/humanizer-ru</b></a><br><sub>Skill для AI-агентов (Claude Code, Codex, OpenClaw, Hermes): убирает 37 признаков AI-генерации из русского текста и про…</sub></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">40</td>
 <td>Python</td>
 </tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/unix3dgforce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unix3dgforce/lpunpack"><b>unix3dgforce/lpunpack</b></a><br><sub>command-line tool for extracting partition images from super</sub></td>
-<td align="right"><b>223</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">40</td>
 <td>Python</td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/skill-conductor"><b>smixs/skill-conductor</b></a><br><sub>Architecture-first skill lifecycle for AI agents. BinEval binary scoring with threshold-blind, cross-family-calibrated…</sub></td>
-<td align="right"><b>213</b></td>
+<td align="right"><b>215</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
@@ -506,38 +506,38 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/Erkinbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Erkinbek/bigtext"><b>Erkinbek/bigtext</b></a><br><sub>Free large file editor and log viewer for Windows, Linux and macOS. Opens, searches and edits 50 GB text, log, CSV and…</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">5</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/Davronov-Alimardon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davronov-Alimardon/google-docs"><b>Davronov-Alimardon/google-docs</b></a><br><sub>A full-stack Google Docs clone with real-time collaboration, commenting, advanced text editing (Tiptap), and a template…</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/aliml92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliml92/anor"><b>aliml92/anor</b></a><br><sub>Ecommerce app written in go and htmx</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">8</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/mentor"><b>smixs/mentor</b></a><br><sub>mentor — a session-insights skill for AI coding agents. This skill reads your local Claude Code and OpenAI Codex histor…</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/AHEKOT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHEKOT/ComfyUI_HYWorld2"><b>AHEKOT/ComfyUI&#95;HYWorld2</b></a></td>
-<td align="right"><b>87</b></td>
+<td align="right"><b>88</b></td>
 <td align="right">10</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/Erkinbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Erkinbek/bigtext"><b>Erkinbek/bigtext</b></a><br><sub>Free large file editor and log viewer for Windows, Linux and macOS. Opens, searches and edits 50 GB text, log, CSV and…</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">5</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -550,7 +550,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/dwm-gruvbox"><b>Andrey0189/dwm-gruvbox</b></a><br><sub>My Gruvbox themed dwm configuration</sub></td>
 <td align="right"><b>86</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td>C</td>
 </tr>
 <tr>
@@ -630,6 +630,97 @@
 <td align="right">22</td>
 <td>C#</td>
 </tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/anvarnarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarnarz/praktikum_datasets"><b>anvarnarz/praktikum&#95;datasets</b></a><br><sub>Datasets for Data Science and AI Praktikum</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">41</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/python019.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/python019/graphical-user-interfaces-customtkinter"><b>python019/graphical-user-interfaces-customtkinter</b></a><br><sub>Graphical user interfaces in customtkinter</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">7</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/hayase-app.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hayase-app/interface"><b>hayase-app/interface</b></a></td>
+<td align="right"><b>47</b></td>
+<td align="right">26</td>
+<td>Svelte</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/Iqbolshoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iqbolshoh/php-mysql-marketplace"><b>Iqbolshoh/php-mysql-marketplace</b></a><br><sub>🛒 PHP Marketplace Platform — A robust 🧱 and dynamic marketplace built using PHP 💻 and MySQL 🗃️. 👤 Create accounts…</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">6</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/dFarkhod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dFarkhod/NodeJS-Topshiriqlari"><b>dFarkhod/NodeJS-Topshiriqlari</b></a><br><sub>Bu repozitoryda &quot;NodeJS-To&#39;liq qo&#39;llanma&quot; kursiga oid bo&#39;lgan topshiriqlar kodlari saqlanadi.</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">35</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/dotnetgoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dotnetgoo/FleetFlow"><b>dotnetgoo/FleetFlow</b></a><br><sub>The best open-source delivering system using RESTful and GraphQL APIs in .NET</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">36</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/yetimdasturchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yetimdasturchi/openbudget-vote-bot"><b>yetimdasturchi/openbudget-vote-bot</b></a></td>
+<td align="right"><b>29</b></td>
+<td align="right">17</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/ElbekDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElbekDeveloper/CashOverflow"><b>ElbekDeveloper/CashOverflow</b></a><br><sub>Cash Knowlege Here</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">17</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/yunuscode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yunuscode/yunusai"><b>yunuscode/yunusai</b></a></td>
+<td align="right"><b>24</b></td>
+<td align="right">2</td>
+<td>EJS</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/OybekKayumov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OybekKayumov/portfolio-project"><b>OybekKayumov/portfolio-project</b></a><br><sub>This is my portfolio page that I built with HTML/CSS and JavaScript</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/codeby-umar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeby-umar/codeby-umar"><b>codeby-umar/codeby-umar</b></a><br><sub>💻 Frontend Developer &#124; 1 years of experience 🛠️ Currently learning &#124; Backend Development 📂 Passionate about &#124; coding…</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">5</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/KhujamovCodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhujamovCodes/Portifolio"><b>KhujamovCodes/Portifolio</b></a></td>
+<td align="right"><b>22</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/oldiberezkoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oldiberezkoo/gen2"><b>oldiberezkoo/gen2</b></a><br><sub>⚡ &#124; A translator in small caps</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">6</td>
+<td>TypeScript</td>
+</tr>
 </tbody>
 </table>
 
@@ -638,7 +729,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 77 stars; 87 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 20 stars; 150 attributed candidates are tracked.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

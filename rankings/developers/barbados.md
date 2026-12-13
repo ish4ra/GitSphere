@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **367** | 04 Dec 2026 | <a href="../../data/developers/BB.json">JSON</a> |
+| 🟡 Provisional | **367** | 05 Dec 2026 | <a href="../../data/developers/BB.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/daley-mottley"><img src="https://avatars.githubusercontent.com/u/30247770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daley-mottley"><b>Daley Mottley</b></a><br><sub>&#64;daley-mottley</sub></td>
-<td align="right"><b>542</b></td>
+<td align="right"><b>543</b></td>
 <td align="right">475</td>
 <td><sub>Barbados</sub></td>
 </tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/dario-j-c"><img src="https://avatars.githubusercontent.com/u/70281924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dario-j-c"><b>Dario J C</b></a><br><sub>&#64;dario-j-c</sub></td>
-<td align="right"><b>6</b></td>
+<td align="right"><b>7</b></td>
 <td align="right">40</td>
 <td><sub>Barbados</sub></td>
 </tr>

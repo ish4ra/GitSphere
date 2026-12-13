@@ -32,27 +32,27 @@
 <td align="right">2</td>
 <td><img src="https://github.com/x4nth055.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x4nth055/pythoncode-tutorials"><b>x4nth055/pythoncode-tutorials</b></a><br><sub>The Python Code Tutorials</sub></td>
 <td align="right"><b>3,001</b></td>
-<td align="right">1,972</td>
+<td align="right">1,971</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Younesfdj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Younesfdj/gitfut"><b>Younesfdj/gitfut</b></a><br><sub>Your GitHub stats, turned into a World-Cup-style player card</sub></td>
 <td align="right"><b>2,700</b></td>
-<td align="right">145</td>
+<td align="right">146</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sabri-zaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sabri-zaki/EasY_HaCk"><b>sabri-zaki/EasY&#95;HaCk</b></a><br><sub>Hack the World using Termux</sub></td>
-<td align="right"><b>2,552</b></td>
-<td align="right">262</td>
+<td align="right"><b>2,553</b></td>
+<td align="right">263</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/azouaoui-med.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azouaoui-med/react-pro-sidebar"><b>azouaoui-med/react-pro-sidebar</b></a><br><sub>React Pro Sidebar provides a set of components for creating high level and customizable side navigation</sub></td>
-<td align="right"><b>1,789</b></td>
+<td align="right"><b>1,790</b></td>
 <td align="right">398</td>
 <td>TypeScript</td>
 </tr>
@@ -171,35 +171,35 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/linuxscout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxscout/pyarabic"><b>linuxscout/pyarabic</b></a><br><sub>pyarabic</sub></td>
-<td align="right"><b>497</b></td>
-<td align="right">94</td>
+<td align="right"><b>498</b></td>
+<td align="right">96</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/0xHadyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xHadyy/isl-python"><b>0xHadyy/isl-python</b></a><br><sub>Documenting my study of&quot; An Introduction to Statistical Learning with Python &quot; book - theory, code, exercises, notes an…</sub></td>
-<td align="right"><b>481</b></td>
+<td align="right"><b>482</b></td>
 <td align="right">44</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/mustafachyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mustafachyi/NordVPN-WireGuard-Config-Generator"><b>mustafachyi/NordVPN-WireGuard-Config-Generator</b></a><br><sub>A high performance Python CLI for generating optimized NordVPN WireGuard configurations based on server load and proxim…</sub></td>
-<td align="right"><b>465</b></td>
-<td align="right">51</td>
+<td align="right"><b>466</b></td>
+<td align="right">52</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/sales-outreach-automation-langgraph"><b>kaymen99/sales-outreach-automation-langgraph</b></a><br><sub>Automate lead research, qualification, and outreach with AI agents and Langgraph, creating personalized messaging and c…</sub></td>
-<td align="right"><b>420</b></td>
-<td align="right">97</td>
+<td align="right"><b>421</b></td>
+<td align="right">98</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/yuroyami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuroyami/syncplay-mobile"><b>yuroyami/syncplay-mobile</b></a><br><sub>📱 Syncplay Mobile (now Synkplay) is a Syncplay client app for Android and iOS. Watch stuff in sync with your friends.…</sub></td>
-<td align="right"><b>412</b></td>
+<td align="right"><b>413</b></td>
 <td align="right">20</td>
 <td>Kotlin</td>
 </tr>
@@ -353,23 +353,23 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/Saboo24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saboo24/Portfolio1"><b>Saboo24/Portfolio1</b></a><br><sub>This is a fully responsive personal portfolio website showcasing my projects, services, and contact information. Built…</sub></td>
-<td align="right"><b>218</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">31</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/ibilux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibilux/MobyDroid"><b>ibilux/MobyDroid</b></a><br><sub>Android Device Manager with a Graphic User Interface (GUI) – Manage Android on Linux, Windows and MacOS.</sub></td>
+<td align="right"><b>214</b></td>
+<td align="right">19</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/GeekAbdelouahed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeekAbdelouahed/flutter-reaction-button"><b>GeekAbdelouahed/flutter-reaction-button</b></a><br><sub>Flutter Reaction Button is a customizable Flutter package that allows you to easily create interactive buttons with rea…</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">82</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><img src="https://github.com/ibilux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibilux/MobyDroid"><b>ibilux/MobyDroid</b></a><br><sub>Android Device Manager with a Graphic User Interface (GUI) – Manage Android on Linux, Windows and MacOS.</sub></td>
-<td align="right"><b>213</b></td>
-<td align="right">19</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 115 stars; 150 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

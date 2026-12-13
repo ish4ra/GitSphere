@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **286** | 04 Dec 2026 | <a href="../../data/developers/TD.json">JSON</a> |
+| 🟡 Provisional | **286** | 05 Dec 2026 | <a href="../../data/developers/TD.json">JSON</a> |
 
 </div>
 
@@ -730,7 +730,7 @@
 </tr>
 <tr>
 <td align="right">102</td>
-<td><a href="https://github.com/papouabbaibrahim-gsa"><img src="https://avatars.githubusercontent.com/u/245301280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papouabbaibrahim-gsa"><b>Global.stark.agri&#64;hotmail.com</b></a><br><sub>&#64;papouabbaibrahim-gsa</sub></td>
+<td><a href="https://github.com/papouabbaibrahim-gsa"><img src="https://avatars.githubusercontent.com/u/245301280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papouabbaibrahim-gsa"><b>&#91;email&#93;</b></a><br><sub>&#64;papouabbaibrahim-gsa</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Tchad; N&#39;djamena</sub></td>
@@ -954,7 +954,7 @@
 </tr>
 <tr>
 <td align="right">134</td>
-<td><a href="https://github.com/LEDOUM"><img src="https://avatars.githubusercontent.com/u/32681960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LEDOUM"><b>sylvain.ledoum&#64;td.tigo.com</b></a><br><sub>&#64;LEDOUM</sub></td>
+<td><a href="https://github.com/LEDOUM"><img src="https://avatars.githubusercontent.com/u/32681960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LEDOUM"><b>&#91;email&#93;</b></a><br><sub>&#64;LEDOUM</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Chad</sub></td>

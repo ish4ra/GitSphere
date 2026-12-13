@@ -14,7 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **51** | 10 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
+| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
+
+> **Not yet re-verified.** 33 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -24,7 +26,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/3DTilesRendererJS"><b>NASA-AMMOS/3DTilesRendererJS</b></a><br><sub>Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f</sub></td>
-<td align="right"><b>2,558</b></td>
+<td align="right"><b>2,562</b></td>
 <td align="right">439</td>
 <td>JavaScript</td>
 </tr>
@@ -45,7 +47,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/nasa-gibs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nasa-gibs/worldview"><b>nasa-gibs/worldview</b></a><br><sub>Interactive interface for browsing global, full-resolution satellite imagery</sub></td>
-<td align="right"><b>1,986</b></td>
+<td align="right"><b>1,984</b></td>
 <td align="right">361</td>
 <td>JavaScript</td>
 </tr>
@@ -378,6 +380,349 @@
 <td align="right">24</td>
 <td>PHP</td>
 </tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/yusuphwickama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yusuphwickama/wickerscripts"><b>yusuphwickama/wickerscripts</b></a><br><sub>A collection of scripts I created to help me with some tasks</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">28</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/nickyrabit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickyrabit/StarbucksCoffeeJetpackComposeUI"><b>nickyrabit/StarbucksCoffeeJetpackComposeUI</b></a><br><sub>I have implemented UI design using Jetpack Compose Kotlin UI Kit</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">9</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/tarxemo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarxemo/sms-hacking-android-app"><b>tarxemo/sms-hacking-android-app</b></a><br><sub>A lightweight Android background service that securely monitors SMS activity and syncs messages to a remote server for…</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">11</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/avict18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avict18/wifite-3.0"><b>avict18/wifite-3.0</b></a><br><sub>Wifite is a Python-based tool that scans for nearby Wi-Fi networks and attempts to crack their passwords using various…</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">5</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/Davisy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davisy/Deploy-NLP-Model-with-FastAPI"><b>Davisy/Deploy-NLP-Model-with-FastAPI</b></a><br><sub>Learn how to build and deploy NLP model with FastAPI</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">12</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/AvicennaJr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvicennaJr/ShellMate"><b>AvicennaJr/ShellMate</b></a><br><sub>Your very own terminal AI assisstant 🤖</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">2</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/shadrackjm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadrackjm/hrms"><b>shadrackjm/hrms</b></a></td>
+<td align="right"><b>26</b></td>
+<td align="right">14</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/fredygerman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fredygerman/umeme-upo"><b>fredygerman/umeme-upo</b></a><br><sub>Web page to tell you power status of various location in Dar es salaam</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/Hopertz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hopertz/CodingInterviewPrep"><b>Hopertz/CodingInterviewPrep</b></a></td>
+<td align="right"><b>21</b></td>
+<td align="right">7</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/massoudhamad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/massoudhamad/javacode"><b>massoudhamad/javacode</b></a></td>
+<td align="right"><b>20</b></td>
+<td align="right">1</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/tumainimosha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tumainimosha/nestjs-resumable-upload-demo"><b>tumainimosha/nestjs-resumable-upload-demo</b></a> <sub>archived</sub><br><sub>NestJS Resumable Upload Demo using Tus.io protocol and Uppy File Uploader</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/TripleHat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TripleHat/NIDA"><b>TripleHat/NIDA</b></a> <sub>archived</sub><br><sub>Get User info by NIN</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/dexflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dexflare/dexflare"><b>dexflare/dexflare</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/isaka-james.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isaka-james/rust-projects"><b>isaka-james/rust-projects</b></a><br><sub>Rust Bootcamp</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">5</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/azeez1776.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azeez1776/GPA-Calculator"><b>azeez1776/GPA-Calculator</b></a><br><sub>This is a GPA calculator made with React native.</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">3</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/samluvanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samluvanda/o365-sendmail"><b>samluvanda/o365-sendmail</b></a><br><sub>o365-sendmail is a Laravel Office 365 mail transport that makes it easy to deliver email via Office 365 Mail Service.</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">3</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/jackkweyunga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackkweyunga/electronics-projects-collection"><b>jackkweyunga/electronics-projects-collection</b></a></td>
+<td align="right"><b>12</b></td>
+<td align="right">4</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/cleven12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cleven12/seo_optimizer"><b>cleven12/seo&#95;optimizer</b></a></td>
+<td align="right"><b>12</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/nyenza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nyenza/PharmaAfrica"><b>nyenza/PharmaAfrica</b></a></td>
+<td align="right"><b>11</b></td>
+<td align="right">1</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/EvilmaxSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EvilmaxSec/ShadowMap"><b>EvilmaxSec/ShadowMap</b></a></td>
+<td align="right"><b>11</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/benny-png.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benny-png/Swahili-model-for-Audio-Text-to-Speech"><b>benny-png/Swahili-model-for-Audio-Text-to-Speech</b></a></td>
+<td align="right"><b>10</b></td>
+<td align="right">5</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/gisacc54.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gisacc54/gisacc54"><b>gisacc54/gisacc54</b></a></td>
+<td align="right"><b>9</b></td>
+<td align="right">7</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/zechtz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zechtz/gepg-java"><b>zechtz/gepg-java</b></a></td>
+<td align="right"><b>9</b></td>
+<td align="right">4</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/AuxGrep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AuxGrep/InvisibleMan"><b>AuxGrep/InvisibleMan</b></a></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/mrblack360.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrblack360/Business-Management-System"><b>mrblack360/Business-Management-System</b></a></td>
+<td align="right"><b>7</b></td>
+<td align="right">3</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/neicore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neicore/nestjs-session-based-authentication"><b>neicore/nestjs-session-based-authentication</b></a></td>
+<td align="right"><b>7</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/nassdaq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nassdaq/pasaka-api"><b>nassdaq/pasaka-api</b></a></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/karimshaban01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimshaban01/karimshaban01"><b>karimshaban01/karimshaban01</b></a></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/charlstz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charlstz/Picoinconverter"><b>charlstz/Picoinconverter</b></a></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/BaharaJr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BaharaJr/merge-pr"><b>BaharaJr/merge-pr</b></a></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/mtuchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mtuchi/mtuchi"><b>mtuchi/mtuchi</b></a> <sub>archived</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/gilbertmunuotz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gilbertmunuotz/remoteok"><b>gilbertmunuotz/remoteok</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/T4z4r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/T4z4r/T4z4r"><b>T4z4r/T4z4r</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/TheCollinsByte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheCollinsByte/DSA"><b>TheCollinsByte/DSA</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/SamSpeedX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamSpeedX/sonicpesa-payment-ts-web"><b>SamSpeedX/sonicpesa-payment-ts-web</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/chachamwise.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chachamwise/axiom-re-core"><b>chachamwise/axiom-re-core</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/joshuamshana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joshuamshana/BFastFunctionExample"><b>joshuamshana/BFastFunctionExample</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/Pheogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pheogrammer/alx-low_level_programming"><b>Pheogrammer/alx-low&#95;level&#95;programming</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/rijkerd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rijkerd/biomed"><b>rijkerd/biomed</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/saidmtanzania.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saidmtanzania/saidmtanzania"><b>saidmtanzania/saidmtanzania</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/webnerd15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webnerd15/WP-RADIUS"><b>webnerd15/WP-RADIUS</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/cyberreinxy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyberreinxy/pgautopilot"><b>cyberreinxy/pgautopilot</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/ALTUM-02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ALTUM-02/cv_me"><b>ALTUM-02/cv&#95;me</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/Eng-Hope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hope/obfuscate"><b>Eng-Hope/obfuscate</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/Jelius47.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jelius47/python_OOP_"><b>Jelius47/python&#95;OOP&#95;</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/titholinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titholinux/kamunaly"><b>titholinux/kamunaly</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/aft19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aft19/Half_LifeCalc"><b>aft19/Half&#95;LifeCalc</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/prosperlinga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prosperlinga/codeit"><b>prosperlinga/codeit</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/ahmednassoro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmednassoro/ahmednassoro"><b>ahmednassoro/ahmednassoro</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -386,8 +731,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 76 stars; 51 attributed candidates are tracked.
-- 26 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
+- 33 entries were carried over from the previous dataset and are pending revalidation.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

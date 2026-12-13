@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **650** | 04 Dec 2026 | <a href="../../data/developers/BY.json">JSON</a> |
+| 🟡 Provisional | **650** | 05 Dec 2026 | <a href="../../data/developers/BY.json">JSON</a> |
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb</sub></td>
-<td align="right"><b>28,824</b></td>
+<td align="right"><b>28,863</b></td>
 <td align="right">43</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar</sub></td>
-<td align="right"><b>1,796</b></td>
+<td align="right"><b>1,795</b></td>
 <td align="right">29</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Nice3point"><img src="https://avatars.githubusercontent.com/u/20504884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nice3point"><b>Roman</b></a><br><sub>&#64;Nice3point</sub></td>
-<td align="right"><b>652</b></td>
+<td align="right"><b>654</b></td>
 <td align="right">16</td>
 <td><sub>Minsk</sub></td>
 </tr>
@@ -268,24 +268,24 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/olya-us"><img src="https://avatars.githubusercontent.com/u/47693301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olya-us"><b>Olya</b></a><br><sub>&#64;olya-us</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">39</td>
+<td><sub>Belarus, Minsk</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/KubanovValentin"><img src="https://avatars.githubusercontent.com/u/79686793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KubanovValentin"><b>Valentin</b></a><br><sub>&#64;KubanovValentin</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">41</td>
 <td><sub>Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/koirodev"><img src="https://avatars.githubusercontent.com/u/99880025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koirodev"><b>Vitaly Koiro</b></a><br><sub>&#64;koirodev</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">5</td>
 <td><sub>Belarus, Vitebsk</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/olya-us"><img src="https://avatars.githubusercontent.com/u/47693301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olya-us"><b>Olya</b></a><br><sub>&#64;olya-us</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">39</td>
-<td><sub>Belarus, Minsk</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -744,38 +744,38 @@
 </tr>
 <tr>
 <td align="right">104</td>
+<td><a href="https://github.com/StarkElessar"><img src="https://avatars.githubusercontent.com/u/87839232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StarkElessar"><b>Сергей Чевдарь</b></a><br><sub>&#64;StarkElessar</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">90</td>
+<td><sub>Minsk</sub></td>
+</tr>
+<tr>
+<td align="right">105</td>
 <td><a href="https://github.com/vlsidlyarevich"><img src="https://avatars.githubusercontent.com/u/16256669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vlsidlyarevich"><b>Vladislav Sidlyarevich</b></a><br><sub>&#64;vlsidlyarevich</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">54</td>
 <td><sub>Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">106</td>
 <td><a href="https://github.com/zloibosse"><img src="https://avatars.githubusercontent.com/u/157057503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zloibosse"><b>zloi&#95;bosse</b></a><br><sub>&#64;zloibosse</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">21</td>
 <td><sub>Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">106</td>
+<td align="right">107</td>
 <td><a href="https://github.com/Lolendor"><img src="https://avatars.githubusercontent.com/u/137941487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lolendor"><b>Alexey Olendor</b></a><br><sub>&#64;Lolendor</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">17</td>
 <td><sub>Belarus, Brest</sub></td>
 </tr>
 <tr>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><a href="https://github.com/falkebtw"><img src="https://avatars.githubusercontent.com/u/97908985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/falkebtw"><b>falke</b></a><br><sub>&#64;falkebtw</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">12</td>
 <td><sub>belarus</sub></td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/StarkElessar"><img src="https://avatars.githubusercontent.com/u/87839232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StarkElessar"><b>Сергей Чевдарь</b></a><br><sub>&#64;StarkElessar</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">0</td>
-<td><sub>Minsk</sub></td>
 </tr>
 <tr>
 <td align="right">109</td>
@@ -1927,17 +1927,17 @@
 </tr>
 <tr>
 <td align="right">273</td>
+<td><a href="https://github.com/Sinomor"><img src="https://avatars.githubusercontent.com/u/61601558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sinomor"><b>Sinomor</b></a><br><sub>&#64;Sinomor</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">0</td>
+<td><sub>Belarus</sub></td>
+</tr>
+<tr>
+<td align="right">274</td>
 <td><a href="https://github.com/tilyupo"><img src="https://avatars.githubusercontent.com/u/23105559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tilyupo"><b>Dmitry Tilyupo</b></a><br><sub>&#64;tilyupo</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td><sub>Minsk</sub></td>
-</tr>
-<tr>
-<td align="right">274</td>
-<td><a href="https://github.com/Sinomor"><img src="https://avatars.githubusercontent.com/u/61601558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sinomor"><b>Sinomor</b></a><br><sub>&#64;Sinomor</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">0</td>
-<td><sub>Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">275</td>
@@ -2116,16 +2116,16 @@
 </tr>
 <tr>
 <td align="right">300</td>
-<td><a href="https://github.com/cortezyaa"><img src="https://avatars.githubusercontent.com/u/57326234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cortezyaa"><b>cortezyaa</b></a><br><sub>&#64;cortezyaa</sub></td>
+<td><a href="https://github.com/MikalaiBarysevich"><img src="https://avatars.githubusercontent.com/u/36010338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikalaiBarysevich"><b>Mikalai</b></a><br><sub>&#64;MikalaiBarysevich</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><sub>Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">301</td>
-<td><a href="https://github.com/MikalaiBarysevich"><img src="https://avatars.githubusercontent.com/u/36010338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikalaiBarysevich"><b>Mikalai</b></a><br><sub>&#64;MikalaiBarysevich</sub></td>
+<td><a href="https://github.com/cortezyaa"><img src="https://avatars.githubusercontent.com/u/57326234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cortezyaa"><b>cortezyaa</b></a><br><sub>&#64;cortezyaa</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">0</td>
+<td align="right">5</td>
 <td><sub>Belarus</sub></td>
 </tr>
 <tr>

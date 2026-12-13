@@ -45,28 +45,28 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/keenthemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keenthemes/reui"><b>keenthemes/reui</b></a><br><sub>Design-forward shadcn kit for interfaces that stand out. 1000+ free patterns!</sub></td>
-<td align="right"><b>4,475</b></td>
+<td align="right"><b>4,540</b></td>
 <td align="right">191</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/subbarayudu-j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/subbarayudu-j/TheAlgorithms-Python"><b>subbarayudu-j/TheAlgorithms-Python</b></a><br><sub>TheAlgorithms/Python</sub></td>
-<td align="right"><b>3,628</b></td>
-<td align="right">652</td>
+<td align="right"><b>3,629</b></td>
+<td align="right">653</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/pluk-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pluk-inc/markdown-preview"><b>pluk-inc/markdown-preview</b></a><br><sub>A simple Markdown viewer for reading .md files</sub></td>
-<td align="right"><b>3,064</b></td>
+<td align="right"><b>3,094</b></td>
 <td align="right">156</td>
 <td>Odin</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/kitloong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kitloong/laravel-migrations-generator"><b>kitloong/laravel-migrations-generator</b></a><br><sub>Laravel Migrations Generator: Automatically generate your migrations from an existing database schema.</sub></td>
-<td align="right"><b>2,867</b></td>
+<td align="right"><b>2,866</b></td>
 <td align="right">288</td>
 <td>PHP</td>
 </tr>
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene"><b>MoonTechLab/Selene</b></a><br><sub>一个以 MoonTV v100 版本 / Helios 为后端的客户端，支持 iOS、Android、MacOS 和 Windows，并针对各端体验优化</sub></td>
-<td align="right"><b>2,684</b></td>
-<td align="right">428</td>
+<td align="right"><b>2,687</b></td>
+<td align="right">429</td>
 <td>—</td>
 </tr>
 <tr>
@@ -101,35 +101,35 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/slapperwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slapperwan/gh4a"><b>slapperwan/gh4a</b></a><br><sub>Github client for Android</sub></td>
-<td align="right"><b>2,012</b></td>
+<td align="right"><b>2,015</b></td>
 <td align="right">252</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/shadany7824.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadany7824/playgta5"><b>shadany7824/playgta5</b></a><br><sub>A source code for playgta5.com.</sub></td>
-<td align="right"><b>1,850</b></td>
-<td align="right">868</td>
+<td align="right"><b>1,855</b></td>
+<td align="right">863</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/efemkay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/efemkay/obsidian-modular-css-layout"><b>efemkay/obsidian-modular-css-layout</b></a><br><sub>CSS Layout hack for Obsidian.md</sub></td>
-<td align="right"><b>1,838</b></td>
+<td align="right"><b>1,839</b></td>
 <td align="right">100</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/salimi-my.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salimi-my/shadcn-ui-sidebar"><b>salimi-my/shadcn-ui-sidebar</b></a><br><sub>A stunning, functional and responsive retractable sidebar for Next.js built on top of shadcn/ui.</sub></td>
-<td align="right"><b>1,797</b></td>
+<td align="right"><b>1,796</b></td>
 <td align="right">209</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/mesolitica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesolitica/NLP-Models-Tensorflow"><b>mesolitica/NLP-Models-Tensorflow</b></a> <sub>archived</sub><br><sub>Gathers machine learning and Tensorflow deep learning models for NLP problems, 1.13 &lt; Tensorflow &lt; 2.0</sub></td>
-<td align="right"><b>1,776</b></td>
+<td align="right"><b>1,775</b></td>
 <td align="right">710</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -144,7 +144,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/lamarios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lamarios/clipious"><b>lamarios/clipious</b></a> <sub>archived</sub><br><sub>Invidious client for android</sub></td>
 <td align="right"><b>1,261</b></td>
-<td align="right">60</td>
+<td align="right">61</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -185,8 +185,8 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/RavinRau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RavinRau/Ebooks"><b>RavinRau/Ebooks</b></a><br><sub>A carefully curated collection of life-changing books focused on web technologies, cloud computing, business growth, an…</sub></td>
-<td align="right"><b>1,095</b></td>
-<td align="right">372</td>
+<td align="right"><b>1,107</b></td>
+<td align="right">374</td>
 <td>—</td>
 </tr>
 <tr>
@@ -366,17 +366,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/kaiserfarrell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaiserfarrell/malware"><b>kaiserfarrell/malware</b></a><br><sub>virus collection source code</sub></td>
-<td align="right"><b>551</b></td>
-<td align="right">174</td>
-<td>C</td>
+<td><img src="https://github.com/WizisCool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WizisCool/oh-my-cpa"><b>WizisCool/oh-my-cpa</b></a><br><sub>Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request analytics, pricing, an…</sub></td>
+<td align="right"><b>565</b></td>
+<td align="right">64</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/WizisCool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WizisCool/oh-my-cpa"><b>WizisCool/oh-my-cpa</b></a><br><sub>Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request analytics, pricing, an…</sub></td>
-<td align="right"><b>545</b></td>
-<td align="right">59</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/kaiserfarrell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaiserfarrell/malware"><b>kaiserfarrell/malware</b></a><br><sub>virus collection source code</sub></td>
+<td align="right"><b>552</b></td>
+<td align="right">174</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -416,7 +416,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/hollowaykeanho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hollowaykeanho/Upscaler"><b>hollowaykeanho/Upscaler</b></a><br><sub>A consolidation of various compiled open-source AI image/video upscaling product for a working CLI friendly image and v…</sub></td>
-<td align="right"><b>500</b></td>
+<td align="right"><b>501</b></td>
 <td align="right">39</td>
 <td>Shell</td>
 </tr>
@@ -459,7 +459,7 @@
 <td align="right">63</td>
 <td><img src="https://github.com/faizwashere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faizwashere/ScanDot"><b>faizwashere/ScanDot</b></a><br><sub>Experimental Android 3D scanning and point-cloud viewer</sub></td>
 <td align="right"><b>486</b></td>
-<td align="right">6</td>
+<td align="right">8</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 269 stars; 150 attributed candidates are tracked.
-- 84 multi-repository owners are queued for expansion.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

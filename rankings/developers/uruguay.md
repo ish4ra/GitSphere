@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **515** | 04 Dec 2026 | <a href="../../data/developers/UY.json">JSON</a> |
+| 🟡 Provisional | **515** | 05 Dec 2026 | <a href="../../data/developers/UY.json">JSON</a> |
 
 </div>
 
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/davidmonterocrespo24"><img src="https://avatars.githubusercontent.com/u/47928504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidmonterocrespo24"><b>David Montero Crespo</b></a><br><sub>&#64;davidmonterocrespo24</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">241</td>
 <td><sub>Uruguay</sub></td>
 </tr>
@@ -360,7 +360,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/carlosplanchon"><img src="https://avatars.githubusercontent.com/u/7545890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosplanchon"><b>Carlos A. Planchón</b></a><br><sub>&#64;carlosplanchon</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>110</b></td>
 <td align="right">72</td>
 <td><sub>Dolores, Soriano, Uruguay</sub></td>
 </tr>
@@ -1675,7 +1675,7 @@
 </tr>
 <tr>
 <td align="right">237</td>
-<td><a href="https://github.com/517004124"><img src="https://avatars.githubusercontent.com/u/109193400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/517004124"><b>Adriana&#95;Huerta&#64;hotmail.com</b></a><br><sub>&#64;517004124</sub></td>
+<td><a href="https://github.com/517004124"><img src="https://avatars.githubusercontent.com/u/109193400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/517004124"><b>&#91;email&#93;</b></a><br><sub>&#64;517004124</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Uruguay</sub></td>

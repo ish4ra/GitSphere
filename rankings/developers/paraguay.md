@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **435** | 04 Dec 2026 | <a href="../../data/developers/PY.json">JSON</a> |
+| 🟡 Provisional | **435** | 05 Dec 2026 | <a href="../../data/developers/PY.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><a href="https://github.com/matiasinsaurralde"><img src="https://avatars.githubusercontent.com/u/20110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiasinsaurralde"><b>Matías Insaurralde</b></a><br><sub>&#64;matiasinsaurralde</sub></td>
 <td align="right"><b>2,060</b></td>
-<td align="right">455</td>
+<td align="right">456</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
@@ -282,23 +282,23 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/juanhuttemann"><img src="https://avatars.githubusercontent.com/u/6674725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanhuttemann"><b>Juan Hüttemann</b></a><br><sub>&#64;juanhuttemann</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">65</td>
-<td><sub>Asunción, Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/zot24"><img src="https://avatars.githubusercontent.com/u/678498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zot24"><b>zot24</b></a><br><sub>&#64;zot24</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">91</td>
 <td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/aVolpe"><img src="https://avatars.githubusercontent.com/u/1097701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aVolpe"><b>Arturo Volpe</b></a><br><sub>&#64;aVolpe</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">93</td>
+<td><sub>Asunción, Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/juanhuttemann"><img src="https://avatars.githubusercontent.com/u/6674725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanhuttemann"><b>Juan Hüttemann</b></a><br><sub>&#64;juanhuttemann</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">65</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>

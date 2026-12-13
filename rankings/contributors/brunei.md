@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **82** | 22 Nov 2026 | <a href="../../data/contributors/BN.json">JSON</a> |
+| 🟡 Provisional | **82** | 22 Nov 2026 | <a href="../../data/contributors/BN.json">JSON</a> |
 
 </div>
 
@@ -79,15 +79,6 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/bumplzz69"><img src="https://avatars.githubusercontent.com/u/12493098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bumplzz69"><b>Eddie</b></a><br><sub>&#64;bumplzz69 · 5 followers</sub></td>
-<td align="right"><b>301</b></td>
-<td align="right">0</td>
-<td align="right">260</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/danialothman"><img src="https://avatars.githubusercontent.com/u/10879981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danialothman"><b>Danial Othman</b></a><br><sub>&#64;danialothman · 13 followers</sub></td>
 <td align="right"><b>270</b></td>
 <td align="right">166</td>
@@ -96,13 +87,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><a href="https://github.com/SatriaSuriaAriffin"><img src="https://avatars.githubusercontent.com/u/57977752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SatriaSuriaAriffin"><b>Satria Suria</b></a><br><sub>&#64;SatriaSuriaAriffin · 1 followers</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">174</td>
 <td align="right">58</td>
 <td align="right">0</td>
 <td align="right">21</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/bumplzz69"><img src="https://avatars.githubusercontent.com/u/12493098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bumplzz69"><b>Eddie</b></a><br><sub>&#64;bumplzz69 · 5 followers</sub></td>
+<td align="right"><b>254</b></td>
+<td align="right">0</td>
+<td align="right">213</td>
+<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -286,7 +286,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/unjust26"><img src="https://avatars.githubusercontent.com/u/248025272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unjust26"><b>iqbalhisyam&#64;digitalsage.agency</b></a><br><sub>&#64;unjust26 · 0 followers</sub></td>
+<td><a href="https://github.com/unjust26"><img src="https://avatars.githubusercontent.com/u/248025272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unjust26"><b>&#91;email&#93;</b></a><br><sub>&#64;unjust26 · 0 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">45</td>
 <td align="right">0</td>
@@ -767,7 +767,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Measured:** 185 of 350 discovered developers (165 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.

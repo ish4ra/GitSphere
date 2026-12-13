@@ -31,5 +31,18 @@
       "finalizedCountries": [],
       "runtimeSeconds": 3
     }
+  },
+  "typenameRecovery": {
+    "ref": "d9f6afa23badc7796d86cab9dbd781a8f93f2d30",
+    "verifiedStarFloor": 77,
+    "legacyAtRef": 29241,
+    "alreadyPresent": 7652,
+    "atOrAboveVerifiedFloor": 2065,
+    "unattributable": 10,
+    "imported": 19514,
+    "restored": 15243,
+    "trimmedByCandidateLimit": 4271,
+    "ownersReset": 16367,
+    "recoveredAt": "2026-12-13T03:46:50.716Z"
   }
 }

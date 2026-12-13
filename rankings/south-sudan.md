@@ -14,7 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 10 Dec 2026 | <a href="../data/SS.json">JSON</a> |
+| 🟡 Provisional | **23** | 10 Dec 2026 | <a href="../data/SS.json">JSON</a> |
+
+> **Not yet re-verified.** 7 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -31,8 +33,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/in0finite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/in0finite/SanAndreasUnity"><b>in0finite/SanAndreasUnity</b></a><br><sub>Open source reimplementation of GTA San Andreas game engine in Unity</sub></td>
-<td align="right"><b>2,734</b></td>
-<td align="right">489</td>
+<td align="right"><b>2,737</b></td>
+<td align="right">490</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -52,7 +54,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/samccone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samccone/coverage-ext"><b>samccone/coverage-ext</b></a><br><sub>Generate code coverage for any webpage</sub></td>
-<td align="right"><b>422</b></td>
+<td align="right"><b>421</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
@@ -133,6 +135,55 @@
 <td align="right">61</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/AndreaFabbri4L.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndreaFabbri4L/PrimoEsercizioClient-Server-Connection"><b>AndreaFabbri4L/PrimoEsercizioClient-Server-Connection</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/gopherstud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gopherstud/gopherstud"><b>gopherstud/gopherstud</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/JacobDhieu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JacobDhieu/OG"><b>JacobDhieu/OG</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/lasuba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lasuba/Isaac"><b>lasuba/Isaac</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/moggamoses.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moggamoses/lodu"><b>moggamoses/lodu</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/Nasmadein56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasmadein56/-"><b>Nasmadein56/-</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/Niger123321.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Niger123321/Tailwind"><b>Niger123321/Tailwind</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
 </tbody>
 </table>
 
@@ -141,8 +192,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 84 stars; 16 attributed candidates are tracked.
-- 121 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 23 attributed candidates are tracked.
+- 7 entries were carried over from the previous dataset and are pending revalidation.
+- 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 16 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

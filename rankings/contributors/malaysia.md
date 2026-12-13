@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **148** | 22 Nov 2026 | <a href="../../data/contributors/MY.json">JSON</a> |
+| 🟡 Provisional | **148** | 22 Nov 2026 | <a href="../../data/contributors/MY.json">JSON</a> |
 
 </div>
 
@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/farhan-syah"><img src="https://avatars.githubusercontent.com/u/45132618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farhan-syah"><b>Farhan Syah</b></a><br><sub>&#64;farhan-syah · 130 followers</sub></td>
+<td><a href="https://github.com/farhan-syah"><img src="https://avatars.githubusercontent.com/u/45132618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farhan-syah"><b>Farhan Syah</b></a><br><sub>&#64;farhan-syah · 132 followers</sub></td>
 <td align="right"><b>13,378</b></td>
 <td align="right">13,141</td>
 <td align="right">127</td>
@@ -97,7 +97,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/bluwy"><img src="https://avatars.githubusercontent.com/u/34116392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bluwy"><b>Bjorn Lu</b></a><br><sub>&#64;bluwy · 1,672 followers</sub></td>
+<td><a href="https://github.com/bluwy"><img src="https://avatars.githubusercontent.com/u/34116392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bluwy"><b>Bjorn Lu</b></a><br><sub>&#64;bluwy · 1,673 followers</sub></td>
 <td align="right"><b>1,729</b></td>
 <td align="right">817</td>
 <td align="right">279</td>
@@ -151,12 +151,12 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/rc-chuah"><img src="https://avatars.githubusercontent.com/u/44928288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rc-chuah"><b>RC Chuah</b></a><br><sub>&#64;rc-chuah · 1,778 followers</sub></td>
-<td align="right"><b>1,140</b></td>
-<td align="right">723</td>
-<td align="right">170</td>
-<td align="right">15</td>
-<td align="right">131</td>
+<td><a href="https://github.com/rc-chuah"><img src="https://avatars.githubusercontent.com/u/44928288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rc-chuah"><b>RC Chuah</b></a><br><sub>&#64;rc-chuah · 1,777 followers</sub></td>
+<td align="right"><b>1,117</b></td>
+<td align="right">724</td>
+<td align="right">169</td>
+<td align="right">18</td>
+<td align="right">105</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -826,7 +826,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/samleong123"><img src="https://avatars.githubusercontent.com/u/58818070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samleong123"><b>Sam Sam</b></a><br><sub>&#64;samleong123 · 177 followers</sub></td>
+<td><a href="https://github.com/samleong123"><img src="https://avatars.githubusercontent.com/u/58818070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samleong123"><b>Sam Sam</b></a><br><sub>&#64;samleong123 · 178 followers</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">80</td>
 <td align="right">5</td>
@@ -1294,7 +1294,7 @@
 </tr>
 <tr>
 <td align="right">142</td>
-<td><a href="https://github.com/tmlee"><img src="https://avatars.githubusercontent.com/u/110264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmlee"><b>TM Lee</b></a><br><sub>&#64;tmlee · 137 followers</sub></td>
+<td><a href="https://github.com/tmlee"><img src="https://avatars.githubusercontent.com/u/110264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmlee"><b>TM Lee</b></a><br><sub>&#64;tmlee · 138 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td align="right">1</td>
@@ -1361,8 +1361,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 165 of 711 discovered developers (546 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 165 of 903 discovered developers (738 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 155 in round 1.

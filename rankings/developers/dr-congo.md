@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1,000** | 04 Dec 2026 | <a href="../../data/developers/CD.json">JSON</a> |
+| 🟡 Provisional | **1,000** | 05 Dec 2026 | <a href="../../data/developers/CD.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/geniruphin-junior"><img src="https://avatars.githubusercontent.com/u/285590520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geniruphin-junior"><b>Ruphin Developer</b></a><br><sub>&#64;geniruphin-junior</sub></td>
-<td align="right"><b>495</b></td>
+<td align="right"><b>500</b></td>
 <td align="right">22</td>
 <td><sub>DRC,goma</sub></td>
 </tr>
@@ -107,17 +107,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/AfricanboyKiima"><img src="https://avatars.githubusercontent.com/u/67546749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AfricanboyKiima"><b>Africanboy Kiima</b></a><br><sub>&#64;AfricanboyKiima</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">3</td>
+<td><sub>Kinshasa/DRC</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/eltazy"><img src="https://avatars.githubusercontent.com/u/20264122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eltazy"><b>Michel B</b></a><br><sub>&#64;eltazy</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">30</td>
 <td><sub>Kinshasa, CD</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/AfricanboyKiima"><img src="https://avatars.githubusercontent.com/u/67546749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AfricanboyKiima"><b>Africanboy Kiima</b></a><br><sub>&#64;AfricanboyKiima</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">3</td>
-<td><sub>Kinshasa/DRC</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -366,38 +366,38 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/GUELORD-MWENDERWA"><img src="https://avatars.githubusercontent.com/u/177535461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GUELORD-MWENDERWA"><b>Guelord Mwenderwa</b></a><br><sub>&#64;GUELORD-MWENDERWA</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">28</td>
-<td><sub>Goma, DR Congo</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/Bienfait-ijambo"><img src="https://avatars.githubusercontent.com/u/83658692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bienfait-ijambo"><b>Bienfait-Ijambo</b></a><br><sub>&#64;Bienfait-ijambo</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">63</td>
 <td><sub>Goma/DRC</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/Denismaka"><img src="https://avatars.githubusercontent.com/u/196351727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denismaka"><b>Denismaka</b></a><br><sub>&#64;Denismaka</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">52</td>
 <td><sub>Kinshasa (DRC)</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/thasipablo"><img src="https://avatars.githubusercontent.com/u/39631185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thasipablo"><b>Pablo Thasi</b></a><br><sub>&#64;thasipablo</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">43</td>
 <td><sub>DRC</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/alexskapene"><img src="https://avatars.githubusercontent.com/u/188174850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexskapene"><b>alexsKapene</b></a><br><sub>&#64;alexskapene</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">25</td>
 <td><sub>Goma/Drc</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/GUELORD-MWENDERWA"><img src="https://avatars.githubusercontent.com/u/177535461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GUELORD-MWENDERWA"><b>Guelord Mwenderwa</b></a><br><sub>&#64;GUELORD-MWENDERWA</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">28</td>
+<td><sub>Goma, DR Congo</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>

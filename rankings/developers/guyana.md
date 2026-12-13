@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **281** | 04 Dec 2026 | <a href="../../data/developers/GY.json">JSON</a> |
+| 🟡 Provisional | **281** | 05 Dec 2026 | <a href="../../data/developers/GY.json">JSON</a> |
 
 </div>
 
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/vrudikov"><img src="https://avatars.githubusercontent.com/u/493714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vrudikov"><b>Valentin</b></a><br><sub>&#64;vrudikov</sub></td>
-<td align="right"><b>20</b></td>
+<td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td><sub>Wastelands</sub></td>
 </tr>
@@ -940,7 +940,7 @@
 </tr>
 <tr>
 <td align="right">132</td>
-<td><a href="https://github.com/devondavis790"><img src="https://avatars.githubusercontent.com/u/306247542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devondavis790"><b>devondavis790&#64;gmail.com</b></a><br><sub>&#64;devondavis790</sub></td>
+<td><a href="https://github.com/devondavis790"><img src="https://avatars.githubusercontent.com/u/306247542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devondavis790"><b>&#91;email&#93;</b></a><br><sub>&#64;devondavis790</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>33 wisroc housing scheme wismar linden guyana</sub></td>

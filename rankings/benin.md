@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **26** | 10 Dec 2026 | <a href="../data/BJ.json">JSON</a> |
+| 🟡 Provisional | **27** | 10 Dec 2026 | <a href="../data/BJ.json">JSON</a> |
 
 </div>
 
@@ -25,14 +25,14 @@
 <td align="right">1</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterEbookApp"><b>JideGuru/FlutterEbookApp</b></a><br><sub>A simple Flutter app to Read and Download eBooks.</sub></td>
 <td align="right"><b>3,332</b></td>
-<td align="right">919</td>
+<td align="right">917</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterSocialAppUIKit"><b>JideGuru/FlutterSocialAppUIKit</b></a><br><sub>Flutter representation of a Social App Concept.</sub></td>
-<td align="right"><b>1,978</b></td>
-<td align="right">502</td>
+<td align="right"><b>1,977</b></td>
+<td align="right">501</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -203,6 +203,13 @@
 <td align="right">25</td>
 <td>Dart</td>
 </tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/nazifbara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazifbara/repos-timeline"><b>nazifbara/repos-timeline</b></a><br><sub>Generate GitHub repositories timeline using a username</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">1</td>
+<td>Svelte</td>
+</tr>
 </tbody>
 </table>
 
@@ -211,8 +218,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 80 stars; 26 attributed candidates are tracked.
-- 53 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 75 stars; 27 attributed candidates are tracked.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

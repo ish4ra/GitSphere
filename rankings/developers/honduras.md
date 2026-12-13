@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **535** | 04 Dec 2026 | <a href="../../data/developers/HN.json">JSON</a> |
+| 🟡 Provisional | **535** | 05 Dec 2026 | <a href="../../data/developers/HN.json">JSON</a> |
 
 </div>
 
@@ -2340,16 +2340,16 @@
 </tr>
 <tr>
 <td align="right">332</td>
-<td><a href="https://github.com/Innovahn"><img src="https://avatars.githubusercontent.com/u/7597276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Innovahn"><b>Grupo Innova</b></a><br><sub>&#64;Innovahn</sub></td>
+<td><a href="https://github.com/eliasestrada"><img src="https://avatars.githubusercontent.com/u/4400116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliasestrada"><b>Elias Estrada</b></a><br><sub>&#64;eliasestrada</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">32</td>
+<td align="right">36</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">333</td>
-<td><a href="https://github.com/eliasestrada"><img src="https://avatars.githubusercontent.com/u/4400116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliasestrada"><b>Elias Estrada</b></a><br><sub>&#64;eliasestrada</sub></td>
+<td><a href="https://github.com/Innovahn"><img src="https://avatars.githubusercontent.com/u/7597276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Innovahn"><b>Grupo Innova</b></a><br><sub>&#64;Innovahn</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">26</td>
+<td align="right">32</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **412** | 04 Dec 2026 | <a href="../../data/developers/CI.json">JSON</a> |
+| 🟡 Provisional | **412** | 05 Dec 2026 | <a href="../../data/developers/CI.json">JSON</a> |
 
 </div>
 
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/angebagui"><img src="https://avatars.githubusercontent.com/u/5214752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angebagui"><b>Ange Bagui</b></a><br><sub>&#64;angebagui</sub></td>
-<td align="right"><b>67</b></td>
+<td align="right"><b>68</b></td>
 <td align="right">92</td>
 <td><sub>Abidjan</sub></td>
 </tr>
@@ -2466,73 +2466,73 @@
 </tr>
 <tr>
 <td align="right">350</td>
-<td><a href="https://github.com/Abed-Niamien"><img src="https://avatars.githubusercontent.com/u/81359615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abed-Niamien"><b>Niamien Abed</b></a><br><sub>&#64;Abed-Niamien</sub></td>
+<td><a href="https://github.com/7yadjiman7"><img src="https://avatars.githubusercontent.com/u/196987100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7yadjiman7"><b>Coulibaly Yadjiman</b></a><br><sub>&#64;7yadjiman7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">351</td>
+<td><a href="https://github.com/Abed-Niamien"><img src="https://avatars.githubusercontent.com/u/81359615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abed-Niamien"><b>Niamien Abed</b></a><br><sub>&#64;Abed-Niamien</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">6</td>
+<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">352</td>
 <td><a href="https://github.com/al438"><img src="https://avatars.githubusercontent.com/u/84472835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/al438"><b>Kodia Alexandre E</b></a><br><sub>&#64;al438</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Yamoussoukro/Côte D&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">352</td>
+<td align="right">353</td>
 <td><a href="https://github.com/AlphaCodant"><img src="https://avatars.githubusercontent.com/u/177481639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlphaCodant"><b>Alpha Codant</b></a><br><sub>&#64;AlphaCodant</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">353</td>
+<td align="right">354</td>
 <td><a href="https://github.com/Ibrahim-Soro"><img src="https://avatars.githubusercontent.com/u/60155126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ibrahim-Soro"><b>COULIBALY Soro Ibrahim</b></a><br><sub>&#64;Ibrahim-Soro</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Côte D&#39;Ivoire, Abidjan, Youpougon</sub></td>
 </tr>
 <tr>
-<td align="right">354</td>
+<td align="right">355</td>
 <td><a href="https://github.com/jofondate95"><img src="https://avatars.githubusercontent.com/u/109795459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jofondate95"><b>Jonathan Dékayé</b></a><br><sub>&#64;jofondate95</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">355</td>
+<td align="right">356</td>
 <td><a href="https://github.com/kyfran225"><img src="https://avatars.githubusercontent.com/u/143811375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyfran225"><b>Koutouan</b></a><br><sub>&#64;kyfran225</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire.</sub></td>
 </tr>
 <tr>
-<td align="right">356</td>
+<td align="right">357</td>
 <td><a href="https://github.com/Manasse-tech"><img src="https://avatars.githubusercontent.com/u/207314046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manasse-tech"><b>manasse-tech</b></a><br><sub>&#64;Manasse-tech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Côte d&#39;ivoire, Grand Bassam</sub></td>
 </tr>
 <tr>
-<td align="right">357</td>
+<td align="right">358</td>
 <td><a href="https://github.com/medcigroup"><img src="https://avatars.githubusercontent.com/u/106453961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medcigroup"><b>Dann Kamenan</b></a><br><sub>&#64;medcigroup</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Abidjan, Côte d&#39;ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">358</td>
+<td align="right">359</td>
 <td><a href="https://github.com/03mega"><img src="https://avatars.githubusercontent.com/u/4158578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/03mega"><b>yeo ali</b></a><br><sub>&#64;03mega</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>côte d&#39;ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">359</td>
-<td><a href="https://github.com/7yadjiman7"><img src="https://avatars.githubusercontent.com/u/196987100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7yadjiman7"><b>Coulibaly Yadjiman</b></a><br><sub>&#64;7yadjiman7</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">360</td>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **439** | 04 Dec 2026 | <a href="../../data/developers/JM.json">JSON</a> |
+| 🟡 Provisional | **439** | 05 Dec 2026 | <a href="../../data/developers/JM.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><a href="https://github.com/trevoirwilliams"><img src="https://avatars.githubusercontent.com/u/4762283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trevoirwilliams"><b>Trevoir Williams</b></a><br><sub>&#64;trevoirwilliams</sub></td>
 <td align="right"><b>1,479</b></td>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ntfargo"><img src="https://avatars.githubusercontent.com/u/32229490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntfargo"><b>Nathan Fargo</b></a><br><sub>&#64;ntfargo</sub></td>
-<td align="right"><b>457</b></td>
+<td align="right"><b>460</b></td>
 <td align="right">9</td>
 <td><sub>Silent Hill</sub></td>
 </tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/m-oniqu3"><img src="https://avatars.githubusercontent.com/u/55692227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-oniqu3"><b>monique</b></a><br><sub>&#64;m-oniqu3</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">116</td>
 <td><sub>Jamaica</sub></td>
 </tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/JasonHinds13"><img src="https://avatars.githubusercontent.com/u/11097018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JasonHinds13"><b>Brandon Hinds</b></a><br><sub>&#64;JasonHinds13</sub></td>
-<td align="right"><b>51</b></td>
+<td align="right"><b>52</b></td>
 <td align="right">50</td>
 <td><sub>Jamaica</sub></td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **148** | 22 Nov 2026 | <a href="../../data/contributors/MX.json">JSON</a> |
+| 🟡 Provisional | **148** | 22 Nov 2026 | <a href="../../data/contributors/MX.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/mnaoumov"><img src="https://avatars.githubusercontent.com/u/735878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mnaoumov"><b>Michael Naumov</b></a><br><sub>&#64;mnaoumov · 132 followers</sub></td>
+<td><a href="https://github.com/mnaoumov"><img src="https://avatars.githubusercontent.com/u/735878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mnaoumov"><b>Michael Naumov</b></a><br><sub>&#64;mnaoumov · 133 followers</sub></td>
 <td align="right"><b>29,344</b></td>
 <td align="right">29,088</td>
 <td align="right">113</td>
@@ -134,9 +134,9 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/holasoymalva"><img src="https://avatars.githubusercontent.com/u/13058234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holasoymalva"><b>Leon Martin</b></a><br><sub>&#64;holasoymalva · 2,270 followers</sub></td>
-<td align="right"><b>2,113</b></td>
-<td align="right">1,521</td>
-<td align="right">523</td>
+<td align="right"><b>2,055</b></td>
+<td align="right">1,474</td>
+<td align="right">516</td>
 <td align="right">4</td>
 <td align="right">0</td>
 </tr>
@@ -349,7 +349,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/Haseeb-MernStack"><img src="https://avatars.githubusercontent.com/u/180582397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Haseeb-MernStack"><b>Haseeb MernStack</b></a><br><sub>&#64;Haseeb-MernStack · 116 followers</sub></td>
+<td><a href="https://github.com/Haseeb-MernStack"><img src="https://avatars.githubusercontent.com/u/180582397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Haseeb-MernStack"><b>Haseeb MernStack</b></a><br><sub>&#64;Haseeb-MernStack · 115 followers</sub></td>
 <td align="right"><b>581</b></td>
 <td align="right">266</td>
 <td align="right">104</td>
@@ -610,7 +610,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/monzter50"><img src="https://avatars.githubusercontent.com/u/17136843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monzter50"><b>Jose Antonio Gonzalez Castro</b></a><br><sub>&#64;monzter50 · 100 followers</sub></td>
+<td><a href="https://github.com/monzter50"><img src="https://avatars.githubusercontent.com/u/17136843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monzter50"><b>Jose Antonio Gonzalez Castro</b></a><br><sub>&#64;monzter50 · 99 followers</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">126</td>
 <td align="right">60</td>
@@ -916,7 +916,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/marcosrivasr"><img src="https://avatars.githubusercontent.com/u/641704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcosrivasr"><b>Marcos Rivas R &#64;vidamrr</b></a><br><sub>&#64;marcosrivasr · 1,718 followers</sub></td>
+<td><a href="https://github.com/marcosrivasr"><img src="https://avatars.githubusercontent.com/u/641704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcosrivasr"><b>Marcos Rivas R &#64;vidamrr</b></a><br><sub>&#64;marcosrivasr · 1,719 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">38</td>
 <td align="right">9</td>
@@ -1267,7 +1267,7 @@
 </tr>
 <tr>
 <td align="right">139</td>
-<td><a href="https://github.com/chillicoder"><img src="https://avatars.githubusercontent.com/u/49194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chillicoder"><b>Martin Trejo</b></a><br><sub>&#64;chillicoder · 136 followers</sub></td>
+<td><a href="https://github.com/chillicoder"><img src="https://avatars.githubusercontent.com/u/49194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chillicoder"><b>Martin Trejo</b></a><br><sub>&#64;chillicoder · 135 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -1361,8 +1361,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 164 of 1,090 discovered developers (926 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 164 of 1,224 discovered developers (1,060 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

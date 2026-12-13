@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟠 Stale | **140** | 22 Nov 2026 | <a href="../../data/contributors/MA.json">JSON</a> |
+| 🟡 Provisional | **140** | 22 Nov 2026 | <a href="../../data/contributors/MA.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Zakarialabib"><img src="https://avatars.githubusercontent.com/u/58374576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zakarialabib"><b>Zakaria Labib</b></a><br><sub>&#64;Zakarialabib · 328 followers</sub></td>
+<td><a href="https://github.com/Zakarialabib"><img src="https://avatars.githubusercontent.com/u/58374576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zakarialabib"><b>Zakaria Labib</b></a><br><sub>&#64;Zakarialabib · 329 followers</sub></td>
 <td align="right"><b>2,511</b></td>
 <td align="right">2,139</td>
 <td align="right">356</td>
@@ -115,7 +115,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/reblox01"><img src="https://avatars.githubusercontent.com/u/74146687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reblox01"><b>0x8D</b></a><br><sub>&#64;reblox01 · 109 followers</sub></td>
+<td><a href="https://github.com/reblox01"><img src="https://avatars.githubusercontent.com/u/74146687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reblox01"><b>0x8D</b></a><br><sub>&#64;reblox01 · 113 followers</sub></td>
 <td align="right"><b>1,106</b></td>
 <td align="right">1,008</td>
 <td align="right">53</td>
@@ -304,7 +304,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/ayoub-ahnaou"><img src="https://avatars.githubusercontent.com/u/180229018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayoub-ahnaou"><b>ayoub ahnaou</b></a><br><sub>&#64;ayoub-ahnaou · 133 followers</sub></td>
+<td><a href="https://github.com/ayoub-ahnaou"><img src="https://avatars.githubusercontent.com/u/180229018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayoub-ahnaou"><b>ayoub ahnaou</b></a><br><sub>&#64;ayoub-ahnaou · 132 followers</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">330</td>
 <td align="right">40</td>
@@ -502,7 +502,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/abdelhak-zaaim"><img src="https://avatars.githubusercontent.com/u/92628902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelhak-zaaim"><b>Abdelhak Zaaim</b></a><br><sub>&#64;abdelhak-zaaim · 105 followers</sub></td>
+<td><a href="https://github.com/abdelhak-zaaim"><img src="https://avatars.githubusercontent.com/u/92628902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelhak-zaaim"><b>Abdelhak Zaaim</b></a><br><sub>&#64;abdelhak-zaaim · 106 followers</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">141</td>
 <td align="right">5</td>
@@ -520,15 +520,6 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/yjose"><img src="https://avatars.githubusercontent.com/u/11137944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yjose"><b>Youssouf EL AZIZI</b></a><br><sub>&#64;yjose · 1,133 followers</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">123</td>
-<td align="right">17</td>
-<td align="right">2</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/lahcenassmira"><img src="https://avatars.githubusercontent.com/u/98226721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahcenassmira"><b>Assmira Lahcen</b></a><br><sub>&#64;lahcenassmira · 120 followers</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">96</td>
@@ -537,7 +528,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/0xPacman"><img src="https://avatars.githubusercontent.com/u/22503811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xPacman"><b>Ahmed Jadani</b></a><br><sub>&#64;0xPacman · 124 followers</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">120</td>
@@ -546,7 +537,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Younessboumlik"><img src="https://avatars.githubusercontent.com/u/104656844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Younessboumlik"><b>Youness Boumlik</b></a><br><sub>&#64;Younessboumlik · 304 followers</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">117</td>
@@ -555,7 +546,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/xDweeb"><img src="https://avatars.githubusercontent.com/u/111664715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xDweeb"><b>Taibi EL Yakouti</b></a><br><sub>&#64;xDweeb · 155 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">102</td>
@@ -564,7 +555,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/abdoachhoubi"><img src="https://avatars.githubusercontent.com/u/78739445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoachhoubi"><b>Astro</b></a><br><sub>&#64;abdoachhoubi · 144 followers</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">63</td>
@@ -573,7 +564,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/soufianebouaddis"><img src="https://avatars.githubusercontent.com/u/111077308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soufianebouaddis"><b>Soufiane Bouaddis</b></a><br><sub>&#64;soufianebouaddis · 27 followers</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">82</td>
@@ -582,7 +573,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/IbLahlou"><img src="https://avatars.githubusercontent.com/u/105231126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IbLahlou"><b>Lahlou ibrahim</b></a><br><sub>&#64;IbLahlou · 152 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">109</td>
@@ -591,7 +582,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/arafat877"><img src="https://avatars.githubusercontent.com/u/923282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arafat877"><b>Arafat Bouchafra</b></a><br><sub>&#64;arafat877 · 104 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">15</td>
@@ -600,7 +591,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/larbi-asmaoui"><img src="https://avatars.githubusercontent.com/u/103370123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larbi-asmaoui"><b>Larbi ASMAOUI</b></a><br><sub>&#64;larbi-asmaoui · 118 followers</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">96</td>
@@ -609,7 +600,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/ILyasZobair"><img src="https://avatars.githubusercontent.com/u/136468474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ILyasZobair"><b>ILyas Zobair</b></a><br><sub>&#64;ILyasZobair · 1,461 followers</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">46</td>
@@ -618,7 +609,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/HoussamMrabet"><img src="https://avatars.githubusercontent.com/u/52783782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HoussamMrabet"><b>Houssam Mrabet</b></a><br><sub>&#64;HoussamMrabet · 324 followers</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">97</td>
@@ -627,7 +618,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/MohaElbadry"><img src="https://avatars.githubusercontent.com/u/92531732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohaElbadry"><b>mohammed el badry</b></a><br><sub>&#64;MohaElbadry · 140 followers</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">88</td>
@@ -636,7 +627,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/faouziMohamed"><img src="https://avatars.githubusercontent.com/u/57812398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faouziMohamed"><b>Faouzi Mohamed</b></a><br><sub>&#64;faouziMohamed · 157 followers</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">97</td>
@@ -645,7 +636,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/YOUSSEFLJ9"><img src="https://avatars.githubusercontent.com/u/125615450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YOUSSEFLJ9"><b>youssef momen</b></a><br><sub>&#64;YOUSSEFLJ9 · 107 followers</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">87</td>
@@ -654,7 +645,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/khalidrika"><img src="https://avatars.githubusercontent.com/u/162338977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalidrika"><b>Khalid Trichine</b></a><br><sub>&#64;khalidrika · 286 followers</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">78</td>
@@ -663,8 +654,17 @@
 <td align="right">0</td>
 </tr>
 <tr>
+<td align="right">71</td>
+<td><a href="https://github.com/yjose"><img src="https://avatars.githubusercontent.com/u/11137944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yjose"><b>Youssouf EL AZIZI</b></a><br><sub>&#64;yjose · 1,133 followers</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">77</td>
+<td align="right">9</td>
+<td align="right">2</td>
+<td align="right">1</td>
+</tr>
+<tr>
 <td align="right">72</td>
-<td><a href="https://github.com/BouglaceMarouane"><img src="https://avatars.githubusercontent.com/u/190136999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BouglaceMarouane"><b>Marouane Bouglace</b></a><br><sub>&#64;BouglaceMarouane · 100 followers</sub></td>
+<td><a href="https://github.com/BouglaceMarouane"><img src="https://avatars.githubusercontent.com/u/190136999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BouglaceMarouane"><b>Marouane Bouglace</b></a><br><sub>&#64;BouglaceMarouane · 101 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">67</td>
 <td align="right">13</td>
@@ -772,7 +772,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/ayoubm11"><img src="https://avatars.githubusercontent.com/u/125606567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayoubm11"><b>Ayoub MOURADI</b></a><br><sub>&#64;ayoubm11 · 105 followers</sub></td>
+<td><a href="https://github.com/ayoubm11"><img src="https://avatars.githubusercontent.com/u/125606567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayoubm11"><b>Ayoub MOURADI</b></a><br><sub>&#64;ayoubm11 · 107 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">35</td>
 <td align="right">1</td>
@@ -1276,7 +1276,7 @@
 </tr>
 <tr>
 <td align="right">140</td>
-<td><a href="https://github.com/oumatoulacen"><img src="https://avatars.githubusercontent.com/u/107007644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oumatoulacen"><b>Lacen</b></a><br><sub>&#64;oumatoulacen · 100 followers</sub></td>
+<td><a href="https://github.com/oumatoulacen"><img src="https://avatars.githubusercontent.com/u/107007644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oumatoulacen"><b>Lacen</b></a><br><sub>&#64;oumatoulacen · 102 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1289,8 +1289,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
-- **Measured:** 164 of 827 discovered developers (663 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 164 of 942 discovered developers (778 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 173 in round 1.
