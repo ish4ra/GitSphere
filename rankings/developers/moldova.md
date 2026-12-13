@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/CyberShadow"><img src="https://avatars.githubusercontent.com/u/160894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyberShadow"><b>Vladimir Panteleev</b></a><br><sub>&#64;CyberShadow</sub></td>
-<td align="right"><b>521</b></td>
+<td align="right"><b>520</b></td>
 <td align="right">438</td>
 <td><sub>Moldova, Eastern Europe</sub></td>
 </tr>

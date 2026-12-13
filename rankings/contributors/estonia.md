@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 963</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 149</sub> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 964</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 149</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;171k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;171k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EE.json">JSON</a>
 
 </div>
 
@@ -341,21 +341,21 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/nene"><img src="https://avatars.githubusercontent.com/u/118201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nene"><b>Rene Saarsoo</b></a><br><sub>&#64;nene · 146 followers</sub></td>
+<td align="right"><b>787</b></td>
+<td align="right">737</td>
+<td align="right">4</td>
+<td align="right">27</td>
+<td align="right">18</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/madisp"><img src="https://avatars.githubusercontent.com/u/1147723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madisp"><b>Madis Pink</b></a><br><sub>&#64;madisp · 74 followers</sub></td>
 <td align="right"><b>756</b></td>
 <td align="right">218</td>
 <td align="right">112</td>
 <td align="right">419</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/nene"><img src="https://avatars.githubusercontent.com/u/118201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nene"><b>Rene Saarsoo</b></a><br><sub>&#64;nene · 145 followers</sub></td>
-<td align="right"><b>725</b></td>
-<td align="right">675</td>
-<td align="right">3</td>
-<td align="right">27</td>
-<td align="right">19</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -1013,7 +1013,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Andrii Bodnar](https://github.com/andrii-bodnar) <sub>&#64;andrii-bodnar</sub> | **930** | #20 |
 | 🥈 | [Konstantin Pavlov](https://github.com/kpavlov) <sub>&#64;kpavlov</sub> | **583** | #12 |
-| 🥉 | [Madis Pink](https://github.com/madisp) <sub>&#64;madisp</sub> | **419** | #36 |
+| 🥉 | [Madis Pink](https://github.com/madisp) <sub>&#64;madisp</sub> | **419** | #37 |
 | 4 | [Ersin KOÇ](https://github.com/ersinkoc) <sub>&#64;ersinkoc</sub> | **317** | #1 |
 | 5 | [Mart Sõmermaa](https://github.com/mrts) <sub>&#64;mrts</sub> | **240** | #62 |
 | 6 | [Andrei Solntsev](https://github.com/asolntsev) <sub>&#64;asolntsev</sub> | **210** | #17 |
@@ -1046,7 +1046,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 179 of 963 discovered developers (784 awaiting measurement).
+- **Measured:** 179 of 964 discovered developers (785 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
 
 </div>
 
@@ -125,21 +125,21 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/jochenkirstaetter"><img src="https://avatars.githubusercontent.com/u/7329802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jochenkirstaetter"><b>Jochen Kirstätter</b></a><br><sub>&#64;jochenkirstaetter · 129 followers</sub></td>
-<td align="right"><b>963</b></td>
-<td align="right">875</td>
-<td align="right">53</td>
-<td align="right">2</td>
-<td align="right">23</td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/RishiRajGujadhur"><img src="https://avatars.githubusercontent.com/u/17295261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RishiRajGujadhur"><b>Rishi</b></a><br><sub>&#64;RishiRajGujadhur · 4 followers</sub></td>
 <td align="right"><b>879</b></td>
 <td align="right">869</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/jochenkirstaetter"><img src="https://avatars.githubusercontent.com/u/7329802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jochenkirstaetter"><b>Jochen Kirstätter</b></a><br><sub>&#64;jochenkirstaetter · 129 followers</sub></td>
+<td align="right"><b>855</b></td>
+<td align="right">769</td>
+<td align="right">56</td>
+<td align="right">1</td>
+<td align="right">21</td>
 </tr>
 <tr>
 <td align="right">14</td>

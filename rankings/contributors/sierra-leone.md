@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SL.json">JSON</a>
 
 </div>
 
@@ -287,19 +287,19 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/yusifu-m-barrie"><img src="https://avatars.githubusercontent.com/u/34960874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusifu-m-barrie"><b>Yusifu M. Barrie</b></a><br><sub>&#64;yusifu-m-barrie · 5 followers</sub></td>
-<td align="right"><b>200</b></td>
-<td align="right">184</td>
-<td align="right">3</td>
+<td><a href="https://github.com/Swaray10"><img src="https://avatars.githubusercontent.com/u/94499324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Swaray10"><b>Alusine Swaray</b></a><br><sub>&#64;Swaray10 · 4 followers</sub></td>
+<td align="right"><b>199</b></td>
+<td align="right">190</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Swaray10"><img src="https://avatars.githubusercontent.com/u/94499324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Swaray10"><b>Alusine Swaray</b></a><br><sub>&#64;Swaray10 · 4 followers</sub></td>
+<td><a href="https://github.com/yusifu-m-barrie"><img src="https://avatars.githubusercontent.com/u/34960874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusifu-m-barrie"><b>Yusifu M. Barrie</b></a><br><sub>&#64;yusifu-m-barrie · 5 followers</sub></td>
 <td align="right"><b>199</b></td>
-<td align="right">190</td>
-<td align="right">5</td>
+<td align="right">184</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 934</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 106</sub> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 935</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 106</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>106</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>106</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TZ.json">JSON</a>
 
 </div>
 
@@ -179,6 +179,15 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/fredygerman"><img src="https://avatars.githubusercontent.com/u/26197540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredygerman"><b>Fredy Mgimba</b></a><br><sub>&#64;fredygerman · 124 followers</sub></td>
+<td align="right"><b>354</b></td>
+<td align="right">339</td>
+<td align="right">9</td>
+<td align="right">2</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/eddiegulay"><img src="https://avatars.githubusercontent.com/u/88213379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddiegulay"><b>Eddie Gulay</b></a><br><sub>&#64;eddiegulay · 77 followers</sub></td>
 <td align="right"><b>332</b></td>
 <td align="right">293</td>
@@ -187,22 +196,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/gilbertmunuotz"><img src="https://avatars.githubusercontent.com/u/128461895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gilbertmunuotz"><b>Gilbert Munuo</b></a><br><sub>&#64;gilbertmunuotz · 249 followers</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">259</td>
 <td align="right">49</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/fredygerman"><img src="https://avatars.githubusercontent.com/u/26197540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredygerman"><b>Fredy Mgimba</b></a><br><sub>&#64;fredygerman · 124 followers</sub></td>
-<td align="right"><b>318</b></td>
-<td align="right">300</td>
-<td align="right">12</td>
-<td align="right">2</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/tarxemo"><img src="https://avatars.githubusercontent.com/u/183597077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tarxemo"><b>TarXemo</b></a><br><sub>&#64;tarxemo · 456 followers</sub></td>
+<td><a href="https://github.com/tarxemo"><img src="https://avatars.githubusercontent.com/u/183597077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tarxemo"><b>TarXemo</b></a><br><sub>&#64;tarxemo · 458 followers</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">230</td>
 <td align="right">2</td>
@@ -974,9 +974,9 @@
 | 4 | [neicore](https://github.com/neicore) <sub>&#64;neicore</sub> | **9** | #12 |
 | 5 | [Gift Nnko](https://github.com/nnkogift) <sub>&#64;nnkogift</sub> | **9** | #15 |
 | 6 | [Dadi Nasser Utenga](https://github.com/dadyutenga) <sub>&#64;dadyutenga</sub> | **3** | #7 |
-| 7 | [Eddie Gulay](https://github.com/eddiegulay) <sub>&#64;eddiegulay</sub> | **3** | #18 |
+| 7 | [Eddie Gulay](https://github.com/eddiegulay) <sub>&#64;eddiegulay</sub> | **3** | #19 |
 | 8 | [cleven](https://github.com/cleven12) <sub>&#64;cleven12</sub> | **2** | #1 |
-| 9 | [Fredy Mgimba](https://github.com/fredygerman) <sub>&#64;fredygerman</sub> | **2** | #20 |
+| 9 | [Fredy Mgimba](https://github.com/fredygerman) <sub>&#64;fredygerman</sub> | **2** | #18 |
 | 10 | [Suleiman Nassdaq](https://github.com/nassdaq) <sub>&#64;nassdaq</sub> | **2** | #23 |
 
 </details>
@@ -1003,7 +1003,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 934 discovered developers (781 awaiting measurement).
+- **Measured:** 153 of 935 discovered developers (782 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 145 in round 1.

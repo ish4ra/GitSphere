@@ -424,14 +424,14 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/eried"><img src="https://avatars.githubusercontent.com/u/1091420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eried"><b>Erwin Ried</b></a><br><sub>&#64;eried</sub></td>
-<td align="right"><b>547</b></td>
-<td align="right">151</td>
+<td align="right"><b>548</b></td>
+<td align="right">153</td>
 <td><sub>Norway</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/cybergalactic"><img src="https://avatars.githubusercontent.com/u/43878665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cybergalactic"><b>Thor I. Fossen</b></a><br><sub>&#64;cybergalactic</sub></td>
-<td align="right"><b>545</b></td>
+<td align="right"><b>548</b></td>
 <td align="right">4</td>
 <td><sub>Trondheim, Norway</sub></td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/eonist"><img src="https://avatars.githubusercontent.com/u/11816788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eonist"><b>André J</b></a><br><sub>&#64;eonist</sub></td>
-<td align="right"><b>501</b></td>
+<td align="right"><b>500</b></td>
 <td align="right">107</td>
 <td><sub>Norway, Oslo</sub></td>
 </tr>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/evenstensberg"><img src="https://avatars.githubusercontent.com/u/16735925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evenstensberg"><b>Even Stensberg</b></a><br><sub>&#64;evenstensberg</sub></td>
-<td align="right"><b>486</b></td>
+<td align="right"><b>485</b></td>
 <td align="right">150</td>
 <td><sub>🇳🇴</sub></td>
 </tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/Codehagen"><img src="https://avatars.githubusercontent.com/u/24507211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Codehagen"><b>Christer</b></a><br><sub>&#64;Codehagen</sub></td>
-<td align="right"><b>374</b></td>
+<td align="right"><b>375</b></td>
 <td align="right">72</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -756,8 +756,8 @@
 | 122 | [Hans Elias J.](https://github.com/hansihe) <sub>&#64;hansihe</sub> | **308** | 122 | <sub>Norway</sub> |
 | 123 | [Bjorn Sandvik](https://github.com/turban) <sub>&#64;turban</sub> | **308** | 52 | <sub>Oslo, Norway</sub> |
 | 124 | [Aslak Knutsen](https://github.com/aslakknutsen) <sub>&#64;aslakknutsen</sub> | **307** | 307 | <sub>Oslo, Norway</sub> |
-| 125 | [Johannes Gorset](https://github.com/jgorset) <sub>&#64;jgorset</sub> | **306** | 78 | <sub>Oslo, Norway</sub> |
-| 126 | [Devlin Duldulao](https://github.com/devlinduldulao) <sub>&#64;devlinduldulao</sub> | **305** | 432 | <sub>Oslo, Norway</sub> |
+| 125 | [Devlin Duldulao](https://github.com/devlinduldulao) <sub>&#64;devlinduldulao</sub> | **305** | 432 | <sub>Oslo, Norway</sub> |
+| 126 | [Johannes Gorset](https://github.com/jgorset) <sub>&#64;jgorset</sub> | **305** | 78 | <sub>Oslo, Norway</sub> |
 | 127 | [Petter Amland](https://github.com/pokepetter) <sub>&#64;pokepetter</sub> | **304** | 38 | <sub>Bergen, Norway</sub> |
 | 128 | [Daniel Hjelseth Høyer](https://github.com/Danielhiversen) <sub>&#64;Danielhiversen</sub> | **303** | 122 | <sub>Drammen, Norway</sub> |
 | 129 | [Abhinav Bhardwaj](https://github.com/Abhinavbwj) <sub>&#64;Abhinavbwj</sub> | **303** | 6 | <sub>Oslo, Norway</sub> |
@@ -924,8 +924,8 @@
 | 282 | [Uzair Aftab](https://github.com/Uzaaft) <sub>&#64;Uzaaft</sub> | **145** | 71 | <sub>Oslo, Norway</sub> |
 | 283 | [Linda Sandaker](https://github.com/frk-sandkake) <sub>&#64;frk-sandkake</sub> | **145** | 70 | <sub>Oslo, Norway</sub> |
 | 284 | [Anders Hafreager](https://github.com/andeplane) <sub>&#64;andeplane</sub> | **144** | 211 | <sub>Oslo, Norway</sub> |
-| 285 | [Gaute Hope](https://github.com/gauteh) <sub>&#64;gauteh</sub> | **144** | 137 | <sub>Norway</sub> |
-| 286 | [Sefa Bulak](https://github.com/zackha) <sub>&#64;zackha</sub> | **144** | 133 | <sub>Vadsø, Norway</sub> |
+| 285 | [Sefa Bulak](https://github.com/zackha) <sub>&#64;zackha</sub> | **144** | 133 | <sub>Vadsø, Norway</sub> |
+| 286 | [Gaute Hope](https://github.com/gauteh) <sub>&#64;gauteh</sub> | **143** | 137 | <sub>Norway</sub> |
 | 287 | [Cosimo Streppone](https://github.com/cosimo) <sub>&#64;cosimo</sub> | **143** | 126 | <sub>Oslo, Norway</sub> |
 | 288 | [GilbN](https://github.com/GilbN) <sub>&#64;GilbN</sub> | **143** | 40 | <sub>Norway</sub> |
 | 289 | [Sigve Sebastian Farstad](https://github.com/sigvef) <sub>&#64;sigvef</sub> | **142** | 105 | <sub>Oslo</sub> |
@@ -1041,10 +1041,10 @@
 | 399 | [Fredrik Eilertsen](https://github.com/fredeil) <sub>&#64;fredeil</sub> | **108** | 19 | <sub>Tromsø, Norway</sub> |
 | 400 | [Kristina Devochko](https://github.com/guidemetothemoon) <sub>&#64;guidemetothemoon</sub> | **108** | 16 | <sub>Norway</sub> |
 | 401 | [Roy Berntsen](https://github.com/RoyBerntsenDesign) <sub>&#64;RoyBerntsenDesign</sub> | **108** | 7 | <sub>Oslo, Norway</sub> |
-| 402 | [Hein Andre Grønnestad](https://github.com/hagronnestad) <sub>&#64;hagronnestad</sub> | **107** | 46 | <sub>Norway</sub> |
-| 403 | [Joe Bayer](https://github.com/joexbayer) <sub>&#64;joexbayer</sub> | **107** | 29 | <sub>Norway</sub> |
-| 404 | [Nikolai Røed Kristiansen](https://github.com/nikolaik) <sub>&#64;nikolaik</sub> | **106** | 142 | <sub>Oslo, Norway</sub> |
-| 405 | [Andy Nichols](https://github.com/nezticle) <sub>&#64;nezticle</sub> | **106** | 72 | <sub>Oslo, Norway</sub> |
+| 402 | [Joe Bayer](https://github.com/joexbayer) <sub>&#64;joexbayer</sub> | **107** | 29 | <sub>Norway</sub> |
+| 403 | [Nikolai Røed Kristiansen](https://github.com/nikolaik) <sub>&#64;nikolaik</sub> | **106** | 142 | <sub>Oslo, Norway</sub> |
+| 404 | [Andy Nichols](https://github.com/nezticle) <sub>&#64;nezticle</sub> | **106** | 72 | <sub>Oslo, Norway</sub> |
+| 405 | [Hein Andre Grønnestad](https://github.com/hagronnestad) <sub>&#64;hagronnestad</sub> | **106** | 46 | <sub>Norway</sub> |
 | 406 | [Muhammed Kocaoglu](https://github.com/muhammedkocaoglu) <sub>&#64;muhammedkocaoglu</sub> | **106** | 19 | <sub>Oslo</sub> |
 | 407 | [Leif Olsen](https://github.com/leifoolsen) <sub>&#64;leifoolsen</sub> | **106** | 4 | <sub>Norway</sub> |
 | 408 | [Flávio Oliveira](https://github.com/wisespace-io) <sub>&#64;wisespace-io</sub> | **105** | 23 | <sub>Norway</sub> |
@@ -1471,191 +1471,191 @@
 | 813 | [Simon Halvdansson](https://github.com/SimonHalvdansson) <sub>&#64;SimonHalvdansson</sub> | **55** | 15 | <sub>Trondheim, Norway</sub> |
 | 814 | [Emilien Socchi](https://github.com/emiliensocchi) <sub>&#64;emiliensocchi</sub> | **55** | 13 | <sub>Oslo, Norway</sub> |
 | 815 | [Håkon Hapnes Strand](https://github.com/HStrand) <sub>&#64;HStrand</sub> | **55** | 12 | <sub>Stavanger, Norway</sub> |
-| 816 | [Faisal Basra](https://github.com/faisalbasra) <sub>&#64;faisalbasra</sub> | **54** | 268 | <sub>Norway</sub> |
-| 817 | [Arvid](https://github.com/arvidjohansen) <sub>&#64;arvidjohansen</sub> | **54** | 213 | <sub>Oslo, Norway</sub> |
-| 818 | [Vahid Niamadpour](https://github.com/Vidito) <sub>&#64;Vidito</sub> | **54** | 118 | <sub>Norway</sub> |
-| 819 | [Øystein Krog](https://github.com/oysteinkrog) <sub>&#64;oysteinkrog</sub> | **54** | 111 | <sub>Trondheim, Norway</sub> |
-| 820 | [Øystein Sørensen](https://github.com/osorensen) <sub>&#64;osorensen</sub> | **54** | 109 | <sub>Oslo, Norway</sub> |
-| 821 | [Kent Daleng](https://github.com/chinatsu) <sub>&#64;chinatsu</sub> | **54** | 98 | <sub>Oslo, Norway</sub> |
-| 822 | [Sindre Johansen](https://github.com/sindreij) <sub>&#64;sindreij</sub> | **54** | 90 | <sub>Oslo</sub> |
-| 823 | [Thomas Flemming](https://github.com/thomasfl) <sub>&#64;thomasfl</sub> | **54** | 86 | <sub>Oslo, Norway</sub> |
-| 824 | [Flammie Pirinen](https://github.com/flammie) <sub>&#64;flammie</sub> | **54** | 79 | <sub>Tromsø</sub> |
-| 825 | [Leander Furumo](https://github.com/LBlend) <sub>&#64;LBlend</sub> | **54** | 70 | <sub>Norway</sub> |
-| 826 | [Wallace Sidhrée](https://github.com/dreamyguy) <sub>&#64;dreamyguy</sub> | **54** | 50 | <sub>Oslo, Norway</sub> |
-| 827 | [Maxim Tkachenko](https://github.com/MaximTkachenko) <sub>&#64;MaximTkachenko</sub> | **54** | 47 | <sub>Stavanger, Norway</sub> |
-| 828 | [Eirik](https://github.com/LorgeN) <sub>&#64;LorgeN</sub> | **54** | 43 | <sub>Oslo, Norway</sub> |
-| 829 | [Lucas Bateson](https://github.com/Lucas8448) <sub>&#64;Lucas8448</sub> | **54** | 41 | <sub>Trondheim, Norway</sub> |
-| 830 | [Ferenc Deak](https://github.com/fritzone) <sub>&#64;fritzone</sub> | **54** | 36 | <sub>trondheim</sub> |
-| 831 | [Sukhvinder Singh](https://github.com/karramsos) <sub>&#64;karramsos</sub> | **54** | 31 | <sub>Norway</sub> |
-| 832 | [Tri Tac Le](https://github.com/TriTacLe) <sub>&#64;TriTacLe</sub> | **54** | 30 | <sub>Norway</sub> |
-| 833 | [Almaz Ermilov](https://github.com/AlmazErmilov) <sub>&#64;AlmazErmilov</sub> | **54** | 23 | <sub>Oslo, Norway</sub> |
-| 834 | [Kristian Andersen Hole](https://github.com/kahole) <sub>&#64;kahole</sub> | **54** | 18 | <sub>Oslo</sub> |
-| 835 | [Jonathan Granskog](https://github.com/jonathangranskog) <sub>&#64;jonathangranskog</sub> | **54** | 15 | <sub>Oslo, Norway</sub> |
-| 836 | [Mats Sommervold](https://github.com/matssom) <sub>&#64;matssom</sub> | **54** | 15 | <sub>Oslo, Norway</sub> |
-| 837 | [Anita Lunde](https://github.com/Dodalun) <sub>&#64;Dodalun</sub> | **54** | 5 | <sub>Norway</sub> |
-| 838 | [Mostafa Torbjørn Berg](https://github.com/mostafaberg) <sub>&#64;mostafaberg</sub> | **54** | 2 | <sub>Norway</sub> |
-| 839 | [fuzzyLife](https://github.com/animesh) <sub>&#64;animesh</sub> | **53** | 2,033 | <sub>Norway</sub> |
-| 840 | [Jonas Johan Solsvik](https://github.com/Arxcis) <sub>&#64;Arxcis</sub> | **53** | 128 | <sub>Porsgrunn, Norway</sub> |
-| 841 | [Richard J Telford](https://github.com/richardjtelford) <sub>&#64;richardjtelford</sub> | **53** | 115 | <sub>Norway</sub> |
-| 842 | [Martin Sundhaug](https://github.com/sundhaug92) <sub>&#64;sundhaug92</sub> | **53** | 100 | <sub>Norway</sub> |
-| 843 | [Fredrik Jensen](https://github.com/fredjens) <sub>&#64;fredjens</sub> | **53** | 66 | <sub>Oslo, Norway</sub> |
-| 844 | [Jonas Myrlund](https://github.com/myrlund) <sub>&#64;myrlund</sub> | **53** | 63 | <sub>Oslo, Norway</sub> |
-| 845 | [Alexander Lundervold](https://github.com/alu042) <sub>&#64;alu042</sub> | **53** | 48 | <sub>Bergen, Norway</sub> |
-| 846 | [Christian Vårvik](https://github.com/christian-public) <sub>&#64;christian-public</sub> | **53** | 36 | <sub>Norway</sub> |
-| 847 | [Eik Hvattum Røgeberg](https://github.com/eikhr) <sub>&#64;eikhr</sub> | **53** | 30 | <sub>Norway</sub> |
-| 848 | [mumblingdrunkard](https://github.com/mumblingdrunkard) <sub>&#64;mumblingdrunkard</sub> | **53** | 21 | <sub>Trondheim, Norway</sub> |
-| 849 | [Gerhard Sletten](https://github.com/gerhardsletten) <sub>&#64;gerhardsletten</sub> | **53** | 20 | <sub>Oslo, Norway</sub> |
-| 850 | [Vinícius Carvalho](https://github.com/vrcarva) <sub>&#64;vrcarva</sub> | **53** | 7 | <sub>Oslo, NO</sub> |
-| 851 | [Einar W. Høst](https://github.com/einarwh) <sub>&#64;einarwh</sub> | **53** | 0 | <sub>Oslo</sub> |
-| 852 | [Kristoffer Andersen](https://github.com/Krande) <sub>&#64;Krande</sub> | **52** | 178 | <sub>Oslo, Norway</sub> |
-| 853 | [Hans Olav Melberg](https://github.com/hmelberg) <sub>&#64;hmelberg</sub> | **52** | 160 | <sub>Tromsø, Norway</sub> |
-| 854 | [Sigvart Hovland](https://github.com/sigvartmh) <sub>&#64;sigvartmh</sub> | **52** | 135 | <sub>Norway</sub> |
-| 855 | [Lars Falk-Petersen](https://github.com/ways) <sub>&#64;ways</sub> | **52** | 82 | <sub>Norway</sub> |
-| 856 | [Samúel Jón Gunnarsson](https://github.com/samueljon) <sub>&#64;samueljon</sub> | **52** | 74 | <sub>Sandefjord, Norway</sub> |
-| 857 | [Hallvard Nygård](https://github.com/HNygard) <sub>&#64;HNygard</sub> | **52** | 69 | <sub>Norway</sub> |
-| 858 | [Daniel Cherubini](https://github.com/danielcherubini) <sub>&#64;danielcherubini</sub> | **52** | 60 | <sub>Oslo, Norway</sub> |
-| 859 | [Stefan Magnus Landrø](https://github.com/landro) <sub>&#64;landro</sub> | **52** | 57 | <sub>Oslo, Norway</sub> |
-| 860 | [Marius Mathiesen](https://github.com/zmalltalker) <sub>&#64;zmalltalker</sub> | **52** | 52 | <sub>Oslo, Norway</sub> |
-| 861 | [Nikolai Heum](https://github.com/heumn) <sub>&#64;heumn</sub> | **52** | 45 | <sub>Oslo, Norway</sub> |
-| 862 | [Stein-Otto Svorstøl](https://github.com/essoen) <sub>&#64;essoen</sub> | **52** | 36 | <sub>Oslo, Norway</sub> |
-| 863 | [Magnus Dehli Vigeland](https://github.com/magnusdv) <sub>&#64;magnusdv</sub> | **52** | 36 | <sub>Oslo, Norway</sub> |
-| 864 | [Christian Fosli](https://github.com/christianfosli) <sub>&#64;christianfosli</sub> | **52** | 34 | <sub>Stavanger, Norway</sub> |
-| 865 | [Alex Sørlie](https://github.com/SuperManifolds) <sub>&#64;SuperManifolds</sub> | **52** | 21 | <sub>Bergen, Norway</sub> |
-| 866 | [Henrik Selje Bygnes](https://github.com/henriksb) <sub>&#64;henriksb</sub> | **52** | 16 | <sub>Norway</sub> |
-| 867 | [Sindre Nordmark Olufsen](https://github.com/PolymerGuy) <sub>&#64;PolymerGuy</sub> | **52** | 15 | <sub>Norway</sub> |
-| 868 | [Glenn](https://github.com/promise) <sub>&#64;promise</sub> | **52** | 9 | <sub>Norway</sub> |
-| 869 | [Daniele Lixi](https://github.com/y0m0) <sub>&#64;y0m0</sub> | **51** | 92 | <sub>Oslo, NO</sub> |
-| 870 | [Kristian Rekstad](https://github.com/krissrex) <sub>&#64;krissrex</sub> | **51** | 64 | <sub>Trondheim, Norway</sub> |
-| 871 | [Erlend Ellingsen](https://github.com/ErlendEllingsen) <sub>&#64;ErlendEllingsen</sub> | **51** | 60 | <sub>Oslo, Norway</sub> |
-| 872 | [Olav Lindekleiv](https://github.com/oal) <sub>&#64;oal</sub> | **51** | 0 | <sub>Vennesla, Norway</sub> |
-| 873 | [Sylte](https://github.com/SylteA) <sub>&#64;SylteA</sub> | **51** | 0 | <sub>Norway</sub> |
-| 874 | [Jakob Hansen](https://github.com/jakobkhansen) <sub>&#64;jakobkhansen</sub> | **50** | 57 | <sub>Oslo</sub> |
-| 875 | [Thomas Asheim Smedmann](https://github.com/thomsmed) <sub>&#64;thomsmed</sub> | **50** | 27 | <sub>Norway</sub> |
-| 876 | [Ola Brynildsrud](https://github.com/AdmiralenOla) <sub>&#64;AdmiralenOla</sub> | **50** | 25 | <sub>Oslo, Norway</sub> |
-| 877 | [Gregers Gram Rygg](https://github.com/gregersrygg) <sub>&#64;gregersrygg</sub> | **50** | 0 | <sub>Oslo, Norway</sub> |
-| 878 | [Mohammad Razeghi](https://github.com/razeghi71) <sub>&#64;razeghi71</sub> | **50** | 0 | <sub>Norway</sub> |
-| 879 | [Espen Antonsen](https://github.com/espen) <sub>&#64;espen</sub> | **49** | 143 | <sub>Oslo, Norway</sub> |
-| 880 | [Gemma Lynn](https://github.com/ellotheth) <sub>&#64;ellotheth</sub> | **49** | 32 | <sub>Norway</sub> |
-| 881 | [Andreas Eriksen](https://github.com/andreer) <sub>&#64;andreer</sub> | **49** | 29 | <sub>Trondheim, Norway</sub> |
-| 882 | [Marius Brataas](https://github.com/mariusbrataas) <sub>&#64;mariusbrataas</sub> | **49** | 22 | <sub>Oslo, Norway</sub> |
-| 883 | [Arne Martin Aurlien](https://github.com/arnemart) <sub>&#64;arnemart</sub> | **49** | 0 | <sub>Trondheim, Norway</sub> |
-| 884 | [Brendan Goodenough](https://github.com/nerdenough) <sub>&#64;nerdenough</sub> | **49** | 0 | <sub>Harstad, Norway</sub> |
-| 885 | [Nils Andreas Svee](https://github.com/Lochnair) <sub>&#64;Lochnair</sub> | **48** | 183 | <sub>Norway</sub> |
-| 886 | [Adaline Valentina Simonian](https://github.com/adalinesimonian) <sub>&#64;adalinesimonian</sub> | **48** | 98 | <sub>Bergen, Norway</sub> |
-| 887 | [Joakim Rishaug](https://github.com/NegatioN) <sub>&#64;NegatioN</sub> | **48** | 93 | <sub>Oslo, Norway</sub> |
-| 888 | [Rydin](https://github.com/LRydin) <sub>&#64;LRydin</sub> | **48** | 16 | <sub>Ås, Norway</sub> |
-| 889 | [John Abrahamsen](https://github.com/kernelsauce) <sub>&#64;kernelsauce</sub> | **48** | 9 | <sub>Oslo, Norway</sub> |
-| 890 | [Fosse](https://github.com/godgutten) <sub>&#64;godgutten</sub> | **48** | 0 | <sub>Norway, Bergen</sub> |
-| 891 | [Håvard Moås](https://github.com/haavamoa) <sub>&#64;haavamoa</sub> | **47** | 63 | <sub>Skogn, Norway</sub> |
-| 892 | [Max](https://github.com/MaximilianLloyd) <sub>&#64;MaximilianLloyd</sub> | **47** | 43 | <sub>Ski, Norway</sub> |
-| 893 | [fmnoise](https://github.com/fmnoise) <sub>&#64;fmnoise</sub> | **47** | 41 | <sub>Norway</sub> |
-| 894 | [Håvard Stranden](https://github.com/havard) <sub>&#64;havard</sub> | **47** | 10 | <sub>Trondheim, Norway</sub> |
-| 895 | [Jørgen Grythe](https://github.com/jorgengrythe) <sub>&#64;jorgengrythe</sub> | **47** | 2 | <sub>Oslo, Norway</sub> |
-| 896 | [Henrik Andersen Sveinsson](https://github.com/henriasv) <sub>&#64;henriasv</sub> | **47** | 0 | <sub>Oslo</sub> |
-| 897 | [Radical](https://github.com/justradical) <sub>&#64;justradical</sub> | **46** | 64 | <sub>Norway</sub> |
-| 898 | [Peter Remøy Paulsen](https://github.com/petrepa) <sub>&#64;petrepa</sub> | **46** | 62 | <sub>Oslo</sub> |
-| 899 | [Petter Kraabøl](https://github.com/PetterKraabol) <sub>&#64;PetterKraabol</sub> | **46** | 18 | <sub>Oslo, Norway</sub> |
-| 900 | [Knut Øien](https://github.com/Gako358) <sub>&#64;Gako358</sub> | **46** | 0 | <sub>Norway</sub> |
-| 901 | [Ole Jørgen Brønner](https://github.com/olejorgenb) <sub>&#64;olejorgenb</sub> | **46** | 0 | <sub>Norway</sub> |
-| 902 | [Audun Halland](https://github.com/audunhalland) <sub>&#64;audunhalland</sub> | **45** | 0 | <sub>Oslo, Norway</sub> |
-| 903 | [Ola Lie](https://github.com/olalie) <sub>&#64;olalie</sub> | **45** | 0 | <sub>Mysen, Norway</sub> |
-| 904 | [Torleif Berger](https://github.com/Svish) <sub>&#64;Svish</sub> | **45** | 0 | <sub>Oslo, Norway</sub> |
-| 905 | [William Sørensen](https://github.com/Equilibris) <sub>&#64;Equilibris</sub> | **44** | 60 | <sub>Harstad, Norway</sub> |
-| 906 | [Rostislav Melkumyan](https://github.com/RostiMelk) <sub>&#64;RostiMelk</sub> | **43** | 50 | <sub>Norway</sub> |
-| 907 | [Alexander Tømmerås](https://github.com/flugg) <sub>&#64;flugg</sub> | **43** | 47 | <sub>Oslo, Norway</sub> |
-| 908 | [Berent Å. S. Lunde](https://github.com/Blunde1) <sub>&#64;Blunde1</sub> | **43** | 0 | <sub>Norway</sub> |
-| 909 | [Jacopo Colò](https://github.com/jacopocolo) <sub>&#64;jacopocolo</sub> | **43** | 0 | <sub>Oslo</sub> |
-| 910 | [Andreas Storesund Madsen](https://github.com/asmadsen) <sub>&#64;asmadsen</sub> | **42** | 72 | <sub>Oslo, Norway</sub> |
-| 911 | [Ole Martin Bjørndalen](https://github.com/olemb) <sub>&#64;olemb</sub> | **42** | 26 | <sub>Tromsø, Norway</sub> |
-| 912 | [Jørgen Grimnes](https://github.com/jorgenkg) <sub>&#64;jorgenkg</sub> | **42** | 17 | <sub>Oslo</sub> |
-| 913 | [Jon Eivind Stranden](https://github.com/joneivind) <sub>&#64;joneivind</sub> | **42** | 12 | <sub>Norway</sub> |
-| 914 | [Didrik Galteland](https://github.com/didriksg) <sub>&#64;didriksg</sub> | **42** | 0 | <sub>Oslo, Norway</sub> |
-| 915 | [Jonathan Camp](https://github.com/kung-foo) <sub>&#64;kung-foo</sub> | **41** | 79 | <sub>Oslo, Norway</sub> |
-| 916 | [Ståle Undheim](https://github.com/staale) <sub>&#64;staale</sub> | **41** | 47 | <sub>Sandnes, Norway</sub> |
-| 917 | [Nicolai Brand](https://github.com/LytixDev) <sub>&#64;LytixDev</sub> | **41** | 46 | <sub>Norway</sub> |
-| 918 | [JSOH](https://github.com/hackobi) <sub>&#64;hackobi</sub> | **41** | 25 | <sub>Oslo, Norway</sub> |
-| 919 | [Colin Dodd](https://github.com/csdodd) <sub>&#64;csdodd</sub> | **41** | 24 | <sub>Oslo</sub> |
-| 920 | [Jens Lystad](https://github.com/jenslys) <sub>&#64;jenslys</sub> | **41** | 0 | <sub>Norway</sub> |
-| 921 | [moli](https://github.com/murrayee) <sub>&#64;murrayee</sub> | **41** | 0 | <sub>挪威</sub> |
-| 922 | [Oliver Tomic](https://github.com/olivertomic) <sub>&#64;olivertomic</sub> | **41** | 0 | <sub>Ås, Norway</sub> |
-| 923 | [Prasad Ostwal](https://github.com/ostwalprasad) <sub>&#64;ostwalprasad</sub> | **41** | 0 | <sub>Oslo, Norway</sub> |
-| 924 | [Jon Grythe Stødle](https://github.com/jonstodle) <sub>&#64;jonstodle</sub> | **40** | 97 | <sub>Norway</sub> |
-| 925 | [Erik Vesteraas](https://github.com/evestera) <sub>&#64;evestera</sub> | **40** | 42 | <sub>Oslo, Norway</sub> |
-| 926 | [Vegard Øye](https://github.com/epsil) <sub>&#64;epsil</sub> | **40** | 26 | <sub>Norway</sub> |
-| 927 | [Sverre Skodje](https://github.com/sskodje) <sub>&#64;sskodje</sub> | **40** | 22 | <sub>Norway</sub> |
-| 928 | [Mark West](https://github.com/markwest1972) <sub>&#64;markwest1972</sub> | **40** | 17 | <sub>Oslo</sub> |
-| 929 | [Bjarne Grimstad](https://github.com/bgrimstad) <sub>&#64;bgrimstad</sub> | **40** | 11 | <sub>Norway</sub> |
-| 930 | [Jon Arthur Marrable](https://github.com/ArthurBarthur) <sub>&#64;ArthurBarthur</sub> | **40** | 4 | <sub>Oslo</sub> |
-| 931 | [Roman Isaikin](https://github.com/romixlab) <sub>&#64;romixlab</sub> | **40** | 0 | <sub>Oslo, Norway</sub> |
-| 932 | [Vegz78](https://github.com/Vegz78) <sub>&#64;Vegz78</sub> | **40** | 0 | <sub>Norway</sub> |
-| 933 | [Sanna Jammeh](https://github.com/sannajammeh) <sub>&#64;sannajammeh</sub> | **39** | 75 | <sub>Oslo, Norway</sub> |
-| 934 | [Matthias Mittner](https://github.com/ihrke) <sub>&#64;ihrke</sub> | **39** | 64 | <sub>Tromsø, Norway</sub> |
-| 935 | [Frode Nilsen](https://github.com/Nilzor) <sub>&#64;Nilzor</sub> | **39** | 64 | <sub>Oslo, Norway</sub> |
-| 936 | [Tallak Tveide](https://github.com/tallakt) <sub>&#64;tallakt</sub> | **39** | 63 | <sub>Kristiansand</sub> |
-| 937 | [William Killerud](https://github.com/wkillerud) <sub>&#64;wkillerud</sub> | **39** | 18 | <sub>Oslo, Norway</sub> |
-| 938 | [Fredrik Engstrand](https://github.com/Frewacom) <sub>&#64;Frewacom</sub> | **39** | 16 | <sub>Oslo, Norway</sub> |
-| 939 | [Pierre Lison](https://github.com/plison) <sub>&#64;plison</sub> | **39** | 12 | <sub>Oslo, Norway</sub> |
-| 940 | [Robin Kåveland](https://github.com/kaaveland) <sub>&#64;kaaveland</sub> | **39** | 0 | <sub>Trondheim, Norway</sub> |
-| 941 | [Tommy Miland](https://github.com/tmiland) <sub>&#64;tmiland</sub> | **38** | 159 | <sub>Norway</sub> |
-| 942 | [Robert Sasak](https://github.com/RobertSasak) <sub>&#64;RobertSasak</sub> | **38** | 88 | <sub>Norway</sub> |
-| 943 | [Inge Solvoll](https://github.com/ingesolvoll) <sub>&#64;ingesolvoll</sub> | **38** | 43 | <sub>Trondheim, Norway</sub> |
-| 944 | [Pål Ruud](https://github.com/ruudud) <sub>&#64;ruudud</sub> | **38** | 37 | <sub>Oslo, Norway</sub> |
-| 945 | [Bjørn Mork](https://github.com/bmork) <sub>&#64;bmork</sub> | **38** | 32 | <sub>Oslo, Norway</sub> |
-| 946 | [timss](https://github.com/timss) <sub>&#64;timss</sub> | **38** | 23 | <sub>Norway</sub> |
-| 947 | [Victor Jørgensen](https://github.com/vicjor) <sub>&#64;vicjor</sub> | **38** | 22 | <sub>Oslo</sub> |
-| 948 | [Ketil Moland Olsen](https://github.com/ketilmo) <sub>&#64;ketilmo</sub> | **38** | 19 | <sub>Bergen, Norway</sub> |
-| 949 | [Rodion](https://github.com/majorkik) <sub>&#64;majorkik</sub> | **38** | 15 | <sub>Norway, Oslo</sub> |
-| 950 | [Greger Teigre Wedel](https://github.com/gregertw) <sub>&#64;gregertw</sub> | **38** | 14 | <sub>Oslo, Norway</sub> |
-| 951 | [Thomas Holtvedt](https://github.com/Thomas-Holtvedt) <sub>&#64;Thomas-Holtvedt</sub> | **38** | 10 | <sub>Oslo, Norway</sub> |
-| 952 | [Per Ivar Nerseth](https://github.com/perivar) <sub>&#64;perivar</sub> | **38** | 0 | <sub>Sandnes, Norway</sub> |
-| 953 | [Ronnie André Bjørvik Sletta](https://github.com/rsletta) <sub>&#64;rsletta</sub> | **37** | 35 | <sub>Norway</sub> |
-| 954 | [Henrik Lied](https://github.com/henriklied) <sub>&#64;henriklied</sub> | **37** | 24 | <sub>Norway</sub> |
-| 955 | [Kim Røen](https://github.com/kimroen) <sub>&#64;kimroen</sub> | **37** | 0 | <sub>Bergen, Norway</sub> |
-| 956 | [Sondre Eikanger Kvalø](https://github.com/zapodot) <sub>&#64;zapodot</sub> | **37** | 0 | <sub>Bergen, Norway</sub> |
-| 957 | [Karl O](https://github.com/karl-run) <sub>&#64;karl-run</sub> | **36** | 80 | <sub>Norway</sub> |
-| 958 | [Olivier Cloux](https://github.com/Battleman) <sub>&#64;Battleman</sub> | **36** | 47 | <sub>Norway</sub> |
-| 959 | [David Bezemer](https://github.com/DBezemer) <sub>&#64;DBezemer</sub> | **36** | 47 | <sub>Bodø, Norway</sub> |
-| 960 | [Jabir Ali Ouassou](https://github.com/jabirali) <sub>&#64;jabirali</sub> | **36** | 17 | <sub>Haugesund, Norway</sub> |
-| 961 | [Stephane](https://github.com/stephane-vanraes) <sub>&#64;stephane-vanraes</sub> | **36** | 15 | <sub>Bergen (Norway)</sub> |
-| 962 | [Tormod Lea](https://github.com/tormoder) <sub>&#64;tormoder</sub> | **36** | 8 | <sub>Norway</sub> |
-| 963 | [Luigi Tommaso Luppino](https://github.com/llu025) <sub>&#64;llu025</sub> | **36** | 2 | <sub>Oslo</sub> |
-| 964 | [Eren Aydin](https://github.com/nidaynere) <sub>&#64;nidaynere</sub> | **36** | 0 | <sub>Oslo</sub> |
-| 965 | [Gustav Eikaas](https://github.com/GustavEikaas) <sub>&#64;GustavEikaas</sub> | **35** | 45 | <sub>Norway</sub> |
-| 966 | [Per](https://github.com/Pitmairen) <sub>&#64;Pitmairen</sub> | **35** | 26 | <sub>Norway</sub> |
-| 967 | [Twig](https://github.com/JustTemmie) <sub>&#64;JustTemmie</sub> | **35** | 16 | <sub>Norway</sub> |
-| 968 | [Roman Sirokov](https://github.com/MrLightful) <sub>&#64;MrLightful</sub> | **35** | 15 | <sub>Haugesund, Norway</sub> |
-| 969 | [Ole Fredrik Borgundvåg Berg](https://github.com/OleFredrik1) <sub>&#64;OleFredrik1</sub> | **35** | 10 | <sub>Trondheim</sub> |
-| 970 | [Sander Struijk](https://github.com/furier) <sub>&#64;furier</sub> | **35** | 9 | <sub>Norway, Sandnes</sub> |
-| 971 | [Pål Fossmo](https://github.com/fossmo) <sub>&#64;fossmo</sub> | **35** | 0 | <sub>Norway</sub> |
-| 972 | [John H. Mitander](https://github.com/John0n1) <sub>&#64;John0n1</sub> | **35** | 0 | <sub>Norway</sub> |
-| 973 | [Nico Reissmann](https://github.com/phate) <sub>&#64;phate</sub> | **35** | 0 | <sub>Trondheim</sub> |
-| 974 | [Kim A. Betti](https://github.com/kimble) <sub>&#64;kimble</sub> | **34** | 58 | <sub>Oslo, Norway</sub> |
-| 975 | [Martin Gammelsæter](https://github.com/martingms) <sub>&#64;martingms</sub> | **34** | 43 | <sub>Oslo, Norway</sub> |
-| 976 | [Øyvind Robertsen](https://github.com/oyvindrobertsen) <sub>&#64;oyvindrobertsen</sub> | **34** | 35 | <sub>Oslo, Norway</sub> |
-| 977 | [Marius Lindvall](https://github.com/bilde2910) <sub>&#64;bilde2910</sub> | **34** | 30 | <sub>Norway</sub> |
-| 978 | [Ben Tomlin](https://github.com/benct) <sub>&#64;benct</sub> | **34** | 25 | <sub>Oslo, Norway</sub> |
-| 979 | [Christopher Dyken](https://github.com/cdyk) <sub>&#64;cdyk</sub> | **34** | 25 | <sub>Oslo, Norway</sub> |
-| 980 | [Tor Morten Jensen](https://github.com/tormjens) <sub>&#64;tormjens</sub> | **33** | 94 | <sub>Norway</sub> |
-| 981 | [Kim Eik](https://github.com/netbrain) <sub>&#64;netbrain</sub> | **33** | 78 | <sub>Norway</sub> |
-| 982 | [Daniel Rufus Kaldheim](https://github.com/danielkaldheim) <sub>&#64;danielkaldheim</sub> | **33** | 56 | <sub>Haugesund, Norway</sub> |
-| 983 | [Laurent Zogaj](https://github.com/26zl) <sub>&#64;26zl</sub> | **33** | 55 | <sub>Norway</sub> |
-| 984 | [Tore Anderson](https://github.com/toreanderson) <sub>&#64;toreanderson</sub> | **33** | 25 | <sub>Oslo, Norway</sub> |
-| 985 | [Ole Fredrik Skudsvik](https://github.com/olesku) <sub>&#64;olesku</sub> | **33** | 0 | <sub>Oslo, Norway</sub> |
-| 986 | [Remi Nyborg](https://github.com/reminyborg) <sub>&#64;reminyborg</sub> | **33** | 0 | <sub>Norway</sub> |
-| 987 | [Sachin DN](https://github.com/sachugowda) <sub>&#64;sachugowda</sub> | **33** | 0 | <sub>Trondheim</sub> |
-| 988 | [Shubham Singh](https://github.com/shubhsk88) <sub>&#64;shubhsk88</sub> | **33** | 0 | <sub>Oslo</sub> |
-| 989 | [Morten Punnerud-Engelstad](https://github.com/punnerud) <sub>&#64;punnerud</sub> | **32** | 101 | <sub>Oslo</sub> |
-| 990 | [Andreas Misje](https://github.com/misje) <sub>&#64;misje</sub> | **32** | 28 | <sub>Trondheim</sub> |
-| 991 | [Rovin Bhandari](https://github.com/rovinbhandari) <sub>&#64;rovinbhandari</sub> | **32** | 24 | <sub>Oslo, Norway</sub> |
-| 992 | [Kristian Klomsten Skordal](https://github.com/skordal) <sub>&#64;skordal</sub> | **32** | 19 | <sub>Birkeland, Norway</sub> |
-| 993 | [Thomas Lindstrøm](https://github.com/thomaslindstrom) <sub>&#64;thomaslindstrom</sub> | **32** | 17 | <sub>Norway</sub> |
-| 994 | [Daniel Groos](https://github.com/daniegr) <sub>&#64;daniegr</sub> | **32** | 16 | <sub>Arendal, Norway</sub> |
-| 995 | [Gurvinder Singh](https://github.com/gurvindersingh) <sub>&#64;gurvindersingh</sub> | **32** | 0 | <sub>Trondheim, Norway</sub> |
-| 996 | [Jonas Karlsson](https://github.com/karjonas) <sub>&#64;karjonas</sub> | **32** | 0 | <sub>Oslo</sub> |
-| 997 | [Bjorn](https://github.com/thebjorn) <sub>&#64;thebjorn</sub> | **32** | 0 | <sub>Kirkenes, Norway</sub> |
-| 998 | [Lanjelin](https://github.com/Lanjelin) <sub>&#64;Lanjelin</sub> | **31** | 89 | <sub>Norway</sub> |
-| 999 | [Petter Hesselberg](https://github.com/petterh) <sub>&#64;petterh</sub> | **31** | 55 | <sub>Oslo, Norway</sub> |
-| 1000 | [Alf Lervåg](https://github.com/alf) <sub>&#64;alf</sub> | **31** | 43 | <sub>Oslo, Norway</sub> |
+| 816 | [Erik Nymo Bohne](https://github.com/erikbohne) <sub>&#64;erikbohne</sub> | **55** | 0 | <sub>Trondheim</sub> |
+| 817 | [Faisal Basra](https://github.com/faisalbasra) <sub>&#64;faisalbasra</sub> | **54** | 268 | <sub>Norway</sub> |
+| 818 | [Arvid](https://github.com/arvidjohansen) <sub>&#64;arvidjohansen</sub> | **54** | 213 | <sub>Oslo, Norway</sub> |
+| 819 | [Vahid Niamadpour](https://github.com/Vidito) <sub>&#64;Vidito</sub> | **54** | 118 | <sub>Norway</sub> |
+| 820 | [Øystein Krog](https://github.com/oysteinkrog) <sub>&#64;oysteinkrog</sub> | **54** | 111 | <sub>Trondheim, Norway</sub> |
+| 821 | [Øystein Sørensen](https://github.com/osorensen) <sub>&#64;osorensen</sub> | **54** | 109 | <sub>Oslo, Norway</sub> |
+| 822 | [Kent Daleng](https://github.com/chinatsu) <sub>&#64;chinatsu</sub> | **54** | 98 | <sub>Oslo, Norway</sub> |
+| 823 | [Sindre Johansen](https://github.com/sindreij) <sub>&#64;sindreij</sub> | **54** | 90 | <sub>Oslo</sub> |
+| 824 | [Thomas Flemming](https://github.com/thomasfl) <sub>&#64;thomasfl</sub> | **54** | 86 | <sub>Oslo, Norway</sub> |
+| 825 | [Flammie Pirinen](https://github.com/flammie) <sub>&#64;flammie</sub> | **54** | 79 | <sub>Tromsø</sub> |
+| 826 | [Leander Furumo](https://github.com/LBlend) <sub>&#64;LBlend</sub> | **54** | 70 | <sub>Norway</sub> |
+| 827 | [Wallace Sidhrée](https://github.com/dreamyguy) <sub>&#64;dreamyguy</sub> | **54** | 50 | <sub>Oslo, Norway</sub> |
+| 828 | [Maxim Tkachenko](https://github.com/MaximTkachenko) <sub>&#64;MaximTkachenko</sub> | **54** | 47 | <sub>Stavanger, Norway</sub> |
+| 829 | [Eirik](https://github.com/LorgeN) <sub>&#64;LorgeN</sub> | **54** | 43 | <sub>Oslo, Norway</sub> |
+| 830 | [Lucas Bateson](https://github.com/Lucas8448) <sub>&#64;Lucas8448</sub> | **54** | 41 | <sub>Trondheim, Norway</sub> |
+| 831 | [Ferenc Deak](https://github.com/fritzone) <sub>&#64;fritzone</sub> | **54** | 36 | <sub>trondheim</sub> |
+| 832 | [Sukhvinder Singh](https://github.com/karramsos) <sub>&#64;karramsos</sub> | **54** | 31 | <sub>Norway</sub> |
+| 833 | [Tri Tac Le](https://github.com/TriTacLe) <sub>&#64;TriTacLe</sub> | **54** | 30 | <sub>Norway</sub> |
+| 834 | [Almaz Ermilov](https://github.com/AlmazErmilov) <sub>&#64;AlmazErmilov</sub> | **54** | 23 | <sub>Oslo, Norway</sub> |
+| 835 | [Kristian Andersen Hole](https://github.com/kahole) <sub>&#64;kahole</sub> | **54** | 18 | <sub>Oslo</sub> |
+| 836 | [Jonathan Granskog](https://github.com/jonathangranskog) <sub>&#64;jonathangranskog</sub> | **54** | 15 | <sub>Oslo, Norway</sub> |
+| 837 | [Mats Sommervold](https://github.com/matssom) <sub>&#64;matssom</sub> | **54** | 15 | <sub>Oslo, Norway</sub> |
+| 838 | [Anita Lunde](https://github.com/Dodalun) <sub>&#64;Dodalun</sub> | **54** | 5 | <sub>Norway</sub> |
+| 839 | [Mostafa Torbjørn Berg](https://github.com/mostafaberg) <sub>&#64;mostafaberg</sub> | **54** | 2 | <sub>Norway</sub> |
+| 840 | [fuzzyLife](https://github.com/animesh) <sub>&#64;animesh</sub> | **53** | 2,033 | <sub>Norway</sub> |
+| 841 | [Jonas Johan Solsvik](https://github.com/Arxcis) <sub>&#64;Arxcis</sub> | **53** | 128 | <sub>Porsgrunn, Norway</sub> |
+| 842 | [Richard J Telford](https://github.com/richardjtelford) <sub>&#64;richardjtelford</sub> | **53** | 115 | <sub>Norway</sub> |
+| 843 | [Martin Sundhaug](https://github.com/sundhaug92) <sub>&#64;sundhaug92</sub> | **53** | 100 | <sub>Norway</sub> |
+| 844 | [Fredrik Jensen](https://github.com/fredjens) <sub>&#64;fredjens</sub> | **53** | 66 | <sub>Oslo, Norway</sub> |
+| 845 | [Jonas Myrlund](https://github.com/myrlund) <sub>&#64;myrlund</sub> | **53** | 63 | <sub>Oslo, Norway</sub> |
+| 846 | [Alexander Lundervold](https://github.com/alu042) <sub>&#64;alu042</sub> | **53** | 48 | <sub>Bergen, Norway</sub> |
+| 847 | [Christian Vårvik](https://github.com/christian-public) <sub>&#64;christian-public</sub> | **53** | 36 | <sub>Norway</sub> |
+| 848 | [Eik Hvattum Røgeberg](https://github.com/eikhr) <sub>&#64;eikhr</sub> | **53** | 30 | <sub>Norway</sub> |
+| 849 | [mumblingdrunkard](https://github.com/mumblingdrunkard) <sub>&#64;mumblingdrunkard</sub> | **53** | 21 | <sub>Trondheim, Norway</sub> |
+| 850 | [Gerhard Sletten](https://github.com/gerhardsletten) <sub>&#64;gerhardsletten</sub> | **53** | 20 | <sub>Oslo, Norway</sub> |
+| 851 | [Vinícius Carvalho](https://github.com/vrcarva) <sub>&#64;vrcarva</sub> | **53** | 7 | <sub>Oslo, NO</sub> |
+| 852 | [Einar W. Høst](https://github.com/einarwh) <sub>&#64;einarwh</sub> | **53** | 0 | <sub>Oslo</sub> |
+| 853 | [Kristoffer Andersen](https://github.com/Krande) <sub>&#64;Krande</sub> | **52** | 178 | <sub>Oslo, Norway</sub> |
+| 854 | [Hans Olav Melberg](https://github.com/hmelberg) <sub>&#64;hmelberg</sub> | **52** | 160 | <sub>Tromsø, Norway</sub> |
+| 855 | [Sigvart Hovland](https://github.com/sigvartmh) <sub>&#64;sigvartmh</sub> | **52** | 135 | <sub>Norway</sub> |
+| 856 | [Lars Falk-Petersen](https://github.com/ways) <sub>&#64;ways</sub> | **52** | 82 | <sub>Norway</sub> |
+| 857 | [Samúel Jón Gunnarsson](https://github.com/samueljon) <sub>&#64;samueljon</sub> | **52** | 74 | <sub>Sandefjord, Norway</sub> |
+| 858 | [Hallvard Nygård](https://github.com/HNygard) <sub>&#64;HNygard</sub> | **52** | 69 | <sub>Norway</sub> |
+| 859 | [Daniel Cherubini](https://github.com/danielcherubini) <sub>&#64;danielcherubini</sub> | **52** | 60 | <sub>Oslo, Norway</sub> |
+| 860 | [Stefan Magnus Landrø](https://github.com/landro) <sub>&#64;landro</sub> | **52** | 57 | <sub>Oslo, Norway</sub> |
+| 861 | [Marius Mathiesen](https://github.com/zmalltalker) <sub>&#64;zmalltalker</sub> | **52** | 52 | <sub>Oslo, Norway</sub> |
+| 862 | [Nikolai Heum](https://github.com/heumn) <sub>&#64;heumn</sub> | **52** | 45 | <sub>Oslo, Norway</sub> |
+| 863 | [Stein-Otto Svorstøl](https://github.com/essoen) <sub>&#64;essoen</sub> | **52** | 36 | <sub>Oslo, Norway</sub> |
+| 864 | [Magnus Dehli Vigeland](https://github.com/magnusdv) <sub>&#64;magnusdv</sub> | **52** | 36 | <sub>Oslo, Norway</sub> |
+| 865 | [Christian Fosli](https://github.com/christianfosli) <sub>&#64;christianfosli</sub> | **52** | 34 | <sub>Stavanger, Norway</sub> |
+| 866 | [Alex Sørlie](https://github.com/SuperManifolds) <sub>&#64;SuperManifolds</sub> | **52** | 21 | <sub>Bergen, Norway</sub> |
+| 867 | [Henrik Selje Bygnes](https://github.com/henriksb) <sub>&#64;henriksb</sub> | **52** | 16 | <sub>Norway</sub> |
+| 868 | [Sindre Nordmark Olufsen](https://github.com/PolymerGuy) <sub>&#64;PolymerGuy</sub> | **52** | 15 | <sub>Norway</sub> |
+| 869 | [Glenn](https://github.com/promise) <sub>&#64;promise</sub> | **52** | 9 | <sub>Norway</sub> |
+| 870 | [Daniele Lixi](https://github.com/y0m0) <sub>&#64;y0m0</sub> | **51** | 92 | <sub>Oslo, NO</sub> |
+| 871 | [Kristian Rekstad](https://github.com/krissrex) <sub>&#64;krissrex</sub> | **51** | 64 | <sub>Trondheim, Norway</sub> |
+| 872 | [Erlend Ellingsen](https://github.com/ErlendEllingsen) <sub>&#64;ErlendEllingsen</sub> | **51** | 60 | <sub>Oslo, Norway</sub> |
+| 873 | [Just Thomas Hiorth Misund](https://github.com/misund) <sub>&#64;misund</sub> | **51** | 0 | <sub>Oslo, Norway</sub> |
+| 874 | [Olav Lindekleiv](https://github.com/oal) <sub>&#64;oal</sub> | **51** | 0 | <sub>Vennesla, Norway</sub> |
+| 875 | [Sylte](https://github.com/SylteA) <sub>&#64;SylteA</sub> | **51** | 0 | <sub>Norway</sub> |
+| 876 | [Jakob Hansen](https://github.com/jakobkhansen) <sub>&#64;jakobkhansen</sub> | **50** | 57 | <sub>Oslo</sub> |
+| 877 | [Thomas Asheim Smedmann](https://github.com/thomsmed) <sub>&#64;thomsmed</sub> | **50** | 27 | <sub>Norway</sub> |
+| 878 | [Ola Brynildsrud](https://github.com/AdmiralenOla) <sub>&#64;AdmiralenOla</sub> | **50** | 25 | <sub>Oslo, Norway</sub> |
+| 879 | [Gregers Gram Rygg](https://github.com/gregersrygg) <sub>&#64;gregersrygg</sub> | **50** | 0 | <sub>Oslo, Norway</sub> |
+| 880 | [Mohammad Razeghi](https://github.com/razeghi71) <sub>&#64;razeghi71</sub> | **50** | 0 | <sub>Norway</sub> |
+| 881 | [Adam Sherwood](https://github.com/theherk) <sub>&#64;theherk</sub> | **50** | 0 | <sub>Bergen, Norway</sub> |
+| 882 | [Espen Antonsen](https://github.com/espen) <sub>&#64;espen</sub> | **49** | 143 | <sub>Oslo, Norway</sub> |
+| 883 | [Gemma Lynn](https://github.com/ellotheth) <sub>&#64;ellotheth</sub> | **49** | 32 | <sub>Norway</sub> |
+| 884 | [Andreas Eriksen](https://github.com/andreer) <sub>&#64;andreer</sub> | **49** | 29 | <sub>Trondheim, Norway</sub> |
+| 885 | [Marius Brataas](https://github.com/mariusbrataas) <sub>&#64;mariusbrataas</sub> | **49** | 22 | <sub>Oslo, Norway</sub> |
+| 886 | [Arne Martin Aurlien](https://github.com/arnemart) <sub>&#64;arnemart</sub> | **49** | 0 | <sub>Trondheim, Norway</sub> |
+| 887 | [Brendan Goodenough](https://github.com/nerdenough) <sub>&#64;nerdenough</sub> | **49** | 0 | <sub>Harstad, Norway</sub> |
+| 888 | [Nils Andreas Svee](https://github.com/Lochnair) <sub>&#64;Lochnair</sub> | **48** | 183 | <sub>Norway</sub> |
+| 889 | [Adaline Valentina Simonian](https://github.com/adalinesimonian) <sub>&#64;adalinesimonian</sub> | **48** | 98 | <sub>Bergen, Norway</sub> |
+| 890 | [Joakim Rishaug](https://github.com/NegatioN) <sub>&#64;NegatioN</sub> | **48** | 93 | <sub>Oslo, Norway</sub> |
+| 891 | [Rydin](https://github.com/LRydin) <sub>&#64;LRydin</sub> | **48** | 16 | <sub>Ås, Norway</sub> |
+| 892 | [John Abrahamsen](https://github.com/kernelsauce) <sub>&#64;kernelsauce</sub> | **48** | 9 | <sub>Oslo, Norway</sub> |
+| 893 | [Fosse](https://github.com/godgutten) <sub>&#64;godgutten</sub> | **48** | 0 | <sub>Norway, Bergen</sub> |
+| 894 | [Håvard Moås](https://github.com/haavamoa) <sub>&#64;haavamoa</sub> | **47** | 63 | <sub>Skogn, Norway</sub> |
+| 895 | [Max](https://github.com/MaximilianLloyd) <sub>&#64;MaximilianLloyd</sub> | **47** | 43 | <sub>Ski, Norway</sub> |
+| 896 | [fmnoise](https://github.com/fmnoise) <sub>&#64;fmnoise</sub> | **47** | 41 | <sub>Norway</sub> |
+| 897 | [Håvard Stranden](https://github.com/havard) <sub>&#64;havard</sub> | **47** | 10 | <sub>Trondheim, Norway</sub> |
+| 898 | [Jørgen Grythe](https://github.com/jorgengrythe) <sub>&#64;jorgengrythe</sub> | **47** | 2 | <sub>Oslo, Norway</sub> |
+| 899 | [Henrik Andersen Sveinsson](https://github.com/henriasv) <sub>&#64;henriasv</sub> | **47** | 0 | <sub>Oslo</sub> |
+| 900 | [Radical](https://github.com/justradical) <sub>&#64;justradical</sub> | **46** | 64 | <sub>Norway</sub> |
+| 901 | [Peter Remøy Paulsen](https://github.com/petrepa) <sub>&#64;petrepa</sub> | **46** | 62 | <sub>Oslo</sub> |
+| 902 | [Petter Kraabøl](https://github.com/PetterKraabol) <sub>&#64;PetterKraabol</sub> | **46** | 18 | <sub>Oslo, Norway</sub> |
+| 903 | [Knut Øien](https://github.com/Gako358) <sub>&#64;Gako358</sub> | **46** | 0 | <sub>Norway</sub> |
+| 904 | [Ole Jørgen Brønner](https://github.com/olejorgenb) <sub>&#64;olejorgenb</sub> | **46** | 0 | <sub>Norway</sub> |
+| 905 | [Audun Halland](https://github.com/audunhalland) <sub>&#64;audunhalland</sub> | **45** | 0 | <sub>Oslo, Norway</sub> |
+| 906 | [Ola Lie](https://github.com/olalie) <sub>&#64;olalie</sub> | **45** | 0 | <sub>Mysen, Norway</sub> |
+| 907 | [Torleif Berger](https://github.com/Svish) <sub>&#64;Svish</sub> | **45** | 0 | <sub>Oslo, Norway</sub> |
+| 908 | [William Sørensen](https://github.com/Equilibris) <sub>&#64;Equilibris</sub> | **44** | 60 | <sub>Harstad, Norway</sub> |
+| 909 | [Rostislav Melkumyan](https://github.com/RostiMelk) <sub>&#64;RostiMelk</sub> | **43** | 50 | <sub>Norway</sub> |
+| 910 | [Alexander Tømmerås](https://github.com/flugg) <sub>&#64;flugg</sub> | **43** | 47 | <sub>Oslo, Norway</sub> |
+| 911 | [Berent Å. S. Lunde](https://github.com/Blunde1) <sub>&#64;Blunde1</sub> | **43** | 0 | <sub>Norway</sub> |
+| 912 | [Jacopo Colò](https://github.com/jacopocolo) <sub>&#64;jacopocolo</sub> | **43** | 0 | <sub>Oslo</sub> |
+| 913 | [Andreas Storesund Madsen](https://github.com/asmadsen) <sub>&#64;asmadsen</sub> | **42** | 72 | <sub>Oslo, Norway</sub> |
+| 914 | [Ole Martin Bjørndalen](https://github.com/olemb) <sub>&#64;olemb</sub> | **42** | 26 | <sub>Tromsø, Norway</sub> |
+| 915 | [Jørgen Grimnes](https://github.com/jorgenkg) <sub>&#64;jorgenkg</sub> | **42** | 17 | <sub>Oslo</sub> |
+| 916 | [Jon Eivind Stranden](https://github.com/joneivind) <sub>&#64;joneivind</sub> | **42** | 12 | <sub>Norway</sub> |
+| 917 | [Didrik Galteland](https://github.com/didriksg) <sub>&#64;didriksg</sub> | **42** | 0 | <sub>Oslo, Norway</sub> |
+| 918 | [Jonathan Camp](https://github.com/kung-foo) <sub>&#64;kung-foo</sub> | **41** | 79 | <sub>Oslo, Norway</sub> |
+| 919 | [Ståle Undheim](https://github.com/staale) <sub>&#64;staale</sub> | **41** | 47 | <sub>Sandnes, Norway</sub> |
+| 920 | [Nicolai Brand](https://github.com/LytixDev) <sub>&#64;LytixDev</sub> | **41** | 46 | <sub>Norway</sub> |
+| 921 | [JSOH](https://github.com/hackobi) <sub>&#64;hackobi</sub> | **41** | 25 | <sub>Oslo, Norway</sub> |
+| 922 | [Colin Dodd](https://github.com/csdodd) <sub>&#64;csdodd</sub> | **41** | 24 | <sub>Oslo</sub> |
+| 923 | [Jens Lystad](https://github.com/jenslys) <sub>&#64;jenslys</sub> | **41** | 0 | <sub>Norway</sub> |
+| 924 | [moli](https://github.com/murrayee) <sub>&#64;murrayee</sub> | **41** | 0 | <sub>挪威</sub> |
+| 925 | [Oliver Tomic](https://github.com/olivertomic) <sub>&#64;olivertomic</sub> | **41** | 0 | <sub>Ås, Norway</sub> |
+| 926 | [Prasad Ostwal](https://github.com/ostwalprasad) <sub>&#64;ostwalprasad</sub> | **41** | 0 | <sub>Oslo, Norway</sub> |
+| 927 | [Jon Grythe Stødle](https://github.com/jonstodle) <sub>&#64;jonstodle</sub> | **40** | 97 | <sub>Norway</sub> |
+| 928 | [Erik Vesteraas](https://github.com/evestera) <sub>&#64;evestera</sub> | **40** | 42 | <sub>Oslo, Norway</sub> |
+| 929 | [Vegard Øye](https://github.com/epsil) <sub>&#64;epsil</sub> | **40** | 26 | <sub>Norway</sub> |
+| 930 | [Sverre Skodje](https://github.com/sskodje) <sub>&#64;sskodje</sub> | **40** | 22 | <sub>Norway</sub> |
+| 931 | [Mark West](https://github.com/markwest1972) <sub>&#64;markwest1972</sub> | **40** | 17 | <sub>Oslo</sub> |
+| 932 | [Bjarne Grimstad](https://github.com/bgrimstad) <sub>&#64;bgrimstad</sub> | **40** | 11 | <sub>Norway</sub> |
+| 933 | [Jon Arthur Marrable](https://github.com/ArthurBarthur) <sub>&#64;ArthurBarthur</sub> | **40** | 4 | <sub>Oslo</sub> |
+| 934 | [Roman Isaikin](https://github.com/romixlab) <sub>&#64;romixlab</sub> | **40** | 0 | <sub>Oslo, Norway</sub> |
+| 935 | [Vegz78](https://github.com/Vegz78) <sub>&#64;Vegz78</sub> | **40** | 0 | <sub>Norway</sub> |
+| 936 | [Sanna Jammeh](https://github.com/sannajammeh) <sub>&#64;sannajammeh</sub> | **39** | 75 | <sub>Oslo, Norway</sub> |
+| 937 | [Matthias Mittner](https://github.com/ihrke) <sub>&#64;ihrke</sub> | **39** | 64 | <sub>Tromsø, Norway</sub> |
+| 938 | [Frode Nilsen](https://github.com/Nilzor) <sub>&#64;Nilzor</sub> | **39** | 64 | <sub>Oslo, Norway</sub> |
+| 939 | [Tallak Tveide](https://github.com/tallakt) <sub>&#64;tallakt</sub> | **39** | 63 | <sub>Kristiansand</sub> |
+| 940 | [William Killerud](https://github.com/wkillerud) <sub>&#64;wkillerud</sub> | **39** | 18 | <sub>Oslo, Norway</sub> |
+| 941 | [Fredrik Engstrand](https://github.com/Frewacom) <sub>&#64;Frewacom</sub> | **39** | 16 | <sub>Oslo, Norway</sub> |
+| 942 | [Pierre Lison](https://github.com/plison) <sub>&#64;plison</sub> | **39** | 12 | <sub>Oslo, Norway</sub> |
+| 943 | [Robin Kåveland](https://github.com/kaaveland) <sub>&#64;kaaveland</sub> | **39** | 0 | <sub>Trondheim, Norway</sub> |
+| 944 | [Tommy Miland](https://github.com/tmiland) <sub>&#64;tmiland</sub> | **38** | 159 | <sub>Norway</sub> |
+| 945 | [Robert Sasak](https://github.com/RobertSasak) <sub>&#64;RobertSasak</sub> | **38** | 88 | <sub>Norway</sub> |
+| 946 | [Inge Solvoll](https://github.com/ingesolvoll) <sub>&#64;ingesolvoll</sub> | **38** | 43 | <sub>Trondheim, Norway</sub> |
+| 947 | [Pål Ruud](https://github.com/ruudud) <sub>&#64;ruudud</sub> | **38** | 37 | <sub>Oslo, Norway</sub> |
+| 948 | [Bjørn Mork](https://github.com/bmork) <sub>&#64;bmork</sub> | **38** | 32 | <sub>Oslo, Norway</sub> |
+| 949 | [timss](https://github.com/timss) <sub>&#64;timss</sub> | **38** | 23 | <sub>Norway</sub> |
+| 950 | [Victor Jørgensen](https://github.com/vicjor) <sub>&#64;vicjor</sub> | **38** | 22 | <sub>Oslo</sub> |
+| 951 | [Ketil Moland Olsen](https://github.com/ketilmo) <sub>&#64;ketilmo</sub> | **38** | 19 | <sub>Bergen, Norway</sub> |
+| 952 | [Rodion](https://github.com/majorkik) <sub>&#64;majorkik</sub> | **38** | 15 | <sub>Norway, Oslo</sub> |
+| 953 | [Greger Teigre Wedel](https://github.com/gregertw) <sub>&#64;gregertw</sub> | **38** | 14 | <sub>Oslo, Norway</sub> |
+| 954 | [Thomas Holtvedt](https://github.com/Thomas-Holtvedt) <sub>&#64;Thomas-Holtvedt</sub> | **38** | 10 | <sub>Oslo, Norway</sub> |
+| 955 | [Henning Jensen](https://github.com/henningjensen) <sub>&#64;henningjensen</sub> | **38** | 0 | <sub>Gvarv, Norway</sub> |
+| 956 | [Per Ivar Nerseth](https://github.com/perivar) <sub>&#64;perivar</sub> | **38** | 0 | <sub>Sandnes, Norway</sub> |
+| 957 | [Ronnie André Bjørvik Sletta](https://github.com/rsletta) <sub>&#64;rsletta</sub> | **37** | 35 | <sub>Norway</sub> |
+| 958 | [Henrik Lied](https://github.com/henriklied) <sub>&#64;henriklied</sub> | **37** | 24 | <sub>Norway</sub> |
+| 959 | [Kim Røen](https://github.com/kimroen) <sub>&#64;kimroen</sub> | **37** | 0 | <sub>Bergen, Norway</sub> |
+| 960 | [Sondre Eikanger Kvalø](https://github.com/zapodot) <sub>&#64;zapodot</sub> | **37** | 0 | <sub>Bergen, Norway</sub> |
+| 961 | [Karl O](https://github.com/karl-run) <sub>&#64;karl-run</sub> | **36** | 80 | <sub>Norway</sub> |
+| 962 | [Olivier Cloux](https://github.com/Battleman) <sub>&#64;Battleman</sub> | **36** | 47 | <sub>Norway</sub> |
+| 963 | [David Bezemer](https://github.com/DBezemer) <sub>&#64;DBezemer</sub> | **36** | 47 | <sub>Bodø, Norway</sub> |
+| 964 | [Jabir Ali Ouassou](https://github.com/jabirali) <sub>&#64;jabirali</sub> | **36** | 17 | <sub>Haugesund, Norway</sub> |
+| 965 | [Stephane](https://github.com/stephane-vanraes) <sub>&#64;stephane-vanraes</sub> | **36** | 15 | <sub>Bergen (Norway)</sub> |
+| 966 | [Tormod Lea](https://github.com/tormoder) <sub>&#64;tormoder</sub> | **36** | 8 | <sub>Norway</sub> |
+| 967 | [Luigi Tommaso Luppino](https://github.com/llu025) <sub>&#64;llu025</sub> | **36** | 2 | <sub>Oslo</sub> |
+| 968 | [Eren Aydin](https://github.com/nidaynere) <sub>&#64;nidaynere</sub> | **36** | 0 | <sub>Oslo</sub> |
+| 969 | [Gustav Eikaas](https://github.com/GustavEikaas) <sub>&#64;GustavEikaas</sub> | **35** | 45 | <sub>Norway</sub> |
+| 970 | [Per](https://github.com/Pitmairen) <sub>&#64;Pitmairen</sub> | **35** | 26 | <sub>Norway</sub> |
+| 971 | [Twig](https://github.com/JustTemmie) <sub>&#64;JustTemmie</sub> | **35** | 16 | <sub>Norway</sub> |
+| 972 | [Roman Sirokov](https://github.com/MrLightful) <sub>&#64;MrLightful</sub> | **35** | 15 | <sub>Haugesund, Norway</sub> |
+| 973 | [Ole Fredrik Borgundvåg Berg](https://github.com/OleFredrik1) <sub>&#64;OleFredrik1</sub> | **35** | 10 | <sub>Trondheim</sub> |
+| 974 | [Sander Struijk](https://github.com/furier) <sub>&#64;furier</sub> | **35** | 9 | <sub>Norway, Sandnes</sub> |
+| 975 | [Pål Fossmo](https://github.com/fossmo) <sub>&#64;fossmo</sub> | **35** | 0 | <sub>Norway</sub> |
+| 976 | [John H. Mitander](https://github.com/John0n1) <sub>&#64;John0n1</sub> | **35** | 0 | <sub>Norway</sub> |
+| 977 | [Nico Reissmann](https://github.com/phate) <sub>&#64;phate</sub> | **35** | 0 | <sub>Trondheim</sub> |
+| 978 | [Kim A. Betti](https://github.com/kimble) <sub>&#64;kimble</sub> | **34** | 58 | <sub>Oslo, Norway</sub> |
+| 979 | [Martin Gammelsæter](https://github.com/martingms) <sub>&#64;martingms</sub> | **34** | 43 | <sub>Oslo, Norway</sub> |
+| 980 | [Øyvind Robertsen](https://github.com/oyvindrobertsen) <sub>&#64;oyvindrobertsen</sub> | **34** | 35 | <sub>Oslo, Norway</sub> |
+| 981 | [Marius Lindvall](https://github.com/bilde2910) <sub>&#64;bilde2910</sub> | **34** | 30 | <sub>Norway</sub> |
+| 982 | [Ben Tomlin](https://github.com/benct) <sub>&#64;benct</sub> | **34** | 25 | <sub>Oslo, Norway</sub> |
+| 983 | [Christopher Dyken](https://github.com/cdyk) <sub>&#64;cdyk</sub> | **34** | 25 | <sub>Oslo, Norway</sub> |
+| 984 | [Tor Morten Jensen](https://github.com/tormjens) <sub>&#64;tormjens</sub> | **33** | 94 | <sub>Norway</sub> |
+| 985 | [Kim Eik](https://github.com/netbrain) <sub>&#64;netbrain</sub> | **33** | 78 | <sub>Norway</sub> |
+| 986 | [Daniel Rufus Kaldheim](https://github.com/danielkaldheim) <sub>&#64;danielkaldheim</sub> | **33** | 56 | <sub>Haugesund, Norway</sub> |
+| 987 | [Laurent Zogaj](https://github.com/26zl) <sub>&#64;26zl</sub> | **33** | 55 | <sub>Norway</sub> |
+| 988 | [Tore Anderson](https://github.com/toreanderson) <sub>&#64;toreanderson</sub> | **33** | 25 | <sub>Oslo, Norway</sub> |
+| 989 | [Ole Fredrik Skudsvik](https://github.com/olesku) <sub>&#64;olesku</sub> | **33** | 0 | <sub>Oslo, Norway</sub> |
+| 990 | [Remi Nyborg](https://github.com/reminyborg) <sub>&#64;reminyborg</sub> | **33** | 0 | <sub>Norway</sub> |
+| 991 | [Sachin DN](https://github.com/sachugowda) <sub>&#64;sachugowda</sub> | **33** | 0 | <sub>Trondheim</sub> |
+| 992 | [Shubham Singh](https://github.com/shubhsk88) <sub>&#64;shubhsk88</sub> | **33** | 0 | <sub>Oslo</sub> |
+| 993 | [Morten Punnerud-Engelstad](https://github.com/punnerud) <sub>&#64;punnerud</sub> | **32** | 101 | <sub>Oslo</sub> |
+| 994 | [Andreas Misje](https://github.com/misje) <sub>&#64;misje</sub> | **32** | 28 | <sub>Trondheim</sub> |
+| 995 | [Rovin Bhandari](https://github.com/rovinbhandari) <sub>&#64;rovinbhandari</sub> | **32** | 24 | <sub>Oslo, Norway</sub> |
+| 996 | [Kristian Klomsten Skordal](https://github.com/skordal) <sub>&#64;skordal</sub> | **32** | 19 | <sub>Birkeland, Norway</sub> |
+| 997 | [Thomas Lindstrøm](https://github.com/thomaslindstrom) <sub>&#64;thomaslindstrom</sub> | **32** | 17 | <sub>Norway</sub> |
+| 998 | [Daniel Groos](https://github.com/daniegr) <sub>&#64;daniegr</sub> | **32** | 16 | <sub>Arendal, Norway</sub> |
+| 999 | [Gurvinder Singh](https://github.com/gurvindersingh) <sub>&#64;gurvindersingh</sub> | **32** | 0 | <sub>Trondheim, Norway</sub> |
+| 1000 | [Jonas Karlsson](https://github.com/karjonas) <sub>&#64;karjonas</sub> | **32** | 0 | <sub>Oslo</sub> |
 
 </details>
 
@@ -1666,9 +1666,9 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Oslo | 419 | ████████ | #1 <a href="https://github.com/jonhoo">&#64;jonhoo</a> |
-| Trondheim | 87 | █▋ | #22 <a href="https://github.com/yohanesnuwara">&#64;yohanesnuwara</a> |
-| Bergen | 44 | ▉ | #28 <a href="https://github.com/kwinkunks">&#64;kwinkunks</a> |
+| Oslo | 418 | ████████ | #1 <a href="https://github.com/jonhoo">&#64;jonhoo</a> |
+| Trondheim | 88 | █▋ | #22 <a href="https://github.com/yohanesnuwara">&#64;yohanesnuwara</a> |
+| Bergen | 45 | ▉ | #28 <a href="https://github.com/kwinkunks">&#64;kwinkunks</a> |
 | Stavanger | 19 | ▍ | #9 <a href="https://github.com/oleavr">&#64;oleavr</a> |
 | Tromsø | 18 | ▍ | #104 <a href="https://github.com/bast">&#64;bast</a> |
 | Drammen | 7 | ▏ | #90 <a href="https://github.com/notro">&#64;notro</a> |
@@ -1678,7 +1678,7 @@
 | Sandefjord | 3 | ▏ | #242 <a href="https://github.com/fespinoza">&#64;fespinoza</a> |
 | Ålesund | 3 | ▏ | #276 <a href="https://github.com/eirikb">&#64;eirikb</a> |
 | Kristiansand | 3 | ▏ | #434 <a href="https://github.com/roshanrajaratnam">&#64;roshanrajaratnam</a> |
-| Haugesund | 3 | ▏ | #960 <a href="https://github.com/jabirali">&#64;jabirali</a> |
+| Haugesund | 3 | ▏ | #964 <a href="https://github.com/jabirali">&#64;jabirali</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,307 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 1,308 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

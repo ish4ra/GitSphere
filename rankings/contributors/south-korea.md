@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>151</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;420k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>151</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;420k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KR.json">JSON</a>
 
 </div>
 
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/JAICHANGPARK"><img src="https://avatars.githubusercontent.com/u/19484515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JAICHANGPARK"><b>Dreamwalker</b></a><br><sub>&#64;JAICHANGPARK · 545 followers</sub></td>
+<td><a href="https://github.com/JAICHANGPARK"><img src="https://avatars.githubusercontent.com/u/19484515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JAICHANGPARK"><b>Dreamwalker</b></a><br><sub>&#64;JAICHANGPARK · 546 followers</sub></td>
 <td align="right"><b>10,013</b></td>
 <td align="right">9,902</td>
 <td align="right">35</td>
@@ -242,21 +242,21 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/moreal"><img src="https://avatars.githubusercontent.com/u/26626194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moreal"><b>Lee Dogeon</b></a><br><sub>&#64;moreal · 243 followers</sub></td>
+<td align="right"><b>4,218</b></td>
+<td align="right">3,839</td>
+<td align="right">238</td>
+<td align="right">41</td>
+<td align="right">54</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/onjsdnjs"><img src="https://avatars.githubusercontent.com/u/2585275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onjsdnjs"><b>Soowon Jung</b></a><br><sub>&#64;onjsdnjs · 335 followers</sub></td>
 <td align="right"><b>4,003</b></td>
 <td align="right">3,985</td>
 <td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/moreal"><img src="https://avatars.githubusercontent.com/u/26626194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moreal"><b>Lee Dogeon</b></a><br><sub>&#64;moreal · 244 followers</sub></td>
-<td align="right"><b>3,851</b></td>
-<td align="right">3,473</td>
-<td align="right">238</td>
-<td align="right">41</td>
-<td align="right">53</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/disjukr"><img src="https://avatars.githubusercontent.com/u/690661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/disjukr"><b>JongChan Choi (Rieul)</b></a><br><sub>&#64;disjukr · 519 followers</sub></td>
+<td><a href="https://github.com/disjukr"><img src="https://avatars.githubusercontent.com/u/690661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/disjukr"><b>JongChan Choi (Rieul)</b></a><br><sub>&#64;disjukr · 517 followers</sub></td>
 <td align="right"><b>1,725</b></td>
 <td align="right">1,367</td>
 <td align="right">220</td>
@@ -692,7 +692,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/Arc-Jung"><img src="https://avatars.githubusercontent.com/u/43470915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arc-Jung"><b>Arc-Jung</b></a><br><sub>&#64;Arc-Jung · 441 followers</sub></td>
+<td><a href="https://github.com/Arc-Jung"><img src="https://avatars.githubusercontent.com/u/43470915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arc-Jung"><b>Arc-Jung</b></a><br><sub>&#64;Arc-Jung · 440 followers</sub></td>
 <td align="right"><b>415</b></td>
 <td align="right">304</td>
 <td align="right">99</td>
@@ -737,7 +737,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/rhiokim"><img src="https://avatars.githubusercontent.com/u/145777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhiokim"><b>Rhio Kim</b></a><br><sub>&#64;rhiokim · 441 followers</sub></td>
+<td><a href="https://github.com/rhiokim"><img src="https://avatars.githubusercontent.com/u/145777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhiokim"><b>Rhio Kim</b></a><br><sub>&#64;rhiokim · 440 followers</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">320</td>
 <td align="right">34</td>

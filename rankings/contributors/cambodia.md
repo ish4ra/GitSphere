@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KH.json">JSON</a>
 
 </div>
 
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/cbrunnkvist"><img src="https://avatars.githubusercontent.com/u/34006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cbrunnkvist"><b>Conny Brunnkvist</b></a><br><sub>&#64;cbrunnkvist · 60 followers</sub></td>
-<td align="right"><b>2,984</b></td>
-<td align="right">2,850</td>
-<td align="right">54</td>
+<td align="right"><b>2,967</b></td>
+<td align="right">2,834</td>
+<td align="right">52</td>
 <td align="right">3</td>
-<td align="right">40</td>
+<td align="right">41</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -422,6 +422,15 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/it-chhaya"><img src="https://avatars.githubusercontent.com/u/52463584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/it-chhaya"><b>Chan Chhaya</b></a><br><sub>&#64;it-chhaya · 120 followers</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">215</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/hornsovisal"><img src="https://avatars.githubusercontent.com/u/199458420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hornsovisal"><b>Horn Sovisal</b></a><br><sub>&#64;hornsovisal · 0 followers</sub></td>
 <td align="right"><b>239</b></td>
 <td align="right">210</td>
@@ -430,22 +439,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/SARONCHAIRIN"><img src="https://avatars.githubusercontent.com/u/252881669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SARONCHAIRIN"><b>CHHAIRIN</b></a><br><sub>&#64;SARONCHAIRIN · 4 followers</sub></td>
 <td align="right"><b>239</b></td>
 <td align="right">205</td>
 <td align="right">19</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/it-chhaya"><img src="https://avatars.githubusercontent.com/u/52463584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/it-chhaya"><b>Chan Chhaya</b></a><br><sub>&#64;it-chhaya · 120 followers</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">198</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -1028,7 +1028,7 @@
 | 🥈 | [Rathanak Phan](https://github.com/Rathanak-Phan) <sub>&#64;Rathanak-Phan</sub> | **125** | #11 |
 | 🥉 | [Tun Cham Roeun](https://github.com/tunchamroeun) <sub>&#64;tunchamroeun</sub> | **49** | #28 |
 | 4 | [Mengsreang Chhoeung](https://github.com/Mengsreang-Chhoeung) <sub>&#64;Mengsreang-Chhoeung</sub> | **45** | #35 |
-| 5 | [Conny Brunnkvist](https://github.com/cbrunnkvist) <sub>&#64;cbrunnkvist</sub> | **40** | #2 |
+| 5 | [Conny Brunnkvist](https://github.com/cbrunnkvist) <sub>&#64;cbrunnkvist</sub> | **41** | #2 |
 | 6 | [Thea Choem](https://github.com/theachoem) <sub>&#64;theachoem</sub> | **34** | #20 |
 | 7 | [Niq Dudfield](https://github.com/sublimator) <sub>&#64;sublimator</sub> | **24** | #4 |
 | 8 | [Virak](https://github.com/viirak) <sub>&#64;viirak</sub> | **17** | #18 |

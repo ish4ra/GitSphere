@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>137</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;126k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>137</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;126k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RU.json">JSON</a>
 
 </div>
 
@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/floatdrop"><img src="https://avatars.githubusercontent.com/u/365089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/floatdrop"><b>Vsevolod Strukchinsky</b></a><br><sub>&#64;floatdrop · 528 followers</sub></td>
+<td><a href="https://github.com/floatdrop"><img src="https://avatars.githubusercontent.com/u/365089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/floatdrop"><b>Vsevolod Strukchinsky</b></a><br><sub>&#64;floatdrop · 527 followers</sub></td>
 <td align="right"><b>5,001</b></td>
 <td align="right">3,772</td>
 <td align="right">976</td>
@@ -494,7 +494,7 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/Domaman202"><img src="https://avatars.githubusercontent.com/u/51743763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Domaman202"><b>DomamaN202</b></a><br><sub>&#64;Domaman202 · 576 followers</sub></td>
+<td><a href="https://github.com/Domaman202"><img src="https://avatars.githubusercontent.com/u/51743763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Domaman202"><b>DomamaN202</b></a><br><sub>&#64;Domaman202 · 574 followers</sub></td>
 <td align="right"><b>349</b></td>
 <td align="right">307</td>
 <td align="right">8</td>
@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/Quarx2k"><img src="https://avatars.githubusercontent.com/u/508314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Quarx2k"><b>Nickolai Semendiaev</b></a><br><sub>&#64;Quarx2k · 534 followers</sub></td>
+<td><a href="https://github.com/Quarx2k"><img src="https://avatars.githubusercontent.com/u/508314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Quarx2k"><b>Nickolai Semendiaev</b></a><br><sub>&#64;Quarx2k · 533 followers</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">195</td>
 <td align="right">1</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/Sts0mrg0"><img src="https://avatars.githubusercontent.com/u/18229032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sts0mrg0"><b>John Silver</b></a><br><sub>&#64;Sts0mrg0 · 146 followers</sub></td>
+<td><a href="https://github.com/Sts0mrg0"><img src="https://avatars.githubusercontent.com/u/18229032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sts0mrg0"><b>John Silver</b></a><br><sub>&#64;Sts0mrg0 · 145 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -854,7 +854,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/bravekirty"><img src="https://avatars.githubusercontent.com/u/120595999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bravekirty"><b>Kirill Tarasov</b></a><br><sub>&#64;bravekirty · 588 followers</sub></td>
+<td><a href="https://github.com/bravekirty"><img src="https://avatars.githubusercontent.com/u/120595999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bravekirty"><b>Kirill Tarasov</b></a><br><sub>&#64;bravekirty · 591 followers</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">72</td>
 <td align="right">0</td>
@@ -1034,7 +1034,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 157 of 1,334 discovered developers (1,177 awaiting measurement).
+- **Measured:** 157 of 1,335 discovered developers (1,178 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 200 in round 1.

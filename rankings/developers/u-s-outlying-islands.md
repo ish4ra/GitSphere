@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../u-s-outlying-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 8</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 16</sub> | <a href="../contributors/u-s-outlying-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 3</sub></a> |
+| <a href="../u-s-outlying-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 7</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 16</sub> | <a href="../contributors/u-s-outlying-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 3</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;103 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;103 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UM.json">JSON</a>
 
 </div>
 

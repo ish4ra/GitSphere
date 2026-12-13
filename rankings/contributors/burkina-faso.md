@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>162</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>162</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BF.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/spwoodcock"><img src="https://avatars.githubusercontent.com/u/78538841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spwoodcock"><b>Sam</b></a><br><sub>&#64;spwoodcock · 68 followers</sub></td>
-<td align="right"><b>3,834</b></td>
-<td align="right">3,152</td>
-<td align="right">170</td>
-<td align="right">175</td>
-<td align="right">295</td>
+<td align="right"><b>3,963</b></td>
+<td align="right">3,265</td>
+<td align="right">191</td>
+<td align="right">171</td>
+<td align="right">292</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -1008,8 +1008,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Eliezer Traore](https://github.com/traoreera) <sub>&#64;traoreera</sub> | **385** | #4 |
 | 🥈 | [Ragnang-Newende Yanis Axel DABO](https://github.com/Y4NN777) <sub>&#64;Y4NN777</sub> | **315** | #2 |
-| 🥉 | [Azaël Wend-panga SAWADOGO](https://github.com/NICE-DEV226) <sub>&#64;NICE-DEV226</sub> | **191** | #9 |
-| 4 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **170** | #1 |
+| 🥉 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **191** | #1 |
+| 4 | [Azaël Wend-panga SAWADOGO](https://github.com/NICE-DEV226) <sub>&#64;NICE-DEV226</sub> | **191** | #9 |
 | 5 | [PARE Mibienpan Joseph](https://github.com/mibienpanjoe) <sub>&#64;mibienpanjoe</sub> | **90** | #5 |
 | 6 | [koanda chekib](https://github.com/jomvick) <sub>&#64;jomvick</sub> | **68** | #10 |
 | 7 | [Shadow](https://github.com/ezekielncm) <sub>&#64;ezekielncm</sub> | **66** | #23 |
@@ -1024,7 +1024,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **175** | #1 |
+| 🥇 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **171** | #1 |
 | 🥈 | [Dalyo Sid Ousmane OURBA](https://github.com/dalyo) <sub>&#64;dalyo</sub> | **32** | #90 |
 | 🥉 | [Azaël Wend-panga SAWADOGO](https://github.com/NICE-DEV226) <sub>&#64;NICE-DEV226</sub> | **21** | #9 |
 | 4 | [Ragnang-Newende Yanis Axel DABO](https://github.com/Y4NN777) <sub>&#64;Y4NN777</sub> | **15** | #2 |
@@ -1042,7 +1042,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **295** | #1 |
+| 🥇 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **292** | #1 |
 | 🥈 | [Enokdev](https://github.com/tky0065) <sub>&#64;tky0065</sub> | **131** | #3 |
 | 🥉 | [Eliezer Traore](https://github.com/traoreera) <sub>&#64;traoreera</sub> | **88** | #4 |
 | 4 | [Ragnang-Newende Yanis Axel DABO](https://github.com/Y4NN777) <sub>&#64;Y4NN777</sub> | **85** | #2 |
@@ -1062,7 +1062,7 @@
 - **Measured:** 185 of 713 discovered developers (528 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 19 of 115 in round 1.
+- **Location discovery:** term 22 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

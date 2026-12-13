@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 985</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 144</sub> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 986</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 144</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,11 +144,11 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/ei-grad"><img src="https://avatars.githubusercontent.com/u/78607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ei-grad"><b>Andrew Grigorev</b></a><br><sub>&#64;ei-grad · 126 followers</sub></td>
-<td align="right"><b>1,255</b></td>
+<td align="right"><b>1,249</b></td>
 <td align="right">1,127</td>
-<td align="right">62</td>
+<td align="right">57</td>
 <td align="right">1</td>
-<td align="right">42</td>
+<td align="right">41</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/zakirullin"><img src="https://avatars.githubusercontent.com/u/3357383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakirullin"><b>Artem Zakirullin</b></a><br><sub>&#64;zakirullin · 575 followers</sub></td>
+<td><a href="https://github.com/zakirullin"><img src="https://avatars.githubusercontent.com/u/3357383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakirullin"><b>Artem Zakirullin</b></a><br><sub>&#64;zakirullin · 574 followers</sub></td>
 <td align="right"><b>1,076</b></td>
 <td align="right">1,074</td>
 <td align="right">0</td>
@@ -1027,7 +1027,7 @@
 | 🥇 | [Waqas Ahmed](https://github.com/wakqasahmed) <sub>&#64;wakqasahmed</sub> | **560** | #7 |
 | 🥈 | [Alexander Lisachenko](https://github.com/lisachenko) <sub>&#64;lisachenko</sub> | **426** | #8 |
 | 🥉 | [Dieter Plaetinck](https://github.com/Dieterbe) <sub>&#64;Dieterbe</sub> | **84** | #31 |
-| 4 | [Andrew Grigorev](https://github.com/ei-grad) <sub>&#64;ei-grad</sub> | **42** | #14 |
+| 4 | [Andrew Grigorev](https://github.com/ei-grad) <sub>&#64;ei-grad</sub> | **41** | #14 |
 | 5 | [Thomas Hansen](https://github.com/polterguy) <sub>&#64;polterguy</sub> | **33** | #10 |
 | 6 | [Firdevs Akbayır](https://github.com/lyushher) <sub>&#64;lyushher</sub> | **21** | #54 |
 | 7 | [Sergey Yakovlev](https://github.com/selfuryon) <sub>&#64;selfuryon</sub> | **20** | #17 |
@@ -1041,7 +1041,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 183 of 985 discovered developers (802 awaiting measurement).
+- **Measured:** 183 of 986 discovered developers (803 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 105 in round 1.

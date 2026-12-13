@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;230k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;230k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TN.json">JSON</a>
 
 </div>
 
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl · 3,207 followers</sub></td>
+<td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl · 3,206 followers</sub></td>
 <td align="right"><b>335</b></td>
 <td align="right">291</td>
 <td align="right">42</td>
@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/01JAMIL"><img src="https://avatars.githubusercontent.com/u/82522763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/01JAMIL"><b>Jamil Ben Brahim</b></a><br><sub>&#64;01JAMIL · 467 followers</sub></td>
+<td><a href="https://github.com/01JAMIL"><img src="https://avatars.githubusercontent.com/u/82522763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/01JAMIL"><b>Jamil Ben Brahim</b></a><br><sub>&#64;01JAMIL · 465 followers</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">217</td>
 <td align="right">34</td>
@@ -665,7 +665,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/zied-snoussi"><img src="https://avatars.githubusercontent.com/u/74665047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zied-snoussi"><b>Zied Snoussi</b></a><br><sub>&#64;zied-snoussi · 502 followers</sub></td>
+<td><a href="https://github.com/zied-snoussi"><img src="https://avatars.githubusercontent.com/u/74665047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zied-snoussi"><b>Zied Snoussi</b></a><br><sub>&#64;zied-snoussi · 501 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">51</td>
 <td align="right">0</td>
@@ -1021,7 +1021,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 150 of 1,044 discovered developers (894 awaiting measurement).
+- **Measured:** 150 of 1,047 discovered developers (897 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 896</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 115</sub> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 897</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 115</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/bodrovis"><img src="https://avatars.githubusercontent.com/u/646942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bodrovis"><b>Elijah S. Krukowski</b></a><br><sub>&#64;bodrovis · 533 followers</sub></td>
+<td><a href="https://github.com/bodrovis"><img src="https://avatars.githubusercontent.com/u/646942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bodrovis"><b>Elijah S. Krukowski</b></a><br><sub>&#64;bodrovis · 532 followers</sub></td>
 <td align="right"><b>1,238</b></td>
 <td align="right">1,195</td>
 <td align="right">27</td>
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/wonderwhy-er"><img src="https://avatars.githubusercontent.com/u/1150639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wonderwhy-er"><b>Eduard Ruzga</b></a><br><sub>&#64;wonderwhy-er · 491 followers</sub></td>
+<td><a href="https://github.com/wonderwhy-er"><img src="https://avatars.githubusercontent.com/u/1150639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wonderwhy-er"><b>Eduard Ruzga</b></a><br><sub>&#64;wonderwhy-er · 493 followers</sub></td>
 <td align="right"><b>638</b></td>
 <td align="right">507</td>
 <td align="right">97</td>
@@ -845,7 +845,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/darjaorlova"><img src="https://avatars.githubusercontent.com/u/31982778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darjaorlova"><b>Darja Orlova</b></a><br><sub>&#64;darjaorlova · 488 followers</sub></td>
+<td><a href="https://github.com/darjaorlova"><img src="https://avatars.githubusercontent.com/u/31982778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darjaorlova"><b>Darja Orlova</b></a><br><sub>&#64;darjaorlova · 487 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td align="right">2</td>
@@ -1012,7 +1012,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 166 of 896 discovered developers (730 awaiting measurement).
+- **Measured:** 166 of 897 discovered developers (731 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 136 in round 1.

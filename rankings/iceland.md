@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 966</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 967</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/darrikonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darrikonn/td-cli"><b>darrikonn/td-cli</b></a><br><sub>A todo command line todo manager ✔️</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">10</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/borgar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borgar/textile-js"><b>borgar/textile-js</b></a><br><sub>A fully featured Textile parser in JavaScript</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">48</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/darrikonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darrikonn/td-cli"><b>darrikonn/td-cli</b></a><br><sub>A todo command line todo manager ✔️</sub></td>
-<td align="right"><b>215</b></td>
-<td align="right">10</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/Apakottur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Apakottur/unref"><b>Apakottur/unref</b></a><br><sub>An extremely fast Python dead code finder, written in Rust.</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">5</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/thordursk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thordursk/gauge-ui"><b>thordursk/gauge-ui</b></a><br><sub>Composable SVG gauges for React, distributed as a shadcn registry.</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/SHsuperCM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHsuperCM/CITResewn"><b>SHsuperCM/CITResewn</b></a> <sub>archived</sub><br><sub>Fabric implementation of mcpatcher&#39;s cit</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">143</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/hjalti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hjalti/mossum"><b>hjalti/mossum</b></a><br><sub>Moss summarizer</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/NoOfficeLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoOfficeLabs/how-to-work-remotely"><b>NoOfficeLabs/how-to-work-remotely</b></a><br><sub>A list of companies or job boards advertising Remote Jobs.</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">10</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/DahnJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DahnJ/EO-jobs"><b>DahnJ/EO-jobs</b></a><br><sub>🛰️ List of earth observation companies and job sites</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">15</td>
-<td>Haskell</td>
 </tr>
 </tbody>
 </table>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>27 languages</b> — led by JavaScript (17 repositories)</summary>
+<summary><b>26 languages</b> — led by JavaScript (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -744,9 +744,9 @@
 | C++ | 4 | █▉ | 1.5k | #33 <a href="https://github.com/SuprDewd/CompetitiveProgramming">SuprDewd/CompetitiveProgramming</a> |
 | Clojure | 3 | █▍ | 8.2k | #3 <a href="https://github.com/technomancy/leiningen">technomancy/leiningen</a> |
 | HTML | 3 | █▍ | 1.4k | #31 <a href="https://github.com/jh3y/driveway">jh3y/driveway</a> |
+| Rust | 3 | █▍ | 720 | #56 <a href="https://github.com/swlkr/ryde">swlkr/ryde</a> |
 | Kotlin | 2 | █ | 4.3k | #5 <a href="https://github.com/EhViewer-NekoInverter/EhViewer">EhViewer-NekoInverter/EhViewer</a> |
 | C | 2 | █ | 2.8k | #11 <a href="https://github.com/HermannBjorgvin/Clawdmeter">HermannBjorgvin/Clawdmeter</a> |
-| Rust | 2 | █ | 523 | #56 <a href="https://github.com/swlkr/ryde">swlkr/ryde</a> |
 | Java | 2 | █ | 426 | #79 <a href="https://github.com/penguin-statistics/backend">penguin-statistics/backend</a> |
 | SCSS | 1 | ▌ | 1.8k | #13 <a href="https://github.com/jh3y/whirl">jh3y/whirl</a> |
 | TeX | 1 | ▌ | 922 | #21 <a href="https://github.com/SuprDewd/T-414-AFLV">SuprDewd/T-414-AFLV</a> |
@@ -758,7 +758,6 @@
 | Jupyter Notebook | 1 | ▌ | 223 | #82 <a href="https://github.com/DahnJ/H3-Pandas">DahnJ/H3-Pandas</a> |
 | OCaml | 1 | ▌ | 215 | #88 <a href="https://github.com/technomancy/grenchman">technomancy/grenchman</a> |
 | Perl | 1 | ▌ | 201 | #94 <a href="https://github.com/linenoise/asemica">linenoise/asemica</a> |
-| Haskell | 1 | ▌ | 189 | #100 <a href="https://github.com/DahnJ/EO-jobs">DahnJ/EO-jobs</a> |
 
 </details>
 
@@ -767,8 +766,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 189 stars; 150 attributed candidates are tracked.
-- 132 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 192 stars; 150 attributed candidates are tracked.
+- 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

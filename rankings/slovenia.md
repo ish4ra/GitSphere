@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/Vaskivskyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vaskivskyi/ha-asusrouter"><b>Vaskivskyi/ha-asusrouter</b></a><br><sub>Monitor and control your AsusWRT-powered router from Home Assistant</sub></td>
 <td align="right"><b>269</b></td>
-<td align="right">33</td>
+<td align="right">32</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/cufarvid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cufarvid/lazy-idea"><b>cufarvid/lazy-idea</b></a><br><sub>LazyVim key mappings for JetBrains IDEs. Making IdeaVim feel like home.</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">30</td>
 <td>Vim Script</td>
 </tr>
@@ -675,24 +675,24 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/tfourj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfourj/Palladium"><b>tfourj/Palladium</b></a><br><sub>iOS Media downloader app based on YT-DLP</sub></td>
+<td align="right"><b>233</b></td>
+<td align="right">12</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/litera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/litera/jquery-scrollintoview"><b>litera/jquery-scrollintoview</b></a><br><sub>Animated scroll into view jQuery plugin</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">132</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Jinjinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jinjinov/Ididit"><b>Jinjinov/Ididit</b></a><br><sub>C# .NET 7 Blazor habit tracker application. Works on Web, Windows, Linux, Android, iOS and macOS.</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">26</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/tfourj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfourj/Palladium"><b>tfourj/Palladium</b></a><br><sub>iOS Media downloader app based on YT-DLP</sub></td>
-<td align="right"><b>232</b></td>
-<td align="right">12</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -753,8 +753,8 @@
 | Pascal | 1 | ▍ | 515 | #49 <a href="https://github.com/gabr42/OmniThreadLibrary">gabr42/OmniThreadLibrary</a> |
 | TeX | 1 | ▍ | 317 | #65 <a href="https://github.com/andrejbauer/homotopy-type-theory-course">andrejbauer/homotopy-type-theory-course</a> |
 | Nix | 1 | ▍ | 295 | #71 <a href="https://github.com/xtruder/kubenix">xtruder/kubenix</a> |
-| Vim Script | 1 | ▍ | 236 | #91 <a href="https://github.com/cufarvid/lazy-idea">cufarvid/lazy-idea</a> |
-| HTML | 1 | ▍ | 232 | #94 <a href="https://github.com/litera/jquery-scrollintoview">litera/jquery-scrollintoview</a> |
+| Vim Script | 1 | ▍ | 237 | #91 <a href="https://github.com/cufarvid/lazy-idea">cufarvid/lazy-idea</a> |
+| HTML | 1 | ▍ | 232 | #95 <a href="https://github.com/litera/jquery-scrollintoview">litera/jquery-scrollintoview</a> |
 | Dart | 1 | ▍ | 229 | #98 <a href="https://github.com/zbejas/portarius">zbejas/portarius</a> |
 
 </details>
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 227 stars; 150 attributed candidates are tracked.
-- 107 multi-repository owners are queued for expansion.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

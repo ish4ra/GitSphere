@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>73</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>73</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SR.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/rafageist"><img src="https://avatars.githubusercontent.com/u/25892480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafageist"><b>Rafa Rodríguez</b></a><br><sub>&#64;rafageist · 27 followers</sub></td>
-<td align="right"><b>28,526</b></td>
-<td align="right">26,433</td>
-<td align="right">1,793</td>
-<td align="right">0</td>
-<td align="right">299</td>
+<td align="right"><b>33,858</b></td>
+<td align="right">29,894</td>
+<td align="right">3,583</td>
+<td align="right">11</td>
+<td align="right">369</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -691,7 +691,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **1,793** | #1 |
+| 🥇 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **3,583** | #1 |
 | 🥈 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **122** | #2 |
 | 🥉 | [Maya Parbhoe](https://github.com/MeABzZz) <sub>&#64;MeABzZz</sub> | **59** | #11 |
 | 4 | [Mitchel](https://github.com/pawiromitchel) <sub>&#64;pawiromitchel</sub> | **32** | #8 |
@@ -709,12 +709,13 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **2** | #2 |
-| 🥈 | [Mitchel](https://github.com/pawiromitchel) <sub>&#64;pawiromitchel</sub> | **2** | #8 |
-| 🥉 | [Kenny Hoft](https://github.com/Beefy-py) <sub>&#64;Beefy-py</sub> | **1** | #18 |
-| 4 | [DeviousSiddy](https://github.com/DeviousSiddy) <sub>&#64;DeviousSiddy</sub> | **1** | #22 |
-| 5 | [Nathanielx3rd](https://github.com/nathaniel123x3rd) <sub>&#64;nathaniel123x3rd</sub> | **1** | #27 |
-| 6 | [Travis Betterson](https://github.com/Travis-9) <sub>&#64;Travis-9</sub> | **1** | #58 |
+| 🥇 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **11** | #1 |
+| 🥈 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **2** | #2 |
+| 🥉 | [Mitchel](https://github.com/pawiromitchel) <sub>&#64;pawiromitchel</sub> | **2** | #8 |
+| 4 | [Kenny Hoft](https://github.com/Beefy-py) <sub>&#64;Beefy-py</sub> | **1** | #18 |
+| 5 | [DeviousSiddy](https://github.com/DeviousSiddy) <sub>&#64;DeviousSiddy</sub> | **1** | #22 |
+| 6 | [Nathanielx3rd](https://github.com/nathaniel123x3rd) <sub>&#64;nathaniel123x3rd</sub> | **1** | #27 |
+| 7 | [Travis Betterson](https://github.com/Travis-9) <sub>&#64;Travis-9</sub> | **1** | #58 |
 
 </details>
 
@@ -724,7 +725,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mario S.](https://github.com/SynoSoftware) <sub>&#64;SynoSoftware</sub> | **796** | #3 |
-| 🥈 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **299** | #1 |
+| 🥈 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **369** | #1 |
 | 🥉 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **120** | #2 |
 | 4 | [Wiraash](https://github.com/Wir2494) <sub>&#64;Wir2494</sub> | **33** | #7 |
 | 5 | [Rahammetoela Toekiman](https://github.com/Fuseteam) <sub>&#64;Fuseteam</sub> | **10** | #20 |

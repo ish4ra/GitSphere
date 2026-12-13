@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;169k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;169k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MT.json">JSON</a>
 
 </div>
 
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/sandorTuranszky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sandorTuranszky/production-ready-expressjs-server"><b>sandorTuranszky/production-ready-expressjs-server</b></a><br><sub>Express.js server that implements production-ready error handling and logging following latest best practices.</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">31</td>
 <td>JavaScript</td>
 </tr>
@@ -244,7 +244,7 @@
 <td><img src="https://github.com/jonathan-vella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonathan-vella/apex"><b>jonathan-vella/apex</b></a><br><sub>APEX: Agentic Platform Engineering eXperience for Azure — Agent Plugins 1.0.0 workflow for GitHub Copilot with real-tim…</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">77</td>
-<td>Python</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -614,7 +614,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/CM2Walki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CM2Walki/TF2"><b>CM2Walki/TF2</b></a><br><sub>Dockerfile for automated build of a TF2 gameserver: https://hub.docker.com/r/cm2network/tf2/</sub></td>
 <td align="right"><b>79</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -728,21 +728,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by Python (17 repositories)</summary>
+<summary><b>23 languages</b> — led by Python (16 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 17 | ████████ | 5.5k | #3 <a href="https://github.com/xiaocong/uiautomator">xiaocong/uiautomator</a> |
-| JavaScript | 15 | ███████ | 2.5k | #24 <a href="https://github.com/mattcg/socks5-http-client">mattcg/socks5-http-client</a> |
-| Ruby | 10 | ████▊ | 3.4k | #2 <a href="https://github.com/mbj/mutant">mbj/mutant</a> |
-| C++ | 8 | ███▊ | 1.9k | #5 <a href="https://github.com/dalerank/imspinner">dalerank/imspinner</a> |
-| No language detected | 8 | ███▊ | 1.5k | #13 <a href="https://github.com/waynebonc/iDeviceLogAnalyzer-public">waynebonc/iDeviceLogAnalyzer-public</a> |
-| TypeScript | 7 | ███▎ | 1.7k | #11 <a href="https://github.com/crabnebula-dev/devtools">crabnebula-dev/devtools</a> |
-| Shell | 6 | ██▉ | 777 | #25 <a href="https://github.com/CM2Walki/CSGO">CM2Walki/CSGO</a> |
-| C | 5 | ██▍ | 998 | #16 <a href="https://github.com/dottedmag/x2x">dottedmag/x2x</a> |
-| HTML | 3 | █▍ | 146k | #1 <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
-| Rust | 3 | █▍ | 740 | #6 <a href="https://github.com/crabnebula-dev/cargo-packager">crabnebula-dev/cargo-packager</a> |
-| Java | 3 | █▍ | 368 | #48 <a href="https://github.com/xiaocong/android-uiautomator-server">xiaocong/android-uiautomator-server</a> |
+| Python | 16 | ████████ | 5.3k | #3 <a href="https://github.com/xiaocong/uiautomator">xiaocong/uiautomator</a> |
+| JavaScript | 16 | ████████ | 2.7k | #24 <a href="https://github.com/mattcg/socks5-http-client">mattcg/socks5-http-client</a> |
+| Ruby | 10 | █████ | 3.4k | #2 <a href="https://github.com/mbj/mutant">mbj/mutant</a> |
+| C++ | 8 | ████ | 1.9k | #5 <a href="https://github.com/dalerank/imspinner">dalerank/imspinner</a> |
+| No language detected | 8 | ████ | 1.5k | #13 <a href="https://github.com/waynebonc/iDeviceLogAnalyzer-public">waynebonc/iDeviceLogAnalyzer-public</a> |
+| TypeScript | 7 | ███▌ | 1.7k | #11 <a href="https://github.com/crabnebula-dev/devtools">crabnebula-dev/devtools</a> |
+| Shell | 6 | ███ | 777 | #25 <a href="https://github.com/CM2Walki/CSGO">CM2Walki/CSGO</a> |
+| C | 5 | ██▌ | 998 | #16 <a href="https://github.com/dottedmag/x2x">dottedmag/x2x</a> |
+| HTML | 3 | █▌ | 146k | #1 <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
+| Rust | 3 | █▌ | 740 | #6 <a href="https://github.com/crabnebula-dev/cargo-packager">crabnebula-dev/cargo-packager</a> |
+| Java | 3 | █▌ | 368 | #48 <a href="https://github.com/xiaocong/android-uiautomator-server">xiaocong/android-uiautomator-server</a> |
 | Haxe | 2 | █ | 484 | #15 <a href="https://github.com/ianharrigan/haxeui">ianharrigan/haxeui</a> |
 | C# | 2 | █ | 456 | #17 <a href="https://github.com/MarkCiliaVincenti/AsyncKeyedLock">MarkCiliaVincenti/AsyncKeyedLock</a> |
 | Go | 2 | █ | 252 | #49 <a href="https://github.com/scalytics/kafSIEM">scalytics/kafSIEM</a> |
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 69 stars; 150 attributed candidates are tracked.
-- 136 multi-repository owners are queued for expansion.
+- 120 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;67k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;67k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RW.json">JSON</a>
 
 </div>
 
@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/AlineHub-tech"><img src="https://avatars.githubusercontent.com/u/218368977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlineHub-tech"><b>Umugwaneza Aline</b></a><br><sub>&#64;AlineHub-tech · 522 followers</sub></td>
+<td><a href="https://github.com/AlineHub-tech"><img src="https://avatars.githubusercontent.com/u/218368977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlineHub-tech"><b>Umugwaneza Aline</b></a><br><sub>&#64;AlineHub-tech · 524 followers</sub></td>
 <td align="right"><b>25,098</b></td>
 <td align="right">25,020</td>
 <td align="right">61</td>
@@ -458,15 +458,6 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/Muhodari"><img src="https://avatars.githubusercontent.com/u/56129880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhodari"><b>Muhodari Sage</b></a><br><sub>&#64;Muhodari · 161 followers</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">118</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/gabayae"><img src="https://avatars.githubusercontent.com/u/18553208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabayae"><b>Yaé Ulrich Gaba</b></a><br><sub>&#64;gabayae · 133 followers</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">122</td>
@@ -475,7 +466,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/hirwablessing"><img src="https://avatars.githubusercontent.com/u/50826640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hirwablessing"><b>Hirwa Blessing</b></a><br><sub>&#64;hirwablessing · 126 followers</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">120</td>
@@ -484,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/davidmunezero"><img src="https://avatars.githubusercontent.com/u/150202375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidmunezero"><b>David Munezero</b></a><br><sub>&#64;davidmunezero · 3 followers</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">116</td>
@@ -493,7 +484,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/ericmaniraguha"><img src="https://avatars.githubusercontent.com/u/44385819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericmaniraguha"><b>Eric Maniraguha</b></a><br><sub>&#64;ericmaniraguha · 128 followers</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">91</td>
@@ -502,11 +493,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/Jadoiconic"><img src="https://avatars.githubusercontent.com/u/86121130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jadoiconic"><b>NIZEYIMANA Jean de Dieu</b></a><br><sub>&#64;Jadoiconic · 224 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">104</td>
 <td align="right">13</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/Muhodari"><img src="https://avatars.githubusercontent.com/u/56129880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhodari"><b>Muhodari Sage</b></a><br><sub>&#64;Muhodari · 161 followers</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">98</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -988,7 +988,7 @@
 | 6 | [ITUZE Agacyo Ebed Meleck](https://github.com/ISONIC0788) <sub>&#64;ISONIC0788</sub> | **10** | #24 |
 | 7 | [Thierry CH.](https://github.com/CREDO23) <sub>&#64;CREDO23</sub> | **8** | #3 |
 | 8 | [Clarance Liberiste Ntwari](https://github.com/claranceliberi) <sub>&#64;claranceliberi</sub> | **8** | #44 |
-| 9 | [Hirwa Blessing](https://github.com/hirwablessing) <sub>&#64;hirwablessing</sub> | **4** | #51 |
+| 9 | [Hirwa Blessing](https://github.com/hirwablessing) <sub>&#64;hirwablessing</sub> | **4** | #50 |
 | 10 | [Elysée NIYIBIZI](https://github.com/elyse502) <sub>&#64;elyse502</sub> | **3** | #10 |
 
 </details>

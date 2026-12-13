@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>83</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>83</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
 
 </div>
 
@@ -71,6 +71,15 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/loxK"><img src="https://avatars.githubusercontent.com/u/136687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loxK"><b>Laurent Dinclaux</b></a><br><sub>&#64;loxK · 57 followers</sub></td>
+<td align="right"><b>589</b></td>
+<td align="right">513</td>
+<td align="right">46</td>
+<td align="right">0</td>
+<td align="right">19</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/ahyolia"><img src="https://avatars.githubusercontent.com/u/176019406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahyolia"><b>Camélia AMIN HANDOYO</b></a><br><sub>&#64;ahyolia · 4 followers</sub></td>
 <td align="right"><b>471</b></td>
 <td align="right">312</td>
@@ -79,22 +88,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/FreddieJH"><img src="https://avatars.githubusercontent.com/u/30920629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FreddieJH"><b>Freddie J. Heather</b></a><br><sub>&#64;FreddieJH · 13 followers</sub></td>
 <td align="right"><b>465</b></td>
 <td align="right">383</td>
 <td align="right">38</td>
 <td align="right">4</td>
 <td align="right">39</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/loxK"><img src="https://avatars.githubusercontent.com/u/136687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loxK"><b>Laurent Dinclaux</b></a><br><sub>&#64;loxK · 57 followers</sub></td>
-<td align="right"><b>463</b></td>
-<td align="right">393</td>
-<td align="right">40</td>
-<td align="right">0</td>
-<td align="right">20</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -784,10 +784,10 @@
 | 🥇 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **2,523** | #1 |
 | 🥈 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **330** | #4 |
 | 🥉 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **301** | #2 |
-| 4 | [Camélia AMIN HANDOYO](https://github.com/ahyolia) <sub>&#64;ahyolia</sub> | **136** | #6 |
+| 4 | [Camélia AMIN HANDOYO](https://github.com/ahyolia) <sub>&#64;ahyolia</sub> | **136** | #7 |
 | 5 | [Guillaume COURTOT](https://github.com/Nem0oo) <sub>&#64;Nem0oo</sub> | **85** | #10 |
-| 6 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **40** | #8 |
-| 7 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **38** | #7 |
+| 6 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **46** | #6 |
+| 7 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **38** | #8 |
 | 8 | [Nevi](https://github.com/nevizsh) <sub>&#64;nevizsh</sub> | **32** | #11 |
 | 9 | [Damien DALY](https://github.com/maitredede) <sub>&#64;maitredede</sub> | **14** | #24 |
 | 10 | [Thomas](https://github.com/thomaswithlinux) <sub>&#64;thomaswithlinux</sub> | **8** | #28 |
@@ -801,9 +801,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Nevi](https://github.com/nevizsh) <sub>&#64;nevizsh</sub> | **50** | #11 |
 | 🥈 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **15** | #2 |
-| 🥉 | [Camélia AMIN HANDOYO](https://github.com/ahyolia) <sub>&#64;ahyolia</sub> | **11** | #6 |
+| 🥉 | [Camélia AMIN HANDOYO](https://github.com/ahyolia) <sub>&#64;ahyolia</sub> | **11** | #7 |
 | 4 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **8** | #4 |
-| 5 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **4** | #7 |
+| 5 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **4** | #8 |
 | 6 | [Laurent Schaeffer](https://github.com/lschaeffer313) <sub>&#64;lschaeffer313</sub> | **2** | #53 |
 | 7 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **1** | #1 |
 | 8 | [Pascal MIETLICKI](https://github.com/pmietlicki) <sub>&#64;pmietlicki</sub> | **1** | #38 |
@@ -817,9 +817,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **414** | #1 |
 | 🥈 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **291** | #2 |
-| 🥉 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **39** | #7 |
+| 🥉 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **39** | #8 |
 | 4 | [Maxim](https://github.com/maximcuynat) <sub>&#64;maximcuynat</sub> | **34** | #13 |
-| 5 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **20** | #8 |
+| 5 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **19** | #6 |
 | 6 | [Peter Ellis](https://github.com/ellisp) <sub>&#64;ellisp</sub> | **16** | #12 |
 | 7 | [Damien DALY](https://github.com/maitredede) <sub>&#64;maitredede</sub> | **14** | #24 |
 | 8 | [Julien](https://github.com/Julien-Fruteau) <sub>&#64;Julien-Fruteau</sub> | **11** | #17 |

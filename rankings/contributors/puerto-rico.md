@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>106</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>106</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PR.json">JSON</a>
 
 </div>
 
@@ -171,11 +171,11 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Cuperino"><img src="https://avatars.githubusercontent.com/u/1840407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cuperino"><b>Javier O. Cordero Pérez</b></a><br><sub>&#64;Cuperino · 76 followers</sub></td>
-<td align="right"><b>616</b></td>
-<td align="right">571</td>
+<td align="right"><b>612</b></td>
+<td align="right">564</td>
 <td align="right">9</td>
 <td align="right">7</td>
-<td align="right">16</td>
+<td align="right">18</td>
 </tr>
 <tr>
 <td align="right">18</td>

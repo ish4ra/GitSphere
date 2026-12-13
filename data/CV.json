@@ -5,7 +5,7 @@
 "country": {"code":"CV","name":"Cape Verde","slug":"cape-verde"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":23,"terms":120,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":24,"terms":120,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNjI4ODUwOA==","name":"explorer","nameWithOwner":"blockcypher/explorer","url":"https://github.com/blockcypher/explorer","description":"Block explorer showcasing the BlockCypher APIs.","stars":1198,"forks":792,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2014-11-06T20:28:27Z","pushedAt":"2024-06-06T11:59:47Z","archived":false,"owner":{"login":"blockcypher","name":"BlockCypher","type":"Organization","url":"https://github.com/blockcypher","location":"SF, CA","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMzM0NjQwNDI=","name":"cookiecutter-fastapi","nameWithOwner":"arthurhenrique/cookiecutter-fastapi","url":"https://github.com/arthurhenrique/cookiecutter-fastapi","description":"Cookiecutter template for FastAPI projects using: Machine Learning, uv, Github Actions and Pytests","stars":713,"forks":76,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2020-01-12T21:51:22Z","pushedAt":"2025-08-25T15:58:56Z","archived":false,"owner":{"login":"arthurhenrique","name":"Arthur Henrique","type":"User","url":"https://github.com/arthurhenrique","location":"são paulo, br","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-11"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDONUApuw","name":"biscaite2024.github.io","nameWithOwner":"Biscaite2024/biscaite2024.github.io","url":"https://github.com/Biscaite2024/biscaite2024.github.io","description":null,"stars":0,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2024-11-24T10:45:04Z","pushedAt":"2025-02-26T16:12:19Z","archived":false,"owner":{"login":"Biscaite2024","name":"Biscaite","type":"Organization","url":"https://github.com/Biscaite2024","location":"Cape Verde","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOQj1QGA","name":"dashplotly_diversity","nameWithOwner":"Brutosippon/dashplotly_diversity","url":"https://github.com/Brutosippon/dashplotly_diversity","description":null,"stars":0,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2025-12-06T17:35:22Z","pushedAt":"2025-12-06T20:33:59Z","archived":false,"owner":{"login":"Brutosippon","name":"João Carlos Cunha Fidalgo","type":"User","url":"https://github.com/Brutosippon","location":"Cape Verde","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "248de6b59fd04eee",
-"updatedAt": "2026-12-13T22:43:05.912Z",
+"contentHash": "064a140ccdf0d581",
+"updatedAt": "2026-12-13T23:31:21.105Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-13T22:43:05.912Z"
+"generatedAt": "2026-12-13T23:31:21.105Z"
 }

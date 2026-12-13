@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 922</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 113</sub> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 113</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>113</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;63k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>113</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;63k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CR.json">JSON</a>
 
 </div>
 
@@ -404,6 +404,15 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/elmaedesistemas"><img src="https://avatars.githubusercontent.com/u/47683800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmaedesistemas"><b>Deiby Mejia Ruiz</b></a><br><sub>&#64;elmaedesistemas · 82 followers</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">142</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/AustinPonce"><img src="https://avatars.githubusercontent.com/u/167488463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AustinPonce"><b>Austin Antonio Carrillo Ponce</b></a><br><sub>&#64;AustinPonce · 1 followers</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">121</td>
@@ -412,22 +421,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/ronnycoding"><img src="https://avatars.githubusercontent.com/u/16639855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronnycoding"><b>Ronny Freites</b></a><br><sub>&#64;ronnycoding · 67 followers</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">69</td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">47</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/elmaedesistemas"><img src="https://avatars.githubusercontent.com/u/47683800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmaedesistemas"><b>Deiby Mejia Ruiz</b></a><br><sub>&#64;elmaedesistemas · 82 followers</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">112</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -684,8 +684,8 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/Fabricio-Alvarez"><img src="https://avatars.githubusercontent.com/u/181508850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fabricio-Alvarez"><b>Fabricio Álvarez Ruiz</b></a><br><sub>&#64;Fabricio-Alvarez · 1 followers</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">42</td>
+<td align="right"><b>44</b></td>
+<td align="right">39</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1000,7 +1000,7 @@
 | 5 | [Kevin Wolf](https://github.com/kvnwolf) <sub>&#64;kvnwolf</sub> | **73** | #26 |
 | 6 | [Leonardo Arias Fonseca](https://github.com/come-maiz) <sub>&#64;come-maiz</sub> | **51** | #50 |
 | 7 | [Javier Tia](https://github.com/jetm) <sub>&#64;jetm</sub> | **50** | #4 |
-| 8 | [Ronny Freites](https://github.com/ronnycoding) <sub>&#64;ronnycoding</sub> | **47** | #44 |
+| 8 | [Ronny Freites](https://github.com/ronnycoding) <sub>&#64;ronnycoding</sub> | **47** | #45 |
 | 9 | [Dmitriy Ryajov](https://github.com/dryajov) <sub>&#64;dryajov</sub> | **42** | #19 |
 | 10 | [Erick Andrés Obregón Fonseca](https://github.com/ErickOF) <sub>&#64;ErickOF</sub> | **32** | #15 |
 
@@ -1010,7 +1010,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 183 of 922 discovered developers (739 awaiting measurement).
+- **Measured:** 183 of 1,132 discovered developers (949 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 58 in round 1.

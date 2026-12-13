@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 681</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 142</sub> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 863</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 142</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>142</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>142</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AL.json">JSON</a>
 
 </div>
 
@@ -116,6 +116,15 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/cyanidium1"><img src="https://avatars.githubusercontent.com/u/99473719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyanidium1"><b>Fedir</b></a><br><sub>&#64;cyanidium1 · 6 followers</sub></td>
+<td align="right"><b>508</b></td>
+<td align="right">432</td>
+<td align="right">64</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/ilstarno"><img src="https://avatars.githubusercontent.com/u/1752451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilstarno"><b>Indrit</b></a><br><sub>&#64;ilstarno · 53 followers</sub></td>
 <td align="right"><b>451</b></td>
 <td align="right">410</td>
@@ -124,7 +133,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/james-see"><img src="https://avatars.githubusercontent.com/u/616585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/james-see"><b>JC</b></a><br><sub>&#64;james-see · 155 followers</sub></td>
 <td align="right"><b>449</b></td>
 <td align="right">260</td>
@@ -133,20 +142,11 @@
 <td align="right">60</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/artenisalija"><img src="https://avatars.githubusercontent.com/u/249493132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artenisalija"><b>Artenis Alija</b></a><br><sub>&#64;artenisalija · 0 followers</sub></td>
 <td align="right"><b>425</b></td>
 <td align="right">396</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/cyanidium1"><img src="https://avatars.githubusercontent.com/u/99473719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyanidium1"><b>Fedir</b></a><br><sub>&#64;cyanidium1 · 6 followers</sub></td>
-<td align="right"><b>424</b></td>
-<td align="right">378</td>
-<td align="right">34</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -988,14 +988,14 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Kostandin Angjellari](https://github.com/kostandinang) <sub>&#64;kostandinang</sub> | **332** | #5 |
 | 🥈 | [Arbri Hamzallari](https://github.com/ArbriHamzallari) <sub>&#64;ArbriHamzallari</sub> | **173** | #8 |
-| 🥉 | [JC](https://github.com/james-see) <sub>&#64;james-see</sub> | **71** | #12 |
-| 4 | [Ilvio Cumani](https://github.com/IlviCumani) <sub>&#64;IlviCumani</sub> | **47** | #20 |
-| 5 | [Fadion Dashi](https://github.com/fadion) <sub>&#64;fadion</sub> | **45** | #1 |
-| 6 | [Ilir Hushi](https://github.com/ilirhushi) <sub>&#64;ilirhushi</sub> | **37** | #16 |
-| 7 | [Enea Jahollari](https://github.com/eneajaho) <sub>&#64;eneajaho</sub> | **37** | #23 |
-| 8 | [Indrit](https://github.com/ilstarno) <sub>&#64;ilstarno</sub> | **36** | #11 |
-| 9 | [Elio](https://github.com/eliodecolli) <sub>&#64;eliodecolli</sub> | **35** | #34 |
-| 10 | [Fedir](https://github.com/cyanidium1) <sub>&#64;cyanidium1</sub> | **34** | #14 |
+| 🥉 | [JC](https://github.com/james-see) <sub>&#64;james-see</sub> | **71** | #13 |
+| 4 | [Fedir](https://github.com/cyanidium1) <sub>&#64;cyanidium1</sub> | **64** | #11 |
+| 5 | [Ilvio Cumani](https://github.com/IlviCumani) <sub>&#64;IlviCumani</sub> | **47** | #20 |
+| 6 | [Fadion Dashi](https://github.com/fadion) <sub>&#64;fadion</sub> | **45** | #1 |
+| 7 | [Ilir Hushi](https://github.com/ilirhushi) <sub>&#64;ilirhushi</sub> | **37** | #16 |
+| 8 | [Enea Jahollari](https://github.com/eneajaho) <sub>&#64;eneajaho</sub> | **37** | #23 |
+| 9 | [Indrit](https://github.com/ilstarno) <sub>&#64;ilstarno</sub> | **36** | #12 |
+| 10 | [Elio](https://github.com/eliodecolli) <sub>&#64;eliodecolli</sub> | **35** | #34 |
 
 </details>
 
@@ -1011,7 +1011,7 @@
 | 5 | [Kristo Papallazo](https://github.com/kristopapallazo) <sub>&#64;kristopapallazo</sub> | **17** | #29 |
 | 6 | [magnum](https://github.com/magnumripper) <sub>&#64;magnumripper</sub> | **12** | #57 |
 | 7 | [Emal Lushi](https://github.com/ermallushi) <sub>&#64;ermallushi</sub> | **12** | #67 |
-| 8 | [JC](https://github.com/james-see) <sub>&#64;james-see</sub> | **10** | #12 |
+| 8 | [JC](https://github.com/james-see) <sub>&#64;james-see</sub> | **10** | #13 |
 | 9 | [Adlai](https://github.com/adlai) <sub>&#64;adlai</sub> | **7** | #81 |
 | 10 | [Amanti Lulo](https://github.com/diskmanti) <sub>&#64;diskmanti</sub> | **6** | #19 |
 
@@ -1022,7 +1022,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [JC](https://github.com/james-see) <sub>&#64;james-see</sub> | **60** | #12 |
+| 🥇 | [JC](https://github.com/james-see) <sub>&#64;james-see</sub> | **60** | #13 |
 | 🥈 | [Fadion Dashi](https://github.com/fadion) <sub>&#64;fadion</sub> | **51** | #1 |
 | 🥉 | [Enea Jahollari](https://github.com/eneajaho) <sub>&#64;eneajaho</sub> | **28** | #23 |
 | 4 | [Flakerim Ismani](https://github.com/flakerimi) <sub>&#64;flakerimi</sub> | **22** | #2 |
@@ -1039,7 +1039,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 191 of 681 discovered developers (490 awaiting measurement).
+- **Measured:** 191 of 863 discovered developers (672 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 141 in round 1.

@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/books-api-docker-compose-postgresql-redis"><b>poorna-soysa/books-api-docker-compose-postgresql-redis</b></a><br><sub>This repository showcases a sample API built with .NET 10, designed to demonstrate the integration of Docker Compose fo…</sub></td>
-<td align="right"><b>288</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">179</td>
 <td>C#</td>
 </tr>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/upekshaip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/upekshaip/tg-ytdlp-bot"><b>upekshaip/tg-ytdlp-bot</b></a><br><sub>This is a telegram deployable bot for downloading any private video files from any site (Intergrated with yt-dlp). Also…</sub></td>
 <td align="right"><b>260</b></td>
-<td align="right">128</td>
+<td align="right">129</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 222 stars; 150 attributed candidates are tracked.
-- 112 multi-repository owners are queued for expansion.
+- 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

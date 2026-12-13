@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 922</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 113</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 113</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/skylartaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skylartaylor/gbos-vm"><b>skylartaylor/gbos-vm</b></a><br><sub>Run Googlebook OS in a GPU-accelerated VM on Apple Silicon Macs</sub></td>
-<td align="right"><b>277</b></td>
+<td align="right"><b>278</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/ctreminiom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctreminiom/go-atlassian"><b>ctreminiom/go-atlassian</b></a><br><sub>✨ Golang Client Library for Atlassian Cloud.</sub></td>
 <td align="right"><b>218</b></td>
-<td align="right">46</td>
+<td align="right">45</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/skylartaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skylartaylor/cros-updates"><b>skylartaylor/cros-updates</b></a><br><sub>A modern, fast, and accessible website for tracking Chrome OS version updates, recovery images, and device information.</sub></td>
-<td align="right"><b>89</b></td>
+<td align="right"><b>90</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 81 stars; 150 attributed candidates are tracked.
-- 139 multi-repository owners are queued for expansion.
+- 135 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

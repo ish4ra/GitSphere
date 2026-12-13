@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>177</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;265k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>177</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;265k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BE.json">JSON</a>
 
 </div>
 
@@ -144,11 +144,11 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/snicoll"><img src="https://avatars.githubusercontent.com/u/490484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snicoll"><b>Stéphane Nicoll</b></a><br><sub>&#64;snicoll · 2,543 followers</sub></td>
-<td align="right"><b>5,328</b></td>
-<td align="right">3,460</td>
-<td align="right">5</td>
-<td align="right">21</td>
-<td align="right">1,837</td>
+<td align="right"><b>5,326</b></td>
+<td align="right">3,405</td>
+<td align="right">6</td>
+<td align="right">18</td>
+<td align="right">1,891</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/estruyf"><img src="https://avatars.githubusercontent.com/u/2900833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/estruyf"><b>Elio Struyf</b></a><br><sub>&#64;estruyf · 601 followers</sub></td>
+<td><a href="https://github.com/estruyf"><img src="https://avatars.githubusercontent.com/u/2900833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/estruyf"><b>Elio Struyf</b></a><br><sub>&#64;estruyf · 599 followers</sub></td>
 <td align="right"><b>3,788</b></td>
 <td align="right">3,212</td>
 <td align="right">242</td>
@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/sleeyax"><img src="https://avatars.githubusercontent.com/u/30344294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sleeyax"><b>Sleeyax</b></a><br><sub>&#64;sleeyax · 505 followers</sub></td>
+<td><a href="https://github.com/sleeyax"><img src="https://avatars.githubusercontent.com/u/30344294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sleeyax"><b>Sleeyax</b></a><br><sub>&#64;sleeyax · 504 followers</sub></td>
 <td align="right"><b>1,736</b></td>
 <td align="right">1,314</td>
 <td align="right">229</td>
@@ -917,7 +917,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/moodymudskipper"><img src="https://avatars.githubusercontent.com/u/18351714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moodymudskipper"><b>Antoine Fabri</b></a><br><sub>&#64;moodymudskipper · 278 followers</sub></td>
+<td><a href="https://github.com/moodymudskipper"><img src="https://avatars.githubusercontent.com/u/18351714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moodymudskipper"><b>Antoine Fabri</b></a><br><sub>&#64;moodymudskipper · 279 followers</sub></td>
 <td align="right"><b>398</b></td>
 <td align="right">300</td>
 <td align="right">77</td>
@@ -949,7 +949,7 @@
 | 113 | [Christophe Troestler](https://github.com/Chris00) <sub>&#64;Chris00</sub> | **259** | 220 | 5 | 19 | 8 |
 | 114 | [Maartje Eyskens](https://github.com/meyskens) <sub>&#64;meyskens</sub> | **257** | 244 | 3 | 0 | 0 |
 | 115 | [Martin De Wulf](https://github.com/madewulf) <sub>&#64;madewulf</sub> | **256** | 173 | 42 | 38 | 2 |
-| 116 | [Manuel A. Diaz](https://github.com/wme7) <sub>&#64;wme7</sub> | **247** | 221 | 0 | 0 | 4 |
+| 116 | [Manuel A. Diaz](https://github.com/wme7) <sub>&#64;wme7</sub> | **246** | 221 | 0 | 0 | 4 |
 | 117 | [Luc Tielen](https://github.com/luc-tielen) <sub>&#64;luc-tielen</sub> | **246** | 192 | 19 | 14 | 16 |
 | 118 | [Radu Matei](https://github.com/radu-matei) <sub>&#64;radu-matei</sub> | **221** | 128 | 15 | 50 | 9 |
 | 119 | [Philippe Modard](https://github.com/Philmod) <sub>&#64;Philmod</sub> | **209** | 169 | 23 | 0 | 11 |
@@ -1059,7 +1059,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [NielsRogge](https://github.com/NielsRogge) <sub>&#64;NielsRogge</sub> | **9,834** | #1 |
 | 🥈 | [Sebastien Dubois](https://github.com/dsebastien) <sub>&#64;dsebastien</sub> | **1,900** | #5 |
-| 🥉 | [Stéphane Nicoll](https://github.com/snicoll) <sub>&#64;snicoll</sub> | **1,837** | #14 |
+| 🥉 | [Stéphane Nicoll](https://github.com/snicoll) <sub>&#64;snicoll</sub> | **1,891** | #14 |
 | 4 | [Éloi Strée](https://github.com/EloiStree) <sub>&#64;EloiStree</sub> | **1,790** | #10 |
 | 5 | [Sam Debruyn](https://github.com/sdebruyn) <sub>&#64;sdebruyn</sub> | **737** | #20 |
 | 6 | [Michaël De Boey](https://github.com/MichaelDeBoey) <sub>&#64;MichaelDeBoey</sub> | **434** | #47 |
@@ -1074,7 +1074,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 188 of 1,357 discovered developers (1,169 awaiting measurement).
+- **Measured:** 188 of 1,326 discovered developers (1,138 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 151 in round 1.

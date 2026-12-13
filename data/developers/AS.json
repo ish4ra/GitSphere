@@ -5,7 +5,7 @@
 "country": {"code":"AS","name":"American Samoa","slug":"american-samoa"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":29,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":25,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":29,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":28,"terms":34,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQ2MDU5Mjgz","login":"Canonball90","name":"CanonBall90","url":"https://github.com/Canonball90","avatarUrl":"https://avatars.githubusercontent.com/u/46059283?s=80&v=4","followers":11,"publicRepos":31,"location":"American Samoa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-07"},
   {"rank":2,"id":"U_kgDODI0uXQ","login":"lazzydisa","name":"DiSa","url":"https://github.com/lazzydisa","avatarUrl":"https://avatars.githubusercontent.com/u/210579037?s=80&v=4","followers":7,"publicRepos":13,"location":"American Samoa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08"},
@@ -24,7 +24,7 @@
   {"rank":15,"id":"U_kgDOCupn8w","login":"breepinkpiggys","name":null,"url":"https://github.com/breepinkpiggys","avatarUrl":"https://avatars.githubusercontent.com/u/183134195?s=80&v=4","followers":0,"publicRepos":3,"location":"Amerikaans-Samoa (AS)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":16,"id":"U_kgDODABBiA","login":"EptLov8936","name":"Lov Ept","url":"https://github.com/EptLov8936","avatarUrl":"https://avatars.githubusercontent.com/u/201343368?s=80&v=4","followers":0,"publicRepos":2,"location":"美属萨摩亚","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
   {"rank":17,"id":"U_kgDOEvHTSw","login":"oplbbs","name":null,"url":"https://github.com/oplbbs","avatarUrl":"https://avatars.githubusercontent.com/u/317838155?s=80&v=4","followers":0,"publicRepos":2,"location":"American Samoa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
-  {"rank":18,"id":"MDQ6VXNlcjQ3ODc1MzA4","login":"rainstormShi","name":"Tranter","url":"https://github.com/rainstormShi","avatarUrl":"https://avatars.githubusercontent.com/u/47875308?s=80&v=4","followers":0,"publicRepos":2,"location":"2609 Mapusaga Street, Pago Pago, AS 96799-2609","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-11"},
+  {"rank":18,"id":"MDQ6VXNlcjQ3ODc1MzA4","login":"rainstormShi","name":"Tranter","url":"https://github.com/rainstormShi","avatarUrl":"https://avatars.githubusercontent.com/u/47875308?s=80&v=4","followers":0,"publicRepos":2,"location":"2609 Mapusaga Street, Pago Pago, AS 96799-2609","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
   {"rank":19,"id":"U_kgDOCtKHKQ","login":"sweetypieredhulk","name":null,"url":"https://github.com/sweetypieredhulk","avatarUrl":"https://avatars.githubusercontent.com/u/181569321?s=80&v=4","followers":0,"publicRepos":2,"location":"Amerikaans-Samoa (AS)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":20,"id":"MDQ6VXNlcjMzOTg4ODg1","login":"godanvoyager","name":"Voyager Arts","url":"https://github.com/godanvoyager","avatarUrl":"https://avatars.githubusercontent.com/u/33988885?s=80&v=4","followers":0,"publicRepos":1,"location":"Dallas, American Samoa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":21,"id":"U_kgDOEvHkRw","login":"KCOMPER","name":null,"url":"https://github.com/KCOMPER","avatarUrl":"https://avatars.githubusercontent.com/u/317842503?s=80&v=4","followers":0,"publicRepos":1,"location":"American Samoa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-10"},
@@ -37,8 +37,8 @@
   {"rank":28,"id":"MDQ6VXNlcjc2NTE3Mjg3","login":"tamasamoa684","name":"Howard Helg","url":"https://github.com/tamasamoa684","avatarUrl":"https://avatars.githubusercontent.com/u/76517287?s=80&v=4","followers":0,"publicRepos":0,"location":"American Samoa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":29,"id":"U_kgDOB497tg","login":"utulainamaenetafaese","name":"Utulaina Maene Tafaese","url":"https://github.com/utulainamaenetafaese","avatarUrl":"https://avatars.githubusercontent.com/u/126843830?s=80&v=4","followers":0,"publicRepos":0,"location":"American Samoa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"}
 ],
-"contentHash": "cd1e929f2cc20864",
-"updatedAt": "2026-12-13T22:43:05.912Z",
+"contentHash": "93b58688418a2fa0",
+"updatedAt": "2026-12-13T23:31:21.105Z",
 "verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-13T22:43:05.912Z"
+"generatedAt": "2026-12-13T23:31:21.105Z"
 }

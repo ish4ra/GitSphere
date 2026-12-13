@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bahrain.md">👥<br><sub>Developers</sub><br><sub>🟡 515</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 154</sub> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bahrain.md">👥<br><sub>Developers</sub><br><sub>🟡 637</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 154</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>154</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;49k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>154</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;49k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
 
 </div>
 
@@ -934,10 +934,10 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Tasnim Tantawi](https://github.com/tasnim0tantawi) <sub>&#64;tasnim0tantawi</sub> | **32** | 23 | 3 | 0 | 3 |
-| 102 | [A.Rahman Mufarrah](https://github.com/mufarrah) <sub>&#64;mufarrah</sub> | **31** | 29 | 2 | 0 | 0 |
-| 103 | [Abdulrahman Idrees](https://github.com/akhaled01) <sub>&#64;akhaled01</sub> | **31** | 27 | 0 | 0 | 0 |
-| 104 | [Sini Raj Pulari](https://github.com/Sinikishan) <sub>&#64;Sinikishan</sub> | **30** | 7 | 0 | 0 | 0 |
+| 101 | [Sini Raj Pulari](https://github.com/Sinikishan) <sub>&#64;Sinikishan</sub> | **34** | 15 | 0 | 0 | 0 |
+| 102 | [Tasnim Tantawi](https://github.com/tasnim0tantawi) <sub>&#64;tasnim0tantawi</sub> | **32** | 23 | 3 | 0 | 3 |
+| 103 | [A.Rahman Mufarrah](https://github.com/mufarrah) <sub>&#64;mufarrah</sub> | **31** | 29 | 2 | 0 | 0 |
+| 104 | [Abdulrahman Idrees](https://github.com/akhaled01) <sub>&#64;akhaled01</sub> | **31** | 27 | 0 | 0 | 0 |
 | 105 | [Fatima Fouad](https://github.com/fsky99) <sub>&#64;fsky99</sub> | **29** | 19 | 0 | 0 | 0 |
 | 106 | [Rahul Kirtoniya](https://github.com/RahulKirtoniya) <sub>&#64;RahulKirtoniya</sub> | **25** | 24 | 0 | 0 | 0 |
 | 107 | [Aziah(Shakeel)D](https://github.com/13aziahshakeel) <sub>&#64;13aziahshakeel</sub> | **25** | 18 | 0 | 0 | 0 |
@@ -1051,7 +1051,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 189 of 515 discovered developers (326 awaiting measurement).
+- **Measured:** 189 of 637 discovered developers (448 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 18 in round 1.

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 73</sub> | <a href="./developers/american-samoa.md">👥<br><sub>Developers</sub><br><sub>🟡 29</sub></a> | <a href="./contributors/american-samoa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 13</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 78</sub> | <a href="./developers/american-samoa.md">👥<br><sub>Developers</sub><br><sub>🟡 29</sub></a> | <a href="./contributors/american-samoa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 13</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>73</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;40k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>78</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;40k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AS.json">JSON</a>
 
 </div>
 
@@ -339,199 +339,234 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/Vpay-Collection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vpay-Collection/vpay-android"><b>Vpay-Collection/vpay-android</b></a><br><sub>vpay4 安卓监控客户端</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">8</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/toolforge"><b>devlive-community/toolforge</b></a><br><sub>A fast, secure, lightweight and pluggable desktop toolbox for developers and power users</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/gowvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gowvp/onvif"><b>gowvp/onvif</b></a><br><sub>full and enhanced onvif protocol stack in golang.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">4</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/NLPOptimize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLPOptimize/awesome-tokenizers"><b>NLPOptimize/awesome-tokenizers</b></a><br><sub>A curated list of tokenizer libraries for blazing-fast NLP processing.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/lightcall"><b>devlive-community/lightcall</b></a><br><sub>LightCall 是一个轻量级的声明式服务调用框架，让服务调用像写接口一样简单。通过简洁的注解方式，帮助开发者以最小的代价实现优雅的服务访问。</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/NLPOptimize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLPOptimize/FormatFlex"><b>NLPOptimize/FormatFlex</b></a><br><sub>🚀 A flexible Python library for easy handling and conversion of Hierarchical, Tabular, and Serialized data formats.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/DockMaster-Pro"><b>devlive-community/DockMaster-Pro</b></a><br><sub>DockMaster Pro is a macOS Dock bar enhancement tool, aiming to upgrade the native Dock from an &quot;application launcher&quot; t…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/NLPOptimize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLPOptimize/NLPOptimize"><b>NLPOptimize/NLPOptimize</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
+<td><img src="https://github.com/Vpay-Collection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vpay-Collection/vpay-sdk"><b>Vpay-Collection/vpay-sdk</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/mockaroo"><b>devlive-community/mockaroo</b></a><br><sub>一个轻量级的 HTTP Mock 服务器，用于快速构建模拟数据接口，适用于前后端开发和接口测试场景。</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">56</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/signalforge"><b>devlive-community/signalforge</b></a><br><sub>A 股市场公告 + AI 解析 + 风险评分 + 量化交易建议平台。</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">57</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/claude"><b>devlive-community/claude</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">58</td>
 <td><img src="https://github.com/NLPOptimize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLPOptimize/rainbow_logging"><b>NLPOptimize/rainbow&#95;logging</b></a><br><sub>🌈 A flexible and minimal Python logging utility that adds colorful, readable log output to your terminal.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">59</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/pipeforge"><b>devlive-community/pipeforge</b></a><br><sub>Pluggable distributed data integration platform</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">60</td>
 <td><img src="https://github.com/breepinkpiggys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/breepinkpiggys/breepinkpiggys"><b>breepinkpiggys/breepinkpiggys</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">61</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/.github"><b>devlive-community/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">62</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/devforge"><b>devlive-community/devforge</b></a><br><sub>DevForge: a cross-platform IDE with a Rust core where every capability is a plugin. Java first.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">63</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/DockMasterPro"><b>devlive-community/DockMasterPro</b></a><br><sub>DockMaster Pro 是一款 macOS Dock 栏增强工具，目标是将原生 Dock 从「应用启动器」升级为「生产力中枢」。</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">64</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/playground.view-shadcn-ui.devlive.org"><b>devlive-community/playground.view-shadcn-ui.devlive.org</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">65</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/skills"><b>devlive-community/skills</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">66</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/studioforge"><b>devlive-community/studioforge</b></a><br><sub>基于 Schema 驱动的低代码平台。Figma 风格画布 + Ant Design 5.x 语义包装。</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">67</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/yuanmingyuan"><b>devlive-community/yuanmingyuan</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">68</td>
 <td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/fulling-runtimes"><b>FullAgent/fulling-runtimes</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/fulling-skills"><b>FullAgent/fulling-skills</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/fullstack-runtime-builder"><b>FullAgent/fullstack-runtime-builder</b></a><br><sub>To build the fullstack Docker runtime</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/homepage"><b>FullAgent/homepage</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/https-example.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/https-example/sturdy-octo-tribble"><b>https-example/sturdy-octo-tribble</b></a><br><sub>sturdy-octo-tribble</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
 <td><img src="https://github.com/NLPOptimize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLPOptimize/.github"><b>NLPOptimize/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><img src="https://github.com/NLPOptimize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLPOptimize/MJM"><b>NLPOptimize/MJM</b></a><br><sub>Moirai&#39;s Jackpot Machine</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
+<td><img src="https://github.com/rainstormShi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rainstormShi/MemoAI-Releases"><b>rainstormShi/MemoAI-Releases</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/sweetypieredhulk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sweetypieredhulk/sweetypieredhulk"><b>sweetypieredhulk/sweetypieredhulk</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/Vpay-Collection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vpay-Collection/.github"><b>Vpay-Collection/.github</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/Vpay-Collection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vpay-Collection/vpay-webhook"><b>Vpay-Collection/vpay-webhook</b></a> <sub>archived</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -539,12 +574,12 @@
 ## 🧩 By language
 
 <details>
-<summary><b>13 languages</b> — led by TypeScript (31 repositories)</summary>
+<summary><b>15 languages</b> — led by TypeScript (31 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 31 | ████████ | 36k | #1 <a href="https://github.com/neoclide/coc.nvim">neoclide/coc.nvim</a> |
-| No language detected | 10 | ██▋ | 17 | #48 <a href="https://github.com/NLPOptimize/awesome-tokenizers">NLPOptimize/awesome-tokenizers</a> |
+| No language detected | 12 | ███▏ | 17 | #49 <a href="https://github.com/NLPOptimize/awesome-tokenizers">NLPOptimize/awesome-tokenizers</a> |
 | Java | 6 | █▌ | 1.4k | #4 <a href="https://github.com/devlive-community/metaforge">devlive-community/metaforge</a> |
 | JavaScript | 6 | █▌ | 617 | #21 <a href="https://github.com/Vpay-Collection/VPay">Vpay-Collection/VPay</a> |
 | Python | 6 | █▌ | 138 | #36 <a href="https://github.com/neoclide/denite-git">neoclide/denite-git</a> |
@@ -552,10 +587,12 @@
 | Rust | 3 | ▊ | 43 | #45 <a href="https://github.com/devlive-community/bucketforge">devlive-community/bucketforge</a> |
 | Vim Script | 2 | ▌ | 344 | #17 <a href="https://github.com/neoclide/vim-jsx-improve">neoclide/vim-jsx-improve</a> |
 | Vue | 2 | ▌ | 303 | #30 <a href="https://github.com/devlive-community/view-shadcn-ui">devlive-community/view-shadcn-ui</a> |
+| PHP | 2 | ▌ | 3 | #54 <a href="https://github.com/Vpay-Collection/vpay-sdk">Vpay-Collection/vpay-sdk</a> |
 | C++ | 1 | ▎ | 457 | #10 <a href="https://github.com/NLPOptimize/flash-tokenizer">NLPOptimize/flash-tokenizer</a> |
-| HTML | 1 | ▎ | 5 | #51 <a href="https://github.com/devlive-community/DockMaster-Pro">devlive-community/DockMaster-Pro</a> |
-| Shell | 1 | ▎ | 0 | #68 <a href="https://github.com/FullAgent/fullstack-runtime-builder">FullAgent/fullstack-runtime-builder</a> |
-| Swift | 1 | ▎ | 0 | #61 <a href="https://github.com/devlive-community/DockMasterPro">devlive-community/DockMasterPro</a> |
+| Kotlin | 1 | ▎ | 24 | #46 <a href="https://github.com/Vpay-Collection/vpay-android">Vpay-Collection/vpay-android</a> |
+| HTML | 1 | ▎ | 5 | #52 <a href="https://github.com/devlive-community/DockMaster-Pro">devlive-community/DockMaster-Pro</a> |
+| Shell | 1 | ▎ | 0 | #70 <a href="https://github.com/FullAgent/fullstack-runtime-builder">FullAgent/fullstack-runtime-builder</a> |
+| Swift | 1 | ▎ | 0 | #63 <a href="https://github.com/devlive-community/DockMasterPro">devlive-community/DockMasterPro</a> |
 
 </details>
 
@@ -564,9 +601,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 73 attributed candidates are tracked.
-- 56 multi-repository owners are queued for expansion.
-- **Location discovery:** term 25 of 34 in round 1.
+- **Cutoff:** the last listed repository has 0 stars; 78 attributed candidates are tracked.
+- 55 multi-repository owners are queued for expansion.
+- **Location discovery:** term 28 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

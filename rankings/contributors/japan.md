@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>167</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;625k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>167</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;631k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JP.json">JSON</a>
 
 </div>
 
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/mizchi"><img src="https://avatars.githubusercontent.com/u/73962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mizchi"><b>Kotaro Chikuba</b></a><br><sub>&#64;mizchi · 1,911 followers</sub></td>
-<td align="right"><b>28,507</b></td>
-<td align="right">20,838</td>
-<td align="right">5,028</td>
-<td align="right">13</td>
-<td align="right">2,538</td>
+<td align="right"><b>33,612</b></td>
+<td align="right">23,314</td>
+<td align="right">7,145</td>
+<td align="right">166</td>
+<td align="right">2,902</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/kmizu"><img src="https://avatars.githubusercontent.com/u/97326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmizu"><b>Kota Mizushima</b></a><br><sub>&#64;kmizu · 514 followers</sub></td>
+<td><a href="https://github.com/kmizu"><img src="https://avatars.githubusercontent.com/u/97326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmizu"><b>Kota Mizushima</b></a><br><sub>&#64;kmizu · 513 followers</sub></td>
 <td align="right"><b>11,254</b></td>
 <td align="right">6,914</td>
 <td align="right">3,054</td>
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/hi-ogawa"><img src="https://avatars.githubusercontent.com/u/4232207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hi-ogawa"><b>Hiroshi Ogawa</b></a><br><sub>&#64;hi-ogawa · 486 followers</sub></td>
+<td><a href="https://github.com/hi-ogawa"><img src="https://avatars.githubusercontent.com/u/4232207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hi-ogawa"><b>Hiroshi Ogawa</b></a><br><sub>&#64;hi-ogawa · 489 followers</sub></td>
 <td align="right"><b>6,147</b></td>
 <td align="right">2,810</td>
 <td align="right">2,195</td>
@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/katahiromz"><img src="https://avatars.githubusercontent.com/u/2107452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katahiromz"><b>Katayama Hirofumi MZ</b></a><br><sub>&#64;katahiromz · 196 followers</sub></td>
+<td><a href="https://github.com/katahiromz"><img src="https://avatars.githubusercontent.com/u/2107452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katahiromz"><b>Katayama Hirofumi MZ</b></a><br><sub>&#64;katahiromz · 194 followers</sub></td>
 <td align="right"><b>4,531</b></td>
 <td align="right">4,041</td>
 <td align="right">237</td>
@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/koic"><img src="https://avatars.githubusercontent.com/u/13203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koic"><b>Koichi ITO</b></a><br><sub>&#64;koic · 551 followers</sub></td>
+<td><a href="https://github.com/koic"><img src="https://avatars.githubusercontent.com/u/13203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koic"><b>Koichi ITO</b></a><br><sub>&#64;koic · 553 followers</sub></td>
 <td align="right"><b>3,914</b></td>
 <td align="right">2,637</td>
 <td align="right">1,027</td>
@@ -566,10 +566,10 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/kenjinote"><img src="https://avatars.githubusercontent.com/u/2605401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenjinote"><b>kenji</b></a><br><sub>&#64;kenjinote · 23,656 followers</sub></td>
-<td align="right"><b>2,709</b></td>
-<td align="right">2,523</td>
-<td align="right">0</td>
+<td><a href="https://github.com/kenjinote"><img src="https://avatars.githubusercontent.com/u/2605401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenjinote"><b>kenji</b></a><br><sub>&#64;kenjinote · 23,647 followers</sub></td>
+<td align="right"><b>2,713</b></td>
+<td align="right">2,527</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">163</td>
 </tr>
@@ -593,7 +593,7 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/coliff"><img src="https://avatars.githubusercontent.com/u/1212885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coliff"><b>Christian Oliff</b></a><br><sub>&#64;coliff · 565 followers</sub></td>
+<td><a href="https://github.com/coliff"><img src="https://avatars.githubusercontent.com/u/1212885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coliff"><b>Christian Oliff</b></a><br><sub>&#64;coliff · 566 followers</sub></td>
 <td align="right"><b>2,586</b></td>
 <td align="right">1,533</td>
 <td align="right">764</td>
@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/yutannihilation"><img src="https://avatars.githubusercontent.com/u/1978793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yutannihilation"><b>Hiroaki Yutani</b></a><br><sub>&#64;yutannihilation · 570 followers</sub></td>
+<td><a href="https://github.com/yutannihilation"><img src="https://avatars.githubusercontent.com/u/1978793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yutannihilation"><b>Hiroaki Yutani</b></a><br><sub>&#64;yutannihilation · 573 followers</sub></td>
 <td align="right"><b>1,641</b></td>
 <td align="right">1,130</td>
 <td align="right">346</td>
@@ -1012,7 +1012,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Tokuhiro Matsuno](https://github.com/tokuhirom) <sub>&#64;tokuhirom</sub> | **9,998** | #1 |
-| 🥈 | [Kotaro Chikuba](https://github.com/mizchi) <sub>&#64;mizchi</sub> | **5,028** | #2 |
+| 🥈 | [Kotaro Chikuba](https://github.com/mizchi) <sub>&#64;mizchi</sub> | **7,145** | #2 |
 | 🥉 | [Shunsuke Suzuki](https://github.com/suzuki-shunsuke) <sub>&#64;suzuki-shunsuke</sub> | **3,940** | #20 |
 | 4 | [bokuweb](https://github.com/bokuweb) <sub>&#64;bokuweb</sub> | **3,881** | #8 |
 | 5 | [kenji yoshida](https://github.com/xuwei-k) <sub>&#64;xuwei-k</sub> | **3,347** | #19 |
@@ -1050,7 +1050,7 @@
 | 🥇 | [Tokuhiro Matsuno](https://github.com/tokuhirom) <sub>&#64;tokuhirom</sub> | **5,210** | #1 |
 | 🥈 | [naari3](https://github.com/naari3) <sub>&#64;naari3</sub> | **5,107** | #23 |
 | 🥉 | [USAMI Kenta](https://github.com/zonuexe) <sub>&#64;zonuexe</sub> | **3,195** | #3 |
-| 4 | [Kotaro Chikuba](https://github.com/mizchi) <sub>&#64;mizchi</sub> | **2,538** | #2 |
+| 4 | [Kotaro Chikuba](https://github.com/mizchi) <sub>&#64;mizchi</sub> | **2,902** | #2 |
 | 5 | [Satoshi Terasaki](https://github.com/terasakisatoshi) <sub>&#64;terasakisatoshi</sub> | **1,411** | #22 |
 | 6 | [Kota Mizushima](https://github.com/kmizu) <sub>&#64;kmizu</sub> | **1,230** | #11 |
 | 7 | [Jesse Katsumata](https://github.com/Naturalclar) <sub>&#64;Naturalclar</sub> | **843** | #53 |

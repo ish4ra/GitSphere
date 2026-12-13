@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ianhambleton"><img src="https://avatars.githubusercontent.com/u/14220962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianhambleton"><b>Ian Hambleton</b></a><br><sub>&#64;ianhambleton · 3 followers</sub></td>
-<td align="right"><b>643</b></td>
-<td align="right">436</td>
+<td align="right"><b>617</b></td>
+<td align="right">410</td>
 <td align="right">24</td>
 <td align="right">0</td>
 <td align="right">183</td>
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/daley-mottley"><img src="https://avatars.githubusercontent.com/u/30247770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daley-mottley"><b>Daley Mottley</b></a><br><sub>&#64;daley-mottley · 543 followers</sub></td>
+<td><a href="https://github.com/daley-mottley"><img src="https://avatars.githubusercontent.com/u/30247770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daley-mottley"><b>Daley Mottley</b></a><br><sub>&#64;daley-mottley · 540 followers</sub></td>
 <td align="right"><b>260</b></td>
 <td align="right">137</td>
 <td align="right">41</td>
@@ -145,7 +145,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/JaradInniss"><img src="https://avatars.githubusercontent.com/u/147532034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaradInniss"><b>Jarad Inniss</b></a><br><sub>&#64;JaradInniss · 0 followers</sub></td>
 <td align="right"><b>157</b></td>
-<td align="right">115</td>
+<td align="right">116</td>
 <td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>

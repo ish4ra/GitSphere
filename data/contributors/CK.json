@@ -5,7 +5,7 @@
 "country": {"code":"CK","name":"Cook Islands","slug":"cook-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":34,"measuredAccounts":32,"measurementBacklog":2,"window":{"from":"2025-12-06T19:00:00Z","to":"2026-12-06T19:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":27,"terms":29,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":34,"measuredAccounts":32,"measurementBacklog":2,"window":{"from":"2025-12-06T19:00:00Z","to":"2026-12-06T19:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":29,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDOCn07CA","login":"cacamelio","name":null,"url":"https://github.com/cacamelio","avatarUrl":"https://avatars.githubusercontent.com/u/175979272?s=80&v=4","followers":17,"publicRepos":33,"location":"Aitutaki, Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13","contributions":{"public":91,"commits":59,"pullRequests":7,"reviews":0,"issues":3,"repositories":22,"windowFrom":"2025-12-06T19:00:00Z","windowTo":"2026-12-06T19:00:00Z","measuredOn":"2026-12-06"}},
   {"rank":2,"id":"MDQ6VXNlcjI2NDYwOTAy","login":"niejiangnangithub","name":"JIANGNAN NIE","url":"https://github.com/niejiangnangithub","avatarUrl":"https://avatars.githubusercontent.com/u/26460902?s=80&v=4","followers":0,"publicRepos":28,"location":"88095 ,Fredrick Squares ,North Albertmouth ,Oklahoma ,Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13","contributions":{"public":5,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":5,"windowFrom":"2025-12-07T12:00:00Z","windowTo":"2026-12-07T12:00:00Z","measuredOn":"2026-12-07"}},
@@ -18,8 +18,8 @@
   {"rank":9,"id":"U_kgDOCkoNLA","login":"ano-tisam","name":"Ano Tisam","url":"https://github.com/ano-tisam","avatarUrl":"https://avatars.githubusercontent.com/u/172625196?s=80&v=4","followers":0,"publicRepos":2,"location":"Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-10T03:00:00Z","windowTo":"2026-12-10T03:00:00Z","measuredOn":"2026-12-10"}},
   {"rank":10,"id":"U_kgDOD2OR7w","login":"VibeWorX","name":"VibeWorX","url":"https://github.com/VibeWorX","avatarUrl":"https://avatars.githubusercontent.com/u/258183663?s=80&v=4","followers":0,"publicRepos":0,"location":"Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-12T03:00:00Z","windowTo":"2026-12-12T03:00:00Z","measuredOn":"2026-12-12"}}
 ],
-"contentHash": "449f84052576b518",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "daf2f878c474bd94",
+"updatedAt": "2026-12-13T23:31:21.105Z",
 "verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-13T23:31:21.105Z"
 }

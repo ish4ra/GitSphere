@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ConradPB"><img src="https://avatars.githubusercontent.com/u/6654866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ConradPB"><b>Conrad P.B</b></a><br><sub>&#64;ConradPB</sub></td>
-<td align="right"><b>544</b></td>
+<td align="right"><b>540</b></td>
 <td align="right">56</td>
 <td><sub>Kampala</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/ABAASA-BYOONA"><img src="https://avatars.githubusercontent.com/u/205238180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABAASA-BYOONA"><b>ABAASA</b></a><br><sub>&#64;ABAASA-BYOONA</sub></td>
-<td align="right"><b>510</b></td>
+<td align="right"><b>515</b></td>
 <td align="right">17</td>
 <td><sub>kampala</sub></td>
 </tr>

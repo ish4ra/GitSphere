@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>140</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;61k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>140</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;61k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MA.json">JSON</a>
 
 </div>
 
@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/Zizwar"><img src="https://avatars.githubusercontent.com/u/1431864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zizwar"><b>Ibrahim BIDI</b></a><br><sub>&#64;Zizwar · 557 followers</sub></td>
+<td><a href="https://github.com/Zizwar"><img src="https://avatars.githubusercontent.com/u/1431864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zizwar"><b>Ibrahim BIDI</b></a><br><sub>&#64;Zizwar · 553 followers</sub></td>
 <td align="right"><b>410</b></td>
 <td align="right">344</td>
 <td align="right">32</td>
@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/ali-eljerrari"><img src="https://avatars.githubusercontent.com/u/33126685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali-eljerrari"><b>Ali&#95;Eljerrari</b></a><br><sub>&#64;ali-eljerrari · 593 followers</sub></td>
+<td><a href="https://github.com/ali-eljerrari"><img src="https://avatars.githubusercontent.com/u/33126685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali-eljerrari"><b>Ali&#95;Eljerrari</b></a><br><sub>&#64;ali-eljerrari · 585 followers</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">22</td>
 <td align="right">132</td>
@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/abdelkarimhajji"><img src="https://avatars.githubusercontent.com/u/92029974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelkarimhajji"><b>Abdelkarim Hajji</b></a><br><sub>&#64;abdelkarimhajji · 467 followers</sub></td>
+<td><a href="https://github.com/abdelkarimhajji"><img src="https://avatars.githubusercontent.com/u/92029974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelkarimhajji"><b>Abdelkarim Hajji</b></a><br><sub>&#64;abdelkarimhajji · 466 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">25</td>
 <td align="right">0</td>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/AyoubM490"><img src="https://avatars.githubusercontent.com/u/95053734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AyoubM490"><b>Ayoub Chahir</b></a><br><sub>&#64;AyoubM490 · 595 followers</sub></td>
+<td><a href="https://github.com/AyoubM490"><img src="https://avatars.githubusercontent.com/u/95053734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AyoubM490"><b>Ayoub Chahir</b></a><br><sub>&#64;AyoubM490 · 594 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">30</td>
 <td align="right">0</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/najlae01"><img src="https://avatars.githubusercontent.com/u/88176530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/najlae01"><b>Najlae</b></a><br><sub>&#64;najlae01 · 575 followers</sub></td>
+<td><a href="https://github.com/najlae01"><img src="https://avatars.githubusercontent.com/u/88176530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/najlae01"><b>Najlae</b></a><br><sub>&#64;najlae01 · 573 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">31</td>
 <td align="right">0</td>
@@ -1037,7 +1037,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 1,241 discovered developers (1,077 awaiting measurement).
+- **Measured:** 164 of 1,243 discovered developers (1,079 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 173 in round 1.

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;197k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;197k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SG.json">JSON</a>
 
 </div>
 
@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/justrach"><img src="https://avatars.githubusercontent.com/u/54503978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justrach"><b>Rach</b></a><br><sub>&#64;justrach · 516 followers</sub></td>
+<td><a href="https://github.com/justrach"><img src="https://avatars.githubusercontent.com/u/54503978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justrach"><b>Rach</b></a><br><sub>&#64;justrach · 517 followers</sub></td>
 <td align="right"><b>16,754</b></td>
 <td align="right">11,921</td>
 <td align="right">2,889</td>
@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/joway"><img src="https://avatars.githubusercontent.com/u/8353464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joway"><b>Joway</b></a><br><sub>&#64;joway · 537 followers</sub></td>
+<td><a href="https://github.com/joway"><img src="https://avatars.githubusercontent.com/u/8353464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joway"><b>Joway</b></a><br><sub>&#64;joway · 540 followers</sub></td>
 <td align="right"><b>616</b></td>
 <td align="right">490</td>
 <td align="right">102</td>
@@ -863,7 +863,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/juzhiyuan"><img src="https://avatars.githubusercontent.com/u/2106987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juzhiyuan"><b>Zhi Yuan Ju</b></a><br><sub>&#64;juzhiyuan · 580 followers</sub></td>
+<td><a href="https://github.com/juzhiyuan"><img src="https://avatars.githubusercontent.com/u/2106987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juzhiyuan"><b>Zhi Yuan Ju</b></a><br><sub>&#64;juzhiyuan · 579 followers</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">47</td>
 <td align="right">30</td>
@@ -936,7 +936,7 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Chua CheeWee](https://github.com/chuacw) <sub>&#64;chuacw</sub> | **166** | 102 | 25 | 0 | 28 |
 | 102 | [Uli](https://github.com/u1i) <sub>&#64;u1i</sub> | **159** | 132 | 0 | 0 | 0 |
-| 103 | [xieydd](https://github.com/xieydd) <sub>&#64;xieydd</sub> | **149** | 78 | 31 | 24 | 8 |
+| 103 | [xieydd](https://github.com/xieydd) <sub>&#64;xieydd</sub> | **154** | 81 | 34 | 23 | 8 |
 | 104 | [iosmanthus](https://github.com/iosmanthus) <sub>&#64;iosmanthus</sub> | **147** | 87 | 13 | 29 | 2 |
 | 105 | [Joel Mun](https://github.com/9oelM) <sub>&#64;9oelM</sub> | **124** | 93 | 19 | 0 | 0 |
 | 106 | [Tamas Piros](https://github.com/tpiros) <sub>&#64;tpiros</sub> | **123** | 80 | 6 | 0 | 6 |

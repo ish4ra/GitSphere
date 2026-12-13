@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>176</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;223k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>176</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;223k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DK.json">JSON</a>
 
 </div>
 
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/FrederikBolding"><img src="https://avatars.githubusercontent.com/u/1561200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrederikBolding"><b>Frederik Bolding</b></a><br><sub>&#64;FrederikBolding · 485 followers</sub></td>
+<td><a href="https://github.com/FrederikBolding"><img src="https://avatars.githubusercontent.com/u/1561200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrederikBolding"><b>Frederik Bolding</b></a><br><sub>&#64;FrederikBolding · 484 followers</sub></td>
 <td align="right"><b>2,212</b></td>
 <td align="right">790</td>
 <td align="right">477</td>
@@ -476,7 +476,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/david-christiansen"><img src="https://avatars.githubusercontent.com/u/115330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david-christiansen"><b>David Thrane Christiansen</b></a><br><sub>&#64;david-christiansen · 589 followers</sub></td>
+<td><a href="https://github.com/david-christiansen"><img src="https://avatars.githubusercontent.com/u/115330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david-christiansen"><b>David Thrane Christiansen</b></a><br><sub>&#64;david-christiansen · 590 followers</sub></td>
 <td align="right"><b>1,451</b></td>
 <td align="right">704</td>
 <td align="right">627</td>
@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/alexanmtz"><img src="https://avatars.githubusercontent.com/u/88840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanmtz"><b>Alexandre Magno</b></a><br><sub>&#64;alexanmtz · 454 followers</sub></td>
+<td><a href="https://github.com/alexanmtz"><img src="https://avatars.githubusercontent.com/u/88840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanmtz"><b>Alexandre Magno</b></a><br><sub>&#64;alexanmtz · 453 followers</sub></td>
 <td align="right"><b>1,075</b></td>
 <td align="right">879</td>
 <td align="right">158</td>
@@ -702,11 +702,11 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/max-baz"><img src="https://avatars.githubusercontent.com/u/1177900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/max-baz"><b>Max Baz</b></a><br><sub>&#64;max-baz · 330 followers</sub></td>
-<td align="right"><b>602</b></td>
-<td align="right">499</td>
-<td align="right">46</td>
-<td align="right">32</td>
-<td align="right">18</td>
+<td align="right"><b>596</b></td>
+<td align="right">489</td>
+<td align="right">47</td>
+<td align="right">34</td>
+<td align="right">19</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -962,7 +962,7 @@
 | 126 | [Changlu Guo](https://github.com/clguo) <sub>&#64;clguo</sub> | **117** | 99 | 0 | 0 | 1 |
 | 127 | [Daniel Hershcovich](https://github.com/danielhers) <sub>&#64;danielhers</sub> | **116** | 98 | 16 | 0 | 0 |
 | 128 | [Michael Thomsen](https://github.com/mit-mit) <sub>&#64;mit-mit</sub> | **116** | 47 | 35 | 15 | 12 |
-| 129 | [Andreas Lind](https://github.com/papandreou) <sub>&#64;papandreou</sub> | **100** | 70 | 20 | 5 | 1 |
+| 129 | [Andreas Lind](https://github.com/papandreou) <sub>&#64;papandreou</sub> | **101** | 71 | 20 | 5 | 1 |
 | 130 | [Rune Kaagaard](https://github.com/runekaagaard) <sub>&#64;runekaagaard</sub> | **99** | 82 | 12 | 0 | 1 |
 | 131 | [Kenny Levinsen](https://github.com/kennylevinsen) <sub>&#64;kennylevinsen</sub> | **95** | 45 | 12 | 24 | 5 |
 | 132 | [n0kovo](https://github.com/n0kovo) <sub>&#64;n0kovo</sub> | **92** | 58 | 9 | 2 | 5 |
@@ -1073,7 +1073,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 183 of 1,318 discovered developers (1,135 awaiting measurement).
+- **Measured:** 183 of 1,322 discovered developers (1,139 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

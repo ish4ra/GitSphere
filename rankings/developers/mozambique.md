@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/DandelionSprout"><img src="https://avatars.githubusercontent.com/u/22780683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DandelionSprout"><b>Imre Eilertsen</b></a><br><sub>&#64;DandelionSprout</sub></td>
-<td align="right"><b>455</b></td>
+<td align="right"><b>454</b></td>
 <td align="right">224</td>
 <td><sub>A chair.</sub></td>
 </tr>

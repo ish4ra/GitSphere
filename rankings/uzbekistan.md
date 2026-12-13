@@ -256,14 +256,14 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/BernieTv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BernieTv/ElevenLabs-Clone"><b>BernieTv/ElevenLabs-Clone</b></a><br><sub>A self-hosted ElevenLabs clone for text-to-speech, voice conversion, and AI audio generation with Docker, FastAPI, and…</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">75</td>
+<td align="right"><b>209</b></td>
+<td align="right">74</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/mukhriddin-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mukhriddin-dev/mukhriddin-dev"><b>mukhriddin-dev/mukhriddin-dev</b></a></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 71 stars; 150 attributed candidates are tracked.
-- 140 multi-repository owners are queued for expansion.
+- 134 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

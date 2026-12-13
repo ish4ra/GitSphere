@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 552</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 96</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 556</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 96</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/olzhas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olzhas/rrt_toolbox"><b>olzhas/rrt&#95;toolbox</b></a><br><sub>RRT, RRT&#42;, RRT&#42;FN algorithms for MATLAB</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">50</td>
+<td>MATLAB</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/git-cheat"><b>0xAX/git-cheat</b></a><br><sub>git cheat sheets in your command line</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">36</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/olzhas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olzhas/rrt_toolbox"><b>olzhas/rrt&#95;toolbox</b></a><br><sub>RRT, RRT&#42;, RRT&#42;FN algorithms for MATLAB</sub></td>
-<td align="right"><b>215</b></td>
-<td align="right">50</td>
-<td>MATLAB</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -752,7 +752,7 @@
 | Objective-C | 1 | ▋ | 390 | #51 <a href="https://github.com/mixdesign/AAShareBubbles">mixdesign/AAShareBubbles</a> |
 | CSS | 1 | ▋ | 344 | #55 <a href="https://github.com/ninsent/Ore-UI-theme-pack">ninsent/Ore-UI-theme-pack</a> |
 | Vue | 1 | ▋ | 220 | #85 <a href="https://github.com/hiyali/vue-smooth-picker">hiyali/vue-smooth-picker</a> |
-| MATLAB | 1 | ▋ | 215 | #87 <a href="https://github.com/olzhas/rrt_toolbox">olzhas/rrt&#95;toolbox</a> |
+| MATLAB | 1 | ▋ | 216 | #86 <a href="https://github.com/olzhas/rrt_toolbox">olzhas/rrt&#95;toolbox</a> |
 
 </details>
 
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 186 stars; 150 attributed candidates are tracked.
-- 127 multi-repository owners are queued for expansion.
+- 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

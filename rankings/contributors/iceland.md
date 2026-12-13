@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 966</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 132</sub> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 967</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 132</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>132</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;161k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>132</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;161k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IS.json">JSON</a>
 
 </div>
 
@@ -90,10 +90,10 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/christroutner"><img src="https://avatars.githubusercontent.com/u/9870991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christroutner"><b>Chris Troutner</b></a><br><sub>&#64;christroutner · 135 followers</sub></td>
-<td align="right"><b>2,753</b></td>
-<td align="right">2,432</td>
-<td align="right">208</td>
-<td align="right">91</td>
+<td align="right"><b>2,774</b></td>
+<td align="right">2,395</td>
+<td align="right">186</td>
+<td align="right">172</td>
 <td align="right">4</td>
 </tr>
 <tr>
@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/koddsson"><img src="https://avatars.githubusercontent.com/u/318208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koddsson"><b>Kristján Oddsson</b></a><br><sub>&#64;koddsson · 484 followers</sub></td>
+<td><a href="https://github.com/koddsson"><img src="https://avatars.githubusercontent.com/u/318208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koddsson"><b>Kristján Oddsson</b></a><br><sub>&#64;koddsson · 483 followers</sub></td>
 <td align="right"><b>1,006</b></td>
 <td align="right">541</td>
 <td align="right">240</td>
@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/jalcine"><img src="https://avatars.githubusercontent.com/u/452100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jalcine"><b>jalciné</b></a><br><sub>&#64;jalcine · 534 followers</sub></td>
+<td><a href="https://github.com/jalcine"><img src="https://avatars.githubusercontent.com/u/452100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jalcine"><b>jalciné</b></a><br><sub>&#64;jalcine · 533 followers</sub></td>
 <td align="right"><b>570</b></td>
 <td align="right">390</td>
 <td align="right">66</td>
@@ -998,10 +998,10 @@
 | 🥈 | [Gustavo De Souza](https://github.com/gusthavosouza) <sub>&#64;gusthavosouza</sub> | **358** | #5 |
 | 🥉 | [Rohit Goswami](https://github.com/HaoZeke) <sub>&#64;HaoZeke</sub> | **221** | #1 |
 | 4 | [Hermann Björgvin](https://github.com/HermannBjorgvin) <sub>&#64;HermannBjorgvin</sub> | **210** | #7 |
-| 5 | [Yann Vaillant](https://github.com/vayan) <sub>&#64;vayan</sub> | **125** | #58 |
-| 6 | [omg-xtao](https://github.com/omg-xtao) <sub>&#64;omg-xtao</sub> | **122** | #18 |
-| 7 | [Eiríkur Heiðar Nilsson](https://github.com/eirikurn) <sub>&#64;eirikurn</sub> | **103** | #57 |
-| 8 | [Chris Troutner](https://github.com/christroutner) <sub>&#64;christroutner</sub> | **91** | #8 |
+| 5 | [Chris Troutner](https://github.com/christroutner) <sub>&#64;christroutner</sub> | **172** | #8 |
+| 6 | [Yann Vaillant](https://github.com/vayan) <sub>&#64;vayan</sub> | **125** | #58 |
+| 7 | [omg-xtao](https://github.com/omg-xtao) <sub>&#64;omg-xtao</sub> | **122** | #18 |
+| 8 | [Eiríkur Heiðar Nilsson](https://github.com/eirikurn) <sub>&#64;eirikurn</sub> | **103** | #57 |
 | 9 | [Borgar](https://github.com/borgar) <sub>&#64;borgar</sub> | **55** | #23 |
 | 10 | [Egil Hansen](https://github.com/egil) <sub>&#64;egil</sub> | **47** | #11 |
 
@@ -1029,7 +1029,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 966 discovered developers (796 awaiting measurement).
+- **Measured:** 170 of 967 discovered developers (797 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 107 in round 1.

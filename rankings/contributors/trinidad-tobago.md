@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
 
 </div>
 
@@ -107,6 +107,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/matteing"><img src="https://avatars.githubusercontent.com/u/7959397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matteing"><b>Sergio Mattei</b></a><br><sub>&#64;matteing · 205 followers</sub></td>
+<td align="right"><b>474</b></td>
+<td align="right">419</td>
+<td align="right">43</td>
+<td align="right">2</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/shawnklewis"><img src="https://avatars.githubusercontent.com/u/6971127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shawnklewis"><b>Shawn K. Lewis</b></a><br><sub>&#64;shawnklewis · 3 followers</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">403</td>
@@ -115,7 +124,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/A-Hazzard"><img src="https://avatars.githubusercontent.com/u/62683196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-Hazzard"><b>Aaron Hazzard</b></a><br><sub>&#64;A-Hazzard · 12 followers</sub></td>
 <td align="right"><b>426</b></td>
 <td align="right">410</td>
@@ -124,7 +133,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/dmcken"><img src="https://avatars.githubusercontent.com/u/4503053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmcken"><b>David Mc Ken</b></a><br><sub>&#64;dmcken · 2 followers</sub></td>
 <td align="right"><b>418</b></td>
 <td align="right">403</td>
@@ -133,7 +142,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/JadeOfMaar"><img src="https://avatars.githubusercontent.com/u/13386567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JadeOfMaar"><b>JadeOfMaar</b></a><br><sub>&#64;JadeOfMaar · 21 followers</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">342</td>
@@ -142,22 +151,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/KamiKitsune420"><img src="https://avatars.githubusercontent.com/u/66650605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamiKitsune420"><b>Adel Spence</b></a><br><sub>&#64;KamiKitsune420 · 29 followers</sub></td>
 <td align="right"><b>359</b></td>
 <td align="right">337</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/matteing"><img src="https://avatars.githubusercontent.com/u/7959397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matteing"><b>Sergio Mattei</b></a><br><sub>&#64;matteing · 205 followers</sub></td>
-<td align="right"><b>351</b></td>
-<td align="right">319</td>
-<td align="right">20</td>
-<td align="right">2</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -938,12 +938,12 @@
 | 🥈 | [Osei Fortune](https://github.com/triniwiz) <sub>&#64;triniwiz</sub> | **553** | #2 |
 | 🥉 | [Reza Rajan](https://github.com/rezarajan) <sub>&#64;rezarajan</sub> | **148** | #3 |
 | 4 | [Rishi Latchmepersad](https://github.com/rishi-latchmepersad) <sub>&#64;rishi-latchmepersad</sub> | **68** | #9 |
-| 5 | [Marcus Sanatan](https://github.com/msanatan) <sub>&#64;msanatan</sub> | **36** | #16 |
-| 6 | [Joseph Singh](https://github.com/joes9987) <sub>&#64;joes9987</sub> | **27** | #19 |
-| 7 | [JadeOfMaar](https://github.com/JadeOfMaar) <sub>&#64;JadeOfMaar</sub> | **26** | #13 |
-| 8 | [アレクシス ジョサイア](https://github.com/JOSIAHTHEPROGRAMMER) <sub>&#64;JOSIAHTHEPROGRAMMER</sub> | **24** | #7 |
-| 9 | [Kyle E DeFreitas](https://github.com/kyledef) <sub>&#64;kyledef</sub> | **21** | #55 |
-| 10 | [Sergio Mattei](https://github.com/matteing) <sub>&#64;matteing</sub> | **20** | #15 |
+| 5 | [Sergio Mattei](https://github.com/matteing) <sub>&#64;matteing</sub> | **43** | #10 |
+| 6 | [Marcus Sanatan](https://github.com/msanatan) <sub>&#64;msanatan</sub> | **36** | #16 |
+| 7 | [Joseph Singh](https://github.com/joes9987) <sub>&#64;joes9987</sub> | **27** | #19 |
+| 8 | [JadeOfMaar](https://github.com/JadeOfMaar) <sub>&#64;JadeOfMaar</sub> | **26** | #14 |
+| 9 | [アレクシス ジョサイア](https://github.com/JOSIAHTHEPROGRAMMER) <sub>&#64;JOSIAHTHEPROGRAMMER</sub> | **24** | #7 |
+| 10 | [Kyle E DeFreitas](https://github.com/kyledef) <sub>&#64;kyledef</sub> | **21** | #55 |
 
 </details>
 
@@ -960,7 +960,7 @@
 | 6 | [Arnold Chand](https://github.com/creativenull) <sub>&#64;creativenull</sub> | **5** | #8 |
 | 7 | [Jonathan Herbert](https://github.com/foohyfooh) <sub>&#64;foohyfooh</sub> | **4** | #46 |
 | 8 | [Darnell Garcia](https://github.com/ZeroDayz77) <sub>&#64;ZeroDayz77</sub> | **3** | #29 |
-| 9 | [Sergio Mattei](https://github.com/matteing) <sub>&#64;matteing</sub> | **2** | #15 |
+| 9 | [Sergio Mattei](https://github.com/matteing) <sub>&#64;matteing</sub> | **2** | #10 |
 | 10 | [Kyle E DeFreitas](https://github.com/kyledef) <sub>&#64;kyledef</sub> | **2** | #55 |
 
 </details>

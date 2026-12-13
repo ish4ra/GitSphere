@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 8</sub> | <a href="./developers/u-s-outlying-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 16</sub></a> | <a href="./contributors/u-s-outlying-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 3</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 7</sub> | <a href="./developers/u-s-outlying-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 16</sub></a> | <a href="./contributors/u-s-outlying-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 3</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>8</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;32 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UM.json">JSON</a>
-
-> **Not yet re-verified.** 3 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>7</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;32 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UM.json">JSON</a>
 
 </div>
 
@@ -61,20 +59,13 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/Doge-Linux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Doge-Linux/Doge-Logos"><b>Doge-Linux/Doge-Logos</b></a></td>
+<td><img src="https://github.com/Doge-Linux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Doge-Linux/Doge-Logos"><b>Doge-Linux/Doge-Logos</b></a><br><sub>Doge Linux logos and Background</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/faykhet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faykhet/cokies.xyz"><b>faykhet/cokies.xyz</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><img src="https://github.com/IiDxmon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IiDxmon/Yinn"><b>IiDxmon/Yinn</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -86,14 +77,13 @@
 ## 🧩 By language
 
 <details>
-<summary><b>4 languages</b> — led by Python (3 repositories)</summary>
+<summary><b>3 languages</b> — led by Python (3 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 3 | ████████ | 29 | #1 <a href="https://github.com/realjarvis69/NintenDeck">realjarvis69/NintenDeck</a> |
 | No language detected | 3 | ████████ | 1 | #5 <a href="https://github.com/RanchoSM/CTSDirectlinkLibrary">RanchoSM/CTSDirectlinkLibrary</a> |
 | Java | 1 | ██▋ | 2 | #3 <a href="https://github.com/mijail73/Introduccion-al-Desarrollo-de-Programas-con-Java">mijail73/Introduccion-al-Desarrollo-de-…</a> |
-| JavaScript | 1 | ██▋ | 0 | #7 <a href="https://github.com/faykhet/cokies.xyz">faykhet/cokies.xyz</a> |
 
 </details>
 
@@ -102,8 +92,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 8 attributed candidates are tracked.
-- 3 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 7 attributed candidates are tracked.
 - 26 multi-repository owners are queued for expansion.
 - **Location discovery:** term 26 of 29 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

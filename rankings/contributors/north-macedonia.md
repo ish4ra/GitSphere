@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>121</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>121</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MK.json">JSON</a>
 
 </div>
 
@@ -225,10 +225,10 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/gdamjan"><img src="https://avatars.githubusercontent.com/u/81654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdamjan"><b>Дамјан Георгиевски</b></a><br><sub>&#64;gdamjan · 144 followers</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>325</b></td>
 <td align="right">246</td>
-<td align="right">31</td>
-<td align="right">18</td>
+<td align="right">28</td>
+<td align="right">19</td>
 <td align="right">14</td>
 </tr>
 <tr>
@@ -989,8 +989,8 @@
 | 4 | [Andrej](https://github.com/andrejsshell) <sub>&#64;andrejsshell</sub> | **60** | #6 |
 | 5 | [Stojan Dimitrovski](https://github.com/hf) <sub>&#64;hf</sub> | **59** | #55 |
 | 6 | [Haled Odat](https://github.com/HalidOdat) <sub>&#64;HalidOdat</sub> | **45** | #14 |
-| 7 | [Darko Gjorgjijoski](https://github.com/gdarko) <sub>&#64;gdarko</sub> | **18** | #3 |
-| 8 | [Дамјан Георгиевски](https://github.com/gdamjan) <sub>&#64;gdamjan</sub> | **18** | #23 |
+| 7 | [Дамјан Георгиевски](https://github.com/gdamjan) <sub>&#64;gdamjan</sub> | **19** | #23 |
+| 8 | [Darko Gjorgjijoski](https://github.com/gdarko) <sub>&#64;gdarko</sub> | **18** | #3 |
 | 9 | [Stefan Milev](https://github.com/Delemangi) <sub>&#64;Delemangi</sub> | **16** | #1 |
 | 10 | [Daniel Ilievski](https://github.com/danielilievskii) <sub>&#64;danielilievskii</sub> | **15** | #29 |
 

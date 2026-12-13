@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;102k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;102k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
 
 </div>
 
@@ -90,11 +90,11 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Danziger"><img src="https://avatars.githubusercontent.com/u/6564894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danziger"><b>Dani Gámez Franco</b></a><br><sub>&#64;Danziger · 137 followers</sub></td>
-<td align="right"><b>877</b></td>
-<td align="right">314</td>
-<td align="right">189</td>
-<td align="right">350</td>
-<td align="right">23</td>
+<td align="right"><b>950</b></td>
+<td align="right">331</td>
+<td align="right">211</td>
+<td align="right">367</td>
+<td align="right">40</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -188,21 +188,21 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/insanerask77"><img src="https://avatars.githubusercontent.com/u/90782385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/insanerask77"><b>Rafa Madolell Vargas</b></a><br><sub>&#64;insanerask77 · 5 followers</sub></td>
+<td align="right"><b>507</b></td>
+<td align="right">372</td>
+<td align="right">103</td>
+<td align="right">1</td>
+<td align="right">9</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/AdriaCarrera"><img src="https://avatars.githubusercontent.com/u/23333654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdriaCarrera"><b>Adrià Carrera</b></a><br><sub>&#64;AdriaCarrera · 26 followers</sub></td>
 <td align="right"><b>490</b></td>
 <td align="right">308</td>
 <td align="right">63</td>
 <td align="right">117</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/insanerask77"><img src="https://avatars.githubusercontent.com/u/90782385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/insanerask77"><b>Rafa Madolell Vargas</b></a><br><sub>&#64;insanerask77 · 5 followers</sub></td>
-<td align="right"><b>464</b></td>
-<td align="right">329</td>
-<td align="right">103</td>
-<td align="right">1</td>
-<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -973,7 +973,7 @@
 | 🥉 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **437** | #5 |
 | 4 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **261** | #6 |
 | 5 | [Albert Castellana](https://github.com/acastellana) <sub>&#64;acastellana</sub> | **227** | #3 |
-| 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **189** | #8 |
+| 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **211** | #8 |
 | 7 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **185** | #11 |
 | 8 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **183** | #12 |
 | 9 | [Luke Prochazka](https://github.com/tap1r) <sub>&#64;tap1r</sub> | **140** | #7 |
@@ -986,10 +986,10 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **350** | #8 |
+| 🥇 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **367** | #8 |
 | 🥈 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **310** | #12 |
 | 🥉 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **187** | #4 |
-| 4 | [Adrià Carrera](https://github.com/AdriaCarrera) <sub>&#64;AdriaCarrera</sub> | **117** | #19 |
+| 4 | [Adrià Carrera](https://github.com/AdriaCarrera) <sub>&#64;AdriaCarrera</sub> | **117** | #20 |
 | 5 | [Mykola Marzhan](https://github.com/delgod) <sub>&#64;delgod</sub> | **37** | #43 |
 | 6 | [Dani Martin Jimenez](https://github.com/damarnez) <sub>&#64;damarnez</sub> | **35** | #32 |
 | 7 | [George Agapov](https://github.com/georgeee) <sub>&#64;georgeee</sub> | **31** | #26 |
@@ -1009,7 +1009,7 @@
 | 🥉 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **146** | #25 |
 | 4 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **135** | #11 |
 | 5 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **45** | #5 |
-| 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **23** | #8 |
+| 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **40** | #8 |
 | 7 | [estemobs](https://github.com/Estemobs) <sub>&#64;Estemobs</sub> | **22** | #9 |
 | 8 | [Kopenkin Dmitrii](https://github.com/kopenkinda) <sub>&#64;kopenkinda</sub> | **15** | #16 |
 | 9 | [Josep Oriol Carné](https://github.com/joor0x) <sub>&#64;joor0x</sub> | **13** | #57 |

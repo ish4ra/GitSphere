@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>178</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;620k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>178</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;620k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CA.json">JSON</a>
 
 </div>
 
@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/Qard"><img src="https://avatars.githubusercontent.com/u/205482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qard"><b>Stephen Belanger</b></a><br><sub>&#64;Qard · 526 followers</sub></td>
+<td><a href="https://github.com/Qard"><img src="https://avatars.githubusercontent.com/u/205482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qard"><b>Stephen Belanger</b></a><br><sub>&#64;Qard · 525 followers</sub></td>
 <td align="right"><b>7,361</b></td>
 <td align="right">5,233</td>
 <td align="right">1,649</td>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/RobLoach"><img src="https://avatars.githubusercontent.com/u/25086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobLoach"><b>Rob Loach</b></a><br><sub>&#64;RobLoach · 576 followers</sub></td>
+<td><a href="https://github.com/RobLoach"><img src="https://avatars.githubusercontent.com/u/25086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobLoach"><b>Rob Loach</b></a><br><sub>&#64;RobLoach · 575 followers</sub></td>
 <td align="right"><b>7,323</b></td>
 <td align="right">4,284</td>
 <td align="right">1,655</td>
@@ -512,7 +512,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/JLHwung"><img src="https://avatars.githubusercontent.com/u/3607926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JLHwung"><b>Huáng Jùnliàng</b></a><br><sub>&#64;JLHwung · 481 followers</sub></td>
+<td><a href="https://github.com/JLHwung"><img src="https://avatars.githubusercontent.com/u/3607926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JLHwung"><b>Huáng Jùnliàng</b></a><br><sub>&#64;JLHwung · 480 followers</sub></td>
 <td align="right"><b>1,678</b></td>
 <td align="right">714</td>
 <td align="right">513</td>
@@ -611,7 +611,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/fand"><img src="https://avatars.githubusercontent.com/u/1403842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fand"><b>AMAGI / Jun Yuri</b></a><br><sub>&#64;fand · 588 followers</sub></td>
+<td><a href="https://github.com/fand"><img src="https://avatars.githubusercontent.com/u/1403842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fand"><b>AMAGI / Jun Yuri</b></a><br><sub>&#64;fand · 589 followers</sub></td>
 <td align="right"><b>1,333</b></td>
 <td align="right">1,037</td>
 <td align="right">249</td>
@@ -684,8 +684,8 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/zoffixznet"><img src="https://avatars.githubusercontent.com/u/5747918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zoffixznet"><b>Zoffix Znet</b></a><br><sub>&#64;zoffixznet · 130 followers</sub></td>
-<td align="right"><b>1,127</b></td>
-<td align="right">1,112</td>
+<td align="right"><b>1,129</b></td>
+<td align="right">1,114</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1006,9 +1006,9 @@
 | 170 | [Q](https://github.com/ItsJonQ) <sub>&#64;ItsJonQ</sub> | **11** | 3 | 0 | 0 | 1 |
 | 171 | [Khoi Hoang](https://github.com/khoih-prog) <sub>&#64;khoih-prog</sub> | **8** | 0 | 0 | 0 | 0 |
 | 172 | [Pablo Duboue](https://github.com/DrDub) <sub>&#64;DrDub</sub> | **5** | 0 | 2 | 0 | 0 |
-| 173 | [Alain Martel](https://github.com/AJMartel) <sub>&#64;AJMartel</sub> | **5** | 0 | 0 | 0 | 0 |
-| 174 | [Mark Jones](https://github.com/awgeezrick) <sub>&#64;awgeezrick</sub> | **4** | 4 | 0 | 0 | 0 |
-| 175 | [Dominic Tremblay](https://github.com/DominicTremblay) <sub>&#64;DominicTremblay</sub> | **4** | 1 | 0 | 0 | 0 |
+| 173 | [Mark Jones](https://github.com/awgeezrick) <sub>&#64;awgeezrick</sub> | **4** | 4 | 0 | 0 | 0 |
+| 174 | [Dominic Tremblay](https://github.com/DominicTremblay) <sub>&#64;DominicTremblay</sub> | **4** | 1 | 0 | 0 | 0 |
+| 175 | [Alain Martel](https://github.com/AJMartel) <sub>&#64;AJMartel</sub> | **4** | 0 | 0 | 0 | 0 |
 | 176 | [Olivier Wietrich](https://github.com/bredele) <sub>&#64;bredele</sub> | **2** | 0 | 0 | 0 | 0 |
 | 177 | [Peter deHaan](https://github.com/pdehaan) <sub>&#64;pdehaan</sub> | **1** | 0 | 0 | 0 | 1 |
 | 178 | [Asad Saeeduddin](https://github.com/masaeedu) <sub>&#64;masaeedu</sub> | **1** | 0 | 0 | 0 | 1 |
@@ -1075,7 +1075,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 186 of 1,842 discovered developers (1,656 awaiting measurement).
+- **Measured:** 186 of 1,841 discovered developers (1,655 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 102 in round 2.

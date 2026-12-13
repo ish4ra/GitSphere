@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ykro"><img src="https://avatars.githubusercontent.com/u/398169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ykro"><b>Adrián Catalán</b></a><br><sub>&#64;ykro</sub></td>
-<td align="right"><b>437</b></td>
+<td align="right"><b>438</b></td>
 <td align="right">198</td>
 <td><sub>Guatemala</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/bryan967132"><img src="https://avatars.githubusercontent.com/u/81400332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryan967132"><b>Bryan Tejaxún</b></a><br><sub>&#64;bryan967132</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>269</b></td>
 <td align="right">72</td>
 <td><sub>Guatemala</sub></td>
 </tr>
@@ -214,8 +214,8 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/acwilan"><img src="https://avatars.githubusercontent.com/u/317590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acwilan"><b>Andres Rovira</b></a><br><sub>&#64;acwilan</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">81</td>
+<td align="right"><b>86</b></td>
+<td align="right">83</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>

@@ -66,17 +66,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/PaulKabyn"><img src="https://avatars.githubusercontent.com/u/239605457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulKabyn"><b>Paul Kabyn</b></a><br><sub>&#64;PaulKabyn</sub></td>
+<td align="right"><b>470</b></td>
+<td align="right">0</td>
+<td><sub>Frankfurt am Main, Malta</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/camilamacedo86"><img src="https://avatars.githubusercontent.com/u/7708031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/camilamacedo86"><b>Camila Macedo</b></a><br><sub>&#64;camilamacedo86</sub></td>
 <td align="right"><b>445</b></td>
 <td align="right">61</td>
 <td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/PaulKabyn"><img src="https://avatars.githubusercontent.com/u/239605457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulKabyn"><b>Paul Kabyn</b></a><br><sub>&#64;PaulKabyn</sub></td>
-<td align="right"><b>429</b></td>
-<td align="right">0</td>
-<td><sub>Frankfurt am Main, Malta</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/melihberberolu"><img src="https://avatars.githubusercontent.com/u/3721734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melihberberolu"><b>Melih</b></a><br><sub>&#64;melihberberolu</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>153</b></td>
 <td align="right">58</td>
 <td><sub>Malta</sub></td>
 </tr>

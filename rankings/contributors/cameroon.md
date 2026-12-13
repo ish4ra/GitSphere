@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 759</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 158</sub> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 960</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 158</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>158</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;63k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>158</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;63k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CM.json">JSON</a>
 
 </div>
 
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arielpetit"><b>arielpetit</b></a><br><sub>&#64;Arielpetit · 533 followers</sub></td>
+<td><a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arielpetit"><b>arielpetit</b></a><br><sub>&#64;Arielpetit · 524 followers</sub></td>
 <td align="right"><b>1,692</b></td>
 <td align="right">1,185</td>
 <td align="right">203</td>
@@ -179,15 +179,6 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/Starland9"><img src="https://avatars.githubusercontent.com/u/86841267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Starland9"><b>Landry Simo</b></a><br><sub>&#64;Starland9 · 106 followers</sub></td>
-<td align="right"><b>929</b></td>
-<td align="right">882</td>
-<td align="right">17</td>
-<td align="right">2</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/syntrydy"><img src="https://avatars.githubusercontent.com/u/7513418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syntrydy"><b>gasmyr</b></a><br><sub>&#64;syntrydy · 5 followers</sub></td>
 <td align="right"><b>910</b></td>
 <td align="right">465</td>
@@ -196,13 +187,22 @@
 <td align="right">184</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/ken-morel"><img src="https://avatars.githubusercontent.com/u/137279923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ken-morel"><b>Engon Ken Morel</b></a><br><sub>&#64;ken-morel · 148 followers</sub></td>
 <td align="right"><b>866</b></td>
 <td align="right">788</td>
 <td align="right">32</td>
 <td align="right">0</td>
 <td align="right">31</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/Starland9"><img src="https://avatars.githubusercontent.com/u/86841267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Starland9"><b>Landry Simo</b></a><br><sub>&#64;Starland9 · 105 followers</sub></td>
+<td align="right"><b>834</b></td>
+<td align="right">794</td>
+<td align="right">12</td>
+<td align="right">2</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -485,19 +485,19 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/trey-rosius"><img src="https://avatars.githubusercontent.com/u/29162353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trey-rosius"><b>Ro</b></a><br><sub>&#64;trey-rosius · 88 followers</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">128</td>
-<td align="right">5</td>
+<td><a href="https://github.com/Asam237"><img src="https://avatars.githubusercontent.com/u/34966088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asam237"><b>Asam</b></a><br><sub>&#64;Asam237 · 58 followers</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">133</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/Asam237"><img src="https://avatars.githubusercontent.com/u/34966088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asam237"><b>Asam</b></a><br><sub>&#64;Asam237 · 58 followers</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">133</td>
-<td align="right">2</td>
+<td><a href="https://github.com/trey-rosius"><img src="https://avatars.githubusercontent.com/u/29162353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trey-rosius"><b>Ro</b></a><br><sub>&#64;trey-rosius · 88 followers</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">114</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1004,7 +1004,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Awambeng](https://github.com/Awambeng) <sub>&#64;Awambeng</sub> | **225** | #12 |
 | 🥈 | [Alchemy Codes](https://github.com/Kanjo-Elkamira-Ndi) <sub>&#64;Kanjo-Elkamira-Ndi</sub> | **223** | #6 |
-| 🥉 | [gasmyr](https://github.com/syntrydy) <sub>&#64;syntrydy</sub> | **210** | #19 |
+| 🥉 | [gasmyr](https://github.com/syntrydy) <sub>&#64;syntrydy</sub> | **210** | #18 |
 | 4 | [JU-NINE NGU CHO](https://github.com/chojuninengu) <sub>&#64;chojuninengu</sub> | **208** | #3 |
 | 5 | [arielpetit](https://github.com/Arielpetit) <sub>&#64;Arielpetit</sub> | **203** | #7 |
 | 6 | [Assah Bismark](https://github.com/AssahBismarkabah) <sub>&#64;AssahBismarkabah</sub> | **178** | #9 |
@@ -1039,7 +1039,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [JU-NINE NGU CHO](https://github.com/chojuninengu) <sub>&#64;chojuninengu</sub> | **204** | #3 |
-| 🥈 | [gasmyr](https://github.com/syntrydy) <sub>&#64;syntrydy</sub> | **184** | #19 |
+| 🥈 | [gasmyr](https://github.com/syntrydy) <sub>&#64;syntrydy</sub> | **184** | #18 |
 | 🥉 | [arielpetit](https://github.com/Arielpetit) <sub>&#64;Arielpetit</sub> | **171** | #7 |
 | 4 | [Awambeng](https://github.com/Awambeng) <sub>&#64;Awambeng</sub> | **167** | #12 |
 | 5 | [AKANA SIGNING JOSIAS AARON](https://github.com/Josiasange37) <sub>&#64;Josiasange37</sub> | **127** | #8 |
@@ -1055,7 +1055,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 759 discovered developers (574 awaiting measurement).
+- **Measured:** 185 of 960 discovered developers (775 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 115 in round 1.

@@ -231,7 +231,7 @@
   {"rank":222,"id":"MDQ6VXNlcjc3Njg4NzUy","login":"AkmyratYazlyyev","name":"Akmyrat","url":"https://github.com/AkmyratYazlyyev","avatarUrl":"https://avatars.githubusercontent.com/u/77688752?s=80&v=4","followers":5,"publicRepos":1,"location":"Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":223,"id":"U_kgDOBYo1EQ","login":"Mekan1206","name":"Mahmyt","url":"https://github.com/Mekan1206","avatarUrl":"https://avatars.githubusercontent.com/u/92943633?s=80&v=4","followers":5,"publicRepos":0,"location":"Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-10"},
   {"rank":224,"id":"MDQ6VXNlcjc5MzM0MDE5","login":"udemuradov","name":"Serdar Udemuradov","url":"https://github.com/udemuradov","avatarUrl":"https://avatars.githubusercontent.com/u/79334019?s=80&v=4","followers":5,"publicRepos":0,"location":"Turkmenistan, Turkmenbashi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-10"},
-  {"rank":225,"id":"U_kgDOCicGUg","login":"SerdarOrazmyradov","name":"Serdar","url":"https://github.com/SerdarOrazmyradov","avatarUrl":"https://avatars.githubusercontent.com/u/170329682?s=80&v=4","followers":4,"publicRepos":62,"location":"Ashgabat , Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-10"},
+  {"rank":225,"id":"U_kgDOCicGUg","login":"SerdarOrazmyradov","name":"Serdar","url":"https://github.com/SerdarOrazmyradov","avatarUrl":"https://avatars.githubusercontent.com/u/170329682?s=80&v=4","followers":4,"publicRepos":62,"location":"Ashgabat , Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":226,"id":"U_kgDOC_0Qfw","login":"Bahram2006","name":"Bahram Myradow","url":"https://github.com/Bahram2006","avatarUrl":"https://avatars.githubusercontent.com/u/201134207?s=80&v=4","followers":4,"publicRepos":54,"location":"Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-10"},
   {"rank":227,"id":"MDQ6VXNlcjEwNzg5NDc=","login":"apuokenas","name":"M. Tumėnas","url":"https://github.com/apuokenas","avatarUrl":"https://avatars.githubusercontent.com/u/1078947?s=80&v=4","followers":4,"publicRepos":37,"location":"Cavitas-dendri-başy, Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":228,"id":"MDQ6VXNlcjkwNjA5Mjg5","login":"AtaGurban","name":"Ata Gurban","url":"https://github.com/AtaGurban","avatarUrl":"https://avatars.githubusercontent.com/u/90609289?s=80&v=4","followers":4,"publicRepos":24,"location":"Mary, Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-10"},
@@ -631,8 +631,8 @@
   {"rank":622,"id":"U_kgDOBzoUTw","login":"YakupChv","name":"Yakupmyrat Charyyev","url":"https://github.com/YakupChv","avatarUrl":"https://avatars.githubusercontent.com/u/121246799?s=80&v=4","followers":0,"publicRepos":0,"location":"Turkmenistan, Ashgabat","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":623,"id":"MDQ6VXNlcjY4MTUxMDQx","login":"yazgeldi95","name":"Yazgeldi","url":"https://github.com/yazgeldi95","avatarUrl":"https://avatars.githubusercontent.com/u/68151041?s=80&v=4","followers":0,"publicRepos":0,"location":"Turkmenistan, Mary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "dbaf38051213786e",
-"updatedAt": "2026-12-13T22:43:05.912Z",
+"contentHash": "8ef10f785213d888",
+"updatedAt": "2026-12-13T23:31:21.105Z",
 "verifiedOn": "2026-12-09",
-"generatedAt": "2026-12-13T22:43:05.912Z"
+"generatedAt": "2026-12-13T23:31:21.105Z"
 }

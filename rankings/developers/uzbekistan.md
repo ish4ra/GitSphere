@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;59k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;59k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UZ.json">JSON</a>
 
 </div>
 
@@ -88,44 +88,44 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/KhasanMeliev"><img src="https://avatars.githubusercontent.com/u/84866392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhasanMeliev"><b>Khasan Meliev</b></a><br><sub>&#64;KhasanMeliev</sub></td>
-<td align="right"><b>540</b></td>
+<td align="right"><b>539</b></td>
 <td align="right">77</td>
 <td><sub>Samarkand, Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/sasomiddinov1"><img src="https://avatars.githubusercontent.com/u/87179972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sasomiddinov1"><b>Sayfiddin</b></a><br><sub>&#64;sasomiddinov1</sub></td>
-<td align="right"><b>524</b></td>
+<td align="right"><b>522</b></td>
 <td align="right">84</td>
 <td><sub>Tashkent/Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Rakhimjon"><img src="https://avatars.githubusercontent.com/u/22024327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rakhimjon"><b>Rakhim Abdullayev</b></a><br><sub>&#64;Rakhimjon</sub></td>
-<td align="right"><b>499</b></td>
-<td align="right">290</td>
+<td align="right"><b>497</b></td>
+<td align="right">291</td>
 <td><sub>Tashkent</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Xushnudd"><img src="https://avatars.githubusercontent.com/u/107742731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xushnudd"><b>Xushnud</b></a><br><sub>&#64;Xushnudd</sub></td>
-<td align="right"><b>493</b></td>
+<td align="right"><b>494</b></td>
 <td align="right">23</td>
 <td><sub>Uzbekistan, Samarqand</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/codeby-umar"><img src="https://avatars.githubusercontent.com/u/175531987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeby-umar"><b>Muhammad Umar</b></a><br><sub>&#64;codeby-umar</sub></td>
-<td align="right"><b>478</b></td>
-<td align="right">27</td>
-<td><sub>Uzbekistan</sub></td>
+<td><a href="https://github.com/Abduraxmonnn"><img src="https://avatars.githubusercontent.com/u/90904737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abduraxmonnn"><b>Abdurakhmon</b></a><br><sub>&#64;Abduraxmonnn</sub></td>
+<td align="right"><b>492</b></td>
+<td align="right">48</td>
+<td><sub>Uzbekistan, Tashkent</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Abduraxmonnn"><img src="https://avatars.githubusercontent.com/u/90904737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abduraxmonnn"><b>Abdurakhmon</b></a><br><sub>&#64;Abduraxmonnn</sub></td>
-<td align="right"><b>455</b></td>
-<td align="right">48</td>
-<td><sub>Uzbekistan, Tashkent</sub></td>
+<td><a href="https://github.com/codeby-umar"><img src="https://avatars.githubusercontent.com/u/175531987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeby-umar"><b>Muhammad Umar</b></a><br><sub>&#64;codeby-umar</sub></td>
+<td align="right"><b>477</b></td>
+<td align="right">27</td>
+<td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/azamjonbro"><img src="https://avatars.githubusercontent.com/u/110798985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azamjonbro"><b>Azamjon Abdullayev</b></a><br><sub>&#64;azamjonbro</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">61</td>
 <td><sub>O&#39;zbekiston Namangan</sub></td>
 </tr>

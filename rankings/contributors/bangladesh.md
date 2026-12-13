@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;88k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;88k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BD.json">JSON</a>
 
 </div>
 
@@ -89,15 +89,6 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/enterstudio"><img src="https://avatars.githubusercontent.com/u/25045188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enterstudio"><b>EnterStudios</b></a><br><sub>&#64;enterstudio · 131 followers</sub></td>
-<td align="right"><b>1,727</b></td>
-<td align="right">0</td>
-<td align="right">1,727</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/iamtashanto"><img src="https://avatars.githubusercontent.com/u/112241372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamtashanto"><b>Md Tanvir Ahamed Shanto</b></a><br><sub>&#64;iamtashanto · 1,190 followers</sub></td>
 <td align="right"><b>1,678</b></td>
 <td align="right">1,648</td>
@@ -106,7 +97,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/AnwarHossainSR"><img src="https://avatars.githubusercontent.com/u/43861146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnwarHossainSR"><b>Anwar Hossain</b></a><br><sub>&#64;AnwarHossainSR · 88 followers</sub></td>
 <td align="right"><b>1,514</b></td>
 <td align="right">1,227</td>
@@ -115,7 +106,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">10</td>
 <td><a href="https://github.com/Robinishear"><img src="https://avatars.githubusercontent.com/u/193723697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Robinishear"><b>Robin Ryan</b></a><br><sub>&#64;Robinishear · 196 followers</sub></td>
 <td align="right"><b>1,479</b></td>
 <td align="right">1,398</td>
@@ -124,13 +115,22 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><a href="https://github.com/MunifTanjim"><img src="https://avatars.githubusercontent.com/u/8050659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MunifTanjim"><b>Munif Tanjim</b></a><br><sub>&#64;MunifTanjim · 592 followers</sub></td>
 <td align="right"><b>1,440</b></td>
 <td align="right">1,268</td>
 <td align="right">128</td>
 <td align="right">28</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><a href="https://github.com/enterstudio"><img src="https://avatars.githubusercontent.com/u/25045188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enterstudio"><b>EnterStudios</b></a><br><sub>&#64;enterstudio · 131 followers</sub></td>
+<td align="right"><b>1,408</b></td>
+<td align="right">0</td>
+<td align="right">1,408</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -593,7 +593,7 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/habib-utsho"><img src="https://avatars.githubusercontent.com/u/117377338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habib-utsho"><b>Ahashan Habib Utsho</b></a><br><sub>&#64;habib-utsho · 456 followers</sub></td>
+<td><a href="https://github.com/habib-utsho"><img src="https://avatars.githubusercontent.com/u/117377338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habib-utsho"><b>Ahashan Habib Utsho</b></a><br><sub>&#64;habib-utsho · 457 followers</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">296</td>
 <td align="right">0</td>
@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/hasanmonsur"><img src="https://avatars.githubusercontent.com/u/10324303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasanmonsur"><b>Md. Hasan Monsur</b></a><br><sub>&#64;hasanmonsur · 570 followers</sub></td>
+<td><a href="https://github.com/hasanmonsur"><img src="https://avatars.githubusercontent.com/u/10324303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasanmonsur"><b>Md. Hasan Monsur</b></a><br><sub>&#64;hasanmonsur · 566 followers</sub></td>
 <td align="right"><b>269</b></td>
 <td align="right">236</td>
 <td align="right">0</td>
@@ -908,7 +908,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/lahin31"><img src="https://avatars.githubusercontent.com/u/12637865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahin31"><b>Lahin</b></a><br><sub>&#64;lahin31 · 451 followers</sub></td>
+<td><a href="https://github.com/lahin31"><img src="https://avatars.githubusercontent.com/u/12637865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahin31"><b>Lahin</b></a><br><sub>&#64;lahin31 · 450 followers</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">147</td>
 <td align="right">3</td>
@@ -1018,11 +1018,11 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [EnterStudios](https://github.com/enterstudio) <sub>&#64;enterstudio</sub> | **1,727** | #8 |
+| 🥇 | [EnterStudios](https://github.com/enterstudio) <sub>&#64;enterstudio</sub> | **1,408** | #12 |
 | 🥈 | [Faisal Ahammad](https://github.com/faisalahammad) <sub>&#64;faisalahammad</sub> | **1,082** | #5 |
 | 🥉 | [Md. Ishtiaq Ahamed Fahim](https://github.com/IAFahim) <sub>&#64;IAFahim</sub> | **696** | #1 |
 | 4 | [Shuvro Roy](https://github.com/shuvroroy) <sub>&#64;shuvroroy</sub> | **265** | #33 |
-| 5 | [Anwar Hossain](https://github.com/AnwarHossainSR) <sub>&#64;AnwarHossainSR</sub> | **259** | #10 |
+| 5 | [Anwar Hossain](https://github.com/AnwarHossainSR) <sub>&#64;AnwarHossainSR</sub> | **259** | #9 |
 | 6 | [Sahinur](https://github.com/SahinurDEV) <sub>&#64;SahinurDEV</sub> | **255** | #23 |
 | 7 | [FARHAN MUH TASIM](https://github.com/Gtajisan) <sub>&#64;Gtajisan</sub> | **250** | #20 |
 | 8 | [Nazmul Hossain](https://github.com/seraprogrammer) <sub>&#64;seraprogrammer</sub> | **223** | #17 |
@@ -1044,7 +1044,7 @@
 | 6 | [Md. Ishtiaq Ahamed Fahim](https://github.com/IAFahim) <sub>&#64;IAFahim</sub> | **44** | #1 |
 | 7 | [Anwarul Islam](https://github.com/anwarulislam) <sub>&#64;anwarulislam</sub> | **36** | #74 |
 | 8 | [Salman Ahamed](https://github.com/Salman-Ahamed) <sub>&#64;Salman-Ahamed</sub> | **34** | #56 |
-| 9 | [Munif Tanjim](https://github.com/MunifTanjim) <sub>&#64;MunifTanjim</sub> | **28** | #12 |
+| 9 | [Munif Tanjim](https://github.com/MunifTanjim) <sub>&#64;MunifTanjim</sub> | **28** | #11 |
 | 10 | [Tanvir Islam Streame](https://github.com/tanvirstreame) <sub>&#64;tanvirstreame</sub> | **15** | #113 |
 
 </details>
@@ -1071,7 +1071,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 187 of 1,300 discovered developers (1,113 awaiting measurement).
+- **Measured:** 187 of 1,313 discovered developers (1,126 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 172 in round 2.

@@ -318,409 +318,409 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/CryceTruly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CryceTruly/truly-contacts-youtube"><b>CryceTruly/truly-contacts-youtube</b></a><br><sub>Source Code for the Context API state mgt Contact List application</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">40</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/Tinitto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tinitto/compose-postgres-metabase"><b>Tinitto/compose-postgres-metabase</b></a><br><sub>A metabase application that runs on postgreSQL and docker compose</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">32</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Pizza-Delivery-API"><b>jod35/Pizza-Delivery-API</b></a> <sub>archived</sub><br><sub>This is a REST API for a Pizza Delivery service built with FastAPI. Full playlist on Youtube</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Flask-React-Recipes"><b>jod35/Flask-React-Recipes</b></a> <sub>archived</sub><br><sub>This is code for a series of videos where I build a full-stack web application with ReactJS and the Flask framework.</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">28</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/PatrickCmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PatrickCmd/mlops-project"><b>PatrickCmd/mlops-project</b></a><br><sub>An end-to-end machine learning (mlops) project</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">28</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/scikit-misc"><b>has2k1/scikit-misc</b></a><br><sub>Miscellaneous tools for data analysis and scientific computing</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">11</td>
 <td>Fortran</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Hussseinkizz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hussseinkizz/writter-desktop"><b>Hussseinkizz/writter-desktop</b></a><br><sub>The fully offline-first minimal desktop markdown editor for notes and thoughts!</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/godanaemiru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godanaemiru/receipes-app"><b>godanaemiru/receipes-app</b></a></td>
 <td align="right"><b>45</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Building-APIS-with-DRF"><b>jod35/Building-APIS-with-DRF</b></a><br><sub>This is source code for a series of videos in which I cover the Django REST Framework.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/jessybiru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jessybiru/biostatistics-health-research-resources"><b>jessybiru/biostatistics-health-research-resources</b></a><br><sub>A curated collection of free resources for biostatistics, epidemiology, statistical programming and health research.</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Introduction-to-SQLAlchemy"><b>jod35/Introduction-to-SQLAlchemy</b></a><br><sub>This is code I wrote in a video where I was teaching SQLAlchemy</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">17</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/fastapi-beyond-crud-docs"><b>jod35/fastapi-beyond-crud-docs</b></a><br><sub>This is the course website for FastAPI Beyond CRUD</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">22</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/KNehe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KNehe/liveup_web"><b>KNehe/liveup&#95;web</b></a><br><sub>A web application that enables doctors to track patient prescriptions, avoid redundancy and manual processes.</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/amoprocedures.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amoprocedures/fastapi-with-google-oauth"><b>amoprocedures/fastapi-with-google-oauth</b></a></td>
 <td align="right"><b>31</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/ogwok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ogwok/mtn-momo"><b>ogwok/mtn-momo</b></a><br><sub>The MTN-Momo-API is an npm package that provides a convenient and simplified way to interact with the MoMo (Mobile Mone…</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Pizza-delivery-API-Django"><b>jod35/Pizza-delivery-API-Django</b></a><br><sub>This is a REST API for a Pizza delivery service implemented with Django.</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Noted-FastAPI"><b>jod35/Noted-FastAPI</b></a><br><sub>This is a REST API for a note taking service</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/MartinKalema.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinKalema/horizontal-scaling-convex"><b>MartinKalema/horizontal-scaling-convex</b></a><br><sub>Experimental Convex backend fork aiming to scale Convex horizontally while preserving its core semantics: reactive subs…</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">5</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/Kye256.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kye256/tara-transport-assessment"><b>Kye256/tara-transport-assessment</b></a><br><sub>A tool to automate transport assessments</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/NatumanyaGuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NatumanyaGuy/ug-locations"><b>NatumanyaGuy/ug-locations</b></a></td>
 <td align="right"><b>26</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/FastAPI-SQLModel-crash-course"><b>jod35/FastAPI-SQLModel-crash-course</b></a> <sub>archived</sub><br><sub>This is code for a video for a crash course on FastAPI and SQLModel.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Ronlin1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ronlin1/2026"><b>Ronlin1/2026</b></a><br><sub>2026 Opportunities</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/wkambale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wkambale/missingpersons"><b>wkambale/missingpersons</b></a><br><sub>This is a possible list of Ugandans who might get arrested, detained, kidnapped, or go missing following the planned #M…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">36</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/jim-junior.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jim-junior/reactjs-media"><b>jim-junior/reactjs-media</b></a><br><sub>Interactive media in React.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/ojaynico.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ojaynico/ojaynico-kotlin-react-native"><b>ojaynico/ojaynico-kotlin-react-native</b></a><br><sub>Kotlin Wrapper for React Native Components and APIs</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">4</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Chemistry2i.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chemistry2i/agribuddy-uganda"><b>Chemistry2i/agribuddy-uganda</b></a><br><sub>Tired of juggling spreadsheets and paperwork? Agribuddy-Uganda simplifies the complexities of running a modern farm. Ou…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/FREDVUNI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FREDVUNI/tailwind-react-landing"><b>FREDVUNI/tailwind-react-landing</b></a><br><sub>A react tailwind landing page for an education site</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/MichaelKasingye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MichaelKasingye/Jumia-clone"><b>MichaelKasingye/Jumia-clone</b></a><br><sub>Online shop web application Jumia clone (Front-end React-context API)</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/lib-api"><b>jod35/lib-api</b></a><br><sub>A simple book REST API for a Book management service built for a video on FastAPI, PostgreSQL and SQLModel.</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/isaacpitwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isaacpitwa/flutter_google_maps"><b>isaacpitwa/flutter&#95;google&#95;maps</b></a><br><sub>Flutter google maps Example</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Build-And-Deploy-A-REST-API-With-Flask"><b>jod35/Build-And-Deploy-A-REST-API-With-Flask</b></a><br><sub>This is a repository for a playlist of videos where I teach building RESTful API with Flask and Flask extensions.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/SQLAlchemy-2.0-ORM"><b>jod35/SQLAlchemy-2.0-ORM</b></a><br><sub>This is code for a video I am making on SQLAlchemy 2.0 mainly covering the ORM.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/JWT-Auth-for-Flask"><b>jod35/JWT-Auth-for-Flask</b></a><br><sub>A repo I wrote demostrating how to implement JWT Authentication for Flask REST APIs</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/KubanjaElijahEldred.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KubanjaElijahEldred/student-management-application"><b>KubanjaElijahEldred/student-management-application</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/allannuwamanya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allannuwamanya/CS224N-Stanford-NLP-Study"><b>allannuwamanya/CS224N-Stanford-NLP-Study</b></a><br><sub>Stanford&#39;s CS224N: Natural Language Processing with Deep Learning (Winter/Spring 2024).</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/EGABO-TECH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EGABO-TECH/ESMS"><b>EGABO-TECH/ESMS</b></a><br><sub>A scalable, multi-tenant University Management System built with a modular layered architecture. Features robust RBAC,…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/osckampala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osckampala/geonsanga"><b>osckampala/geonsanga</b></a><br><sub>A microservice to provide Ugandan based geolocation data</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/davidofug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidofug/Manual-Currency-Pricing-for-WooCommerce-Products-mcpwp"><b>davidofug/Manual-Currency-Pricing-for-WooCommerce-Products-mcpwp</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/ikoote1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoote1/Portfolio-Setup"><b>ikoote1/Portfolio-Setup</b></a><br><sub>I designed my portfolio website to help display my finished projects to customs. User can create a profile, save progre…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/jeslor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeslor/jeslor"><b>jeslor/jeslor</b></a><br><sub>my profile</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/kasimlyee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kasimlyee/dotenv-gad"><b>kasimlyee/dotenv-gad</b></a><br><sub>Environment variable validation and type safety for Node.js, Bun and modern JavaScript applications</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Ashelycole1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ashelycole1/LAWBUDDY"><b>Ashelycole1/LAWBUDDY</b></a><br><sub>An intelligent AI based strictly on the Ugandan constitution to help citizens know their rights, law students easily ac…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/KabohaJeanMark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KabohaJeanMark/my-portfolio"><b>KabohaJeanMark/my-portfolio</b></a><br><sub>A repo for my professional portfolio website built with HTML5, CSS3, JavaScript, and SCSS.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/FastAPI_firebase_auth"><b>jod35/FastAPI&#95;firebase&#95;auth</b></a><br><sub>A very simple REST API built to demonstrate how to use Firebase Authentication with FastAPI</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/kakairesteven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kakairesteven/CMP2103-OOP-with-C-"><b>kakairesteven/CMP2103-OOP-with-C-</b></a><br><sub>Introductory class to Object Oriented Programming with C++</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">161</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/abiiranathan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiiranathan/go-template-lsp"><b>abiiranathan/go-template-lsp</b></a><br><sub>A powerful VSCode extension and CLI tool for validating Go templates. It ensures your templates are type-safe by analyz…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/gango-anan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gango-anan/crypto-scraper"><b>gango-anan/crypto-scraper</b></a><br><sub>CryptoScraper is a custom web scraper that extracts data from CoinMarketCap , and exports it to a spreadsheet for easy…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/OlukaDenis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OlukaDenis/Microverse-Projects"><b>OlukaDenis/Microverse-Projects</b></a><br><sub>The list of Projects completed during the 7-8 months of Microverse Software developer course</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/brightkan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brightkan/HP-ProBook-450-G5-Hackintosh-EFI"><b>brightkan/HP-ProBook-450-G5-Hackintosh-EFI</b></a><br><sub>EFI folder for HP Probook 450 G5 Hackintosh made with OpenCore.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">6</td>
 <td>ASL</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/wizlif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wizlif/remove_markdown"><b>wizlif/remove&#95;markdown</b></a><br><sub>Remove Markdown is a flutter package to help with stripping markdown off a string.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/kusaasira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kusaasira/uganda-geo-data"><b>kusaasira/uganda-geo-data</b></a><br><sub>Open-source PHP 8.2+ library for Uganda administrative geography with identity-safe district-to-village lookups and opt…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">9</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/AlfredUg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlfredUg/QuasiFlow"><b>AlfredUg/QuasiFlow</b></a><br><sub>A Nextflow Pipeline for Analysis of NGS-based HIV Drug Resistance Data</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td>Nextflow</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Kaweesi-Matia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kaweesi-Matia/awesome_books-es6"><b>Kaweesi-Matia/awesome&#95;books-es6</b></a><br><sub>In this project, I restructured my Awesome books app code with the goal to make it more organized by using JavaScript m…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/kithulovali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kithulovali/django_connexa"><b>kithulovali/django&#95;connexa</b></a><br><sub>A modern social application build with django</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">9</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/rmkasendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmkasendwa/rmk-react-mui"><b>rmkasendwa/rmk-react-mui</b></a><br><sub>RMK React MUI is a React UI library of utility components, hooks and contexts</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/VakinduPhilliam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VakinduPhilliam/NodeJS_Clean_Architecture"><b>VakinduPhilliam/NodeJS&#95;Clean&#95;Architecture</b></a><br><sub>NodeJS Clean Architecture. Clean Architecture is an opinionated boilerplate for Node web APIs focused on separation of…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Victoria129.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Victoria129/Portfolio"><b>Victoria129/Portfolio</b></a><br><sub>This is a portfolio project which includes a home page ,an about page, and a contact page built with JavaScript, HTML,…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Dihfahsih1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dihfahsih1/church_financial_management_system"><b>Dihfahsih1/church&#95;financial&#95;management&#95;system</b></a><br><sub>This is a simple web application that helps the church manage it&#39;s finances i.e incomes, expenses and other financial t…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/pirupius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pirupius/enyumba"><b>pirupius/enyumba</b></a><br><sub>:house: :family&#95;man&#95;girl&#95;boy: Laravel House Listings Real Estate - This a sample repo that has some functionality neede…</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">7</td>
-<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -733,27 +733,27 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 31 | ████████ | 8.0k | #1 <a href="https://github.com/has2k1/plotnine">has2k1/plotnine</a> |
-| JavaScript | 16 | ████▏ | 778 | #11 <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs">leaderruvuna/TaxiApp-ReactNative-Expres…</a> |
-| PHP | 12 | ███▏ | 914 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
+| JavaScript | 17 | ████▍ | 839 | #11 <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs">leaderruvuna/TaxiApp-ReactNative-Expres…</a> |
+| PHP | 11 | ██▉ | 904 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
 | TypeScript | 9 | ██▍ | 294 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
 | HTML | 5 | █▎ | 269 | #17 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
 | Go | 3 | ▊ | 305 | #9 <a href="https://github.com/MUKE-coder/grit">MUKE-coder/grit</a> |
 | No language detected | 3 | ▊ | 119 | #41 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |
-| Dart | 3 | ▊ | 48 | #71 <a href="https://github.com/isaacpitwa/flutter_google_maps">isaacpitwa/flutter&#95;google&#95;maps</a> |
+| Dart | 3 | ▊ | 48 | #72 <a href="https://github.com/isaacpitwa/flutter_google_maps">isaacpitwa/flutter&#95;google&#95;maps</a> |
 | C# | 2 | ▌ | 210 | #14 <a href="https://github.com/TimothyMeadows/reCAPTCHA.AspNetCore">TimothyMeadows/reCAPTCHA.AspNetCore</a> |
 | Jupyter Notebook | 2 | ▌ | 189 | #15 <a href="https://github.com/has2k1/plotnine-examples">has2k1/plotnine-examples</a> |
 | Shell | 2 | ▌ | 187 | #16 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |
-| CSS | 2 | ▌ | 28 | #80 <a href="https://github.com/ikoote1/Portfolio-Setup">ikoote1/Portfolio-Setup</a> |
+| CSS | 2 | ▌ | 28 | #81 <a href="https://github.com/ikoote1/Portfolio-Setup">ikoote1/Portfolio-Setup</a> |
 | C | 1 | ▎ | 180 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
 | Java | 1 | ▎ | 69 | #33 <a href="https://github.com/egimaben/WhatsappCloneAndroid">egimaben/WhatsappCloneAndroid</a> |
-| Fortran | 1 | ▎ | 50 | #47 <a href="https://github.com/has2k1/scikit-misc">has2k1/scikit-misc</a> |
-| Rust | 1 | ▎ | 29 | #59 <a href="https://github.com/MartinKalema/horizontal-scaling-convex">MartinKalema/horizontal-scaling-convex</a> |
-| Kotlin | 1 | ▎ | 22 | #66 <a href="https://github.com/ojaynico/ojaynico-kotlin-react-native">ojaynico/ojaynico-kotlin-react-native</a> |
-| SCSS | 1 | ▎ | 16 | #84 <a href="https://github.com/KabohaJeanMark/my-portfolio">KabohaJeanMark/my-portfolio</a> |
-| C++ | 1 | ▎ | 14 | #86 <a href="https://github.com/kakairesteven/CMP2103-OOP-with-C-">kakairesteven/CMP2103-OOP-with-C-</a> |
-| Ruby | 1 | ▎ | 14 | #88 <a href="https://github.com/gango-anan/crypto-scraper">gango-anan/crypto-scraper</a> |
-| ASL | 1 | ▎ | 13 | #90 <a href="https://github.com/brightkan/HP-ProBook-450-G5-Hackintosh-EFI">brightkan/HP-ProBook-450-G5-Hackintosh-…</a> |
-| Nextflow | 1 | ▎ | 12 | #93 <a href="https://github.com/AlfredUg/QuasiFlow">AlfredUg/QuasiFlow</a> |
+| Fortran | 1 | ▎ | 50 | #48 <a href="https://github.com/has2k1/scikit-misc">has2k1/scikit-misc</a> |
+| Rust | 1 | ▎ | 29 | #60 <a href="https://github.com/MartinKalema/horizontal-scaling-convex">MartinKalema/horizontal-scaling-convex</a> |
+| Kotlin | 1 | ▎ | 22 | #67 <a href="https://github.com/ojaynico/ojaynico-kotlin-react-native">ojaynico/ojaynico-kotlin-react-native</a> |
+| SCSS | 1 | ▎ | 16 | #85 <a href="https://github.com/KabohaJeanMark/my-portfolio">KabohaJeanMark/my-portfolio</a> |
+| C++ | 1 | ▎ | 14 | #87 <a href="https://github.com/kakairesteven/CMP2103-OOP-with-C-">kakairesteven/CMP2103-OOP-with-C-</a> |
+| Ruby | 1 | ▎ | 14 | #89 <a href="https://github.com/gango-anan/crypto-scraper">gango-anan/crypto-scraper</a> |
+| ASL | 1 | ▎ | 13 | #91 <a href="https://github.com/brightkan/HP-ProBook-450-G5-Hackintosh-EFI">brightkan/HP-ProBook-450-G5-Hackintosh-…</a> |
+| Nextflow | 1 | ▎ | 12 | #94 <a href="https://github.com/AlfredUg/QuasiFlow">AlfredUg/QuasiFlow</a> |
 
 </details>
 

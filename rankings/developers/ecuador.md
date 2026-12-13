@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><a href="https://github.com/elkuku"><img src="https://avatars.githubusercontent.com/u/33978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elkuku"><b>Nikolai Plath</b></a><br><sub>&#64;elkuku</sub></td>
 <td align="right"><b>93</b></td>
-<td align="right">200</td>
+<td align="right">201</td>
 <td><sub>Atacames - Ecuador</sub></td>
 </tr>
 <tr>
@@ -822,18 +822,18 @@
 | 188 | [Miguel Hernández Giusti](https://github.com/mhernandezve) <sub>&#64;mhernandezve</sub> | **34** | 47 | <sub>Ecuador</sub> |
 | 189 | [John](https://github.com/johnbalvin) <sub>&#64;johnbalvin</sub> | **34** | 26 | <sub>Ecuador</sub> |
 | 190 | [LuisFerUIO](https://github.com/LuisFerUIO) <sub>&#64;LuisFerUIO</sub> | **34** | 24 | <sub>Quito, Ecuador</sub> |
-| 191 | [Pedro Palau](https://github.com/pedropalau) <sub>&#64;pedropalau</sub> | **34** | 21 | <sub>Quito, Ecuador</sub> |
-| 192 | [Erick Naranjo](https://github.com/enaranjoc) <sub>&#64;enaranjoc</sub> | **34** | 12 | <sub>Ecuador</sub> |
-| 193 | [Washington Indacochea Delgado](https://github.com/wachin) <sub>&#64;wachin</sub> | **33** | 307 | <sub>Ecuador, Manabí, Jipijapa</sub> |
-| 194 | [Fernando Miño](https://github.com/fernandor777) <sub>&#64;fernandor777</sub> | **33** | 293 | <sub>Ecuador</sub> |
-| 195 | [Ricardo Arguello](https://github.com/rarguello) <sub>&#64;rarguello</sub> | **33** | 131 | <sub>Quito, Ecuador</sub> |
-| 196 | [Andres Bermeo](https://github.com/andresbermeoq) <sub>&#64;andresbermeoq</sub> | **33** | 69 | <sub>Cuenca,Ecuador</sub> |
-| 197 | [Oscar Montero](https://github.com/XaviMontero) <sub>&#64;XaviMontero</sub> | **33** | 56 | <sub>Cuenca Ecuador</sub> |
-| 198 | [Jorge Andrés Padilla](https://github.com/jorgeandrespadilla) <sub>&#64;jorgeandrespadilla</sub> | **33** | 45 | <sub>Quito, Ecuador</sub> |
-| 199 | [Juan Pablo Zaldumbide](https://github.com/jzaldumbide) <sub>&#64;jzaldumbide</sub> | **33** | 44 | <sub>Quito, Ecuador</sub> |
-| 200 | [Tomás Pozo](https://github.com/tomaspozo) <sub>&#64;tomaspozo</sub> | **33** | 41 | <sub>Ecuador</sub> |
-| 201 | [Édgar Sánchez Gordón](https://github.com/edgarsanchez) <sub>&#64;edgarsanchez</sub> | **33** | 35 | <sub>Quito, Ecuador</sub> |
-| 202 | [Artificial Intelligence Group from UTPL](https://github.com/VAUTPL) <sub>&#64;VAUTPL</sub> | **33** | 27 | <sub>Loja, Ecuador</sub> |
+| 191 | [Erick Naranjo](https://github.com/enaranjoc) <sub>&#64;enaranjoc</sub> | **34** | 12 | <sub>Ecuador</sub> |
+| 192 | [Washington Indacochea Delgado](https://github.com/wachin) <sub>&#64;wachin</sub> | **33** | 307 | <sub>Ecuador, Manabí, Jipijapa</sub> |
+| 193 | [Fernando Miño](https://github.com/fernandor777) <sub>&#64;fernandor777</sub> | **33** | 293 | <sub>Ecuador</sub> |
+| 194 | [Ricardo Arguello](https://github.com/rarguello) <sub>&#64;rarguello</sub> | **33** | 131 | <sub>Quito, Ecuador</sub> |
+| 195 | [Andres Bermeo](https://github.com/andresbermeoq) <sub>&#64;andresbermeoq</sub> | **33** | 69 | <sub>Cuenca,Ecuador</sub> |
+| 196 | [Oscar Montero](https://github.com/XaviMontero) <sub>&#64;XaviMontero</sub> | **33** | 56 | <sub>Cuenca Ecuador</sub> |
+| 197 | [Jorge Andrés Padilla](https://github.com/jorgeandrespadilla) <sub>&#64;jorgeandrespadilla</sub> | **33** | 45 | <sub>Quito, Ecuador</sub> |
+| 198 | [Juan Pablo Zaldumbide](https://github.com/jzaldumbide) <sub>&#64;jzaldumbide</sub> | **33** | 44 | <sub>Quito, Ecuador</sub> |
+| 199 | [Tomás Pozo](https://github.com/tomaspozo) <sub>&#64;tomaspozo</sub> | **33** | 41 | <sub>Ecuador</sub> |
+| 200 | [Édgar Sánchez Gordón](https://github.com/edgarsanchez) <sub>&#64;edgarsanchez</sub> | **33** | 35 | <sub>Quito, Ecuador</sub> |
+| 201 | [Artificial Intelligence Group from UTPL](https://github.com/VAUTPL) <sub>&#64;VAUTPL</sub> | **33** | 27 | <sub>Loja, Ecuador</sub> |
+| 202 | [Pedro Palau](https://github.com/pedropalau) <sub>&#64;pedropalau</sub> | **33** | 21 | <sub>Quito, Ecuador</sub> |
 | 203 | [EDISON MENESES](https://github.com/EMENESES86) <sub>&#64;EMENESES86</sub> | **33** | 18 | <sub>ECUADOR</sub> |
 | 204 | [Washington Yandún Morales](https://github.com/WashingtonYandun) <sub>&#64;WashingtonYandun</sub> | **33** | 13 | <sub>Quito, Ecuador</sub> |
 | 205 | [Carlos David Taipe](https://github.com/CarlosTaipe) <sub>&#64;CarlosTaipe</sub> | **33** | 8 | <sub>From Quito - Ecuador</sub> |

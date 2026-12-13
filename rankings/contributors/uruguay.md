@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 967</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 86</sub> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 968</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 86</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UY.json">JSON</a>
 
 </div>
 
@@ -90,11 +90,11 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/santimattius"><img src="https://avatars.githubusercontent.com/u/22333101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/santimattius"><b>Santiago Mattiauda</b></a><br><sub>&#64;santimattius · 149 followers</sub></td>
-<td align="right"><b>1,846</b></td>
-<td align="right">1,191</td>
-<td align="right">544</td>
+<td align="right"><b>2,154</b></td>
+<td align="right">1,398</td>
+<td align="right">624</td>
 <td align="right">4</td>
-<td align="right">84</td>
+<td align="right">106</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/fedegonc"><img src="https://avatars.githubusercontent.com/u/97002761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fedegonc"><b>federico goncalvez</b></a><br><sub>&#64;fedegonc · 502 followers</sub></td>
+<td><a href="https://github.com/fedegonc"><img src="https://avatars.githubusercontent.com/u/97002761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fedegonc"><b>federico goncalvez</b></a><br><sub>&#64;fedegonc · 501 followers</sub></td>
 <td align="right"><b>624</b></td>
 <td align="right">608</td>
 <td align="right">3</td>
@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/devnacho"><img src="https://avatars.githubusercontent.com/u/623766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devnacho"><b>Ignacio Gutierrez</b></a><br><sub>&#64;devnacho · 108 followers</sub></td>
+<td><a href="https://github.com/devnacho"><img src="https://avatars.githubusercontent.com/u/623766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devnacho"><b>Ignacio Gutierrez</b></a><br><sub>&#64;devnacho · 107 followers</sub></td>
 <td align="right"><b>488</b></td>
 <td align="right">282</td>
 <td align="right">185</td>
@@ -811,8 +811,8 @@
 | 🥇 | [Felipe Zipitría](https://github.com/fzipi) <sub>&#64;fzipi</sub> | **875** | #4 |
 | 🥈 | [Sebastian](https://github.com/sebastianlujan) <sub>&#64;sebastianlujan</sub> | **674** | #6 |
 | 🥉 | [Darío Clavijo](https://github.com/daedalus) <sub>&#64;daedalus</sub> | **647** | #1 |
-| 4 | [Daniel Cadenas](https://github.com/dcadenas) <sub>&#64;dcadenas</sub> | **564** | #2 |
-| 5 | [Santiago Mattiauda](https://github.com/santimattius) <sub>&#64;santimattius</sub> | **544** | #8 |
+| 4 | [Santiago Mattiauda](https://github.com/santimattius) <sub>&#64;santimattius</sub> | **624** | #8 |
+| 5 | [Daniel Cadenas](https://github.com/dcadenas) <sub>&#64;dcadenas</sub> | **564** | #2 |
 | 6 | [Ionésio Junior](https://github.com/IonesioJunior) <sub>&#64;IonesioJunior</sub> | **511** | #10 |
 | 7 | [Itay Brenner](https://github.com/itaybre) <sub>&#64;itaybre</sub> | **457** | #11 |
 | 8 | [David Montero Crespo](https://github.com/davidmonterocrespo24) <sub>&#64;davidmonterocrespo24</sub> | **263** | #3 |
@@ -848,7 +848,7 @@
 | 🥈 | [Daniel Cadenas](https://github.com/dcadenas) <sub>&#64;dcadenas</sub> | **318** | #2 |
 | 🥉 | [Felipe Zipitría](https://github.com/fzipi) <sub>&#64;fzipi</sub> | **190** | #4 |
 | 4 | [Leo Giovanetti](https://github.com/leog) <sub>&#64;leog</sub> | **108** | #16 |
-| 5 | [Santiago Mattiauda](https://github.com/santimattius) <sub>&#64;santimattius</sub> | **84** | #8 |
+| 5 | [Santiago Mattiauda](https://github.com/santimattius) <sub>&#64;santimattius</sub> | **106** | #8 |
 | 6 | [Kenneth Belitzky](https://github.com/httpdss) <sub>&#64;httpdss</sub> | **61** | #23 |
 | 7 | [David Montero Crespo](https://github.com/davidmonterocrespo24) <sub>&#64;davidmonterocrespo24</sub> | **53** | #3 |
 | 8 | [Pablo Pazos Gutiérrez](https://github.com/ppazos) <sub>&#64;ppazos</sub> | **41** | #25 |
@@ -861,7 +861,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 967 discovered developers (822 awaiting measurement).
+- **Measured:** 145 of 968 discovered developers (823 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 80 in round 1.

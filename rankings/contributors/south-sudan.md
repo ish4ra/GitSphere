@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 72</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 375</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 93</sub> |
+| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 73</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 375</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 93</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>93</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>93</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
 
 </div>
 
@@ -71,21 +71,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/stephen-morlex"><img src="https://avatars.githubusercontent.com/u/27579780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephen-morlex"><b>Stephen Victor</b></a><br><sub>&#64;stephen-morlex · 25 followers</sub></td>
+<td align="right"><b>591</b></td>
+<td align="right">412</td>
+<td align="right">177</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/puoch1of1"><img src="https://avatars.githubusercontent.com/u/136756243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/puoch1of1"><b>Puoch Mabor Makuei</b></a><br><sub>&#64;puoch1of1 · 8 followers</sub></td>
 <td align="right"><b>574</b></td>
 <td align="right">499</td>
 <td align="right">56</td>
 <td align="right">4</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/stephen-morlex"><img src="https://avatars.githubusercontent.com/u/27579780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephen-morlex"><b>Stephen Victor</b></a><br><sub>&#64;stephen-morlex · 25 followers</sub></td>
-<td align="right"><b>543</b></td>
-<td align="right">367</td>
-<td align="right">175</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -871,10 +871,10 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Stephen Victor](https://github.com/stephen-morlex) <sub>&#64;stephen-morlex</sub> | **175** | #7 |
+| 🥇 | [Stephen Victor](https://github.com/stephen-morlex) <sub>&#64;stephen-morlex</sub> | **177** | #6 |
 | 🥈 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **143** | #10 |
 | 🥉 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **82** | #4 |
-| 4 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **56** | #6 |
+| 4 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **56** | #7 |
 | 5 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **19** | #30 |
 | 6 | [James Wol](https://github.com/jameswol-ai) <sub>&#64;jameswol-ai</sub> | **15** | #2 |
 | 7 | [Peter Jur](https://github.com/Jur815) <sub>&#64;Jur815</sub> | **7** | #21 |
@@ -889,7 +889,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **4** | #6 |
+| 🥇 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **4** | #7 |
 | 🥈 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **3** | #4 |
 | 🥉 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **1** | #10 |
 | 4 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **1** | #30 |
@@ -906,7 +906,7 @@
 | 🥇 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **79** | #4 |
 | 🥈 | [Nhial Cham](https://github.com/nhial-cham) <sub>&#64;nhial-cham</sub> | **18** | #13 |
 | 🥉 | [cholthipaul](https://github.com/cholthi) <sub>&#64;cholthi</sub> | **2** | #58 |
-| 4 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **1** | #6 |
+| 4 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **1** | #7 |
 | 5 | [Drago Samuel Jared](https://github.com/Drago-cod) <sub>&#64;Drago-cod</sub> | **1** | #18 |
 | 6 | [DAK KUETH DIU](https://github.com/dakdiu) <sub>&#64;dakdiu</sub> | **1** | #54 |
 | 7 | [I.T Solution Aweil - Akol, Akol](https://github.com/aweilitsolution-bit) <sub>&#64;aweilitsolution-bit</sub> | **1** | #71 |

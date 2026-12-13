@@ -5,7 +5,7 @@
 "country": {"code":"AG","name":"Antigua & Barbuda","slug":"antigua-barbuda"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":55,"candidates":72,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":26,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":55,"candidates":72,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":29,"terms":34,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNzU4Nzk5NTY=","name":"diktat","nameWithOwner":"saveourtool/diktat","url":"https://github.com/saveourtool/diktat","description":"Strict coding standard for Kotlin and a custom set of rules for detecting code smells, code style issues and bugs","stars":571,"forks":40,"primaryLanguage":"Kotlin","license":{"spdxId":"MIT"},"createdAt":"2020-06-29T17:14:54Z","pushedAt":"2026-06-03T09:05:01Z","archived":false,"owner":{"login":"saveourtool","name":"Save Our Tool!","type":"Organization","url":"https://github.com/saveourtool","location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNDA2NTQ1Mjk=","name":"save-cli","nameWithOwner":"saveourtool/save-cli","url":"https://github.com/saveourtool/save-cli","description":"Universal test framework for cli tools [mainly for code analyzers and compilers]","stars":44,"forks":4,"primaryLanguage":"Kotlin","license":{"spdxId":"MIT"},"createdAt":"2021-02-20T12:55:34Z","pushedAt":"2026-06-07T05:34:22Z","archived":false,"owner":{"login":"saveourtool","name":"Save Our Tool!","type":"Organization","url":"https://github.com/saveourtool","location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -80,8 +80,8 @@
   {"rank":71,"id":"R_kgDOKKUvDQ","name":"community","nameWithOwner":"UWI-TRADC/community","url":"https://github.com/UWI-TRADC/community","description":"This is where we get to engage with you the masses.","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2023-08-23T03:20:19Z","pushedAt":"2023-08-23T03:20:19Z","archived":false,"owner":{"login":"UWI-TRADC","name":"TRADC","type":"Organization","url":"https://github.com/UWI-TRADC","location":"Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":72,"id":"R_kgDOOi5Cgg","name":"sql-queries","nameWithOwner":"vivd-hbar/sql-queries","url":"https://github.com/vivd-hbar/sql-queries","description":"Common queries for working with Mirror node data","stars":0,"forks":0,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2025-05-01T14:09:59Z","pushedAt":"2025-05-01T14:10:00Z","archived":false,"owner":{"login":"vivd-hbar","name":"Viv Diwakar","type":"User","url":"https://github.com/vivd-hbar","location":"Piccadilly, Antigua and Barbuda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "fa046fb1ac055ff5",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "d9ce61b649afda88",
+"updatedAt": "2026-12-13T23:31:21.105Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-13T23:31:21.105Z"
 }

@@ -62,21 +62,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/pankajjagtapp"><img src="https://avatars.githubusercontent.com/u/89507661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pankajjagtapp"><b>Pankaj Jagtap</b></a><br><sub>&#64;pankajjagtapp · 17 followers</sub></td>
-<td align="right"><b>685</b></td>
-<td align="right">567</td>
-<td align="right">68</td>
-<td align="right">49</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/RaisinBread42"><img src="https://avatars.githubusercontent.com/u/16444113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaisinBread42"><b>Shannon Williams</b></a><br><sub>&#64;RaisinBread42 · 2 followers</sub></td>
 <td align="right"><b>649</b></td>
 <td align="right">322</td>
 <td align="right">160</td>
 <td align="right">0</td>
 <td align="right">155</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><a href="https://github.com/pankajjagtapp"><img src="https://avatars.githubusercontent.com/u/89507661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pankajjagtapp"><b>Pankaj Jagtap</b></a><br><sub>&#64;pankajjagtapp · 17 followers</sub></td>
+<td align="right"><b>633</b></td>
+<td align="right">525</td>
+<td align="right">59</td>
+<td align="right">48</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -692,11 +692,11 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Prajjwal Chittori](https://github.com/pjdurden) <sub>&#64;pjdurden</sub> | **313** | #1 |
-| 🥈 | [Shannon Williams](https://github.com/RaisinBread42) <sub>&#64;RaisinBread42</sub> | **160** | #6 |
+| 🥈 | [Shannon Williams](https://github.com/RaisinBread42) <sub>&#64;RaisinBread42</sub> | **160** | #5 |
 | 🥉 | [Yannick Mermet](https://github.com/yannickrocks) <sub>&#64;yannickrocks</sub> | **99** | #2 |
 | 4 | [Yash Saraswat](https://github.com/0xpanicError) <sub>&#64;0xpanicError</sub> | **77** | #4 |
-| 5 | [Pankaj Jagtap](https://github.com/pankajjagtapp) <sub>&#64;pankajjagtapp</sub> | **68** | #5 |
-| 6 | [Mohit Talniya](https://github.com/SuperMohit) <sub>&#64;SuperMohit</sub> | **65** | #19 |
+| 5 | [Mohit Talniya](https://github.com/SuperMohit) <sub>&#64;SuperMohit</sub> | **65** | #19 |
+| 6 | [Pankaj Jagtap](https://github.com/pankajjagtapp) <sub>&#64;pankajjagtapp</sub> | **59** | #6 |
 | 7 | [Leo Hermoso](https://github.com/lhermoso) <sub>&#64;lhermoso</sub> | **37** | #16 |
 | 8 | [Nery](https://github.com/renannery) <sub>&#64;renannery</sub> | **34** | #9 |
 | 9 | [Damola Olutoke](https://github.com/Adedamola18) <sub>&#64;Adedamola18</sub> | **33** | #12 |
@@ -709,7 +709,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Pankaj Jagtap](https://github.com/pankajjagtapp) <sub>&#64;pankajjagtapp</sub> | **49** | #5 |
+| 🥇 | [Pankaj Jagtap](https://github.com/pankajjagtapp) <sub>&#64;pankajjagtapp</sub> | **48** | #6 |
 | 🥈 | [Yash Saraswat](https://github.com/0xpanicError) <sub>&#64;0xpanicError</sub> | **39** | #4 |
 | 🥉 | [André Ogle](https://github.com/andreogle) <sub>&#64;andreogle</sub> | **10** | #10 |
 | 4 | [Paras Jain](https://github.com/shinchann221) <sub>&#64;shinchann221</sub> | **9** | #28 |
@@ -728,7 +728,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Prajjwal Chittori](https://github.com/pjdurden) <sub>&#64;pjdurden</sub> | **207** | #1 |
-| 🥈 | [Shannon Williams](https://github.com/RaisinBread42) <sub>&#64;RaisinBread42</sub> | **155** | #6 |
+| 🥈 | [Shannon Williams](https://github.com/RaisinBread42) <sub>&#64;RaisinBread42</sub> | **155** | #5 |
 | 🥉 | [Leo Hermoso](https://github.com/lhermoso) <sub>&#64;lhermoso</sub> | **30** | #16 |
 | 4 | [Yannick Mermet](https://github.com/yannickrocks) <sub>&#64;yannickrocks</sub> | **11** | #2 |
 | 5 | [Kryptonian](https://github.com/0xKryptonian) <sub>&#64;0xKryptonian</sub> | **10** | #15 |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;191k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;191k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BR.json">JSON</a>
 
 </div>
 
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/marianabsctba"><img src="https://avatars.githubusercontent.com/u/62853909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marianabsctba"><b>LittlePanda</b></a><br><sub>&#64;marianabsctba · 570 followers</sub></td>
+<td><a href="https://github.com/marianabsctba"><img src="https://avatars.githubusercontent.com/u/62853909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marianabsctba"><b>LittlePanda</b></a><br><sub>&#64;marianabsctba · 569 followers</sub></td>
 <td align="right"><b>2,231</b></td>
 <td align="right">2,139</td>
 <td align="right">2</td>
@@ -476,7 +476,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/VagnerBellacosa"><img src="https://avatars.githubusercontent.com/u/83479901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VagnerBellacosa"><b>Vagner Bellacosa</b></a><br><sub>&#64;VagnerBellacosa · 483 followers</sub></td>
+<td><a href="https://github.com/VagnerBellacosa"><img src="https://avatars.githubusercontent.com/u/83479901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VagnerBellacosa"><b>Vagner Bellacosa</b></a><br><sub>&#64;VagnerBellacosa · 482 followers</sub></td>
 <td align="right"><b>697</b></td>
 <td align="right">590</td>
 <td align="right">4</td>
@@ -512,10 +512,10 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/jgabriellima"><img src="https://avatars.githubusercontent.com/u/148344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgabriellima"><b>MSc. João Gabriel Lima</b></a><br><sub>&#64;jgabriellima · 145 followers</sub></td>
-<td align="right"><b>593</b></td>
-<td align="right">474</td>
-<td align="right">54</td>
+<td><a href="https://github.com/jgabriellima"><img src="https://avatars.githubusercontent.com/u/148344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgabriellima"><b>MSc. João Gabriel Lima</b></a><br><sub>&#64;jgabriellima · 144 followers</sub></td>
+<td align="right"><b>654</b></td>
+<td align="right">518</td>
+<td align="right">69</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/RodolfoSilva"><img src="https://avatars.githubusercontent.com/u/1703020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RodolfoSilva"><b>Rodolfo Silva</b></a><br><sub>&#64;RodolfoSilva · 181 followers</sub></td>
+<td><a href="https://github.com/RodolfoSilva"><img src="https://avatars.githubusercontent.com/u/1703020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RodolfoSilva"><b>Rodolfo Silva</b></a><br><sub>&#64;RodolfoSilva · 180 followers</sub></td>
 <td align="right"><b>316</b></td>
 <td align="right">254</td>
 <td align="right">30</td>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 944</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 134</sub> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 134</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;48k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;48k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AZ.json">JSON</a>
 
 </div>
 
@@ -116,21 +116,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/elmarfarajov"><img src="https://avatars.githubusercontent.com/u/268676931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmarfarajov"><b>Elmar Farajov</b></a><br><sub>&#64;elmarfarajov · 0 followers</sub></td>
+<td align="right"><b>761</b></td>
+<td align="right">543</td>
+<td align="right">59</td>
+<td align="right">0</td>
+<td align="right">57</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/sa3ina"><img src="https://avatars.githubusercontent.com/u/118393529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sa3ina"><b>Sabina</b></a><br><sub>&#64;sa3ina · 68 followers</sub></td>
 <td align="right"><b>703</b></td>
 <td align="right">676</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/elmarfarajov"><img src="https://avatars.githubusercontent.com/u/268676931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmarfarajov"><b>Elmar Farajov</b></a><br><sub>&#64;elmarfarajov · 0 followers</sub></td>
-<td align="right"><b>674</b></td>
-<td align="right">500</td>
-<td align="right">45</td>
-<td align="right">0</td>
-<td align="right">55</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/hasanbakhtiar"><img src="https://avatars.githubusercontent.com/u/52384595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasanbakhtiar"><b>Hasan</b></a><br><sub>&#64;hasanbakhtiar · 573 followers</sub></td>
+<td><a href="https://github.com/hasanbakhtiar"><img src="https://avatars.githubusercontent.com/u/52384595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasanbakhtiar"><b>Hasan</b></a><br><sub>&#64;hasanbakhtiar · 572 followers</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">152</td>
 <td align="right">0</td>
@@ -378,8 +378,8 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/sabuhish"><img src="https://avatars.githubusercontent.com/u/46589585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sabuhish"><b>Sabuhi</b></a><br><sub>&#64;sabuhish · 149 followers</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">76</td>
+<td align="right"><b>96</b></td>
+<td align="right">74</td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -557,7 +557,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/yuskraft"><img src="https://avatars.githubusercontent.com/u/89844466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuskraft"><b>Nurlan Yusifli</b></a><br><sub>&#64;yuskraft · 585 followers</sub></td>
+<td><a href="https://github.com/yuskraft"><img src="https://avatars.githubusercontent.com/u/89844466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuskraft"><b>Nurlan Yusifli</b></a><br><sub>&#64;yuskraft · 582 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">53</td>
 <td align="right">1</td>
@@ -737,7 +737,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/EminHaziyev"><img src="https://avatars.githubusercontent.com/u/113848558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EminHaziyev"><b>emin</b></a><br><sub>&#64;EminHaziyev · 597 followers</sub></td>
+<td><a href="https://github.com/EminHaziyev"><img src="https://avatars.githubusercontent.com/u/113848558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EminHaziyev"><b>emin</b></a><br><sub>&#64;EminHaziyev · 595 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">27</td>
 <td align="right">0</td>
@@ -984,7 +984,7 @@
 | 4 | [Nurulla Ibadov](https://github.com/nurullaibadov) <sub>&#64;nurullaibadov</sub> | **88** | #3 |
 | 5 | [Orkhan Huseynli](https://github.com/orkhan-huseyn) <sub>&#64;orkhan-huseyn</sub> | **83** | #13 |
 | 6 | [Jeyhun Jeyhunzade](https://github.com/jeyhunjeyhunzade) <sub>&#64;jeyhunjeyhunzade</sub> | **60** | #38 |
-| 7 | [Elmar Farajov](https://github.com/elmarfarajov) <sub>&#64;elmarfarajov</sub> | **45** | #12 |
+| 7 | [Elmar Farajov](https://github.com/elmarfarajov) <sub>&#64;elmarfarajov</sub> | **59** | #11 |
 | 8 | [Abdulla Abdullazade](https://github.com/abdullaabdullazade) <sub>&#64;abdullaabdullazade</sub> | **40** | #10 |
 | 9 | [Fazil Məmmədzadə](https://github.com/fazilmemmedzade) <sub>&#64;fazilmemmedzade</sub> | **33** | #16 |
 | 10 | [Vusal Huseynov](https://github.com/huseynovvusal) <sub>&#64;huseynovvusal</sub> | **32** | #18 |
@@ -1017,7 +1017,7 @@
 | 🥇 | [Shabnam](https://github.com/nazarli-shabnam) <sub>&#64;nazarli-shabnam</sub> | **1,383** | #2 |
 | 🥈 | [Martian](https://github.com/martian56) <sub>&#64;martian56</sub> | **1,148** | #1 |
 | 🥉 | [RUSLAN](https://github.com/layer8labs8) <sub>&#64;layer8labs8</sub> | **75** | #19 |
-| 4 | [Elmar Farajov](https://github.com/elmarfarajov) <sub>&#64;elmarfarajov</sub> | **55** | #12 |
+| 4 | [Elmar Farajov](https://github.com/elmarfarajov) <sub>&#64;elmarfarajov</sub> | **57** | #11 |
 | 5 | [Vusal Huseynov](https://github.com/huseynovvusal) <sub>&#64;huseynovvusal</sub> | **48** | #18 |
 | 6 | [Serkan Algur](https://github.com/serkanalgur) <sub>&#64;serkanalgur</sub> | **21** | #6 |
 | 7 | [Anar Aydinli](https://github.com/anaraydinli55) <sub>&#64;anaraydinli55</sub> | **10** | #4 |
@@ -1031,7 +1031,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 188 of 944 discovered developers (756 awaiting measurement).
+- **Measured:** 188 of 1,236 discovered developers (1,048 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

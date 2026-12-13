@@ -5,7 +5,7 @@
 "country": {"code":"BF","name":"Burkina Faso","slug":"burkina-faso"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":713,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":19,"terms":115,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":713,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":22,"terms":115,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjg4NDA1OA==","login":"Yonaba","name":"Roland","url":"https://github.com/Yonaba","avatarUrl":"https://avatars.githubusercontent.com/u/884058?s=80&v=4","followers":377,"publicRepos":76,"location":"Ouagadougou (Burkina Faso)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDQ6VXNlcjU4Mjk0ODgz","login":"Will-create","name":"Louis Bertson","url":"https://github.com/Will-create","avatarUrl":"https://avatars.githubusercontent.com/u/58294883?s=80&v=4","followers":177,"publicRepos":120,"location":"Burkina Faso","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
@@ -721,8 +721,8 @@
   {"rank":712,"id":"U_kgDODlnvuQ","login":"z809-ux","name":"ZONGO Alain Narcisse","url":"https://github.com/z809-ux","avatarUrl":"https://avatars.githubusercontent.com/u/240775097?s=80&v=4","followers":0,"publicRepos":0,"location":"Burkina Faso","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-11"},
   {"rank":713,"id":"U_kgDODe04Hg","login":"zamenyvanemohamed-lgtm","name":"laza","url":"https://github.com/zamenyvanemohamed-lgtm","avatarUrl":"https://avatars.githubusercontent.com/u/233650206?s=80&v=4","followers":0,"publicRepos":0,"location":"Burkina Faso","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "5d086a1e6812613a",
-"updatedAt": "2026-12-13T22:43:05.912Z",
+"contentHash": "28aebd51e783e2d7",
+"updatedAt": "2026-12-13T23:31:21.105Z",
 "verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-13T22:43:05.912Z"
+"generatedAt": "2026-12-13T23:31:21.105Z"
 }

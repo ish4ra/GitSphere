@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>127</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;65k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>127</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;65k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SK.json">JSON</a>
 
 </div>
 
@@ -71,6 +71,15 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/ilyar"><img src="https://avatars.githubusercontent.com/u/761285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilyar"><b>Ilyar</b></a><br><sub>&#64;ilyar · 148 followers</sub></td>
+<td align="right"><b>2,386</b></td>
+<td align="right">1,762</td>
+<td align="right">229</td>
+<td align="right">67</td>
+<td align="right">301</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/PavolUlicny"><img src="https://avatars.githubusercontent.com/u/200281279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PavolUlicny"><b>Pavol Ulicny</b></a><br><sub>&#64;PavolUlicny · 106 followers</sub></td>
 <td align="right"><b>2,357</b></td>
 <td align="right">2,343</td>
@@ -79,22 +88,13 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/deathbeam"><img src="https://avatars.githubusercontent.com/u/5115805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deathbeam"><b>Tomas Slusny</b></a><br><sub>&#64;deathbeam · 152 followers</sub></td>
 <td align="right"><b>2,166</b></td>
 <td align="right">2,069</td>
 <td align="right">63</td>
 <td align="right">10</td>
 <td align="right">8</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/ilyar"><img src="https://avatars.githubusercontent.com/u/761285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilyar"><b>Ilyar</b></a><br><sub>&#64;ilyar · 148 followers</sub></td>
-<td align="right"><b>2,021</b></td>
-<td align="right">1,495</td>
-<td align="right">229</td>
-<td align="right">66</td>
-<td align="right">209</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -979,7 +979,7 @@
 | 6 | [Marek Šuppa](https://github.com/mrshu) <sub>&#64;mrshu</sub> | **336** | #5 |
 | 7 | [Martin Zagora](https://github.com/zaggino) <sub>&#64;zaggino</sub> | **265** | #30 |
 | 8 | [Jozef Izso](https://github.com/jozefizso) <sub>&#64;jozefizso</sub> | **258** | #12 |
-| 9 | [Ilyar](https://github.com/ilyar) <sub>&#64;ilyar</sub> | **229** | #8 |
+| 9 | [Ilyar](https://github.com/ilyar) <sub>&#64;ilyar</sub> | **229** | #6 |
 | 10 | [René Klačan](https://github.com/reneklacan) <sub>&#64;reneklacan</sub> | **212** | #20 |
 
 </details>
@@ -998,7 +998,7 @@
 | 7 | [Ivana Huckova](https://github.com/ivanahuckova) <sub>&#64;ivanahuckova</sub> | **97** | #56 |
 | 8 | [Daniel Kucera](https://github.com/danielkucera) <sub>&#64;danielkucera</sub> | **72** | #41 |
 | 9 | [Jozef Steinhübl](https://github.com/xhyrom) <sub>&#64;xhyrom</sub> | **69** | #14 |
-| 10 | [Ilyar](https://github.com/ilyar) <sub>&#64;ilyar</sub> | **66** | #8 |
+| 10 | [Ilyar](https://github.com/ilyar) <sub>&#64;ilyar</sub> | **67** | #6 |
 
 </details>
 
@@ -1010,7 +1010,7 @@
 | 🥇 | [Ivan Mincik](https://github.com/imincik) <sub>&#64;imincik</sub> | **1,176** | #4 |
 | 🥈 | [Jakub Dubec](https://github.com/Sibyx) <sub>&#64;Sibyx</sub> | **329** | #18 |
 | 🥉 | [Lukáš Lalinský](https://github.com/lalinsky) <sub>&#64;lalinsky</sub> | **307** | #2 |
-| 4 | [Ilyar](https://github.com/ilyar) <sub>&#64;ilyar</sub> | **209** | #8 |
+| 4 | [Ilyar](https://github.com/ilyar) <sub>&#64;ilyar</sub> | **301** | #6 |
 | 5 | [Jozef Izso](https://github.com/jozefizso) <sub>&#64;jozefizso</sub> | **189** | #12 |
 | 6 | [Michal Hucko](https://github.com/misohu) <sub>&#64;misohu</sub> | **126** | #28 |
 | 7 | [Martin Habovštiak](https://github.com/Kixunil) <sub>&#64;Kixunil</sub> | **81** | #42 |
@@ -1024,7 +1024,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 1,021 discovered developers (865 awaiting measurement).
+- **Measured:** 156 of 1,024 discovered developers (868 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

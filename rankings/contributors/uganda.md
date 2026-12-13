@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>90</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>90</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UG.json">JSON</a>
 
 </div>
 
@@ -162,11 +162,11 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/HassanBahati"><img src="https://avatars.githubusercontent.com/u/65954740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HassanBahati"><b>Hassan Bahati</b></a><br><sub>&#64;HassanBahati · 160 followers</sub></td>
-<td align="right"><b>723</b></td>
-<td align="right">335</td>
-<td align="right">278</td>
-<td align="right">70</td>
-<td align="right">30</td>
+<td align="right"><b>734</b></td>
+<td align="right">336</td>
+<td align="right">281</td>
+<td align="right">75</td>
+<td align="right">32</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/ConradPB"><img src="https://avatars.githubusercontent.com/u/6654866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ConradPB"><b>Conrad P.B</b></a><br><sub>&#64;ConradPB · 544 followers</sub></td>
+<td><a href="https://github.com/ConradPB"><img src="https://avatars.githubusercontent.com/u/6654866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ConradPB"><b>Conrad P.B</b></a><br><sub>&#64;ConradPB · 540 followers</sub></td>
 <td align="right"><b>343</b></td>
 <td align="right">341</td>
 <td align="right">0</td>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/ABAASA-BYOONA"><img src="https://avatars.githubusercontent.com/u/205238180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABAASA-BYOONA"><b>ABAASA</b></a><br><sub>&#64;ABAASA-BYOONA · 510 followers</sub></td>
+<td><a href="https://github.com/ABAASA-BYOONA"><img src="https://avatars.githubusercontent.com/u/205238180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABAASA-BYOONA"><b>ABAASA</b></a><br><sub>&#64;ABAASA-BYOONA · 515 followers</sub></td>
 <td align="right"><b>267</b></td>
 <td align="right">245</td>
 <td align="right">10</td>
@@ -849,7 +849,7 @@
 | 🥉 | [Perez Chris](https://github.com/PerezChris99) <sub>&#64;PerezChris99</sub> | **620** | #2 |
 | 4 | [Hassan Kibirige](https://github.com/has2k1) <sub>&#64;has2k1</sub> | **526** | #4 |
 | 5 | [Maku Mazakpe](https://github.com/ma-za-kpe) <sub>&#64;ma-za-kpe</sub> | **368** | #8 |
-| 6 | [Hassan Bahati](https://github.com/HassanBahati) <sub>&#64;HassanBahati</sub> | **278** | #16 |
+| 6 | [Hassan Bahati](https://github.com/HassanBahati) <sub>&#64;HassanBahati</sub> | **281** | #16 |
 | 7 | [Wesley Kambale](https://github.com/wkambale) <sub>&#64;wkambale</sub> | **236** | #15 |
 | 8 | [KUBANJA ELIJAH ELDRED](https://github.com/KubanjaElijahEldred) <sub>&#64;KubanjaElijahEldred</sub> | **186** | #14 |
 | 9 | [Absolom Orianga](https://github.com/Absolomjr) <sub>&#64;Absolomjr</sub> | **154** | #17 |
@@ -863,7 +863,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Jabar Jeremy](https://github.com/jabahum) <sub>&#64;jabahum</sub> | **96** | #5 |
-| 🥈 | [Hassan Bahati](https://github.com/HassanBahati) <sub>&#64;HassanBahati</sub> | **70** | #16 |
+| 🥈 | [Hassan Bahati](https://github.com/HassanBahati) <sub>&#64;HassanBahati</sub> | **75** | #16 |
 | 🥉 | [Absolom Orianga](https://github.com/Absolomjr) <sub>&#64;Absolomjr</sub> | **67** | #17 |
 | 4 | [Jonathan Bakebwa](https://github.com/codebender828) <sub>&#64;codebender828</sub> | **56** | #40 |
 | 5 | [Perez Chris](https://github.com/PerezChris99) <sub>&#64;PerezChris99</sub> | **43** | #2 |
@@ -885,7 +885,7 @@
 | 🥉 | [Wesley Kambale](https://github.com/wkambale) <sub>&#64;wkambale</sub> | **166** | #15 |
 | 4 | [Maku Mazakpe](https://github.com/ma-za-kpe) <sub>&#64;ma-za-kpe</sub> | **158** | #8 |
 | 5 | [Shawal Mbalire](https://github.com/shawal-mbalire) <sub>&#64;shawal-mbalire</sub> | **61** | #13 |
-| 6 | [Hassan Bahati](https://github.com/HassanBahati) <sub>&#64;HassanBahati</sub> | **30** | #16 |
+| 6 | [Hassan Bahati](https://github.com/HassanBahati) <sub>&#64;HassanBahati</sub> | **32** | #16 |
 | 7 | [Perez Chris](https://github.com/PerezChris99) <sub>&#64;PerezChris99</sub> | **24** | #2 |
 | 8 | [Hassan Kibirige](https://github.com/has2k1) <sub>&#64;has2k1</sub> | **24** | #4 |
 | 9 | [Hussein Kizz ★](https://github.com/Hussseinkizz) <sub>&#64;Hussseinkizz</sub> | **22** | #12 |

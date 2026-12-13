@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>119</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;85k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>119</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;85k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SI.json">JSON</a>
 
 </div>
 
@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/garbas"><img src="https://avatars.githubusercontent.com/u/20208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garbas"><b>Rok Garbas</b></a><br><sub>&#64;garbas · 244 followers</sub></td>
+<td><a href="https://github.com/garbas"><img src="https://avatars.githubusercontent.com/u/20208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garbas"><b>Rok Garbas</b></a><br><sub>&#64;garbas · 242 followers</sub></td>
 <td align="right"><b>12,099</b></td>
 <td align="right">2,158</td>
 <td align="right">429</td>
@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/tfourj"><img src="https://avatars.githubusercontent.com/u/48729601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tfourj"><b>Taj Tkalec</b></a><br><sub>&#64;tfourj · 53 followers</sub></td>
+<td><a href="https://github.com/tfourj"><img src="https://avatars.githubusercontent.com/u/48729601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tfourj"><b>Taj Tkalec</b></a><br><sub>&#64;tfourj · 54 followers</sub></td>
 <td align="right"><b>2,500</b></td>
 <td align="right">2,321</td>
 <td align="right">148</td>
@@ -260,9 +260,9 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/jkuri"><img src="https://avatars.githubusercontent.com/u/1796022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkuri"><b>Jan Kuri</b></a><br><sub>&#64;jkuri · 259 followers</sub></td>
-<td align="right"><b>607</b></td>
-<td align="right">593</td>
+<td><a href="https://github.com/jkuri"><img src="https://avatars.githubusercontent.com/u/1796022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkuri"><b>Jan Kuri</b></a><br><sub>&#64;jkuri · 258 followers</sub></td>
+<td align="right"><b>601</b></td>
+<td align="right">588</td>
 <td align="right">4</td>
 <td align="right">1</td>
 <td align="right">1</td>

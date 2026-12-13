@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/clinplayer"><img src="https://avatars.githubusercontent.com/u/47652050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clinplayer"><b>Cheng Lin</b></a><br><sub>&#64;clinplayer</sub></td>
-<td align="right"><b>168</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">13</td>
 <td><sub>Macau</sub></td>
 </tr>

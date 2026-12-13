@@ -9,8 +9,8 @@
 "users": [
   {"rank":1,"id":"U_kgDOCCSyhg","login":"sehmaluva","name":"Malvin T. Machingura","url":"https://github.com/sehmaluva","avatarUrl":"https://avatars.githubusercontent.com/u/136622726?s=80&v=4","followers":1296,"publicRepos":39,"location":"Harare, Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"U_kgDODElJQQ","login":"mrfr8nk","name":"𝐃𝐀𝐑𝐑𝐄𝐋𝐋 𝐌𝐔𝐂𝐇𝐄𝐑𝐈 ⚡","url":"https://github.com/mrfr8nk","avatarUrl":"https://avatars.githubusercontent.com/u/206129473?s=80&v=4","followers":623,"publicRepos":102,"location":"Zimbabwe, Harare","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
-  {"rank":3,"id":"U_kgDOD3LSSQ","login":"nelsonnzou-crypt","name":"Tapiwanashe Nelson Nzou","url":"https://github.com/nelsonnzou-crypt","avatarUrl":"https://avatars.githubusercontent.com/u/259183177?s=80&v=4","followers":594,"publicRepos":43,"location":"Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
-  {"rank":4,"id":"U_kgDOBiLYuw","login":"KnowledgeSeeker101-bit","name":"Nyashadzaishe Masvongo","url":"https://github.com/KnowledgeSeeker101-bit","avatarUrl":"https://avatars.githubusercontent.com/u/102947003?s=80&v=4","followers":472,"publicRepos":9,"location":"harare Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
+  {"rank":3,"id":"U_kgDOD3LSSQ","login":"nelsonnzou-crypt","name":"Tapiwanashe Nelson Nzou","url":"https://github.com/nelsonnzou-crypt","avatarUrl":"https://avatars.githubusercontent.com/u/259183177?s=80&v=4","followers":593,"publicRepos":43,"location":"Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":4,"id":"U_kgDOBiLYuw","login":"KnowledgeSeeker101-bit","name":"Nyashadzaishe Masvongo","url":"https://github.com/KnowledgeSeeker101-bit","avatarUrl":"https://avatars.githubusercontent.com/u/102947003?s=80&v=4","followers":463,"publicRepos":9,"location":"harare Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":5,"id":"U_kgDOBkCWhw","login":"prjctimg","name":"meraki 🐦⬛","url":"https://github.com/prjctimg","avatarUrl":"https://avatars.githubusercontent.com/u/104896135?s=80&v=4","followers":283,"publicRepos":19,"location":"Crowhill,ZW","attribution":{"confidence":"medium","evidence":"country-code"},"verifiedOn":"2026-12-13"},
   {"rank":6,"id":"U_kgDODEgAyA","login":"mrxdking","name":"Malvin King","url":"https://github.com/mrxdking","avatarUrl":"https://avatars.githubusercontent.com/u/206045384?s=80&v=4","followers":257,"publicRepos":40,"location":"Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":7,"id":"MDQ6VXNlcjM4MTkxOTMy","login":"iamngoni","name":"Ngonidzashe Mangudya","url":"https://github.com/iamngoni","avatarUrl":"https://avatars.githubusercontent.com/u/38191932?s=80&v=4","followers":235,"publicRepos":289,"location":"Harare","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-13"},
@@ -845,8 +845,8 @@
   {"rank":836,"id":"U_kgDODR2lqw","login":"zimunyalloydt","name":"Lloyd T Zimunya","url":"https://github.com/zimunyalloydt","avatarUrl":"https://avatars.githubusercontent.com/u/220046763?s=80&v=4","followers":0,"publicRepos":1,"location":"zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":837,"id":"U_kgDODOphEQ","login":"Deelar44","name":"Delight Damba","url":"https://github.com/Deelar44","avatarUrl":"https://avatars.githubusercontent.com/u/216686865?s=80&v=4","followers":0,"publicRepos":0,"location":"Zimbabwe, Zvishavane","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "294304f02088d1ea",
-"updatedAt": "2026-12-13T22:43:05.912Z",
+"contentHash": "71c97b0e8e9503b7",
+"updatedAt": "2026-12-13T23:31:21.105Z",
 "verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-13T22:43:05.912Z"
+"generatedAt": "2026-12-13T23:31:21.105Z"
 }

@@ -403,8 +403,8 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/rsalmei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rsalmei/alive-progress"><b>rsalmei/alive-progress</b></a><br><sub>A new kind of Progress Bar, with real-time throughput, ETA, and very cool animations!</sub></td>
-<td align="right"><b>6,337</b></td>
-<td align="right">244</td>
+<td align="right"><b>6,338</b></td>
+<td align="right">243</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -641,8 +641,8 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/strelov1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/strelov1/freehire"><b>strelov1/freehire</b></a><br><sub>freehire — the open-source search engine for job seekers</sub></td>
-<td align="right"><b>3,992</b></td>
-<td align="right">424</td>
+<td align="right"><b>4,001</b></td>
+<td align="right">426</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3,418 stars; 150 attributed candidates are tracked.
-- 109 multi-repository owners are queued for expansion.
+- 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 156 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -736,8 +736,8 @@
 | 102 | [Ailton Luiz](https://github.com/ailtonluiz) <sub>&#64;ailtonluiz</sub> | **6** | 3 | <sub>Pas de la Casa - Andorra</sub> |
 | 103 | [BigSky Group](https://github.com/bigskygroup) <sub>&#64;bigskygroup</sub> | **6** | 1 | <sub>Andorra</sub> |
 | 104 | [M](https://github.com/mdz1998) <sub>&#64;mdz1998</sub> | **6** | 0 | <sub>Andora</sub> |
-| 105 | [Paul Matencio](https://github.com/PaulMatencio) <sub>&#64;PaulMatencio</sub> | **5** | 59 | <sub>Andorra</sub> |
-| 106 | [Rafa Madolell Vargas](https://github.com/insanerask77) <sub>&#64;insanerask77</sub> | **5** | 58 | <sub>Andorra</sub> |
+| 105 | [Rafa Madolell Vargas](https://github.com/insanerask77) <sub>&#64;insanerask77</sub> | **5** | 59 | <sub>Andorra</sub> |
+| 106 | [Paul Matencio](https://github.com/PaulMatencio) <sub>&#64;PaulMatencio</sub> | **5** | 59 | <sub>Andorra</sub> |
 | 107 | [Marta Sanchez](https://github.com/MartaSanchez) <sub>&#64;MartaSanchez</sub> | **5** | 21 | <sub>Andorra</sub> |
 | 108 | [Jorge Gomes](https://github.com/Spiderbezno) <sub>&#64;Spiderbezno</sub> | **5** | 20 | <sub>La Massana</sub> |
 | 109 | [Miguel](https://github.com/MigueldeHaroce) <sub>&#64;MigueldeHaroce</sub> | **5** | 12 | <sub>Andorra, La Massana</sub> |

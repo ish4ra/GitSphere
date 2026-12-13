@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/firasuke"><img src="https://avatars.githubusercontent.com/u/46160727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/firasuke"><b>Firas Khana</b></a><br><sub>&#64;firasuke</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>223</b></td>
 <td align="right">65</td>
 <td><sub>Aleppo, Syria</sub></td>
 </tr>

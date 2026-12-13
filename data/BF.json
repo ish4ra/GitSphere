@@ -5,7 +5,7 @@
 "country": {"code":"BF","name":"Burkina Faso","slug":"burkina-faso"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":149,"candidates":49,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":19,"terms":115,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":149,"candidates":49,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":22,"terms":115,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk2MTU3ODI2","name":"Jumper","nameWithOwner":"Yonaba/Jumper","url":"https://github.com/Yonaba/Jumper","description":"Fast, lightweight and easy-to-use pathfinding library for grid-based games","stars":654,"forks":129,"primaryLanguage":"Lua","license":{"spdxId":"MIT"},"createdAt":"2012-10-10T13:34:13Z","pushedAt":"2022-10-21T09:02:33Z","archived":false,"owner":{"login":"Yonaba","name":"Roland","type":"User","url":"https://github.com/Yonaba","location":"Ouagadougou (Burkina Faso)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-11"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk1MTYzMTgw","name":"Moses","nameWithOwner":"Yonaba/Moses","url":"https://github.com/Yonaba/Moses","description":"Utility library for functional programming in Lua","stars":653,"forks":103,"primaryLanguage":"Lua","license":{"spdxId":"MIT"},"createdAt":"2012-07-24T08:42:19Z","pushedAt":"2019-12-18T02:39:18Z","archived":false,"owner":{"login":"Yonaba","name":"Roland","type":"User","url":"https://github.com/Yonaba","location":"Ouagadougou (Burkina Faso)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-11"},
@@ -57,8 +57,8 @@
   {"rank":48,"id":"R_kgDOOPncKg","name":"github-final-project","nameWithOwner":"syounoussa/github-final-project","url":"https://github.com/syounoussa/github-final-project","description":null,"stars":0,"forks":0,"primaryLanguage":"Shell","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-03-27T11:26:50Z","pushedAt":"2025-03-27T11:50:28Z","archived":false,"owner":{"login":"syounoussa","name":"SIDIBE YOUNOUSSA","type":"User","url":"https://github.com/syounoussa","location":"Bobo Dioulasso","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
   {"rank":49,"id":"R_kgDOVNlzrA","name":"UrbanStyleBF","nameWithOwner":"UrbanStyleBF/UrbanStyleBF","url":"https://github.com/UrbanStyleBF/UrbanStyleBF","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2026-10-17T16:43:14Z","pushedAt":"2026-10-19T14:53:18Z","archived":false,"owner":{"login":"UrbanStyleBF","name":"UrbanStyleBF","type":"User","url":"https://github.com/UrbanStyleBF","location":"Bobo Dioulasso","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "85da9e584182a4d3",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "91aa7b1715790d63",
+"updatedAt": "2026-12-13T23:31:21.105Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-13T23:31:21.105Z"
 }

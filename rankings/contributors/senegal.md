@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SN.json">JSON</a>
 
 </div>
 
@@ -368,6 +368,15 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/djirotechno"><img src="https://avatars.githubusercontent.com/u/13524804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djirotechno"><b>Moussa TAMBA</b></a><br><sub>&#64;djirotechno · 4 followers</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">93</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/LaudeDignus"><img src="https://avatars.githubusercontent.com/u/155691665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LaudeDignus"><b>Mouhamed Wade</b></a><br><sub>&#64;LaudeDignus · 20 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">116</td>
@@ -376,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/mbadiao"><img src="https://avatars.githubusercontent.com/u/139280785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbadiao"><b>Mbaye Diao</b></a><br><sub>&#64;mbadiao · 18 followers</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">125</td>
@@ -385,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/birante"><img src="https://avatars.githubusercontent.com/u/24479155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/birante"><b>Birante SY</b></a><br><sub>&#64;birante · 64 followers</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">120</td>
@@ -394,7 +403,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/khalifabeye"><img src="https://avatars.githubusercontent.com/u/122393408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalifabeye"><b>Khalifa Ababacar BEYE</b></a><br><sub>&#64;khalifabeye · 166 followers</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">96</td>
@@ -403,7 +412,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/JAC0164"><img src="https://avatars.githubusercontent.com/u/67079666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JAC0164"><b>jules jacques Girelle coly</b></a><br><sub>&#64;JAC0164 · 20 followers</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">111</td>
@@ -412,7 +421,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/christogonus"><img src="https://avatars.githubusercontent.com/u/1922494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christogonus"><b>Obasi Christogonus</b></a><br><sub>&#64;christogonus · 16 followers</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">98</td>
@@ -421,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/mamour-dx"><img src="https://avatars.githubusercontent.com/u/149331871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamour-dx"><b>Mamour Dieng</b></a><br><sub>&#64;mamour-dx · 186 followers</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">85</td>
@@ -430,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/alaminediallo"><img src="https://avatars.githubusercontent.com/u/98341361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alaminediallo"><b>Lamine Diallo</b></a><br><sub>&#64;alaminediallo · 66 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">109</td>
@@ -439,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/SalifAbdoulSow18"><img src="https://avatars.githubusercontent.com/u/62200280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SalifAbdoulSow18"><b>SAS&#95;DEV</b></a><br><sub>&#64;SalifAbdoulSow18 · 2 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">109</td>
@@ -448,22 +457,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/TiDev00"><img src="https://avatars.githubusercontent.com/u/41845110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TiDev00"><b>Thierno</b></a><br><sub>&#64;TiDev00 · 25 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">83</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/djirotechno"><img src="https://avatars.githubusercontent.com/u/13524804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djirotechno"><b>Moussa TAMBA</b></a><br><sub>&#64;djirotechno · 4 followers</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">59</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">50</td>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 418</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 142</sub> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 424</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 142</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>142</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;102k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>142</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;103k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RS.json">JSON</a>
 
 </div>
 
@@ -144,10 +144,10 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/mekanix"><img src="https://avatars.githubusercontent.com/u/610855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mekanix"><b>Goran Mekić</b></a><br><sub>&#64;mekanix · 139 followers</sub></td>
-<td align="right"><b>1,764</b></td>
-<td align="right">1,097</td>
-<td align="right">616</td>
-<td align="right">2</td>
+<td align="right"><b>1,926</b></td>
+<td align="right">1,212</td>
+<td align="right">664</td>
+<td align="right">1</td>
 <td align="right">11</td>
 </tr>
 <tr>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/SemyonSinchenko"><img src="https://avatars.githubusercontent.com/u/29755009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SemyonSinchenko"><b>Sem</b></a><br><sub>&#64;SemyonSinchenko · 215 followers</sub></td>
+<td><a href="https://github.com/SemyonSinchenko"><img src="https://avatars.githubusercontent.com/u/29755009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SemyonSinchenko"><b>Sem</b></a><br><sub>&#64;SemyonSinchenko · 216 followers</sub></td>
 <td align="right"><b>849</b></td>
 <td align="right">518</td>
 <td align="right">118</td>
@@ -530,7 +530,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/Stojanovic94"><img src="https://avatars.githubusercontent.com/u/153657652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stojanovic94"><b>Nikola Stojanović</b></a><br><sub>&#64;Stojanovic94 · 465 followers</sub></td>
+<td><a href="https://github.com/Stojanovic94"><img src="https://avatars.githubusercontent.com/u/153657652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stojanovic94"><b>Nikola Stojanović</b></a><br><sub>&#64;Stojanovic94 · 463 followers</sub></td>
 <td align="right"><b>381</b></td>
 <td align="right">377</td>
 <td align="right">0</td>
@@ -989,7 +989,7 @@
 | 🥇 | [Alex Musayev](https://github.com/dreikanter) <sub>&#64;dreikanter</sub> | **1,602** | #7 |
 | 🥈 | [Nikola Milojević](https://github.com/nklmilojevic) <sub>&#64;nklmilojevic</sub> | **1,059** | #2 |
 | 🥉 | [Dragan Spiridonov](https://github.com/proffesor-for-testing) <sub>&#64;proffesor-for-testing</sub> | **916** | #5 |
-| 4 | [Goran Mekić](https://github.com/mekanix) <sub>&#64;mekanix</sub> | **616** | #14 |
+| 4 | [Goran Mekić](https://github.com/mekanix) <sub>&#64;mekanix</sub> | **664** | #14 |
 | 5 | [Vadim Smirnov](https://github.com/wiresock) <sub>&#64;wiresock</sub> | **512** | #17 |
 | 6 | [Kristijan Husak](https://github.com/kristijanhusak) <sub>&#64;kristijanhusak</sub> | **495** | #19 |
 | 7 | [rakita](https://github.com/rakita) <sub>&#64;rakita</sub> | **404** | #26 |
@@ -1039,7 +1039,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 418 discovered developers (262 awaiting measurement).
+- **Measured:** 156 of 424 discovered developers (268 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 148 in round 2.

@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/syvixor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syvixor/skills-icons"><b>syvixor/skills-icons</b></a><br><sub>showcase skills in projects or profiles effortlessly.</sub></td>
-<td align="right"><b>288</b></td>
+<td align="right"><b>289</b></td>
 <td align="right">44</td>
 <td>TypeScript</td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/Hamza5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hamza5/file-brain"><b>Hamza5/file-brain</b></a><br><sub>Smart local file search app that understands your files</sub></td>
-<td align="right"><b>240</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/CharafeddineMechalikh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CharafeddineMechalikh/PureEdgeSim"><b>CharafeddineMechalikh/PureEdgeSim</b></a><br><sub>PureEdgeSim: A simulation framework for performance evaluation of cloud, fog, and pure edge computing environments.</sub></td>
 <td align="right"><b>221</b></td>
-<td align="right">88</td>
+<td align="right">89</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 115 stars; 150 attributed candidates are tracked.
-- 126 multi-repository owners are queued for expansion.
+- 115 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

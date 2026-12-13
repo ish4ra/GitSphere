@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>181</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;306k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>181</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;306k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CZ.json">JSON</a>
 
 </div>
 
@@ -251,21 +251,21 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/nohwnd"><img src="https://avatars.githubusercontent.com/u/5735905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nohwnd"><b>Jakub Jareš</b></a><br><sub>&#64;nohwnd · 326 followers</sub></td>
+<td align="right"><b>2,741</b></td>
+<td align="right">804</td>
+<td align="right">966</td>
+<td align="right">420</td>
+<td align="right">477</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/dimetron"><img src="https://avatars.githubusercontent.com/u/877433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimetron"><b>Dmytro Rashko</b></a><br><sub>&#64;dimetron · 89 followers</sub></td>
 <td align="right"><b>2,714</b></td>
 <td align="right">1,986</td>
 <td align="right">547</td>
 <td align="right">48</td>
 <td align="right">36</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/nohwnd"><img src="https://avatars.githubusercontent.com/u/5735905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nohwnd"><b>Jakub Jareš</b></a><br><sub>&#64;nohwnd · 326 followers</sub></td>
-<td align="right"><b>2,633</b></td>
-<td align="right">768</td>
-<td align="right">921</td>
-<td align="right">419</td>
-<td align="right">466</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/Hotell"><img src="https://avatars.githubusercontent.com/u/1223799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hotell"><b>Martin Hochel</b></a><br><sub>&#64;Hotell · 456 followers</sub></td>
+<td><a href="https://github.com/Hotell"><img src="https://avatars.githubusercontent.com/u/1223799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hotell"><b>Martin Hochel</b></a><br><sub>&#64;Hotell · 455 followers</sub></td>
 <td align="right"><b>976</b></td>
 <td align="right">312</td>
 <td align="right">300</td>
@@ -692,7 +692,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/jirutka"><img src="https://avatars.githubusercontent.com/u/949228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jirutka"><b>Jakub Jirutka</b></a><br><sub>&#64;jirutka · 559 followers</sub></td>
+<td><a href="https://github.com/jirutka"><img src="https://avatars.githubusercontent.com/u/949228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jirutka"><b>Jakub Jirutka</b></a><br><sub>&#64;jirutka · 558 followers</sub></td>
 <td align="right"><b>764</b></td>
 <td align="right">706</td>
 <td align="right">18</td>
@@ -994,9 +994,9 @@
 | 158 | [Jonathas Ribeiro](https://github.com/jonathas) <sub>&#64;jonathas</sub> | **60** | 57 | 0 | 1 | 0 |
 | 159 | [Jirka Pinkas](https://github.com/jirkapinkas) <sub>&#64;jirkapinkas</sub> | **59** | 52 | 4 | 0 | 0 |
 | 160 | [Ondřej Plátek](https://github.com/oplatek) <sub>&#64;oplatek</sub> | **54** | 49 | 3 | 0 | 1 |
-| 161 | [Jakub Beneš](https://github.com/jukben) <sub>&#64;jukben</sub> | **53** | 39 | 6 | 0 | 1 |
-| 162 | [Aleš Najmann](https://github.com/littleli) <sub>&#64;littleli</sub> | **53** | 36 | 6 | 0 | 2 |
-| 163 | [Igor Raits](https://github.com/igor-raits) <sub>&#64;igor-raits</sub> | **53** | 9 | 16 | 6 | 15 |
+| 161 | [Igor Raits](https://github.com/igor-raits) <sub>&#64;igor-raits</sub> | **54** | 9 | 16 | 6 | 16 |
+| 162 | [Jakub Beneš](https://github.com/jukben) <sub>&#64;jukben</sub> | **53** | 39 | 6 | 0 | 1 |
+| 163 | [Aleš Najmann](https://github.com/littleli) <sub>&#64;littleli</sub> | **53** | 36 | 6 | 0 | 2 |
 | 164 | [Jakub Kulhan](https://github.com/jakubkulhan) <sub>&#64;jakubkulhan</sub> | **52** | 14 | 25 | 0 | 0 |
 | 165 | [Marek Čermák](https://github.com/CermakM) <sub>&#64;CermakM</sub> | **45** | 30 | 13 | 0 | 1 |
 | 166 | [Anton Firszov](https://github.com/antonfirsov) <sub>&#64;antonfirsov</sub> | **35** | 9 | 13 | 8 | 3 |
@@ -1070,7 +1070,7 @@
 | 7 | [Tomas Korcak](https://github.com/korczis) <sub>&#64;korczis</sub> | **991** | #1 |
 | 8 | [Amaury Levé](https://github.com/Evangelink) <sub>&#64;Evangelink</sub> | **714** | #8 |
 | 9 | [Vladimír Gorej](https://github.com/char0n) <sub>&#64;char0n</sub> | **521** | #17 |
-| 10 | [Jakub Jareš](https://github.com/nohwnd) <sub>&#64;nohwnd</sub> | **466** | #27 |
+| 10 | [Jakub Jareš](https://github.com/nohwnd) <sub>&#64;nohwnd</sub> | **477** | #26 |
 
 </details>
 
@@ -1078,7 +1078,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 183 of 1,455 discovered developers (1,272 awaiting measurement).
+- **Measured:** 183 of 1,466 discovered developers (1,283 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 178 in round 1.

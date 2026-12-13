@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟡 765</sub></a> | <a href="./contributors/bhutan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 134</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟡 780</sub></a> | <a href="./contributors/bhutan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 134</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -605,122 +605,122 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/leks360.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leks360/IMS-Proj"><b>leks360/IMS-Proj</b></a></td>
+<td><img src="https://github.com/LekiCring.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LekiCring/desung"><b>LekiCring/desung</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/Mansh05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mansh05/-quantumms-cnc-stimulus-utils"><b>Mansh05/-quantumms-cnc-stimulus-utils</b></a><br><sub>Stimulus utilities</sub></td>
+<td><img src="https://github.com/leks360.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leks360/IMS-Proj"><b>leks360/IMS-Proj</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/Mansh05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mansh05/-quantumms-cnc-stimulus-utils"><b>Mansh05/-quantumms-cnc-stimulus-utils</b></a><br><sub>Stimulus utilities</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/menlam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/menlam/Learning_laravel"><b>menlam/Learning&#95;laravel</b></a><br><sub>attending training on laravel</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/misterkailash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misterkailash/bhutan"><b>misterkailash/bhutan</b></a><br><sub>Bhutan app. A cross-platform mobile app built with Flutter.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/muktitcc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muktitcc/metData"><b>muktitcc/metData</b></a><br><sub>metData</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Namgay19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Namgay19/notif-scraper"><b>Namgay19/notif-scraper</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/naryeen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naryeen/naryeen"><b>naryeen/naryeen</b></a><br><sub>Real Coder Starts with Hack Mind</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/NimaThinley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NimaThinley/UniversityManagementSystem"><b>NimaThinley/UniversityManagementSystem</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/NorGyel03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NorGyel03/VIHelp"><b>NorGyel03/VIHelp</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Palman6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Palman6/pg-workflow"><b>Palman6/pg-workflow</b></a><br><sub>GitHub Workflow</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Payjri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Payjri/ReserveNow-Restaurant-Booking-App"><b>Payjri/ReserveNow-Restaurant-Booking-App</b></a><br><sub>ReserveNow – Restaurant Booking App is a temporary name for our major project. The application is currently under devel…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/pedi406.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedi406/Machine-Learning-Engineering-for-Production-MLOps-Specialization"><b>pedi406/Machine-Learning-Engineering-for-Production-MLOps-Specialization</b></a><br><sub>Coursera courses by Andrew Ng, Robert Crowe, Laurence Moroney, and Cristian Bartolomé Arámburu</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/PemaGyalpo97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PemaGyalpo97/LandChain---Scaffold-ETH-2"><b>PemaGyalpo97/LandChain---Scaffold-ETH-2</b></a><br><sub>LandChain - Scaffold ETH 2</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/pemawangchuk2023.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pemawangchuk2023/stock-tracker"><b>pemawangchuk2023/stock-tracker</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/pemtshewang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pemtshewang/CPU_Scheduling_Algorithm"><b>pemtshewang/CPU&#95;Scheduling&#95;Algorithm</b></a><br><sub>Java-Coded CPU SCHEDULER !!!</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/phuntshoWangdi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phuntshoWangdi/Chess-piece-movement-tracker"><b>phuntshoWangdi/Chess-piece-movement-tracker</b></a><br><sub>keeps track of chess piece movement with help of deep learning.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/phur4life.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phur4life/Cultural-Site-Recognition"><b>phur4life/Cultural-Site-Recognition</b></a><br><sub>Cultural site recognition using AI &amp; ML</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Jupyter Notebook</td>
 </tr>
 </tbody>
 </table>
@@ -728,32 +728,32 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by JavaScript (18 repositories)</summary>
+<summary><b>22 languages</b> — led by JavaScript (19 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 18 | ████████ | 53 | #7 <a href="https://github.com/devdgna/didcomm-mediator-artillery">devdgna/didcomm-mediator-artillery</a> |
-| TypeScript | 17 | ███████▌ | 88 | #3 <a href="https://github.com/dorji-dev/next_app">dorji-dev/next&#95;app</a> |
-| No language detected | 12 | █████▍ | 26 | #9 <a href="https://github.com/kashgurung/drukyul-themes">kashgurung/drukyul-themes</a> |
-| Python | 9 | ████ | 16 | #16 <a href="https://github.com/KarmaCST/dzoseg">KarmaCST/dzoseg</a> |
-| HTML | 8 | ███▌ | 10 | #37 <a href="https://github.com/jygcen05/jygcen05.github.io">jygcen05/jygcen05.github.io</a> |
-| Jupyter Notebook | 6 | ██▋ | 14 | #17 <a href="https://github.com/kinley2-glitch/face-detection">kinley2-glitch/face-detection</a> |
-| Dart | 5 | ██▎ | 14 | #6 <a href="https://github.com/cybertronbaka/loki">cybertronbaka/loki</a> |
-| PHP | 5 | ██▎ | 5 | #61 <a href="https://github.com/bikram1234/Human-Resource-Management-System-laravel-Filament">bikram1234/Human-Resource-Management-Sy…</a> |
-| C++ | 3 | █▍ | 6 | #23 <a href="https://github.com/buildyourownstuff/VeloxDB">buildyourownstuff/VeloxDB</a> |
-| Java | 3 | █▍ | 4 | #47 <a href="https://github.com/ThuktenSingye/User-Management">ThuktenSingye/User-Management</a> |
+| JavaScript | 19 | ████████ | 54 | #7 <a href="https://github.com/devdgna/didcomm-mediator-artillery">devdgna/didcomm-mediator-artillery</a> |
+| TypeScript | 17 | ███████▏ | 88 | #3 <a href="https://github.com/dorji-dev/next_app">dorji-dev/next&#95;app</a> |
+| No language detected | 12 | █████ | 26 | #9 <a href="https://github.com/kashgurung/drukyul-themes">kashgurung/drukyul-themes</a> |
+| Python | 9 | ███▊ | 16 | #16 <a href="https://github.com/KarmaCST/dzoseg">KarmaCST/dzoseg</a> |
+| HTML | 8 | ███▍ | 10 | #37 <a href="https://github.com/jygcen05/jygcen05.github.io">jygcen05/jygcen05.github.io</a> |
+| Dart | 5 | ██▏ | 14 | #6 <a href="https://github.com/cybertronbaka/loki">cybertronbaka/loki</a> |
+| Jupyter Notebook | 5 | ██▏ | 13 | #17 <a href="https://github.com/kinley2-glitch/face-detection">kinley2-glitch/face-detection</a> |
+| PHP | 5 | ██▏ | 5 | #61 <a href="https://github.com/bikram1234/Human-Resource-Management-System-laravel-Filament">bikram1234/Human-Resource-Management-Sy…</a> |
+| C++ | 3 | █▎ | 6 | #23 <a href="https://github.com/buildyourownstuff/VeloxDB">buildyourownstuff/VeloxDB</a> |
+| Java | 3 | █▎ | 4 | #47 <a href="https://github.com/ThuktenSingye/User-Management">ThuktenSingye/User-Management</a> |
 | Blade | 2 | ▉ | 120 | #1 <a href="https://github.com/bhutanio/anon.to">bhutanio/anon.to</a> |
 | Ruby | 2 | ▉ | 9 | #14 <a href="https://github.com/lakikishorsubba/rails_api">lakikishorsubba/rails&#95;api</a> |
-| TeX | 1 | ▌ | 49 | #2 <a href="https://github.com/Joi/phd-dissertation">Joi/phd-dissertation</a> |
-| Shell | 1 | ▌ | 19 | #5 <a href="https://github.com/yesheytenzin/live-wallpaper">yesheytenzin/live-wallpaper</a> |
-| Rust | 1 | ▌ | 3 | #24 <a href="https://github.com/imthatgin/gmsv_neo4j">imthatgin/gmsv&#95;neo4j</a> |
-| C# | 1 | ▌ | 2 | #32 <a href="https://github.com/CoderKiLe/KMusiKPlayer-Cli">CoderKiLe/KMusiKPlayer-Cli</a> |
-| Svelte | 1 | ▌ | 2 | #39 <a href="https://github.com/Kzoeps/zummo-fe">Kzoeps/zummo-fe</a> |
-| Swift | 1 | ▌ | 2 | #45 <a href="https://github.com/sviceman/controll">sviceman/controll</a> |
-| Astro | 1 | ▌ | 1 | #65 <a href="https://github.com/ChimiGit/gmc-tourism">ChimiGit/gmc-tourism</a> |
-| Go | 1 | ▌ | 1 | #55 <a href="https://github.com/douglasswmcst/swe302_assignments">douglasswmcst/swe302&#95;assignments</a> |
-| ShaderLab | 1 | ▌ | 1 | #75 <a href="https://github.com/Floorspaces/FloorSpaces-Public">Floorspaces/FloorSpaces-Public</a> |
-| Solidity | 1 | ▌ | 1 | #83 <a href="https://github.com/kuenzang24/Rental">kuenzang24/Rental</a> |
+| TeX | 1 | ▍ | 49 | #2 <a href="https://github.com/Joi/phd-dissertation">Joi/phd-dissertation</a> |
+| Shell | 1 | ▍ | 19 | #5 <a href="https://github.com/yesheytenzin/live-wallpaper">yesheytenzin/live-wallpaper</a> |
+| Rust | 1 | ▍ | 3 | #24 <a href="https://github.com/imthatgin/gmsv_neo4j">imthatgin/gmsv&#95;neo4j</a> |
+| C# | 1 | ▍ | 2 | #32 <a href="https://github.com/CoderKiLe/KMusiKPlayer-Cli">CoderKiLe/KMusiKPlayer-Cli</a> |
+| Svelte | 1 | ▍ | 2 | #39 <a href="https://github.com/Kzoeps/zummo-fe">Kzoeps/zummo-fe</a> |
+| Swift | 1 | ▍ | 2 | #45 <a href="https://github.com/sviceman/controll">sviceman/controll</a> |
+| Astro | 1 | ▍ | 1 | #65 <a href="https://github.com/ChimiGit/gmc-tourism">ChimiGit/gmc-tourism</a> |
+| Go | 1 | ▍ | 1 | #55 <a href="https://github.com/douglasswmcst/swe302_assignments">douglasswmcst/swe302&#95;assignments</a> |
+| ShaderLab | 1 | ▍ | 1 | #75 <a href="https://github.com/Floorspaces/FloorSpaces-Public">Floorspaces/FloorSpaces-Public</a> |
+| Solidity | 1 | ▍ | 1 | #83 <a href="https://github.com/kuenzang24/Rental">kuenzang24/Rental</a> |
 
 </details>
 
@@ -762,9 +762,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1 stars; 148 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
-- **Location discovery:** term 17 of 38 in round 1.
+- **Location discovery:** term 20 of 38 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

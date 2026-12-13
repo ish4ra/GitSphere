@@ -341,13 +341,13 @@
 <td align="right">46</td>
 <td><img src="https://github.com/Mosaibah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mosaibah/oreilly-ingest"><b>Mosaibah/oreilly-ingest</b></a><br><sub>Oreilly Downloader (PDF, EPUB, Markdown, JSON, Text)</sub></td>
 <td align="right"><b>301</b></td>
-<td align="right">71</td>
+<td align="right">72</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/drmakerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drmakerr/DrPasswords"><b>drmakerr/DrPasswords</b></a><br><sub>Open-source physical password manager built with ESP32-S3 with HID typing and TOTP support.</sub></td>
-<td align="right"><b>295</b></td>
+<td align="right"><b>298</b></td>
 <td align="right">48</td>
 <td>C++</td>
 </tr>
@@ -742,7 +742,7 @@
 | Java | 4 | █▊ | 1.4k | #21 <a href="https://github.com/qapqap/TimelineView">qapqap/TimelineView</a> |
 | Rust | 4 | █▊ | 1.4k | #16 <a href="https://github.com/xlmnxp/blue-recorder">xlmnxp/blue-recorder</a> |
 | Dart | 4 | █▊ | 1.0k | #28 <a href="https://github.com/YazeedAlKhalaf/Flutter_Installer">YazeedAlKhalaf/Flutter&#95;Installer</a> |
-| C++ | 4 | █▊ | 979 | #44 <a href="https://github.com/OthmanAba/TeamFortress2">OthmanAba/TeamFortress2</a> |
+| C++ | 4 | █▊ | 982 | #44 <a href="https://github.com/OthmanAba/TeamFortress2">OthmanAba/TeamFortress2</a> |
 | C | 3 | █▍ | 3.2k | #2 <a href="https://github.com/BandarHL/BHTwitter">BandarHL/BHTwitter</a> |
 | Go | 3 | █▍ | 1.5k | #19 <a href="https://github.com/cc1a2b/JShunter">cc1a2b/JShunter</a> |
 | Shell | 3 | █▍ | 1.1k | #25 <a href="https://github.com/orangci/walls">orangci/walls</a> |
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
-- 121 multi-repository owners are queued for expansion.
+- 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dee-dee-catorce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dee-dee-catorce/desksaw"><b>dee-dee-catorce/desksaw</b></a><br><sub>An interactable desktop pet based on the Expie from Casualties Unknown, a neat little game by Orsoniks/Moffee.</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">34</td>
 <td>GDScript</td>
 </tr>
@@ -631,7 +631,7 @@
 | Shell | 2 | ▌ | 111 | #4 <a href="https://github.com/j0nk0/GetRoot-Android-DirtyCow">j0nk0/GetRoot-Android-DirtyCow</a> |
 | C++ | 2 | ▌ | 5 | #16 <a href="https://github.com/Altidias/reforger-internal-hook-example">Altidias/reforger-internal-hook-example</a> |
 | C | 2 | ▌ | 4 | #17 <a href="https://github.com/Tango-Club/Sometime">Tango-Club/Sometime</a> |
-| GDScript | 1 | ▎ | 257 | #3 <a href="https://github.com/dee-dee-catorce/desksaw">dee-dee-catorce/desksaw</a> |
+| GDScript | 1 | ▎ | 258 | #3 <a href="https://github.com/dee-dee-catorce/desksaw">dee-dee-catorce/desksaw</a> |
 | Rust | 1 | ▎ | 12 | #9 <a href="https://github.com/ElectronicWave/Elemental">ElectronicWave/Elemental</a> |
 | Astro | 1 | ▎ | 2 | #21 <a href="https://github.com/IFREADLI/Astro-Ownio-blogs">IFREADLI/Astro-Ownio-blogs</a> |
 | C# | 1 | ▎ | 0 | #65 <a href="https://github.com/Kyuri-Oji/WebApplicationAS">Kyuri-Oji/WebApplicationAS</a> |
@@ -648,7 +648,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 84 attributed candidates are tracked.
-- 76 multi-repository owners are queued for expansion.
+- 75 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 12 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

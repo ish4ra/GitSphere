@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/AbdulrhmanBashammmakh"><img src="https://avatars.githubusercontent.com/u/73081256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulrhmanBashammmakh"><b>AB238</b></a><br><sub>&#64;AbdulrhmanBashammmakh</sub></td>
-<td align="right"><b>592</b></td>
+<td align="right"><b>584</b></td>
 <td align="right">50</td>
 <td><sub>Sanaa Yemen</sub></td>
 </tr>

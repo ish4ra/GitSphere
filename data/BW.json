@@ -5,7 +5,7 @@
 "country": {"code":"BW","name":"Botswana","slug":"botswana"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":148,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":118,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":118,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQ9w05Q","name":"shimmer-from-structure","nameWithOwner":"darula-hpp/shimmer-from-structure","url":"https://github.com/darula-hpp/shimmer-from-structure","description":"A structure-aware skeleton loader that mirrors your rendered UI at runtime. Zero layout duplication. Built for modern frameworks.","stars":1140,"forks":20,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-01-20T18:59:27Z","pushedAt":"2026-10-04T19:57:33Z","archived":false,"owner":{"login":"darula-hpp","name":"Olebogeng Mbedzi","type":"User","url":"https://github.com/darula-hpp","location":"Gaborone","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDOSBw5Gg","name":"uigen","nameWithOwner":"darula-hpp/uigen","url":"https://github.com/darula-hpp/uigen","description":"Runtime-rendered UI for web, IoT, and embedded systems. Zero codegen","stars":94,"forks":3,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-04-13T19:59:03Z","pushedAt":"2026-10-04T20:23:06Z","archived":false,"owner":{"login":"darula-hpp","name":"Olebogeng Mbedzi","type":"User","url":"https://github.com/darula-hpp","location":"Gaborone","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOHHtnDA","name":"Weather-App-Django-Framework","nameWithOwner":"bakanggaolekwe/Weather-App-Django-Framework","url":"https://github.com/bakanggaolekwe/Weather-App-Django-Framework","description":null,"stars":1,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2022-04-04T19:44:56Z","pushedAt":"2025-08-06T11:29:04Z","archived":false,"owner":{"login":"bakanggaolekwe","name":"Bakang Gaolekwe","type":"User","url":"https://github.com/bakanggaolekwe","location":"Botswana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOO97pyw","name":"monochrome","nameWithOwner":"BLKamau/monochrome","url":"https://github.com/BLKamau/monochrome","description":"A repository containing a Django based authetication micro-service architecture","stars":1,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2025-06-18T16:59:37Z","pushedAt":"2025-06-19T12:15:57Z","archived":false,"owner":{"login":"BLKamau","name":"THABO MANTSIMA","type":"User","url":"https://github.com/BLKamau","location":"Palapye, Central-District Botswana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "5909a60b73f16ea3",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "32f01bb93c233be0",
+"updatedAt": "2026-12-13T23:31:21.105Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-13T23:31:21.105Z"
 }

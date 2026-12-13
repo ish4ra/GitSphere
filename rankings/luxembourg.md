@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/eLvErDe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eLvErDe/hwraid"><b>eLvErDe/hwraid</b></a><br><sub>HWRaid: Free code from http://hwraid.le-vert.net</sub></td>
 <td align="right"><b>282</b></td>
-<td align="right">107</td>
+<td align="right">108</td>
 <td>C</td>
 </tr>
 <tr>
@@ -766,7 +766,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
-- 121 multi-repository owners are queued for expansion.
+- 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

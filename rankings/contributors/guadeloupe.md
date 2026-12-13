@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>69</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>69</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GP.json">JSON</a>
 
 </div>
 
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/guehinadje-IC"><img src="https://avatars.githubusercontent.com/u/277123314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guehinadje-IC"><b>Nadjé</b></a><br><sub>&#64;guehinadje-IC · 0 followers</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">150</td>
+<td align="right"><b>177</b></td>
+<td align="right">152</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

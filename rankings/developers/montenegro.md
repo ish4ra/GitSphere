@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/1v4n4"><img src="https://avatars.githubusercontent.com/u/65791349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1v4n4"><b>1v4n4</b></a><br><sub>&#64;1v4n4</sub></td>
-<td align="right"><b>504</b></td>
+<td align="right"><b>501</b></td>
 <td align="right">32</td>
 <td><sub>Montenegro</sub></td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/M1ck0"><img src="https://avatars.githubusercontent.com/u/19279947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M1ck0"><b>Mileta Dulović</b></a><br><sub>&#64;M1ck0</sub></td>
-<td align="right"><b>36</b></td>
+<td align="right"><b>35</b></td>
 <td align="right">29</td>
 <td><sub>Podgorica, Montenegro</sub></td>
 </tr>

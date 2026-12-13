@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/sandulat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sandulat/remix-docs-gen"><b>sandulat/remix-docs-gen</b></a><br><sub>Automatically document all of your Remix loaders and actions typings per each route. 📚</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/egor-n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egor-n/gunnner"><b>egor-n/gunnner</b></a><br><sub>A handy Dribbble client for Android.</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">9</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/CyberShadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberShadow/Digger"><b>CyberShadow/Digger</b></a><br><sub>A tool to build D and bisect old D versions</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">9</td>
-<td>D</td>
 </tr>
 </tbody>
 </table>
@@ -735,8 +735,8 @@
 | JavaScript | 17 | ████████ | 2.2k | #20 <a href="https://github.com/alexeisavca/webtorrentapp">alexeisavca/webtorrentapp</a> |
 | Go | 13 | ██████▏ | 15k | #1 <a href="https://github.com/uptrace/bun">uptrace/bun</a> |
 | Python | 10 | ████▊ | 1.5k | #32 <a href="https://github.com/andrei-zgirvaci/Arbitrage-Bot">andrei-zgirvaci/Arbitrage-Bot</a> |
-| D | 8 | ███▊ | 2.6k | #13 <a href="https://github.com/CyberShadow/btdu">CyberShadow/btdu</a> |
-| TypeScript | 8 | ███▊ | 1.7k | #14 <a href="https://github.com/face-hh/bussin">face-hh/bussin</a> |
+| TypeScript | 9 | ████▎ | 1.8k | #14 <a href="https://github.com/face-hh/bussin">face-hh/bussin</a> |
+| D | 7 | ███▎ | 2.5k | #13 <a href="https://github.com/CyberShadow/btdu">CyberShadow/btdu</a> |
 | PHP | 7 | ███▎ | 1.1k | #22 <a href="https://github.com/matiaspub/bxApiDocs">matiaspub/bxApiDocs</a> |
 | C# | 5 | ██▍ | 2.3k | #10 <a href="https://github.com/AddictedCS/soundfingerprinting">AddictedCS/soundfingerprinting</a> |
 | Rust | 4 | █▉ | 2.4k | #6 <a href="https://github.com/face-hh/webx">face-hh/webx</a> |
@@ -768,8 +768,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 57 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 59 stars; 150 attributed candidates are tracked.
+- 140 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

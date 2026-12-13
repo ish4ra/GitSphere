@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:54:09.487Z",
 "terms": {"count":112,"fingerprint":"112:d2dbd9f9"},
-"termIndex": 10,
+"termIndex": 11,
 "specIndex": 0,
-"active": {"term":"RD Congo","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-13T06:12:59.995Z","stats":{"pages":1}},
+"active": {"term":"République démocratique du Congo","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-13T23:02:56.452Z","stats":{"pages":4}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":54,"pages":54,"accounts":1883},
-"updatedAt": "2026-12-13T06:12:59.995Z"
+"stats": {"requests":60,"pages":60,"accounts":2124},
+"updatedAt": "2026-12-13T23:02:56.452Z"
 }

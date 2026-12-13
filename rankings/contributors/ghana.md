@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;304k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>148</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;305k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GH.json">JSON</a>
 
 </div>
 
@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/1mrnewton"><img src="https://avatars.githubusercontent.com/u/87974207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1mrnewton"><b>Emmanuel Aidoo</b></a><br><sub>&#64;1mrnewton · 172 followers</sub></td>
-<td align="right"><b>4,309</b></td>
-<td align="right">3,540</td>
-<td align="right">112</td>
+<td align="right"><b>5,562</b></td>
+<td align="right">4,788</td>
+<td align="right">117</td>
 <td align="right">2</td>
 <td align="right">638</td>
 </tr>
@@ -215,6 +215,15 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/Qharny"><img src="https://avatars.githubusercontent.com/u/107959408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qharny"><b>Manasseh Kabutey</b></a><br><sub>&#64;Qharny · 131 followers</sub></td>
+<td align="right"><b>722</b></td>
+<td align="right">607</td>
+<td align="right">67</td>
+<td align="right">1</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/habibaadam"><img src="https://avatars.githubusercontent.com/u/119977316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habibaadam"><b>Habiba Adam Salisu</b></a><br><sub>&#64;habibaadam · 130 followers</sub></td>
 <td align="right"><b>701</b></td>
 <td align="right">617</td>
@@ -223,22 +232,13 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/abena07"><img src="https://avatars.githubusercontent.com/u/62352130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abena07"><b>Phillipa Bennett-Eghan</b></a><br><sub>&#64;abena07 · 226 followers</sub></td>
 <td align="right"><b>690</b></td>
 <td align="right">419</td>
 <td align="right">152</td>
 <td align="right">0</td>
 <td align="right">104</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/Qharny"><img src="https://avatars.githubusercontent.com/u/107959408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qharny"><b>Manasseh Kabutey</b></a><br><sub>&#64;Qharny · 132 followers</sub></td>
-<td align="right"><b>684</b></td>
-<td align="right">584</td>
-<td align="right">51</td>
-<td align="right">1</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/codejoetheduke"><img src="https://avatars.githubusercontent.com/u/144701830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codejoetheduke"><b>Duke Kojo Kongo</b></a><br><sub>&#64;codejoetheduke · 444 followers</sub></td>
+<td><a href="https://github.com/codejoetheduke"><img src="https://avatars.githubusercontent.com/u/144701830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codejoetheduke"><b>Duke Kojo Kongo</b></a><br><sub>&#64;codejoetheduke · 442 followers</sub></td>
 <td align="right"><b>527</b></td>
 <td align="right">488</td>
 <td align="right">0</td>
@@ -674,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/elidotco"><img src="https://avatars.githubusercontent.com/u/79024328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elidotco"><b>Ebenezer Ametepeh</b></a><br><sub>&#64;elidotco · 516 followers</sub></td>
+<td><a href="https://github.com/elidotco"><img src="https://avatars.githubusercontent.com/u/79024328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elidotco"><b>Ebenezer Ametepeh</b></a><br><sub>&#64;elidotco · 515 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">63</td>
 <td align="right">2</td>
@@ -996,11 +996,11 @@
 | 🥈 | [Aikins Laryea](https://github.com/aikins01) <sub>&#64;aikins01</sub> | **402** | #17 |
 | 🥉 | [Boateng Prince Agyenim](https://github.com/Mmabiaa) <sub>&#64;Mmabiaa</sub> | **265** | #9 |
 | 4 | [David Selorm Walker](https://github.com/davidselorm) <sub>&#64;davidselorm</sub> | **231** | #2 |
-| 5 | [Phillipa Bennett-Eghan](https://github.com/abena07) <sub>&#64;abena07</sub> | **152** | #23 |
+| 5 | [Phillipa Bennett-Eghan](https://github.com/abena07) <sub>&#64;abena07</sub> | **152** | #24 |
 | 6 | [Cyan.dev](https://github.com/0x15BA88FF) <sub>&#64;0x15BA88FF</sub> | **148** | #1 |
 | 7 | [TheDumbTechGuy](https://github.com/thedumbtechguy) <sub>&#64;thedumbtechguy</sub> | **148** | #11 |
 | 8 | [Ben Domey](https://github.com/Bendomey) <sub>&#64;Bendomey</sub> | **145** | #19 |
-| 9 | [Emmanuel Aidoo](https://github.com/1mrnewton) <sub>&#64;1mrnewton</sub> | **112** | #5 |
+| 9 | [Emmanuel Aidoo](https://github.com/1mrnewton) <sub>&#64;1mrnewton</sub> | **117** | #5 |
 | 10 | [Joel Adjetey Komieter](https://github.com/JKomieter) <sub>&#64;JKomieter</sub> | **112** | #26 |
 
 </details>
@@ -1031,7 +1031,7 @@
 | 🥇 | [Emmanuel Aidoo](https://github.com/1mrnewton) <sub>&#64;1mrnewton</sub> | **638** | #5 |
 | 🥈 | [David Selorm Walker](https://github.com/davidselorm) <sub>&#64;davidselorm</sub> | **308** | #2 |
 | 🥉 | [YOUNG KIRK](https://github.com/Adjanour) <sub>&#64;Adjanour</sub> | **109** | #13 |
-| 4 | [Phillipa Bennett-Eghan](https://github.com/abena07) <sub>&#64;abena07</sub> | **104** | #23 |
+| 4 | [Phillipa Bennett-Eghan](https://github.com/abena07) <sub>&#64;abena07</sub> | **104** | #24 |
 | 5 | [Bernard Marfo Adjei](https://github.com/adjeibernardmarfo) <sub>&#64;adjeibernardmarfo</sub> | **51** | #44 |
 | 6 | [Aikins Laryea](https://github.com/aikins01) <sub>&#64;aikins01</sub> | **41** | #17 |
 | 7 | [Bernard Ograh](https://github.com/bograh) <sub>&#64;bograh</sub> | **32** | #6 |

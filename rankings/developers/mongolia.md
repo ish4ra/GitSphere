@@ -179,8 +179,8 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/mchigm"><img src="https://avatars.githubusercontent.com/u/91188641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mchigm"><b>Yueming CHEN</b></a><br><sub>&#64;mchigm</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">68</td>
+<td align="right"><b>59</b></td>
+<td align="right">70</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>

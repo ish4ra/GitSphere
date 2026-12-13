@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;68k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;68k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PE.json">JSON</a>
 
 </div>
 
@@ -413,6 +413,15 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/bjrmatos"><img src="https://avatars.githubusercontent.com/u/4262050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bjrmatos"><b>BJR Matos</b></a><br><sub>&#64;bjrmatos · 156 followers</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">235</td>
+<td align="right">2</td>
+<td align="right">1</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/rubenpazch"><img src="https://avatars.githubusercontent.com/u/29420547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubenpazch"><b>Ruben Paz Chuspe</b></a><br><sub>&#64;rubenpazch · 87 followers</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">150</td>
@@ -421,22 +430,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/mario21ic"><img src="https://avatars.githubusercontent.com/u/737948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mario21ic"><b>Mario IC</b></a><br><sub>&#64;mario21ic · 149 followers</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">197</td>
 <td align="right">14</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/bjrmatos"><img src="https://avatars.githubusercontent.com/u/4262050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bjrmatos"><b>BJR Matos</b></a><br><sub>&#64;bjrmatos · 156 followers</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">218</td>
-<td align="right">2</td>
-<td align="right">1</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -1030,7 +1030,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 160 of 1,073 discovered developers (913 awaiting measurement).
+- **Measured:** 160 of 1,074 discovered developers (914 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 118 in round 1.

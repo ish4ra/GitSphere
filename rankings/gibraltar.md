@@ -437,290 +437,290 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/cdharris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cdharris/styled-components-intellij-syntax"><b>cdharris/styled-components-intellij-syntax</b></a><br><sub>Some syntax highlighting and completion for styled-components in IntelliJ based products via language injections</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">2</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/vvv"><b>miohtama/vvv</b></a><br><sub>VVV provides easy to integrate validation and linting tools to prevent bad stuff committed in your software project</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/delegate-registry"><b>gnosis/delegate-registry</b></a><br><sub>A registry contract that contains delegates for addresses/ contracts.</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/LibertyMusicStore"><b>miohtama/LibertyMusicStore</b></a><br><sub>Bitcoin-based MP3 store which artists can add to their own websites</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/gnosis_vpn-client"><b>gnosis/gnosis&#95;vpn-client</b></a><br><sub>Gnosis VPN system service</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">10</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/dex-services"><b>gnosis/dex-services</b></a><br><sub>Off-chain services for the Gnosis Protocol v1.</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">4</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/objectpool.js"><b>miohtama/objectpool.js</b></a><br><sub>Object pool allocator for JavaScript</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/mfabrik.zoho"><b>miohtama/mfabrik.zoho</b></a><br><sub>Zoho API integration for Python</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/quedexnet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quedexnet/java-market-maker"><b>quedexnet/java-market-maker</b></a><br><sub>Simple Market Making bot for Quedex Bitcoin Derivatives Exchange.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">22</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/llmora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/llmora/eepeep"><b>llmora/eepeep</b></a><br><sub>Easily dump EEPROMs using an Arduino</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/desktop-app-ui"><b>ivpn/desktop-app-ui</b></a> <sub>archived</sub><br><sub>Official IVPN Desktop app (legacy version)</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">13</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/desktop-app-ui2"><b>ivpn/desktop-app-ui2</b></a> <sub>archived</sub><br><sub>IVPN Desktop app</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">11</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Industrial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Industrial/reflex"><b>Industrial/reflex</b></a> <sub>archived</sub><br><sub>React Framework for Deno and Oak</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/DRGNSRC"><b>miohtama/DRGNSRC</b></a><br><sub>DOS version of Double Dragon II: The Revenge DRGNSRC dump</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">11</td>
 <td>Assembly</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/opsec"><b>miohtama/opsec</b></a><br><sub>OPSEC - Operations Security</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">5</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/desktop-app-cli"><b>ivpn/desktop-app-cli</b></a> <sub>archived</sub><br><sub>Official IVPN command-line interface (CLI)</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">6</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/PeterKottas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PeterKottas/guestbell-forms"><b>PeterKottas/guestbell-forms</b></a><br><sub>Beautiful react forms with built-in validation</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/TokenMarketNet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TokenMarketNet/ethereum-tokens"><b>TokenMarketNet/ethereum-tokens</b></a><br><sub>TokenMarket tokens and other Ethereum smart contracts</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/FortKnoxster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FortKnoxster/fortknoxster-crypto-web"><b>FortKnoxster/fortknoxster-crypto-web</b></a><br><sub>Cross-browser cryptographic library implementing the Web Cryptography API.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/STKtoken.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/STKtoken/STK-smart-contracts"><b>STKtoken/STK-smart-contracts</b></a><br><sub>Payment Channel Smart Contracts</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/sane_plone_addon_template"><b>miohtama/sane&#95;plone&#95;addon&#95;template</b></a><br><sub>A sane Plone 4 add-on source code template</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/django-nonrel-appengine-buildout"><b>miohtama/django-nonrel-appengine-buildout</b></a><br><sub>Buildout for creating django-nonrel applications on Google App engine</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/tumblr-upload"><b>miohtama/tumblr-upload</b></a><br><sub>Post a folder of images as Tumblr photo blog posts</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/webkivy"><b>miohtama/webkivy</b></a><br><sub>Remote live edit and HTTP deployment of Python applications on Android</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/django-bitcoin-example"><b>miohtama/django-bitcoin-example</b></a><br><sub>How to accept and spend bitcoins in your Django application</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/backend-developer-hiring-exercise"><b>miohtama/backend-developer-hiring-exercise</b></a><br><sub>This is a software development exercise for a TypeScript / Node.js backend developer position.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/ArconaEcosystem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArconaEcosystem/arcona-system"><b>ArconaEcosystem/arcona-system</b></a><br><sub>A Blockchain Powered Ecosystem merging together real and virtual worlds worldwide creating augmented reality layer The…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/pmozdzynski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pmozdzynski/cert-chain-validator"><b>pmozdzynski/cert-chain-validator</b></a><br><sub>This repository contains few simple command-line tools written in Go to validate certificates and certificate chains.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/nats12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nats12/react-native-navigation-demo"><b>nats12/react-native-navigation-demo</b></a><br><sub>Short demo showcasing the uses of react native navigation 🗺</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/silvuple"><b>miohtama/silvuple</b></a><br><sub>Translation manager for Plone / LinguaPlone websites</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/FontAwesome-and-Bootstrap-social-icons-example"><b>miohtama/FontAwesome-and-Bootstrap-social-icons-example</b></a><br><sub>Using FontAwesome and CSS3 to create social media icons in pure HTML and CSS</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/viral-aave-save-game"><b>miohtama/viral-aave-save-game</b></a><br><sub>A blockchain game where punctual penny savers are rewarded</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/ileghlam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ileghlam/findOrCreate"><b>ileghlam/findOrCreate</b></a><br><sub>Useful plugin &quot;findOrCreate&quot; for Mongoose, which was coded in ES6.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/Eric-Cartman"><b>miohtama/Eric-Cartman</b></a><br><sub>Javascript based client-side shopping cart implementation</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/dlicudi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dlicudi/cockpitdecks-configs"><b>dlicudi/cockpitdecks-configs</b></a><br><sub>A collection of aircraft configs for cockpitdecks</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/advanced-fungible"><b>miohtama/advanced-fungible</b></a><br><sub>Advanced Fungible is a modern, secure and user-friendly token standard for NEAR protocol</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/TokenMarketNet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TokenMarketNet/walletconnect-wizard"><b>TokenMarketNet/walletconnect-wizard</b></a><br><sub>A web component to integrate web3 wallets to your service easily</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/checkmobi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/checkmobi/checkmobi_android"><b>checkmobi/checkmobi&#95;android</b></a> <sub>archived</sub><br><sub>The CheckMobi SDK for Android</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/binance-api-test-tool"><b>miohtama/binance-api-test-tool</b></a><br><sub>A command line tool for Binance Spot Testnet to test your application integration</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/PeterKottas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PeterKottas/DotNetCore.RequestResponse"><b>PeterKottas/DotNetCore.RequestResponse</b></a><br><sub>Lifesaver when working with horizontally scalable micro services in .NETCore. This library ensures and exposes vital pr…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/AtlantisGawrGura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AtlantisGawrGura/Quantumult-X-Files"><b>AtlantisGawrGura/Quantumult-X-Files</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/PeterKottas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PeterKottas/DotNetCore.CmdArgParser"><b>PeterKottas/DotNetCore.CmdArgParser</b></a><br><sub>Simple library capable of parsing out command line arguments. Very easy to use api and examples provided</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">3</td>
-<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -728,29 +728,29 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by JavaScript (25 repositories)</summary>
+<summary><b>19 languages</b> — led by JavaScript (26 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 25 | ████████ | 2.8k | #2 <a href="https://github.com/gnosis/MultiSigWallet">gnosis/MultiSigWallet</a> |
-| Python | 18 | █████▊ | 1.8k | #1 <a href="https://github.com/TokenMarketNet/smart-contracts">TokenMarketNet/smart-contracts</a> |
-| TypeScript | 13 | ████▏ | 996 | #12 <a href="https://github.com/Holo-Host/web-sdk">Holo-Host/web-sdk</a> |
+| JavaScript | 26 | ████████ | 2.9k | #2 <a href="https://github.com/gnosis/MultiSigWallet">gnosis/MultiSigWallet</a> |
+| Python | 18 | █████▌ | 1.8k | #1 <a href="https://github.com/TokenMarketNet/smart-contracts">TokenMarketNet/smart-contracts</a> |
+| TypeScript | 13 | ████ | 996 | #12 <a href="https://github.com/Holo-Host/web-sdk">Holo-Host/web-sdk</a> |
 | Go | 6 | █▉ | 767 | #5 <a href="https://github.com/ivpn/desktop-app">ivpn/desktop-app</a> |
-| Rust | 5 | █▋ | 172 | #42 <a href="https://github.com/gnosis/cow-dex-solver">gnosis/cow-dex-solver</a> |
-| C# | 4 | █▎ | 605 | #4 <a href="https://github.com/PeterKottas/DotNetCore.WindowsService">PeterKottas/DotNetCore.WindowsService</a> |
+| Rust | 5 | █▌ | 172 | #42 <a href="https://github.com/gnosis/cow-dex-solver">gnosis/cow-dex-solver</a> |
 | Solidity | 4 | █▎ | 600 | #8 <a href="https://github.com/gnosis/conditional-tokens-contracts">gnosis/conditional-tokens-contracts</a> |
 | No language detected | 4 | █▎ | 179 | #19 <a href="https://github.com/gnosis/GECO">gnosis/GECO</a> |
-| C | 3 | █ | 950 | #6 <a href="https://github.com/ivpn/android-app">ivpn/android-app</a> |
-| Swift | 3 | █ | 678 | #3 <a href="https://github.com/ivpn/ios-app">ivpn/ios-app</a> |
-| Vue | 3 | █ | 212 | #16 <a href="https://github.com/ivpn/ivpn.net">ivpn/ivpn.net</a> |
-| CSS | 3 | █ | 154 | #35 <a href="https://github.com/TokenMarketNet/ethereum-smart-contract-transaction-demo">TokenMarketNet/ethereum-smart-contract-…</a> |
+| C | 3 | ▉ | 950 | #6 <a href="https://github.com/ivpn/android-app">ivpn/android-app</a> |
+| Swift | 3 | ▉ | 678 | #3 <a href="https://github.com/ivpn/ios-app">ivpn/ios-app</a> |
+| C# | 3 | ▉ | 599 | #4 <a href="https://github.com/PeterKottas/DotNetCore.WindowsService">PeterKottas/DotNetCore.WindowsService</a> |
+| Vue | 3 | ▉ | 212 | #16 <a href="https://github.com/ivpn/ivpn.net">ivpn/ivpn.net</a> |
+| CSS | 3 | ▉ | 154 | #35 <a href="https://github.com/TokenMarketNet/ethereum-smart-contract-transaction-demo">TokenMarketNet/ethereum-smart-contract-…</a> |
 | Shell | 2 | ▋ | 385 | #9 <a href="https://github.com/miohtama/ztanesh">miohtama/ztanesh</a> |
-| Java | 2 | ▋ | 35 | #67 <a href="https://github.com/quedexnet/java-market-maker">quedexnet/java-market-maker</a> |
-| Jupyter Notebook | 1 | ▍ | 91 | #31 <a href="https://github.com/gnosis/prediction-market-agent">gnosis/prediction-market-agent</a> |
-| TeX | 1 | ▍ | 91 | #32 <a href="https://github.com/gnosis/dex-research">gnosis/dex-research</a> |
-| Dart | 1 | ▍ | 77 | #34 <a href="https://github.com/cdharris/flutter_duration_picker">cdharris/flutter&#95;duration&#95;picker</a> |
-| C++ | 1 | ▍ | 46 | #52 <a href="https://github.com/gnosis/dex-zksnarks">gnosis/dex-zksnarks</a> |
-| Assembly | 1 | ▍ | 22 | #72 <a href="https://github.com/miohtama/DRGNSRC">miohtama/DRGNSRC</a> |
+| Java | 2 | ▋ | 35 | #68 <a href="https://github.com/quedexnet/java-market-maker">quedexnet/java-market-maker</a> |
+| Jupyter Notebook | 1 | ▎ | 91 | #31 <a href="https://github.com/gnosis/prediction-market-agent">gnosis/prediction-market-agent</a> |
+| TeX | 1 | ▎ | 91 | #32 <a href="https://github.com/gnosis/dex-research">gnosis/dex-research</a> |
+| Dart | 1 | ▎ | 77 | #34 <a href="https://github.com/cdharris/flutter_duration_picker">cdharris/flutter&#95;duration&#95;picker</a> |
+| C++ | 1 | ▎ | 46 | #52 <a href="https://github.com/gnosis/dex-zksnarks">gnosis/dex-zksnarks</a> |
+| Assembly | 1 | ▎ | 22 | #73 <a href="https://github.com/miohtama/DRGNSRC">miohtama/DRGNSRC</a> |
 
 </details>
 
@@ -759,8 +759,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
-- 145 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
+- 144 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 09 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

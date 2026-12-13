@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>116</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>116</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MD.json">JSON</a>
 
 </div>
 
@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/CyberShadow"><img src="https://avatars.githubusercontent.com/u/160894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyberShadow"><b>Vladimir Panteleev</b></a><br><sub>&#64;CyberShadow · 521 followers</sub></td>
+<td><a href="https://github.com/CyberShadow"><img src="https://avatars.githubusercontent.com/u/160894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyberShadow"><b>Vladimir Panteleev</b></a><br><sub>&#64;CyberShadow · 520 followers</sub></td>
 <td align="right"><b>1,641</b></td>
 <td align="right">1,507</td>
 <td align="right">61</td>
@@ -81,11 +81,11 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/maximmasiutin"><img src="https://avatars.githubusercontent.com/u/25011752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maximmasiutin"><b>Maxim Masiutin</b></a><br><sub>&#64;maximmasiutin · 64 followers</sub></td>
-<td align="right"><b>1,303</b></td>
-<td align="right">552</td>
-<td align="right">701</td>
+<td align="right"><b>1,294</b></td>
+<td align="right">541</td>
+<td align="right">703</td>
 <td align="right">1</td>
-<td align="right">28</td>
+<td align="right">29</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -961,7 +961,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Vitaliy Unguryan](https://github.com/Magistrus) <sub>&#64;Magistrus</sub> | **737** | #4 |
-| 🥈 | [Maxim Masiutin](https://github.com/maximmasiutin) <sub>&#64;maximmasiutin</sub> | **701** | #7 |
+| 🥈 | [Maxim Masiutin](https://github.com/maximmasiutin) <sub>&#64;maximmasiutin</sub> | **703** | #7 |
 | 🥉 | [Vitalii Mikhailov](https://github.com/Aragas) <sub>&#64;Aragas</sub> | **422** | #5 |
 | 4 | [Aurel Branzeanu](https://github.com/texpert) <sub>&#64;texpert</sub> | **387** | #1 |
 | 5 | [Artiom Diomin](https://github.com/kron4eg) <sub>&#64;kron4eg</sub> | **237** | #8 |
@@ -999,7 +999,7 @@
 | 🥇 | [Alexandru Bereghici](https://github.com/abereghici) <sub>&#64;abereghici</sub> | **123** | #9 |
 | 🥈 | [Alex Savca](https://github.com/sighook) <sub>&#64;sighook</sub> | **106** | #2 |
 | 🥉 | [Artiom Diomin](https://github.com/kron4eg) <sub>&#64;kron4eg</sub> | **51** | #8 |
-| 4 | [Maxim Masiutin](https://github.com/maximmasiutin) <sub>&#64;maximmasiutin</sub> | **28** | #7 |
+| 4 | [Maxim Masiutin](https://github.com/maximmasiutin) <sub>&#64;maximmasiutin</sub> | **29** | #7 |
 | 5 | [Dragoș Străinu](https://github.com/strdr4605) <sub>&#64;strdr4605</sub> | **27** | #13 |
 | 6 | [Vladimir Panteleev](https://github.com/CyberShadow) <sub>&#64;CyberShadow</sub> | **25** | #6 |
 | 7 | [Евгений Степанов](https://github.com/only1stumpy) <sub>&#64;only1stumpy</sub> | **19** | #14 |

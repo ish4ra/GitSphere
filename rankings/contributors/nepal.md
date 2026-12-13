@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>146</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;118k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>146</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;118k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NP.json">JSON</a>
 
 </div>
 
@@ -117,10 +117,10 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/pawanpaudel93"><img src="https://avatars.githubusercontent.com/u/11836100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pawanpaudel93"><b>Pawan Paudel</b></a><br><sub>&#64;pawanpaudel93 · 142 followers</sub></td>
-<td align="right"><b>2,586</b></td>
-<td align="right">2,482</td>
-<td align="right">79</td>
-<td align="right">17</td>
+<td align="right"><b>2,766</b></td>
+<td align="right">2,672</td>
+<td align="right">70</td>
+<td align="right">15</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/isarojdahal"><img src="https://avatars.githubusercontent.com/u/30316193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isarojdahal"><b>Saroj Dahal</b></a><br><sub>&#64;isarojdahal · 484 followers</sub></td>
+<td><a href="https://github.com/isarojdahal"><img src="https://avatars.githubusercontent.com/u/30316193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isarojdahal"><b>Saroj Dahal</b></a><br><sub>&#64;isarojdahal · 483 followers</sub></td>
 <td align="right"><b>764</b></td>
 <td align="right">750</td>
 <td align="right">2</td>
@@ -494,7 +494,7 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/prabinpanta0"><img src="https://avatars.githubusercontent.com/u/87630026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prabinpanta0"><b>Prabin Panta</b></a><br><sub>&#64;prabinpanta0 · 560 followers</sub></td>
+<td><a href="https://github.com/prabinpanta0"><img src="https://avatars.githubusercontent.com/u/87630026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prabinpanta0"><b>Prabin Panta</b></a><br><sub>&#64;prabinpanta0 · 556 followers</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">179</td>
 <td align="right">27</td>
@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/diwash007"><img src="https://avatars.githubusercontent.com/u/39879720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diwash007"><b>Diwash Dahal</b></a><br><sub>&#64;diwash007 · 104 followers</sub></td>
+<td><a href="https://github.com/diwash007"><img src="https://avatars.githubusercontent.com/u/39879720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diwash007"><b>Diwash Dahal</b></a><br><sub>&#64;diwash007 · 103 followers</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">130</td>
 <td align="right">12</td>
@@ -908,7 +908,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/prabhashj07"><img src="https://avatars.githubusercontent.com/u/76786287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prabhashj07"><b>Prabhash Kumar Jha</b></a><br><sub>&#64;prabhashj07 · 549 followers</sub></td>
+<td><a href="https://github.com/prabhashj07"><img src="https://avatars.githubusercontent.com/u/76786287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prabhashj07"><b>Prabhash Kumar Jha</b></a><br><sub>&#64;prabhashj07 · 548 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">43</td>
 <td align="right">2</td>
@@ -1043,7 +1043,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 161 of 1,097 discovered developers (936 awaiting measurement).
+- **Measured:** 161 of 1,100 discovered developers (939 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 69 in round 1.

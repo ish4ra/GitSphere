@@ -717,7 +717,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/samuelumutiti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samuelumutiti/UI-Landing-website-React.js"><b>samuelumutiti/UI-Landing-website-React.js</b></a></td>
+<td><img src="https://github.com/gasangw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gasangw/My-Capstone-Project"><b>gasangw/My-Capstone-Project</b></a><br><sub>HTML/CSS &amp; JavaScript capstone project - Conference page</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>CSS</td>
@@ -757,7 +757,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 10 stars; 150 attributed candidates are tracked.
-- 147 multi-repository owners are queued for expansion.
+- 146 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

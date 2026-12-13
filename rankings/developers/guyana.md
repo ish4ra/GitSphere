@@ -24,17 +24,17 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><a href="https://github.com/evboMC"><img src="https://avatars.githubusercontent.com/u/169575735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evboMC"><b>𝔃ach / 𝓿ice</b></a><br><sub>&#64;evboMC</sub></td>
+<td align="right"><b>526</b></td>
+<td align="right">1</td>
+<td><sub>( ୨୧ ) southpark area or w/ friends</sub></td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><a href="https://github.com/Valmpyre"><img src="https://avatars.githubusercontent.com/u/105160904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valmpyre"><b>🎴 Val/ Vix</b></a><br><sub>&#64;Valmpyre</sub></td>
 <td align="right"><b>524</b></td>
 <td align="right">0</td>
 <td><sub>Safe: Cafe/ Tree ✛ 18+: W/ friends!</sub></td>
-</tr>
-<tr>
-<td align="right">🥈</td>
-<td><a href="https://github.com/evboMC"><img src="https://avatars.githubusercontent.com/u/169575735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evboMC"><b>𝔃ach / 𝓿ice</b></a><br><sub>&#64;evboMC</sub></td>
-<td align="right"><b>523</b></td>
-<td align="right">1</td>
-<td><sub>( ୨୧ ) southpark area or w/ friends</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>

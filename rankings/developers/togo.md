@@ -374,24 +374,24 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/knsamati"><img src="https://avatars.githubusercontent.com/u/11072789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knsamati"><b>Komlan Nouwokpo Samati</b></a><br><sub>&#64;knsamati</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">194</td>
-<td><sub>Lomé,Togo</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/Hophoet"><img src="https://avatars.githubusercontent.com/u/52464453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hophoet"><b>Hophoet</b></a><br><sub>&#64;Hophoet</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">70</td>
 <td><sub>Togo</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/lamiye19"><img src="https://avatars.githubusercontent.com/u/68466424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lamiye19"><b>Olaitan Semiat O.</b></a><br><sub>&#64;lamiye19</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">23</td>
 <td><sub>Lomé - Togo</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/knsamati"><img src="https://avatars.githubusercontent.com/u/11072789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knsamati"><b>Komlan Nouwokpo Samati</b></a><br><sub>&#64;knsamati</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">194</td>
+<td><sub>Lomé,Togo</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -1164,7 +1164,7 @@
 | Lomé | 137 | ████████ | #2 <a href="https://github.com/mayonorris">&#64;mayonorris</a> |
 | Lomé-Togo | 48 | ██▊ | #4 <a href="https://github.com/kpidiba">&#64;kpidiba</a> |
 | Lome | 33 | █▉ | #23 <a href="https://github.com/agnilondapakou">&#64;agnilondapakou</a> |
-| Lomé - Togo | 28 | █▋ | #53 <a href="https://github.com/lamiye19">&#64;lamiye19</a> |
+| Lomé - Togo | 28 | █▋ | #52 <a href="https://github.com/lamiye19">&#64;lamiye19</a> |
 | Lome-Togo | 27 | █▋ | #27 <a href="https://github.com/hezouBeke">&#64;hezouBeke</a> |
 | Lomé Togo | 17 | █ | #33 <a href="https://github.com/adaniy">&#64;adaniy</a> |
 | lome togo | 9 | ▌ | #94 <a href="https://github.com/morrisdukuly">&#64;morrisdukuly</a> |

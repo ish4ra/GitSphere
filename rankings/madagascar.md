@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/fetrarij.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fetrarij/ngx-tempusdominus-bootstrap"><b>fetrarij/ngx-tempusdominus-bootstrap</b></a><br><sub>An angular 2+ wrapper for tempusdominus v5 bootstrap</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">7</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/go-spotify"><b>tsirysndr/go-spotify</b></a><br><sub>Go library for accessing the Spotify API</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Dadapas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dadapas/mvola-php"><b>Dadapas/mvola-php</b></a><br><sub>Mvola api for PHP</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/sandratraniaina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sandratraniaina/ember-mvc"><b>sandratraniaina/ember-mvc</b></a><br><sub>Ember MVC is a lightweight, annotation-based Model-View-Controller (MVC) framework for building Java web applications</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/go-deezer"><b>tsirysndr/go-deezer</b></a><br><sub>Go library for accessing the Deezer API</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/fluent-gitlab-ci"><b>tsirysndr/fluent-gitlab-ci</b></a><br><sub>Generate GitLab CI configuration file (.gitlab-ci.yml) from a simple declarative syntax in typescript 🛠️ 💻 ✨</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/panini"><b>tsirysndr/panini</b></a><br><sub>Press a Gleam (Erlang/BEAM) app into a single self-contained binary — a Burrito for Gleam.</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">1</td>
-<td>Rust</td>
 </tr>
 </tbody>
 </table>
@@ -728,23 +728,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by TypeScript (19 repositories)</summary>
+<summary><b>19 languages</b> — led by TypeScript (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 19 | ████████ | 974 | #5 <a href="https://github.com/fetrarij/ngx-daterangepicker-material">fetrarij/ngx-daterangepicker-material</a> |
-| Rust | 16 | ██████▊ | 3.7k | #1 <a href="https://github.com/RivoLink/leaf">RivoLink/leaf</a> |
-| Python | 12 | █████ | 492 | #10 <a href="https://github.com/netpr1s0ner/RuishuBypass">netpr1s0ner/RuishuBypass</a> |
-| No language detected | 10 | ████▎ | 283 | #21 <a href="https://github.com/julkwel/madagascar-map">julkwel/madagascar-map</a> |
-| JavaScript | 6 | ██▌ | 182 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
-| Java | 6 | ██▌ | 114 | #30 <a href="https://github.com/RivoLink/Aruco-Android">RivoLink/Aruco-Android</a> |
-| Lua | 5 | ██▏ | 999 | #2 <a href="https://github.com/luckasRanarison/tailwind-tools.nvim">luckasRanarison/tailwind-tools.nvim</a> |
-| PHP | 5 | ██▏ | 184 | #16 <a href="https://github.com/dahromy/symfony-hexagonal-architecture">dahromy/symfony-hexagonal-architecture</a> |
+| TypeScript | 20 | ████████ | 984 | #5 <a href="https://github.com/fetrarij/ngx-daterangepicker-material">fetrarij/ngx-daterangepicker-material</a> |
+| Rust | 15 | ██████ | 3.7k | #1 <a href="https://github.com/RivoLink/leaf">RivoLink/leaf</a> |
+| Python | 12 | ████▊ | 492 | #10 <a href="https://github.com/netpr1s0ner/RuishuBypass">netpr1s0ner/RuishuBypass</a> |
+| No language detected | 10 | ████ | 283 | #21 <a href="https://github.com/julkwel/madagascar-map">julkwel/madagascar-map</a> |
+| JavaScript | 6 | ██▍ | 182 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
+| Java | 6 | ██▍ | 114 | #30 <a href="https://github.com/RivoLink/Aruco-Android">RivoLink/Aruco-Android</a> |
+| Lua | 5 | ██ | 999 | #2 <a href="https://github.com/luckasRanarison/tailwind-tools.nvim">luckasRanarison/tailwind-tools.nvim</a> |
+| PHP | 5 | ██ | 184 | #16 <a href="https://github.com/dahromy/symfony-hexagonal-architecture">dahromy/symfony-hexagonal-architecture</a> |
 | Go | 4 | █▋ | 47 | #65 <a href="https://github.com/tsirysndr/mvola-go">tsirysndr/mvola-go</a> |
 | Shell | 3 | █▎ | 181 | #7 <a href="https://github.com/Ublimjo/Termux-login">Ublimjo/Termux-login</a> |
 | PureScript | 3 | █▎ | 178 | #11 <a href="https://github.com/tsirysndr/tunein-cli">tsirysndr/tunein-cli</a> |
 | Jupyter Notebook | 3 | █▎ | 124 | #15 <a href="https://github.com/netZoo/netZooPy">netZoo/netZooPy</a> |
-| Vue | 2 | ▉ | 78 | #24 <a href="https://github.com/MJaonary/vueflow-chat-flow-builder">MJaonary/vueflow-chat-flow-builder</a> |
+| Vue | 2 | ▊ | 78 | #24 <a href="https://github.com/MJaonary/vueflow-chat-flow-builder">MJaonary/vueflow-chat-flow-builder</a> |
 | R | 1 | ▍ | 120 | #9 <a href="https://github.com/netZoo/netZooR">netZoo/netZooR</a> |
 | ASL | 1 | ▍ | 49 | #28 <a href="https://github.com/barijaona/OpenCore_GA-Z170X-Gaming5">barijaona/OpenCore&#95;GA-Z170X-Gaming5</a> |
 | HTML | 1 | ▍ | 30 | #42 <a href="https://github.com/tsiresymila1/flutter_better_auth">tsiresymila1/flutter&#95;better&#95;auth</a> |
@@ -760,7 +760,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 10 stars; 150 attributed candidates are tracked.
-- 147 multi-repository owners are queued for expansion.
+- 146 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

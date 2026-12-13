@@ -23,7 +23,7 @@
   {"rank":14,"id":"MDQ6VXNlcjc0ODA2Njc0","login":"JhonatanJavierDev","name":"Jhonatan Javier Corella Pérez","url":"https://github.com/JhonatanJavierDev","avatarUrl":"https://avatars.githubusercontent.com/u/74806674?s=80&v=4","followers":27,"publicRepos":33,"location":"Paramaribo","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
   {"rank":15,"id":"MDQ6VXNlcjM0NTI4NjA2","login":"viramdin","name":"Viresh Ramdin","url":"https://github.com/viramdin","avatarUrl":"https://avatars.githubusercontent.com/u/34528606?s=80&v=4","followers":23,"publicRepos":18,"location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":16,"id":"MDQ6VXNlcjEzNzU5OTU5","login":"timmy1420","name":"Timothy Pocorni","url":"https://github.com/timmy1420","avatarUrl":"https://avatars.githubusercontent.com/u/13759959?s=80&v=4","followers":22,"publicRepos":25,"location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
-  {"rank":17,"id":"U_kgDOBufKDA","login":"giannisanni","name":"Gianni Sanrochman","url":"https://github.com/giannisanni","avatarUrl":"https://avatars.githubusercontent.com/u/115853836?s=80&v=4","followers":21,"publicRepos":33,"location":"Paramaribo, Suriname","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12"},
+  {"rank":17,"id":"U_kgDOBufKDA","login":"giannisanni","name":"Gianni Sanrochman","url":"https://github.com/giannisanni","avatarUrl":"https://avatars.githubusercontent.com/u/115853836?s=80&v=4","followers":21,"publicRepos":33,"location":"Paramaribo, Suriname","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":18,"id":"MDQ6VXNlcjQzNTg2MTQ1","login":"dcruz1990","name":"Dennis Quesada Cruz","url":"https://github.com/dcruz1990","avatarUrl":"https://avatars.githubusercontent.com/u/43586145?s=80&v=4","followers":18,"publicRepos":13,"location":"Paramaribo, Surinam","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":19,"id":"MDQ6VXNlcjM1OTk2NjY2","login":"JovinF","name":"Jovin Fransman","url":"https://github.com/JovinF","avatarUrl":"https://avatars.githubusercontent.com/u/35996666?s=80&v=4","followers":18,"publicRepos":13,"location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":20,"id":"MDQ6VXNlcjgxOTIzNzk=","login":"extensionsapp","name":"Surinam","url":"https://github.com/extensionsapp","avatarUrl":"https://avatars.githubusercontent.com/u/8192379?s=80&v=4","followers":16,"publicRepos":14,"location":"Paramaribo, Suriname","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12"},
@@ -276,8 +276,8 @@
   {"rank":267,"id":"U_kgDOChOlhw","login":"WebDevDatasur","name":"Datasur Software Development","url":"https://github.com/WebDevDatasur","avatarUrl":"https://avatars.githubusercontent.com/u/169059719?s=80&v=4","followers":0,"publicRepos":0,"location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-10"},
   {"rank":268,"id":"U_kgDOBhUfng","login":"xiaofuse","name":"Merkhad Luigton","url":"https://github.com/xiaofuse","avatarUrl":"https://avatars.githubusercontent.com/u/102047646?s=80&v=4","followers":0,"publicRepos":0,"location":"Suriname, Paramaribo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-10"}
 ],
-"contentHash": "da98a2d46843a4df",
-"updatedAt": "2026-12-13T22:43:05.912Z",
+"contentHash": "58da9eaba9806169",
+"updatedAt": "2026-12-13T23:31:21.105Z",
 "verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-13T22:43:05.912Z"
+"generatedAt": "2026-12-13T23:31:21.105Z"
 }

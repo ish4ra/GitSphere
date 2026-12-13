@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/jaggedsoft"><img src="https://avatars.githubusercontent.com/u/4283360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaggedsoft"><b>jagged</b></a><br><sub>&#64;jaggedsoft</sub></td>
 <td align="right"><b>467</b></td>
-<td align="right">1,095</td>
+<td align="right">1,096</td>
 <td><sub>North Macedonia</sub></td>
 </tr>
 <tr>

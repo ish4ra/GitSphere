@@ -35,7 +35,7 @@
   {"rank":26,"id":"MDQ6VXNlcjQ1ODI0NQ==","login":"PaulCapestany","name":"Paul Capestany","url":"https://github.com/PaulCapestany","avatarUrl":"https://avatars.githubusercontent.com/u/458245?s=80&v=4","followers":90,"publicRepos":63,"location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":27,"id":"MDQ6VXNlcjE1MjY5NjIz","login":"sodiray","name":"Ray Epps","url":"https://github.com/sodiray","avatarUrl":"https://avatars.githubusercontent.com/u/15269623?s=80&v=4","followers":88,"location":"Treasure Valley","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-12"},
   {"rank":28,"id":"MDQ6VXNlcjI5MTc0Mjg=","login":"bmouler","name":"Bert Mouler","url":"https://github.com/bmouler","avatarUrl":"https://avatars.githubusercontent.com/u/2917428?s=80&v=4","followers":87,"publicRepos":10,"location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-10"},
-  {"rank":29,"id":"MDQ6VXNlcjE4NDA0MDc=","login":"Cuperino","name":"Javier O. Cordero Pérez","url":"https://github.com/Cuperino","avatarUrl":"https://avatars.githubusercontent.com/u/1840407?s=80&v=4","followers":76,"publicRepos":114,"location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":29,"id":"MDQ6VXNlcjE4NDA0MDc=","login":"Cuperino","name":"Javier O. Cordero Pérez","url":"https://github.com/Cuperino","avatarUrl":"https://avatars.githubusercontent.com/u/1840407?s=80&v=4","followers":76,"publicRepos":115,"location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":30,"id":"MDQ6VXNlcjMxOTYwNjQy","login":"LuisMontejo","name":"Luis Montejo","url":"https://github.com/LuisMontejo","avatarUrl":"https://avatars.githubusercontent.com/u/31960642?s=80&v=4","followers":75,"publicRepos":8,"location":"Mayaguez, Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":31,"id":"MDQ6VXNlcjU5MTg2NjM0","login":"n6617x","name":"blk","url":"https://github.com/n6617x","avatarUrl":"https://avatars.githubusercontent.com/u/59186634?s=80&v=4","followers":73,"publicRepos":4,"location":"Yabucoa, Puerto Rico, United States","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":32,"id":"MDQ6VXNlcjczNjYyODQ=","login":"FutoRicky","name":"Ricardo A. Mercado","url":"https://github.com/FutoRicky","avatarUrl":"https://avatars.githubusercontent.com/u/7366284?s=80&v=4","followers":72,"publicRepos":47,"location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
@@ -770,8 +770,8 @@
   {"rank":761,"id":"MDQ6VXNlcjc0MjY0NzI1","login":"reinaldo78pr","name":"Reinaldo Ralat","url":"https://github.com/reinaldo78pr","avatarUrl":"https://avatars.githubusercontent.com/u/74264725?s=80&v=4","followers":0,"publicRepos":1,"location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":762,"id":"MDQ6VXNlcjEzNDk2Mjc1","login":"hbaezandino","name":"Hiram Báez Andino","url":"https://github.com/hbaezandino","avatarUrl":"https://avatars.githubusercontent.com/u/13496275?s=80&v=4","followers":0,"publicRepos":0,"location":"Escuela Fray Bartolomé de Las Casas, San Juan, PUERTO RICO","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12"}
 ],
-"contentHash": "99ff0902c28d6b69",
-"updatedAt": "2026-12-13T22:43:05.912Z",
+"contentHash": "e6fb333e97f26701",
+"updatedAt": "2026-12-13T23:31:21.105Z",
 "verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-13T22:43:05.912Z"
+"generatedAt": "2026-12-13T23:31:21.105Z"
 }

@@ -689,17 +689,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/fugazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fugazi/test-automation-skills-agents"><b>fugazi/test-automation-skills-agents</b></a><br><sub>A practical library of agents, instructions, and skills designed specifically for QA Automation Engineers, focusing on…</sub></td>
+<td><img src="https://github.com/Gothsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gothsec/dark-minimal"><b>Gothsec/dark-minimal</b></a><br><sub>Official Astro theme portfolio template built with React, TypeScript &amp; Tailwind CSS. Handcrafted with Figma.</sub></td>
 <td align="right"><b>278</b></td>
-<td align="right">54</td>
-<td>Java</td>
+<td align="right">154</td>
+<td>Astro</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/Gothsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gothsec/dark-minimal"><b>Gothsec/dark-minimal</b></a><br><sub>Official Astro theme portfolio template built with React, TypeScript &amp; Tailwind CSS. Handcrafted with Figma.</sub></td>
+<td><img src="https://github.com/fugazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fugazi/test-automation-skills-agents"><b>fugazi/test-automation-skills-agents</b></a><br><sub>A practical library of agents, instructions, and skills designed specifically for QA Automation Engineers, focusing on…</sub></td>
 <td align="right"><b>277</b></td>
-<td align="right">154</td>
-<td>Astro</td>
+<td align="right">54</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -754,7 +754,7 @@
 | Erlang | 1 | ▋ | 299 | #90 <a href="https://github.com/cabol/shards">cabol/shards</a> |
 | Swift | 1 | ▋ | 294 | #91 <a href="https://github.com/andresilvagomez/Localize">andresilvagomez/Localize</a> |
 | CSS | 1 | ▋ | 281 | #95 <a href="https://github.com/teffcode/sass-workshop">teffcode/sass-workshop</a> |
-| Astro | 1 | ▋ | 277 | #97 <a href="https://github.com/Gothsec/dark-minimal">Gothsec/dark-minimal</a> |
+| Astro | 1 | ▋ | 278 | #96 <a href="https://github.com/Gothsec/dark-minimal">Gothsec/dark-minimal</a> |
 
 </details>
 
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 268 stars; 150 attributed candidates are tracked.
-- 115 multi-repository owners are queued for expansion.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

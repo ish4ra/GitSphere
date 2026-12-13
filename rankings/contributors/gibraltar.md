@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>64</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>64</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
 
 </div>
 
@@ -44,21 +44,21 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/harrynortham"><img src="https://avatars.githubusercontent.com/u/40062105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harrynortham"><b>Harry Northam</b></a><br><sub>&#64;harrynortham · 0 followers</sub></td>
+<td align="right"><b>2,294</b></td>
+<td align="right">1,752</td>
+<td align="right">541</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/sproates"><img src="https://avatars.githubusercontent.com/u/218187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sproates"><b>sproates</b></a><br><sub>&#64;sproates · 4 followers</sub></td>
 <td align="right"><b>2,060</b></td>
 <td align="right">942</td>
 <td align="right">965</td>
 <td align="right">27</td>
 <td align="right">115</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/harrynortham"><img src="https://avatars.githubusercontent.com/u/40062105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harrynortham"><b>Harry Northam</b></a><br><sub>&#64;harrynortham · 0 followers</sub></td>
-<td align="right"><b>1,678</b></td>
-<td align="right">1,224</td>
-<td align="right">453</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -611,9 +611,9 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **2,224** | #1 |
-| 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **965** | #3 |
+| 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **965** | #4 |
 | 🥉 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **743** | #2 |
-| 4 | [Harry Northam](https://github.com/harrynortham) <sub>&#64;harrynortham</sub> | **453** | #4 |
+| 4 | [Harry Northam](https://github.com/harrynortham) <sub>&#64;harrynortham</sub> | **541** | #3 |
 | 5 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **80** | #8 |
 | 6 | [Artem Soldatkin](https://github.com/ArtemSoldatkin) <sub>&#64;ArtemSoldatkin</sub> | **73** | #6 |
 | 7 | [ZedsArcade](https://github.com/ZedsArcade) <sub>&#64;ZedsArcade</sub> | **72** | #12 |
@@ -628,7 +628,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **27** | #3 |
+| 🥇 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **27** | #4 |
 | 🥈 | [Natalie Mclaren](https://github.com/nats12) <sub>&#64;nats12</sub> | **21** | #21 |
 | 🥉 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **7** | #1 |
 | 4 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **2** | #8 |
@@ -642,7 +642,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **670** | #2 |
-| 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **115** | #3 |
+| 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **115** | #4 |
 | 🥉 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **33** | #1 |
 | 4 | [Kieren](https://github.com/kierennicolas) <sub>&#64;kierennicolas</sub> | **13** | #20 |
 | 5 | [James Caruana](https://github.com/jcaruana09) <sub>&#64;jcaruana09</sub> | **11** | #25 |

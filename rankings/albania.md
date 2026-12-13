@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 681</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 863</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;26k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AL.json">JSON</a>
 
 </div>
 
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/BesianSherifaj-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BesianSherifaj-AI/PromptCraft"><b>BesianSherifaj-AI/PromptCraft</b></a><br><sub>An AI image gen prompt manager !</sub></td>
-<td align="right"><b>213</b></td>
+<td align="right"><b>214</b></td>
 <td align="right">27</td>
 <td>JavaScript</td>
 </tr>
@@ -353,374 +353,374 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><img src="https://github.com/reibengu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reibengu/laravel-auto-validation"><b>reibengu/laravel-auto-validation</b></a><br><sub>This package will allow you to remove all manual validations from your controllers.</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">3</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/Instagram-Multi-Feature-Bot"><b>redianmarku/Instagram-Multi-Feature-Bot</b></a><br><sub>A python instagram selenium bot that can scrape most recents posts, usernames, send DMs or comment on these posts.</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">18</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/pieroboseta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pieroboseta/APOCALYPSE"><b>pieroboseta/APOCALYPSE</b></a><br><sub>A 100% free curated collection of essential books and encyclopedias covering survival, medicine, science, history, geog…</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">51</td>
 <td><img src="https://github.com/orgito1015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orgito1015/free-cybersecurity-certifications"><b>orgito1015/free-cybersecurity-certifications</b></a><br><sub>In this repository, you will find a collection of free cybersecurity courses, each offering a certificate upon completi…</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">52</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/YT-Comment-Bot"><b>redianmarku/YT-Comment-Bot</b></a></td>
+<td align="right"><b>55</b></td>
+<td align="right">49</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/theringsofsaturn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theringsofsaturn/virtual-museum-tour-threejs"><b>theringsofsaturn/virtual-museum-tour-threejs</b></a><br><sub>Imagine a virtual interactive tour of the hotel, apartment, or for tourist attractions, a guided informative virtual to…</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">22</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">54</td>
 <td><img src="https://github.com/licavalentin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/licavalentin/audiobookbay"><b>licavalentin/audiobookbay</b></a><br><sub>✨🎧AudioBookBay Scraper🎧✨</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">55</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/tiktok-video-reporter"><b>redianmarku/tiktok-video-reporter</b></a><br><sub>A Tiktok bot built in python that can send a lot of reports automatically in any Tiktok Video.</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">36</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/ig-dmbot-acc"><b>redianmarku/ig-dmbot-acc</b></a><br><sub>Instagram DM bot with account switcher feature.</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">34</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/YouTube-Bot"><b>redianmarku/YouTube-Bot</b></a></td>
+<td align="right"><b>43</b></td>
+<td align="right">60</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/redjanym.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redjanym/FCMBundle"><b>redjanym/FCMBundle</b></a><br><sub>A Bundle for Symfony projects to send notifications in mobile devices through Firebase Cloud Messaging API</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">18</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">59</td>
 <td><img src="https://github.com/4lbH4cker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4lbH4cker/AL-SEARCH"><b>4lbH4cker/AL-SEARCH</b></a><br><sub>AL-SEARCH is a script I made in python 3. With this tool user can easily find Google sites. AL-SEARCH collects potentia…</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">15</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">60</td>
 <td><img src="https://github.com/deniscerri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniscerri/yt-downloader"><b>deniscerri/yt-downloader</b></a> <sub>archived</sub><br><sub>Convert Youtube videos to audio or video format, and Soundcloud to mp3</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">61</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/whatsapp-phone-number-scraper"><b>redianmarku/whatsapp-phone-number-scraper</b></a><br><sub>A script that can scrape and download phone numbers of whatsapp groups.</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">23</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/ilirhushi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilirhushi/laravel5.5-angular5"><b>ilirhushi/laravel5.5-angular5</b></a> <sub>archived</sub><br><sub>Laravel 5.5 + Angular 5 + AdminLTE single page application</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">22</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">63</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/tiktok-comment-liker"><b>redianmarku/tiktok-comment-liker</b></a><br><sub>A bot that likes comments on Tiktok videos.</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">6</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/nertilpoci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nertilpoci/PeopleCounter"><b>nertilpoci/PeopleCounter</b></a><br><sub>Count people using EmguCV(OpenCV) and cameras by face detection and recognition</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">6</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">65</td>
 <td><img src="https://github.com/deniscerri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniscerri/ytdlnis_website"><b>deniscerri/ytdlnis&#95;website</b></a><br><sub>Official Website of YTDLnis App</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">67</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">66</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/snapchat-message-bot"><b>redianmarku/snapchat-message-bot</b></a><br><sub>A bot that can send messages to the list of chats in snapchat.</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">12</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/banago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/banago/Stickr.js"><b>banago/Stickr.js</b></a><br><sub>Contained Sticky Scrolling jQuery Plugin</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">68</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/js-twitter-bot"><b>redianmarku/js-twitter-bot</b></a><br><sub>A Twitter-Bot that is going to increase your followers.</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">19</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/klendi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klendi/instagram-clone"><b>klendi/instagram-clone</b></a><br><sub>A instagram clone made in react-native</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">70</td>
 <td><img src="https://github.com/detjonmataj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/detjonmataj/Data-Structure-and-Algorithms-Visualization-in-VR"><b>detjonmataj/Data-Structure-and-Algorithms-Visualization-in-VR</b></a><br><sub>A virtual reality project that visualizes Data Structures and Algorithms for a better understanding. This project is bu…</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">71</td>
 <td><img src="https://github.com/deniscerri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniscerri/filma24-cli"><b>deniscerri/filma24-cli</b></a> <sub>archived</sub><br><sub>Download movies and tv series from filma24 using bash</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">4</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">72</td>
 <td><img src="https://github.com/vasilirigels.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasilirigels/travel-app"><b>vasilirigels/travel-app</b></a><br><sub>Hilink Travel Web App</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">73</td>
 <td><img src="https://github.com/BladeTail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BladeTail/Event-Handling-Guide-for-iOS"><b>BladeTail/Event-Handling-Guide-for-iOS</b></a><br><sub>Event Handling Guide for iOS 翻译</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Laert-Android.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laert-Android/Privacy-QR-And-Barcode-Scanner"><b>Laert-Android/Privacy-QR-And-Barcode-Scanner</b></a><br><sub>&quot;A fast, lightweight and fully offline QR code &amp; barcode scanner for Android. No internet permission, no tracking, no a…</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">75</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/youtube-video-uploader"><b>redianmarku/youtube-video-uploader</b></a><br><sub>A python script that uses YouTube Data API to upload videos automatically on YouTube</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">14</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/banago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/banago/Bridge"><b>banago/Bridge</b></a><br><sub>Brige is a common interface to transfer data through FTP and SFTP protocols.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Rolanddoda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rolanddoda/vue-cli-plugin-gh-pages-auto-deploy"><b>Rolanddoda/vue-cli-plugin-gh-pages-auto-deploy</b></a></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">78</td>
 <td><img src="https://github.com/klendi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klendi/mern-apollo-graphql-boilerplate"><b>klendi/mern-apollo-graphql-boilerplate</b></a><br><sub>MERN + Apollo-Graphql Boilerplate</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">79</td>
 <td><img src="https://github.com/aziflaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aziflaj/TodoList"><b>aziflaj/TodoList</b></a><br><sub>A simple TodoList application for Android, build with Java</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">70</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">80</td>
 <td><img src="https://github.com/klendi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klendi/react-movies"><b>klendi/react-movies</b></a><br><sub>React movies listing and details</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">81</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/react-instagram-clone"><b>redianmarku/react-instagram-clone</b></a><br><sub>Its clone version of Instagram built using ReactJs</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">22</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/instagram-story-liker"><b>redianmarku/instagram-story-liker</b></a><br><sub>A python instagram selenium bot that likes the stories of users that will get from a txt file.</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">6</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/Livestream-Bot"><b>redianmarku/Livestream-Bot</b></a></td>
+<td align="right"><b>18</b></td>
+<td align="right">15</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/klendi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klendi/subiex"><b>klendi/subiex</b></a><br><sub>Super Fun and useful Discord.js Bot</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">85</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/tiktok-comment-bot"><b>redianmarku/tiktok-comment-bot</b></a><br><sub>A tiktok bot that can send comments automatically using pyautogui.</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">5</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/OpenSrcerer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenSrcerer/supersonic"><b>OpenSrcerer/supersonic</b></a> <sub>archived</sub><br><sub>A bot for Discord that allows you to stream music through a subsonic server.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">87</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/reddit-karma-bot"><b>redianmarku/reddit-karma-bot</b></a><br><sub>A python script that can help you get karma by commenting on subreddits automatically.</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">12</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/Democles85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Democles85/Cyberpunk-2077-Mods"><b>Democles85/Cyberpunk-2077-Mods</b></a><br><sub>A list on mods I have been working on and will continue to make it better.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">89</td>
 <td><img src="https://github.com/dori871992.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dori871992/CryptoLight"><b>dori871992/CryptoLight</b></a><br><sub>Library for digitally signing media (Photos or Videos) on the device.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">90</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/instagram-comment-bot"><b>redianmarku/instagram-comment-bot</b></a></td>
+<td align="right"><b>16</b></td>
+<td align="right">10</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/AnXh3L0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnXh3L0/blocklist"><b>AnXh3L0/blocklist</b></a><br><sub>Filters to make the web better</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">92</td>
 <td><img src="https://github.com/arbermustafa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arbermustafa/filament-locationpickr-field"><b>arbermustafa/filament-locationpickr-field</b></a><br><sub>Filament LocationPickr Field</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">93</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/instagram-bot"><b>redianmarku/instagram-bot</b></a></td>
+<td align="right"><b>15</b></td>
+<td align="right">9</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/followers-bot"><b>redianmarku/followers-bot</b></a><br><sub>A bot that follow followers or followings of any Instagram page.</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">7</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/Selenium-YT-Bot"><b>redianmarku/Selenium-YT-Bot</b></a></td>
+<td align="right"><b>15</b></td>
+<td align="right">7</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/ig-comment-bot-account-rotation"><b>redianmarku/ig-comment-bot-account-rotation</b></a><br><sub>Instagram Comment Bot that comments automatically on most recent posts in instagram and changes account.</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">6</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/Elio-Aliaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elio-Aliaj/Automated-Website-and-CMS"><b>Elio-Aliaj/Automated-Website-and-CMS</b></a><br><sub>👨💻 Introducing a powerful AI-powered website generator &amp; editor tool with no-code required! Effortlessly create and c…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">98</td>
 <td><img src="https://github.com/deniscerri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniscerri/filma24-stremio"><b>deniscerri/filma24-stremio</b></a><br><sub>filma24 scraper as a stremio addon</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">99</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/instagram-dm-bot"><b>redianmarku/instagram-dm-bot</b></a></td>
+<td align="right"><b>13</b></td>
+<td align="right">7</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/jajosheni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jajosheni/N95"><b>jajosheni/N95</b></a><br><sub>Personal Website template made in svelte. Repo got the name from Kendrick Lamar&#39;s song</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>Svelte</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/en2015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/en2015/BabylonECS"><b>en2015/BabylonECS</b></a></td>
-<td align="right"><b>13</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/jbaci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbaci/jbaci"><b>jbaci/jbaci</b></a></td>
-<td align="right"><b>13</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/4lbH4cker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4lbH4cker/AL-YOUTUBE"><b>4lbH4cker/AL-YOUTUBE</b></a><br><sub>AL-YOUTUBE!! is a simple yet powerful application for downloading music from YouTube. This program uses &#42;&#42;yt-dlp&#42;&#42; to d…</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">4</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/deniscerri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniscerri/discord-bot"><b>deniscerri/discord-bot</b></a><br><sub>discord-bot A powerful discord bot with a ton of commands. It can also act as a Music bot &amp; supports Slash Commands</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/uaibo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uaibo/nextjs-keycloak"><b>uaibo/nextjs-keycloak</b></a></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/Archx0Mas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Archx0Mas/Dropper-Sektor7-Testing"><b>Archx0Mas/Dropper-Sektor7-Testing</b></a><br><sub>A dropper that decrypts encrypted xor payload and can inject it in explorer.exe proccess</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">4</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/yxngrbree.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yxngrbree/yxngrbree"><b>yxngrbree/yxngrbree</b></a><br><sub>profile readme</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/dashohoxha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dashohoxha/dbox"><b>dashohoxha/dbox</b></a> <sub>archived</sub><br><sub>DrupalBox: A template Drupal project that can be used to seed (create) new Drupal projects quickly and easily. DEPRECAT…</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">1</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/meggsila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meggsila/EmployeeCheckin"><b>meggsila/EmployeeCheckin</b></a></td>
-<td align="right"><b>8</b></td>
-<td align="right">1</td>
-<td>Swift</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/myelin0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myelin0/todolist"><b>myelin0/todolist</b></a><br><sub>A minimalist style app to record your list of tasks or to-dos. Built with static module bundler for modern JavaScript a…</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/deniscerri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniscerri/deniscerri"><b>deniscerri/deniscerri</b></a></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/rinald.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rinald/shovel-knight"><b>rinald/shovel-knight</b></a><br><sub>A simple clone of &quot;Shovel Knight&quot;</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">5</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/anixhaja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anixhaja/l2tp-ipsec-ubuntu"><b>anixhaja/l2tp-ipsec-ubuntu</b></a><br><sub>Scripts to connect to a L2TP over IPsec on Ubuntu</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">3</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/banago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/banago/base"><b>banago/base</b></a><br><sub>A developer-friendly WordPress base theme.</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">3</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/JohanDhana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohanDhana/bike-shop-django"><b>JohanDhana/bike-shop-django</b></a><br><sub>This is a bike shop web project made in Django and python</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">3</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/enkelm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enkelm/rex-floaters"><b>enkelm/rex-floaters</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>Lua</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/hermescati.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hermescati/sneakers-store"><b>hermescati/sneakers-store</b></a><br><sub>A dynamic e-commerce platform for buying sneakers, built with Next.js 15 and Payload CMS 3.0.</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/kostandinang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kostandinang/sentinel"><b>kostandinang/sentinel</b></a><br><sub>macOS utility that monitors your claude code agents</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>Swift</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/rbalukja15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rbalukja15/React-Redux-Typescript-Template"><b>rbalukja15/React-Redux-Typescript-Template</b></a><br><sub>A template to get started with react-redux.</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/nikolliervin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nikolliervin/traffic-congestion-prediction"><b>nikolliervin/traffic-congestion-prediction</b></a><br><sub>This repository contains the implementation of traffic congestion prediction system, focusing on assessing and comparin…</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/rinor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rinor/nrunc"><b>rinor/nrunc</b></a><br><sub>nanos (https://github.com/nanovms/nanos) runc (https://github.com/nubificus/urunc)</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/jkreshpaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkreshpaj/flaka-ci"><b>jkreshpaj/flaka-ci</b></a><br><sub>Minimalistic - Zero configuration CI/CD for everyone</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td>Go</td>
 </tr>
 </tbody>
 </table>
@@ -728,32 +728,30 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by JavaScript (18 repositories)</summary>
+<summary><b>20 languages</b> — led by Python (26 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 18 | ████████ | 1.5k | #7 <a href="https://github.com/adamyi/wechrome">adamyi/wechrome</a> |
-| TypeScript | 17 | ███████▌ | 3.6k | #4 <a href="https://github.com/klendi/react-top-loading-bar">klendi/react-top-loading-bar</a> |
-| Python | 10 | ████▌ | 927 | #17 <a href="https://github.com/redianmarku/Django-Twitter-Clone">redianmarku/Django-Twitter-Clone</a> |
-| No language detected | 10 | ████▌ | 392 | #30 <a href="https://github.com/Leeway-95/TSA-TSQA-with-LLMs">Leeway-95/TSA-TSQA-with-LLMs</a> |
-| PHP | 7 | ███▏ | 1.8k | #3 <a href="https://github.com/banago/PHPloy">banago/PHPloy</a> |
-| Shell | 5 | ██▎ | 1.9k | #2 <a href="https://github.com/4lbH4cker/ALHacking">4lbH4cker/ALHacking</a> |
-| Go | 5 | ██▎ | 783 | #8 <a href="https://github.com/satellity/satellity">satellity/satellity</a> |
-| Java | 5 | ██▎ | 155 | #38 <a href="https://github.com/CityZenApp/AndroidApp">CityZenApp/AndroidApp</a> |
-| Swift | 4 | █▊ | 548 | #11 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
-| HTML | 3 | █▍ | 603 | #14 <a href="https://github.com/banago/simple-php-website">banago/simple-php-website</a> |
-| CSS | 3 | █▍ | 442 | #15 <a href="https://github.com/yesiamrocks/cssanimation">yesiamrocks/cssanimation</a> |
-| C++ | 2 | ▉ | 690 | #6 <a href="https://github.com/jp7677/dxvk-nvapi">jp7677/dxvk-nvapi</a> |
-| C# | 2 | ▉ | 60 | #56 <a href="https://github.com/nertilpoci/PeopleCounter">nertilpoci/PeopleCounter</a> |
-| Kotlin | 1 | ▌ | 12k | #1 <a href="https://github.com/deniscerri/ytdlnis">deniscerri/ytdlnis</a> |
-| C | 1 | ▌ | 541 | #9 <a href="https://github.com/imatix/gsl">imatix/gsl</a> |
-| Elixir | 1 | ▌ | 424 | #12 <a href="https://github.com/Zatvobor/tirexs">Zatvobor/tirexs</a> |
-| Nix | 1 | ▌ | 229 | #19 <a href="https://github.com/Baitinq/nixos-config">Baitinq/nixos-config</a> |
-| Zig | 1 | ▌ | 105 | #31 <a href="https://github.com/timfayz/pretty">timfayz/pretty</a> |
-| Common Lisp | 1 | ▌ | 62 | #46 <a href="https://github.com/adlai/scalpl">adlai/scalpl</a> |
-| Svelte | 1 | ▌ | 13 | #78 <a href="https://github.com/jajosheni/N95">jajosheni/N95</a> |
-| Jupyter Notebook | 1 | ▌ | 7 | #98 <a href="https://github.com/nikolliervin/traffic-congestion-prediction">nikolliervin/traffic-congestion-predict…</a> |
-| Lua | 1 | ▌ | 7 | #94 <a href="https://github.com/enkelm/rex-floaters">enkelm/rex-floaters</a> |
+| Python | 26 | ████████ | 1.4k | #17 <a href="https://github.com/redianmarku/Django-Twitter-Clone">redianmarku/Django-Twitter-Clone</a> |
+| JavaScript | 17 | █████▎ | 1.5k | #7 <a href="https://github.com/adamyi/wechrome">adamyi/wechrome</a> |
+| TypeScript | 14 | ████▎ | 3.6k | #4 <a href="https://github.com/klendi/react-top-loading-bar">klendi/react-top-loading-bar</a> |
+| No language detected | 7 | ██▏ | 362 | #30 <a href="https://github.com/Leeway-95/TSA-TSQA-with-LLMs">Leeway-95/TSA-TSQA-with-LLMs</a> |
+| PHP | 6 | █▉ | 1.8k | #3 <a href="https://github.com/banago/PHPloy">banago/PHPloy</a> |
+| Java | 5 | █▌ | 155 | #38 <a href="https://github.com/CityZenApp/AndroidApp">CityZenApp/AndroidApp</a> |
+| Shell | 4 | █▎ | 1.9k | #2 <a href="https://github.com/4lbH4cker/ALHacking">4lbH4cker/ALHacking</a> |
+| Go | 3 | ▉ | 770 | #8 <a href="https://github.com/satellity/satellity">satellity/satellity</a> |
+| HTML | 3 | ▉ | 603 | #14 <a href="https://github.com/banago/simple-php-website">banago/simple-php-website</a> |
+| CSS | 3 | ▉ | 442 | #15 <a href="https://github.com/yesiamrocks/cssanimation">yesiamrocks/cssanimation</a> |
+| Swift | 2 | ▋ | 533 | #11 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
+| C# | 2 | ▋ | 60 | #64 <a href="https://github.com/nertilpoci/PeopleCounter">nertilpoci/PeopleCounter</a> |
+| Kotlin | 1 | ▎ | 12k | #1 <a href="https://github.com/deniscerri/ytdlnis">deniscerri/ytdlnis</a> |
+| C++ | 1 | ▎ | 681 | #6 <a href="https://github.com/jp7677/dxvk-nvapi">jp7677/dxvk-nvapi</a> |
+| C | 1 | ▎ | 541 | #9 <a href="https://github.com/imatix/gsl">imatix/gsl</a> |
+| Elixir | 1 | ▎ | 424 | #12 <a href="https://github.com/Zatvobor/tirexs">Zatvobor/tirexs</a> |
+| Nix | 1 | ▎ | 229 | #19 <a href="https://github.com/Baitinq/nixos-config">Baitinq/nixos-config</a> |
+| Zig | 1 | ▎ | 105 | #31 <a href="https://github.com/timfayz/pretty">timfayz/pretty</a> |
+| Common Lisp | 1 | ▎ | 62 | #46 <a href="https://github.com/adlai/scalpl">adlai/scalpl</a> |
+| Svelte | 1 | ▎ | 13 | #100 <a href="https://github.com/jajosheni/N95">jajosheni/N95</a> |
 
 </details>
 
@@ -762,8 +760,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
-- 145 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 13 stars; 150 attributed candidates are tracked.
+- 143 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

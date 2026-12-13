@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/wilburhimself"><img src="https://avatars.githubusercontent.com/u/8761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilburhimself"><b>Wilbur Suero</b></a><br><sub>&#64;wilburhimself</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">72</td>
-<td><sub>Santo Domingo, Dominican Republic</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/itsalb3rt"><img src="https://avatars.githubusercontent.com/u/35310226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsalb3rt"><b>Albert E. Hidalgo Taveras</b></a><br><sub>&#64;itsalb3rt</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">75</td>
 <td><sub>Santiago,Dominican Republic</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/wilburhimself"><img src="https://avatars.githubusercontent.com/u/8761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilburhimself"><b>Wilbur Suero</b></a><br><sub>&#64;wilburhimself</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">72</td>
+<td><sub>Santo Domingo, Dominican Republic</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -1536,7 +1536,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Santo Domingo | 126 | ████████ | #4 <a href="https://github.com/sgermosen">&#64;sgermosen</a> |
-| Santiago | 23 | █▌ | #21 <a href="https://github.com/itsalb3rt">&#64;itsalb3rt</a> |
+| Santiago | 23 | █▌ | #20 <a href="https://github.com/itsalb3rt">&#64;itsalb3rt</a> |
 | Santiago De Los Caballeros | 9 | ▋ | #46 <a href="https://github.com/felixalguzman">&#64;felixalguzman</a> |
 | República Dominicana | 5 | ▍ | #2 <a href="https://github.com/gavilanch">&#64;gavilanch</a> |
 | La Vega | 5 | ▍ | #275 <a href="https://github.com/mjimenez07">&#64;mjimenez07</a> |

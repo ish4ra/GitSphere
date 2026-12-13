@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>92</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>92</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TD.json">JSON</a>
 
 </div>
 
@@ -35,15 +35,6 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/hamidbong"><img src="https://avatars.githubusercontent.com/u/117206678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamidbong"><b>Hamid Bong Brahim</b></a><br><sub>&#64;hamidbong · 1 followers</sub></td>
-<td align="right"><b>619</b></td>
-<td align="right">612</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">🥉</td>
 <td><a href="https://github.com/Sanusihassan"><img src="https://avatars.githubusercontent.com/u/60857931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sanusihassan"><b>Sanusi Hassan</b></a><br><sub>&#64;Sanusihassan · 6 followers</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">356</td>
@@ -52,11 +43,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/yayayou47"><img src="https://avatars.githubusercontent.com/u/251191616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yayayou47"><b>Yaya Youssouf Yaya</b></a><br><sub>&#64;yayayou47 · 1 followers</sub></td>
 <td align="right"><b>326</b></td>
 <td align="right">316</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td><a href="https://github.com/hamidbong"><img src="https://avatars.githubusercontent.com/u/117206678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamidbong"><b>Hamid Bong Brahim</b></a><br><sub>&#64;hamidbong · 1 followers</sub></td>
+<td align="right"><b>287</b></td>
+<td align="right">280</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

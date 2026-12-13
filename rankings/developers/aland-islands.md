@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../aland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 73</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 136</sub> | <a href="../contributors/aland-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 56</sub></a> |
+| <a href="../aland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 136</sub> | <a href="../contributors/aland-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 56</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><a href="https://github.com/JerryMalmstrom"><img src="https://avatars.githubusercontent.com/u/22030707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JerryMalmstrom"><b>Jerry Malmström</b></a><br><sub>&#64;JerryMalmstrom</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><sub>Ytterby</sub></td>
 </tr>
 <tr>
@@ -793,7 +793,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 136 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 24 of 33 in round 1.
+- **Location discovery:** term 27 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

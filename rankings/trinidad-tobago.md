@@ -507,220 +507,220 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/godlyranchdressing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godlyranchdressing/retrowave-theme"><b>godlyranchdressing/retrowave-theme</b></a></td>
+<td align="right"><b>24</b></td>
+<td align="right">4</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/msanatan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msanatan/django_graphql_movies"><b>msanatan/django&#95;graphql&#95;movies</b></a> <sub>archived</sub><br><sub>An example GraphQL API built with Django and Graphene</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/callmenick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmenick/CSS-Presentation"><b>callmenick/CSS-Presentation</b></a><br><sub>My CSS presentation (demos included), that I gave at Hack Reactor</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">4</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
+<td><img src="https://github.com/godlyranchdressing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godlyranchdressing/Adwaita-Slim"><b>godlyranchdressing/Adwaita-Slim</b></a><br><sub>Slim Adwaita.</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">3</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/callmenick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmenick/lifo-transitions"><b>callmenick/lifo-transitions</b></a><br><sub>Last in, first out transitions</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">4</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><img src="https://github.com/creativenull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creativenull/dotfyle-metadata.nvim"><b>creativenull/dotfyle-metadata.nvim</b></a><br><sub>Generate dotfyle metadata for your config</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">4</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/creativenull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creativenull/vim-lspclient"><b>creativenull/vim-lspclient</b></a><br><sub>A highly experimental lsp client for vim. Written in vim9script.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/KamiKitsune420.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KamiKitsune420/ms-sam-mike-mary-decomp"><b>KamiKitsune420/ms-sam-mike-mary-decomp</b></a><br><sub>Microsoft Sam, Mike and Mary (SAPI 5) rebuilt in portable C, sample-accurate, plus the SAPI 4 voice effects (Hall, Stad…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">6</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/InzamamRahaman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InzamamRahaman/COMP3608-2020"><b>InzamamRahaman/COMP3608-2020</b></a><br><sub>Course repo for COMP3608</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">8</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/quenktechnologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quenktechnologies/estorejs"><b>quenktechnologies/estorejs</b></a> <sub>archived</sub><br><sub>ECommerce with nodejs and MongoDB.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/cjwd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cjwd/user-database-airtable-tut"><b>cjwd/user-database-airtable-tut</b></a><br><sub>Tutorial on how to create a user database using Airtable API</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/chrisdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisdev/django-pandas-examples"><b>chrisdev/django-pandas-examples</b></a><br><sub>Some iPython/Jupyter Notebooks that Illustrate the use of django-pandas</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">6</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/callmenick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmenick/cooking-with-webpack"><b>callmenick/cooking-with-webpack</b></a><br><sub>A webpack cookbook with guided tutorials</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/chrisdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisdev/pdftables"><b>chrisdev/pdftables</b></a><br><sub>forked from the scraperwiki pdftables (0.0.4) project which was removed Github</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">17</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Spartanlasergun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Spartanlasergun/calendar_widget"><b>Spartanlasergun/calendar&#95;widget</b></a><br><sub>Calendar widget for use with python tkinter</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/martial-plains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martial-plains/rust-macios"><b>martial-plains/rust-macios</b></a> <sub>archived</sub><br><sub>Rust bindings to frameworks made by Apple</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/aaronbesson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aaronbesson/MyOutfitAI-Chrome-Externsion"><b>aaronbesson/MyOutfitAI-Chrome-Externsion</b></a> <sub>archived</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/nisegami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nisegami/grand-order-reroller"><b>nisegami/grand-order-reroller</b></a><br><sub>Automated rerolls for Fate/Grand Order</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Valuehorizon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Valuehorizon/valuehorizon-forex"><b>Valuehorizon/valuehorizon-forex</b></a><br><sub>A Django-based Foreign Exchange data toolkit. Part of the Valuehorizon application ecosystem.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/chrisdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisdev/foundation-project-zero"><b>chrisdev/foundation-project-zero</b></a><br><sub>A Django project template based on foundation</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/creativenull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creativenull/projectlocal.vim"><b>creativenull/projectlocal.vim</b></a><br><sub>Safely load your project specific configurations written in json, lua or vimscript</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/snorkpete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snorkpete/everycent"><b>snorkpete/everycent</b></a><br><sub>EveryCent - a Zero Based Budget Manager</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/trinib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinib/Flutter-Knowledge"><b>trinib/Flutter-Knowledge</b></a><br><sub>My path to building Flutter knowledge as a beginner</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/chrisdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisdev/django-foundation-formtags"><b>chrisdev/django-foundation-formtags</b></a><br><sub>Template tags for woking with Zurb Foundation Forms in your Django projects</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/nakoyawilson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nakoyawilson/nft-preview-card-component"><b>nakoyawilson/nft-preview-card-component</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">9</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/GerardRagbir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GerardRagbir/Python-Notebooks"><b>GerardRagbir/Python-Notebooks</b></a><br><sub>Some Jupyter notebooks I created to act as Python lecture guides for different topics. It may be revised over time as I…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/callmenick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmenick/angular-js-introduction"><b>callmenick/angular-js-introduction</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/creativenull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creativenull/nvim-oneconfig"><b>creativenull/nvim-oneconfig</b></a> <sub>archived</sub><br><sub>All your nvim config in one single file.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/renniemaharaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/renniemaharaj/google-gemini-pool"><b>renniemaharaj/google-gemini-pool</b></a><br><sub>This package provides a concurrent-safe API key pooling mechanism for managing multiple Google Gemini AI API keys effic…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Virtana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Virtana/accurate-aprilgroup-tracking"><b>Virtana/accurate-aprilgroup-tracking</b></a><br><sub>Using AprilTags to estimate the pose of a DodecaPen. Optical flow and dense pose alignment algorithms are used to impro…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/callmenick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmenick/css-loaders-spinners-2"><b>callmenick/css-loaders-spinners-2</b></a><br><sub>More CSS Loaders &amp; Spinners</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/DionMS8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DionMS8/Fitness-Website"><b>DionMS8/Fitness-Website</b></a><br><sub>A website for a personal gym trainer to communicate and share information such as workout plans, diet plans, session bo…</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">3</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/chrisdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisdev/foundation-project-account"><b>chrisdev/foundation-project-account</b></a><br><sub>Django starter project based on ZURB Foundation that incorporates account features from django-user-accounts</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">2</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,35 +728,35 @@
 ## 🧩 By language
 
 <details>
-<summary><b>25 languages</b> — led by Python (19 repositories)</summary>
+<summary><b>25 languages</b> — led by Python (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 19 | ████████ | 2.1k | #8 <a href="https://github.com/chrisdev/django-pandas">chrisdev/django-pandas</a> |
-| CSS | 15 | ██████▍ | 1.8k | #13 <a href="https://github.com/callmenick/Animating-Hamburger-Icons">callmenick/Animating-Hamburger-Icons</a> |
-| JavaScript | 10 | ████▎ | 745 | #17 <a href="https://github.com/nimit95/Real-world-Design-Patterns-Node-JS">nimit95/Real-world-Design-Patterns-Node…</a> |
-| Go | 8 | ███▍ | 36k | #1 <a href="https://github.com/labstack/echo">labstack/echo</a> |
-| Lua | 7 | ███ | 558 | #19 <a href="https://github.com/creativenull/efmls-configs-nvim">creativenull/efmls-configs-nvim</a> |
-| TypeScript | 5 | ██▏ | 440 | #21 <a href="https://github.com/hyusap/deconstructor">hyusap/deconstructor</a> |
-| Shell | 4 | █▋ | 9.8k | #2 <a href="https://github.com/toniblyx/my-arsenal-of-aws-security-tools">toniblyx/my-arsenal-of-aws-security-too…</a> |
-| Swift | 4 | █▋ | 2.4k | #4 <a href="https://github.com/inket/MacSymbolicator">inket/MacSymbolicator</a> |
-| HTML | 4 | █▋ | 125 | #46 <a href="https://github.com/fromdev/tools">fromdev/tools</a> |
-| Jupyter Notebook | 4 | █▋ | 106 | #48 <a href="https://github.com/aaanthonyyy/CircuitNet">aaanthonyyy/CircuitNet</a> |
-| C | 3 | █▎ | 188 | #37 <a href="https://github.com/ArmstrongSubero/PIC16-Projects">ArmstrongSubero/PIC16-Projects</a> |
-| C# | 3 | █▎ | 180 | #32 <a href="https://github.com/foohyfooh/PKHeXPluginPile">foohyfooh/PKHeXPluginPile</a> |
+| Python | 18 | ████████ | 2.1k | #8 <a href="https://github.com/chrisdev/django-pandas">chrisdev/django-pandas</a> |
+| CSS | 17 | ███████▌ | 1.8k | #13 <a href="https://github.com/callmenick/Animating-Hamburger-Icons">callmenick/Animating-Hamburger-Icons</a> |
+| JavaScript | 10 | ████▌ | 745 | #17 <a href="https://github.com/nimit95/Real-world-Design-Patterns-Node-JS">nimit95/Real-world-Design-Patterns-Node…</a> |
+| Go | 8 | ███▌ | 36k | #1 <a href="https://github.com/labstack/echo">labstack/echo</a> |
+| Lua | 7 | ███▏ | 558 | #19 <a href="https://github.com/creativenull/efmls-configs-nvim">creativenull/efmls-configs-nvim</a> |
+| TypeScript | 5 | ██▎ | 440 | #21 <a href="https://github.com/hyusap/deconstructor">hyusap/deconstructor</a> |
+| Shell | 4 | █▊ | 9.8k | #2 <a href="https://github.com/toniblyx/my-arsenal-of-aws-security-tools">toniblyx/my-arsenal-of-aws-security-too…</a> |
+| Swift | 4 | █▊ | 2.4k | #4 <a href="https://github.com/inket/MacSymbolicator">inket/MacSymbolicator</a> |
+| Jupyter Notebook | 4 | █▊ | 106 | #48 <a href="https://github.com/aaanthonyyy/CircuitNet">aaanthonyyy/CircuitNet</a> |
+| C | 3 | █▍ | 188 | #37 <a href="https://github.com/ArmstrongSubero/PIC16-Projects">ArmstrongSubero/PIC16-Projects</a> |
+| C# | 3 | █▍ | 180 | #32 <a href="https://github.com/foohyfooh/PKHeXPluginPile">foohyfooh/PKHeXPluginPile</a> |
+| HTML | 3 | █▍ | 118 | #46 <a href="https://github.com/fromdev/tools">fromdev/tools</a> |
 | No language detected | 2 | ▉ | 4.5k | #3 <a href="https://github.com/trinib/Linux-Bash-Commands">trinib/Linux-Bash-Commands</a> |
-| Ruby | 1 | ▍ | 1.2k | #6 <a href="https://github.com/inket/update_xcode_plugins">inket/update&#95;xcode&#95;plugins</a> |
-| YAML | 1 | ▍ | 908 | #7 <a href="https://github.com/trinib/AdGuard-WireGuard-Unbound-DNScrypt">trinib/AdGuard-WireGuard-Unbound-DNScry…</a> |
-| Objective-C | 1 | ▍ | 619 | #9 <a href="https://github.com/inket/Autoclick">inket/Autoclick</a> |
-| Markdown | 1 | ▍ | 519 | #12 <a href="https://github.com/trinib/trinib">trinib/trinib</a> |
-| MDX | 1 | ▍ | 439 | #16 <a href="https://github.com/labstack/echox">labstack/echox</a> |
-| Haskell | 1 | ▍ | 93 | #34 <a href="https://github.com/dwayne/haskell-programming">dwayne/haskell-programming</a> |
-| Elixir | 1 | ▍ | 62 | #50 <a href="https://github.com/matteing/opal">matteing/opal</a> |
-| Solidity | 1 | ▍ | 31 | #62 <a href="https://github.com/itstargetconfirmed/flash-loan-sample">itstargetconfirmed/flash-loan-sample</a> |
-| PHP | 1 | ▍ | 25 | #68 <a href="https://github.com/wyntonfranklin/simple-file-server">wyntonfranklin/simple-file-server</a> |
-| Vim Script | 1 | ▍ | 18 | #74 <a href="https://github.com/creativenull/vim-lspclient">creativenull/vim-lspclient</a> |
-| Rust | 1 | ▍ | 12 | #83 <a href="https://github.com/martial-plains/rust-macios">martial-plains/rust-macios</a> |
-| Dart | 1 | ▍ | 10 | #90 <a href="https://github.com/trinib/Flutter-Knowledge">trinib/Flutter-Knowledge</a> |
+| Ruby | 1 | ▌ | 1.2k | #6 <a href="https://github.com/inket/update_xcode_plugins">inket/update&#95;xcode&#95;plugins</a> |
+| YAML | 1 | ▌ | 908 | #7 <a href="https://github.com/trinib/AdGuard-WireGuard-Unbound-DNScrypt">trinib/AdGuard-WireGuard-Unbound-DNScry…</a> |
+| Objective-C | 1 | ▌ | 619 | #9 <a href="https://github.com/inket/Autoclick">inket/Autoclick</a> |
+| Markdown | 1 | ▌ | 519 | #12 <a href="https://github.com/trinib/trinib">trinib/trinib</a> |
+| MDX | 1 | ▌ | 439 | #16 <a href="https://github.com/labstack/echox">labstack/echox</a> |
+| Haskell | 1 | ▌ | 93 | #34 <a href="https://github.com/dwayne/haskell-programming">dwayne/haskell-programming</a> |
+| Elixir | 1 | ▌ | 62 | #50 <a href="https://github.com/matteing/opal">matteing/opal</a> |
+| Solidity | 1 | ▌ | 31 | #62 <a href="https://github.com/itstargetconfirmed/flash-loan-sample">itstargetconfirmed/flash-loan-sample</a> |
+| PHP | 1 | ▌ | 25 | #68 <a href="https://github.com/wyntonfranklin/simple-file-server">wyntonfranklin/simple-file-server</a> |
+| Vim Script | 1 | ▌ | 18 | #76 <a href="https://github.com/creativenull/vim-lspclient">creativenull/vim-lspclient</a> |
+| Rust | 1 | ▌ | 12 | #85 <a href="https://github.com/martial-plains/rust-macios">martial-plains/rust-macios</a> |
+| Dart | 1 | ▌ | 10 | #92 <a href="https://github.com/trinib/Flutter-Knowledge">trinib/Flutter-Knowledge</a> |
 
 </details>
 
@@ -766,7 +766,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
-- 146 multi-repository owners are queued for expansion.
+- 145 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;398k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;398k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CN.json">JSON</a>
 
 </div>
 
@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/LubyRuffy"><img src="https://avatars.githubusercontent.com/u/6939101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LubyRuffy"><b>Luby Ruffy</b></a><br><sub>&#64;LubyRuffy · 495 followers</sub></td>
+<td><a href="https://github.com/LubyRuffy"><img src="https://avatars.githubusercontent.com/u/6939101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LubyRuffy"><b>Luby Ruffy</b></a><br><sub>&#64;LubyRuffy · 494 followers</sub></td>
 <td align="right"><b>1,504</b></td>
 <td align="right">1,236</td>
 <td align="right">23</td>
@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/fendouai"><img src="https://avatars.githubusercontent.com/u/6284532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fendouai"><b>fendouai</b></a><br><sub>&#64;fendouai · 578 followers</sub></td>
+<td><a href="https://github.com/fendouai"><img src="https://avatars.githubusercontent.com/u/6284532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fendouai"><b>fendouai</b></a><br><sub>&#64;fendouai · 579 followers</sub></td>
 <td align="right"><b>1,285</b></td>
 <td align="right">467</td>
 <td align="right">685</td>
@@ -809,7 +809,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/zsc"><img src="https://avatars.githubusercontent.com/u/421605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zsc"><b>Shuchang Zhou</b></a><br><sub>&#64;zsc · 567 followers</sub></td>
+<td><a href="https://github.com/zsc"><img src="https://avatars.githubusercontent.com/u/421605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zsc"><b>Shuchang Zhou</b></a><br><sub>&#64;zsc · 571 followers</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">5</td>
 <td align="right">3</td>
@@ -818,19 +818,19 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/hanmichael"><img src="https://avatars.githubusercontent.com/u/11898250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hanmichael"><b>hanmichael</b></a><br><sub>&#64;hanmichael · 173 followers</sub></td>
+<td><a href="https://github.com/ccf19881030"><img src="https://avatars.githubusercontent.com/u/5925259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccf19881030"><b>ccf19881030.github.io</b></a><br><sub>&#64;ccf19881030 · 142 followers</sub></td>
 <td align="right"><b>103</b></td>
-<td align="right">1</td>
-<td align="right">1</td>
+<td align="right">2</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/ccf19881030"><img src="https://avatars.githubusercontent.com/u/5925259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccf19881030"><b>ccf19881030.github.io</b></a><br><sub>&#64;ccf19881030 · 140 followers</sub></td>
-<td align="right"><b>102</b></td>
+<td><a href="https://github.com/hanmichael"><img src="https://avatars.githubusercontent.com/u/11898250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hanmichael"><b>hanmichael</b></a><br><sub>&#64;hanmichael · 173 followers</sub></td>
+<td align="right"><b>103</b></td>
 <td align="right">1</td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

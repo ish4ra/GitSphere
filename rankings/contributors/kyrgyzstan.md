@@ -71,21 +71,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/bvasilenko"><img src="https://avatars.githubusercontent.com/u/20611516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bvasilenko"><b>Boris Vasilenko</b></a><br><sub>&#64;bvasilenko · 3 followers</sub></td>
-<td align="right"><b>1,147</b></td>
-<td align="right">1,088</td>
-<td align="right">31</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/teimurjan"><img src="https://avatars.githubusercontent.com/u/17337276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teimurjan"><b>Teimur Gasanov</b></a><br><sub>&#64;teimurjan · 56 followers</sub></td>
 <td align="right"><b>1,142</b></td>
 <td align="right">924</td>
 <td align="right">145</td>
 <td align="right">24</td>
 <td align="right">20</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/bvasilenko"><img src="https://avatars.githubusercontent.com/u/20611516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bvasilenko"><b>Boris Vasilenko</b></a><br><sub>&#64;bvasilenko · 3 followers</sub></td>
+<td align="right"><b>1,071</b></td>
+<td align="right">1,015</td>
+<td align="right">28</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -959,12 +959,12 @@
 | 🥈 | [Mansurshakh Japarov](https://github.com/oxura) <sub>&#64;oxura</sub> | **503** | #4 |
 | 🥉 | [Evgeny Dontsov](https://github.com/dontsovcmc) <sub>&#64;dontsovcmc</sub> | **317** | #3 |
 | 4 | [Aleksei](https://github.com/AlekseiChirkov) <sub>&#64;AlekseiChirkov</sub> | **175** | #5 |
-| 5 | [Teimur Gasanov](https://github.com/teimurjan) <sub>&#64;teimurjan</sub> | **145** | #7 |
+| 5 | [Teimur Gasanov](https://github.com/teimurjan) <sub>&#64;teimurjan</sub> | **145** | #6 |
 | 6 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **75** | #15 |
 | 7 | [Dmitry Shihovtsev](https://github.com/soffokl) <sub>&#64;soffokl</sub> | **40** | #28 |
 | 8 | [Basil Sh.](https://github.com/bashu) <sub>&#64;bashu</sub> | **34** | #11 |
 | 9 | [Rinat](https://github.com/rinatwebric) <sub>&#64;rinatwebric</sub> | **33** | #13 |
-| 10 | [Boris Vasilenko](https://github.com/bvasilenko) <sub>&#64;bvasilenko</sub> | **31** | #6 |
+| 10 | [Nurai](https://github.com/kalybekovanurai) <sub>&#64;kalybekovanurai</sub> | **30** | #30 |
 
 </details>
 
@@ -977,7 +977,7 @@
 | 🥈 | [Sergey Biryukov](https://github.com/SergeyBiryukov) <sub>&#64;SergeyBiryukov</sub> | **50** | #9 |
 | 🥉 | [Murat Raimbekov](https://github.com/raimbekovm) <sub>&#64;raimbekovm</sub> | **30** | #2 |
 | 4 | [Dmitry Shihovtsev](https://github.com/soffokl) <sub>&#64;soffokl</sub> | **25** | #28 |
-| 5 | [Teimur Gasanov](https://github.com/teimurjan) <sub>&#64;teimurjan</sub> | **24** | #7 |
+| 5 | [Teimur Gasanov](https://github.com/teimurjan) <sub>&#64;teimurjan</sub> | **24** | #6 |
 | 6 | [it.Architect](https://github.com/rubygitflow) <sub>&#64;rubygitflow</sub> | **3** | #61 |
 | 7 | [Andrew Zhuravlev](https://github.com/gen1us2k) <sub>&#64;gen1us2k</sub> | **2** | #37 |
 | 8 | [Aaquib Ali](https://github.com/aliaaquib) <sub>&#64;aliaaquib</sub> | **1** | #10 |
@@ -993,7 +993,7 @@
 | 🥇 | [Toksaitov Dmitrii Alexandrovich](https://github.com/toksaitov) <sub>&#64;toksaitov</sub> | **5,473** | #1 |
 | 🥈 | [Mansurshakh Japarov](https://github.com/oxura) <sub>&#64;oxura</sub> | **246** | #4 |
 | 🥉 | [Evgeny Dontsov](https://github.com/dontsovcmc) <sub>&#64;dontsovcmc</sub> | **32** | #3 |
-| 4 | [Teimur Gasanov](https://github.com/teimurjan) <sub>&#64;teimurjan</sub> | **20** | #7 |
+| 4 | [Teimur Gasanov](https://github.com/teimurjan) <sub>&#64;teimurjan</sub> | **20** | #6 |
 | 5 | [Dan](https://github.com/Dasakami) <sub>&#64;Dasakami</sub> | **16** | #29 |
 | 6 | [Basil Sh.](https://github.com/bashu) <sub>&#64;bashu</sub> | **12** | #11 |
 | 7 | [murat](https://github.com/jumasheff) <sub>&#64;jumasheff</sub> | **11** | #33 |

@@ -416,311 +416,311 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/lproven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lproven/purgesnap"><b>lproven/purgesnap</b></a><br><sub>Repo for my script containing &#64;popey&#39;s script to purge old snaps</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/niclm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niclm/classic-twitter-logo"><b>niclm/classic-twitter-logo</b></a><br><sub>Chrome Extension</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/osar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osar/arduino-oled-icons"><b>osar/arduino-oled-icons</b></a><br><sub>Arduino / ESP32 OLED Icon Set</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/shanewilson02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanewilson02/linuxcnc-webui"><b>shanewilson02/linuxcnc-webui</b></a><br><sub>Browser-based machine control front-end for LinuxCNC</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/braydie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/braydie/AutoHotkeyScripts"><b>braydie/AutoHotkeyScripts</b></a><br><sub>My AutoHotkey scripts</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>AutoHotkey</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/braydie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/braydie/Gov.im-Redesign"><b>braydie/Gov.im-Redesign</b></a><br><sub>An unsolicited redesign of the Isle of Man Government website</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/drapermovies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drapermovies/JEPD-GameEngine-Archived-edition-"><b>drapermovies/JEPD-GameEngine-Archived-edition-</b></a> <sub>archived</sub><br><sub>An open-source game engine project that I&#39;ve created based off the DX Tutorials found from www.rastertek.com</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/iuzairsaeed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iuzairsaeed/cms"><b>iuzairsaeed/cms</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/jamesharrison2005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jamesharrison2005/AllergenDetectionApp"><b>jamesharrison2005/AllergenDetectionApp</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/kaushalgautam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaushalgautam/mozilla"><b>kaushalgautam/mozilla</b></a><br><sub>Mozilla mean app tutorial</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/lily-silva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lily-silva/randomword"><b>lily-silva/randomword</b></a><br><sub>a random word generator in vue3</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/manxjason.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manxjason/TFS_Release_Tracker"><b>manxjason/TFS&#95;Release&#95;Tracker</b></a><br><sub>TFS extension and Web API project allowing TFS users to find Releases by Work Items.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/martinesocialgroup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinesocialgroup/radio-cloudsdale"><b>martinesocialgroup/radio-cloudsdale</b></a><br><sub>Radio Cloudsdale app</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/MrJcfire2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrJcfire2/plex2netflix"><b>MrJcfire2/plex2netflix</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/praveen-balakrishnan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/praveen-balakrishnan/xpOS"><b>praveen-balakrishnan/xpOS</b></a><br><sub>An x86-64 hobbyist operating system.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/wosops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wosops/goldify"><b>wosops/goldify</b></a><br><sub>A React, Spotify API-based application that allows you to build your very own personal, golden playlist</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/owencutajar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owencutajar/ampilify-lang-compare"><b>owencutajar/ampilify-lang-compare</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/afd-software.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afd-software/pce-magento-2"><b>afd-software/pce-magento-2</b></a><br><sub>Magento 2 integration for AFD Software Address, Email and Phone Validation Services</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/coindirect.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coindirect/coindirect-sdk-java"><b>coindirect/coindirect-sdk-java</b></a><br><sub>Coindirect Java SDK</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/aantia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aantia/oresystem"><b>aantia/oresystem</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/andyheggs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andyheggs/interactive-programme-roadmap"><b>andyheggs/interactive-programme-roadmap</b></a><br><sub>Interactive Programme Roadmap and Integrated Master Schedule Generator for Microsoft Project XML</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/oliciv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliciv/pico-departure-board"><b>oliciv/pico-departure-board</b></a><br><sub>This is a departure board for a train station, running on a Raspberry Pi Pico W with a Waveshare 1.3inch OLED HAT</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/stevenmcintosh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stevenmcintosh/Office-Fussball"><b>stevenmcintosh/Office-Fussball</b></a><br><sub>The office got a Fussball table, so I built a website for it. Leaderboards, seasons, LDAP integration etc. Was fun!</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/tonypartridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonypartridge/dolphin-diabetes-card"><b>tonypartridge/dolphin-diabetes-card</b></a><br><sub>A sleek Home Assistant Dashboard card for monitoring blood glucose levels.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/aishatgtihuboperamm101.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aishatgtihuboperamm101/webtodoapp"><b>aishatgtihuboperamm101/webtodoapp</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Al-ex-and-er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Al-ex-and-er/ScriptDB"><b>Al-ex-and-er/ScriptDB</b></a><br><sub>Utility to script SQL Server DB objects</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/asgiom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asgiom/trusttracker-testtool"><b>asgiom/trusttracker-testtool</b></a><br><sub>NodeJS application to send volume bet data to private bet api</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Audreyhes3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Audreyhes3/BetterDiscord"><b>Audreyhes3/BetterDiscord</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/bazauto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bazauto/layout-feedback"><b>bazauto/layout-feedback</b></a><br><sub>MicroPython sensor nodes for a model railway — block detectors, IR beams and RFID over I2C, published to MQTT</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/bllbtnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bllbtnd/Fcry"><b>bllbtnd/Fcry</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/BrianMayFan123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrianMayFan123/TerraBrowser"><b>BrianMayFan123/TerraBrowser</b></a><br><sub>Web Browser for Mac OS X built using Cocoa API</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Cal-The-Dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cal-The-Dev/Machine-Learning-Basics"><b>Cal-The-Dev/Machine-Learning-Basics</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/ceottaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ceottaki/gdg-fluttering-fires"><b>ceottaki/gdg-fluttering-fires</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/cleverunicornz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cleverunicornz/apalis-libsql"><b>cleverunicornz/apalis-libsql</b></a> <sub>archived</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/coincorner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coincorner/CoinCorner-Magento1"><b>coincorner/CoinCorner-Magento1</b></a><br><sub>CoinCorner checkout for Magento 1</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/dankeeny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dankeeny/FFsmart"><b>dankeeny/FFsmart</b></a><br><sub>AAD Smart Fridge Coursework repository</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Devrock2847.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devrock2847/Nature"><b>Devrock2847/Nature</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/E-H-M.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/E-H-M/github-slideshow"><b>E-H-M/github-slideshow</b></a><br><sub>A robot powered training repository :robot:</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/ebukanwobi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ebukanwobi/GEE-Land-Cover-Classification"><b>ebukanwobi/GEE-Land-Cover-Classification</b></a><br><sub>Using GEE to estimate agricultural land in Brazil</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/ERevere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ERevere/Erevere"><b>ERevere/Erevere</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/FergusCoulter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FergusCoulter/HistoryEngine"><b>FergusCoulter/HistoryEngine</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/FUDLtd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FUDLtd/pubconfs"><b>FUDLtd/pubconfs</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Ifeanyi-omeck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ifeanyi-omeck/TextVision"><b>Ifeanyi-omeck/TextVision</b></a><br><sub>An NLP model to classify abstract sentences into structures (e.g. objective, methods, results, etc) to enable researche…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/KSnape34.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KSnape34/Portfolio"><b>KSnape34/Portfolio</b></a><br><sub>Personal Portfolio Website</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ManxStef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ManxStef/sublime-codekit"><b>ManxStef/sublime-codekit</b></a><br><sub>CodeKit .kit file syntax highlighting for Sublime Text</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 12k | #2 <a href="https://github.com/jackmoore/autosize">jackmoore/autosize</a> |
-| No language detected | 13 | █████▌ | 16k | #1 <a href="https://github.com/braydie/HowToBeAProgrammer">braydie/HowToBeAProgrammer</a> |
+| No language detected | 12 | █████ | 16k | #1 <a href="https://github.com/braydie/HowToBeAProgrammer">braydie/HowToBeAProgrammer</a> |
 | TypeScript | 10 | ████▎ | 324 | #7 <a href="https://github.com/thomas-coldwell/expo-image-editor">thomas-coldwell/expo-image-editor</a> |
 | Python | 10 | ████▎ | 180 | #10 <a href="https://github.com/aquacash5/magic-wormhole-exe">aquacash5/magic-wormhole-exe</a> |
 | C# | 10 | ████▎ | 46 | #28 <a href="https://github.com/braydie/Scientist.NET">braydie/Scientist.NET</a> |
@@ -742,17 +742,17 @@
 | PHP | 5 | ██▏ | 10 | #46 <a href="https://github.com/NiallMKelly/URL-Shortener-Laravel4">NiallMKelly/URL-Shortener-Laravel4</a> |
 | Objective-C | 4 | █▋ | 68 | #17 <a href="https://github.com/PerpetualBeta/RainbowApple">PerpetualBeta/RainbowApple</a> |
 | Java | 4 | █▋ | 28 | #22 <a href="https://github.com/BambooOrg/CustomDiscs-SVC">BambooOrg/CustomDiscs-SVC</a> |
-| C++ | 3 | █▎ | 5 | #62 <a href="https://github.com/drapermovies/JEPD-GameEngine-Archived-edition-">drapermovies/JEPD-GameEngine-Archived-e…</a> |
-| Shell | 2 | ▉ | 83 | #11 <a href="https://github.com/CubLinux/one">CubLinux/one</a> |
-| Dart | 2 | ▉ | 3 | #64 <a href="https://github.com/jamesharrison2005/AllergenDetectionApp">jamesharrison2005/AllergenDetectionApp</a> |
+| Shell | 3 | █▎ | 85 | #11 <a href="https://github.com/CubLinux/one">CubLinux/one</a> |
+| C++ | 3 | █▎ | 5 | #63 <a href="https://github.com/drapermovies/JEPD-GameEngine-Archived-edition-">drapermovies/JEPD-GameEngine-Archived-e…</a> |
+| Dart | 2 | ▉ | 3 | #65 <a href="https://github.com/jamesharrison2005/AllergenDetectionApp">jamesharrison2005/AllergenDetectionApp</a> |
 | Batchfile | 1 | ▍ | 219 | #6 <a href="https://github.com/lproven/usb-dos">lproven/usb-dos</a> |
 | Go | 1 | ▍ | 106 | #8 <a href="https://github.com/iDigitalFlame/XMT">iDigitalFlame/XMT</a> |
 | F# | 1 | ▍ | 12 | #27 <a href="https://github.com/AndrewIOM/bristlecone">AndrewIOM/bristlecone</a> |
 | HTML | 1 | ▍ | 5 | #39 <a href="https://github.com/umicom-foundation/Bits2Banking">umicom-foundation/Bits2Banking</a> |
-| AutoHotkey | 1 | ▍ | 2 | #60 <a href="https://github.com/braydie/AutoHotkeyScripts">braydie/AutoHotkeyScripts</a> |
-| Jupyter Notebook | 1 | ▍ | 1 | #98 <a href="https://github.com/Ifeanyi-omeck/TextVision">Ifeanyi-omeck/TextVision</a> |
-| Ruby | 1 | ▍ | 1 | #93 <a href="https://github.com/E-H-M/github-slideshow">E-H-M/github-slideshow</a> |
-| Rust | 1 | ▍ | 1 | #89 <a href="https://github.com/cleverunicornz/apalis-libsql">cleverunicornz/apalis-libsql</a> |
+| AutoHotkey | 1 | ▍ | 2 | #61 <a href="https://github.com/braydie/AutoHotkeyScripts">braydie/AutoHotkeyScripts</a> |
+| Jupyter Notebook | 1 | ▍ | 1 | #99 <a href="https://github.com/Ifeanyi-omeck/TextVision">Ifeanyi-omeck/TextVision</a> |
+| Ruby | 1 | ▍ | 1 | #94 <a href="https://github.com/E-H-M/github-slideshow">E-H-M/github-slideshow</a> |
+| Rust | 1 | ▍ | 1 | #90 <a href="https://github.com/cleverunicornz/apalis-libsql">cleverunicornz/apalis-libsql</a> |
 
 </details>
 
@@ -761,8 +761,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1 stars; 147 attributed candidates are tracked.
-- 149 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 1 stars; 149 attributed candidates are tracked.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

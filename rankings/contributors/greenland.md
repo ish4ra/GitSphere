@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../greenland.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/greenland.md">👥<br><sub>Developers</sub><br><sub>🟡 172</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 49</sub> |
+| <a href="../greenland.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/greenland.md">👥<br><sub>Developers</sub><br><sub>🟡 172</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 48</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>49</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>48</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
 
 </div>
 
@@ -386,15 +386,6 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/polarstoat"><img src="https://avatars.githubusercontent.com/u/20626621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/polarstoat"><b>Polar stoat</b></a><br><sub>&#64;polarstoat · 6 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/AlBasBon"><img src="https://avatars.githubusercontent.com/u/280810783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlBasBon"><b>Alfredo Basurto Bon</b></a><br><sub>&#64;AlBasBon · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -403,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Arko-93"><img src="https://avatars.githubusercontent.com/u/204643912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arko-93"><b>Ole Olsvig</b></a><br><sub>&#64;Arko-93 · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -412,7 +403,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/573f4nm4r71-wq"><img src="https://avatars.githubusercontent.com/u/267283581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/573f4nm4r71-wq"><b>Stefan</b></a><br><sub>&#64;573f4nm4r71-wq · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -421,7 +412,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Ecedrihten295"><img src="https://avatars.githubusercontent.com/u/314464468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ecedrihten295"><b>Ecedrihten295</b></a><br><sub>&#64;Ecedrihten295 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -430,7 +421,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/fydstudio"><img src="https://avatars.githubusercontent.com/u/337586153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fydstudio"><b>Fyd Studio</b></a><br><sub>&#64;fydstudio · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -439,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/madhendry"><img src="https://avatars.githubusercontent.com/u/334274623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madhendry"><b>Mads Hnedriksen</b></a><br><sub>&#64;madhendry · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -448,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/returnszbr"><img src="https://avatars.githubusercontent.com/u/279387959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/returnszbr"><b>⸸𝕽𝖊𝖙𝖚𝖗𝖓𝖘𝖟⸸</b></a><br><sub>&#64;returnszbr · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -457,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/zhangjunfei611-netizen"><img src="https://avatars.githubusercontent.com/u/296776727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhangjunfei611-netizen"><b>Jonathan Zhang</b></a><br><sub>&#64;zhangjunfei611-netizen · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

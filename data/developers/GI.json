@@ -36,8 +36,8 @@
   {"rank":27,"id":"MDQ6VXNlcjY5MDg5NDk=","login":"mnunes01","name":"Mario Nunes","url":"https://github.com/mnunes01","avatarUrl":"https://avatars.githubusercontent.com/u/6908949?s=80&v=4","followers":5,"publicRepos":15,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":28,"id":"MDQ6VXNlcjg4NjQwNTI=","login":"dutchn0mad","name":"PJ","url":"https://github.com/dutchn0mad","avatarUrl":"https://avatars.githubusercontent.com/u/8864052?s=80&v=4","followers":5,"publicRepos":7,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":29,"id":"MDQ6VXNlcjIyMTU0Mg==","login":"leighadnett","name":"Leigh Adnett","url":"https://github.com/leighadnett","avatarUrl":"https://avatars.githubusercontent.com/u/221542?s=80&v=4","followers":5,"publicRepos":1,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
-  {"rank":30,"id":"MDQ6VXNlcjIxODE4Nw==","login":"sproates","name":"sproates","url":"https://github.com/sproates","avatarUrl":"https://avatars.githubusercontent.com/u/218187?s=80&v=4","followers":4,"publicRepos":24,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
-  {"rank":31,"id":"MDQ6VXNlcjUzNTQ0Mjk=","login":"llmora","name":"Lluis Mora","url":"https://github.com/llmora","avatarUrl":"https://avatars.githubusercontent.com/u/5354429?s=80&v=4","followers":4,"publicRepos":23,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":30,"id":"MDQ6VXNlcjUzNTQ0Mjk=","login":"llmora","name":"Lluis Mora","url":"https://github.com/llmora","avatarUrl":"https://avatars.githubusercontent.com/u/5354429?s=80&v=4","followers":4,"publicRepos":24,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":31,"id":"MDQ6VXNlcjIxODE4Nw==","login":"sproates","name":"sproates","url":"https://github.com/sproates","avatarUrl":"https://avatars.githubusercontent.com/u/218187?s=80&v=4","followers":4,"publicRepos":24,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":32,"id":"MDQ6VXNlcjIwMDYwOTI=","login":"psamagal","name":"Paulo Sérgio Magalhães","url":"https://github.com/psamagal","avatarUrl":"https://avatars.githubusercontent.com/u/2006092?s=80&v=4","followers":4,"publicRepos":19,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":33,"id":"MDQ6VXNlcjI1NjUzODM=","login":"ernestojpg","name":"Ernesto J. Perez Garcia","url":"https://github.com/ernestojpg","avatarUrl":"https://avatars.githubusercontent.com/u/2565383?s=80&v=4","followers":4,"publicRepos":13,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":34,"id":"MDQ6VXNlcjExMDE5NzU3","login":"checkmobi","name":null,"url":"https://github.com/checkmobi","avatarUrl":"https://avatars.githubusercontent.com/u/11019757?s=80&v=4","followers":4,"publicRepos":6,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
@@ -280,8 +280,8 @@
   {"rank":271,"id":"U_kgDODQIsZw","login":"zaturnai","name":"Zaturn AI","url":"https://github.com/zaturnai","avatarUrl":"https://avatars.githubusercontent.com/u/218246247?s=80&v=4","followers":0,"publicRepos":0,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
   {"rank":272,"id":"U_kgDODuz7-A","login":"ZB3Z-Gibraltar","name":"Steve","url":"https://github.com/ZB3Z-Gibraltar","avatarUrl":"https://avatars.githubusercontent.com/u/250412024?s=80&v=4","followers":0,"publicRepos":0,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"}
 ],
-"contentHash": "cb6570c21f37b0d1",
-"updatedAt": "2026-12-13T22:43:05.912Z",
+"contentHash": "172b0f458868695b",
+"updatedAt": "2026-12-13T23:31:21.105Z",
 "verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-13T22:43:05.912Z"
+"generatedAt": "2026-12-13T23:31:21.105Z"
 }
