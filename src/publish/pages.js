@@ -91,7 +91,7 @@ function summaryTable(ranking, published) {
   return [
     '<div align="center">',
     '',
-    columns.map(([label, value]) => `<sub>${label}</sub> ${value.replace(/^\*\*(.*)\*\*$/, '<b>$1</b>')}`).join(' &nbsp;·&nbsp; '),
+    columns.map(([label, value]) => `<sub>${label.replace(/ /g, '&nbsp;')}</sub>&nbsp;${value.includes('<') ? value : value.replace(/ /g, '&nbsp;')}`).join(' &nbsp;·&nbsp; '),
     '',
     ...(ranking.coverage.legacyEntriesPendingRevalidation
       ? [`> **Not yet re-verified.** ${formatNumber(ranking.coverage.legacyEntriesPendingRevalidation)} of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.`, '']

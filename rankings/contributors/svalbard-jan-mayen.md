@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Contributors</sub> <b>27</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 4.2k &nbsp;·&nbsp; <sub>Oldest verification</sub> 04 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/SJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>27</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;4.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SJ.json">JSON</a>
 
 </div>
 

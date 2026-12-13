@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>96</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 285 &nbsp;·&nbsp; <sub>Top language</sub> JavaScript &nbsp;·&nbsp; <sub>Oldest verification</sub> 12 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/AW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;285 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AW.json">JSON</a>
 
 </div>
 
