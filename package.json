@@ -16,7 +16,10 @@
     "verify:live": "node scripts/verify-live.js",
     "sync:geography": "node scripts/build-gazetteer.js",
     "migrate:v3": "node scripts/migrate-v3.js",
-    "brand": "node scripts/render-brand.js"
+    "brand": "node scripts/render-brand.js",
+    "site:build": "node scripts/build-site.js",
+    "site:preview": "node scripts/site/serve.js",
+    "site:smoke": "node scripts/site/smoke.js"
   },
   "homepage": "https://github.com/ish4ra/GitSphere#readme",
   "repository": {

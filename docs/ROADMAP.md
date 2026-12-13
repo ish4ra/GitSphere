@@ -19,7 +19,7 @@ GitSphere's priority is reliable data: correct attribution, honest coverage and 
 2. **Contribution discovery.** Add activity-oriented candidate sources (for example recently created repositories per country) so highly active developers in large countries are measured sooner.
 3. **Gazetteer review loop.** Publish the most frequent ambiguous and unrecognized locations, so curated aliases can be added from evidence.
 4. **History.** Keep compact monthly snapshots of each ranking for trend charts, without growing Git history unnecessarily (e.g. a release asset per month).
-5. **Website.** A static, searchable site (GitHub Pages) with interactive maps and country comparisons, generated from `data/`.
+5. **Website.** The static, searchable [GitSphere Explorer](EXPLORER.md) (GitHub Pages) is live; next come interactive maps and country comparisons.
 6. **Storage.** If state churn grows, move checkpoints to a dedicated data branch so `main` holds only published data.
 
 ## Principles

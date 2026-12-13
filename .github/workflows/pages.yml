@@ -1,0 +1,89 @@
+name: Explorer site
+
+# Builds the GitSphere Explorer (site/ + data/) and deploys it to GitHub Pages.
+#
+# Why workflow_run: the pipeline commits data with the built-in GITHUB_TOKEN,
+# and GitHub never starts `push` workflows for commits pushed by that token.
+# A `workflow_run` trigger is started by the pipeline *run* finishing instead,
+# so every pipeline or geography run is followed by a fresh deploy of main.
+# The scheduled run is only a safety net; `push` covers human commits.
+#
+# One-time setup: Settings → Pages → Build and deployment → Source: "GitHub Actions".
+
+on:
+  workflow_run:
+    workflows: ['GitSphere pipeline', 'Sync geography']
+    types: [completed]
+    branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'src/site/**'
+      - 'src/countries.js'
+      - 'scripts/build-site.js'
+      - 'assets/brand/**'
+      - 'data/**'
+      - '.github/workflows/pages.yml'
+  schedule:
+    # Safety net in case a workflow_run event is ever missed.
+    - cron: '41 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  # One deployment at a time; a newer pending run replaces an older pending one.
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    # workflow_run is limited to main above; never deploy from other refs.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.head_branch == 'main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+        with:
+          # Always the latest main, including the data the pipeline just pushed.
+          ref: main
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Site tests
+        run: npm run check:syntax && node --test tests/site.test.js
+
+      - name: Build site
+        run: npm run site:build
+
+      - name: Secret scan of the built site
+        run: node scripts/scan-secrets.js _site
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
