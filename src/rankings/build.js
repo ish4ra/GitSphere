@@ -88,7 +88,10 @@ export function repositoryRanking(country, candidates, { certification, location
     certified,
     location,
     now,
-    oldest: oldestTimestamp(entries, (entry) => entry.revalidatedAt || entry.verifiedAt || entry.seenAt),
+    // Legacy entries are pending revalidation: they already keep the ranking
+    // Provisional (not certified). Their pre-launch timestamps describe the
+    // old dataset, not a lapsed re-verification, so they never make it Stale.
+    oldest: oldestTimestamp(entries.filter((entry) => !entry.legacy), (entry) => entry.revalidatedAt || entry.verifiedAt || entry.seenAt),
     coverage: {
       basis: globallyVerified ? 'global-star-scan' : locationVerified ? 'location-discovery' : 'partial',
       verifiedStarFloor: verifiedStars,
