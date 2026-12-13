@@ -13,9 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>26</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CF.json">JSON</a>
-
-> **Not yet re-verified.** 16 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>26</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CF.json">JSON</a>
 
 </div>
 
@@ -42,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/Oefenweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oefenweb/ansible-postfix"><b>Oefenweb/ansible-postfix</b></a><br><sub>Ansible role to set up postfix in Debian-like systems</sub></td>
 <td align="right"><b>185</b></td>
-<td align="right">91</td>
+<td align="right">90</td>
 <td>Jinja</td>
 </tr>
 <tr>
@@ -62,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/xusenlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xusenlin/forest-blog"><b>xusenlin/forest-blog</b></a><br><sub>:seedling:ForestBlog 是基于 go 语言开发的，适合用来学习和展示 markdown 文档的精美博客:)</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">23</td>
 <td>Go</td>
 </tr>
@@ -96,14 +94,14 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/SUNATOR-ADTEAM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SUNATOR-ADTEAM/vim"><b>SUNATOR-ADTEAM/vim</b></a></td>
+<td><img src="https://github.com/SUNATOR-ADTEAM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SUNATOR-ADTEAM/vim"><b>SUNATOR-ADTEAM/vim</b></a><br><sub>https://www.vim.org</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/yadiOs-a-darel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yadiOs-a-darel/moviesapp"><b>yadiOs-a-darel/moviesapp</b></a></td>
+<td><img src="https://github.com/yadiOs-a-darel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yadiOs-a-darel/moviesapp"><b>yadiOs-a-darel/moviesapp</b></a><br><sub>a mobile app</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
@@ -117,42 +115,42 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/cexswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cexswap/assets"><b>cexswap/assets</b></a></td>
+<td><img src="https://github.com/cexswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cexswap/assets"><b>cexswap/assets</b></a><br><sub>CEXSwap Static Files</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/doston15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doston15/Wordpress-fil-rouge"><b>doston15/Wordpress-fil-rouge</b></a></td>
+<td><img src="https://github.com/doston15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doston15/Wordpress-fil-rouge"><b>doston15/Wordpress-fil-rouge</b></a><br><sub>Fil rouge wordpress</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/drcheryl-ia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drcheryl-ia/Nexus-Technology"><b>drcheryl-ia/Nexus-Technology</b></a></td>
+<td><img src="https://github.com/drcheryl-ia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drcheryl-ia/Nexus-Technology"><b>drcheryl-ia/Nexus-Technology</b></a><br><sub>Created with StackBlitz ⚡️</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/elmomrjustkraft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elmomrjustkraft/elmomrjustkraft"><b>elmomrjustkraft/elmomrjustkraft</b></a></td>
+<td><img src="https://github.com/elmomrjustkraft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elmomrjustkraft/elmomrjustkraft"><b>elmomrjustkraft/elmomrjustkraft</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/fadswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fadswap/assets"><b>fadswap/assets</b></a></td>
+<td><img src="https://github.com/fadswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fadswap/assets"><b>fadswap/assets</b></a><br><sub>FADSwap static files</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/goungsDesign.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goungsDesign/projet_GRH"><b>goungsDesign/projet&#95;GRH</b></a></td>
+<td><img src="https://github.com/goungsDesign.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goungsDesign/projet_GRH"><b>goungsDesign/projet&#95;GRH</b></a><br><sub>projet d&#39;application pour la douane</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -173,14 +171,14 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/neliscoet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neliscoet/laravel"><b>neliscoet/laravel</b></a></td>
+<td><img src="https://github.com/neliscoet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neliscoet/laravel"><b>neliscoet/laravel</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/Nfirmin236.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nfirmin236/Mon-premier-projet-web"><b>Nfirmin236/Mon-premier-projet-web</b></a></td>
+<td><img src="https://github.com/Nfirmin236.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nfirmin236/Mon-premier-projet-web"><b>Nfirmin236/Mon-premier-projet-web</b></a><br><sub>Formation Sans Frontière</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -194,7 +192,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/ringcamomile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ringcamomile/ringcamomile"><b>ringcamomile/ringcamomile</b></a></td>
+<td><img src="https://github.com/ringcamomile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ringcamomile/ringcamomile"><b>ringcamomile/ringcamomile</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -220,7 +218,7 @@
 | TypeScript | 3 | ██▏ | 229 | #2 <a href="https://github.com/xusenlin/marewood">xusenlin/marewood</a> |
 | Jinja | 2 | █▌ | 308 | #3 <a href="https://github.com/Oefenweb/ansible-postfix">Oefenweb/ansible-postfix</a> |
 | JavaScript | 2 | █▌ | 114 | #5 <a href="https://github.com/xusenlin/vue-multiple-pages">xusenlin/vue-multiple-pages</a> |
-| Go | 2 | █▌ | 108 | #6 <a href="https://github.com/xusenlin/forest-blog">xusenlin/forest-blog</a> |
+| Go | 2 | █▌ | 109 | #6 <a href="https://github.com/xusenlin/forest-blog">xusenlin/forest-blog</a> |
 | HTML | 2 | █▌ | 3 | #9 <a href="https://github.com/ikoueorg/formation-codes-web">ikoueorg/formation-codes-web</a> |
 | Vue | 1 | ▊ | 475 | #1 <a href="https://github.com/xusenlin/vue-element-ui-admin">xusenlin/vue-element-ui-admin</a> |
 | Shell | 1 | ▊ | 80 | #7 <a href="https://github.com/Oefenweb/ansible-wordpress">Oefenweb/ansible-wordpress</a> |
@@ -235,7 +233,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 26 attributed candidates are tracked.
-- 16 entries were carried over from the previous dataset and are pending revalidation.
 - 27 multi-repository owners are queued for expansion.
 - **Location discovery:** term 27 of 59 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

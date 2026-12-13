@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/kadirahq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kadirahq/lokka"><b>kadirahq/lokka</b></a><br><sub>Simple JavaScript Client for GraphQL</sub></td>
-<td align="right"><b>1,523</b></td>
+<td align="right"><b>1,522</b></td>
 <td align="right">60</td>
 <td>JavaScript</td>
 </tr>
@@ -130,8 +130,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Dakkshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dakkshin/after-effects-mcp"><b>Dakkshin/after-effects-mcp</b></a><br><sub>MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Mod…</sub></td>
-<td align="right"><b>1,001</b></td>
-<td align="right">173</td>
+<td align="right"><b>1,014</b></td>
+<td align="right">175</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/thusvill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thusvill/LiveWallpaperMacOS"><b>thusvill/LiveWallpaperMacOS</b></a><br><sub>This is a Opensource Live wallpaper solution for MacOS</sub></td>
-<td align="right"><b>977</b></td>
+<td align="right"><b>978</b></td>
 <td align="right">55</td>
 <td>Objective-C++</td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/nisalgunawardhana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nisalgunawardhana/Github-for-beginners"><b>nisalgunawardhana/Github-for-beginners</b></a><br><sub>Welcome to the GitHub for Beginners practice repository! This repo is designed to help you learn and practice essential…</sub></td>
-<td align="right"><b>608</b></td>
+<td align="right"><b>607</b></td>
 <td align="right">1,058</td>
 <td>—</td>
 </tr>
@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/yoosuf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yoosuf/Messenger"><b>yoosuf/Messenger</b></a><br><sub>Relational messaging database schema for one-to-one and group chat apps with attachments and MySQL Workbench model.</sub></td>
 <td align="right"><b>607</b></td>
-<td align="right">151</td>
+<td align="right">150</td>
 <td>—</td>
 </tr>
 <tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/kasvith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kasvith/simplelb"><b>kasvith/simplelb</b></a><br><sub>World&#39;s most dumbest Load Balancer</sub></td>
-<td align="right"><b>554</b></td>
+<td align="right"><b>555</b></td>
 <td align="right">107</td>
 <td>Go</td>
 </tr>
@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/Suvink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Suvink/cut-it-out"><b>Suvink/cut-it-out</b></a><br><sub>A browser based background removal tool for images.</sub></td>
+<td align="right"><b>488</b></td>
+<td align="right">61</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/truethari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truethari/reactfolio"><b>truethari/reactfolio</b></a><br><sub>Reactfolio is a sleek and responsive personal portfolio template built using React, perfect for showcasing your work an…</sub></td>
 <td align="right"><b>487</b></td>
 <td align="right">314</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><img src="https://github.com/Suvink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Suvink/cut-it-out"><b>Suvink/cut-it-out</b></a><br><sub>A browser based background removal tool for images.</sub></td>
-<td align="right"><b>487</b></td>
-<td align="right">61</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -417,8 +417,8 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/VehanRajintha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VehanRajintha/Free-Unlimited-Google-Cloud-Backup-Magisk-Module"><b>VehanRajintha/Free-Unlimited-Google-Cloud-Backup-Magisk-Module</b></a><br><sub>This is a Magisk module and from this you can get Unlimited Google Cloud Storage to backup Photos and Videos on your de…</sub></td>
-<td align="right"><b>389</b></td>
-<td align="right">20</td>
+<td align="right"><b>388</b></td>
+<td align="right">21</td>
 <td>—</td>
 </tr>
 <tr>
@@ -445,8 +445,8 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/PehanIn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PehanIn/ISO-27001-2022-Toolkit"><b>PehanIn/ISO-27001-2022-Toolkit</b></a><br><sub>This repository provides an ISO 27001:2022 Toolkit, including templates, checklists, and policies to help organizations…</sub></td>
-<td align="right"><b>379</b></td>
-<td align="right">161</td>
+<td align="right"><b>380</b></td>
+<td align="right">162</td>
 <td>—</td>
 </tr>
 <tr>
@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><img src="https://github.com/manulthanura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manulthanura/Positivus"><b>manulthanura/Positivus</b></a><br><sub>A stunning and versatile Astro theme designed for digital marketing agencies.</sub></td>
 <td align="right"><b>345</b></td>
-<td align="right">104</td>
+<td align="right">105</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -516,7 +516,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/Sameera-Perera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App"><b>Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App</b></a><br><sub>A modern E-Commerce mobile application built with Flutter, TDD, Clean Architecture, and BLoC.</sub></td>
 <td align="right"><b>309</b></td>
-<td align="right">104</td>
+<td align="right">105</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/menukaonline.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/menukaonline/Mega-to-Google-Drive"><b>menukaonline/Mega-to-Google-Drive</b></a><br><sub>This is a Google Colab notebook that helps you to transfer files from Mega to Google Drive</sub></td>
-<td align="right"><b>295</b></td>
+<td align="right"><b>296</b></td>
 <td align="right">139</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/awesome-telegram"><b>kalanakt/awesome-telegram</b></a><br><sub>A curated list of awesome telegram groups, channels, bots, open source projects And Libraries</sub></td>
 <td align="right"><b>281</b></td>
-<td align="right">154</td>
+<td align="right">163</td>
 <td>—</td>
 </tr>
 <tr>
@@ -744,13 +744,13 @@
 | CSS | 3 | ▉ | 1.8k | #29 <a href="https://github.com/nimsandu/spicetify-bloom">nimsandu/spicetify-bloom</a> |
 | PHP | 3 | ▉ | 1.2k | #51 <a href="https://github.com/Thavarshan/fetch-php">Thavarshan/fetch-php</a> |
 | HTML | 3 | ▉ | 1.0k | #49 <a href="https://github.com/Optane002/ZPhisher">Optane002/ZPhisher</a> |
-| Go | 2 | ▋ | 906 | #38 <a href="https://github.com/kasvith/simplelb">kasvith/simplelb</a> |
+| Go | 2 | ▋ | 907 | #38 <a href="https://github.com/kasvith/simplelb">kasvith/simplelb</a> |
 | Java | 2 | ▋ | 856 | #36 <a href="https://github.com/JavatoDev-com/internet-banking-concept-microservices">JavatoDev-com/internet-banking-concept-…</a> |
 | Lua | 2 | ▋ | 770 | #47 <a href="https://github.com/s1n7ax/nvim-window-picker">s1n7ax/nvim-window-picker</a> |
-| Jupyter Notebook | 2 | ▋ | 550 | #79 <a href="https://github.com/menukaonline/Mega-to-Google-Drive">menukaonline/Mega-to-Google-Drive</a> |
+| Jupyter Notebook | 2 | ▋ | 551 | #79 <a href="https://github.com/menukaonline/Mega-to-Google-Drive">menukaonline/Mega-to-Google-Drive</a> |
 | C++ | 1 | ▎ | 2.6k | #9 <a href="https://github.com/CutWire-Studios/Drift">CutWire-Studios/Drift</a> |
 | Rust | 1 | ▎ | 991 | #17 <a href="https://github.com/mhdzumair/MediaFusion">mhdzumair/MediaFusion</a> |
-| Objective-C++ | 1 | ▎ | 977 | #18 <a href="https://github.com/thusvill/LiveWallpaperMacOS">thusvill/LiveWallpaperMacOS</a> |
+| Objective-C++ | 1 | ▎ | 978 | #18 <a href="https://github.com/thusvill/LiveWallpaperMacOS">thusvill/LiveWallpaperMacOS</a> |
 | Verilog | 1 | ▎ | 378 | #62 <a href="https://github.com/viduraakalanka/HDL-Bits-Solutions">viduraakalanka/HDL-Bits-Solutions</a> |
 | Astro | 1 | ▎ | 345 | #69 <a href="https://github.com/manulthanura/Positivus">manulthanura/Positivus</a> |
 | Dart | 1 | ▎ | 309 | #71 <a href="https://github.com/Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App">Sameera-Perera/Flutter-TDD-Clean-Archit…</a> |
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 222 stars; 150 attributed candidates are tracked.
-- 135 multi-repository owners are queued for expansion.
+- 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

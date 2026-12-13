@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/khalidafghanmal"><img src="https://avatars.githubusercontent.com/u/77006219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalidafghanmal"><b>khalid afghanmal</b></a><br><sub>&#64;khalidafghanmal · 168 followers</sub></td>
-<td align="right"><b>2,848</b></td>
-<td align="right">2,838</td>
-<td align="right">0</td>
+<td align="right"><b>2,840</b></td>
+<td align="right">2,828</td>
+<td align="right">2</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
@@ -602,21 +602,21 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/WajihaNiazi"><img src="https://avatars.githubusercontent.com/u/42426067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WajihaNiazi"><b>Wajiha Niazi</b></a><br><sub>&#64;WajihaNiazi · 163 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">18</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/SharokhAtaie"><img src="https://avatars.githubusercontent.com/u/94289484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharokhAtaie"><b>Sharo&#95;k&#95;h</b></a><br><sub>&#64;SharokhAtaie · 76 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">23</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">3</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/WajihaNiazi"><img src="https://avatars.githubusercontent.com/u/42426067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WajihaNiazi"><b>Wajiha Niazi</b></a><br><sub>&#64;WajihaNiazi · 163 followers</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">14</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -1022,7 +1022,7 @@
 | 5 | [Shahmahmood Hashemi](https://github.com/MahmoodHashem) <sub>&#64;MahmoodHashem</sub> | **4** | #19 |
 | 6 | [Sajjad-Matin](https://github.com/Sajjad-Matin) <sub>&#64;Sajjad-Matin</sub> | **4** | #24 |
 | 7 | [BAZM](https://github.com/Bazm-1404) <sub>&#64;Bazm-1404</sub> | **3** | #45 |
-| 8 | [Sharo&#95;k&#95;h](https://github.com/SharokhAtaie) <sub>&#64;SharokhAtaie</sub> | **3** | #66 |
+| 8 | [Sharo&#95;k&#95;h](https://github.com/SharokhAtaie) <sub>&#64;SharokhAtaie</sub> | **3** | #65 |
 | 9 | [Imran Malakzai](https://github.com/imranmalakzai) <sub>&#64;imranmalakzai</sub> | **2** | #3 |
 | 10 | [Mahdia Hassani](https://github.com/Mahdia-Hassani) <sub>&#64;Mahdia-Hassani</sub> | **2** | #13 |
 

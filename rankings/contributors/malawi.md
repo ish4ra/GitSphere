@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/Iankulani"><img src="https://avatars.githubusercontent.com/u/161088906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iankulani"><b>Ian Carter Kulani</b></a><br><sub>&#64;Iankulani · 2,835 followers</sub></td>
+<td><a href="https://github.com/Iankulani"><img src="https://avatars.githubusercontent.com/u/161088906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iankulani"><b>Ian Carter Kulani</b></a><br><sub>&#64;Iankulani · 2,831 followers</sub></td>
 <td align="right"><b>1,849</b></td>
 <td align="right">1,762</td>
 <td align="right">0</td>
@@ -225,8 +225,8 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/Namaumbo"><img src="https://avatars.githubusercontent.com/u/48355720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Namaumbo"><b>Daelo Namaumbo</b></a><br><sub>&#64;Namaumbo · 16 followers</sub></td>
-<td align="right"><b>311</b></td>
-<td align="right">268</td>
+<td align="right"><b>312</b></td>
+<td align="right">266</td>
 <td align="right">12</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/Andruid929"><img src="https://avatars.githubusercontent.com/u/151219858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andruid929"><b>Andrew Jones</b></a><br><sub>&#64;Andruid929 · 3 followers</sub></td>
+<td><a href="https://github.com/Andruid929"><img src="https://avatars.githubusercontent.com/u/151219858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andruid929"><b>Andrew Jones</b></a><br><sub>&#64;Andruid929 · 4 followers</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">187</td>
 <td align="right">20</td>
@@ -683,7 +683,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/StevenKamwaza"><img src="https://avatars.githubusercontent.com/u/48084787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StevenKamwaza"><b>Steven Kamwaza</b></a><br><sub>&#64;StevenKamwaza · 1,432 followers</sub></td>
+<td><a href="https://github.com/StevenKamwaza"><img src="https://avatars.githubusercontent.com/u/48084787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StevenKamwaza"><b>Steven Kamwaza</b></a><br><sub>&#64;StevenKamwaza · 1,434 followers</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">62</td>
 <td align="right">0</td>

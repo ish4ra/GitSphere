@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>49</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;5.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>49</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;5.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SC.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/chairmanoftheboardeg"><img src="https://avatars.githubusercontent.com/u/217366707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chairmanoftheboardeg"><b>Tyler Nicholas</b></a><br><sub>&#64;chairmanoftheboardeg · 0 followers</sub></td>
-<td align="right"><b>1,833</b></td>
-<td align="right">1,810</td>
+<td align="right"><b>1,637</b></td>
+<td align="right">1,615</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/lauval"><img src="https://avatars.githubusercontent.com/u/63460706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauval"><b>Laurent Valentin</b></a><br><sub>&#64;lauval · 7 followers</sub></td>
+<td><a href="https://github.com/lauval"><img src="https://avatars.githubusercontent.com/u/63460706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauval"><b>Laurent Valentin</b></a><br><sub>&#64;lauval · 6 followers</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">114</td>
 <td align="right">1</td>
@@ -524,7 +524,7 @@
 - **Measured:** 156 of 195 discovered developers (39 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 22 of 39 in round 1.
+- **Location discovery:** term 25 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

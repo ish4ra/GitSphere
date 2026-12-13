@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;6 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FK.json">JSON</a>
 
-> **Not yet re-verified.** 11 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -54,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/Dunedayl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dunedayl/KNTU-2023"><b>Dunedayl/KNTU-2023</b></a></td>
+<td><img src="https://github.com/Dunedayl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dunedayl/KNTU-2023"><b>Dunedayl/KNTU-2023</b></a><br><sub>Test repository for KNTU lectures</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -68,7 +66,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/martinglhf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinglhf/paraliparis-bathypelagicus-poster-references"><b>martinglhf/paraliparis-bathypelagicus-poster-references</b></a></td>
+<td><img src="https://github.com/martinglhf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinglhf/paraliparis-bathypelagicus-poster-references"><b>martinglhf/paraliparis-bathypelagicus-poster-references</b></a><br><sub>Formatted reference list used in the poster presented at the “Topics of Fish Systematics” Conference (St Petersburg, Ma…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -82,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/missprissmadk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/missprissmadk/missprissmadk"><b>missprissmadk/missprissmadk</b></a></td>
+<td><img src="https://github.com/missprissmadk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/missprissmadk/missprissmadk"><b>missprissmadk/missprissmadk</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -96,7 +94,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/OmaRadio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmaRadio/omaradio-numbers-station"><b>OmaRadio/omaradio-numbers-station</b></a></td>
+<td><img src="https://github.com/OmaRadio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmaRadio/omaradio-numbers-station"><b>OmaRadio/omaradio-numbers-station</b></a><br><sub>OmaRadio number station broadcast signal generator</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -110,7 +108,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/saeri-ims.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saeri-ims/1956-aerial-imagery"><b>saeri-ims/1956-aerial-imagery</b></a></td>
+<td><img src="https://github.com/saeri-ims.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saeri-ims/1956-aerial-imagery"><b>saeri-ims/1956-aerial-imagery</b></a><br><sub>1956 Aerial Imagery</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -124,7 +122,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/warpathprostfrost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/warpathprostfrost/warpathprostfrost"><b>warpathprostfrost/warpathprostfrost</b></a></td>
+<td><img src="https://github.com/warpathprostfrost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/warpathprostfrost/warpathprostfrost"><b>warpathprostfrost/warpathprostfrost</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -154,7 +152,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 15 attributed candidates are tracked.
-- 11 entries were carried over from the previous dataset and are pending revalidation.
 - 15 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 08 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

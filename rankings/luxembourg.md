@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 869</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 120</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 870</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 120</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/kunai-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kunai-project/kunai"><b>kunai-project/kunai</b></a><br><sub>Threat-hunting tool for Linux</sub></td>
-<td align="right"><b>1,112</b></td>
+<td align="right"><b>1,120</b></td>
 <td align="right">83</td>
 <td>Rust</td>
 </tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/pymoveit2"><b>AndrejOrsula/pymoveit2</b></a><br><sub>Python interface for MoveIt 2</sub></td>
 <td align="right"><b>370</b></td>
-<td align="right">112</td>
+<td align="right">113</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -327,13 +327,13 @@
 <td align="right">44</td>
 <td><img src="https://github.com/snt-arg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snt-arg/lidar_situational_graphs"><b>snt-arg/lidar&#95;situational&#95;graphs</b></a><br><sub>Repository to generate in real-time Situational Graphs (S-Graphs) for robot pose and map optimization using 3D LiDAR Da…</sub></td>
 <td align="right"><b>331</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/tinesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinesoft/nxrocks"><b>tinesoft/nxrocks</b></a><br><sub>Set of Nx plugins to enhance your Nx workspace (even more!)</sub></td>
-<td align="right"><b>329</b></td>
+<td align="right"><b>328</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
@@ -606,14 +606,14 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/l4rz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l4rz/running-nvidia-sxm-gpus-in-consumer-pcs"><b>l4rz/running-nvidia-sxm-gpus-in-consumer-pcs</b></a><br><sub>Running SXM2/SXM3/SXM4 NVidia data center GPUs in consumer PCs</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">11</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/righettod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/righettod/toolbox-pentest-web"><b>righettod/toolbox-pentest-web</b></a><br><sub>Docker toolbox for pentest of web based application.</sub></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>185</b></td>
 <td align="right">36</td>
 <td>Python</td>
 </tr>
@@ -766,7 +766,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
-- 134 multi-repository owners are queued for expansion.
+- 133 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

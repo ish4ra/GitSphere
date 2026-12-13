@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 867</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/leviarista.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leviarista/github-profile-header-generator"><b>leviarista/github-profile-header-generator</b></a><br><sub>A header image generator for your Github profile Readme</sub></td>
-<td align="right"><b>1,376</b></td>
-<td align="right">96</td>
+<td align="right"><b>1,377</b></td>
+<td align="right">95</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -290,29 +290,29 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/WhatsOSINT"><b>HackUnderway/WhatsOSINT</b></a><br><sub>View data of a WhatsApp number, including its status, photo, etc. 🕵🏽♂️</sub></td>
+<td align="right"><b>381</b></td>
+<td align="right">77</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/sashirestela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sashirestela/simple-openai"><b>sashirestela/simple-openai</b></a><br><sub>A Java library to use the OpenAI Api in the simplest possible way.</sub></td>
 <td align="right"><b>381</b></td>
 <td align="right">55</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">40</td>
-<td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/WhatsOSINT"><b>HackUnderway/WhatsOSINT</b></a><br><sub>View data of a WhatsApp number, including its status, photo, etc. 🕵🏽♂️</sub></td>
-<td align="right"><b>380</b></td>
-<td align="right">77</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">41</td>
 <td><img src="https://github.com/aleckrh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aleckrh/laravel-sb-admin-2"><b>aleckrh/laravel-sb-admin-2</b></a><br><sub>⚡ Laravel 13, 12, 11, 10, 9, 8 + SB Admin 2</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">127</td>
 <td>Blade</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/diffbandit.nvim"><b>CoreyKaylor/diffbandit.nvim</b></a><br><sub>A Neovim diff viewer that preserves each document’s natural shape and line numbers, using connector gutters to map chan…</sub></td>
-<td align="right"><b>363</b></td>
+<td align="right"><b>364</b></td>
 <td align="right">10</td>
 <td>Lua</td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/rodyuzuriaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodyuzuriaga/Get-full-version-of-StarUML-7.0.0-Pro-Remove-Watermark"><b>rodyuzuriaga/Get-full-version-of-StarUML-7.0.0-Pro-Remove-Watermark</b></a><br><sub>StarUML Full License &amp; Exporting Diagrams in High Resolution</sub></td>
-<td align="right"><b>327</b></td>
+<td align="right"><b>326</b></td>
 <td align="right">31</td>
 <td>JavaScript</td>
 </tr>
@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><img src="https://github.com/romellfudi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romellfudi/VoIpUSSD"><b>romellfudi/VoIpUSSD</b></a><br><sub>:octocat: 📞 IMEI (USSD) Library in Android Devices by &#64;romellfudi</sub></td>
 <td align="right"><b>196</b></td>
-<td align="right">115</td>
+<td align="right">114</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/noriaku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noriaku/FirefoxMonolite"><b>noriaku/FirefoxMonolite</b></a><br><sub>Minimal theme &amp; startpage for geek people. Monochromatic &amp; pastel colors. Keyboard centered.</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">9</td>
 <td>CSS</td>
 </tr>
@@ -750,8 +750,8 @@
 | Handlebars | 2 | █▏ | 1.3k | #21 <a href="https://github.com/godofredoninja/simply">godofredoninja/simply</a> |
 | C# | 2 | █▏ | 914 | #19 <a href="https://github.com/PieroCastillo/Aura.UI">PieroCastillo/Aura.UI</a> |
 | Vala | 1 | ▌ | 5.8k | #2 <a href="https://github.com/alainm23/planify">alainm23/planify</a> |
-| Blade | 1 | ▌ | 378 | #41 <a href="https://github.com/aleckrh/laravel-sb-admin-2">aleckrh/laravel-sb-admin-2</a> |
-| Lua | 1 | ▌ | 363 | #42 <a href="https://github.com/CoreyKaylor/diffbandit.nvim">CoreyKaylor/diffbandit.nvim</a> |
+| Blade | 1 | ▌ | 377 | #41 <a href="https://github.com/aleckrh/laravel-sb-admin-2">aleckrh/laravel-sb-admin-2</a> |
+| Lua | 1 | ▌ | 364 | #42 <a href="https://github.com/CoreyKaylor/diffbandit.nvim">CoreyKaylor/diffbandit.nvim</a> |
 | Emacs Lisp | 1 | ▌ | 356 | #43 <a href="https://github.com/emacs-pe/docker-tramp.el">emacs-pe/docker-tramp.el</a> |
 | Ruby | 1 | ▌ | 326 | #46 <a href="https://github.com/continuum/active_importer">continuum/active&#95;importer</a> |
 | Pascal | 1 | ▌ | 264 | #53 <a href="https://github.com/elbereth/DragonUnPACKer">elbereth/DragonUnPACKer</a> |
@@ -766,7 +766,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 139 stars; 150 attributed candidates are tracked.
-- 143 multi-repository owners are queued for expansion.
+- 141 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/barnamenevisi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barnamenevisi/free-resources"><b>barnamenevisi/free-resources</b></a><br><sub>آرشیو منابع رایگان آموزش برنامه نویسی به زبان فارسی ( هر کسی باید بتونه برنامه نویسی رو یاد بگیره، مهم نیست پول داره یا…</sub></td>
-<td align="right"><b>1,303</b></td>
+<td align="right"><b>1,306</b></td>
 <td align="right">116</td>
 <td>—</td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/HirbodBehnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HirbodBehnam/MTProtoProxyInstaller"><b>HirbodBehnam/MTProtoProxyInstaller</b></a><br><sub>One-click script to install MTProto Proxy server on CentOS, Ubuntu and Debian</sub></td>
-<td align="right"><b>1,214</b></td>
+<td align="right"><b>1,213</b></td>
 <td align="right">221</td>
 <td>Shell</td>
 </tr>
@@ -138,14 +138,14 @@
 <td align="right">17</td>
 <td><img src="https://github.com/FDX100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FDX100/Auto_Tor_IP_changer"><b>FDX100/Auto&#95;Tor&#95;IP&#95;changer</b></a><br><sub>change your Ip address automatically This tool based on tor project</sub></td>
 <td align="right"><b>1,188</b></td>
-<td align="right">306</td>
+<td align="right">307</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/0xRadikal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xRadikal/Free-v2ray-Configs"><b>0xRadikal/Free-v2ray-Configs</b></a><br><sub>🔒 Free V2Ray configs auto-updated every 15m &#124; VLESS, VMess, Trojan, Shadowsocks, Hysteria2, Reality &#124; subscription lin…</sub></td>
-<td align="right"><b>990</b></td>
-<td align="right">72</td>
+<td align="right"><b>999</b></td>
+<td align="right">73</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/artart222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artart222/CodeArt"><b>artart222/CodeArt</b></a><br><sub>A complete Neovim IDE you clone and configure from one settings file: 29 language packs (LSP, formatter, debugger, test…</sub></td>
-<td align="right"><b>904</b></td>
+<td align="right"><b>905</b></td>
 <td align="right">33</td>
 <td>Lua</td>
 </tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/bkhezry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bkhezry/weather"><b>bkhezry/weather</b></a><br><sub>⛈ Weather app with OpenWeatherMap API</sub></td>
 <td align="right"><b>544</b></td>
-<td align="right">197</td>
+<td align="right">198</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -375,14 +375,14 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/tconfig"><b>ircfspace/tconfig</b></a><br><sub>Free V2RAY Proxy List</sub></td>
-<td align="right"><b>537</b></td>
-<td align="right">154</td>
+<td align="right"><b>539</b></td>
+<td align="right">155</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/AhmadRafiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadRafiee/DevOps_Certification"><b>AhmadRafiee/DevOps&#95;Certification</b></a><br><sub>A comprehensive repository for mastering DevOps skills and tools. Explore topics like Docker, Kubernetes, Ansible, Terr…</sub></td>
-<td align="right"><b>527</b></td>
+<td align="right"><b>529</b></td>
 <td align="right">137</td>
 <td>Shell</td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/warpkey"><b>ircfspace/warpkey</b></a> <sub>archived</sub><br><sub>WARP+ Keys Collector</sub></td>
-<td align="right"><b>492</b></td>
+<td align="right"><b>491</b></td>
 <td align="right">122</td>
 <td>PHP</td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/binafy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binafy/laravel-cart"><b>binafy/laravel-cart</b></a><br><sub>Laravel Cart is a customizable package for adding shopping cart functionality to Laravel applications</sub></td>
-<td align="right"><b>409</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">19</td>
 <td>PHP</td>
 </tr>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/fragment"><b>ircfspace/fragment</b></a><br><sub>توسط ابزار فرگمنت میتونین دامنههای مردهتون رو مجدد زنده کنید! / Using the Fragment tool, you can revive your dead domai…</sub></td>
-<td align="right"><b>401</b></td>
+<td align="right"><b>402</b></td>
 <td align="right">48</td>
 <td>JavaScript</td>
 </tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/mthri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mthri/dfp-persian"><b>mthri/dfp-persian</b></a><br><sub>ترجمه آزاد کتاب Django for Professionals</sub></td>
-<td align="right"><b>398</b></td>
+<td align="right"><b>399</b></td>
 <td align="right">90</td>
 <td>Markdown</td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/mjnaderi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mjnaderi/Sharif-Judge"><b>mjnaderi/Sharif-Judge</b></a><br><sub>A free and open source online judge system for programming courses</sub></td>
-<td align="right"><b>395</b></td>
+<td align="right"><b>394</b></td>
 <td align="right">156</td>
 <td>PHP</td>
 </tr>
@@ -621,13 +621,13 @@
 <td align="right">86</td>
 <td><img src="https://github.com/erfjab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erfjab/Backuper"><b>erfjab/Backuper</b></a><br><sub>Backuper is an automated backup script with full customization options.</sub></td>
 <td align="right"><b>386</b></td>
-<td align="right">81</td>
+<td align="right">80</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/ALIILAPRO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ALIILAPRO/v2rayNG-Config"><b>ALIILAPRO/v2rayNG-Config</b></a><br><sub>Get new and fast config for bypassing net.</sub></td>
-<td align="right"><b>381</b></td>
+<td align="right"><b>382</b></td>
 <td align="right">53</td>
 <td>HTML</td>
 </tr>
@@ -670,7 +670,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/opiran-club.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opiran-club/VPS-Optimizer"><b>opiran-club/VPS-Optimizer</b></a><br><sub>Linux Optimizer One-click bash script , swap maker and bbr tcp congestion control , xanmod kernel and bbrv3</sub></td>
 <td align="right"><b>366</b></td>
-<td align="right">95</td>
+<td align="right">94</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -704,23 +704,23 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/kavaan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kavaan/awesome-clean-code-projects-across-languages-and-framework"><b>kavaan/awesome-clean-code-projects-across-languages-and-framework</b></a><br><sub>Explore a curated list of awesome clean code projects across various programming languages and frameworks. Perfect for…</sub></td>
-<td align="right"><b>355</b></td>
+<td align="right"><b>354</b></td>
 <td align="right">70</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/teleMirror"><b>ircfspace/teleMirror</b></a><br><sub>A simple desktop client for viewing Telegram channels, specifically designed for complex filtering environments like Ir…</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">60</td>
+<td align="right"><b>354</b></td>
+<td align="right">59</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/ghost1372.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghost1372/DevWinUI"><b>ghost1372/DevWinUI</b></a><br><sub>DevWinUI is a collection of useful classes, controls, styles, and codes for WinUI 3. Create a WinUI app in less than a…</sub></td>
-<td align="right"><b>351</b></td>
-<td align="right">37</td>
-<td>C#</td>
+<td><img src="https://github.com/Hameds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hameds/IranCountryDivisions"><b>Hameds/IranCountryDivisions</b></a><br><sub>کلیه تقسیمات کشوری ایران تا سطح آبادی بر اساس اطلاعات مرکز آمار ایران تا پایان سال ۱۴۰۴</sub></td>
+<td align="right"><b>352</b></td>
+<td align="right">23</td>
+<td>TSQL</td>
 </tr>
 </tbody>
 </table>
@@ -728,12 +728,12 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by Python (15 repositories)</summary>
+<summary><b>21 languages</b> — led by Python (15 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 15 | ████████ | 26k | #2 <a href="https://github.com/MatrixTM/MHDDoS">MatrixTM/MHDDoS</a> |
-| C# | 12 | ██████▍ | 9.0k | #8 <a href="https://github.com/bezzad/Downloader">bezzad/Downloader</a> |
+| C# | 11 | █████▉ | 8.7k | #8 <a href="https://github.com/bezzad/Downloader">bezzad/Downloader</a> |
 | JavaScript | 10 | █████▍ | 8.6k | #5 <a href="https://github.com/IRNova/NovaWorker">IRNova/NovaWorker</a> |
 | PHP | 9 | ████▊ | 5.0k | #21 <a href="https://github.com/shetabit/payment">shetabit/payment</a> |
 | No language detected | 8 | ████▎ | 19k | #3 <a href="https://github.com/rzashakeri/beautify-github-profile">rzashakeri/beautify-github-profile</a> |
@@ -747,11 +747,12 @@
 | Dart | 2 | █▏ | 980 | #53 <a href="https://github.com/Ali-Azmoud/flutter_xlider">Ali-Azmoud/flutter&#95;xlider</a> |
 | PowerShell | 2 | █▏ | 960 | #47 <a href="https://github.com/B3hnamR/PsiphonOverMITM">B3hnamR/PsiphonOverMITM</a> |
 | C | 1 | ▌ | 1.3k | #15 <a href="https://github.com/KaisenAmin/c_std">KaisenAmin/c&#95;std</a> |
-| Lua | 1 | ▌ | 904 | #24 <a href="https://github.com/artart222/CodeArt">artart222/CodeArt</a> |
+| Lua | 1 | ▌ | 905 | #24 <a href="https://github.com/artart222/CodeArt">artart222/CodeArt</a> |
 | Rust | 1 | ▌ | 486 | #60 <a href="https://github.com/hkalbasi/zngur">hkalbasi/zngur</a> |
 | QML | 1 | ▌ | 432 | #74 <a href="https://github.com/saeedmasoudie/pywarp">saeedmasoudie/pywarp</a> |
 | GDScript | 1 | ▌ | 431 | #75 <a href="https://github.com/maktoobgar/scene_manager">maktoobgar/scene&#95;manager</a> |
-| Markdown | 1 | ▌ | 398 | #83 <a href="https://github.com/mthri/dfp-persian">mthri/dfp-persian</a> |
+| Markdown | 1 | ▌ | 399 | #83 <a href="https://github.com/mthri/dfp-persian">mthri/dfp-persian</a> |
+| TSQL | 1 | ▌ | 352 | #100 <a href="https://github.com/Hameds/IranCountryDivisions">Hameds/IranCountryDivisions</a> |
 
 </details>
 
@@ -760,8 +761,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 351 stars; 150 attributed candidates are tracked.
-- 135 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 352 stars; 150 attributed candidates are tracked.
+- 125 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

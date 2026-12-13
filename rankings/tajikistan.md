@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TJ.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/shukkkur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shukkkur/VolleyVision"><b>shukkkur/VolleyVision</b></a><br><sub>Applying Deep Learning Approaches to Volleyball Data</sub></td>
-<td align="right"><b>342</b></td>
+<td align="right"><b>343</b></td>
 <td align="right">59</td>
 <td>Python</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Go | 19 | ████████ | 109 | #10 <a href="https://github.com/icoder-new/goBomber">icoder-new/goBomber</a> |
 | JavaScript | 18 | ███████▋ | 144 | #5 <a href="https://github.com/n1k02/three-js-projects">n1k02/three-js-projects</a> |
-| Python | 16 | ██████▊ | 442 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
+| Python | 16 | ██████▊ | 443 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
 | C# | 12 | █████ | 130 | #2 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
 | PHP | 7 | ███ | 98 | #3 <a href="https://github.com/bakhtiyor/leetcode-challenge">bakhtiyor/leetcode-challenge</a> |
 | No language detected | 7 | ███ | 31 | #16 <a href="https://github.com/RahimovAbdurahmon/RahimovAbdurahmon">RahimovAbdurahmon/RahimovAbdurahmon</a> |

@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/mugnavo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mugnavo/cove"><b>mugnavo/cove</b></a><br><sub>The Cove Stack: 🏝️ minimal TanStack Start template with Vite+, Better Auth, Drizzle ORM, shadcn/ui</sub></td>
-<td align="right"><b>1,411</b></td>
+<td align="right"><b>1,412</b></td>
 <td align="right">95</td>
 <td>TypeScript</td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/nextacular.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextacular/nextacular"><b>nextacular/nextacular</b></a><br><sub>An open-source starter kit that will help you build full-stack multi-tenant SaaS platforms efficiently and help you foc…</sub></td>
-<td align="right"><b>1,398</b></td>
+<td align="right"><b>1,399</b></td>
 <td align="right">245</td>
 <td>TypeScript</td>
 </tr>
@@ -228,8 +228,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/markterence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markterence/discord-quest-completer"><b>markterence/discord-quest-completer</b></a><br><sub>A Windows desktop application to complete quests on Discord without installing the full actual games.</sub></td>
-<td align="right"><b>1,026</b></td>
-<td align="right">100</td>
+<td align="right"><b>1,035</b></td>
+<td align="right">101</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/baudm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baudm/parseq"><b>baudm/parseq</b></a><br><sub>Scene Text Recognition with Permuted Autoregressive Sequence Models (ECCV 2022)</sub></td>
-<td align="right"><b>755</b></td>
+<td align="right"><b>754</b></td>
 <td align="right">162</td>
 <td>Python</td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/FN-FAL113.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FN-FAL113/cs2-server-picker"><b>FN-FAL113/cs2-server-picker</b></a><br><sub>A portable and lightweight server picker windows app for Counter Strike 2 or even Deadlock! (Legacy)</sub></td>
-<td align="right"><b>629</b></td>
+<td align="right"><b>630</b></td>
 <td align="right">31</td>
 <td>Visual Basic .NET</td>
 </tr>
@@ -445,8 +445,8 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/alvincrisuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvincrisuy/clashX"><b>alvincrisuy/clashX</b></a><br><sub>A rule based shadowsocks proxy with GUI for Mac base on clash.</sub></td>
-<td align="right"><b>601</b></td>
-<td align="right">4,680</td>
+<td align="right"><b>600</b></td>
+<td align="right">4,678</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a> <sub>archived</sub><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
+<td align="right"><b>490</b></td>
+<td align="right">83</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/WisdomSky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WisdomSky/Cloudflared-web"><b>WisdomSky/Cloudflared-web</b></a><br><sub>Cloudflared-web is a docker image that packages both cloudflared cli and a simple Web UI to easily start or stop remote…</sub></td>
 <td align="right"><b>485</b></td>
 <td align="right">53</td>
 <td>Vue</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a> <sub>archived</sub><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
-<td align="right"><b>480</b></td>
-<td align="right">81</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -627,8 +627,8 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/AlizerUncaged.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlizerUncaged/desktop-waifu"><b>AlizerUncaged/desktop-waifu</b></a><br><sub>Desktop Waifu!</sub></td>
-<td align="right"><b>403</b></td>
-<td align="right">57</td>
+<td align="right"><b>405</b></td>
+<td align="right">58</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/icedman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icedman/dash2dock-lite"><b>icedman/dash2dock-lite</b></a><br><sub>A minimal and animated implementation of dash to dock</sub></td>
 <td align="right"><b>369</b></td>
-<td align="right">75</td>
+<td align="right">76</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/yulz008.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yulz008/GOLD_ORB"><b>yulz008/GOLD&#95;ORB</b></a><br><sub>Open Range Breakout Expert Advisor for XAUUSD (GOLD)</sub></td>
-<td align="right"><b>356</b></td>
+<td align="right"><b>358</b></td>
 <td align="right">112</td>
 <td>MQL5</td>
 </tr>
@@ -753,12 +753,12 @@
 | Astro | 1 | ▌ | 1.5k | #18 <a href="https://github.com/bryllim/workout-guide">bryllim/workout-guide</a> |
 | Shell | 1 | ▌ | 934 | #31 <a href="https://github.com/janleigh/dotfiles">janleigh/dotfiles</a> |
 | QML | 1 | ▌ | 769 | #42 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
-| Visual Basic .NET | 1 | ▌ | 629 | #58 <a href="https://github.com/FN-FAL113/cs2-server-picker">FN-FAL113/cs2-server-picker</a> |
-| Swift | 1 | ▌ | 601 | #61 <a href="https://github.com/alvincrisuy/clashX">alvincrisuy/clashX</a> |
+| Visual Basic .NET | 1 | ▌ | 630 | #58 <a href="https://github.com/FN-FAL113/cs2-server-picker">FN-FAL113/cs2-server-picker</a> |
+| Swift | 1 | ▌ | 600 | #61 <a href="https://github.com/alvincrisuy/clashX">alvincrisuy/clashX</a> |
 | Typst | 1 | ▌ | 519 | #69 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
 | Verilog | 1 | ▌ | 498 | #73 <a href="https://github.com/AngeloJacobo/UberDDR3">AngeloJacobo/UberDDR3</a> |
 | SCSS | 1 | ▌ | 363 | #99 <a href="https://github.com/jayehernandez/letra-extension">jayehernandez/letra-extension</a> |
-| MQL5 | 1 | ▌ | 356 | #100 <a href="https://github.com/yulz008/GOLD_ORB">yulz008/GOLD&#95;ORB</a> |
+| MQL5 | 1 | ▌ | 358 | #100 <a href="https://github.com/yulz008/GOLD_ORB">yulz008/GOLD&#95;ORB</a> |
 
 </details>
 
@@ -767,8 +767,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 356 stars; 150 attributed candidates are tracked.
-- 127 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 358 stars; 150 attributed candidates are tracked.
+- 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

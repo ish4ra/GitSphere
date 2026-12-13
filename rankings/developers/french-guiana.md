@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>81</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>81</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GF.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Equim-chan"><img src="https://avatars.githubusercontent.com/u/17795845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Equim-chan"><b>Equim</b></a><br><sub>&#64;Equim-chan</sub></td>
-<td align="right"><b>452</b></td>
+<td align="right"><b>451</b></td>
 <td align="right">84</td>
 <td><sub>GF(2)</sub></td>
 </tr>

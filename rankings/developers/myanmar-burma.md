@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/eimg"><img src="https://avatars.githubusercontent.com/u/339304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eimg"><b>Ei Maung</b></a><br><sub>&#64;eimg</sub></td>
-<td align="right"><b>4,408</b></td>
+<td align="right"><b>4,410</b></td>
 <td align="right">111</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/sannlynnhtun-coding"><img src="https://avatars.githubusercontent.com/u/70505132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sannlynnhtun-coding"><b>Sann Lynn Htun</b></a><br><sub>&#64;sannlynnhtun-coding</sub></td>
-<td align="right"><b>1,086</b></td>
+<td align="right"><b>1,085</b></td>
 <td align="right">462</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
@@ -798,13 +798,13 @@
 | 164 | [AyeKyawMin](https://github.com/ayekyawmin) <sub>&#64;ayekyawmin</sub> | **0** | 9 | <sub>Burma</sub> |
 | 165 | [Min Set Aung](https://github.com/minsetaung1995) <sub>&#64;minsetaung1995</sub> | **0** | 9 | <sub>Yangon,Burma</sub> |
 | 166 | [winkokohein](https://github.com/winkokohein) <sub>&#64;winkokohein</sub> | **0** | 9 | <sub>Yangon,Burma</sub> |
-| 167 | [Albert Veomas](https://github.com/albertveomas) <sub>&#64;albertveomas</sub> | **0** | 8 | <sub>Burma</sub> |
-| 168 | [Linux Pinux](https://github.com/linux-pinux12) <sub>&#64;linux-pinux12</sub> | **0** | 8 | <sub>Myanmar (Burma)</sub> |
-| 169 | [Nyi Nyi Lwin](https://github.com/NyinyiL) <sub>&#64;NyinyiL</sub> | **0** | 8 | <sub>Burma(Myanmar)</sub> |
-| 170 | [Han Htet Win](https://github.com/qweryhuin) <sub>&#64;qweryhuin</sub> | **0** | 8 | <sub>Mandalay , Myanmar(Burma)</sub> |
-| 171 | [kit](https://github.com/rejectX) <sub>&#64;rejectX</sub> | **0** | 8 | <sub>Akyab, Rakhine State, Myanmar</sub> |
-| 172 | [rustedfish](https://github.com/rustedfish) <sub>&#64;rustedfish</sub> | **0** | 8 | <sub>Burma</sub> |
-| 173 | [Paing Phyo Khant](https://github.com/x0x7F) <sub>&#64;x0x7F</sub> | **0** | 8 | <sub>Myanmar (Burma)</sub> |
+| 167 | [Paing Phyo Khant](https://github.com/x0x7F) <sub>&#64;x0x7F</sub> | **0** | 9 | <sub>Myanmar (Burma)</sub> |
+| 168 | [Albert Veomas](https://github.com/albertveomas) <sub>&#64;albertveomas</sub> | **0** | 8 | <sub>Burma</sub> |
+| 169 | [Linux Pinux](https://github.com/linux-pinux12) <sub>&#64;linux-pinux12</sub> | **0** | 8 | <sub>Myanmar (Burma)</sub> |
+| 170 | [Nyi Nyi Lwin](https://github.com/NyinyiL) <sub>&#64;NyinyiL</sub> | **0** | 8 | <sub>Burma(Myanmar)</sub> |
+| 171 | [Han Htet Win](https://github.com/qweryhuin) <sub>&#64;qweryhuin</sub> | **0** | 8 | <sub>Mandalay , Myanmar(Burma)</sub> |
+| 172 | [kit](https://github.com/rejectX) <sub>&#64;rejectX</sub> | **0** | 8 | <sub>Akyab, Rakhine State, Myanmar</sub> |
+| 173 | [rustedfish](https://github.com/rustedfish) <sub>&#64;rustedfish</sub> | **0** | 8 | <sub>Burma</sub> |
 | 174 | [Phyo Si Thu (Phyo Zay Yyar)](https://github.com/PhyoZayYyar) <sub>&#64;PhyoZayYyar</sub> | **0** | 7 | <sub>Yangon, Myanmar (Burma)</sub> |
 | 175 | [Pye Sone Aung Myint Htay](https://github.com/timoros) <sub>&#64;timoros</sub> | **0** | 7 | <sub>Pyin Oo Lwin, Mandalay Devision…</sub> |
 | 176 | [alphauser](https://github.com/alphauser93) <sub>&#64;alphauser93</sub> | **0** | 6 | <sub>Ngu Shwe War Street, No.(8) Qua…</sub> |

@@ -812,7 +812,7 @@
 | 178 | [Wu Yutong](https://github.com/Yvonne-ytwu) <sub>&#64;Yvonne-ytwu</sub> | **6** | 6 | <sub>Macau</sub> |
 | 179 | [Derek](https://github.com/vacantmemory) <sub>&#64;vacantmemory</sub> | **6** | 1 | <sub>Macao</sub> |
 | 180 | [Wyane](https://github.com/HuaienYao) <sub>&#64;HuaienYao</sub> | **5** | 138 | <sub>Macau</sub> |
-| 181 | [Yizhe Sun](https://github.com/bobsuneay) <sub>&#64;bobsuneay</sub> | **5** | 102 | <sub>MaCau</sub> |
+| 181 | [Yizhe Sun](https://github.com/bobsuneay) <sub>&#64;bobsuneay</sub> | **5** | 103 | <sub>MaCau</sub> |
 | 182 | [Antonio Cheong](https://github.com/WindoC) <sub>&#64;WindoC</sub> | **5** | 46 | <sub>Macau</sub> |
 | 183 | [YU JUNJIE](https://github.com/YuSekai) <sub>&#64;YuSekai</sub> | **5** | 39 | <sub>macao</sub> |
 | 184 | [Dijkleger](https://github.com/dijkleger) <sub>&#64;dijkleger</sub> | **5** | 36 | <sub>Macao</sub> |

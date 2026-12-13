@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/alexeyw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexeyw/lot-map"><b>alexeyw/lot-map</b></a><br><sub>Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks,…</sub></td>
-<td align="right"><b>1,286</b></td>
-<td align="right">138</td>
+<td align="right"><b>1,293</b></td>
+<td align="right">141</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/chevereto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chevereto/chevereto"><b>chevereto/chevereto</b></a><br><sub>The mature, battle-tested, high-end, OG self-hosted image and video hosting solution trusted since 2007. Build your own…</sub></td>
-<td align="right"><b>1,024</b></td>
+<td align="right"><b>1,025</b></td>
 <td align="right">91</td>
 <td>PHP</td>
 </tr>
@@ -284,8 +284,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/darkxex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkxex/ProsperoStore"><b>darkxex/ProsperoStore</b></a><br><sub>Native PS5 app store for the homebrew catalog at ProsperoStore.net (title PPSA99000) https://discord.gg/Drx8tsqq3B</sub></td>
-<td align="right"><b>622</b></td>
-<td align="right">34</td>
+<td align="right"><b>629</b></td>
+<td align="right">35</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/DarkGhostHunter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DarkGhostHunter/Larapass"><b>DarkGhostHunter/Larapass</b></a> <sub>archived</sub><br><sub>Authenticate users with just their device, fingerprint or biometric data. Goodbye passwords!</sub></td>
-<td align="right"><b>581</b></td>
+<td align="right"><b>580</b></td>
 <td align="right">64</td>
 <td>PHP</td>
 </tr>
@@ -536,23 +536,23 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/Laragear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laragear/TwoFactor"><b>Laragear/TwoFactor</b></a><br><sub>Two-Factor Authentication for all your users out-of-the-box.</sub></td>
-<td align="right"><b>341</b></td>
+<td align="right"><b>340</b></td>
 <td align="right">24</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/misobadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misobadev/neostation-frontend"><b>misobadev/neostation-frontend</b></a><br><sub>The Multiplatform Emulation Frontend.</sub></td>
+<td align="right"><b>338</b></td>
+<td align="right">58</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/coyarzun89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coyarzun89/FabTransitionActivity"><b>coyarzun89/FabTransitionActivity</b></a><br><sub>Example of fab animation</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">57</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/misobadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misobadev/neostation-frontend"><b>misobadev/neostation-frontend</b></a><br><sub>The Multiplatform Emulation Frontend.</sub></td>
-<td align="right"><b>334</b></td>
-<td align="right">57</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -564,23 +564,23 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/jgpavez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jgpavez/LSTM---Stock-prediction"><b>jgpavez/LSTM---Stock-prediction</b></a><br><sub>A long term short term memory recurrent neural network to predict forex data time series</sub></td>
-<td align="right"><b>311</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">151</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/grisuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grisuno/LazyOwn"><b>grisuno/LazyOwn</b></a><br><sub>837 CLI commands. Multi-operator C2. 153 MCP tools for AI agents. The First OSS C2 with Linux native c BOF support + bu…</sub></td>
-<td align="right"><b>310</b></td>
-<td align="right">67</td>
-<td>Python</td>
+<td><img src="https://github.com/maria-rcks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maria-rcks/dinorip"><b>maria-rcks/dinorip</b></a><br><sub>Free &amp; Open Source Texture Ripper</sub></td>
+<td align="right"><b>311</b></td>
+<td align="right">11</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/maria-rcks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maria-rcks/dinorip"><b>maria-rcks/dinorip</b></a><br><sub>Free &amp; Open Source Texture Ripper</sub></td>
+<td><img src="https://github.com/grisuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grisuno/LazyOwn"><b>grisuno/LazyOwn</b></a><br><sub>1101 CLI commands. Multi-operator C2. 838 MCP tools for AI agents. The First OSS C2 with Linux native c BOF support + b…</sub></td>
 <td align="right"><b>310</b></td>
-<td align="right">11</td>
-<td>TypeScript</td>
+<td align="right">68</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -753,7 +753,7 @@
 | CoffeeScript | 1 | ▋ | 426 | #55 <a href="https://github.com/slara/generator-reveal">slara/generator-reveal</a> |
 | Lua | 1 | ▋ | 353 | #68 <a href="https://github.com/oxfist/night-owl.nvim">oxfist/night-owl.nvim</a> |
 | Vue | 1 | ▋ | 343 | #72 <a href="https://github.com/felipeleivav/yboard">felipeleivav/yboard</a> |
-| Dart | 1 | ▋ | 334 | #76 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |
+| Dart | 1 | ▋ | 338 | #75 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |
 | Shell | 1 | ▋ | 291 | #85 <a href="https://github.com/diegoulloao/ioquake3-mac-install">diegoulloao/ioquake3-mac-install</a> |
 | TeX | 1 | ▋ | 272 | #94 <a href="https://github.com/dccuchile/CC6205">dccuchile/CC6205</a> |
 
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 259 stars; 150 attributed candidates are tracked.
-- 132 multi-repository owners are queued for expansion.
+- 123 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

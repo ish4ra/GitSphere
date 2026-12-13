@@ -35,12 +35,12 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/realmeylisdev"><img src="https://avatars.githubusercontent.com/u/53417906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/realmeylisdev"><b>Meylis</b></a><br><sub>&#64;realmeylisdev · 71 followers</sub></td>
-<td align="right"><b>5,626</b></td>
-<td align="right">1,948</td>
-<td align="right">1,421</td>
-<td align="right">1,194</td>
-<td align="right">991</td>
+<td><a href="https://github.com/realmeylisdev"><img src="https://avatars.githubusercontent.com/u/53417906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/realmeylisdev"><b>Meylis</b></a><br><sub>&#64;realmeylisdev · 70 followers</sub></td>
+<td align="right"><b>5,956</b></td>
+<td align="right">2,071</td>
+<td align="right">1,459</td>
+<td align="right">1,338</td>
+<td align="right">1,018</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -956,7 +956,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,421** | #2 |
+| 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,459** | #2 |
 | 🥈 | [Merdan Jumamyradov &#124; fihdeveloper](https://github.com/fihdeveloper) <sub>&#64;fihdeveloper</sub> | **358** | #3 |
 | 🥉 | [Mekan Baymyradov](https://github.com/mekanbaymyradov) <sub>&#64;mekanbaymyradov</sub> | **84** | #9 |
 | 4 | [Yusup](https://github.com/yusup-rd) <sub>&#64;yusup-rd</sub> | **72** | #4 |
@@ -974,7 +974,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,194** | #2 |
+| 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,338** | #2 |
 | 🥈 | [Gadam Jumayev](https://github.com/hypergadam) <sub>&#64;hypergadam</sub> | **6** | #25 |
 | 🥉 | [Merdan Jumamyradov &#124; fihdeveloper](https://github.com/fihdeveloper) <sub>&#64;fihdeveloper</sub> | **2** | #3 |
 | 4 | [Erkin Ovlyagulyyev](https://github.com/erknvl) <sub>&#64;erknvl</sub> | **2** | #44 |
@@ -988,7 +988,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **991** | #2 |
+| 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,018** | #2 |
 | 🥈 | [Merdan Jumamyradov &#124; fihdeveloper](https://github.com/fihdeveloper) <sub>&#64;fihdeveloper</sub> | **220** | #3 |
 | 🥉 | [Aky](https://github.com/Akmyrat03) <sub>&#64;Akmyrat03</sub> | **102** | #24 |
 | 4 | [Kerim](https://github.com/Kerim002) <sub>&#64;Kerim002</sub> | **25** | #29 |

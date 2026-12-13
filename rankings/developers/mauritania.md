@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/ErgeibiMed"><img src="https://avatars.githubusercontent.com/u/143260950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErgeibiMed"><b>ErgeibiMed</b></a><br><sub>&#64;ErgeibiMed</sub></td>
-<td align="right"><b>46</b></td>
+<td align="right"><b>45</b></td>
 <td align="right">10</td>
 <td><sub>Nouakchott - Mauritanie</sub></td>
 </tr>
@@ -823,8 +823,8 @@
 | 189 | [Mohamed abderrahmane](https://github.com/Lenouveau1234) <sub>&#64;Lenouveau1234</sub> | **1** | 15 | <sub>mauritania</sub> |
 | 190 | [Djibril](https://github.com/DjibrilFaal) <sub>&#64;DjibrilFaal</sub> | **1** | 13 | <sub>Mauritania</sub> |
 | 191 | [Adama abdu camara](https://github.com/adamabdu) <sub>&#64;adamabdu</sub> | **1** | 12 | <sub>Mauritania</sub> |
-| 192 | [eyde brahim](https://github.com/eydebrahim) <sub>&#64;eydebrahim</sub> | **1** | 12 | <sub>mauritania</sub> |
-| 193 | [Cheikh](https://github.com/Cheikh-kh) <sub>&#64;Cheikh-kh</sub> | **1** | 11 | <sub>Mauritania/Nouakchott</sub> |
+| 192 | [Cheikh](https://github.com/Cheikh-kh) <sub>&#64;Cheikh-kh</sub> | **1** | 12 | <sub>Mauritania/Nouakchott</sub> |
+| 193 | [eyde brahim](https://github.com/eydebrahim) <sub>&#64;eydebrahim</sub> | **1** | 12 | <sub>mauritania</sub> |
 | 194 | [Abdelkader](https://github.com/Abd3lk4d3r) <sub>&#64;Abd3lk4d3r</sub> | **1** | 10 | <sub>Mauritania</sub> |
 | 195 | [mohamed Elmocktar](https://github.com/mdk645) <sub>&#64;mdk645</sub> | **1** | 10 | <sub>Nouakchott, Mauritania</sub> |
 | 196 | [Mohamed El Moctarval](https://github.com/MouhamedMoukhtarval) <sub>&#64;MouhamedMoukhtarval</sub> | **1** | 10 | <sub>Mauritania</sub> |

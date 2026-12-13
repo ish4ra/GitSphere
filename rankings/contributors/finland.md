@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;235k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;236k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FI.json">JSON</a>
 
 </div>
 
@@ -117,15 +117,15 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/datakurre"><img src="https://avatars.githubusercontent.com/u/160447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datakurre"><b>Asko Soukka</b></a><br><sub>&#64;datakurre · 161 followers</sub></td>
-<td align="right"><b>4,775</b></td>
-<td align="right">4,220</td>
-<td align="right">231</td>
+<td align="right"><b>5,073</b></td>
+<td align="right">4,506</td>
+<td align="right">242</td>
 <td align="right">12</td>
 <td align="right">280</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/tulir"><img src="https://avatars.githubusercontent.com/u/4224639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tulir"><b>Tulir Asokan</b></a><br><sub>&#64;tulir · 1,232 followers</sub></td>
+<td><a href="https://github.com/tulir"><img src="https://avatars.githubusercontent.com/u/4224639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tulir"><b>Tulir Asokan</b></a><br><sub>&#64;tulir · 1,233 followers</sub></td>
 <td align="right"><b>4,678</b></td>
 <td align="right">3,499</td>
 <td align="right">132</td>
@@ -153,11 +153,11 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Artur-"><img src="https://avatars.githubusercontent.com/u/260340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Artur-"><b>Artur Signell</b></a><br><sub>&#64;Artur- · 187 followers</sub></td>
-<td align="right"><b>3,807</b></td>
-<td align="right">1,397</td>
-<td align="right">1,029</td>
-<td align="right">1,293</td>
-<td align="right">66</td>
+<td align="right"><b>4,240</b></td>
+<td align="right">1,422</td>
+<td align="right">1,001</td>
+<td align="right">1,728</td>
+<td align="right">67</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/skx"><img src="https://avatars.githubusercontent.com/u/735291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skx"><b>Steve Kemp</b></a><br><sub>&#64;skx · 505 followers</sub></td>
+<td><a href="https://github.com/skx"><img src="https://avatars.githubusercontent.com/u/735291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skx"><b>Steve Kemp</b></a><br><sub>&#64;skx · 504 followers</sub></td>
 <td align="right"><b>2,728</b></td>
 <td align="right">2,077</td>
 <td align="right">375</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/kijai"><img src="https://avatars.githubusercontent.com/u/40791699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kijai"><b>Jukka Seppänen</b></a><br><sub>&#64;kijai · 6,820 followers</sub></td>
+<td><a href="https://github.com/kijai"><img src="https://avatars.githubusercontent.com/u/40791699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kijai"><b>Jukka Seppänen</b></a><br><sub>&#64;kijai · 6,821 followers</sub></td>
 <td align="right"><b>1,343</b></td>
 <td align="right">1,056</td>
 <td align="right">215</td>
@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/arielsalminen"><img src="https://avatars.githubusercontent.com/u/671836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arielsalminen"><b>Ariel Salminen</b></a><br><sub>&#64;arielsalminen · 1,098 followers</sub></td>
+<td><a href="https://github.com/arielsalminen"><img src="https://avatars.githubusercontent.com/u/671836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arielsalminen"><b>Ariel Salminen</b></a><br><sub>&#64;arielsalminen · 1,097 followers</sub></td>
 <td align="right"><b>1,041</b></td>
 <td align="right">1,023</td>
 <td align="right">4</td>
@@ -1022,7 +1022,7 @@
 | 🥈 | [Hugo van Kemenade](https://github.com/hugovk) <sub>&#64;hugovk</sub> | **1,270** | #10 |
 | 🥉 | [Lars Eggert](https://github.com/larseggert) <sub>&#64;larseggert</sub> | **1,199** | #14 |
 | 4 | [Juan Antonio Osorio](https://github.com/JAORMX) <sub>&#64;JAORMX</sub> | **1,079** | #8 |
-| 5 | [Artur Signell](https://github.com/Artur-) <sub>&#64;Artur-</sub> | **1,029** | #15 |
+| 5 | [Artur Signell](https://github.com/Artur-) <sub>&#64;Artur-</sub> | **1,001** | #15 |
 | 6 | [Lari Hotari](https://github.com/lhotari) <sub>&#64;lhotari</sub> | **910** | #16 |
 | 7 | [Brylie](https://github.com/brylie) <sub>&#64;brylie</sub> | **856** | #13 |
 | 8 | [Ville Skyttä](https://github.com/scop) <sub>&#64;scop</sub> | **669** | #27 |
@@ -1037,8 +1037,8 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Juan Antonio Osorio](https://github.com/JAORMX) <sub>&#64;JAORMX</sub> | **2,050** | #8 |
-| 🥈 | [Jussi Kukkonen](https://github.com/jku) <sub>&#64;jku</sub> | **1,432** | #19 |
-| 🥉 | [Artur Signell](https://github.com/Artur-) <sub>&#64;Artur-</sub> | **1,293** | #15 |
+| 🥈 | [Artur Signell](https://github.com/Artur-) <sub>&#64;Artur-</sub> | **1,728** | #15 |
+| 🥉 | [Jussi Kukkonen](https://github.com/jku) <sub>&#64;jku</sub> | **1,432** | #19 |
 | 4 | [Lari Hotari](https://github.com/lhotari) <sub>&#64;lhotari</sub> | **1,113** | #16 |
 | 5 | [Hugo van Kemenade](https://github.com/hugovk) <sub>&#64;hugovk</sub> | **1,110** | #10 |
 | 6 | [Tulir Asokan](https://github.com/tulir) <sub>&#64;tulir</sub> | **1,023** | #12 |
@@ -1071,7 +1071,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 177 of 1,343 discovered developers (1,166 awaiting measurement).
+- **Measured:** 177 of 1,339 discovered developers (1,162 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 176 in round 1.

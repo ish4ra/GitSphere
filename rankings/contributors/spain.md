@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/GeiserX"><img src="https://avatars.githubusercontent.com/u/9169332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeiserX"><b>Sergio Fernández</b></a><br><sub>&#64;GeiserX · 154 followers</sub></td>
+<td><a href="https://github.com/GeiserX"><img src="https://avatars.githubusercontent.com/u/9169332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeiserX"><b>Sergio Fernández</b></a><br><sub>&#64;GeiserX · 153 followers</sub></td>
 <td align="right"><b>27,869</b></td>
 <td align="right">22,061</td>
 <td align="right">4,218</td>
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/wout"><img src="https://avatars.githubusercontent.com/u/107324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wout"><b>Wout</b></a><br><sub>&#64;wout · 298 followers</sub></td>
+<td><a href="https://github.com/wout"><img src="https://avatars.githubusercontent.com/u/107324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wout"><b>Wout</b></a><br><sub>&#64;wout · 297 followers</sub></td>
 <td align="right"><b>15,937</b></td>
 <td align="right">15,885</td>
 <td align="right">25</td>
@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/nucliweb"><img src="https://avatars.githubusercontent.com/u/1307927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nucliweb"><b>Joan León</b></a><br><sub>&#64;nucliweb · 1,423 followers</sub></td>
+<td><a href="https://github.com/nucliweb"><img src="https://avatars.githubusercontent.com/u/1307927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nucliweb"><b>Joan León</b></a><br><sub>&#64;nucliweb · 1,429 followers</sub></td>
 <td align="right"><b>2,586</b></td>
 <td align="right">1,853</td>
 <td align="right">563</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/tomayac"><img src="https://avatars.githubusercontent.com/u/145676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomayac"><b>Thomas Steiner</b></a><br><sub>&#64;tomayac · 2,040 followers</sub></td>
+<td><a href="https://github.com/tomayac"><img src="https://avatars.githubusercontent.com/u/145676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomayac"><b>Thomas Steiner</b></a><br><sub>&#64;tomayac · 2,039 followers</sub></td>
 <td align="right"><b>2,280</b></td>
 <td align="right">1,662</td>
 <td align="right">305</td>
@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/UlisesGascon"><img src="https://avatars.githubusercontent.com/u/5110813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UlisesGascon"><b>Ulises Gascón</b></a><br><sub>&#64;UlisesGascon · 1,809 followers</sub></td>
+<td><a href="https://github.com/UlisesGascon"><img src="https://avatars.githubusercontent.com/u/5110813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UlisesGascon"><b>Ulises Gascón</b></a><br><sub>&#64;UlisesGascon · 1,810 followers</sub></td>
 <td align="right"><b>1,894</b></td>
 <td align="right">489</td>
 <td align="right">262</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/astrojuanlu"><img src="https://avatars.githubusercontent.com/u/316517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astrojuanlu"><b>Juan Luis Cano Rodríguez</b></a><br><sub>&#64;astrojuanlu · 1,438 followers</sub></td>
+<td><a href="https://github.com/astrojuanlu"><img src="https://avatars.githubusercontent.com/u/316517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astrojuanlu"><b>Juan Luis Cano Rodríguez</b></a><br><sub>&#64;astrojuanlu · 1,440 followers</sub></td>
 <td align="right"><b>1,749</b></td>
 <td align="right">655</td>
 <td align="right">334</td>
@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/NghiaTranUIT"><img src="https://avatars.githubusercontent.com/u/5878421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NghiaTranUIT"><b>Noah Tran</b></a><br><sub>&#64;NghiaTranUIT · 1,546 followers</sub></td>
+<td><a href="https://github.com/NghiaTranUIT"><img src="https://avatars.githubusercontent.com/u/5878421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NghiaTranUIT"><b>Noah Tran</b></a><br><sub>&#64;NghiaTranUIT · 1,545 followers</sub></td>
 <td align="right"><b>1,319</b></td>
 <td align="right">963</td>
 <td align="right">164</td>
@@ -710,7 +710,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/ajsb85"><img src="https://avatars.githubusercontent.com/u/663460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajsb85"><b>Alexander Salas Bastidas</b></a><br><sub>&#64;ajsb85 · 1,232 followers</sub></td>
+<td><a href="https://github.com/ajsb85"><img src="https://avatars.githubusercontent.com/u/663460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajsb85"><b>Alexander Salas Bastidas</b></a><br><sub>&#64;ajsb85 · 1,231 followers</sub></td>
 <td align="right"><b>636</b></td>
 <td align="right">622</td>
 <td align="right">6</td>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/brunojppb"><img src="https://avatars.githubusercontent.com/u/2049560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brunojppb"><b>Bruno Paulino</b></a><br><sub>&#64;brunojppb · 310 followers</sub></td>
+<td><a href="https://github.com/brunojppb"><img src="https://avatars.githubusercontent.com/u/2049560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brunojppb"><b>Bruno Paulino</b></a><br><sub>&#64;brunojppb · 309 followers</sub></td>
 <td align="right"><b>424</b></td>
 <td align="right">248</td>
 <td align="right">118</td>
@@ -845,7 +845,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/mondeja"><img src="https://avatars.githubusercontent.com/u/23049315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mondeja"><b>Álvaro Mondéjar Rubio</b></a><br><sub>&#64;mondeja · 141 followers</sub></td>
+<td><a href="https://github.com/mondeja"><img src="https://avatars.githubusercontent.com/u/23049315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mondeja"><b>Álvaro Mondéjar Rubio</b></a><br><sub>&#64;mondeja · 140 followers</sub></td>
 <td align="right"><b>302</b></td>
 <td align="right">140</td>
 <td align="right">88</td>

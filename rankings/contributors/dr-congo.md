@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>157</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>157</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CD.json">JSON</a>
 
 </div>
 
@@ -827,21 +827,21 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/bilwifi"><img src="https://avatars.githubusercontent.com/u/49889788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bilwifi"><b>Peniel DIALUNDAMA</b></a><br><sub>&#64;bilwifi · 32 followers</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">26</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/GloireIrenge"><img src="https://avatars.githubusercontent.com/u/37586807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GloireIrenge"><b>Gloire Mufungizi</b></a><br><sub>&#64;GloireIrenge · 36 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">33</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/bilwifi"><img src="https://avatars.githubusercontent.com/u/49889788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bilwifi"><b>Peniel DIALUNDAMA</b></a><br><sub>&#64;bilwifi · 32 followers</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">26</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">92</td>

@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/nvk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvk/sketch-ios"><b>nvk/sketch-ios</b></a><br><sub>iOS Sketch.app Templates</sub></td>
 <td align="right"><b>837</b></td>
-<td align="right">89</td>
+<td align="right">88</td>
 <td>—</td>
 </tr>
 <tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/tuppr"><b>home-operations/tuppr</b></a><br><sub>Kubernetes controller to upgrade Talos and Kubernetes</sub></td>
-<td align="right"><b>374</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">31</td>
 <td>Go</td>
 </tr>
@@ -535,24 +535,24 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/nekuroporisu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nekuroporisu/rxassertions"><b>nekuroporisu/rxassertions</b></a> <sub>archived</sub><br><sub>&#91;DEPRECATED&#93; Nice AssertJ assertions for RxJava</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">8</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><img src="https://github.com/bootcrew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bootcrew/mono"><b>bootcrew/mono</b></a><br><sub>Mono repository for all bootcrew images</sub></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">23</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><img src="https://github.com/nvk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvk/sketch-icons"><b>nvk/sketch-icons</b></a><br><sub>All kinds of icons</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">15</td>
 <td>Shell</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/nekuroporisu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nekuroporisu/rxassertions"><b>nekuroporisu/rxassertions</b></a> <sub>archived</sub><br><sub>&#91;DEPRECATED&#93; Nice AssertJ assertions for RxJava</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">8</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -661,45 +661,45 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/swcstudiospace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swcstudiospace/PumpGrok"><b>swcstudiospace/PumpGrok</b></a><br><sub>Memecoin &amp; Crypto Trading Desk for Grok Bot</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">41</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/frostyard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frostyard/nsl"><b>frostyard/nsl</b></a><br><sub>NSpawn Subsystem for Linux: development environments for atomic hosts and people who want to keep the host clean</sub></td>
+<td align="right"><b>113</b></td>
+<td align="right">4</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/akmods"><b>ublue-os/akmods</b></a><br><sub>A caching layer for pre-built Fedora akmod RPMs</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">88</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bluefin-lts"><b>ublue-os/bluefin-lts</b></a><br><sub>Bluefin LTS, built on CentOS with bootc</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">40</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><img src="https://github.com/swcstudiospace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swcstudiospace/PumpGrok"><b>swcstudiospace/PumpGrok</b></a><br><sub>Memecoin &amp; Crypto Trading Desk for Grok Bot</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">38</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/homebrew-tap"><b>ublue-os/homebrew-tap</b></a></td>
 <td align="right"><b>111</b></td>
 <td align="right">32</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/RedCarlos26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedCarlos26/HIGTools"><b>RedCarlos26/HIGTools</b></a><br><sub>Highway Tools for Meteor Client.</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">20</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/frostyard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frostyard/nsl"><b>frostyard/nsl</b></a><br><sub>NSpawn Subsystem for Linux: development environments for atomic hosts and people who want to keep the host clean</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">4</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -742,7 +742,7 @@
 | C | 6 | ███▊ | 3.7k | #9 <a href="https://github.com/MarlinFirmware/Configurations">MarlinFirmware/Configurations</a> |
 | Java | 5 | ███▏ | 1.7k | #14 <a href="https://github.com/sedmelluq/lavaplayer">sedmelluq/lavaplayer</a> |
 | Just | 4 | ██▌ | 11k | #3 <a href="https://github.com/ublue-os/bazzite">ublue-os/bazzite</a> |
-| Dockerfile | 4 | ██▌ | 969 | #29 <a href="https://github.com/home-operations/containers">home-operations/containers</a> |
+| Dockerfile | 4 | ██▌ | 971 | #29 <a href="https://github.com/home-operations/containers">home-operations/containers</a> |
 | Rust | 3 | █▉ | 6.4k | #4 <a href="https://github.com/rustformers/llm">rustformers/llm</a> |
 | Ruby | 3 | █▉ | 1.4k | #16 <a href="https://github.com/state-machines/state_machines">state-machines/state&#95;machines</a> |
 | C++ | 2 | █▎ | 18k | #1 <a href="https://github.com/MarlinFirmware/Marlin">MarlinFirmware/Marlin</a> |
@@ -763,7 +763,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 108 stars; 150 attributed candidates are tracked.
-- 139 multi-repository owners are queued for expansion.
+- 137 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

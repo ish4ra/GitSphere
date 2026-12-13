@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/sajjad-salam"><img src="https://avatars.githubusercontent.com/u/110976991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sajjad-salam"><b>sajjad&#95;salam</b></a><br><sub>&#64;sajjad-salam</sub></td>
-<td align="right"><b>2,988</b></td>
+<td align="right"><b>2,984</b></td>
 <td align="right">75</td>
 <td><sub>iraq-baghdad</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/muhammedessa"><img src="https://avatars.githubusercontent.com/u/4664253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhammedessa"><b>Muhammed Essa</b></a><br><sub>&#64;muhammedessa</sub></td>
-<td align="right"><b>2,291</b></td>
+<td align="right"><b>2,290</b></td>
 <td align="right">190</td>
 <td><sub>IRAQ</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Mohammadkrd1"><img src="https://avatars.githubusercontent.com/u/142540681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammadkrd1"><b>Mohamed Krd</b></a><br><sub>&#64;Mohammadkrd1</sub></td>
-<td align="right"><b>1,762</b></td>
+<td align="right"><b>1,760</b></td>
 <td align="right">6</td>
 <td><sub>Zakho, Iraq</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/omarnasser199789"><img src="https://avatars.githubusercontent.com/u/22509641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarnasser199789"><b>Omar Nasser</b></a><br><sub>&#64;omarnasser199789</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">71</td>
 <td><sub>Iraq-Erbil</sub></td>
 </tr>
@@ -739,7 +739,7 @@
 | 105 | [Sajjad Abdulaziz](https://github.com/Sajadio) <sub>&#64;Sajadio</sub> | **57** | 17 | <sub>Iraq</sub> |
 | 106 | [Bushra Fateh](https://github.com/Bushra-18aug) <sub>&#64;Bushra-18aug</sub> | **56** | 7 | <sub>Kurdistan-Iraq</sub> |
 | 107 | [Raafat Turki](https://github.com/RaafatTurki) <sub>&#64;RaafatTurki</sub> | **53** | 0 | <sub>Iraq</sub> |
-| 108 | [Khoshbin Ali Ahmed](https://github.com/Xoshbin) <sub>&#64;Xoshbin</sub> | **49** | 0 | <sub>Slemani</sub> |
+| 108 | [Khoshbin Ali Ahmed](https://github.com/Xoshbin) <sub>&#64;Xoshbin</sub> | **50** | 0 | <sub>Slemani</sub> |
 | 109 | [Meer Bahadin](https://github.com/meerbahadin) <sub>&#64;meerbahadin</sub> | **45** | 0 | <sub>Sulaymaniyah</sub> |
 | 110 | [OpenMOSE](https://github.com/OpenMOSE) <sub>&#64;OpenMOSE</sub> | **44** | 0 | <sub>Asian</sub> |
 | 111 | [Sehind Hemzani](https://github.com/sa4hnd) <sub>&#64;sa4hnd</sub> | **40** | 0 | <sub>Iraq</sub> |

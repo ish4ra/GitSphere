@@ -44,9 +44,9 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/abbosch1k"><img src="https://avatars.githubusercontent.com/u/205307435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbosch1k"><b>tasher</b></a><br><sub>&#64;abbosch1k · 163 followers</sub></td>
-<td align="right"><b>3,211</b></td>
-<td align="right">3,108</td>
+<td><a href="https://github.com/abbosch1k"><img src="https://avatars.githubusercontent.com/u/205307435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbosch1k"><b>tasher</b></a><br><sub>&#64;abbosch1k · 161 followers</sub></td>
+<td align="right"><b>3,041</b></td>
+<td align="right">2,938</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/professorDeveloper"><img src="https://avatars.githubusercontent.com/u/108933534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/professorDeveloper"><b>Azamov X</b></a><br><sub>&#64;professorDeveloper · 246 followers</sub></td>
+<td><a href="https://github.com/professorDeveloper"><img src="https://avatars.githubusercontent.com/u/108933534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/professorDeveloper"><b>Azamov X</b></a><br><sub>&#64;professorDeveloper · 244 followers</sub></td>
 <td align="right"><b>1,098</b></td>
 <td align="right">938</td>
 <td align="right">124</td>
@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Xushnudd"><img src="https://avatars.githubusercontent.com/u/107742731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xushnudd"><b>Xushnud</b></a><br><sub>&#64;Xushnudd · 475 followers</sub></td>
+<td><a href="https://github.com/Xushnudd"><img src="https://avatars.githubusercontent.com/u/107742731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xushnudd"><b>Xushnud</b></a><br><sub>&#64;Xushnudd · 494 followers</sub></td>
 <td align="right"><b>576</b></td>
 <td align="right">539</td>
 <td align="right">8</td>
@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Iqbolshoh"><img src="https://avatars.githubusercontent.com/u/148738947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iqbolshoh"><b>Iqbolshoh Ilhomjonov</b></a><br><sub>&#64;Iqbolshoh · 2,282 followers</sub></td>
+<td><a href="https://github.com/Iqbolshoh"><img src="https://avatars.githubusercontent.com/u/148738947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iqbolshoh"><b>Iqbolshoh Ilhomjonov</b></a><br><sub>&#64;Iqbolshoh · 2,278 followers</sub></td>
 <td align="right"><b>476</b></td>
 <td align="right">410</td>
 <td align="right">0</td>
@@ -512,7 +512,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/anvarnarz"><img src="https://avatars.githubusercontent.com/u/24692667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anvarnarz"><b>Anvar Narzullaev</b></a><br><sub>&#64;anvarnarz · 2,621 followers</sub></td>
+<td><a href="https://github.com/anvarnarz"><img src="https://avatars.githubusercontent.com/u/24692667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anvarnarz"><b>Anvar Narzullaev</b></a><br><sub>&#64;anvarnarz · 2,622 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">67</td>
 <td align="right">0</td>
@@ -665,7 +665,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/bexgboost"><img src="https://avatars.githubusercontent.com/u/56342698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bexgboost"><b>Bex Tuychiev</b></a><br><sub>&#64;bexgboost · 232 followers</sub></td>
+<td><a href="https://github.com/bexgboost"><img src="https://avatars.githubusercontent.com/u/56342698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bexgboost"><b>Bex Tuychiev</b></a><br><sub>&#64;bexgboost · 231 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">27</td>
 <td align="right">0</td>
@@ -683,7 +683,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/Andrey0189"><img src="https://avatars.githubusercontent.com/u/39239738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andrey0189"><b>Andrew</b></a><br><sub>&#64;Andrey0189 · 312 followers</sub></td>
+<td><a href="https://github.com/Andrey0189"><img src="https://avatars.githubusercontent.com/u/39239738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andrey0189"><b>Andrew</b></a><br><sub>&#64;Andrey0189 · 313 followers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">34</td>
 <td align="right">1</td>
@@ -845,7 +845,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/Davronov-Alimardon"><img src="https://avatars.githubusercontent.com/u/147716247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Davronov-Alimardon"><b>Alimardon Davronov</b></a><br><sub>&#64;Davronov-Alimardon · 227 followers</sub></td>
+<td><a href="https://github.com/Davronov-Alimardon"><img src="https://avatars.githubusercontent.com/u/147716247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Davronov-Alimardon"><b>Alimardon Davronov</b></a><br><sub>&#64;Davronov-Alimardon · 226 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td align="right">0</td>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 958</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 149</sub> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 960</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 149</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;171k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;171k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EE.json">JSON</a>
 
 </div>
 
@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc · 1,193 followers</sub></td>
+<td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc · 1,201 followers</sub></td>
 <td align="right"><b>51,453</b></td>
 <td align="right">46,556</td>
 <td align="right">4,285</td>
@@ -242,12 +242,12 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/trevorlasn"><img src="https://avatars.githubusercontent.com/u/11220736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trevorlasn"><b>Trevor I. Lasn</b></a><br><sub>&#64;trevorlasn · 443 followers</sub></td>
-<td align="right"><b>1,229</b></td>
-<td align="right">563</td>
-<td align="right">477</td>
+<td><a href="https://github.com/trevorlasn"><img src="https://avatars.githubusercontent.com/u/11220736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trevorlasn"><b>Trevor I. Lasn</b></a><br><sub>&#64;trevorlasn · 442 followers</sub></td>
+<td align="right"><b>1,381</b></td>
+<td align="right">638</td>
+<td align="right">553</td>
 <td align="right">1</td>
-<td align="right">158</td>
+<td align="right">160</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -314,15 +314,6 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/eddieoz"><img src="https://avatars.githubusercontent.com/u/3277320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddieoz"><b>Edilson Osorio Jr</b></a><br><sub>&#64;eddieoz · 309 followers</sub></td>
-<td align="right"><b>821</b></td>
-<td align="right">755</td>
-<td align="right">42</td>
-<td align="right">3</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/BatteredBunny"><img src="https://avatars.githubusercontent.com/u/52951851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BatteredBunny"><b>BatteredBunny</b></a><br><sub>&#64;BatteredBunny · 51 followers</sub></td>
 <td align="right"><b>814</b></td>
 <td align="right">512</td>
@@ -331,13 +322,22 @@
 <td align="right">26</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/cyberalien"><img src="https://avatars.githubusercontent.com/u/822287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberalien"><b>CyberAlien</b></a><br><sub>&#64;cyberalien · 323 followers</sub></td>
 <td align="right"><b>801</b></td>
 <td align="right">781</td>
 <td align="right">2</td>
 <td align="right">1</td>
 <td align="right">10</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/eddieoz"><img src="https://avatars.githubusercontent.com/u/3277320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddieoz"><b>Edilson Osorio Jr</b></a><br><sub>&#64;eddieoz · 309 followers</sub></td>
+<td align="right"><b>791</b></td>
+<td align="right">728</td>
+<td align="right">41</td>
+<td align="right">3</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -665,7 +665,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/ukupat"><img src="https://avatars.githubusercontent.com/u/4997766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ukupat"><b>Uku Pattak</b></a><br><sub>&#64;ukupat · 128 followers</sub></td>
+<td><a href="https://github.com/ukupat"><img src="https://avatars.githubusercontent.com/u/4997766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ukupat"><b>Uku Pattak</b></a><br><sub>&#64;ukupat · 129 followers</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">171</td>
 <td align="right">4</td>
@@ -1001,8 +1001,8 @@
 | 6 | [Iman Tumorang](https://github.com/bxcodec) <sub>&#64;bxcodec</sub> | **768** | #5 |
 | 7 | [Konstantin Pavlov](https://github.com/kpavlov) <sub>&#64;kpavlov</sub> | **726** | #12 |
 | 8 | [Pearu Peterson](https://github.com/pearu) <sub>&#64;pearu</sub> | **557** | #15 |
-| 9 | [Andris Reinman](https://github.com/andris9) <sub>&#64;andris9</sub> | **542** | #3 |
-| 10 | [Zafer Balkan](https://github.com/zbalkan) <sub>&#64;zbalkan</sub> | **494** | #6 |
+| 9 | [Trevor I. Lasn](https://github.com/trevorlasn) <sub>&#64;trevorlasn</sub> | **553** | #25 |
+| 10 | [Andris Reinman](https://github.com/andris9) <sub>&#64;andris9</sub> | **542** | #3 |
 
 </details>
 
@@ -1035,7 +1035,7 @@
 | 4 | [Pearu Peterson](https://github.com/pearu) <sub>&#64;pearu</sub> | **316** | #15 |
 | 5 | [Ersin KOÇ](https://github.com/ersinkoc) <sub>&#64;ersinkoc</sub> | **219** | #1 |
 | 6 | [Kateryna](https://github.com/krambertech) <sub>&#64;krambertech</sub> | **182** | #18 |
-| 7 | [Trevor I. Lasn](https://github.com/trevorlasn) <sub>&#64;trevorlasn</sub> | **158** | #25 |
+| 7 | [Trevor I. Lasn](https://github.com/trevorlasn) <sub>&#64;trevorlasn</sub> | **160** | #25 |
 | 8 | [Konstantin Pavlov](https://github.com/kpavlov) <sub>&#64;kpavlov</sub> | **135** | #12 |
 | 9 | [Andrii Bodnar](https://github.com/andrii-bodnar) <sub>&#64;andrii-bodnar</sub> | **117** | #20 |
 | 10 | [Simmo Saan](https://github.com/sim642) <sub>&#64;sim642</sub> | **112** | #21 |
@@ -1046,7 +1046,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 179 of 958 discovered developers (779 awaiting measurement).
+- **Measured:** 179 of 960 discovered developers (781 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

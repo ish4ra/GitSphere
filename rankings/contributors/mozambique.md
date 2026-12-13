@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 458</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 562</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/arnaldo-tomo"><img src="https://avatars.githubusercontent.com/u/73796385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnaldo-tomo"><b>Arnaldo tomo</b></a><br><sub>&#64;arnaldo-tomo · 197 followers</sub></td>
+<td><a href="https://github.com/arnaldo-tomo"><img src="https://avatars.githubusercontent.com/u/73796385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnaldo-tomo"><b>Arnaldo tomo</b></a><br><sub>&#64;arnaldo-tomo · 196 followers</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">162</td>
 <td align="right">0</td>
@@ -521,7 +521,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/LRibeiro20"><img src="https://avatars.githubusercontent.com/u/83553159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LRibeiro20"><b>Luis Ribeiro</b></a><br><sub>&#64;LRibeiro20 · 9 followers</sub></td>
+<td><a href="https://github.com/LRibeiro20"><img src="https://avatars.githubusercontent.com/u/83553159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LRibeiro20"><b>Luis Ribeiro</b></a><br><sub>&#64;LRibeiro20 · 8 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">36</td>
 <td align="right">0</td>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/americo"><img src="https://avatars.githubusercontent.com/u/62674418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/americo"><b>Américo Júnior</b></a><br><sub>&#64;americo · 152 followers</sub></td>
+<td><a href="https://github.com/americo"><img src="https://avatars.githubusercontent.com/u/62674418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/americo"><b>Américo Júnior</b></a><br><sub>&#64;americo · 153 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">30</td>
 <td align="right">1</td>
@@ -1014,7 +1014,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 458 discovered developers (294 awaiting measurement).
+- **Measured:** 164 of 562 discovered developers (398 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 92 in round 1.

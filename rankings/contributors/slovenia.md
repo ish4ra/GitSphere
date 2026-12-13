@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 737</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 119</sub> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 963</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 119</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/refaktor"><img src="https://avatars.githubusercontent.com/u/1375005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/refaktor"><b>Refaktor</b></a><br><sub>&#64;refaktor · 165 followers</sub></td>
+<td><a href="https://github.com/refaktor"><img src="https://avatars.githubusercontent.com/u/1375005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/refaktor"><b>Refaktor</b></a><br><sub>&#64;refaktor · 164 followers</sub></td>
 <td align="right"><b>872</b></td>
 <td align="right">714</td>
 <td align="right">143</td>
@@ -278,6 +278,15 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/offlinehacker"><img src="https://avatars.githubusercontent.com/u/585547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/offlinehacker"><b>Jaka Hudoklin</b></a><br><sub>&#64;offlinehacker · 186 followers</sub></td>
+<td align="right"><b>563</b></td>
+<td align="right">531</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/andrejbauer"><img src="https://avatars.githubusercontent.com/u/646599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrejbauer"><b>Andrej Bauer</b></a><br><sub>&#64;andrejbauer · 941 followers</sub></td>
 <td align="right"><b>530</b></td>
 <td align="right">522</td>
@@ -286,22 +295,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/gabr42"><img src="https://avatars.githubusercontent.com/u/2873801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabr42"><b>Primož Gabrijelčič</b></a><br><sub>&#64;gabr42 · 228 followers</sub></td>
 <td align="right"><b>523</b></td>
 <td align="right">494</td>
 <td align="right">25</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/offlinehacker"><img src="https://avatars.githubusercontent.com/u/585547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/offlinehacker"><b>Jaka Hudoklin</b></a><br><sub>&#64;offlinehacker · 186 followers</sub></td>
-<td align="right"><b>518</b></td>
-<td align="right">488</td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/zbejas"><img src="https://avatars.githubusercontent.com/u/5880434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zbejas"><b>Anže Mavrič</b></a><br><sub>&#64;zbejas · 3,012 followers</sub></td>
+<td><a href="https://github.com/zbejas"><img src="https://avatars.githubusercontent.com/u/5880434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zbejas"><b>Anže Mavrič</b></a><br><sub>&#64;zbejas · 3,011 followers</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">253</td>
 <td align="right">103</td>
@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/gto76"><img src="https://avatars.githubusercontent.com/u/1396046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gto76"><b>Jure Šorn</b></a><br><sub>&#64;gto76 · 1,235 followers</sub></td>
+<td><a href="https://github.com/gto76"><img src="https://avatars.githubusercontent.com/u/1396046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gto76"><b>Jure Šorn</b></a><br><sub>&#64;gto76 · 1,236 followers</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">93</td>
 <td align="right">0</td>
@@ -1016,7 +1016,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 737 discovered developers (581 awaiting measurement).
+- **Measured:** 156 of 963 discovered developers (807 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 220 in round 1.

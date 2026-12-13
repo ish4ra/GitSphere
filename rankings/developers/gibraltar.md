@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/docziegler"><img src="https://avatars.githubusercontent.com/u/182004180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/docziegler"><b>star</b></a><br><sub>&#64;docziegler</sub></td>
-<td align="right"><b>37</b></td>
+<td align="right"><b>36</b></td>
 <td align="right">2</td>
 <td><sub>watchpoint gibraltar</sub></td>
 </tr>
@@ -227,14 +227,14 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/llmora"><img src="https://avatars.githubusercontent.com/u/5354429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/llmora"><b>Lluis Mora</b></a><br><sub>&#64;llmora</sub></td>
+<td><a href="https://github.com/sproates"><img src="https://avatars.githubusercontent.com/u/218187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sproates"><b>sproates</b></a><br><sub>&#64;sproates</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/sproates"><img src="https://avatars.githubusercontent.com/u/218187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sproates"><b>sproates</b></a><br><sub>&#64;sproates</sub></td>
+<td><a href="https://github.com/llmora"><img src="https://avatars.githubusercontent.com/u/5354429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/llmora"><b>Lluis Mora</b></a><br><sub>&#64;llmora</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">23</td>
 <td><sub>Gibraltar</sub></td>

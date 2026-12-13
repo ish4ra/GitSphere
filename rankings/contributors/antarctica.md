@@ -162,11 +162,11 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/DenzelPenzel"><img src="https://avatars.githubusercontent.com/u/15388928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DenzelPenzel"><b>DenzelPenzel</b></a><br><sub>&#64;DenzelPenzel · 176 followers</sub></td>
-<td align="right"><b>524</b></td>
-<td align="right">257</td>
-<td align="right">135</td>
-<td align="right">85</td>
-<td align="right">39</td>
+<td align="right"><b>509</b></td>
+<td align="right">255</td>
+<td align="right">128</td>
+<td align="right">82</td>
+<td align="right">36</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -999,7 +999,7 @@
 | 4 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **502** | #1 |
 | 5 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **241** | #5 |
 | 6 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **171** | #10 |
-| 7 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **135** | #16 |
+| 7 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **128** | #16 |
 | 8 | [Tetstack](https://github.com/PicasoTheDeal) <sub>&#64;PicasoTheDeal</sub> | **122** | #2 |
 | 9 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **112** | #9 |
 | 10 | [versecafe](https://github.com/versecafe) <sub>&#64;versecafe</sub> | **90** | #40 |
@@ -1013,7 +1013,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **183** | #5 |
 | 🥈 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **151** | #1 |
-| 🥉 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **85** | #16 |
+| 🥉 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **82** | #16 |
 | 4 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **81** | #6 |
 | 5 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **20** | #9 |
 | 6 | [Washi](https://github.com/Washi1337) <sub>&#64;Washi1337</sub> | **19** | #37 |

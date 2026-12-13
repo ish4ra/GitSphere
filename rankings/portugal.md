@@ -633,24 +633,24 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/voxivoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voxivoid/recipe-lab-sony-pmca"><b>voxivoid/recipe-lab-sony-pmca</b></a></td>
+<td align="right"><b>1,518</b></td>
+<td align="right">95</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/brocaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brocaar/chirpstack-network-server"><b>brocaar/chirpstack-network-server</b></a> <sub>archived</sub><br><sub>ChirpStack Network Server is an open-source LoRaWAN network-server.</sub></td>
 <td align="right"><b>1,512</b></td>
 <td align="right">543</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/dvgodoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvgodoy/PyTorchStepByStep"><b>dvgodoy/PyTorchStepByStep</b></a><br><sub>Official repository of my book: &quot;Deep Learning with PyTorch Step-by-Step: A Beginner&#39;s Guide&quot;</sub></td>
 <td align="right"><b>1,506</b></td>
 <td align="right">523</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/voxivoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voxivoid/recipe-lab-sony-pmca"><b>voxivoid/recipe-lab-sony-pmca</b></a></td>
-<td align="right"><b>1,506</b></td>
-<td align="right">93</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,358 stars; 150 attributed candidates are tracked.
-- 96 multi-repository owners are queued for expansion.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

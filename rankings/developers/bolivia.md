@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Frosmin"><img src="https://avatars.githubusercontent.com/u/97764798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frosmin"><b>Simon Abasto Martinis</b></a><br><sub>&#64;Frosmin</sub></td>
-<td align="right"><b>2,498</b></td>
+<td align="right"><b>2,491</b></td>
 <td align="right">110</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/nicobytes"><img src="https://avatars.githubusercontent.com/u/7611944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicobytes"><b>Nicolas Molina Monroy</b></a><br><sub>&#64;nicobytes</sub></td>
-<td align="right"><b>1,405</b></td>
+<td align="right"><b>1,404</b></td>
 <td align="right">192</td>
 <td><sub>Cochabamba, Bolivia</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Nicolas-Pedernera"><img src="https://avatars.githubusercontent.com/u/300781681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nicolas-Pedernera"><b>Nicolas Pedernera</b></a><br><sub>&#64;Nicolas-Pedernera</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>218</b></td>
 <td align="right">22</td>
 <td><sub>Bolivia</sub></td>
 </tr>
@@ -129,16 +129,16 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Lotiel-Dev"><img src="https://avatars.githubusercontent.com/u/180131103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lotiel-Dev"><b>Carlos Antonio Gutierrez Copara</b></a><br><sub>&#64;Lotiel-Dev</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">20</td>
+<td><a href="https://github.com/EdsonAP1"><img src="https://avatars.githubusercontent.com/u/155203145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdsonAP1"><b>ed4r</b></a><br><sub>&#64;EdsonAP1</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">26</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/EdsonAP1"><img src="https://avatars.githubusercontent.com/u/155203145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdsonAP1"><b>Ed4r</b></a><br><sub>&#64;EdsonAP1</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">25</td>
+<td><a href="https://github.com/Lotiel-Dev"><img src="https://avatars.githubusercontent.com/u/180131103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lotiel-Dev"><b>Carlos Antonio Gutierrez Copara</b></a><br><sub>&#64;Lotiel-Dev</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">20</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>

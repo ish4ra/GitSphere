@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 584</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 870</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/matiasinsaurralde"><img src="https://avatars.githubusercontent.com/u/20110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiasinsaurralde"><b>Matías Insaurralde</b></a><br><sub>&#64;matiasinsaurralde · 2,060 followers</sub></td>
+<td><a href="https://github.com/matiasinsaurralde"><img src="https://avatars.githubusercontent.com/u/20110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiasinsaurralde"><b>Matías Insaurralde</b></a><br><sub>&#64;matiasinsaurralde · 2,053 followers</sub></td>
 <td align="right"><b>1,051</b></td>
 <td align="right">459</td>
 <td align="right">345</td>
@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/pwh-pwh"><img src="https://avatars.githubusercontent.com/u/56707259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pwh-pwh"><b>coderpwh</b></a><br><sub>&#64;pwh-pwh · 207 followers</sub></td>
+<td><a href="https://github.com/pwh-pwh"><img src="https://avatars.githubusercontent.com/u/56707259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pwh-pwh"><b>coderpwh</b></a><br><sub>&#64;pwh-pwh · 205 followers</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">172</td>
 <td align="right">6</td>
@@ -575,21 +575,21 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/kennym"><img src="https://avatars.githubusercontent.com/u/160117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennym"><b>Kenny Meyer</b></a><br><sub>&#64;kennym · 194 followers</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">35</td>
+<td align="right">5</td>
+<td align="right">3</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/alefq"><img src="https://avatars.githubusercontent.com/u/1305312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alefq"><b>Ale Feltes Quenhan</b></a><br><sub>&#64;alefq · 61 followers</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">44</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/kennym"><img src="https://avatars.githubusercontent.com/u/160117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennym"><b>Kenny Meyer</b></a><br><sub>&#64;kennym · 195 followers</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">36</td>
-<td align="right">3</td>
-<td align="right">3</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -1014,7 +1014,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 157 of 584 discovered developers (427 awaiting measurement).
+- **Measured:** 157 of 870 discovered developers (713 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 113 in round 1.

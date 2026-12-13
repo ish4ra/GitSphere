@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/vmihailenco"><img src="https://avatars.githubusercontent.com/u/290976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vmihailenco"><b>Vladimir Mihailenco</b></a><br><sub>&#64;vmihailenco · 1,377 followers</sub></td>
+<td><a href="https://github.com/vmihailenco"><img src="https://avatars.githubusercontent.com/u/290976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vmihailenco"><b>Vladimir Mihailenco</b></a><br><sub>&#64;vmihailenco · 1,376 followers</sub></td>
 <td align="right"><b>462</b></td>
 <td align="right">365</td>
 <td align="right">70</td>

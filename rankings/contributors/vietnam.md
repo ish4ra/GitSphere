@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/mrgoonie"><img src="https://avatars.githubusercontent.com/u/6857382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrgoonie"><b>Duy /zuey/</b></a><br><sub>&#64;mrgoonie · 1,058 followers</sub></td>
+<td><a href="https://github.com/mrgoonie"><img src="https://avatars.githubusercontent.com/u/6857382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrgoonie"><b>Duy /zuey/</b></a><br><sub>&#64;mrgoonie · 1,057 followers</sub></td>
 <td align="right"><b>13,842</b></td>
 <td align="right">6,635</td>
 <td align="right">3,704</td>
@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/dopaemon"><img src="https://avatars.githubusercontent.com/u/43093213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dopaemon"><b>Trần Nguyễn Tuấn Anh</b></a><br><sub>&#64;dopaemon · 1,178 followers</sub></td>
+<td><a href="https://github.com/dopaemon"><img src="https://avatars.githubusercontent.com/u/43093213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dopaemon"><b>Trần Nguyễn Tuấn Anh</b></a><br><sub>&#64;dopaemon · 1,176 followers</sub></td>
 <td align="right"><b>4,738</b></td>
 <td align="right">4,402</td>
 <td align="right">71</td>
@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/harley"><img src="https://avatars.githubusercontent.com/u/44055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harley"><b>Harley Trung</b></a><br><sub>&#64;harley · 211 followers</sub></td>
+<td><a href="https://github.com/harley"><img src="https://avatars.githubusercontent.com/u/44055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harley"><b>Harley Trung</b></a><br><sub>&#64;harley · 210 followers</sub></td>
 <td align="right"><b>635</b></td>
 <td align="right">306</td>
 <td align="right">208</td>
@@ -485,7 +485,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/xnohat"><img src="https://avatars.githubusercontent.com/u/4613808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xnohat"><b>Hong Phuc Nguyen</b></a><br><sub>&#64;xnohat · 335 followers</sub></td>
+<td><a href="https://github.com/xnohat"><img src="https://avatars.githubusercontent.com/u/4613808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xnohat"><b>Hong Phuc Nguyen</b></a><br><sub>&#64;xnohat · 333 followers</sub></td>
 <td align="right"><b>436</b></td>
 <td align="right">403</td>
 <td align="right">7</td>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/fdhhhdjd"><img src="https://avatars.githubusercontent.com/u/63393170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fdhhhdjd"><b>Nguyễn Tiến Tài</b></a><br><sub>&#64;fdhhhdjd · 380 followers</sub></td>
+<td><a href="https://github.com/fdhhhdjd"><img src="https://avatars.githubusercontent.com/u/63393170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fdhhhdjd"><b>Nguyễn Tiến Tài</b></a><br><sub>&#64;fdhhhdjd · 382 followers</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">200</td>
 <td align="right">2</td>
@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/zendy199x"><img src="https://avatars.githubusercontent.com/u/50132805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zendy199x"><b>Zendy</b></a><br><sub>&#64;zendy199x · 3,136 followers</sub></td>
+<td><a href="https://github.com/zendy199x"><img src="https://avatars.githubusercontent.com/u/50132805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zendy199x"><b>Zendy</b></a><br><sub>&#64;zendy199x · 3,135 followers</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">100</td>
 <td align="right">47</td>
@@ -683,7 +683,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/thangchung"><img src="https://avatars.githubusercontent.com/u/422341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thangchung"><b>Thang Chung</b></a><br><sub>&#64;thangchung · 3,062 followers</sub></td>
+<td><a href="https://github.com/thangchung"><img src="https://avatars.githubusercontent.com/u/422341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thangchung"><b>Thang Chung</b></a><br><sub>&#64;thangchung · 3,060 followers</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">65</td>
 <td align="right">3</td>
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/vic4key"><img src="https://avatars.githubusercontent.com/u/5672864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vic4key"><b>Vic P.</b></a><br><sub>&#64;vic4key · 342 followers</sub></td>
+<td><a href="https://github.com/vic4key"><img src="https://avatars.githubusercontent.com/u/5672864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vic4key"><b>Vic P.</b></a><br><sub>&#64;vic4key · 340 followers</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">50</td>
 <td align="right">5</td>
@@ -1030,7 +1030,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 1,386 discovered developers (1,241 awaiting measurement).
+- **Measured:** 145 of 1,393 discovered developers (1,248 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 170 in round 1.

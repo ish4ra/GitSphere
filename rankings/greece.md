@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;412k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;413k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GR.json">JSON</a>
 
 </div>
 
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/twelvesec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twelvesec/PwnPad"><b>twelvesec/PwnPad</b></a><br><sub>PwnPad is an affordable, hands-on hardware hacking platform built for practical learning. It features a range of challe…</sub></td>
-<td align="right"><b>1,212</b></td>
+<td align="right"><b>1,213</b></td>
 <td align="right">111</td>
 <td>C++</td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/ConduitPlatform.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ConduitPlatform/Conduit"><b>ConduitPlatform/Conduit</b></a><br><sub>Batteries-included backend that works with any stack.</sub></td>
-<td align="right"><b>928</b></td>
+<td align="right"><b>929</b></td>
 <td align="right">70</td>
 <td>TypeScript</td>
 </tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/dimtpap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimtpap/obs-pipewire-audio-capture"><b>dimtpap/obs-pipewire-audio-capture</b></a><br><sub>Audio device and application capture for OBS Studio using PipeWire</sub></td>
-<td align="right"><b>863</b></td>
+<td align="right"><b>866</b></td>
 <td align="right">25</td>
 <td>C</td>
 </tr>
@@ -550,8 +550,8 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/homelab-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/homelab-00/TranscriptionSuite"><b>homelab-00/TranscriptionSuite</b></a><br><sub>A fully local and private Speech-To-Text app, offering multiple model backends, diarization &amp; calendar mode - Available…</sub></td>
-<td align="right"><b>829</b></td>
-<td align="right">79</td>
+<td align="right"><b>830</b></td>
+<td align="right">78</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -690,8 +690,8 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/OFFTKP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OFFTKP/felix86"><b>OFFTKP/felix86</b></a><br><sub>Run x86 and x86-64 games on RISC‑V Linux</sub></td>
-<td align="right"><b>723</b></td>
-<td align="right">39</td>
+<td align="right"><b>722</b></td>
+<td align="right">38</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -705,20 +705,20 @@
 <td align="right">98</td>
 <td><img src="https://github.com/3ct0s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3ct0s/dystopia-c2"><b>3ct0s/dystopia-c2</b></a><br><sub>Windows Remote Administration Tool that uses Discord, Telegram and GitHub as C2s</sub></td>
 <td align="right"><b>705</b></td>
-<td align="right">159</td>
+<td align="right">160</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/orfeasel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orfeasel/UE4-Cpp-Tutorials"><b>orfeasel/UE4-Cpp-Tutorials</b></a><br><sub>This repository contains all the code I&#39;ve written in my website tutorials regarding the implementation of Game Systems…</sub></td>
-<td align="right"><b>702</b></td>
+<td align="right"><b>703</b></td>
 <td align="right">200</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/klipitkas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klipitkas/tunnl.gg"><b>klipitkas/tunnl.gg</b></a><br><sub>A minimal SSH tunneling service. Expose your local apps to the internet with a single command.</sub></td>
-<td align="right"><b>697</b></td>
+<td align="right"><b>698</b></td>
 <td align="right">52</td>
 <td>Go</td>
 </tr>
@@ -766,8 +766,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 697 stars; 150 attributed candidates are tracked.
-- 104 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 698 stars; 150 attributed candidates are tracked.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

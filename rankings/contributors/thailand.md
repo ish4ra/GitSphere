@@ -288,11 +288,11 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/wannaphong"><img src="https://avatars.githubusercontent.com/u/8536487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wannaphong"><b>Wannaphong Phatthiyaphaibun</b></a><br><sub>&#64;wannaphong · 400 followers</sub></td>
-<td align="right"><b>1,393</b></td>
-<td align="right">1,062</td>
-<td align="right">55</td>
-<td align="right">70</td>
-<td align="right">140</td>
+<td align="right"><b>1,422</b></td>
+<td align="right">1,087</td>
+<td align="right">56</td>
+<td align="right">73</td>
+<td align="right">141</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/SaltyAom"><img src="https://avatars.githubusercontent.com/u/35027979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaltyAom"><b>SaltyAom</b></a><br><sub>&#64;SaltyAom · 4,194 followers</sub></td>
+<td><a href="https://github.com/SaltyAom"><img src="https://avatars.githubusercontent.com/u/35027979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaltyAom"><b>SaltyAom</b></a><br><sub>&#64;SaltyAom · 4,193 followers</sub></td>
 <td align="right"><b>856</b></td>
 <td align="right">811</td>
 <td align="right">17</td>
@@ -521,7 +521,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/jiangqizheng"><img src="https://avatars.githubusercontent.com/u/21155771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jiangqizheng"><b>Kai jiang</b></a><br><sub>&#64;jiangqizheng · 185 followers</sub></td>
+<td><a href="https://github.com/jiangqizheng"><img src="https://avatars.githubusercontent.com/u/21155771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jiangqizheng"><b>Kai jiang</b></a><br><sub>&#64;jiangqizheng · 186 followers</sub></td>
 <td align="right"><b>564</b></td>
 <td align="right">131</td>
 <td align="right">339</td>
@@ -1009,7 +1009,7 @@
 | 5 | [Vladimir Rudnykh](https://github.com/dreadatour) <sub>&#64;dreadatour</sub> | **135** | #78 |
 | 6 | [Nat](https://github.com/nazt) <sub>&#64;nazt</sub> | **92** | #1 |
 | 7 | [Shahar &quot;Dawn&quot; Or](https://github.com/mightyiam) <sub>&#64;mightyiam</sub> | **77** | #29 |
-| 8 | [Wannaphong Phatthiyaphaibun](https://github.com/wannaphong) <sub>&#64;wannaphong</sub> | **70** | #30 |
+| 8 | [Wannaphong Phatthiyaphaibun](https://github.com/wannaphong) <sub>&#64;wannaphong</sub> | **73** | #30 |
 | 9 | [Thai Pangsakulyanont](https://github.com/dtinth) <sub>&#64;dtinth</sub> | **60** | #13 |
 | 10 | [Anothai Vichapaiboon](https://github.com/TaiChi112) <sub>&#64;TaiChi112</sub> | **52** | #14 |
 
@@ -1025,7 +1025,7 @@
 | 🥉 | [Anothai Vichapaiboon](https://github.com/TaiChi112) <sub>&#64;TaiChi112</sub> | **447** | #14 |
 | 4 | [Allen Day](https://github.com/allenday) <sub>&#64;allenday</sub> | **347** | #22 |
 | 5 | [Alexander Kireyev](https://github.com/chatman-media) <sub>&#64;chatman-media</sub> | **293** | #12 |
-| 6 | [Wannaphong Phatthiyaphaibun](https://github.com/wannaphong) <sub>&#64;wannaphong</sub> | **140** | #30 |
+| 6 | [Wannaphong Phatthiyaphaibun](https://github.com/wannaphong) <sub>&#64;wannaphong</sub> | **141** | #30 |
 | 7 | [Ben Nutchanon Ninyawee](https://github.com/ninyawee) <sub>&#64;ninyawee</sub> | **138** | #75 |
 | 8 | [Denis Smirnov](https://github.com/densmirnov) <sub>&#64;densmirnov</sub> | **96** | #5 |
 | 9 | [Thai Pangsakulyanont](https://github.com/dtinth) <sub>&#64;dtinth</sub> | **96** | #13 |
@@ -1037,7 +1037,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 1,026 discovered developers (873 awaiting measurement).
+- **Measured:** 153 of 1,033 discovered developers (880 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

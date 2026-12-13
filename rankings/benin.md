@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/kamhix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamhix/todoist-linux"><b>kamhix/todoist-linux</b></a><br><sub>The linux desktop application for todoist</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
@@ -735,7 +735,7 @@
 | Dart | 34 | ████████ | 11k | #1 <a href="https://github.com/JideGuru/FlutterEbookApp">JideGuru/FlutterEbookApp</a> |
 | TypeScript | 15 | ███▌ | 1.5k | #5 <a href="https://github.com/onesine/react-tailwindcss-datepicker">onesine/react-tailwindcss-datepicker</a> |
 | Python | 14 | ███▎ | 128 | #23 <a href="https://github.com/5uru/Discute">5uru/Discute</a> |
-| JavaScript | 7 | █▋ | 210 | #13 <a href="https://github.com/kamhix/todoist-linux">kamhix/todoist-linux</a> |
+| JavaScript | 7 | █▋ | 209 | #13 <a href="https://github.com/kamhix/todoist-linux">kamhix/todoist-linux</a> |
 | HTML | 6 | █▍ | 82 | #29 <a href="https://github.com/AnalyticAce/myresumo">AnalyticAce/myresumo</a> |
 | PHP | 5 | █▏ | 97 | #25 <a href="https://github.com/bagistoplus/visual">bagistoplus/visual</a> |
 | No language detected | 5 | █▏ | 20 | #48 <a href="https://github.com/Souraka229/-founders-kit-fr">Souraka229/-founders-kit-fr</a> |

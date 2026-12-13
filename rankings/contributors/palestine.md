@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 661</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 107</sub> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 906</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 107</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/MrM8BRH"><img src="https://avatars.githubusercontent.com/u/34133187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrM8BRH"><b>MrM8BRH</b></a><br><sub>&#64;MrM8BRH · 166 followers</sub></td>
+<td><a href="https://github.com/MrM8BRH"><img src="https://avatars.githubusercontent.com/u/34133187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrM8BRH"><b>MrM8BRH</b></a><br><sub>&#64;MrM8BRH · 165 followers</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">288</td>
 <td align="right">0</td>
@@ -152,15 +152,6 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/layanbuirat"><img src="https://avatars.githubusercontent.com/u/175045435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/layanbuirat"><b>Leyan Buirat</b></a><br><sub>&#64;layanbuirat · 105 followers</sub></td>
-<td align="right"><b>259</b></td>
-<td align="right">219</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/Seraj-Omar"><img src="https://avatars.githubusercontent.com/u/153351518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seraj-Omar"><b>Seraj Omar</b></a><br><sub>&#64;Seraj-Omar · 127 followers</sub></td>
 <td align="right"><b>258</b></td>
 <td align="right">226</td>
@@ -169,13 +160,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/Osama-Qonaibe"><img src="https://avatars.githubusercontent.com/u/250896073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Osama-Qonaibe"><b>Osama Qonaibe</b></a><br><sub>&#64;Osama-Qonaibe · 0 followers</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">177</td>
 <td align="right">23</td>
 <td align="right">9</td>
 <td align="right">11</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/layanbuirat"><img src="https://avatars.githubusercontent.com/u/175045435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/layanbuirat"><b>Leyan Buirat</b></a><br><sub>&#64;layanbuirat · 104 followers</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">196</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -917,7 +917,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/shadeed"><img src="https://avatars.githubusercontent.com/u/8038659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadeed"><b>Ahmad Shadeed</b></a><br><sub>&#64;shadeed · 1,863 followers</sub></td>
+<td><a href="https://github.com/shadeed"><img src="https://avatars.githubusercontent.com/u/8038659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadeed"><b>Ahmad Shadeed</b></a><br><sub>&#64;shadeed · 1,862 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -972,13 +972,13 @@
 | 🥇 | [Ahmad Bamieh](https://github.com/Bamieh) <sub>&#64;Bamieh</sub> | **162** | #14 |
 | 🥈 | [Mohammed Almusaddar](https://github.com/mhmdio) <sub>&#64;mhmdio</sub> | **33** | #8 |
 | 🥉 | [Mohammad Abohasan](https://github.com/Mohammad-Abohasan) <sub>&#64;Mohammad-Abohasan</sub> | **17** | #81 |
-| 4 | [Osama Qonaibe](https://github.com/Osama-Qonaibe) <sub>&#64;Osama-Qonaibe</sub> | **9** | #17 |
+| 4 | [Osama Qonaibe](https://github.com/Osama-Qonaibe) <sub>&#64;Osama-Qonaibe</sub> | **9** | #16 |
 | 5 | [Hala Madi](https://github.com/HalaMadi) <sub>&#64;HalaMadi</sub> | **4** | #67 |
 | 6 | [Nedal-Esrar Ahmad](https://github.com/Nedal-Esrar) <sub>&#64;Nedal-Esrar</sub> | **4** | #80 |
 | 7 | [Mohammed Alhams](https://github.com/Mohammed-Alhams) <sub>&#64;Mohammed-Alhams</sub> | **3** | #62 |
 | 8 | [Mohammad AbuSafat](https://github.com/Mo7ammadAbuSafat) <sub>&#64;Mo7ammadAbuSafat</sub> | **3** | #93 |
 | 9 | [iza](https://github.com/izadoesdev) <sub>&#64;izadoesdev</sub> | **2** | #3 |
-| 10 | [Seraj Omar](https://github.com/Seraj-Omar) <sub>&#64;Seraj-Omar</sub> | **2** | #16 |
+| 10 | [Seraj Omar](https://github.com/Seraj-Omar) <sub>&#64;Seraj-Omar</sub> | **2** | #15 |
 
 </details>
 
@@ -989,7 +989,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Ahmad Bamieh](https://github.com/Bamieh) <sub>&#64;Bamieh</sub> | **21** | #14 |
 | 🥈 | [Muna Zeer](https://github.com/Muna-Zeer) <sub>&#64;Muna-Zeer</sub> | **14** | #43 |
-| 🥉 | [Osama Qonaibe](https://github.com/Osama-Qonaibe) <sub>&#64;Osama-Qonaibe</sub> | **11** | #17 |
+| 🥉 | [Osama Qonaibe](https://github.com/Osama-Qonaibe) <sub>&#64;Osama-Qonaibe</sub> | **11** | #16 |
 | 4 | [iza](https://github.com/izadoesdev) <sub>&#64;izadoesdev</sub> | **4** | #3 |
 | 5 | [MrM8BRH](https://github.com/MrM8BRH) <sub>&#64;MrM8BRH</sub> | **4** | #11 |
 | 6 | [Mohammad AbuSafat](https://github.com/Mo7ammadAbuSafat) <sub>&#64;Mo7ammadAbuSafat</sub> | **3** | #93 |
@@ -1004,7 +1004,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 158 of 661 discovered developers (503 awaiting measurement).
+- **Measured:** 158 of 906 discovered developers (748 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 141 in round 1.

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 64</sub> | <a href="./developers/aland-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 136</sub></a> | <a href="./contributors/aland-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 56</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 65</sub> | <a href="./developers/aland-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 136</sub></a> | <a href="./contributors/aland-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 56</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>64</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>65</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AX.json">JSON</a>
 
 </div>
 
@@ -409,62 +409,69 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><img src="https://github.com/mayabot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mayabot/elasticsearch-mynlp"><b>mayabot/elasticsearch-mynlp</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/mogu-yun-1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mogu-yun-1/bombing-tool"><b>mogu-yun-1/bombing-tool</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/pixelheresy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pixelheresy/crosskey-test"><b>pixelheresy/crosskey-test</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/produceSPROKDEUUUUUVA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/produceSPROKDEUUUUUVA/TLYShyNavBar"><b>produceSPROKDEUUUUUVA/TLYShyNavBar</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/SimuLeif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimuLeif/energy-island"><b>SimuLeif/energy-island</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/tommybarden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tommybarden/on-my-way"><b>tommybarden/on-my-way</b></a><br><sub>On my way - Emergency Response Acknowledgment App</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/VictorCavalcantiF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VictorCavalcantiF/booking-app"><b>VictorCavalcantiF/booking-app</b></a><br><sub>booking-app as an exercise</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/websnabb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/websnabb/movebyjemie"><b>websnabb/movebyjemie</b></a><br><sub>Move by Jemie Online fitness coaching for real people. Strength, HIIT &amp; mindful movement — no crash diets, no impossibl…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/wileri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wileri/hello-world"><b>wileri/hello-world</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/youngstermrgamefun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youngstermrgamefun/youngstermrgamefun"><b>youngstermrgamefun/youngstermrgamefun</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -476,7 +483,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by No language detected (13 repositories)</summary>
+<summary><b>20 languages</b> — led by No language detected (13 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -498,7 +505,8 @@
 | Pure Data | 1 | ▋ | 2 | #19 <a href="https://github.com/niklasekman/Petterniklas-patches">niklasekman/Petterniklas-patches</a> |
 | C# | 1 | ▋ | 1 | #20 <a href="https://github.com/Muamaidbengt/SeqrUs">Muamaidbengt/SeqrUs</a> |
 | C++ | 1 | ▋ | 1 | #29 <a href="https://github.com/pophaax/coursecalculation">pophaax/coursecalculation</a> |
-| CSS | 1 | ▋ | 0 | #62 <a href="https://github.com/websnabb/movebyjemie">websnabb/movebyjemie</a> |
+| CSS | 1 | ▋ | 0 | #63 <a href="https://github.com/websnabb/movebyjemie">websnabb/movebyjemie</a> |
+| Kotlin | 1 | ▋ | 0 | #56 <a href="https://github.com/mayabot/elasticsearch-mynlp">mayabot/elasticsearch-mynlp</a> |
 
 </details>
 
@@ -507,8 +515,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 64 attributed candidates are tracked.
-- 110 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 65 attributed candidates are tracked.
+- 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 24 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>158</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;137k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>158</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;137k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HK.json">JSON</a>
 
 </div>
 
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/johnsoncodehk"><img src="https://avatars.githubusercontent.com/u/16279759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnsoncodehk"><b>Johnson Chu</b></a><br><sub>&#64;johnsoncodehk · 1,739 followers</sub></td>
+<td><a href="https://github.com/johnsoncodehk"><img src="https://avatars.githubusercontent.com/u/16279759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnsoncodehk"><b>Johnson Chu</b></a><br><sub>&#64;johnsoncodehk · 1,740 followers</sub></td>
 <td align="right"><b>2,697</b></td>
 <td align="right">2,297</td>
 <td align="right">335</td>
@@ -224,21 +224,21 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/andelf"><img src="https://avatars.githubusercontent.com/u/72891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andelf"><b>Andelf</b></a><br><sub>&#64;andelf · 1,650 followers</sub></td>
+<td><a href="https://github.com/railsstudent"><img src="https://avatars.githubusercontent.com/u/1159649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/railsstudent"><b>Connie Leung</b></a><br><sub>&#64;railsstudent · 238 followers</sub></td>
+<td align="right"><b>1,604</b></td>
+<td align="right">1,584</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/andelf"><img src="https://avatars.githubusercontent.com/u/72891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andelf"><b>Andelf</b></a><br><sub>&#64;andelf · 1,649 followers</sub></td>
 <td align="right"><b>1,600</b></td>
 <td align="right">1,240</td>
 <td align="right">256</td>
 <td align="right">79</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/railsstudent"><img src="https://avatars.githubusercontent.com/u/1159649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/railsstudent"><b>Connie Leung</b></a><br><sub>&#64;railsstudent · 237 followers</sub></td>
-<td align="right"><b>1,543</b></td>
-<td align="right">1,521</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/PikachuEXE"><img src="https://avatars.githubusercontent.com/u/1018543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PikachuEXE"><b>PikachuEXE</b></a><br><sub>&#64;PikachuEXE · 154 followers</sub></td>
+<td><a href="https://github.com/PikachuEXE"><img src="https://avatars.githubusercontent.com/u/1018543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PikachuEXE"><b>PikachuEXE</b></a><br><sub>&#64;PikachuEXE · 155 followers</sub></td>
 <td align="right"><b>1,455</b></td>
 <td align="right">497</td>
 <td align="right">65</td>
@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiann"><b>weishu</b></a><br><sub>&#64;tiann · 9,855 followers</sub></td>
+<td><a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiann"><b>weishu</b></a><br><sub>&#64;tiann · 9,951 followers</sub></td>
 <td align="right"><b>1,219</b></td>
 <td align="right">1,122</td>
 <td align="right">42</td>
@@ -943,9 +943,9 @@
 | 107 | [Keith Yeung](https://github.com/KiChjang) <sub>&#64;KiChjang</sub> | **103** | 60 | 17 | 10 | 0 |
 | 108 | [ChengYang Li](https://github.com/KevinLADLee) <sub>&#64;KevinLADLee</sub> | **102** | 62 | 12 | 0 | 1 |
 | 109 | [Kerrick Chan](https://github.com/kerrickchan) <sub>&#64;kerrickchan</sub> | **98** | 62 | 21 | 0 | 0 |
-| 110 | [Sunny Deng](https://github.com/sunnyden) <sub>&#64;sunnyden</sub> | **82** | 52 | 3 | 3 | 15 |
-| 111 | [Wang Zuo](https://github.com/wangzuo) <sub>&#64;wangzuo</sub> | **79** | 77 | 1 | 0 | 0 |
-| 112 | [Sida DAI](https://github.com/sddai) <sub>&#64;sddai</sub> | **79** | 3 | 1 | 0 | 1 |
+| 110 | [Sida DAI](https://github.com/sddai) <sub>&#64;sddai</sub> | **84** | 3 | 1 | 0 | 1 |
+| 111 | [Sunny Deng](https://github.com/sunnyden) <sub>&#64;sunnyden</sub> | **82** | 52 | 3 | 3 | 15 |
+| 112 | [Wang Zuo](https://github.com/wangzuo) <sub>&#64;wangzuo</sub> | **79** | 77 | 1 | 0 | 0 |
 | 113 | [Nathan Hammond](https://github.com/nathanhammond) <sub>&#64;nathanhammond</sub> | **78** | 76 | 0 | 0 | 0 |
 | 114 | [Lin Li](https://github.com/llmir) <sub>&#64;llmir</sub> | **69** | 62 | 1 | 1 | 0 |
 | 115 | [Satyajit Pattnaik](https://github.com/pik1989) <sub>&#64;pik1989</sub> | **64** | 51 | 0 | 0 | 0 |
@@ -1029,7 +1029,7 @@
 | 7 | [Argo Zhang](https://github.com/ArgoZhang) <sub>&#64;ArgoZhang</sub> | **98** | #8 |
 | 8 | [wkw](https://github.com/wingkwong) <sub>&#64;wingkwong</sub> | **97** | #27 |
 | 9 | [Andres G. Aragoneses](https://github.com/knocte) <sub>&#64;knocte</sub> | **88** | #29 |
-| 10 | [Andelf](https://github.com/andelf) <sub>&#64;andelf</sub> | **79** | #23 |
+| 10 | [Andelf](https://github.com/andelf) <sub>&#64;andelf</sub> | **79** | #24 |
 
 </details>
 
@@ -1055,7 +1055,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 172 of 1,357 discovered developers (1,185 awaiting measurement).
+- **Measured:** 172 of 1,353 discovered developers (1,181 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

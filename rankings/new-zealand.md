@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;389k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;390k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NZ.json">JSON</a>
 
 </div>
 
@@ -248,38 +248,38 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/artemnovitckii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovitckii/claude-animation-skills"><b>artemnovitckii/claude-animation-skills</b></a><br><sub>Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoo…</sub></td>
+<td align="right"><b>2,645</b></td>
+<td align="right">403</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/loomio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loomio/loomio"><b>loomio/loomio</b></a><br><sub>Loomio is a collaborative decision-making tool</sub></td>
 <td align="right"><b>2,639</b></td>
 <td align="right">710</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/mikespook.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikespook/Learning-Go-zh-cn"><b>mikespook/Learning-Go-zh-cn</b></a><br><sub>一本学习 Go 语言的免费电子书。</sub></td>
 <td align="right"><b>2,637</b></td>
 <td align="right">530</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/alangrainger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alangrainger/immich-public-proxy"><b>alangrainger/immich-public-proxy</b></a><br><sub>Share your Immich photos and albums in a safe way without exposing your Immich instance to the public.</sub></td>
 <td align="right"><b>2,501</b></td>
 <td align="right">99</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/elalish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elalish/manifold"><b>elalish/manifold</b></a><br><sub>Geometry library for topological robustness</sub></td>
 <td align="right"><b>2,486</b></td>
 <td align="right">302</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/artemnovitckii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovitckii/claude-animation-skills"><b>artemnovitckii/claude-animation-skills</b></a><br><sub>Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoo…</sub></td>
-<td align="right"><b>2,413</b></td>
-<td align="right">365</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/severity1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/severity1/claude-code-prompt-improver"><b>severity1/claude-code-prompt-improver</b></a><br><sub>Intelligent prompt improver hook for Claude Code. Type vibes, ship precision.</sub></td>
-<td align="right"><b>1,979</b></td>
+<td align="right"><b>1,980</b></td>
 <td align="right">158</td>
 <td>Python</td>
 </tr>
@@ -550,8 +550,8 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/hellodigua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellodigua/code996-web"><b>hellodigua/code996-web</b></a> <sub>archived</sub><br><sub>code996 web端实现</sub></td>
-<td align="right"><b>1,527</b></td>
-<td align="right">55</td>
+<td align="right"><b>1,526</b></td>
+<td align="right">54</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -634,8 +634,8 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/BigBadaboom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BigBadaboom/androidsvg"><b>BigBadaboom/androidsvg</b></a><br><sub>SVG rendering library for Android</sub></td>
-<td align="right"><b>1,324</b></td>
-<td align="right">254</td>
+<td align="right"><b>1,325</b></td>
+<td align="right">253</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -676,7 +676,7 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/sl1pm4t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sl1pm4t/k2tf"><b>sl1pm4t/k2tf</b></a><br><sub>Kubernetes YAML to Terraform HCL converter</sub></td>
-<td align="right"><b>1,232</b></td>
+<td align="right"><b>1,231</b></td>
 <td align="right">109</td>
 <td>Go</td>
 </tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/wseagar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wseagar/eight-dollars"><b>wseagar/eight-dollars</b></a><br><sub>A browser extension that shows twitter blue vs real verified users</sub></td>
-<td align="right"><b>1,181</b></td>
+<td align="right"><b>1,180</b></td>
 <td align="right">64</td>
 <td>JavaScript</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 15 | ████████ | 35k | #14 <a href="https://github.com/RichardLitt/standard-readme">RichardLitt/standard-readme</a> |
+| JavaScript | 15 | ████████ | 36k | #14 <a href="https://github.com/RichardLitt/standard-readme">RichardLitt/standard-readme</a> |
 | Go | 12 | ██████▍ | 36k | #7 <a href="https://github.com/axllent/mailpit">axllent/mailpit</a> |
 | Python | 11 | █████▉ | 24k | #13 <a href="https://github.com/VeNoMouS/cloudscraper">VeNoMouS/cloudscraper</a> |
 | C++ | 9 | ████▊ | 39k | #6 <a href="https://github.com/acaudwell/Gource">acaudwell/Gource</a> |
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,156 stars; 150 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- 97 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

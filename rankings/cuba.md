@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 554</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 553</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CU.json">JSON</a>
 
 </div>
 
@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/GamerHack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GamerHack/GamerHack.github.io"><b>GamerHack/GamerHack.github.io</b></a><br><sub>PS4 Jailbreak for all exploitable firmwares</sub></td>
-<td align="right"><b>323</b></td>
-<td align="right">253</td>
+<td align="right"><b>329</b></td>
+<td align="right">263</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -747,7 +747,7 @@
 | Kotlin | 2 | ▊ | 51 | #23 <a href="https://github.com/orlandev/compose-image-blurhash">orlandev/compose-image-blurhash</a> |
 | CSS | 2 | ▊ | 24 | #44 <a href="https://github.com/kevsantamaria/mango-dotfiles">kevsantamaria/mango-dotfiles</a> |
 | Astro | 2 | ▊ | 20 | #58 <a href="https://github.com/ThemeMarket/portfolio-demo-1">ThemeMarket/portfolio-demo-1</a> |
-| HTML | 1 | ▍ | 323 | #2 <a href="https://github.com/GamerHack/GamerHack.github.io">GamerHack/GamerHack.github.io</a> |
+| HTML | 1 | ▍ | 329 | #2 <a href="https://github.com/GamerHack/GamerHack.github.io">GamerHack/GamerHack.github.io</a> |
 | SCSS | 1 | ▍ | 16 | #45 <a href="https://github.com/ricar2ce/yii2-material-theme">ricar2ce/yii2-material-theme</a> |
 | Solidity | 1 | ▍ | 10 | #70 <a href="https://github.com/josem-nex/blockchain101-matcom">josem-nex/blockchain101-matcom</a> |
 | GDScript | 1 | ▍ | 8 | #84 <a href="https://github.com/rogerdv/protoa">rogerdv/protoa</a> |

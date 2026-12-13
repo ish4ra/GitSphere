@@ -130,8 +130,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/hnjm"><img src="https://avatars.githubusercontent.com/u/4480340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hnjm"><b>Hassan Najm</b></a><br><sub>&#64;hnjm</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">4,907</td>
+<td align="right"><b>182</b></td>
+<td align="right">4,912</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/hetari"><img src="https://avatars.githubusercontent.com/u/108173819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hetari"><b>Ebraheem Alhetari</b></a><br><sub>&#64;hetari</sub></td>
-<td align="right"><b>159</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">34</td>
 <td><sub>Yemen</sub></td>
 </tr>

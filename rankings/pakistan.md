@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/Fractal-PrivacyPolicy"><b>byted-technologies/Fractal-PrivacyPolicy</b></a></td>
-<td align="right"><b>1,418</b></td>
+<td align="right"><b>1,415</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/fractalgithubreadme"><b>byted-technologies/fractalgithubreadme</b></a></td>
-<td align="right"><b>1,394</b></td>
+<td align="right"><b>1,392</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
@@ -465,24 +465,24 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><img src="https://github.com/meerilahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meerilahi/Books-Collection"><b>meerilahi/Books-Collection</b></a><br><sub>This repository contains a collection of books I have downloaded related to &#42;&#42;Mathematics&#42;&#42;, &#42;&#42;Artificial Intelligence…</sub></td>
+<td align="right"><b>1,162</b></td>
+<td align="right">386</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/realrashid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realrashid/sweet-alert"><b>realrashid/sweet-alert</b></a><br><sub>A BEAUTIFUL, RESPONSIVE, CUSTOMIZABLE, ACCESSIBLE (WAI-ARIA) REPLACEMENT FOR JAVASCRIPT&#39;S POPUP BOXES FOR LARAVEL</sub></td>
 <td align="right"><b>1,154</b></td>
 <td align="right">166</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/hash3liZer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hash3liZer/WiFiBroot"><b>hash3liZer/WiFiBroot</b></a><br><sub>A Wireless (WPA/WPA2) Pentest/Cracking tool. Captures &amp; Crack 4-way handshake and PMKID key. Also, supports a deauthent…</sub></td>
 <td align="right"><b>1,140</b></td>
 <td align="right">187</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/meerilahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meerilahi/Books-Collection"><b>meerilahi/Books-Collection</b></a><br><sub>This repository contains a collection of books I have downloaded related to &#42;&#42;Mathematics&#42;&#42;, &#42;&#42;Artificial Intelligence…</sub></td>
-<td align="right"><b>1,130</b></td>
-<td align="right">377</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -507,24 +507,24 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/naqashafzal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naqashafzal/AI-Content-Studio"><b>naqashafzal/AI-Content-Studio</b></a><br><sub>A 100% free &amp; open-source AI Content Automation Tool that writes scripts, generates voiceovers, creates videos, and upl…</sub></td>
+<td align="right"><b>1,043</b></td>
+<td align="right">260</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/production-grade-agentic-system"><b>FareedKhan-dev/production-grade-agentic-system</b></a><br><sub>Core 7 layers of production grade agentic system</sub></td>
 <td align="right"><b>1,032</b></td>
 <td align="right">243</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Enclavely.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Enclavely/tailor"><b>Enclavely/tailor</b></a><br><sub>Build beautiful page layouts quickly and easily using your favourite WordPress theme.</sub></td>
 <td align="right"><b>1,030</b></td>
 <td align="right">98</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/naqashafzal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naqashafzal/AI-Content-Studio"><b>naqashafzal/AI-Content-Studio</b></a><br><sub>A 100% free &amp; open-source AI Content Automation Tool that writes scripts, generates voiceovers, creates videos, and upl…</sub></td>
-<td align="right"><b>1,029</b></td>
-<td align="right">253</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/streetwriters.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/streetwriters/notesnook-sync-server"><b>streetwriters/notesnook-sync-server</b></a><br><sub>Sync server for Notesnook (self-hosting in alpha)</sub></td>
-<td align="right"><b>966</b></td>
+<td align="right"><b>967</b></td>
 <td align="right">80</td>
 <td>C#</td>
 </tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/bc160201983.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port"><b>bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port</b></a><br><sub>Uncharted: The Nathan Drake Collection PC port (no game files)</sub></td>
-<td align="right"><b>910</b></td>
+<td align="right"><b>918</b></td>
 <td align="right">30</td>
 <td>C++</td>
 </tr>
@@ -620,15 +620,15 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/1hanzla100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1hanzla100/developer-portfolio"><b>1hanzla100/developer-portfolio</b></a> <sub>archived</sub><br><sub>Software Developer Portfolio Template built with react.js and next.js bootstrap that helps you showcase your work and s…</sub></td>
-<td align="right"><b>808</b></td>
+<td align="right"><b>809</b></td>
 <td align="right">482</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/mubaidr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mubaidr/vite-vue3-browser-extension-v3"><b>mubaidr/vite-vue3-browser-extension-v3</b></a><br><sub>Another vite powered web extension (chrome, firefox, etc.) starter template.</sub></td>
-<td align="right"><b>791</b></td>
-<td align="right">92</td>
+<td align="right"><b>790</b></td>
+<td align="right">91</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -752,7 +752,7 @@
 | Shell | 1 | ▎ | 2.0k | #50 <a href="https://github.com/evildevill/instahack">evildevill/instahack</a> |
 | Objective-C | 1 | ▎ | 1.4k | #59 <a href="https://github.com/erdwin90/crypto-bar-mac">erdwin90/crypto-bar-mac</a> |
 | Dart | 1 | ▎ | 1.0k | #74 <a href="https://github.com/Rykode/Golem">Rykode/Golem</a> |
-| Vue | 1 | ▎ | 791 | #87 <a href="https://github.com/mubaidr/vite-vue3-browser-extension-v3">mubaidr/vite-vue3-browser-extension-v3</a> |
+| Vue | 1 | ▎ | 790 | #87 <a href="https://github.com/mubaidr/vite-vue3-browser-extension-v3">mubaidr/vite-vue3-browser-extension-v3</a> |
 
 </details>
 
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 577 stars; 150 attributed candidates are tracked.
-- 140 multi-repository owners are queued for expansion.
+- 139 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

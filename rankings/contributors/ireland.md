@@ -369,11 +369,11 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/dr-matt-smith"><img src="https://avatars.githubusercontent.com/u/1216855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dr-matt-smith"><b>Matt Smith</b></a><br><sub>&#64;dr-matt-smith · 174 followers</sub></td>
-<td align="right"><b>1,242</b></td>
-<td align="right">1,019</td>
+<td align="right"><b>1,214</b></td>
+<td align="right">996</td>
 <td align="right">22</td>
 <td align="right">0</td>
-<td align="right">149</td>
+<td align="right">146</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -449,7 +449,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/filipesilva"><img src="https://avatars.githubusercontent.com/u/4172079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filipesilva"><b>Filipe Silva</b></a><br><sub>&#64;filipesilva · 1,158 followers</sub></td>
+<td><a href="https://github.com/filipesilva"><img src="https://avatars.githubusercontent.com/u/4172079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filipesilva"><b>Filipe Silva</b></a><br><sub>&#64;filipesilva · 1,159 followers</sub></td>
 <td align="right"><b>863</b></td>
 <td align="right">651</td>
 <td align="right">135</td>
@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/afshinm"><img src="https://avatars.githubusercontent.com/u/314326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afshinm"><b>Afshin Mehrabani</b></a><br><sub>&#64;afshinm · 1,048 followers</sub></td>
+<td><a href="https://github.com/afshinm"><img src="https://avatars.githubusercontent.com/u/314326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afshinm"><b>Afshin Mehrabani</b></a><br><sub>&#64;afshinm · 1,047 followers</sub></td>
 <td align="right"><b>817</b></td>
 <td align="right">779</td>
 <td align="right">22</td>
@@ -530,7 +530,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/finnvoor"><img src="https://avatars.githubusercontent.com/u/8284016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/finnvoor"><b>Finn Voorhees</b></a><br><sub>&#64;finnvoor · 373 followers</sub></td>
+<td><a href="https://github.com/finnvoor"><img src="https://avatars.githubusercontent.com/u/8284016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/finnvoor"><b>Finn Voorhees</b></a><br><sub>&#64;finnvoor · 374 followers</sub></td>
 <td align="right"><b>566</b></td>
 <td align="right">400</td>
 <td align="right">129</td>
@@ -557,7 +557,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/axic"><img src="https://avatars.githubusercontent.com/u/20340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axic"><b>Alex Beregszaszi</b></a><br><sub>&#64;axic · 1,988 followers</sub></td>
+<td><a href="https://github.com/axic"><img src="https://avatars.githubusercontent.com/u/20340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axic"><b>Alex Beregszaszi</b></a><br><sub>&#64;axic · 1,987 followers</sub></td>
 <td align="right"><b>518</b></td>
 <td align="right">329</td>
 <td align="right">111</td>
@@ -629,7 +629,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/lmammino"><img src="https://avatars.githubusercontent.com/u/205629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmammino"><b>Luciano Mammino</b></a><br><sub>&#64;lmammino · 1,637 followers</sub></td>
+<td><a href="https://github.com/lmammino"><img src="https://avatars.githubusercontent.com/u/205629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmammino"><b>Luciano Mammino</b></a><br><sub>&#64;lmammino · 1,636 followers</sub></td>
 <td align="right"><b>427</b></td>
 <td align="right">272</td>
 <td align="right">96</td>
@@ -737,7 +737,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/damienmaguire"><img src="https://avatars.githubusercontent.com/u/9742117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damienmaguire"><b>Damien Maguire</b></a><br><sub>&#64;damienmaguire · 1,107 followers</sub></td>
+<td><a href="https://github.com/damienmaguire"><img src="https://avatars.githubusercontent.com/u/9742117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damienmaguire"><b>Damien Maguire</b></a><br><sub>&#64;damienmaguire · 1,108 followers</sub></td>
 <td align="right"><b>277</b></td>
 <td align="right">224</td>
 <td align="right">36</td>
@@ -881,7 +881,7 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/ppamorim"><img src="https://avatars.githubusercontent.com/u/5521682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ppamorim"><b>Pedro Paulo Amorim</b></a><br><sub>&#64;ppamorim · 415 followers</sub></td>
+<td><a href="https://github.com/ppamorim"><img src="https://avatars.githubusercontent.com/u/5521682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ppamorim"><b>Pedro Paulo Amorim</b></a><br><sub>&#64;ppamorim · 414 followers</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">113</td>
 <td align="right">62</td>

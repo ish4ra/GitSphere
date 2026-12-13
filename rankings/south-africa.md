@@ -172,14 +172,14 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Stacked-Org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stacked-Org/stacked"><b>Stacked-Org/stacked</b></a><br><sub>A Flutter application architecture created from real world scenarios</sub></td>
-<td align="right"><b>1,036</b></td>
+<td align="right"><b>1,037</b></td>
 <td align="right">247</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/IzakMarais.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IzakMarais/reporter"><b>IzakMarais/reporter</b></a><br><sub>Service that generates a PDF report from a Grafana dashboard</sub></td>
-<td align="right"><b>1,021</b></td>
+<td align="right"><b>1,020</b></td>
 <td align="right">320</td>
 <td>Go</td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/laurenwaller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laurenwaller/cssco"><b>laurenwaller/cssco</b></a><br><sub>Photographic filters made with CSS, inspired by VSCO and CSSgram</sub></td>
-<td align="right"><b>762</b></td>
+<td align="right"><b>761</b></td>
 <td align="right">29</td>
 <td>CSS</td>
 </tr>
@@ -599,14 +599,14 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/xXxTheDarkprogramerxXx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xXxTheDarkprogramerxXx/PS4_Tools"><b>xXxTheDarkprogramerxXx/PS4&#95;Tools</b></a><br><sub>Collection Of Open Source PS4 Tools all in one Library All Written in C#</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">47</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/Razor12911.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Razor12911/xtool"><b>Razor12911/xtool</b></a> <sub>archived</sub><br><sub>Just some tool repackers like to use...</sub></td>
-<td align="right"><b>374</b></td>
+<td align="right"><b>373</b></td>
 <td align="right">44</td>
 <td>Pascal</td>
 </tr>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/David-vz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/David-vz/MonsterHunterPortable3rdHDRemake"><b>David-vz/MonsterHunterPortable3rdHDRemake</b></a><br><sub>Repo for a texture upscaling project for PSP&#39;s Monster Hunter Portable 3rd HD</sub></td>
 <td align="right"><b>355</b></td>
-<td align="right">287</td>
+<td align="right">286</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/LukeRenton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LukeRenton/explore-claude-code"><b>LukeRenton/explore-claude-code</b></a><br><sub>Learn Claude Code by exploring it as it was designed - interactive IDE-style docs for commands, MCP, skills, CLAUDE.md…</sub></td>
-<td align="right"><b>341</b></td>
+<td align="right"><b>342</b></td>
 <td align="right">36</td>
 <td>JavaScript</td>
 </tr>
@@ -754,7 +754,7 @@
 | Vue | 1 | ▍ | 522 | #60 <a href="https://github.com/ThaumRystra/DiceCloud">ThaumRystra/DiceCloud</a> |
 | Elixir | 1 | ▍ | 513 | #63 <a href="https://github.com/redrabbit/git.limo">redrabbit/git.limo</a> |
 | Kotlin | 1 | ▍ | 433 | #74 <a href="https://github.com/ricknout/android-mdc-theming">ricknout/android-mdc-theming</a> |
-| Pascal | 1 | ▍ | 374 | #84 <a href="https://github.com/Razor12911/xtool">Razor12911/xtool</a> |
+| Pascal | 1 | ▍ | 373 | #84 <a href="https://github.com/Razor12911/xtool">Razor12911/xtool</a> |
 | C++ | 1 | ▍ | 359 | #88 <a href="https://github.com/hfjooste/UltimateStarterKit">hfjooste/UltimateStarterKit</a> |
 | AutoHotkey | 1 | ▍ | 340 | #97 <a href="https://github.com/schalkburger/ExplorerF11Fix">schalkburger/ExplorerF11Fix</a> |
 
@@ -766,7 +766,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 338 stars; 150 attributed candidates are tracked.
-- 134 multi-repository owners are queued for expansion.
+- 127 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

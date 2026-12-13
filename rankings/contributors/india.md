@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>153</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;151k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>153</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;151k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IN.json">JSON</a>
 
 </div>
 
@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/Kuberwastaken"><img src="https://avatars.githubusercontent.com/u/97027230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kuberwastaken"><b>Kuber Mehta</b></a><br><sub>&#64;Kuberwastaken · 965 followers</sub></td>
+<td><a href="https://github.com/Kuberwastaken"><img src="https://avatars.githubusercontent.com/u/97027230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kuberwastaken"><b>Kuber Mehta</b></a><br><sub>&#64;Kuberwastaken · 967 followers</sub></td>
 <td align="right"><b>6,459</b></td>
 <td align="right">6,039</td>
 <td align="right">203</td>
@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/anistark"><img src="https://avatars.githubusercontent.com/u/5357586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anistark"><b>Ani</b></a><br><sub>&#64;anistark · 264 followers</sub></td>
+<td><a href="https://github.com/anistark"><img src="https://avatars.githubusercontent.com/u/5357586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anistark"><b>Ani</b></a><br><sub>&#64;anistark · 265 followers</sub></td>
 <td align="right"><b>2,087</b></td>
 <td align="right">1,335</td>
 <td align="right">511</td>
@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/PramodDutta"><img src="https://avatars.githubusercontent.com/u/1409610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PramodDutta"><b>Promode</b></a><br><sub>&#64;PramodDutta · 2,039 followers</sub></td>
+<td><a href="https://github.com/PramodDutta"><img src="https://avatars.githubusercontent.com/u/1409610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PramodDutta"><b>Promode</b></a><br><sub>&#64;PramodDutta · 2,040 followers</sub></td>
 <td align="right"><b>1,386</b></td>
 <td align="right">1,260</td>
 <td align="right">48</td>
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/avinassh"><img src="https://avatars.githubusercontent.com/u/640792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avinassh"><b>Avinash Sajjanshetty</b></a><br><sub>&#64;avinassh · 1,445 followers</sub></td>
+<td><a href="https://github.com/avinassh"><img src="https://avatars.githubusercontent.com/u/640792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avinassh"><b>Avinash Sajjanshetty</b></a><br><sub>&#64;avinassh · 1,443 followers</sub></td>
 <td align="right"><b>1,301</b></td>
 <td align="right">837</td>
 <td align="right">213</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/shivaylamba"><img src="https://avatars.githubusercontent.com/u/19529592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shivaylamba"><b>Shivay Lamba</b></a><br><sub>&#64;shivaylamba · 1,946 followers</sub></td>
+<td><a href="https://github.com/shivaylamba"><img src="https://avatars.githubusercontent.com/u/19529592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shivaylamba"><b>Shivay Lamba</b></a><br><sub>&#64;shivaylamba · 1,945 followers</sub></td>
 <td align="right"><b>1,042</b></td>
 <td align="right">623</td>
 <td align="right">113</td>
@@ -512,7 +512,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/bpbpublications"><img src="https://avatars.githubusercontent.com/u/41231825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bpbpublications"><b>BPB Online</b></a><br><sub>&#64;bpbpublications · 1,160 followers</sub></td>
+<td><a href="https://github.com/bpbpublications"><img src="https://avatars.githubusercontent.com/u/41231825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bpbpublications"><b>BPB Online</b></a><br><sub>&#64;bpbpublications · 1,161 followers</sub></td>
 <td align="right"><b>475</b></td>
 <td align="right">374</td>
 <td align="right">0</td>
@@ -647,15 +647,6 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/mongoloidkhulmikuki366385"><img src="https://avatars.githubusercontent.com/u/74594896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mongoloidkhulmikuki366385"><b>Lunkhopao Haokip</b></a><br><sub>&#64;mongoloidkhulmikuki366385 · 189 followers</sub></td>
-<td align="right"><b>323</b></td>
-<td align="right">0</td>
-<td align="right">323</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/Msocial123"><img src="https://avatars.githubusercontent.com/u/83748367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Msocial123"><b>Murali Mohan Mabbu &#124;&#124; Founder &amp; CEO</b></a><br><sub>&#64;Msocial123 · 148 followers</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">247</td>
@@ -664,7 +655,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/singhsanket143"><img src="https://avatars.githubusercontent.com/u/29747452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/singhsanket143"><b>Sanket Singh</b></a><br><sub>&#64;singhsanket143 · 5,143 followers</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">228</td>
@@ -673,7 +664,7 @@
 <td align="right">39</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/tkmagesh"><img src="https://avatars.githubusercontent.com/u/136293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tkmagesh"><b>Magesh</b></a><br><sub>&#64;tkmagesh · 597 followers</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">280</td>
@@ -682,13 +673,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/rajeshm20"><img src="https://avatars.githubusercontent.com/u/8141399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rajeshm20"><b>Rajesh Mani</b></a><br><sub>&#64;rajeshm20 · 112 followers</sub></td>
 <td align="right"><b>292</b></td>
 <td align="right">209</td>
 <td align="right">20</td>
 <td align="right">0</td>
 <td align="right">40</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/mongoloidkhulmikuki366385"><img src="https://avatars.githubusercontent.com/u/74594896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mongoloidkhulmikuki366385"><b>Lunkhopao Haokip</b></a><br><sub>&#64;mongoloidkhulmikuki366385 · 189 followers</sub></td>
+<td align="right"><b>276</b></td>
+<td align="right">0</td>
+<td align="right">276</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/mohd14shoeb"><img src="https://avatars.githubusercontent.com/u/892742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohd14shoeb"><b>Shoeb Khan</b></a><br><sub>&#64;mohd14shoeb · 187 followers</sub></td>
+<td><a href="https://github.com/mohd14shoeb"><img src="https://avatars.githubusercontent.com/u/892742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohd14shoeb"><b>Shoeb Khan</b></a><br><sub>&#64;mohd14shoeb · 186 followers</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">68</td>
 <td align="right">1</td>
@@ -1050,7 +1050,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 165 of 2,051 discovered developers (1,886 awaiting measurement).
+- **Measured:** 165 of 2,052 discovered developers (1,887 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 184 in round 2.

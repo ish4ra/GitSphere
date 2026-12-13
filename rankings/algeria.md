@@ -102,8 +102,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/BYTEDz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BYTEDz/PCLink"><b>BYTEDz/PCLink</b></a><br><sub>Cross-platform desktop app for secure remote PC control and management, featuring a lightweight built-in WebUI and API…</sub></td>
-<td align="right"><b>950</b></td>
-<td align="right">61</td>
+<td align="right"><b>951</b></td>
+<td align="right">60</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/YasserNull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserNull/shappky"><b>YasserNull/shappky</b></a><br><sub>A simple app to boost performance by stopping background apps, relying on Root/Shizuku permissions.</sub></td>
-<td align="right"><b>677</b></td>
+<td align="right"><b>678</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/01walid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/01walid/awesome-arabic"><b>01walid/awesome-arabic</b></a><br><sub>A curated list of awesome projects and dev/design resources for supporting Arabic computational needs.</sub></td>
 <td align="right"><b>565</b></td>
-<td align="right">152</td>
+<td align="right">153</td>
 <td>—</td>
 </tr>
 <tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/edaywalid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edaywalid/undo"><b>edaywalid/undo</b></a><br><sub>Undo what the last shell command did to the filesystem</sub></td>
-<td align="right"><b>400</b></td>
+<td align="right"><b>401</b></td>
 <td align="right">14</td>
 <td>Go</td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/svoboda18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/svoboda18/magiskboot"><b>svoboda18/magiskboot</b></a><br><sub>(dirty) MagiskBoot - Boot Image Modification Tool (Windows)</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">36</td>
 <td>C++</td>
 </tr>
@@ -411,7 +411,7 @@
 <td align="right">56</td>
 <td><img src="https://github.com/bing0o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bing0o/Python-Scripts"><b>bing0o/Python-Scripts</b></a><br><sub>Collection of Python Scripts</sub></td>
 <td align="right"><b>193</b></td>
-<td align="right">73</td>
+<td align="right">74</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/personal-ai-assistant"><b>kaymen99/personal-ai-assistant</b></a><br><sub>Your personal AI assistant powered by multiple AI agents. Connects to WhatsApp, Slack, or Telegram to manage your email…</sub></td>
 <td align="right"><b>187</b></td>
-<td align="right">48</td>
+<td align="right">47</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -451,22 +451,22 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/Upwork-AI-jobs-applier"><b>kaymen99/Upwork-AI-jobs-applier</b></a><br><sub>AI tool for automating Upwork job applications using AI agents to find and qualify jobs, write personalized cover lette…</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">41</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><img src="https://github.com/YasserNull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserNull/setbox"><b>YasserNull/setbox</b></a> <sub>archived</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">10</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">63</td>
-<td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/Upwork-AI-jobs-applier"><b>kaymen99/Upwork-AI-jobs-applier</b></a><br><sub>AI tool for automating Upwork job applications using AI agents to find and qualify jobs, write personalized cover lette…</sub></td>
-<td align="right"><b>171</b></td>
-<td align="right">41</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">64</td>
 <td><img src="https://github.com/RabehX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RabehX/Securify"><b>RabehX/Securify</b></a><br><sub>Yet Another Root Checker and Play Integrity API Application.</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>171</b></td>
 <td align="right">6</td>
 <td>Kotlin</td>
 </tr>
@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/aave-flashloan-arbitrage"><b>kaymen99/aave-flashloan-arbitrage</b></a><br><sub>This a smart contract for performing arbitrage with AAVE flashloan between Uniswap &amp; Sushiswap</sub></td>
 <td align="right"><b>168</b></td>
-<td align="right">49</td>
+<td align="right">48</td>
 <td>Solidity</td>
 </tr>
 <tr>
@@ -745,14 +745,14 @@
 | Jupyter Notebook | 2 | ▋ | 3.5k | #2 <a href="https://github.com/x4nth055/pythoncode-tutorials">x4nth055/pythoncode-tutorials</a> |
 | Vue | 2 | ▋ | 855 | #16 <a href="https://github.com/yaminncco/vue-sidebar-menu">yaminncco/vue-sidebar-menu</a> |
 | Swift | 2 | ▋ | 664 | #20 <a href="https://github.com/aimen08/noty">aimen08/noty</a> |
-| Go | 2 | ▋ | 515 | #28 <a href="https://github.com/edaywalid/undo">edaywalid/undo</a> |
+| Go | 2 | ▋ | 516 | #28 <a href="https://github.com/edaywalid/undo">edaywalid/undo</a> |
 | Batchfile | 2 | ▋ | 286 | #71 <a href="https://github.com/haithamaouati/BW11">haithamaouati/BW11</a> |
 | GDScript | 1 | ▎ | 368 | #30 <a href="https://github.com/OBKF/Godot-Trail-System">OBKF/Godot-Trail-System</a> |
 | Pascal | 1 | ▎ | 319 | #34 <a href="https://github.com/sb53systems/G-Code-Flow-Temperature-Controller">sb53systems/G-Code-Flow-Temperature-Con…</a> |
 | Rust | 1 | ▎ | 288 | #38 <a href="https://github.com/nferhat/fht-compositor">nferhat/fht-compositor</a> |
 | C | 1 | ▎ | 280 | #41 <a href="https://github.com/skuza-oss/downhill-revived">skuza-oss/downhill-revived</a> |
 | C# | 1 | ▎ | 246 | #43 <a href="https://github.com/Khiro95/Awqat-Salaat">Khiro95/Awqat-Salaat</a> |
-| C++ | 1 | ▎ | 195 | #54 <a href="https://github.com/svoboda18/magiskboot">svoboda18/magiskboot</a> |
+| C++ | 1 | ▎ | 196 | #54 <a href="https://github.com/svoboda18/magiskboot">svoboda18/magiskboot</a> |
 | Solidity | 1 | ▎ | 168 | #65 <a href="https://github.com/kaymen99/aave-flashloan-arbitrage">kaymen99/aave-flashloan-arbitrage</a> |
 | Lua | 1 | ▎ | 146 | #75 <a href="https://github.com/bkader/Skada-WoTLK">bkader/Skada-WoTLK</a> |
 | Ruby | 1 | ▎ | 138 | #80 <a href="https://github.com/M4sc3r4n0/avoidz">M4sc3r4n0/avoidz</a> |
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 115 stars; 150 attributed candidates are tracked.
-- 139 multi-repository owners are queued for expansion.
+- 133 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

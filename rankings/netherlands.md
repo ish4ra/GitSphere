@@ -319,8 +319,8 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/jely2002.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jely2002/youtube-dl-gui"><b>jely2002/youtube-dl-gui</b></a><br><sub>Open Video Downloader - A cross-platform GUI for youtube-dl made in Rust with Tauri and Vue + Typescript.</sub></td>
-<td align="right"><b>9,858</b></td>
-<td align="right">706</td>
+<td align="right"><b>9,867</b></td>
+<td align="right">708</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/dorssel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorssel/usbipd-win"><b>dorssel/usbipd-win</b></a><br><sub>Windows software for sharing locally connected USB devices to other machines, including Hyper-V guests and WSL 2.</sub></td>
-<td align="right"><b>6,373</b></td>
+<td align="right"><b>6,375</b></td>
 <td align="right">389</td>
 <td>C#</td>
 </tr>
@@ -760,7 +760,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4,427 stars; 150 attributed candidates are tracked.
-- 104 multi-repository owners are queued for expansion.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

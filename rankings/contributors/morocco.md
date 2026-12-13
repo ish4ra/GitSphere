@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/ImadSaddik"><img src="https://avatars.githubusercontent.com/u/79410781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ImadSaddik"><b>Imad Saddik</b></a><br><sub>&#64;ImadSaddik · 320 followers</sub></td>
+<td><a href="https://github.com/ImadSaddik"><img src="https://avatars.githubusercontent.com/u/79410781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ImadSaddik"><b>Imad Saddik</b></a><br><sub>&#64;ImadSaddik · 319 followers</sub></td>
 <td align="right"><b>2,242</b></td>
 <td align="right">1,918</td>
 <td align="right">205</td>
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/zakarialaoui10"><img src="https://avatars.githubusercontent.com/u/63521765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakarialaoui10"><b>ZAKARIA ELALAOUI</b></a><br><sub>&#64;zakarialaoui10 · 1,396 followers</sub></td>
+<td><a href="https://github.com/zakarialaoui10"><img src="https://avatars.githubusercontent.com/u/63521765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakarialaoui10"><b>ZAKARIA ELALAOUI</b></a><br><sub>&#64;zakarialaoui10 · 1,397 followers</sub></td>
 <td align="right"><b>1,688</b></td>
 <td align="right">1,609</td>
 <td align="right">36</td>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Abdellahsyani"><img src="https://avatars.githubusercontent.com/u/133210126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdellahsyani"><b>Abdellah</b></a><br><sub>&#64;Abdellahsyani · 1,326 followers</sub></td>
+<td><a href="https://github.com/Abdellahsyani"><img src="https://avatars.githubusercontent.com/u/133210126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdellahsyani"><b>Abdellah</b></a><br><sub>&#64;Abdellahsyani · 1,327 followers</sub></td>
 <td align="right"><b>889</b></td>
 <td align="right">831</td>
 <td align="right">12</td>
@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/yezz123"><img src="https://avatars.githubusercontent.com/u/52716203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yezz123"><b>Yasser Tahiri</b></a><br><sub>&#64;yezz123 · 921 followers</sub></td>
+<td><a href="https://github.com/yezz123"><img src="https://avatars.githubusercontent.com/u/52716203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yezz123"><b>Yasser Tahiri</b></a><br><sub>&#64;yezz123 · 920 followers</sub></td>
 <td align="right"><b>793</b></td>
 <td align="right">625</td>
 <td align="right">66</td>
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/aymanemehdi"><img src="https://avatars.githubusercontent.com/u/119676798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aymanemehdi"><b>Aymane Mehdi</b></a><br><sub>&#64;aymanemehdi · 1,638 followers</sub></td>
+<td><a href="https://github.com/aymanemehdi"><img src="https://avatars.githubusercontent.com/u/119676798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aymanemehdi"><b>Aymane Mehdi</b></a><br><sub>&#64;aymanemehdi · 1,636 followers</sub></td>
 <td align="right"><b>746</b></td>
 <td align="right">596</td>
 <td align="right">83</td>
@@ -602,7 +602,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/ILyasZobair"><img src="https://avatars.githubusercontent.com/u/136468474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ILyasZobair"><b>ILyas Zobair</b></a><br><sub>&#64;ILyasZobair · 1,461 followers</sub></td>
+<td><a href="https://github.com/ILyasZobair"><img src="https://avatars.githubusercontent.com/u/136468474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ILyasZobair"><b>ILyas Zobair</b></a><br><sub>&#64;ILyasZobair · 1,491 followers</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">46</td>
 <td align="right">0</td>
@@ -1037,7 +1037,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 1,235 discovered developers (1,071 awaiting measurement).
+- **Measured:** 164 of 1,237 discovered developers (1,073 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 173 in round 1.

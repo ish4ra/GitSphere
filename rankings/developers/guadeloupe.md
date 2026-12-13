@@ -129,37 +129,37 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/Lilian-IncTys"><img src="https://avatars.githubusercontent.com/u/202429231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lilian-IncTys"><b>Lilian-IncTys</b></a><br><sub>&#64;Lilian-IncTys</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">1</td>
+<td><sub>Guadeloupe</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/Gaelle-charles"><img src="https://avatars.githubusercontent.com/u/54911761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gaelle-charles"><b>Gaëlle CHARLES-BELAMOUR</b></a><br><sub>&#64;Gaelle-charles</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">20</td>
 <td><sub>Guadeloupe (FWI)</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/sype"><img src="https://avatars.githubusercontent.com/u/1100203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sype"><b>Sebastien Pincemail</b></a><br><sub>&#64;sype</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">20</td>
 <td><sub>Paris / Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/gbaccetta"><img src="https://avatars.githubusercontent.com/u/14019370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gbaccetta"><b>Giovanni Accetta</b></a><br><sub>&#64;gbaccetta</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">11</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/Yoel-PEPIN"><img src="https://avatars.githubusercontent.com/u/57906011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yoel-PEPIN"><b>Yoël Pépin</b></a><br><sub>&#64;Yoel-PEPIN</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
-<td><sub>Guadeloupe</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/Lilian-IncTys"><img src="https://avatars.githubusercontent.com/u/202429231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lilian-IncTys"><b>Lilian-IncTys</b></a><br><sub>&#64;Lilian-IncTys</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
@@ -255,45 +255,45 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/liio404"><img src="https://avatars.githubusercontent.com/u/25843761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liio404"><b>Lionel COLLIDOR</b></a><br><sub>&#64;liio404</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">8</td>
-<td><sub>Guadeloupe</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/mrv971"><img src="https://avatars.githubusercontent.com/u/45149451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrv971"><b>Marvrick</b></a><br><sub>&#64;mrv971</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/IliesZazu"><img src="https://avatars.githubusercontent.com/u/21285834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IliesZazu"><b>IliesZazu</b></a><br><sub>&#64;IliesZazu</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/lougan"><img src="https://avatars.githubusercontent.com/u/29384004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lougan"><b>lougan</b></a><br><sub>&#64;lougan</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/KaribbeanCreative"><img src="https://avatars.githubusercontent.com/u/132846743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KaribbeanCreative"><b>Karibbean Creative</b></a><br><sub>&#64;KaribbeanCreative</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">19</td>
 <td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/IsraelProjects-source"><img src="https://avatars.githubusercontent.com/u/69691123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IsraelProjects-source"><b>Israel Rios</b></a><br><sub>&#64;IsraelProjects-source</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">13</td>
 <td><sub>Guadalupe</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/liio404"><img src="https://avatars.githubusercontent.com/u/25843761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liio404"><b>Lionel COLLIDOR</b></a><br><sub>&#64;liio404</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">8</td>
+<td><sub>Guadeloupe</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -921,10 +921,10 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Guadalupe | 7 | ████████ | #39 <a href="https://github.com/IsraelProjects-source">&#64;IsraelProjects-source</a> |
+| Guadalupe | 7 | ████████ | #38 <a href="https://github.com/IsraelProjects-source">&#64;IsraelProjects-source</a> |
 | Les Abymes | 4 | ████▋ | #27 <a href="https://github.com/SuperNours7">&#64;SuperNours7</a> |
 | Le Moule | 3 | ███▍ | #6 <a href="https://github.com/BLVCK971">&#64;BLVCK971</a> |
-| Guadeloupe (FWI) | 3 | ███▍ | #16 <a href="https://github.com/Gaelle-charles">&#64;Gaelle-charles</a> |
+| Guadeloupe (FWI) | 3 | ███▍ | #17 <a href="https://github.com/Gaelle-charles">&#64;Gaelle-charles</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

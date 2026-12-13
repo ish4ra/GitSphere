@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/peter279k"><img src="https://avatars.githubusercontent.com/u/9021747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peter279k"><b>Chun-Sheng, Li</b></a><br><sub>&#64;peter279k · 2,325 followers</sub></td>
+<td><a href="https://github.com/peter279k"><img src="https://avatars.githubusercontent.com/u/9021747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peter279k"><b>Chun-Sheng, Li</b></a><br><sub>&#64;peter279k · 2,318 followers</sub></td>
 <td align="right"><b>10,370</b></td>
 <td align="right">10,264</td>
 <td align="right">46</td>
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doggy8088"><b>Will 保哥</b></a><br><sub>&#64;doggy8088 · 4,638 followers</sub></td>
+<td><a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doggy8088"><b>Will 保哥</b></a><br><sub>&#64;doggy8088 · 4,639 followers</sub></td>
 <td align="right"><b>4,598</b></td>
 <td align="right">4,038</td>
 <td align="right">273</td>
@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/appleboy"><b>Bo-Yi Wu</b></a><br><sub>&#64;appleboy · 7,588 followers</sub></td>
+<td><a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/appleboy"><b>Bo-Yi Wu</b></a><br><sub>&#64;appleboy · 7,587 followers</sub></td>
 <td align="right"><b>3,429</b></td>
 <td align="right">2,591</td>
 <td align="right">702</td>
@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/PeterDaveHello"><img src="https://avatars.githubusercontent.com/u/3691490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeterDaveHello"><b>Peter Dave Hello</b></a><br><sub>&#64;PeterDaveHello · 1,901 followers</sub></td>
+<td><a href="https://github.com/PeterDaveHello"><img src="https://avatars.githubusercontent.com/u/3691490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeterDaveHello"><b>Peter Dave Hello</b></a><br><sub>&#64;PeterDaveHello · 1,900 followers</sub></td>
 <td align="right"><b>2,918</b></td>
 <td align="right">1,339</td>
 <td align="right">1,101</td>
@@ -377,6 +377,15 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/brlin-tw"><img src="https://avatars.githubusercontent.com/u/13408130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brlin-tw"><b>林博仁 Buo-ren Lin</b></a><br><sub>&#64;brlin-tw · 187 followers</sub></td>
+<td align="right"><b>1,608</b></td>
+<td align="right">1,216</td>
+<td align="right">90</td>
+<td align="right">20</td>
+<td align="right">181</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/philipz"><img src="https://avatars.githubusercontent.com/u/664465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philipz"><b>philipz</b></a><br><sub>&#64;philipz · 221 followers</sub></td>
 <td align="right"><b>1,600</b></td>
 <td align="right">1,116</td>
@@ -385,7 +394,7 @@
 <td align="right">154</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/John-Lin"><img src="https://avatars.githubusercontent.com/u/4214069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/John-Lin"><b>Che-Wei Lin</b></a><br><sub>&#64;John-Lin · 344 followers</sub></td>
 <td align="right"><b>1,588</b></td>
 <td align="right">1,307</td>
@@ -394,7 +403,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/JohnAZoidberg"><img src="https://avatars.githubusercontent.com/u/5307138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnAZoidberg"><b>Daniel Schaefer</b></a><br><sub>&#64;JohnAZoidberg · 219 followers</sub></td>
 <td align="right"><b>1,581</b></td>
 <td align="right">1,154</td>
@@ -403,7 +412,7 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/kkdai"><img src="https://avatars.githubusercontent.com/u/2252691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kkdai"><b>Evan Lin</b></a><br><sub>&#64;kkdai · 1,704 followers</sub></td>
 <td align="right"><b>1,541</b></td>
 <td align="right">1,091</td>
@@ -412,22 +421,13 @@
 <td align="right">218</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/dboyliao"><img src="https://avatars.githubusercontent.com/u/6830390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dboyliao"><b>dboyliao</b></a><br><sub>&#64;dboyliao · 146 followers</sub></td>
 <td align="right"><b>1,507</b></td>
 <td align="right">1,066</td>
 <td align="right">306</td>
 <td align="right">125</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/brlin-tw"><img src="https://avatars.githubusercontent.com/u/13408130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brlin-tw"><b>林博仁 Buo-ren Lin</b></a><br><sub>&#64;brlin-tw · 187 followers</sub></td>
-<td align="right"><b>1,489</b></td>
-<td align="right">1,113</td>
-<td align="right">88</td>
-<td align="right">19</td>
-<td align="right">169</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -539,7 +539,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/uranusjr"><img src="https://avatars.githubusercontent.com/u/605277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uranusjr"><b>Tzu-ping Chung</b></a><br><sub>&#64;uranusjr · 1,232 followers</sub></td>
+<td><a href="https://github.com/uranusjr"><img src="https://avatars.githubusercontent.com/u/605277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uranusjr"><b>Tzu-ping Chung</b></a><br><sub>&#64;uranusjr · 1,234 followers</sub></td>
 <td align="right"><b>883</b></td>
 <td align="right">161</td>
 <td align="right">145</td>
@@ -791,7 +791,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/kaochenlong"><img src="https://avatars.githubusercontent.com/u/33090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaochenlong"><b>Eddie Kao 高見龍</b></a><br><sub>&#64;kaochenlong · 1,688 followers</sub></td>
+<td><a href="https://github.com/kaochenlong"><img src="https://avatars.githubusercontent.com/u/33090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaochenlong"><b>Eddie Kao 高見龍</b></a><br><sub>&#64;kaochenlong · 1,686 followers</sub></td>
 <td align="right"><b>347</b></td>
 <td align="right">315</td>
 <td align="right">3</td>
@@ -1042,7 +1042,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 1,409 discovered developers (1,256 awaiting measurement).
+- **Measured:** 153 of 1,397 discovered developers (1,244 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 57 in round 1.

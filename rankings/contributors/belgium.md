@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/brendt"><img src="https://avatars.githubusercontent.com/u/6905297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brendt"><b>Brent Roose</b></a><br><sub>&#64;brendt · 2,069 followers</sub></td>
+<td><a href="https://github.com/brendt"><img src="https://avatars.githubusercontent.com/u/6905297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brendt"><b>Brent Roose</b></a><br><sub>&#64;brendt · 2,073 followers</sub></td>
 <td align="right"><b>6,241</b></td>
 <td align="right">5,704</td>
 <td align="right">263</td>
@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/erikdubois"><img src="https://avatars.githubusercontent.com/u/10594806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erikdubois"><b>Erik Dubois</b></a><br><sub>&#64;erikdubois · 1,204 followers</sub></td>
+<td><a href="https://github.com/erikdubois"><img src="https://avatars.githubusercontent.com/u/10594806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erikdubois"><b>Erik Dubois</b></a><br><sub>&#64;erikdubois · 1,203 followers</sub></td>
 <td align="right"><b>6,067</b></td>
 <td align="right">5,959</td>
 <td align="right">0</td>
@@ -683,6 +683,15 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/octonato"><img src="https://avatars.githubusercontent.com/u/502982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/octonato"><b>Renato Cavalcanti</b></a><br><sub>&#64;octonato · 182 followers</sub></td>
+<td align="right"><b>862</b></td>
+<td align="right">434</td>
+<td align="right">127</td>
+<td align="right">265</td>
+<td align="right">23</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/wimdeblauwe"><img src="https://avatars.githubusercontent.com/u/1115823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wimdeblauwe"><b>Wim Deblauwe</b></a><br><sub>&#64;wimdeblauwe · 410 followers</sub></td>
 <td align="right"><b>846</b></td>
 <td align="right">651</td>
@@ -691,22 +700,13 @@
 <td align="right">68</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/blambeau"><img src="https://avatars.githubusercontent.com/u/56934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blambeau"><b>Bernard Lambeau</b></a><br><sub>&#64;blambeau · 118 followers</sub></td>
 <td align="right"><b>807</b></td>
 <td align="right">728</td>
 <td align="right">79</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/octonato"><img src="https://avatars.githubusercontent.com/u/502982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/octonato"><b>Renato Cavalcanti</b></a><br><sub>&#64;octonato · 182 followers</sub></td>
-<td align="right"><b>789</b></td>
-<td align="right">376</td>
-<td align="right">122</td>
-<td align="right">256</td>
-<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -963,11 +963,11 @@
 | 127 | [Matthias Moulin](https://github.com/matt77hias) <sub>&#64;matt77hias</sub> | **150** | 148 | 1 | 0 | 0 |
 | 128 | [Robin Berjon](https://github.com/darobin) <sub>&#64;darobin</sub> | **149** | 83 | 16 | 11 | 22 |
 | 129 | [Aad Versteden](https://github.com/madnificent) <sub>&#64;madnificent</sub> | **137** | 126 | 7 | 0 | 0 |
-| 130 | [Bart Jacobs](https://github.com/btj) <sub>&#64;btj</sub> | **137** | 83 | 39 | 4 | 2 |
-| 131 | [Dirk Van Haerenborgh](https://github.com/vhdirk) <sub>&#64;vhdirk</sub> | **124** | 87 | 21 | 1 | 7 |
-| 132 | [Guillaume Quittet](https://github.com/gquittet) <sub>&#64;gquittet</sub> | **117** | 115 | 0 | 0 | 1 |
-| 133 | [Pierre-Antoine Delnatte](https://github.com/leny) <sub>&#64;leny</sub> | **114** | 113 | 0 | 0 | 0 |
-| 134 | [Hugo Herter](https://github.com/hoh) <sub>&#64;hoh</sub> | **113** | 80 | 14 | 6 | 8 |
+| 130 | [Dirk Van Haerenborgh](https://github.com/vhdirk) <sub>&#64;vhdirk</sub> | **124** | 87 | 21 | 1 | 7 |
+| 131 | [Guillaume Quittet](https://github.com/gquittet) <sub>&#64;gquittet</sub> | **117** | 115 | 0 | 0 | 1 |
+| 132 | [Pierre-Antoine Delnatte](https://github.com/leny) <sub>&#64;leny</sub> | **114** | 113 | 0 | 0 | 0 |
+| 133 | [Hugo Herter](https://github.com/hoh) <sub>&#64;hoh</sub> | **113** | 80 | 14 | 6 | 8 |
+| 134 | [Bart Jacobs](https://github.com/btj) <sub>&#64;btj</sub> | **113** | 72 | 27 | 4 | 1 |
 | 135 | [Kevin Dockx](https://github.com/KevinDockx) <sub>&#64;KevinDockx</sub> | **105** | 84 | 1 | 0 | 5 |
 | 136 | [Fabien Benetou](https://github.com/Utopiah) <sub>&#64;Utopiah</sub> | **98** | 11 | 9 | 1 | 70 |
 | 137 | [Sebastian De Deyne](https://github.com/sebastiandedeyne) <sub>&#64;sebastiandedeyne</sub> | **96** | 79 | 11 | 3 | 2 |
@@ -1074,7 +1074,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 188 of 1,341 discovered developers (1,153 awaiting measurement).
+- **Measured:** 188 of 1,348 discovered developers (1,160 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 151 in round 1.

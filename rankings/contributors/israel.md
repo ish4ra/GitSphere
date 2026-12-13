@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>157</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;218k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>157</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;223k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IL.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/veltzer"><img src="https://avatars.githubusercontent.com/u/528278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veltzer"><b>Mark Veltzer</b></a><br><sub>&#64;veltzer · 163 followers</sub></td>
-<td align="right"><b>26,485</b></td>
-<td align="right">26,447</td>
+<td align="right"><b>31,938</b></td>
+<td align="right">31,899</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lirantal"><b>Liran Tal</b></a><br><sub>&#64;lirantal · 2,584 followers</sub></td>
+<td><a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lirantal"><b>Liran Tal</b></a><br><sub>&#64;lirantal · 2,583 followers</sub></td>
 <td align="right"><b>7,767</b></td>
 <td align="right">6,365</td>
 <td align="right">1,100</td>
@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/romange"><img src="https://avatars.githubusercontent.com/u/3674760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romange"><b>Roman Gershman</b></a><br><sub>&#64;romange · 1,080 followers</sub></td>
+<td><a href="https://github.com/romange"><img src="https://avatars.githubusercontent.com/u/3674760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romange"><b>Roman Gershman</b></a><br><sub>&#64;romange · 1,079 followers</sub></td>
 <td align="right"><b>1,915</b></td>
 <td align="right">532</td>
 <td align="right">516</td>
@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/ayende"><img src="https://avatars.githubusercontent.com/u/116915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayende"><b>Ayende Rahien</b></a><br><sub>&#64;ayende · 2,103 followers</sub></td>
+<td><a href="https://github.com/ayende"><img src="https://avatars.githubusercontent.com/u/116915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayende"><b>Ayende Rahien</b></a><br><sub>&#64;ayende · 2,102 followers</sub></td>
 <td align="right"><b>872</b></td>
 <td align="right">269</td>
 <td align="right">149</td>
@@ -791,7 +791,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/jondot"><img src="https://avatars.githubusercontent.com/u/83390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jondot"><b>Dotan J. Nahum</b></a><br><sub>&#64;jondot · 1,707 followers</sub></td>
+<td><a href="https://github.com/jondot"><img src="https://avatars.githubusercontent.com/u/83390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jondot"><b>Dotan J. Nahum</b></a><br><sub>&#64;jondot · 1,705 followers</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">256</td>
 <td align="right">69</td>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/snoyberg"><img src="https://avatars.githubusercontent.com/u/49415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snoyberg"><b>Michael Snoyman</b></a><br><sub>&#64;snoyberg · 1,520 followers</sub></td>
+<td><a href="https://github.com/snoyberg"><img src="https://avatars.githubusercontent.com/u/49415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snoyberg"><b>Michael Snoyman</b></a><br><sub>&#64;snoyberg · 1,519 followers</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">212</td>
 <td align="right">47</td>

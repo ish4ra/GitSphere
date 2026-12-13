@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 868</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 146</sub> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 146</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lohanidamodar"><b>Damodar Lohani</b></a><br><sub>&#64;lohanidamodar · 2,096 followers</sub></td>
+<td><a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lohanidamodar"><b>Damodar Lohani</b></a><br><sub>&#64;lohanidamodar · 2,094 followers</sub></td>
 <td align="right"><b>7,749</b></td>
 <td align="right">7,238</td>
 <td align="right">391</td>
@@ -125,21 +125,21 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/bhimrazy"><img src="https://avatars.githubusercontent.com/u/46085301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bhimrazy"><b>Bhimraj Yadav</b></a><br><sub>&#64;bhimrazy · 192 followers</sub></td>
+<td align="right"><b>2,392</b></td>
+<td align="right">1,158</td>
+<td align="right">863</td>
+<td align="right">338</td>
+<td align="right">14</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/kshitijrajsharma"><img src="https://avatars.githubusercontent.com/u/36752999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kshitijrajsharma"><b>Kshitij</b></a><br><sub>&#64;kshitijrajsharma · 150 followers</sub></td>
 <td align="right"><b>2,384</b></td>
 <td align="right">2,119</td>
 <td align="right">113</td>
 <td align="right">53</td>
 <td align="right">69</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/bhimrazy"><img src="https://avatars.githubusercontent.com/u/46085301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bhimrazy"><b>Bhimraj Yadav</b></a><br><sub>&#64;bhimrazy · 192 followers</sub></td>
-<td align="right"><b>2,181</b></td>
-<td align="right">1,059</td>
-<td align="right">742</td>
-<td align="right">344</td>
-<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/hemantapkh"><img src="https://avatars.githubusercontent.com/u/58947310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hemantapkh"><b>Hemanta Pokharel</b></a><br><sub>&#64;hemantapkh · 2,666 followers</sub></td>
+<td><a href="https://github.com/hemantapkh"><img src="https://avatars.githubusercontent.com/u/58947310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hemantapkh"><b>Hemanta Pokharel</b></a><br><sub>&#64;hemantapkh · 2,667 followers</sub></td>
 <td align="right"><b>576</b></td>
 <td align="right">565</td>
 <td align="right">5</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/devsargam"><img src="https://avatars.githubusercontent.com/u/76874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devsargam"><b>Sargam</b></a><br><sub>&#64;devsargam · 2,020 followers</sub></td>
+<td><a href="https://github.com/devsargam"><img src="https://avatars.githubusercontent.com/u/76874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devsargam"><b>Sargam</b></a><br><sub>&#64;devsargam · 2,018 followers</sub></td>
 <td align="right"><b>564</b></td>
 <td align="right">524</td>
 <td align="right">18</td>
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/dipeshdulal"><img src="https://avatars.githubusercontent.com/u/8201857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dipeshdulal"><b>Dipesh Dulal</b></a><br><sub>&#64;dipeshdulal · 171 followers</sub></td>
+<td><a href="https://github.com/dipeshdulal"><img src="https://avatars.githubusercontent.com/u/8201857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dipeshdulal"><b>Dipesh Dulal</b></a><br><sub>&#64;dipeshdulal · 170 followers</sub></td>
 <td align="right"><b>501</b></td>
 <td align="right">483</td>
 <td align="right">12</td>
@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/TheBinitGhimire"><img src="https://avatars.githubusercontent.com/u/20013689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheBinitGhimire"><b>Binit Ghimire</b></a><br><sub>&#64;TheBinitGhimire · 485 followers</sub></td>
+<td><a href="https://github.com/TheBinitGhimire"><img src="https://avatars.githubusercontent.com/u/20013689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheBinitGhimire"><b>Binit Ghimire</b></a><br><sub>&#64;TheBinitGhimire · 486 followers</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">366</td>
 <td align="right">0</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/pushitchaudhary"><img src="https://avatars.githubusercontent.com/u/56717453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pushitchaudhary"><b>Pushit Chaudhary</b></a><br><sub>&#64;pushitchaudhary · 1,369 followers</sub></td>
+<td><a href="https://github.com/pushitchaudhary"><img src="https://avatars.githubusercontent.com/u/56717453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pushitchaudhary"><b>Pushit Chaudhary</b></a><br><sub>&#64;pushitchaudhary · 1,364 followers</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">51</td>
 <td align="right">11</td>
@@ -991,8 +991,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Aditya Thebe](https://github.com/adityathebe) <sub>&#64;adityathebe</sub> | **1,594** | #5 |
-| 🥈 | [Rabindra Dhakal](https://github.com/QaidVoid) <sub>&#64;QaidVoid</sub> | **787** | #2 |
-| 🥉 | [Bhimraj Yadav](https://github.com/bhimrazy) <sub>&#64;bhimrazy</sub> | **742** | #13 |
+| 🥈 | [Bhimraj Yadav](https://github.com/bhimrazy) <sub>&#64;bhimrazy</sub> | **863** | #12 |
+| 🥉 | [Rabindra Dhakal](https://github.com/QaidVoid) <sub>&#64;QaidVoid</sub> | **787** | #2 |
 | 4 | [Nischal Dahal](https://github.com/broisnees) <sub>&#64;broisnees</sub> | **680** | #6 |
 | 5 | [Sanam Pakuwal](https://github.com/sanamhub) <sub>&#64;sanamhub</sub> | **620** | #7 |
 | 6 | [Shreemaan Abhishek](https://github.com/shreemaan-abhishek) <sub>&#64;shreemaan-abhishek</sub> | **445** | #16 |
@@ -1012,7 +1012,7 @@
 | 🥈 | [Bikalpa Dhakal](https://github.com/theoctober19th) <sub>&#64;theoctober19th</sub> | **549** | #20 |
 | 🥉 | [Shreemaan Abhishek](https://github.com/shreemaan-abhishek) <sub>&#64;shreemaan-abhishek</sub> | **506** | #16 |
 | 4 | [Nilambar Sharma](https://github.com/ernilambar) <sub>&#64;ernilambar</sub> | **438** | #8 |
-| 5 | [Bhimraj Yadav](https://github.com/bhimrazy) <sub>&#64;bhimrazy</sub> | **344** | #13 |
+| 5 | [Bhimraj Yadav](https://github.com/bhimrazy) <sub>&#64;bhimrazy</sub> | **338** | #12 |
 | 6 | [Darshan Paudyal](https://github.com/Darshan808) <sub>&#64;Darshan808</sub> | **214** | #19 |
 | 7 | [Rubin Bhandari](https://github.com/rubiin) <sub>&#64;rubiin</sub> | **97** | #4 |
 | 8 | [Damodar Lohani](https://github.com/lohanidamodar) <sub>&#64;lohanidamodar</sub> | **95** | #3 |
@@ -1032,7 +1032,7 @@
 | 4 | [Shreemaan Abhishek](https://github.com/shreemaan-abhishek) <sub>&#64;shreemaan-abhishek</sub> | **119** | #16 |
 | 5 | [Basanta](https://github.com/springmusk026) <sub>&#64;springmusk026</sub> | **109** | #24 |
 | 6 | [Darshan Paudyal](https://github.com/Darshan808) <sub>&#64;Darshan808</sub> | **83** | #19 |
-| 7 | [Kshitij](https://github.com/kshitijrajsharma) <sub>&#64;kshitijrajsharma</sub> | **69** | #12 |
+| 7 | [Kshitij](https://github.com/kshitijrajsharma) <sub>&#64;kshitijrajsharma</sub> | **69** | #13 |
 | 8 | [Aashish kharel](https://github.com/immortal71) <sub>&#64;immortal71</sub> | **67** | #21 |
 | 9 | [Rajan Bhattarai](https://github.com/cdrrazan) <sub>&#64;cdrrazan</sub> | **62** | #22 |
 | 10 | [Bikalpa Dhakal](https://github.com/theoctober19th) <sub>&#64;theoctober19th</sub> | **49** | #20 |
@@ -1043,7 +1043,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 161 of 868 discovered developers (707 awaiting measurement).
+- **Measured:** 161 of 1,095 discovered developers (934 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 69 in round 1.

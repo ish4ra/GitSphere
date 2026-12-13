@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 738</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 86</sub> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 740</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 86</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;50k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UY.json">JSON</a>
 
 </div>
 
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/dcadenas"><img src="https://avatars.githubusercontent.com/u/18184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dcadenas"><b>Daniel Cadenas</b></a><br><sub>&#64;dcadenas · 124 followers</sub></td>
+<td><a href="https://github.com/dcadenas"><img src="https://avatars.githubusercontent.com/u/18184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dcadenas"><b>Daniel Cadenas</b></a><br><sub>&#64;dcadenas · 123 followers</sub></td>
 <td align="right"><b>6,115</b></td>
 <td align="right">3,696</td>
 <td align="right">564</td>
@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/davidmonterocrespo24"><img src="https://avatars.githubusercontent.com/u/47928504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidmonterocrespo24"><b>David Montero Crespo</b></a><br><sub>&#64;davidmonterocrespo24 · 190 followers</sub></td>
-<td align="right"><b>4,407</b></td>
-<td align="right">4,045</td>
-<td align="right">268</td>
+<td align="right"><b>4,631</b></td>
+<td align="right">4,274</td>
+<td align="right">263</td>
 <td align="right">0</td>
-<td align="right">54</td>
+<td align="right">53</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/damiansire"><img src="https://avatars.githubusercontent.com/u/32693792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damiansire"><b>Damian Sire</b></a><br><sub>&#64;damiansire · 472 followers</sub></td>
+<td><a href="https://github.com/damiansire"><img src="https://avatars.githubusercontent.com/u/32693792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damiansire"><b>Damian Sire</b></a><br><sub>&#64;damiansire · 471 followers</sub></td>
 <td align="right"><b>3,402</b></td>
 <td align="right">3,361</td>
 <td align="right">27</td>
@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/ElMassimo"><img src="https://avatars.githubusercontent.com/u/1158253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElMassimo"><b>Máximo Mussini</b></a><br><sub>&#64;ElMassimo · 535 followers</sub></td>
+<td><a href="https://github.com/ElMassimo"><img src="https://avatars.githubusercontent.com/u/1158253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElMassimo"><b>Máximo Mussini</b></a><br><sub>&#64;ElMassimo · 536 followers</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">186</td>
 <td align="right">45</td>
@@ -815,7 +815,7 @@
 | 5 | [Santiago Mattiauda](https://github.com/santimattius) <sub>&#64;santimattius</sub> | **544** | #8 |
 | 6 | [Ionésio Junior](https://github.com/IonesioJunior) <sub>&#64;IonesioJunior</sub> | **511** | #10 |
 | 7 | [Itay Brenner](https://github.com/itaybre) <sub>&#64;itaybre</sub> | **457** | #11 |
-| 8 | [David Montero Crespo](https://github.com/davidmonterocrespo24) <sub>&#64;davidmonterocrespo24</sub> | **268** | #3 |
+| 8 | [David Montero Crespo](https://github.com/davidmonterocrespo24) <sub>&#64;davidmonterocrespo24</sub> | **263** | #3 |
 | 9 | [Daniel Graña](https://github.com/dangra) <sub>&#64;dangra</sub> | **254** | #17 |
 | 10 | [Ignacio Gutierrez](https://github.com/devnacho) <sub>&#64;devnacho</sub> | **185** | #21 |
 
@@ -850,7 +850,7 @@
 | 4 | [Leo Giovanetti](https://github.com/leog) <sub>&#64;leog</sub> | **108** | #16 |
 | 5 | [Santiago Mattiauda](https://github.com/santimattius) <sub>&#64;santimattius</sub> | **84** | #8 |
 | 6 | [Kenneth Belitzky](https://github.com/httpdss) <sub>&#64;httpdss</sub> | **61** | #23 |
-| 7 | [David Montero Crespo](https://github.com/davidmonterocrespo24) <sub>&#64;davidmonterocrespo24</sub> | **54** | #3 |
+| 7 | [David Montero Crespo](https://github.com/davidmonterocrespo24) <sub>&#64;davidmonterocrespo24</sub> | **53** | #3 |
 | 8 | [Pablo Pazos Gutiérrez](https://github.com/ppazos) <sub>&#64;ppazos</sub> | **41** | #24 |
 | 9 | [Itay Brenner](https://github.com/itaybre) <sub>&#64;itaybre</sub> | **23** | #11 |
 | 10 | [Alejandro Revilla](https://github.com/ar) <sub>&#64;ar</sub> | **18** | #20 |
@@ -861,7 +861,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 738 discovered developers (593 awaiting measurement).
+- **Measured:** 145 of 740 discovered developers (595 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 80 in round 1.

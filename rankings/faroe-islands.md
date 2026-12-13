@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 99</sub> | <a href="./developers/faroe-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 120</sub></a> | <a href="./contributors/faroe-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 55</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 98</sub> | <a href="./developers/faroe-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 120</sub></a> | <a href="./contributors/faroe-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 55</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>99</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;691 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FO.json">JSON</a>
-
-> **Not yet re-verified.** 55 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>98</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;692 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FO.json">JSON</a>
 
 </div>
 
@@ -27,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/kruseio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kruseio/hygg"><b>kruseio/hygg</b></a><br><sub>📚 Simplifying the way you read. Minimalistic Vim-like TUI document reader.</sub></td>
-<td align="right"><b>364</b></td>
+<td align="right"><b>365</b></td>
 <td align="right">17</td>
 <td>Rust</td>
 </tr>
@@ -334,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/rhizashell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhizashell/seturprojekt"><b>rhizashell/seturprojekt</b></a></td>
+<td><img src="https://github.com/rhizashell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhizashell/seturprojekt"><b>rhizashell/seturprojekt</b></a><br><sub>Repository til KT verkætlan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
@@ -348,7 +346,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/aui-arch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aui-arch/About-me"><b>aui-arch/About-me</b></a></td>
+<td><img src="https://github.com/aui-arch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aui-arch/About-me"><b>aui-arch/About-me</b></a><br><sub>just a simple about me page</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -362,7 +360,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/BeakSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BeakSoftware/laravel-audit-logging"><b>BeakSoftware/laravel-audit-logging</b></a></td>
+<td><img src="https://github.com/BeakSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BeakSoftware/laravel-audit-logging"><b>BeakSoftware/laravel-audit-logging</b></a><br><sub>Automatic audit logging for Laravel Eloquent models via a simple trait</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
@@ -376,7 +374,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/BitImpact-Studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BitImpact-Studio/bitimpact-studio.github.io"><b>BitImpact-Studio/bitimpact-studio.github.io</b></a></td>
+<td><img src="https://github.com/BitImpact-Studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BitImpact-Studio/bitimpact-studio.github.io"><b>BitImpact-Studio/bitimpact-studio.github.io</b></a><br><sub>A repository of BitImpact Studio&#39;s website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -390,7 +388,7 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/brobber8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brobber8/HelloWorld01"><b>brobber8/HelloWorld01</b></a></td>
+<td><img src="https://github.com/brobber8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brobber8/HelloWorld01"><b>brobber8/HelloWorld01</b></a><br><sub>First publish</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
@@ -418,7 +416,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/Dalsgard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dalsgard/goymsla"><b>Dalsgard/goymsla</b></a></td>
+<td><img src="https://github.com/Dalsgard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dalsgard/goymsla"><b>Dalsgard/goymsla</b></a><br><sub>Just another space for some valuable collections</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -432,7 +430,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/ermingcollins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ermingcollins/ermingcollins"><b>ermingcollins/ermingcollins</b></a></td>
+<td><img src="https://github.com/ermingcollins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ermingcollins/ermingcollins"><b>ermingcollins/ermingcollins</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -446,7 +444,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/eydunn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eydunn/ui-for-spring-actuator-loggers"><b>eydunn/ui-for-spring-actuator-loggers</b></a></td>
+<td><img src="https://github.com/eydunn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eydunn/ui-for-spring-actuator-loggers"><b>eydunn/ui-for-spring-actuator-loggers</b></a><br><sub>UI for Spring Actuator Loggers endpoint</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -460,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/GameJamForoya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GameJamForoya/landing-page-preview"><b>GameJamForoya/landing-page-preview</b></a></td>
+<td><img src="https://github.com/GameJamForoya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GameJamForoya/landing-page-preview"><b>GameJamForoya/landing-page-preview</b></a><br><sub>PR preview builds for gj.fo (GameJamForoya/landing-page). Not the live site — see https://gj.fo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -474,7 +472,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/hannesgislason.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hannesgislason/wg-project"><b>hannesgislason/wg-project</b></a></td>
+<td><img src="https://github.com/hannesgislason.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hannesgislason/wg-project"><b>hannesgislason/wg-project</b></a><br><sub>Bioinformatic R/Rmd-code for scientific paper published in BMC Genomics</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
@@ -488,14 +486,14 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/HelpfulFriend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HelpfulFriend/helpful.github.io"><b>HelpfulFriend/helpful.github.io</b></a></td>
+<td><img src="https://github.com/HelpfulFriend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HelpfulFriend/helpful.github.io"><b>HelpfulFriend/helpful.github.io</b></a><br><sub>Test</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/HemmingAskodan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HemmingAskodan/HP-store"><b>HemmingAskodan/HP-store</b></a></td>
+<td><img src="https://github.com/HemmingAskodan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HemmingAskodan/HP-store"><b>HemmingAskodan/HP-store</b></a><br><sub>A store for all common shops</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
@@ -509,28 +507,28 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/jylland.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jylland/jylland"><b>jylland/jylland</b></a></td>
+<td><img src="https://github.com/jylland.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jylland/jylland"><b>jylland/jylland</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/Klintra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klintra/HeldinProducerVerkstova"><b>Klintra/HeldinProducerVerkstova</b></a></td>
+<td><img src="https://github.com/Klintra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klintra/HeldinProducerVerkstova"><b>Klintra/HeldinProducerVerkstova</b></a><br><sub>Dømi upp á vev-tænastu veitara til verkstovu 07. juni 2017</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/martindidriksen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martindidriksen/iptv-epg"><b>martindidriksen/iptv-epg</b></a></td>
+<td><img src="https://github.com/martindidriksen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martindidriksen/iptv-epg"><b>martindidriksen/iptv-epg</b></a><br><sub>xmltv generator for Kringvarp Føroya</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/martinsirko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinsirko/testingansible"><b>martinsirko/testingansible</b></a></td>
+<td><img src="https://github.com/martinsirko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinsirko/testingansible"><b>martinsirko/testingansible</b></a><br><sub>Testing ansible for Linux project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -544,28 +542,28 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/michaelgyp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelgyp/verkaetlan2026"><b>michaelgyp/verkaetlan2026</b></a></td>
+<td><img src="https://github.com/michaelgyp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelgyp/verkaetlan2026"><b>michaelgyp/verkaetlan2026</b></a><br><sub>Goymslustaður til heimasíðan fyri okkara verkætlan 2026 um føroyska málið</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/odinellefsen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/odinellefsen/butterbot"><b>odinellefsen/butterbot</b></a></td>
+<td><img src="https://github.com/odinellefsen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/odinellefsen/butterbot"><b>odinellefsen/butterbot</b></a><br><sub>Robot that fetches butter, kinda self explanatory.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/paulibaadsager.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulibaadsager/linuxsystemsB9"><b>paulibaadsager/linuxsystemsB9</b></a></td>
+<td><img src="https://github.com/paulibaadsager.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulibaadsager/linuxsystemsB9"><b>paulibaadsager/linuxsystemsB9</b></a><br><sub>Gruppearbejde</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/pewpalladium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pewpalladium/pewpalladium"><b>pewpalladium/pewpalladium</b></a></td>
+<td><img src="https://github.com/pewpalladium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pewpalladium/pewpalladium"><b>pewpalladium/pewpalladium</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -600,118 +598,111 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/SheetHappiness.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SheetHappiness/MCSkinCreator"><b>SheetHappiness/MCSkinCreator</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/shishpt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shishpt/6growingcomplexity9behindthebrowser"><b>shishpt/6growingcomplexity9behindthebrowser</b></a></td>
+<td><img src="https://github.com/shishpt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shishpt/6growingcomplexity9behindthebrowser"><b>shishpt/6growingcomplexity9behindthebrowser</b></a><br><sub>A ToDo Application made using Dart</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/SigmundurMorkore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SigmundurMorkore/personal-site-2023"><b>SigmundurMorkore/personal-site-2023</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Signark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Signark/shopping-list-app-typescript"><b>Signark/shopping-list-app-typescript</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/sigurd88.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigurd88/hello-world"><b>sigurd88/hello-world</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/silasgaard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silasgaard/silasgaard"><b>silasgaard/silasgaard</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><img src="https://github.com/simunherm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simunherm/Styriskipanir-spurningar-cli"><b>simunherm/Styriskipanir-spurningar-cli</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/slang123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slang123/Slang123.FriendlyIds"><b>slang123/Slang123.FriendlyIds</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/SMJ-CE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SMJ-CE/weather_api"><b>SMJ-CE/weather&#95;api</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
+<td align="right">91</td>
+<td><img src="https://github.com/sprklng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sprklng/collie"><b>sprklng/collie</b></a><br><sub>a note application for fedora</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">92</td>
-<td><img src="https://github.com/sprklng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sprklng/collie"><b>sprklng/collie</b></a></td>
+<td><img src="https://github.com/Terham.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Terham/Sine_wave"><b>Terham/Sine&#95;wave</b></a><br><sub>Sine&#95;wave electrical</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/Terham.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Terham/Sine_wave"><b>Terham/Sine&#95;wave</b></a></td>
+<td><img src="https://github.com/theodorjohannesen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theodorjohannesen/heart"><b>theodorjohannesen/heart</b></a><br><sub>Hjartastartari lokatión - script projekt</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/theodorjohannesen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theodorjohannesen/heart"><b>theodorjohannesen/heart</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><img src="https://github.com/tully9b1hrj6x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tully9b1hrj6x/do-pitch-shifter"><b>tully9b1hrj6x/do-pitch-shifter</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/umhvorvisstovan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umhvorvisstovan/folkv3-api-dotnet"><b>umhvorvisstovan/folkv3-api-dotnet</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/UnholyExorcist95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UnholyExorcist95/Innlatning-1-RStudio"><b>UnholyExorcist95/Innlatning-1-RStudio</b></a></td>
+<td align="right">96</td>
+<td><img src="https://github.com/UnholyExorcist95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UnholyExorcist95/Innlatning-1-RStudio"><b>UnholyExorcist95/Innlatning-1-RStudio</b></a><br><sub>First assigment in RStudio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/vegg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vegg/vegg"><b>vegg/vegg</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Viggz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Viggz/clearcomm"><b>Viggz/clearcomm</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -731,10 +722,10 @@
 | JavaScript | 14 | ███▉ | 136 | #2 <a href="https://github.com/QODIO/selectator">QODIO/selectator</a> |
 | Python | 9 | ██▌ | 6 | #27 <a href="https://github.com/wentzlau/ha-mitt-sev">wentzlau/ha-mitt-sev</a> |
 | C# | 8 | ██▎ | 6 | #19 <a href="https://github.com/heiniovason/sslazy">heiniovason/sslazy</a> |
-| TypeScript | 7 | █▉ | 24 | #6 <a href="https://github.com/flowcore-io/luttaka-open">flowcore-io/luttaka-open</a> |
+| TypeScript | 6 | █▋ | 24 | #6 <a href="https://github.com/flowcore-io/luttaka-open">flowcore-io/luttaka-open</a> |
 | HTML | 6 | █▋ | 3 | #17 <a href="https://github.com/cybercrimecat/cybercrimecat.github.io">cybercrimecat/cybercrimecat.github.io</a> |
 | PHP | 3 | ▉ | 2 | #21 <a href="https://github.com/hagstovan/drupal-px-web-graph-highcharts">hagstovan/drupal-px-web-graph-highcharts</a> |
-| Rust | 2 | ▌ | 368 | #1 <a href="https://github.com/kruseio/hygg">kruseio/hygg</a> |
+| Rust | 2 | ▌ | 369 | #1 <a href="https://github.com/kruseio/hygg">kruseio/hygg</a> |
 | Shell | 2 | ▌ | 30 | #5 <a href="https://github.com/argilzar/vagrant-nzb">argilzar/vagrant-nzb</a> |
 | Java | 2 | ▌ | 10 | #8 <a href="https://github.com/Brett2x/Minecraft-Hacked-Client-Tutorials">Brett2x/Minecraft-Hacked-Client-Tutoria…</a> |
 | PowerShell | 2 | ▌ | 7 | #11 <a href="https://github.com/Rogn/copilot-cli-agent-observer">Rogn/copilot-cli-agent-observer</a> |
@@ -747,9 +738,9 @@
 | Ruby | 1 | ▎ | 3 | #18 <a href="https://github.com/foroyskt/umset">foroyskt/umset</a> |
 | Kotlin | 1 | ▎ | 2 | #24 <a href="https://github.com/leveldowngames/app">leveldowngames/app</a> |
 | AL | 1 | ▎ | 1 | #39 <a href="https://github.com/Flakvard/BusinessCentralRandomizeItemNumber">Flakvard/BusinessCentralRandomizeItemNu…</a> |
-| Astro | 1 | ▎ | 0 | #85 <a href="https://github.com/SigmundurMorkore/personal-site-2023">SigmundurMorkore/personal-site-2023</a> |
+| Astro | 1 | ▎ | 0 | #84 <a href="https://github.com/SigmundurMorkore/personal-site-2023">SigmundurMorkore/personal-site-2023</a> |
 | CSS | 1 | ▎ | 0 | #58 <a href="https://github.com/epicmoneystaff/Terminal-Website">epicmoneystaff/Terminal-Website</a> |
-| Jupyter Notebook | 1 | ▎ | 0 | #91 <a href="https://github.com/SMJ-CE/weather_api">SMJ-CE/weather&#95;api</a> |
+| Jupyter Notebook | 1 | ▎ | 0 | #90 <a href="https://github.com/SMJ-CE/weather_api">SMJ-CE/weather&#95;api</a> |
 | R | 1 | ▎ | 0 | #65 <a href="https://github.com/hannesgislason/wg-project">hannesgislason/wg-project</a> |
 
 </details>
@@ -759,8 +750,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 99 attributed candidates are tracked.
-- 55 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 98 attributed candidates are tracked.
 - 110 multi-repository owners are queued for expansion.
 - **Location discovery:** term 26 of 50 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

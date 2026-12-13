@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cambodia.md">👥<br><sub>Developers</sub><br><sub>🟡 437</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 144</sub> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cambodia.md">👥<br><sub>Developers</sub><br><sub>🟡 438</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 144</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -54,10 +54,10 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sublimator"><img src="https://avatars.githubusercontent.com/u/525211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sublimator"><b>Niq Dudfield</b></a><br><sub>&#64;sublimator · 167 followers</sub></td>
-<td align="right"><b>2,557</b></td>
-<td align="right">2,425</td>
-<td align="right">69</td>
-<td align="right">28</td>
+<td align="right"><b>2,535</b></td>
+<td align="right">2,408</td>
+<td align="right">67</td>
+<td align="right">25</td>
 <td align="right">24</td>
 </tr>
 <tr>
@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/seanghay"><img src="https://avatars.githubusercontent.com/u/15277233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seanghay"><b>Seanghay Yath</b></a><br><sub>&#64;seanghay · 411 followers</sub></td>
+<td><a href="https://github.com/seanghay"><img src="https://avatars.githubusercontent.com/u/15277233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seanghay"><b>Seanghay Yath</b></a><br><sub>&#64;seanghay · 410 followers</sub></td>
 <td align="right"><b>575</b></td>
 <td align="right">534</td>
 <td align="right">14</td>
@@ -719,7 +719,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/Chensokheng"><img src="https://avatars.githubusercontent.com/u/52232579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chensokheng"><b>Chensokheng</b></a><br><sub>&#64;Chensokheng · 967 followers</sub></td>
+<td><a href="https://github.com/Chensokheng"><img src="https://avatars.githubusercontent.com/u/52232579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chensokheng"><b>Chensokheng</b></a><br><sub>&#64;Chensokheng · 966 followers</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">68</td>
 <td align="right">0</td>
@@ -943,8 +943,8 @@
 | 107 | [Dariya.D](https://github.com/DariyaDourng) <sub>&#64;DariyaDourng</sub> | **25** | 20 | 0 | 0 | 0 |
 | 108 | [Kruy Vanna](https://github.com/kruyvanna) <sub>&#64;kruyvanna</sub> | **25** | 15 | 2 | 0 | 1 |
 | 109 | [Chrin Chiva](https://github.com/chrinchiva) <sub>&#64;chrinchiva</sub> | **21** | 16 | 0 | 0 | 0 |
-| 110 | [Orng Sorl (Kosal)](https://github.com/angkosal) <sub>&#64;angkosal</sub> | **20** | 14 | 0 | 0 | 0 |
-| 111 | [Rota](https://github.com/potatoct) <sub>&#64;potatoct</sub> | **19** | 18 | 0 | 0 | 0 |
+| 110 | [Rota](https://github.com/potatoct) <sub>&#64;potatoct</sub> | **19** | 18 | 0 | 0 | 0 |
+| 111 | [Orng Sorl (Kosal)](https://github.com/angkosal) <sub>&#64;angkosal</sub> | **19** | 14 | 0 | 0 | 0 |
 | 112 | [SaTy](https://github.com/mengtongun) <sub>&#64;mengtongun</sub> | **18** | 11 | 0 | 0 | 2 |
 | 113 | [MOEURN Lykheang](https://github.com/lykheang1) <sub>&#64;lykheang1</sub> | **18** | 9 | 0 | 0 | 0 |
 | 114 | [យក់ សារិន](https://github.com/Fadonald) <sub>&#64;Fadonald</sub> | **17** | 11 | 3 | 0 | 0 |
@@ -995,7 +995,7 @@
 | 5 | [Chanraksa Ory](https://github.com/RaksaOC) <sub>&#64;RaksaOC</sub> | **163** | #9 |
 | 6 | [Thea Choem](https://github.com/theachoem) <sub>&#64;theachoem</sub> | **159** | #20 |
 | 7 | [Rathanak Phan](https://github.com/Rathanak-Phan) <sub>&#64;Rathanak-Phan</sub> | **149** | #11 |
-| 8 | [Niq Dudfield](https://github.com/sublimator) <sub>&#64;sublimator</sub> | **69** | #4 |
+| 8 | [Niq Dudfield](https://github.com/sublimator) <sub>&#64;sublimator</sub> | **67** | #4 |
 | 9 | [Mengsreang Chhoeung](https://github.com/Mengsreang-Chhoeung) <sub>&#64;Mengsreang-Chhoeung</sub> | **67** | #35 |
 | 10 | [Phyoenaing Htun](https://github.com/90armor) <sub>&#64;90armor</sub> | **60** | #44 |
 
@@ -1007,7 +1007,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Phyoenaing Htun](https://github.com/90armor) <sub>&#64;90armor</sub> | **45** | #44 |
-| 🥈 | [Niq Dudfield](https://github.com/sublimator) <sub>&#64;sublimator</sub> | **28** | #4 |
+| 🥈 | [Niq Dudfield](https://github.com/sublimator) <sub>&#64;sublimator</sub> | **25** | #4 |
 | 🥉 | [史力爱卫](https://github.com/shiliaiwei) <sub>&#64;shiliaiwei</sub> | **13** | #6 |
 | 4 | [Visal .In](https://github.com/invisal) <sub>&#64;invisal</sub> | **13** | #14 |
 | 5 | [Seyha Chim](https://github.com/seyhachim) <sub>&#64;seyhachim</sub> | **12** | #1 |
@@ -1041,7 +1041,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 437 discovered developers (252 awaiting measurement).
+- **Measured:** 185 of 438 discovered developers (253 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 174 in round 2.

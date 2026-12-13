@@ -71,21 +71,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/AnXh3L0"><img src="https://avatars.githubusercontent.com/u/25004151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnXh3L0"><b>Anxhelo Lushka</b></a><br><sub>&#64;AnXh3L0 · 164 followers</sub></td>
-<td align="right"><b>660</b></td>
-<td align="right">564</td>
-<td align="right">32</td>
-<td align="right">59</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/IsliBasha"><img src="https://avatars.githubusercontent.com/u/208317288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IsliBasha"><b>IsliBasha</b></a><br><sub>&#64;IsliBasha · 3 followers</sub></td>
 <td align="right"><b>653</b></td>
 <td align="right">603</td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">11</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/AnXh3L0"><img src="https://avatars.githubusercontent.com/u/25004151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnXh3L0"><b>Anxhelo Lushka</b></a><br><sub>&#64;AnXh3L0 · 164 followers</sub></td>
+<td align="right"><b>635</b></td>
+<td align="right">540</td>
+<td align="right">31</td>
+<td align="right">60</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -125,6 +125,15 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/james-see"><img src="https://avatars.githubusercontent.com/u/616585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/james-see"><b>JC</b></a><br><sub>&#64;james-see · 155 followers</sub></td>
+<td align="right"><b>449</b></td>
+<td align="right">260</td>
+<td align="right">71</td>
+<td align="right">10</td>
+<td align="right">60</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/artenisalija"><img src="https://avatars.githubusercontent.com/u/249493132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artenisalija"><b>Artenis Alija</b></a><br><sub>&#64;artenisalija · 0 followers</sub></td>
 <td align="right"><b>425</b></td>
 <td align="right">396</td>
@@ -133,22 +142,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/cyanidium1"><img src="https://avatars.githubusercontent.com/u/99473719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyanidium1"><b>Fedir</b></a><br><sub>&#64;cyanidium1 · 6 followers</sub></td>
 <td align="right"><b>424</b></td>
 <td align="right">378</td>
 <td align="right">34</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/james-see"><img src="https://avatars.githubusercontent.com/u/616585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/james-see"><b>JC</b></a><br><sub>&#64;james-see · 156 followers</sub></td>
-<td align="right"><b>419</b></td>
-<td align="right">221</td>
-<td align="right">71</td>
-<td align="right">14</td>
-<td align="right">62</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/gutogalego"><img src="https://avatars.githubusercontent.com/u/31139680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gutogalego"><b>Augusto Miranda Galego</b></a><br><sub>&#64;gutogalego · 1,175 followers</sub></td>
+<td><a href="https://github.com/gutogalego"><img src="https://avatars.githubusercontent.com/u/31139680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gutogalego"><b>Augusto Miranda Galego</b></a><br><sub>&#64;gutogalego · 1,174 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">12</td>
 <td align="right">1</td>
@@ -836,7 +836,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/jbaci"><img src="https://avatars.githubusercontent.com/u/60344290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbaci"><b>J.Baci</b></a><br><sub>&#64;jbaci · 1,886 followers</sub></td>
+<td><a href="https://github.com/jbaci"><img src="https://avatars.githubusercontent.com/u/60344290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbaci"><b>J.Baci</b></a><br><sub>&#64;jbaci · 1,885 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">14</td>
 <td align="right">1</td>
@@ -988,14 +988,14 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Kostandin Angjellari](https://github.com/kostandinang) <sub>&#64;kostandinang</sub> | **332** | #5 |
 | 🥈 | [Arbri Hamzallari](https://github.com/ArbriHamzallari) <sub>&#64;ArbriHamzallari</sub> | **173** | #8 |
-| 🥉 | [JC](https://github.com/james-see) <sub>&#64;james-see</sub> | **71** | #14 |
+| 🥉 | [JC](https://github.com/james-see) <sub>&#64;james-see</sub> | **71** | #12 |
 | 4 | [Ilvio Cumani](https://github.com/IlviCumani) <sub>&#64;IlviCumani</sub> | **47** | #20 |
 | 5 | [Fadion Dashi](https://github.com/fadion) <sub>&#64;fadion</sub> | **45** | #1 |
 | 6 | [Ilir Hushi](https://github.com/ilirhushi) <sub>&#64;ilirhushi</sub> | **37** | #16 |
 | 7 | [Enea Jahollari](https://github.com/eneajaho) <sub>&#64;eneajaho</sub> | **37** | #23 |
 | 8 | [Indrit](https://github.com/ilstarno) <sub>&#64;ilstarno</sub> | **36** | #11 |
 | 9 | [Elio](https://github.com/eliodecolli) <sub>&#64;eliodecolli</sub> | **35** | #34 |
-| 10 | [Fedir](https://github.com/cyanidium1) <sub>&#64;cyanidium1</sub> | **34** | #13 |
+| 10 | [Fedir](https://github.com/cyanidium1) <sub>&#64;cyanidium1</sub> | **34** | #14 |
 
 </details>
 
@@ -1006,12 +1006,12 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Kostandin Angjellari](https://github.com/kostandinang) <sub>&#64;kostandinang</sub> | **97** | #5 |
 | 🥈 | [PR0F3550R1](https://github.com/orgito1015) <sub>&#64;orgito1015</sub> | **77** | #4 |
-| 🥉 | [Anxhelo Lushka](https://github.com/AnXh3L0) <sub>&#64;AnXh3L0</sub> | **59** | #6 |
+| 🥉 | [Anxhelo Lushka](https://github.com/AnXh3L0) <sub>&#64;AnXh3L0</sub> | **60** | #7 |
 | 4 | [Enea Jahollari](https://github.com/eneajaho) <sub>&#64;eneajaho</sub> | **33** | #23 |
 | 5 | [Kristo Papallazo](https://github.com/kristopapallazo) <sub>&#64;kristopapallazo</sub> | **17** | #29 |
-| 6 | [JC](https://github.com/james-see) <sub>&#64;james-see</sub> | **14** | #14 |
-| 7 | [magnum](https://github.com/magnumripper) <sub>&#64;magnumripper</sub> | **12** | #57 |
-| 8 | [Emal Lushi](https://github.com/ermallushi) <sub>&#64;ermallushi</sub> | **12** | #67 |
+| 6 | [magnum](https://github.com/magnumripper) <sub>&#64;magnumripper</sub> | **12** | #57 |
+| 7 | [Emal Lushi](https://github.com/ermallushi) <sub>&#64;ermallushi</sub> | **12** | #67 |
+| 8 | [JC](https://github.com/james-see) <sub>&#64;james-see</sub> | **10** | #12 |
 | 9 | [Adlai](https://github.com/adlai) <sub>&#64;adlai</sub> | **7** | #81 |
 | 10 | [Amanti Lulo](https://github.com/diskmanti) <sub>&#64;diskmanti</sub> | **6** | #19 |
 
@@ -1022,12 +1022,12 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [JC](https://github.com/james-see) <sub>&#64;james-see</sub> | **62** | #14 |
+| 🥇 | [JC](https://github.com/james-see) <sub>&#64;james-see</sub> | **60** | #12 |
 | 🥈 | [Fadion Dashi](https://github.com/fadion) <sub>&#64;fadion</sub> | **51** | #1 |
 | 🥉 | [Enea Jahollari](https://github.com/eneajaho) <sub>&#64;eneajaho</sub> | **28** | #23 |
 | 4 | [Flakerim Ismani](https://github.com/flakerimi) <sub>&#64;flakerimi</sub> | **22** | #2 |
 | 5 | [Roland](https://github.com/Rolanddoda) <sub>&#64;Rolanddoda</sub> | **20** | #83 |
-| 6 | [IsliBasha](https://github.com/IsliBasha) <sub>&#64;IsliBasha</sub> | **11** | #7 |
+| 6 | [IsliBasha](https://github.com/IsliBasha) <sub>&#64;IsliBasha</sub> | **11** | #6 |
 | 7 | [Aldiger](https://github.com/Aldiger) <sub>&#64;Aldiger</sub> | **9** | #60 |
 | 8 | [Elio](https://github.com/eliodecolli) <sub>&#64;eliodecolli</sub> | **8** | #34 |
 | 9 | [HersiKopani](https://github.com/HersiKopani) <sub>&#64;HersiKopani</sub> | **8** | #64 |

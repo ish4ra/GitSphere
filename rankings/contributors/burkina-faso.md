@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 24</sub></a> | <a href="../developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 713</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 162</sub> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 49</sub></a> | <a href="../developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 713</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 162</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/traoreera"><img src="https://avatars.githubusercontent.com/u/68350805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/traoreera"><b>Eliezer Traore</b></a><br><sub>&#64;traoreera · 11 followers</sub></td>
+<td><a href="https://github.com/traoreera"><img src="https://avatars.githubusercontent.com/u/68350805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/traoreera"><b>Eliezer Traore</b></a><br><sub>&#64;traoreera · 13 followers</sub></td>
 <td align="right"><b>1,650</b></td>
 <td align="right">1,136</td>
 <td align="right">385</td>
@@ -314,6 +314,15 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/Jojo-onedev"><img src="https://avatars.githubusercontent.com/u/148706045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jojo-onedev"><b>Bationo Jonathan</b></a><br><sub>&#64;Jojo-onedev · 5 followers</sub></td>
+<td align="right"><b>193</b></td>
+<td align="right">173</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/Zeh-Eox"><img src="https://avatars.githubusercontent.com/u/181515642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeh-Eox"><b>Arnold Jonas CONVOLBO</b></a><br><sub>&#64;Zeh-Eox · 11 followers</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">149</td>
@@ -322,7 +331,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/Cephcode"><img src="https://avatars.githubusercontent.com/u/131397138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cephcode"><b>Bere Wendpouiré Cephas Hiram</b></a><br><sub>&#64;Cephcode · 5 followers</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">170</td>
@@ -331,20 +340,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/niampa-abdoulfataho"><img src="https://avatars.githubusercontent.com/u/238301454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niampa-abdoulfataho"><b>Abdoul Fataho NIAMPA</b></a><br><sub>&#64;niampa-abdoulfataho · 2 followers</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">169</td>
 <td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/Jojo-onedev"><img src="https://avatars.githubusercontent.com/u/148706045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jojo-onedev"><b>Bationo Jonathan</b></a><br><sub>&#64;Jojo-onedev · 5 followers</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">169</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

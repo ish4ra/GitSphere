@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/simonbrowndotje"><img src="https://avatars.githubusercontent.com/u/1009874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonbrowndotje"><b>Simon Brown</b></a><br><sub>&#64;simonbrowndotje · 766 followers</sub></td>
+<td><a href="https://github.com/simonbrowndotje"><img src="https://avatars.githubusercontent.com/u/1009874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonbrowndotje"><b>Simon Brown</b></a><br><sub>&#64;simonbrowndotje · 768 followers</sub></td>
 <td align="right"><b>706</b></td>
 <td align="right">692</td>
 <td align="right">0</td>

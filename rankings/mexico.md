@@ -130,21 +130,21 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/unosquare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unosquare/embedio"><b>unosquare/embedio</b></a> <sub>archived</sub><br><sub>A tiny, cross-platform, module based web server for .NET</sub></td>
-<td align="right"><b>1,570</b></td>
+<td align="right"><b>1,569</b></td>
 <td align="right">189</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Nitrux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nitrux/maui-shell"><b>Nitrux/maui-shell</b></a><br><sub>Maui Shell is a convergent shell for desktops, tablets, and phones.</sub></td>
-<td align="right"><b>1,533</b></td>
+<td align="right"><b>1,534</b></td>
 <td align="right">52</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/vanrez-nez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vanrez-nez/awesome-glsl"><b>vanrez-nez/awesome-glsl</b></a><br><sub>:sparkler: Compilation of the best resources to learn programming OpenGL Shaders</sub></td>
-<td align="right"><b>1,380</b></td>
+<td align="right"><b>1,381</b></td>
 <td align="right">94</td>
 <td>—</td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/a-real-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-real-ai/pywinassistant"><b>a-real-ai/pywinassistant</b></a><br><sub>The first open-source Artificial Narrow Intelligence generalist agentic framework Computer-Using-Agent that fully opera…</sub></td>
-<td align="right"><b>1,343</b></td>
+<td align="right"><b>1,344</b></td>
 <td align="right">190</td>
 <td>Python</td>
 </tr>
@@ -207,21 +207,21 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/arcanite24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arcanite24/pinyon-shift"><b>arcanite24/pinyon-shift</b></a><br><sub>A playable preview of Forza Horizon static recompilation</sub></td>
-<td align="right"><b>1,120</b></td>
-<td align="right">54</td>
+<td align="right"><b>1,123</b></td>
+<td align="right">55</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/ronaldo-avalos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronaldo-avalos/Maya"><b>ronaldo-avalos/Maya</b></a><br><sub>🖥️ 📱 ▶️ Wrap your iPhone screen recordings in a beautiful device frame, add cinematic zoom moments, and export ready-…</sub></td>
-<td align="right"><b>1,103</b></td>
+<td align="right"><b>1,107</b></td>
 <td align="right">63</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/kde-material-you-colors"><b>luisbocanegra/kde-material-you-colors</b></a><br><sub>Automatic color scheme generator from your wallpaper for KDE Plasma powered by Material You</sub></td>
-<td align="right"><b>1,080</b></td>
+<td align="right"><b>1,081</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
@@ -263,15 +263,15 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ElectronicCats.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElectronicCats/CatSniffer"><b>ElectronicCats/CatSniffer</b></a><br><sub>CatSniffer is an original multiprotocol and multiband board for sniffing, communicating, and attacking IoT (Internet of…</sub></td>
-<td align="right"><b>972</b></td>
-<td align="right">112</td>
+<td align="right"><b>974</b></td>
+<td align="right">113</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/Nitrux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nitrux/luv-icon-theme"><b>Nitrux/luv-icon-theme</b></a><br><sub>Lüv is an icon theme for freedesktop environments.</sub></td>
 <td align="right"><b>930</b></td>
-<td align="right">91</td>
+<td align="right">92</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Monogatari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Monogatari/Monogatari"><b>Monogatari/Monogatari</b></a><br><sub>Monogatari is a simple web visual novel engine, created to bring Visual Novels to the web.</sub></td>
-<td align="right"><b>901</b></td>
+<td align="right"><b>902</b></td>
 <td align="right">129</td>
 <td>TypeScript</td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/ivam3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivam3/i-Haklab"><b>ivam3/i-Haklab</b></a><br><sub>i-Haklab is a hacking laboratory for Termux that contains open source tools for pentesting, scan/find vulnerabilities,…</sub></td>
-<td align="right"><b>671</b></td>
+<td align="right"><b>673</b></td>
 <td align="right">71</td>
 <td>JavaScript</td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/kosme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosme/arduinoFFT"><b>kosme/arduinoFFT</b></a><br><sub>Fast Fourier Transform for Arduino</sub></td>
-<td align="right"><b>666</b></td>
+<td align="right"><b>667</b></td>
 <td align="right">182</td>
 <td>C++</td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/ONElua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONElua/AutoPlugin2"><b>ONElua/AutoPlugin2</b></a><br><sub>Next AutoPlugin 2</sub></td>
-<td align="right"><b>601</b></td>
+<td align="right"><b>602</b></td>
 <td align="right">53</td>
 <td>Lua</td>
 </tr>
@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/samboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samboy/MaraDNS"><b>samboy/MaraDNS</b></a><br><sub>MaraDNS: A small open-source DNS server</sub></td>
-<td align="right"><b>574</b></td>
-<td align="right">68</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><img src="https://github.com/maquina-app.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maquina-app/rails-mcp-server"><b>maquina-app/rails-mcp-server</b></a> <sub>archived</sub><br><sub>A Ruby gem implementation of a Model Context Protocol (MCP) server for Rails projects. This server allows LLMs (Large L…</sub></td>
 <td align="right"><b>574</b></td>
 <td align="right">36</td>
 <td>Ruby</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/samboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samboy/MaraDNS"><b>samboy/MaraDNS</b></a><br><sub>MaraDNS: A small open-source DNS server</sub></td>
+<td align="right"><b>573</b></td>
+<td align="right">68</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/estebanpdl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/estebanpdl/osintgpt"><b>estebanpdl/osintgpt</b></a><br><sub>An open-source intelligence (OSINT) analysis tool leveraging GPT-powered embeddings and vector search engines for effic…</sub></td>
-<td align="right"><b>542</b></td>
+<td align="right"><b>543</b></td>
 <td align="right">83</td>
 <td>Python</td>
 </tr>
@@ -697,14 +697,14 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/ONElua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONElua/AdrenalineBubbleManager"><b>ONElua/AdrenalineBubbleManager</b></a><br><sub>Create and organize your direct adrenaline bubbles.</sub></td>
-<td align="right"><b>399</b></td>
+<td align="right"><b>400</b></td>
 <td align="right">31</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/mean-expert-official.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mean-expert-official/loopback-sdk-builder"><b>mean-expert-official/loopback-sdk-builder</b></a><br><sub>Tool for auto-generating Software Development Kits (SDKs) for LoopBack</sub></td>
-<td align="right"><b>398</b></td>
+<td align="right"><b>397</b></td>
 <td align="right">174</td>
 <td>HTML</td>
 </tr>
@@ -719,7 +719,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/davidman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidman/DHSmartScreenshot"><b>davidman/DHSmartScreenshot</b></a><br><sub>UITableView/UIScrollView Category to get really easy, smart and instant screenshot images like no other library out the…</sub></td>
 <td align="right"><b>395</b></td>
-<td align="right">66</td>
+<td align="right">65</td>
 <td>Objective-C</td>
 </tr>
 </tbody>
@@ -753,7 +753,7 @@
 | Swift | 1 | ▋ | 1.1k | #28 <a href="https://github.com/ronaldo-avalos/Maya">ronaldo-avalos/Maya</a> |
 | Go | 1 | ▋ | 704 | #51 <a href="https://github.com/gbrayhan/microservices-go">gbrayhan/microservices-go</a> |
 | Dart | 1 | ▋ | 674 | #53 <a href="https://github.com/andresaraujo/timeago.dart">andresaraujo/timeago.dart</a> |
-| C | 1 | ▋ | 574 | #66 <a href="https://github.com/samboy/MaraDNS">samboy/MaraDNS</a> |
+| C | 1 | ▋ | 573 | #67 <a href="https://github.com/samboy/MaraDNS">samboy/MaraDNS</a> |
 | Makefile | 1 | ▋ | 571 | #68 <a href="https://github.com/gamaral/rpi-buildroot">gamaral/rpi-buildroot</a> |
 
 </details>
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 395 stars; 150 attributed candidates are tracked.
-- 136 multi-repository owners are queued for expansion.
+- 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

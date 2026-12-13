@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/nathanpeck"><img src="https://avatars.githubusercontent.com/u/3495674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nathanpeck"><b>Nathan Peck</b></a><br><sub>&#64;nathanpeck · 1,066 followers</sub></td>
+<td><a href="https://github.com/nathanpeck"><img src="https://avatars.githubusercontent.com/u/3495674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nathanpeck"><b>Nathan Peck</b></a><br><sub>&#64;nathanpeck · 1,065 followers</sub></td>
 <td align="right"><b>1,556</b></td>
 <td align="right">1,292</td>
 <td align="right">259</td>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/caofanCPU"><img src="https://avatars.githubusercontent.com/u/26968137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caofanCPU"><b>D8ger</b></a><br><sub>&#64;caofanCPU · 56 followers</sub></td>
+<td><a href="https://github.com/caofanCPU"><img src="https://avatars.githubusercontent.com/u/26968137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caofanCPU"><b>D8ger</b></a><br><sub>&#64;caofanCPU · 55 followers</sub></td>
 <td align="right"><b>594</b></td>
 <td align="right">571</td>
 <td align="right">0</td>
@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/Arachnid"><img src="https://avatars.githubusercontent.com/u/17865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arachnid"><b>Nick Johnson</b></a><br><sub>&#64;Arachnid · 1,790 followers</sub></td>
+<td><a href="https://github.com/Arachnid"><img src="https://avatars.githubusercontent.com/u/17865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arachnid"><b>Nick Johnson</b></a><br><sub>&#64;Arachnid · 1,789 followers</sub></td>
 <td align="right"><b>485</b></td>
 <td align="right">308</td>
 <td align="right">40</td>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/benhoyt"><img src="https://avatars.githubusercontent.com/u/999033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benhoyt"><b>Ben Hoyt</b></a><br><sub>&#64;benhoyt · 1,095 followers</sub></td>
+<td><a href="https://github.com/benhoyt"><img src="https://avatars.githubusercontent.com/u/999033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benhoyt"><b>Ben Hoyt</b></a><br><sub>&#64;benhoyt · 1,096 followers</sub></td>
 <td align="right"><b>468</b></td>
 <td align="right">117</td>
 <td align="right">62</td>
@@ -836,7 +836,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/artisdom"><img src="https://avatars.githubusercontent.com/u/100931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artisdom"><b>Ted Feng</b></a><br><sub>&#64;artisdom · 160 followers</sub></td>
+<td><a href="https://github.com/artisdom"><img src="https://avatars.githubusercontent.com/u/100931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artisdom"><b>Ted Feng</b></a><br><sub>&#64;artisdom · 157 followers</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">110</td>
 <td align="right">5</td>
@@ -1042,7 +1042,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 160 of 1,209 discovered developers (1,049 awaiting measurement).
+- **Measured:** 160 of 1,300 discovered developers (1,140 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 123 in round 1.

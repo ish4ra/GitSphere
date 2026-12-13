@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 964</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 965</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>964</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;50k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>965</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;50k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/asgeirtj"><img src="https://avatars.githubusercontent.com/u/27446620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asgeirtj"><b>Ásgeir Thor Johnson</b></a><br><sub>&#64;asgeirtj</sub></td>
-<td align="right"><b>2,467</b></td>
+<td align="right"><b>2,468</b></td>
 <td align="right">8</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–964
+### Ranks 101–965
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1402,7 +1402,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 751–964</b></summary>
+<summary><b>Ranks 751–965</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
@@ -1604,22 +1604,23 @@
 | 946 | [Bjarni Rúnar Einarsson](https://github.com/BRE-ISNIC) <sub>&#64;BRE-ISNIC</sub> | **0** | 1 | <sub>Iceland</sub> |
 | 947 | [Crazy House Gaming](https://github.com/crazyhousegaming) <sub>&#64;crazyhousegaming</sub> | **0** | 1 | <sub>West Warwick Rhode Island</sub> |
 | 948 | [DocChrzz](https://github.com/DocChrzz) <sub>&#64;DocChrzz</sub> | **0** | 1 | <sub>Iceland</sub> |
-| 949 | [Gunnlaugur Einarsson](https://github.com/gunnlei) <sub>&#64;gunnlei</sub> | **0** | 1 | <sub>Iceland</sub> |
-| 950 | [haraldur guðmundsson](https://github.com/halligudm) <sub>&#64;halligudm</sub> | **0** | 1 | <sub>iceland</sub> |
-| 951 | [Jaime Mascarenhas](https://github.com/jaimemasc) <sub>&#64;jaimemasc</sub> | **0** | 1 | <sub>Reykjavík, Iceland</sub> |
-| 952 | [Next11 IA](https://github.com/Next11IA) <sub>&#64;Next11IA</sub> | **0** | 1 | <sub>Þykkvibær, Iceland</sub> |
-| 953 | [Nguyen Van Minh](https://github.com/nguyenminh821) <sub>&#64;nguyenminh821</sub> | **0** | 1 | <sub>iceland</sub> |
-| 954 | [Rúnar Unnþórsson](https://github.com/runson) <sub>&#64;runson</sub> | **0** | 1 | <sub>Reykjavik, Iceland</sub> |
-| 955 | [S. Redd Spamtom](https://github.com/ShadowRedd) <sub>&#64;ShadowRedd</sub> | **0** | 1 | <sub>West Horizon&#39;s New Island</sub> |
-| 956 | [Vividly Jasmine](https://github.com/vividlyjasmine) <sub>&#64;vividlyjasmine</sub> | **0** | 1 | <sub>West Coast, Turtle Island</sub> |
-| 957 | [Warmth Engine](https://github.com/warmthengine) <sub>&#64;warmthengine</sub> | **0** | 1 | <sub>Iceland</sub> |
-| 958 | [Fransisco Huang](https://github.com/bidiajin) <sub>&#64;bidiajin</sub> | **0** | 0 | <sub>Asia continent, Borneo island,…</sub> |
-| 959 | [Cosmrix](https://github.com/Cosmrix) <sub>&#64;Cosmrix</sub> | **0** | 0 | <sub>not Christmas Island</sub> |
-| 960 | [manuel martinez](https://github.com/gaitatrukutu) <sub>&#64;gaitatrukutu</sub> | **0** | 0 | <sub>aruba caribean island</sub> |
-| 961 | [Nolovenodie丶](https://github.com/Nolovenodie) <sub>&#64;Nolovenodie</sub> | **0** | 0 | <sub>Lýðveldið Ísland</sub> |
-| 962 | [technomancy](https://github.com/technomancy) <sub>&#64;technomancy</sub> | **0** | 0 | <sub>turtle island</sub> |
-| 963 | [T shirt engineers](https://github.com/tshirtseo09-ship-it) <sub>&#64;tshirtseo09-ship-it</sub> | **0** | 0 | <sub>T-Shirt Engineers 311 West 4th…</sub> |
-| 964 | [Luke Hening](https://github.com/utlandingur) <sub>&#64;utlandingur</sub> | **0** | 0 | <sub>Iceland</sub> |
+| 949 | [Gimson Waibala](https://github.com/Gimson679) <sub>&#64;Gimson679</sub> | **0** | 1 | <sub>HONIARA, SOLOMON ISLAND</sub> |
+| 950 | [Gunnlaugur Einarsson](https://github.com/gunnlei) <sub>&#64;gunnlei</sub> | **0** | 1 | <sub>Iceland</sub> |
+| 951 | [haraldur guðmundsson](https://github.com/halligudm) <sub>&#64;halligudm</sub> | **0** | 1 | <sub>iceland</sub> |
+| 952 | [Jaime Mascarenhas](https://github.com/jaimemasc) <sub>&#64;jaimemasc</sub> | **0** | 1 | <sub>Reykjavík, Iceland</sub> |
+| 953 | [Next11 IA](https://github.com/Next11IA) <sub>&#64;Next11IA</sub> | **0** | 1 | <sub>Þykkvibær, Iceland</sub> |
+| 954 | [Nguyen Van Minh](https://github.com/nguyenminh821) <sub>&#64;nguyenminh821</sub> | **0** | 1 | <sub>iceland</sub> |
+| 955 | [Rúnar Unnþórsson](https://github.com/runson) <sub>&#64;runson</sub> | **0** | 1 | <sub>Reykjavik, Iceland</sub> |
+| 956 | [S. Redd Spamtom](https://github.com/ShadowRedd) <sub>&#64;ShadowRedd</sub> | **0** | 1 | <sub>West Horizon&#39;s New Island</sub> |
+| 957 | [Vividly Jasmine](https://github.com/vividlyjasmine) <sub>&#64;vividlyjasmine</sub> | **0** | 1 | <sub>West Coast, Turtle Island</sub> |
+| 958 | [Warmth Engine](https://github.com/warmthengine) <sub>&#64;warmthengine</sub> | **0** | 1 | <sub>Iceland</sub> |
+| 959 | [Fransisco Huang](https://github.com/bidiajin) <sub>&#64;bidiajin</sub> | **0** | 0 | <sub>Asia continent, Borneo island,…</sub> |
+| 960 | [Cosmrix](https://github.com/Cosmrix) <sub>&#64;Cosmrix</sub> | **0** | 0 | <sub>not Christmas Island</sub> |
+| 961 | [manuel martinez](https://github.com/gaitatrukutu) <sub>&#64;gaitatrukutu</sub> | **0** | 0 | <sub>aruba caribean island</sub> |
+| 962 | [Nolovenodie丶](https://github.com/Nolovenodie) <sub>&#64;Nolovenodie</sub> | **0** | 0 | <sub>Lýðveldið Ísland</sub> |
+| 963 | [technomancy](https://github.com/technomancy) <sub>&#64;technomancy</sub> | **0** | 0 | <sub>turtle island</sub> |
+| 964 | [T shirt engineers](https://github.com/tshirtseo09-ship-it) <sub>&#64;tshirtseo09-ship-it</sub> | **0** | 0 | <sub>T-Shirt Engineers 311 West 4th…</sub> |
+| 965 | [Luke Hening](https://github.com/utlandingur) <sub>&#64;utlandingur</sub> | **0** | 0 | <sub>Iceland</sub> |
 
 </details>
 
@@ -1651,7 +1652,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 964 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 965 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

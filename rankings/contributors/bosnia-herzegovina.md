@@ -413,6 +413,15 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/vladimir-cicovic"><img src="https://avatars.githubusercontent.com/u/10092723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladimir-cicovic"><b>Vladimir Cicovic</b></a><br><sub>&#64;vladimir-cicovic · 179 followers</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">171</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/amujkic1"><img src="https://avatars.githubusercontent.com/u/115952262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amujkic1"><b>Ajna Mujkić</b></a><br><sub>&#64;amujkic1 · 10 followers</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">110</td>
@@ -421,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/BSlaven"><img src="https://avatars.githubusercontent.com/u/55027209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BSlaven"><b>Slaven Bunijevac</b></a><br><sub>&#64;BSlaven · 9 followers</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">140</td>
@@ -430,22 +439,13 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/maksimovic"><img src="https://avatars.githubusercontent.com/u/1126226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maksimovic"><b>Oliver Maksimović</b></a><br><sub>&#64;maksimovic · 15 followers</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">34</td>
 <td align="right">89</td>
 <td align="right">2</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/vladimir-cicovic"><img src="https://avatars.githubusercontent.com/u/10092723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladimir-cicovic"><b>Vladimir Cicovic</b></a><br><sub>&#64;vladimir-cicovic · 180 followers</sub></td>
-<td align="right"><b>160</b></td>
-<td align="right">149</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">48</td>

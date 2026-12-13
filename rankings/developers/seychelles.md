@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>195</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;470 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>195</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;469 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SC.json">JSON</a>
 
 </div>
 
@@ -143,16 +143,16 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/lauval"><img src="https://avatars.githubusercontent.com/u/63460706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauval"><b>Laurent Valentin</b></a><br><sub>&#64;lauval</sub></td>
+<td><a href="https://github.com/konstantin1722"><img src="https://avatars.githubusercontent.com/u/55327489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konstantin1722"><b>Konstantin</b></a><br><sub>&#64;konstantin1722</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">16</td>
+<td align="right">4</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/konstantin1722"><img src="https://avatars.githubusercontent.com/u/55327489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konstantin1722"><b>Konstantin</b></a><br><sub>&#64;konstantin1722</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">4</td>
+<td><a href="https://github.com/lauval"><img src="https://avatars.githubusercontent.com/u/63460706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauval"><b>Laurent Valentin</b></a><br><sub>&#64;lauval</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">16</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
@@ -850,7 +850,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 195 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 22 of 39 in round 1.
+- **Location discovery:** term 25 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

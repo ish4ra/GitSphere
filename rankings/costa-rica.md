@@ -124,22 +124,22 @@
 <td align="right">15</td>
 <td><img src="https://github.com/Orphail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orphail/laravel-ddd"><b>Orphail/laravel-ddd</b></a><br><sub>Yet another Laravel 10 DDD interpretation</sub></td>
 <td align="right"><b>396</b></td>
-<td align="right">63</td>
+<td align="right">62</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">16</td>
+<td><img src="https://github.com/Arikatsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arikatsu/WutheringWaves_Data"><b>Arikatsu/WutheringWaves&#95;Data</b></a><br><sub>A repository containing datamined data for the game Wuthering Waves</sub></td>
+<td align="right"><b>361</b></td>
+<td align="right">39</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/animate_do_package"><b>Klerith/animate&#95;do&#95;package</b></a><br><sub>Animate&#95;do Package</sub></td>
 <td align="right"><b>360</b></td>
 <td align="right">39</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><img src="https://github.com/Arikatsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arikatsu/WutheringWaves_Data"><b>Arikatsu/WutheringWaves&#95;Data</b></a><br><sub>A repository containing datamined data for the game Wuthering Waves</sub></td>
-<td align="right"><b>359</b></td>
-<td align="right">39</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/jetm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jetm/mediatek-mt7927-dkms"><b>jetm/mediatek-mt7927-dkms</b></a><br><sub>DKMS package for MediaTek MT7927/MT6639 Filogic 380 WiFi 7 + Bluetooth on Linux</sub></td>
-<td align="right"><b>302</b></td>
+<td align="right"><b>303</b></td>
 <td align="right">24</td>
 <td>Shell</td>
 </tr>
@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/tito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tito/pymt"><b>tito/pymt</b></a> <sub>archived</sub><br><sub>A multitouch python framework</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">30</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/flutter-cinemapedia"><b>Klerith/flutter-cinemapedia</b></a><br><sub>Aplicación de películas de Flutter - Riverpod</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">44</td>
 <td>C++</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/tito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tito/pymt"><b>tito/pymt</b></a> <sub>archived</sub><br><sub>A multitouch python framework</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">29</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -737,9 +737,9 @@
 | TypeScript | 11 | ████▎ | 4.4k | #1 <a href="https://github.com/glittercowboy/taches-cc-resources">glittercowboy/taches-cc-resources</a> |
 | JavaScript | 8 | ███ | 1.7k | #4 <a href="https://github.com/Klerith/mas-talento">Klerith/mas-talento</a> |
 | Java | 5 | █▉ | 1.9k | #5 <a href="https://github.com/labexp/osmtracker-android">labexp/osmtracker-android</a> |
-| Dart | 5 | █▉ | 907 | #16 <a href="https://github.com/Klerith/animate_do_package">Klerith/animate&#95;do&#95;package</a> |
+| Dart | 5 | █▉ | 907 | #17 <a href="https://github.com/Klerith/animate_do_package">Klerith/animate&#95;do&#95;package</a> |
 | HTML | 5 | █▉ | 716 | #27 <a href="https://github.com/glittercowboy/plugin-freedom-system">glittercowboy/plugin-freedom-system</a> |
-| Shell | 4 | █▌ | 999 | #11 <a href="https://github.com/Klerith/fernando-skills">Klerith/fernando-skills</a> |
+| Shell | 4 | █▌ | 1.0k | #11 <a href="https://github.com/Klerith/fernando-skills">Klerith/fernando-skills</a> |
 | C++ | 3 | █▏ | 737 | #6 <a href="https://github.com/cafali/SnapKey">cafali/SnapKey</a> |
 | PHP | 3 | █▏ | 730 | #15 <a href="https://github.com/Orphail/laravel-ddd">Orphail/laravel-ddd</a> |
 | Ruby | 3 | █▏ | 563 | #20 <a href="https://github.com/apokalipto/devise_saml_authenticatable">apokalipto/devise&#95;saml&#95;authenticatable</a> |
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 81 stars; 150 attributed candidates are tracked.
-- 145 multi-repository owners are queued for expansion.
+- 143 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

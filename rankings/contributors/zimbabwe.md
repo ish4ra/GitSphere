@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/sehmaluva"><img src="https://avatars.githubusercontent.com/u/136622726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sehmaluva"><b>Malvin T. Machingura</b></a><br><sub>&#64;sehmaluva · 1,304 followers</sub></td>
+<td><a href="https://github.com/sehmaluva"><img src="https://avatars.githubusercontent.com/u/136622726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sehmaluva"><b>Malvin T. Machingura</b></a><br><sub>&#64;sehmaluva · 1,296 followers</sub></td>
 <td align="right"><b>866</b></td>
 <td align="right">536</td>
 <td align="right">71</td>
@@ -737,7 +737,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/sirx2713"><img src="https://avatars.githubusercontent.com/u/122817303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sirx2713"><b>iSAD</b></a><br><sub>&#64;sirx2713 · 171 followers</sub></td>
+<td><a href="https://github.com/sirx2713"><img src="https://avatars.githubusercontent.com/u/122817303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sirx2713"><b>iSAD</b></a><br><sub>&#64;sirx2713 · 169 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">9</td>
 <td align="right">0</td>

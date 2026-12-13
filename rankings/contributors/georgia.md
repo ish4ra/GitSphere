@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;74k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;75k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GE.json">JSON</a>
 
 </div>
 
@@ -35,6 +35,15 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
+<td><a href="https://github.com/Komzpa"><img src="https://avatars.githubusercontent.com/u/810638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Komzpa"><b>Darafei Praliaskouski</b></a><br><sub>&#64;Komzpa · 187 followers</sub></td>
+<td align="right"><b>7,216</b></td>
+<td align="right">5,034</td>
+<td align="right">2,044</td>
+<td align="right">15</td>
+<td align="right">25</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
 <td><a href="https://github.com/jkomyno"><img src="https://avatars.githubusercontent.com/u/12381818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkomyno"><b>Alberto Schiabel</b></a><br><sub>&#64;jkomyno · 408 followers</sub></td>
 <td align="right"><b>6,104</b></td>
 <td align="right">4,367</td>
@@ -43,7 +52,7 @@
 <td align="right">34</td>
 </tr>
 <tr>
-<td align="right">🥉</td>
+<td align="right">4</td>
 <td><a href="https://github.com/roxblnfk"><img src="https://avatars.githubusercontent.com/u/4152481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roxblnfk"><b>Aleksei Gagarin</b></a><br><sub>&#64;roxblnfk · 160 followers</sub></td>
 <td align="right"><b>6,060</b></td>
 <td align="right">3,850</td>
@@ -52,17 +61,8 @@
 <td align="right">385</td>
 </tr>
 <tr>
-<td align="right">4</td>
-<td><a href="https://github.com/Komzpa"><img src="https://avatars.githubusercontent.com/u/810638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Komzpa"><b>Darafei Praliaskouski</b></a><br><sub>&#64;Komzpa · 187 followers</sub></td>
-<td align="right"><b>5,986</b></td>
-<td align="right">3,906</td>
-<td align="right">1,940</td>
-<td align="right">15</td>
-<td align="right">27</td>
-</tr>
-<tr>
 <td align="right">5</td>
-<td><a href="https://github.com/tornikegomareli"><img src="https://avatars.githubusercontent.com/u/24585160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tornikegomareli"><b>Tornike Gomareli</b></a><br><sub>&#64;tornikegomareli · 335 followers</sub></td>
+<td><a href="https://github.com/tornikegomareli"><img src="https://avatars.githubusercontent.com/u/24585160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tornikegomareli"><b>Tornike Gomareli</b></a><br><sub>&#64;tornikegomareli · 334 followers</sub></td>
 <td align="right"><b>4,937</b></td>
 <td align="right">4,352</td>
 <td align="right">409</td>
@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Giorgi"><img src="https://avatars.githubusercontent.com/u/580749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Giorgi"><b>Giorgi Dalakishvili</b></a><br><sub>&#64;Giorgi · 412 followers</sub></td>
+<td><a href="https://github.com/Giorgi"><img src="https://avatars.githubusercontent.com/u/580749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Giorgi"><b>Giorgi Dalakishvili</b></a><br><sub>&#64;Giorgi · 413 followers</sub></td>
 <td align="right"><b>869</b></td>
 <td align="right">816</td>
 <td align="right">17</td>
@@ -260,7 +260,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/7rulnik"><img src="https://avatars.githubusercontent.com/u/5969049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7rulnik"><b>Valentin Semirulnik</b></a><br><sub>&#64;7rulnik · 369 followers</sub></td>
+<td><a href="https://github.com/7rulnik"><img src="https://avatars.githubusercontent.com/u/5969049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7rulnik"><b>Valentin Semirulnik</b></a><br><sub>&#64;7rulnik · 367 followers</sub></td>
 <td align="right"><b>291</b></td>
 <td align="right">126</td>
 <td align="right">116</td>
@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/catherineisonline"><img src="https://avatars.githubusercontent.com/u/63928803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/catherineisonline"><b>Ekaterine Mitagvaria</b></a><br><sub>&#64;catherineisonline · 2,306 followers</sub></td>
+<td><a href="https://github.com/catherineisonline"><img src="https://avatars.githubusercontent.com/u/63928803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/catherineisonline"><b>Ekaterine Mitagvaria</b></a><br><sub>&#64;catherineisonline · 2,304 followers</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">101</td>
 <td align="right">42</td>
@@ -350,21 +350,21 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/glitchcore"><img src="https://avatars.githubusercontent.com/u/12886640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glitchcore"><b>coreglitch</b></a><br><sub>&#64;glitchcore · 272 followers</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">142</td>
-<td align="right">7</td>
-<td align="right">1</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/portasynthinca3"><img src="https://avatars.githubusercontent.com/u/14039901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/portasynthinca3"><b>Anna Antonenko</b></a><br><sub>&#64;portasynthinca3 · 215 followers</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">71</td>
 <td align="right">68</td>
 <td align="right">6</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/glitchcore"><img src="https://avatars.githubusercontent.com/u/12886640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glitchcore"><b>coreglitch</b></a><br><sub>&#64;glitchcore · 272 followers</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">140</td>
+<td align="right">7</td>
+<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/artichokeee"><img src="https://avatars.githubusercontent.com/u/110253971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artichokeee"><b>Artsiom Rusau</b></a><br><sub>&#64;artichokeee · 481 followers</sub></td>
+<td><a href="https://github.com/artichokeee"><img src="https://avatars.githubusercontent.com/u/110253971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artichokeee"><b>Artsiom Rusau</b></a><br><sub>&#64;artichokeee · 480 followers</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">76</td>
 <td align="right">10</td>
@@ -665,7 +665,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/h-mdm"><img src="https://avatars.githubusercontent.com/u/52421141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h-mdm"><b>Headwind MDM</b></a><br><sub>&#64;h-mdm · 414 followers</sub></td>
+<td><a href="https://github.com/h-mdm"><img src="https://avatars.githubusercontent.com/u/52421141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h-mdm"><b>Headwind MDM</b></a><br><sub>&#64;h-mdm · 415 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">20</td>
 <td align="right">0</td>
@@ -674,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/riseansmal"><img src="https://avatars.githubusercontent.com/u/6877737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riseansmal"><b>Ri Sean Smal</b></a><br><sub>&#64;riseansmal · 2,626 followers</sub></td>
+<td><a href="https://github.com/riseansmal"><img src="https://avatars.githubusercontent.com/u/6877737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riseansmal"><b>Ri Sean Smal</b></a><br><sub>&#64;riseansmal · 2,616 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">7</td>
 <td align="right">0</td>
@@ -953,10 +953,10 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [David Meister](https://github.com/thedavidmeister) <sub>&#64;thedavidmeister</sub> | **3,906** | #1 |
-| 🥈 | [Darafei Praliaskouski](https://github.com/Komzpa) <sub>&#64;Komzpa</sub> | **1,940** | #4 |
-| 🥉 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **1,459** | #3 |
+| 🥈 | [Darafei Praliaskouski](https://github.com/Komzpa) <sub>&#64;Komzpa</sub> | **2,044** | #2 |
+| 🥉 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **1,459** | #4 |
 | 4 | [Dmitry Zakharov](https://github.com/DZakh) <sub>&#64;DZakh</sub> | **1,139** | #8 |
-| 5 | [Alberto Schiabel](https://github.com/jkomyno) <sub>&#64;jkomyno</sub> | **1,073** | #2 |
+| 5 | [Alberto Schiabel](https://github.com/jkomyno) <sub>&#64;jkomyno</sub> | **1,073** | #3 |
 | 6 | [T. Todua](https://github.com/ttodua) <sub>&#64;ttodua</sub> | **791** | #11 |
 | 7 | [Mikhail Scherbina](https://github.com/awarebayes) <sub>&#64;awarebayes</sub> | **766** | #7 |
 | 8 | [Irakli Janiashvili](https://github.com/IrakliJani) <sub>&#64;IrakliJani</sub> | **653** | #9 |
@@ -971,8 +971,8 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [George Mamadashvili](https://github.com/Mamaduka) <sub>&#64;Mamaduka</sub> | **1,015** | #6 |
-| 🥈 | [Alberto Schiabel](https://github.com/jkomyno) <sub>&#64;jkomyno</sub> | **601** | #2 |
-| 🥉 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **329** | #3 |
+| 🥈 | [Alberto Schiabel](https://github.com/jkomyno) <sub>&#64;jkomyno</sub> | **601** | #3 |
+| 🥉 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **329** | #4 |
 | 4 | [Sergey Zhukov](https://github.com/zhukovsd) <sub>&#64;zhukovsd</sub> | **168** | #13 |
 | 5 | [Dmitry Zakharov](https://github.com/DZakh) <sub>&#64;DZakh</sub> | **130** | #8 |
 | 6 | [Irakli Janiashvili](https://github.com/IrakliJani) <sub>&#64;IrakliJani</sub> | **128** | #9 |
@@ -989,15 +989,15 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [David Meister](https://github.com/thedavidmeister) <sub>&#64;thedavidmeister</sub> | **3,105** | #1 |
-| 🥈 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **385** | #3 |
+| 🥈 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **385** | #4 |
 | 🥉 | [Mikhail Scherbina](https://github.com/awarebayes) <sub>&#64;awarebayes</sub> | **137** | #7 |
 | 4 | [Tornike Gomareli](https://github.com/tornikegomareli) <sub>&#64;tornikegomareli</sub> | **96** | #5 |
 | 5 | [Irakli Janiashvili](https://github.com/IrakliJani) <sub>&#64;IrakliJani</sub> | **63** | #9 |
 | 6 | [Stanislav Zmiev](https://github.com/zmievsa) <sub>&#64;zmievsa</sub> | **63** | #19 |
 | 7 | [Ekaterine Mitagvaria](https://github.com/catherineisonline) <sub>&#64;catherineisonline</sub> | **51** | #33 |
 | 8 | [Mark Tyrkba](https://github.com/rakivo) <sub>&#64;rakivo</sub> | **40** | #18 |
-| 9 | [Alberto Schiabel](https://github.com/jkomyno) <sub>&#64;jkomyno</sub> | **34** | #2 |
-| 10 | [Darafei Praliaskouski](https://github.com/Komzpa) <sub>&#64;Komzpa</sub> | **27** | #4 |
+| 9 | [Alberto Schiabel](https://github.com/jkomyno) <sub>&#64;jkomyno</sub> | **34** | #3 |
+| 10 | [Darafei Praliaskouski](https://github.com/Komzpa) <sub>&#64;Komzpa</sub> | **25** | #2 |
 
 </details>
 

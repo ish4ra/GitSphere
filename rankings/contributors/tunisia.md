@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 761</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 124</sub> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 764</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 124</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/Nour-yahyaoui"><img src="https://avatars.githubusercontent.com/u/177131499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nour-yahyaoui"><b>Nour-Yahyaoui</b></a><br><sub>&#64;Nour-yahyaoui · 1,129 followers</sub></td>
+<td><a href="https://github.com/Nour-yahyaoui"><img src="https://avatars.githubusercontent.com/u/177131499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nour-yahyaoui"><b>Nour-Yahyaoui</b></a><br><sub>&#64;Nour-yahyaoui · 1,133 followers</sub></td>
 <td align="right"><b>21,390</b></td>
 <td align="right">19,324</td>
 <td align="right">254</td>
@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/anis-marrouchi"><img src="https://avatars.githubusercontent.com/u/3036133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anis-marrouchi"><b>Anis Marrouchi</b></a><br><sub>&#64;anis-marrouchi · 143 followers</sub></td>
+<td><a href="https://github.com/anis-marrouchi"><img src="https://avatars.githubusercontent.com/u/3036133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anis-marrouchi"><b>Anis Marrouchi</b></a><br><sub>&#64;anis-marrouchi · 142 followers</sub></td>
 <td align="right"><b>5,082</b></td>
 <td align="right">2,526</td>
 <td align="right">1,776</td>
@@ -297,15 +297,15 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/ChaoukiBayoudhi"><img src="https://avatars.githubusercontent.com/u/41877049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChaoukiBayoudhi"><b>Chaouki Bayoudhi</b></a><br><sub>&#64;ChaoukiBayoudhi · 211 followers</sub></td>
-<td align="right"><b>340</b></td>
-<td align="right">313</td>
+<td align="right"><b>339</b></td>
+<td align="right">311</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl · 3,199 followers</sub></td>
+<td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl · 3,207 followers</sub></td>
 <td align="right"><b>335</b></td>
 <td align="right">291</td>
 <td align="right">42</td>
@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/ahmnouira"><img src="https://avatars.githubusercontent.com/u/31603793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmnouira"><b>Ahmed Nouira</b></a><br><sub>&#64;ahmnouira · 1,257 followers</sub></td>
+<td><a href="https://github.com/ahmnouira"><img src="https://avatars.githubusercontent.com/u/31603793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmnouira"><b>Ahmed Nouira</b></a><br><sub>&#64;ahmnouira · 1,256 followers</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">192</td>
 <td align="right">8</td>
@@ -539,7 +539,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/omarabid"><img src="https://avatars.githubusercontent.com/u/909237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarabid"><b>Abid Omar</b></a><br><sub>&#64;omarabid · 176 followers</sub></td>
+<td><a href="https://github.com/omarabid"><img src="https://avatars.githubusercontent.com/u/909237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarabid"><b>Abid Omar</b></a><br><sub>&#64;omarabid · 175 followers</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">103</td>
 <td align="right">3</td>
@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/jawherr"><img src="https://avatars.githubusercontent.com/u/26824092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jawherr"><b>Jawher</b></a><br><sub>&#64;jawherr · 1,233 followers</sub></td>
+<td><a href="https://github.com/jawherr"><img src="https://avatars.githubusercontent.com/u/26824092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jawherr"><b>Jawher</b></a><br><sub>&#64;jawherr · 1,231 followers</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">64</td>
 <td align="right">4</td>
@@ -881,7 +881,7 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/SelimHorri"><img src="https://avatars.githubusercontent.com/u/40203497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SelimHorri"><b>Selim Horri</b></a><br><sub>&#64;SelimHorri · 2,294 followers</sub></td>
+<td><a href="https://github.com/SelimHorri"><img src="https://avatars.githubusercontent.com/u/40203497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SelimHorri"><b>Selim Horri</b></a><br><sub>&#64;SelimHorri · 2,292 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">21</td>
 <td align="right">0</td>
@@ -1021,7 +1021,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 150 of 761 discovered developers (611 awaiting measurement).
+- **Measured:** 150 of 764 discovered developers (614 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/JOELNATHAN544"><img src="https://avatars.githubusercontent.com/u/180976964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JOELNATHAN544"><b>Joel Nathan Wanko</b></a><br><sub>&#64;JOELNATHAN544 · 1,398 followers</sub></td>
+<td><a href="https://github.com/JOELNATHAN544"><img src="https://avatars.githubusercontent.com/u/180976964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JOELNATHAN544"><b>Joel Nathan Wanko</b></a><br><sub>&#64;JOELNATHAN544 · 1,392 followers</sub></td>
 <td align="right"><b>1,368</b></td>
 <td align="right">1,196</td>
 <td align="right">99</td>
@@ -369,8 +369,8 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/baimamboukar"><img src="https://avatars.githubusercontent.com/u/49169158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baimamboukar"><b>BAIMAM BOUKAR JEAN JACQUES</b></a><br><sub>&#64;baimamboukar · 170 followers</sub></td>
-<td align="right"><b>294</b></td>
-<td align="right">283</td>
+<td align="right"><b>299</b></td>
+<td align="right">289</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>

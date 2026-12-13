@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/qw46478"><img src="https://avatars.githubusercontent.com/u/46646584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qw46478"><b>WZ&#95;asaeh</b></a><br><sub>&#64;qw46478</sub></td>
-<td align="right"><b>77</b></td>
+<td align="right"><b>78</b></td>
 <td align="right">20</td>
 <td><sub>Libya</sub></td>
 </tr>

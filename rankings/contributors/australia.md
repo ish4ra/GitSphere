@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/siliconjungle"><img src="https://avatars.githubusercontent.com/u/71357672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siliconjungle"><b>James Addison</b></a><br><sub>&#64;siliconjungle · 377 followers</sub></td>
+<td><a href="https://github.com/siliconjungle"><img src="https://avatars.githubusercontent.com/u/71357672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siliconjungle"><b>James Addison</b></a><br><sub>&#64;siliconjungle · 384 followers</sub></td>
 <td align="right"><b>11,375</b></td>
 <td align="right">10,130</td>
 <td align="right">1,202</td>
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/jxom"><img src="https://avatars.githubusercontent.com/u/7336481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jxom"><b>jxom</b></a><br><sub>&#64;jxom · 1,245 followers</sub></td>
+<td><a href="https://github.com/jxom"><img src="https://avatars.githubusercontent.com/u/7336481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jxom"><b>jxom</b></a><br><sub>&#64;jxom · 1,244 followers</sub></td>
 <td align="right"><b>8,287</b></td>
 <td align="right">4,988</td>
 <td align="right">3,051</td>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/thomasdavis"><img src="https://avatars.githubusercontent.com/u/416209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasdavis"><b>Thomas Davis</b></a><br><sub>&#64;thomasdavis · 1,479 followers</sub></td>
+<td><a href="https://github.com/thomasdavis"><img src="https://avatars.githubusercontent.com/u/416209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasdavis"><b>Thomas Davis</b></a><br><sub>&#64;thomasdavis · 1,478 followers</sub></td>
 <td align="right"><b>6,672</b></td>
 <td align="right">5,377</td>
 <td align="right">806</td>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/loftwah"><img src="https://avatars.githubusercontent.com/u/19922556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loftwah"><b>Dean Lofts</b></a><br><sub>&#64;loftwah · 1,175 followers</sub></td>
+<td><a href="https://github.com/loftwah"><img src="https://avatars.githubusercontent.com/u/19922556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loftwah"><b>Dean Lofts</b></a><br><sub>&#64;loftwah · 1,172 followers</sub></td>
 <td align="right"><b>5,790</b></td>
 <td align="right">2,647</td>
 <td align="right">2,275</td>
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/ghuntley"><img src="https://avatars.githubusercontent.com/u/127353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghuntley"><b>Geoffrey Huntley</b></a><br><sub>&#64;ghuntley · 3,064 followers</sub></td>
+<td><a href="https://github.com/ghuntley"><img src="https://avatars.githubusercontent.com/u/127353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghuntley"><b>Geoffrey Huntley</b></a><br><sub>&#64;ghuntley · 3,065 followers</sub></td>
 <td align="right"><b>3,518</b></td>
 <td align="right">3,445</td>
 <td align="right">13</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/radar"><img src="https://avatars.githubusercontent.com/u/2687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radar"><b>Ryan Bigg</b></a><br><sub>&#64;radar · 2,161 followers</sub></td>
+<td><a href="https://github.com/radar"><img src="https://avatars.githubusercontent.com/u/2687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radar"><b>Ryan Bigg</b></a><br><sub>&#64;radar · 2,159 followers</sub></td>
 <td align="right"><b>2,479</b></td>
 <td align="right">2,393</td>
 <td align="right">63</td>
@@ -539,7 +539,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/domesticmouse"><img src="https://avatars.githubusercontent.com/u/30503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domesticmouse"><b>Brett Morgan</b></a><br><sub>&#64;domesticmouse · 1,130 followers</sub></td>
+<td><a href="https://github.com/domesticmouse"><img src="https://avatars.githubusercontent.com/u/30503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domesticmouse"><b>Brett Morgan</b></a><br><sub>&#64;domesticmouse · 1,133 followers</sub></td>
 <td align="right"><b>1,669</b></td>
 <td align="right">1,320</td>
 <td align="right">112</td>
@@ -557,7 +557,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/tysoncung"><img src="https://avatars.githubusercontent.com/u/45380903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tysoncung"><b>Tyson Cung</b></a><br><sub>&#64;tysoncung · 1,096 followers</sub></td>
+<td><a href="https://github.com/tysoncung"><img src="https://avatars.githubusercontent.com/u/45380903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tysoncung"><b>Tyson Cung</b></a><br><sub>&#64;tysoncung · 1,095 followers</sub></td>
 <td align="right"><b>1,520</b></td>
 <td align="right">1,187</td>
 <td align="right">179</td>
@@ -737,7 +737,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/johndpope"><img src="https://avatars.githubusercontent.com/u/289994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johndpope"><b>John D. Pope</b></a><br><sub>&#64;johndpope · 1,337 followers</sub></td>
+<td><a href="https://github.com/johndpope"><img src="https://avatars.githubusercontent.com/u/289994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johndpope"><b>John D. Pope</b></a><br><sub>&#64;johndpope · 1,335 followers</sub></td>
 <td align="right"><b>867</b></td>
 <td align="right">596</td>
 <td align="right">67</td>
@@ -943,7 +943,7 @@
 | 107 | [pinkforest(she/her)](https://github.com/pinkforest) <sub>&#64;pinkforest</sub> | **409** | 202 | 46 | 7 | 74 |
 | 108 | [Katie McLaughlin](https://github.com/glasnt) <sub>&#64;glasnt</sub> | **394** | 188 | 63 | 135 | 4 |
 | 109 | [Lachlan Miller](https://github.com/lmiller1990) <sub>&#64;lmiller1990</sub> | **379** | 338 | 34 | 1 | 0 |
-| 110 | [Amit Saha](https://github.com/amitsaha) <sub>&#64;amitsaha</sub> | **364** | 308 | 8 | 12 | 20 |
+| 110 | [Amit Saha](https://github.com/amitsaha) <sub>&#64;amitsaha</sub> | **379** | 321 | 8 | 12 | 20 |
 | 111 | [physwizz](https://github.com/physwizz) <sub>&#64;physwizz</sub> | **335** | 317 | 1 | 0 | 1 |
 | 112 | [Rahul Gopinath](https://github.com/vrthra) <sub>&#64;vrthra</sub> | **317** | 303 | 0 | 0 | 1 |
 | 113 | [Joel Stanley](https://github.com/shenki) <sub>&#64;shenki</sub> | **316** | 190 | 53 | 31 | 20 |
@@ -1084,7 +1084,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 190 of 1,496 discovered developers (1,306 awaiting measurement).
+- **Measured:** 190 of 1,495 discovered developers (1,305 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 124 in round 1.

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 800</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/acoustid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acoustid/chromaprint"><b>acoustid/chromaprint</b></a><br><sub>C library for generating audio fingerprints used by AcoustID</sub></td>
-<td align="right"><b>1,447</b></td>
+<td align="right"><b>1,450</b></td>
 <td align="right">180</td>
 <td>C++</td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/madox2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madox2/vim-ai"><b>madox2/vim-ai</b></a><br><sub>AI-powered code assistant for Vim. OpenAI and ChatGPT plugin for Vim and Neovim.</sub></td>
-<td align="right"><b>1,191</b></td>
+<td align="right"><b>1,192</b></td>
 <td align="right">110</td>
 <td>Python</td>
 </tr>
@@ -200,22 +200,22 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/wessamlauf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wessamlauf/homeassistant-frosted-glass-themes"><b>wessamlauf/homeassistant-frosted-glass-themes</b></a><br><sub>✨ Beautiful and modern Theme for Home Assistant</sub></td>
-<td align="right"><b>1,090</b></td>
+<td align="right"><b>1,104</b></td>
 <td align="right">29</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/AlephNullSK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlephNullSK/dnsgen"><b>AlephNullSK/dnsgen</b></a><br><sub>DNSGen is a powerful and flexible DNS name permutation tool designed for security researchers and penetration testers.…</sub></td>
-<td align="right"><b>1,085</b></td>
+<td align="right"><b>1,086</b></td>
 <td align="right">130</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/MartinHeinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinHeinz/python-project-blueprint"><b>MartinHeinz/python-project-blueprint</b></a><br><sub>Blueprint/Boilerplate For Python Projects</sub></td>
-<td align="right"><b>971</b></td>
-<td align="right">227</td>
+<td align="right"><b>970</b></td>
+<td align="right">228</td>
 <td>Makefile</td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/lalinsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lalinsky/zio"><b>lalinsky/zio</b></a><br><sub>Async I/O framework for Zig</sub></td>
-<td align="right"><b>716</b></td>
+<td align="right"><b>720</b></td>
 <td align="right">57</td>
 <td>Zig</td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/NightMean.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NightMean/OlliteRT"><b>NightMean/OlliteRT</b></a><br><sub>Turn your Android phone into an OpenAI-compatible LLM inference server - Fully local, private and Open Source</sub></td>
-<td align="right"><b>679</b></td>
+<td align="right"><b>680</b></td>
 <td align="right">106</td>
 <td>Kotlin</td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/henrichg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrichg/PhoneProfilesPlus"><b>henrichg/PhoneProfilesPlus</b></a><br><sub>Profile manager for Android - event triggered</sub></td>
-<td align="right"><b>669</b></td>
+<td align="right"><b>670</b></td>
 <td align="right">36</td>
 <td>Java</td>
 </tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/ChmaraX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChmaraX/herdr-nvim"><b>ChmaraX/herdr-nvim</b></a><br><sub>Neovim, fully integrated into your herdr workspace</sub></td>
-<td align="right"><b>407</b></td>
+<td align="right"><b>409</b></td>
 <td align="right">62</td>
 <td>Rust</td>
 </tr>
@@ -614,7 +614,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/jbutko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbutko/AngularJS-Boilerplate"><b>jbutko/AngularJS-Boilerplate</b></a><br><sub>Simple AngularJS Boilerplate to kick start your new project with SASS support and Gulp watch/build tasks</sub></td>
 <td align="right"><b>402</b></td>
-<td align="right">153</td>
+<td align="right">152</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -719,7 +719,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/zaggino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zaggino/z-schema"><b>zaggino/z-schema</b></a><br><sub>JSON Schema validator written in JavaScript for NodeJS and Browsers</sub></td>
 <td align="right"><b>349</b></td>
-<td align="right">92</td>
+<td align="right">93</td>
 <td>TypeScript</td>
 </tr>
 </tbody>
@@ -749,7 +749,7 @@
 | CSS | 2 | ▊ | 808 | #84 <a href="https://github.com/itsgoingd/clockwork-chrome">itsgoingd/clockwork-chrome</a> |
 | Lua | 1 | ▍ | 3.6k | #9 <a href="https://github.com/tomasklaen/uosc">tomasklaen/uosc</a> |
 | Ruby | 1 | ▍ | 1.6k | #16 <a href="https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver">adrianmihalko/ch340g-ch34g-ch34x-mac-os…</a> |
-| Zig | 1 | ▍ | 716 | #39 <a href="https://github.com/lalinsky/zio">lalinsky/zio</a> |
+| Zig | 1 | ▍ | 720 | #39 <a href="https://github.com/lalinsky/zio">lalinsky/zio</a> |
 | Shell | 1 | ▍ | 553 | #54 <a href="https://github.com/bielikb/xcframeworks">bielikb/xcframeworks</a> |
 | Assembly | 1 | ▍ | 475 | #70 <a href="https://github.com/z00m128/sjasmplus">z00m128/sjasmplus</a> |
 | Objective-C | 1 | ▍ | 396 | #87 <a href="https://github.com/peterpaulis/StaticDataTableViewController">peterpaulis/StaticDataTableViewControll…</a> |
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 349 stars; 150 attributed candidates are tracked.
-- 130 multi-repository owners are queued for expansion.
+- 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MU.json">JSON</a>
 
 </div>
 
@@ -262,465 +262,465 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-Video-Depth-Anything"><b>yuvraj108c/ComfyUI-Video-Depth-Anything</b></a><br><sub>Unofficial ComfyUI implementation of Video Depth Anything, for depth estimation on long videos without compromising qua…</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">7</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/Grep-Cheatsheet"><b>thatstraw/Grep-Cheatsheet</b></a><br><sub>Global Search Regular Expression Print (Grep) Cheatsheet</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/astroseger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/astroseger/arc-3-agents-baseline1"><b>astroseger/arc-3-agents-baseline1</b></a></td>
 <td align="right"><b>51</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/arwinneil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arwinneil/albanian-virus"><b>arwinneil/albanian-virus</b></a><br><sub>⚠️ Visual Basic Script of the popular Albanian Virus meme. ⚠️</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">6</td>
 <td>Visual Basic</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/asvinb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asvinb/pixidou"><b>asvinb/pixidou</b></a><br><sub>Open source AJAX image editor</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">22</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/rahul-thakoor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahul-thakoor/embedded-graphics-web-simulator"><b>rahul-thakoor/embedded-graphics-web-simulator</b></a><br><sub>A web simulator for the embedded-graphics library</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">13</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/first-steps-with-linux-resources"><b>thatstraw/first-steps-with-linux-resources</b></a></td>
 <td align="right"><b>42</b></td>
 <td align="right">8</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/percymamedy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/percymamedy/laravel-dev-booter"><b>percymamedy/laravel-dev-booter</b></a><br><sub>:construction: Boost your Laravel app by registering Prod services only on Prod.</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">7</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/shaan1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shaan1337/quiz"><b>shaan1337/quiz</b></a><br><sub>Web-based, real-time, multiplayer multiple-choice quiz with node.js server</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/BarbUk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BarbUk/dotfiles"><b>BarbUk/dotfiles</b></a><br><sub>My dotfiles, used on archlinux, osx and debian</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">3</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/k3ii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k3ii/revq"><b>k3ii/revq</b></a><br><sub>CLI tool to seach and filter GitHub pull requests</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/MaskyS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaskyS/daily_steps"><b>MaskyS/daily&#95;steps</b></a> <sub>archived</sub><br><sub>A Flutter app that displays your steps for the day.</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">9</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/512banque.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/512banque/uule-grabber"><b>512banque/uule-grabber</b></a><br><sub>Uule parameter used for geolocation by Google</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Anu-bhav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anu-bhav/Paraphrasing"><b>Anu-bhav/Paraphrasing</b></a><br><sub>The tool uses the Quillbot website to paraphrase a text file and produces a docx file containing multiple alternatives…</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Abhijeet-Pitumbur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abhijeet-Pitumbur/Hyperdrive"><b>Abhijeet-Pitumbur/Hyperdrive</b></a><br><sub>Hyperdrive · Car Racing Game · Windows · C#, Unity, Blender</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">11</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/pyscriptsforpentesters"><b>thatstraw/pyscriptsforpentesters</b></a><br><sub>This repository will contain python scripts for hackers and pentesters</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/mgjules.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mgjules/chat-demo"><b>mgjules/chat-demo</b></a><br><sub>Websocket chat demo made in HTMX, Templ, AlpineJS and Go.</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/cron-cheatsheet"><b>thatstraw/cron-cheatsheet</b></a><br><sub>Cron is best for scheduling repetitive tasks. Cron is a utility tool that allows users to enter commands for repeating…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/krishnenc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krishnenc/akka-resque"><b>krishnenc/akka-resque</b></a><br><sub>A resque clone written using scala/akka</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">3</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/binouze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binouze/GoogleUserMessagingPlatform"><b>binouze/GoogleUserMessagingPlatform</b></a><br><sub>Simple implementation of Google AdMob User Messaging Platform to use in Unity projects on iOS and Android</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">8</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/Linux-Commands-Mindmap"><b>thatstraw/Linux-Commands-Mindmap</b></a></td>
 <td align="right"><b>21</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/IlyaFaer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IlyaFaer/ForwardOnlyGame"><b>IlyaFaer/ForwardOnlyGame</b></a> <sub>archived</sub><br><sub>Forward Only is a strategic indie game about weaponized train and its crew. Become a captain of a war machine on rails…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/MrSunshyne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrSunshyne/mauritius-dataset-electricity"><b>MrSunshyne/mauritius-dataset-electricity</b></a><br><sub>The aim is to provide a hassle-free way to use the data to build applications to show close-to-realtime power-outage in…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/xelab04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xelab04/KRaft"><b>xelab04/KRaft</b></a><br><sub>Run a serverless cloud on your own infrastructure.</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/confuzeus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/confuzeus/simple-django"><b>confuzeus/simple-django</b></a><br><sub>Simple Django project template</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/rc0j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rc0j/Xtweaks-debloater"><b>rc0j/Xtweaks-debloater</b></a> <sub>archived</sub><br><sub>🦊 Xtweaks Deloater - A tool 🛠 for debloating your devices using ADB</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/veegishx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/veegishx/Alexi5"><b>veegishx/Alexi5</b></a><br><sub>A Discord Bot built using discordJS. Started as a joke for spamming memes. Branch &quot;v2&quot; is currently being used for acti…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/itsmetraw"><b>thatstraw/itsmetraw</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/mrugtangy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrugtangy/mbcchannels"><b>mrugtangy/mbcchannels</b></a><br><sub>Playlist for MBC Play Channels that can be used on any M3U-supported media player!</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/jochenkirstaetter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jochenkirstaetter/100-days-of-exam"><b>jochenkirstaetter/100-days-of-exam</b></a><br><sub>Fork this template for your own 100 days journal - to keep yourself accountable</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Chatur27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chatur27/Eureka-Kernel-Exynos7885-Q-R"><b>Chatur27/Eureka-Kernel-Exynos7885-Q-R</b></a><br><sub>A custom kernel for the Exynos7885 chipset smarphones based on Android 10/11/12. Currently supports A10, A20, A20e, A30…</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">6</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/vim-cheatsheet"><b>thatstraw/vim-cheatsheet</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/oliverox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliverox/React-TypeMe"><b>oliverox/React-TypeMe</b></a><br><sub>A tiny typewriter animation simulator React component, simple and powerful.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Humeira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Humeira/made-in-Mauritius"><b>Humeira/made-in-Mauritius</b></a><br><sub>🇲🇺 A list of cool open-source projects made in Mauritius</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/houzyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/houzyk/thephilosophicalcode"><b>houzyk/thephilosophicalcode</b></a><br><sub>The Philosophical Code is an open-source article series exploring the intersection of philosophy and technology.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">5</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/chrisfraser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisfraser/esp32_playground"><b>chrisfraser/esp32&#95;playground</b></a><br><sub>Somewhere to put the esp32 code I am playing with.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/LearnLinuxQuickly"><b>thatstraw/LearnLinuxQuickly</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/rahul-thakoor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahul-thakoor/rgbSliderfiles"><b>rahul-thakoor/rgbSliderfiles</b></a><br><sub>ESP8266+Websocket Server RGB LED Controller</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">21</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/sylvain12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sylvain12/elysia-http-status-code"><b>sylvain12/elysia-http-status-code</b></a><br><sub>Elysia plugin for http status code</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/ssh-tunnels-labs"><b>thatstraw/ssh-tunnels-labs</b></a></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/reeazr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reeazr/codeigniter-breadcrumb"><b>reeazr/codeigniter-breadcrumb</b></a><br><sub>A small library to generate breadcrumbs for codeigniter 3</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">16</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/acktarbadulla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acktarbadulla/PteroControl"><b>acktarbadulla/PteroControl</b></a> <sub>archived</sub><br><sub>PteroControl is a bot designed to make administrating servers running on Pterodactyl more convenient by allowing admins…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Chromico.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chromico/stormduino"><b>Chromico/stormduino</b></a><br><sub>An open source Arduino uno clone made in KiCad</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/fz3hra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fz3hra/flutter_create_qr_code"><b>fz3hra/flutter&#95;create&#95;qr&#95;code</b></a><br><sub>This application allows a user to enter website url, email addressses or wifi passwords to generate QR codes to be shar…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/w1am.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/w1am/Vending-Machine"><b>w1am/Vending-Machine</b></a><br><sub>Python and Tkinter GUI were used to create the whole project.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/raj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raj/imdb-dataset-importer"><b>raj/imdb-dataset-importer</b></a><br><sub>a simple go application that download imdb tsv files and import in postgresql</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/ishwon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ishwon/opensuse-tex-beamer-tpl"><b>ishwon/opensuse-tex-beamer-tpl</b></a><br><sub>A LaTeX beamer template for openSUSE</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/kervin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kervin/sublime-svn"><b>kervin/sublime-svn</b></a><br><sub>SVN support for sublime text</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/rrikesh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rrikesh/Koken-Scroll-To-Top-Plugin"><b>rrikesh/Koken-Scroll-To-Top-Plugin</b></a><br><sub>A Koken plugin that adds a Scroll-To-Top button to your website.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Nayar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nayar/ipbxmanager"><b>Nayar/ipbxmanager</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/HassanSardar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HassanSardar/GBWhatsApp_Raw"><b>HassanSardar/GBWhatsApp&#95;Raw</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>Smali</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/puchka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puchka/BetaX-Community"><b>puchka/BetaX-Community</b></a><br><sub>This repository contains the scripts and the results we got when using way points to generate the path followed by buse…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Emmastro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Emmastro/RSA-Factoring-Challenge"><b>Emmastro/RSA-Factoring-Challenge</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/rahul-thakoor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahul-thakoor/wamr-sys"><b>rahul-thakoor/wamr-sys</b></a><br><sub>Rust bindings to WebAssembly Micro Runtime(wamr)</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
 <td>CMake</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/cbillowes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cbillowes/gatsby-remark-interactive-gifs"><b>cbillowes/gatsby-remark-interactive-gifs</b></a> <sub>archived</sub><br><sub>A Gatsby plugin to add interactive animated gifs to markdown files.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/sjdvda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sjdvda/myt-usage-checker"><b>sjdvda/myt-usage-checker</b></a> <sub>archived</sub><br><sub>my.t Usage Checker</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Abdurrahman-gurib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdurrahman-gurib/Secure-Access-Control"><b>Abdurrahman-gurib/Secure-Access-Control</b></a><br><sub>Final Year project 2023 (Capstone/Dissertation)Enhancing Modern Voting through Cybersecurity Monitoring</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/balzacLeGeek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balzacLeGeek/telma-sms-ussd"><b>balzacLeGeek/telma-sms-ussd</b></a><br><sub>Send &amp; receive SMS / USSD from HTTP using Telma Madagascar, Modem (or Phone) and NodeJs to provide an flexible API (RES…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/saijun97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saijun97/erp"><b>saijun97/erp</b></a><br><sub>Multi-Cloud-based ERP System</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/EvilPyScripts-zipcracker"><b>thatstraw/EvilPyScripts-zipcracker</b></a><br><sub>A simple python script for cracking password protected zip files</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/tlcl"><b>thatstraw/tlcl</b></a><br><sub>The Linux Command Line</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/wkhayrattee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wkhayrattee/training-phpextensions"><b>wkhayrattee/training-phpextensions</b></a><br><sub>My learning experience with creating PHP Extensions, mentored by Sara Golemon</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/ziyaadramdianee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ziyaadramdianee/ISO-IEC-27001-2022"><b>ziyaadramdianee/ISO-IEC-27001-2022</b></a><br><sub>Mapping ISO/IEC 27001:2022 Annex A controls into an actionable checklist for easier implementation, gap analysis, and a…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/danshilm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danshilm/MoBouzer"><b>danshilm/MoBouzer</b></a><br><sub>A cross-platform mobile app for navigating Mauritius via public transport</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/George7h.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/George7h/Module-1-capstone-project"><b>George7h/Module-1-capstone-project</b></a><br><sub>NPConnect is a website to connect people that are interested in the role-playing game: Dungeons and Dragons. This websi…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Matthieu-MG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matthieu-MG/Water-Simple-Gerstner-Waves-Simulation"><b>Matthieu-MG/Water-Simple-Gerstner-Waves-Simulation</b></a><br><sub>A simple wave simulation (No FFT) in C++ and OpenGL</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ygrayne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ygrayne/oberon-rtk"><b>ygrayne/oberon-rtk</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>Modula-2</td>
 </tr>
 </tbody>
 </table>
@@ -728,35 +728,34 @@
 ## 🧩 By language
 
 <details>
-<summary><b>25 languages</b> — led by Python (21 repositories)</summary>
+<summary><b>24 languages</b> — led by Python (22 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 21 | ████████ | 2.4k | #6 <a href="https://github.com/giriss/comfy-image-saver">giriss/comfy-image-saver</a> |
-| No language detected | 19 | ███████▎ | 1.6k | #2 <a href="https://github.com/thatstraw/Cybersecurity-Roadmap">thatstraw/Cybersecurity-Roadmap</a> |
-| JavaScript | 11 | ████▎ | 750 | #4 <a href="https://github.com/SiZapPaaiGwat/inhuman-cpc.github.io">SiZapPaaiGwat/inhuman-cpc.github.io</a> |
-| PHP | 7 | ██▋ | 638 | #3 <a href="https://github.com/alcaeus/mongo-php-adapter">alcaeus/mongo-php-adapter</a> |
+| Python | 22 | ████████ | 2.5k | #6 <a href="https://github.com/giriss/comfy-image-saver">giriss/comfy-image-saver</a> |
+| No language detected | 19 | ██████▉ | 1.6k | #2 <a href="https://github.com/thatstraw/Cybersecurity-Roadmap">thatstraw/Cybersecurity-Roadmap</a> |
+| JavaScript | 11 | ████ | 750 | #4 <a href="https://github.com/SiZapPaaiGwat/inhuman-cpc.github.io">SiZapPaaiGwat/inhuman-cpc.github.io</a> |
+| PHP | 7 | ██▌ | 638 | #3 <a href="https://github.com/alcaeus/mongo-php-adapter">alcaeus/mongo-php-adapter</a> |
 | C# | 5 | █▉ | 455 | #16 <a href="https://github.com/mscraftsman/generative-ai">mscraftsman/generative-ai</a> |
 | Shell | 4 | █▌ | 1.6k | #1 <a href="https://github.com/rahul-thakoor/balena-rpiplay">rahul-thakoor/balena-rpiplay</a> |
 | Go | 4 | █▌ | 403 | #11 <a href="https://github.com/eznix86/docker-registry-ui">eznix86/docker-registry-ui</a> |
 | Rust | 4 | █▌ | 342 | #13 <a href="https://github.com/rahul-thakoor/rust_gpiozero">rahul-thakoor/rust&#95;gpiozero</a> |
 | HTML | 3 | █▏ | 295 | #8 <a href="https://github.com/Abdur-rahmaanJ/shopcube">Abdur-rahmaanJ/shopcube</a> |
-| TypeScript | 3 | █▏ | 40 | #56 <a href="https://github.com/MrSunshyne/mauritius-dataset-electricity">MrSunshyne/mauritius-dataset-electricity</a> |
-| C | 3 | █▏ | 36 | #64 <a href="https://github.com/Chatur27/Eureka-Kernel-Exynos7885-Q-R">Chatur27/Eureka-Kernel-Exynos7885-Q-R</a> |
-| Dart | 2 | ▊ | 41 | #45 <a href="https://github.com/MaskyS/daily_steps">MaskyS/daily&#95;steps</a> |
-| C++ | 2 | ▊ | 20 | #71 <a href="https://github.com/rahul-thakoor/rgbSliderfiles">rahul-thakoor/rgbSliderfiles</a> |
+| TypeScript | 3 | █▏ | 40 | #57 <a href="https://github.com/MrSunshyne/mauritius-dataset-electricity">MrSunshyne/mauritius-dataset-electricity</a> |
+| C | 3 | █▏ | 36 | #65 <a href="https://github.com/Chatur27/Eureka-Kernel-Exynos7885-Q-R">Chatur27/Eureka-Kernel-Exynos7885-Q-R</a> |
+| Dart | 2 | ▊ | 41 | #46 <a href="https://github.com/MaskyS/daily_steps">MaskyS/daily&#95;steps</a> |
+| C++ | 2 | ▊ | 20 | #72 <a href="https://github.com/rahul-thakoor/rgbSliderfiles">rahul-thakoor/rgbSliderfiles</a> |
 | Swift | 1 | ▍ | 356 | #5 <a href="https://github.com/SwiftArchitect/TGPControls">SwiftArchitect/TGPControls</a> |
 | Jupyter Notebook | 1 | ▍ | 231 | #14 <a href="https://github.com/yuvraj108c/4k-video-upscaler-colab">yuvraj108c/4k-video-upscaler-colab</a> |
 | Vue | 1 | ▍ | 158 | #20 <a href="https://github.com/J3-Tech/Vue-Tree-Navigation">J3-Tech/Vue-Tree-Navigation</a> |
-| Visual Basic | 1 | ▍ | 51 | #37 <a href="https://github.com/arwinneil/albanian-virus">arwinneil/albanian-virus</a> |
-| Scala | 1 | ▍ | 22 | #52 <a href="https://github.com/krishnenc/akka-resque">krishnenc/akka-resque</a> |
-| Astro | 1 | ▍ | 14 | #68 <a href="https://github.com/houzyk/thephilosophicalcode">houzyk/thephilosophicalcode</a> |
-| TeX | 1 | ▍ | 10 | #80 <a href="https://github.com/ishwon/opensuse-tex-beamer-tpl">ishwon/opensuse-tex-beamer-tpl</a> |
-| Smali | 1 | ▍ | 9 | #84 <a href="https://github.com/HassanSardar/GBWhatsApp_Raw">HassanSardar/GBWhatsApp&#95;Raw</a> |
-| CMake | 1 | ▍ | 8 | #87 <a href="https://github.com/rahul-thakoor/wamr-sys">rahul-thakoor/wamr-sys</a> |
-| CSS | 1 | ▍ | 7 | #98 <a href="https://github.com/George7h/Module-1-capstone-project">George7h/Module-1-capstone-project</a> |
-| Java | 1 | ▍ | 7 | #92 <a href="https://github.com/saijun97/erp">saijun97/erp</a> |
-| Modula-2 | 1 | ▍ | 7 | #100 <a href="https://github.com/ygrayne/oberon-rtk">ygrayne/oberon-rtk</a> |
+| Visual Basic | 1 | ▍ | 51 | #38 <a href="https://github.com/arwinneil/albanian-virus">arwinneil/albanian-virus</a> |
+| Scala | 1 | ▍ | 22 | #53 <a href="https://github.com/krishnenc/akka-resque">krishnenc/akka-resque</a> |
+| Astro | 1 | ▍ | 14 | #69 <a href="https://github.com/houzyk/thephilosophicalcode">houzyk/thephilosophicalcode</a> |
+| TeX | 1 | ▍ | 10 | #81 <a href="https://github.com/ishwon/opensuse-tex-beamer-tpl">ishwon/opensuse-tex-beamer-tpl</a> |
+| Smali | 1 | ▍ | 9 | #85 <a href="https://github.com/HassanSardar/GBWhatsApp_Raw">HassanSardar/GBWhatsApp&#95;Raw</a> |
+| CMake | 1 | ▍ | 8 | #88 <a href="https://github.com/rahul-thakoor/wamr-sys">rahul-thakoor/wamr-sys</a> |
+| CSS | 1 | ▍ | 7 | #99 <a href="https://github.com/George7h/Module-1-capstone-project">George7h/Module-1-capstone-project</a> |
+| Java | 1 | ▍ | 7 | #93 <a href="https://github.com/saijun97/erp">saijun97/erp</a> |
 
 </details>
 

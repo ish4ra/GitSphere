@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/darula-hpp"><img src="https://avatars.githubusercontent.com/u/24443769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darula-hpp"><b>Olebogeng Mbedzi</b></a><br><sub>&#64;darula-hpp · 85 followers</sub></td>
+<td><a href="https://github.com/darula-hpp"><img src="https://avatars.githubusercontent.com/u/24443769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darula-hpp"><b>Olebogeng Mbedzi</b></a><br><sub>&#64;darula-hpp · 84 followers</sub></td>
 <td align="right"><b>1,090</b></td>
 <td align="right">812</td>
 <td align="right">264</td>
@@ -197,21 +197,21 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/AllenGMeti"><img src="https://avatars.githubusercontent.com/u/261495749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AllenGMeti"><b>Allen G Meti</b></a><br><sub>&#64;AllenGMeti · 6 followers</sub></td>
+<td align="right"><b>230</b></td>
+<td align="right">194</td>
+<td align="right">10</td>
+<td align="right">0</td>
+<td align="right">17</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/joaharajsm-create"><img src="https://avatars.githubusercontent.com/u/260241866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joaharajsm-create"><b>jeanine mfolwe</b></a><br><sub>&#64;joaharajsm-create · 1 followers</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">143</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/AllenGMeti"><img src="https://avatars.githubusercontent.com/u/261495749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AllenGMeti"><b>Allen G Meti</b></a><br><sub>&#64;AllenGMeti · 6 followers</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">185</td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -1013,7 +1013,7 @@
 | 🥇 | [Pako Serumola](https://github.com/Serumola) <sub>&#64;Serumola</sub> | **39** | #12 |
 | 🥈 | [Mehdi Acho](https://github.com/mehdiacho) <sub>&#64;mehdiacho</sub> | **34** | #7 |
 | 🥉 | [justin](https://github.com/justindotdevv) <sub>&#64;justindotdevv</sub> | **33** | #13 |
-| 4 | [Allen G Meti](https://github.com/AllenGMeti) <sub>&#64;AllenGMeti</sub> | **17** | #21 |
+| 4 | [Allen G Meti](https://github.com/AllenGMeti) <sub>&#64;AllenGMeti</sub> | **17** | #20 |
 | 5 | [ISOTOPE &#124; THEMBA](https://github.com/Goitseone-Themba) <sub>&#64;Goitseone-Themba</sub> | **8** | #23 |
 | 6 | [Alakanani Itireleng](https://github.com/alakanani) <sub>&#64;alakanani</sub> | **7** | #26 |
 | 7 | [Desiree Chingwaru](https://github.com/the-dezeray) <sub>&#64;the-dezeray</sub> | **6** | #18 |

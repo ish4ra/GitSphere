@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/unum-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unum-cloud/UCall"><b>unum-cloud/UCall</b></a><br><sub>Low-latency client-server engine built around Noise, io&#95;uring &amp; SIMD, with synchronous handlers, server-side batching,…</sub></td>
-<td align="right"><b>1,343</b></td>
+<td align="right"><b>1,344</b></td>
 <td align="right">54</td>
 <td>C++</td>
 </tr>
@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/hyperionaidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyperionaidev/smolmaxxing"><b>hyperionaidev/smolmaxxing</b></a><br><sub>custom llama.cpp for maxxing the ability to run different LLMs on the smallest devices possible</sub></td>
-<td align="right"><b>1,236</b></td>
-<td align="right">90</td>
+<td align="right"><b>1,259</b></td>
+<td align="right">91</td>
 <td>C</td>
 </tr>
 <tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/JaneySprings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JaneySprings/DotRush"><b>JaneySprings/DotRush</b></a><br><sub>Lightweight C# development environment for VSCode</sub></td>
-<td align="right"><b>797</b></td>
+<td align="right"><b>798</b></td>
 <td align="right">37</td>
 <td>C#</td>
 </tr>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/05bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/05bit/peewee-async"><b>05bit/peewee-async</b></a><br><sub>Asynchronous interface for peewee ORM powered by asyncio</sub></td>
 <td align="right"><b>764</b></td>
-<td align="right">99</td>
+<td align="right">97</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -263,15 +263,15 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/nerdyslacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nerdyslacker/desktop-web-browsers"><b>nerdyslacker/desktop-web-browsers</b></a><br><sub>Almost full list of all desktop web browsers</sub></td>
-<td align="right"><b>640</b></td>
-<td align="right">64</td>
+<td align="right"><b>641</b></td>
+<td align="right">65</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/dannote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dannote/figma-use"><b>dannote/figma-use</b></a><br><sub>Control Figma from the command line. Full read/write access for AI agents — create shapes, text, components, set styles…</sub></td>
-<td align="right"><b>617</b></td>
-<td align="right">47</td>
+<td align="right"><b>619</b></td>
+<td align="right">48</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -304,17 +304,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/Forichok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Forichok/TelegramOnlineSpy"><b>Forichok/TelegramOnlineSpy</b></a><br><sub>Simple telegram online spy logger bot</sub></td>
-<td align="right"><b>532</b></td>
-<td align="right">99</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><img src="https://github.com/AlexGoOn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexGoOn/the-most-vulnerable-dotnet-app"><b>AlexGoOn/the-most-vulnerable-dotnet-app</b></a><br><sub>This educational repository showcases the most common vulnerabilities found in .NET applications</sub></td>
 <td align="right"><b>532</b></td>
 <td align="right">80</td>
 <td>HTML</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/Forichok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Forichok/TelegramOnlineSpy"><b>Forichok/TelegramOnlineSpy</b></a><br><sub>Simple telegram online spy logger bot</sub></td>
+<td align="right"><b>531</b></td>
+<td align="right">99</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -395,17 +395,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/rockbite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rockbite/localforge"><b>rockbite/localforge</b></a><br><sub>Local coding agent with neat UI</sub></td>
-<td align="right"><b>400</b></td>
-<td align="right">47</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><img src="https://github.com/bleakgrey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bleakgrey/tootle"><b>bleakgrey/tootle</b></a> <sub>archived</sub><br><sub>GTK-based Mastodon client for Linux</sub></td>
 <td align="right"><b>399</b></td>
 <td align="right">56</td>
 <td>Vala</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/rockbite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rockbite/localforge"><b>rockbite/localforge</b></a><br><sub>Local coding agent with neat UI</sub></td>
+<td align="right"><b>399</b></td>
+<td align="right">46</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/Kaaveh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kaaveh/ComposeNews"><b>Kaaveh/ComposeNews</b></a><br><sub>A playground about best practices, using updated libraries and solutions in the Android world!</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>380</b></td>
 <td align="right">62</td>
 <td>Kotlin</td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/StefanPapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StefanPapp/investing-for-programmers"><b>StefanPapp/investing-for-programmers</b></a><br><sub>For Investing for Programmers book published by Manning</sub></td>
-<td align="right"><b>338</b></td>
+<td align="right"><b>337</b></td>
 <td align="right">64</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/donbarbos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donbarbos/awesome-standards"><b>donbarbos/awesome-standards</b></a><br><sub>A curated list of technical standards, they may be called requests for comments, proposals, drafts, notes, specificatio…</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>250</b></td>
 <td align="right">14</td>
 <td>—</td>
 </tr>
@@ -747,7 +747,7 @@
 | PHP | 3 | █▌ | 2.1k | #16 <a href="https://github.com/khanamiryan/php-qrcode-detector-decoder">khanamiryan/php-qrcode-detector-decoder</a> |
 | Go | 3 | █▌ | 1.9k | #17 <a href="https://github.com/m0n0x41d/haft">m0n0x41d/haft</a> |
 | Cuda | 1 | ▌ | 1.3k | #21 <a href="https://github.com/unum-cloud/UForm">unum-cloud/UForm</a> |
-| Vala | 1 | ▌ | 399 | #55 <a href="https://github.com/bleakgrey/tootle">bleakgrey/tootle</a> |
+| Vala | 1 | ▌ | 399 | #54 <a href="https://github.com/bleakgrey/tootle">bleakgrey/tootle</a> |
 | Vim Script | 1 | ▌ | 397 | #57 <a href="https://github.com/bagrat/vim-buffet">bagrat/vim-buffet</a> |
 | Haxe | 1 | ▌ | 338 | #67 <a href="https://github.com/RealyUniqueName/StablexUI">RealyUniqueName/StablexUI</a> |
 | Pascal | 1 | ▌ | 296 | #77 <a href="https://github.com/vtereshkov/xdpw">vtereshkov/xdpw</a> |
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 230 stars; 150 attributed candidates are tracked.
-- 135 multi-repository owners are queued for expansion.
+- 129 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

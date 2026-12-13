@@ -6,9 +6,9 @@
 "terms": {"count":141,"fingerprint":"141:c635ec38"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Palestine","kind":"users","queue":[{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:07:27.499Z","stats":{"splits":22,"leaves":22,"pages":26}},
+"active": {"term":"Palestine","kind":"users","queue":[{"metric":[12,23],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:07:27.499Z","stats":{"splits":23,"leaves":22,"pages":31}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":48,"pages":26,"accounts":307},
+"stats": {"requests":54,"pages":31,"accounts":557},
 "updatedAt": "2026-11-24T01:07:27.499Z"
 }

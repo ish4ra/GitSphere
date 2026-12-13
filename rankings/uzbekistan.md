@@ -88,14 +88,14 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ramziddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramziddin/solid-skills"><b>ramziddin/solid-skills</b></a><br><sub>AI agent skill for writing senior-engineer quality code through SOLID principles, TDD, and clean architecture</sub></td>
-<td align="right"><b>654</b></td>
+<td align="right"><b>655</b></td>
 <td align="right">76</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Davronov-Alimardon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davronov-Alimardon/canva-clone"><b>Davronov-Alimardon/canva-clone</b></a><br><sub>A production-ready graphic design SaaS platform with an intuitive drag-and-drop editor, AI-powered features, and comple…</sub></td>
-<td align="right"><b>546</b></td>
+<td align="right"><b>547</b></td>
 <td align="right">267</td>
 <td>TypeScript</td>
 </tr>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/romankh3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romankh3/image-comparison"><b>romankh3/image-comparison</b></a><br><sub>Published on Maven Central Java Library that compares 2 images with the same sizes and shows the differences visually b…</sub></td>
-<td align="right"><b>401</b></td>
+<td align="right"><b>400</b></td>
 <td align="right">120</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/nixos-config"><b>Andrey0189/nixos-config</b></a><br><sub>❄️ My old NixOS configuration files</sub></td>
-<td align="right"><b>390</b></td>
+<td align="right"><b>391</b></td>
 <td align="right">30</td>
 <td>Nix</td>
 </tr>
@@ -740,7 +740,7 @@
 | TypeScript | 5 | █▍ | 2.5k | #5 <a href="https://github.com/smixs/pohuy">smixs/pohuy</a> |
 | Java | 5 | █▍ | 2.5k | #4 <a href="https://github.com/arsLan4k1390/Cherrygram">arsLan4k1390/Cherrygram</a> |
 | CSS | 4 | █▏ | 442 | #51 <a href="https://github.com/Andrey0189/arch-dotfiles">Andrey0189/arch-dotfiles</a> |
-| Nix | 3 | ▉ | 797 | #18 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
+| Nix | 3 | ▉ | 798 | #18 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
 | PHP | 3 | ▉ | 402 | #29 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
 | C++ | 2 | ▋ | 955 | #13 <a href="https://github.com/shrubb/box-convolutions">shrubb/box-convolutions</a> |
 | Go | 2 | ▋ | 580 | #14 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
-- 145 multi-repository owners are queued for expansion.
+- 142 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

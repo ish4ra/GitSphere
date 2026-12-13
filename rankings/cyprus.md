@@ -228,8 +228,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/helmwave.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/helmwave/helmwave"><b>helmwave/helmwave</b></a><br><sub>New 🌊 wave for &#64;helm</sub></td>
-<td align="right"><b>901</b></td>
-<td align="right">49</td>
+<td align="right"><b>902</b></td>
+<td align="right">48</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/blitzarx1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blitzarx1/egui_graphs"><b>blitzarx1/egui&#95;graphs</b></a> <sub>archived</sub><br><sub>Interactive graph visualization widget for rust powered by egui and petgraph</sub></td>
-<td align="right"><b>716</b></td>
+<td align="right"><b>717</b></td>
 <td align="right">76</td>
 <td>Rust</td>
 </tr>
@@ -690,15 +690,15 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/vadimpronin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vadimpronin/guacamole-lite"><b>vadimpronin/guacamole-lite</b></a><br><sub>Node.js library for creating Guacamole-compatible servers. Guacamole is a RDP/VNC/SSH/Telnet client for HTML5 browsers.</sub></td>
-<td align="right"><b>336</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">94</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/nival.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nival/Blitzkrieg"><b>nival/Blitzkrieg</b></a><br><sub>Blitzkrieg is a 2003 real-time tactics video game based on the events of World War II and the first title in the Blitzk…</sub></td>
-<td align="right"><b>334</b></td>
-<td align="right">63</td>
+<td align="right"><b>335</b></td>
+<td align="right">62</td>
 <td>Rich Text Format</td>
 </tr>
 <tr>
@@ -754,7 +754,7 @@
 | SCSS | 1 | ▋ | 579 | #50 <a href="https://github.com/semver/semver.org">semver/semver.org</a> |
 | Lua | 1 | ▋ | 473 | #59 <a href="https://github.com/vladimir-kotikov/clink-completions">vladimir-kotikov/clink-completions</a> |
 | Groovy | 1 | ▋ | 385 | #80 <a href="https://github.com/jk1/Gradle-License-Report">jk1/Gradle-License-Report</a> |
-| Rich Text Format | 1 | ▋ | 334 | #97 <a href="https://github.com/nival/Blitzkrieg">nival/Blitzkrieg</a> |
+| Rich Text Format | 1 | ▋ | 335 | #97 <a href="https://github.com/nival/Blitzkrieg">nival/Blitzkrieg</a> |
 | CSS | 1 | ▋ | 331 | #100 <a href="https://github.com/arturpanteleev/backendinterview">arturpanteleev/backendinterview</a> |
 
 </details>
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 331 stars; 150 attributed candidates are tracked.
-- 135 multi-repository owners are queued for expansion.
+- 125 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

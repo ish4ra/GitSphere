@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar · 1,796 followers</sub></td>
+<td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar · 1,797 followers</sub></td>
 <td align="right"><b>3,645</b></td>
 <td align="right">3,541</td>
 <td align="right">70</td>
@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/k1ngmang"><img src="https://avatars.githubusercontent.com/u/126554294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k1ngmang"><b>Artyom Lipatov</b></a><br><sub>&#64;k1ngmang · 225 followers</sub></td>
+<td><a href="https://github.com/k1ngmang"><img src="https://avatars.githubusercontent.com/u/126554294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k1ngmang"><b>Artyom Lipatov</b></a><br><sub>&#64;k1ngmang · 226 followers</sub></td>
 <td align="right"><b>310</b></td>
 <td align="right">275</td>
 <td align="right">10</td>
@@ -395,10 +395,10 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/Duff89"><img src="https://avatars.githubusercontent.com/u/66443222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Duff89"><b>Serhey Davydovich</b></a><br><sub>&#64;Duff89 · 179 followers</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">62</td>
-<td align="right">4</td>
+<td><a href="https://github.com/Duff89"><img src="https://avatars.githubusercontent.com/u/66443222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Duff89"><b>Serhey Davydovich</b></a><br><sub>&#64;Duff89 · 180 followers</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">65</td>
+<td align="right">5</td>
 <td align="right">1</td>
 <td align="right">2</td>
 </tr>

@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Bananz0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bananz0/GalaxyBookEnabler"><b>Bananz0/GalaxyBookEnabler</b></a><br><sub>Enable Samsung Galaxy Book features (Quick Share, Multi Control, Samsung Notes, Galaxy Buds) on any Windows PC. Intelli…</sub></td>
-<td align="right"><b>788</b></td>
+<td align="right"><b>789</b></td>
 <td align="right">55</td>
 <td>PowerShell</td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/fbiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fbiego/esp32-c3-mini"><b>fbiego/esp32-c3-mini</b></a><br><sub>LVGL UI for ESP32 C3 mini 240&#42;240 board (ESP32-2424S012)</sub></td>
-<td align="right"><b>562</b></td>
+<td align="right"><b>564</b></td>
 <td align="right">151</td>
 <td>C</td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/liltrendi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liltrendi/gitlantis"><b>liltrendi/gitlantis</b></a><br><sub>Transform your project into an explorable 3D world</sub></td>
-<td align="right"><b>502</b></td>
+<td align="right"><b>503</b></td>
 <td align="right">22</td>
 <td>TypeScript</td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/vet-management-system"><b>JohnMwendwa/vet-management-system</b></a><br><sub>This is an admin dashboard built for managing hospital/vet services</sub></td>
-<td align="right"><b>370</b></td>
+<td align="right"><b>369</b></td>
 <td align="right">47</td>
 <td>TypeScript</td>
 </tr>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/maxwellito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxwellito/vivus-instant"><b>maxwellito/vivus-instant</b></a><br><sub>Single page app to create independent stroke animated SVGs</sub></td>
 <td align="right"><b>351</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/free-ai-resources"><b>JohnMwendwa/free-ai-resources</b></a><br><sub>A curated collection of free, high-quality resources for learning about AI, including ML, deep learning, generative AI,…</sub></td>
-<td align="right"><b>330</b></td>
+<td align="right"><b>332</b></td>
 <td align="right">21</td>
 <td>—</td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/krivahtoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krivahtoo/silicon.nvim"><b>krivahtoo/silicon.nvim</b></a><br><sub>Neovim plugin for silicon in Rust</sub></td>
-<td align="right"><b>297</b></td>
+<td align="right"><b>298</b></td>
 <td align="right">8</td>
 <td>Rust</td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/fbiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fbiego/ESP32_BLE_OTA_Arduino"><b>fbiego/ESP32&#95;BLE&#95;OTA&#95;Arduino</b></a><br><sub>OTA update on ESP32 via BLE</sub></td>
-<td align="right"><b>278</b></td>
+<td align="right"><b>277</b></td>
 <td align="right">55</td>
 <td>C++</td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/Raccoon254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raccoon254/Aviator-Automated-Betika-Bot"><b>Raccoon254/Aviator-Automated-Betika-Bot</b></a><br><sub>Automated Aviator Betting Bot for Betika, Spribe &amp; Other Aviator-style sites &#124; Node.js + Puppeteer &#124; Smart bankroll &amp; M…</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>205</b></td>
 <td align="right">167</td>
 <td>JavaScript</td>
 </tr>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/safaricom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/safaricom/mpesa-php-sdk"><b>safaricom/mpesa-php-sdk</b></a><br><sub>A PHP sdk for the new Mpesa RESTful APIs</sub></td>
 <td align="right"><b>198</b></td>
-<td align="right">238</td>
+<td align="right">237</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -696,17 +696,17 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/fbiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fbiego/chronos-esp32"><b>fbiego/chronos-esp32</b></a><br><sub>A library for ESP32 to interface with Chronos app over BLE</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">41</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/alvin-tosh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvin-tosh/Infosec-and-Hacking-Scripts"><b>alvin-tosh/Infosec-and-Hacking-Scripts</b></a><br><sub>🚀 This is a collection of hacking🔥 and pentesting 🧐 scripts to help with enumeration, OSINT, exploitation and post e…</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">46</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/fbiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fbiego/chronos-esp32"><b>fbiego/chronos-esp32</b></a><br><sub>A library for ESP32 to interface with Chronos app over BLE</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">41</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -749,9 +749,9 @@
 | Dockerfile | 1 | ▋ | 3.0k | #3 <a href="https://github.com/Dark-Xploit/CypherX">Dark-Xploit/CypherX</a> |
 | Jupyter Notebook | 1 | ▋ | 2.5k | #5 <a href="https://github.com/larymak/Python-project-Scripts">larymak/Python-project-Scripts</a> |
 | Assembly | 1 | ▋ | 1.2k | #11 <a href="https://github.com/alvin-tosh/Malware-Exhibit">alvin-tosh/Malware-Exhibit</a> |
-| PowerShell | 1 | ▋ | 788 | #15 <a href="https://github.com/Bananz0/GalaxyBookEnabler">Bananz0/GalaxyBookEnabler</a> |
+| PowerShell | 1 | ▋ | 789 | #15 <a href="https://github.com/Bananz0/GalaxyBookEnabler">Bananz0/GalaxyBookEnabler</a> |
 | Swift | 1 | ▋ | 725 | #16 <a href="https://github.com/merlos/iOS-Open-GPX-Tracker">merlos/iOS-Open-GPX-Tracker</a> |
-| C | 1 | ▋ | 562 | #24 <a href="https://github.com/fbiego/esp32-c3-mini">fbiego/esp32-c3-mini</a> |
+| C | 1 | ▋ | 564 | #24 <a href="https://github.com/fbiego/esp32-c3-mini">fbiego/esp32-c3-mini</a> |
 | AutoIt | 1 | ▋ | 449 | #29 <a href="https://github.com/V1V1/OffensiveAutoIt">V1V1/OffensiveAutoIt</a> |
 | Go | 1 | ▋ | 273 | #60 <a href="https://github.com/TralahM/blackhat-go">TralahM/blackhat-go</a> |
 | Java | 1 | ▋ | 230 | #73 <a href="https://github.com/jama5262/CarouselView">jama5262/CarouselView</a> |
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 182 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- 136 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

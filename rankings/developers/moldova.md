@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/vmihailenco"><img src="https://avatars.githubusercontent.com/u/290976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vmihailenco"><b>Vladimir Mihailenco</b></a><br><sub>&#64;vmihailenco</sub></td>
-<td align="right"><b>1,377</b></td>
+<td align="right"><b>1,376</b></td>
 <td align="right">74</td>
 <td><sub>Moldova</sub></td>
 </tr>

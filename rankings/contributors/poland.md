@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/bartlomieju"><img src="https://avatars.githubusercontent.com/u/13602871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bartlomieju"><b>Bartek Iwańczuk</b></a><br><sub>&#64;bartlomieju · 1,350 followers</sub></td>
+<td><a href="https://github.com/bartlomieju"><img src="https://avatars.githubusercontent.com/u/13602871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bartlomieju"><b>Bartek Iwańczuk</b></a><br><sub>&#64;bartlomieju · 1,293 followers</sub></td>
 <td align="right"><b>6,384</b></td>
 <td align="right">2,179</td>
 <td align="right">2,201</td>
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/pwittchen"><img src="https://avatars.githubusercontent.com/u/695319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pwittchen"><b>Piotr Wittchen</b></a><br><sub>&#64;pwittchen · 474 followers</sub></td>
+<td><a href="https://github.com/pwittchen"><img src="https://avatars.githubusercontent.com/u/695319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pwittchen"><b>Piotr Wittchen</b></a><br><sub>&#64;pwittchen · 475 followers</sub></td>
 <td align="right"><b>3,223</b></td>
 <td align="right">3,106</td>
 <td align="right">2</td>
@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/Andarist"><img src="https://avatars.githubusercontent.com/u/9800850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andarist"><b>Mateusz Burzyński</b></a><br><sub>&#64;Andarist · 2,327 followers</sub></td>
+<td><a href="https://github.com/Andarist"><img src="https://avatars.githubusercontent.com/u/9800850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andarist"><b>Mateusz Burzyński</b></a><br><sub>&#64;Andarist · 2,326 followers</sub></td>
 <td align="right"><b>2,258</b></td>
 <td align="right">578</td>
 <td align="right">1,112</td>
@@ -539,7 +539,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/bieli"><img src="https://avatars.githubusercontent.com/u/183053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bieli"><b>Marcin Bielak</b></a><br><sub>&#64;bieli · 125 followers</sub></td>
+<td><a href="https://github.com/bieli"><img src="https://avatars.githubusercontent.com/u/183053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bieli"><b>Marcin Bielak</b></a><br><sub>&#64;bieli · 124 followers</sub></td>
 <td align="right"><b>851</b></td>
 <td align="right">805</td>
 <td align="right">19</td>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/katafrakt"><img src="https://avatars.githubusercontent.com/u/119904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katafrakt"><b>Paweł Świątkowski</b></a><br><sub>&#64;katafrakt · 133 followers</sub></td>
+<td><a href="https://github.com/katafrakt"><img src="https://avatars.githubusercontent.com/u/119904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katafrakt"><b>Paweł Świątkowski</b></a><br><sub>&#64;katafrakt · 132 followers</sub></td>
 <td align="right"><b>839</b></td>
 <td align="right">325</td>
 <td align="right">295</td>
@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/adampielak"><img src="https://avatars.githubusercontent.com/u/12827483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adampielak"><b>Adam Pielak</b></a><br><sub>&#64;adampielak · 131 followers</sub></td>
+<td><a href="https://github.com/adampielak"><img src="https://avatars.githubusercontent.com/u/12827483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adampielak"><b>Adam Pielak</b></a><br><sub>&#64;adampielak · 132 followers</sub></td>
 <td align="right"><b>757</b></td>
 <td align="right">651</td>
 <td align="right">7</td>
@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/tranzystorekk"><img src="https://avatars.githubusercontent.com/u/5671049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tranzystorekk"><b>tranzystorekk</b></a><br><sub>&#64;tranzystorekk · 113 followers</sub></td>
+<td><a href="https://github.com/tranzystorekk"><img src="https://avatars.githubusercontent.com/u/5671049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tranzystorekk"><b>tranzystorekk</b></a><br><sub>&#64;tranzystorekk · 112 followers</sub></td>
 <td align="right"><b>684</b></td>
 <td align="right">350</td>
 <td align="right">295</td>
@@ -656,7 +656,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/DoomHammer"><img src="https://avatars.githubusercontent.com/u/695373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DoomHammer"><b>Piotr Gaczkowski</b></a><br><sub>&#64;DoomHammer · 143 followers</sub></td>
+<td><a href="https://github.com/DoomHammer"><img src="https://avatars.githubusercontent.com/u/695373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DoomHammer"><b>Piotr Gaczkowski</b></a><br><sub>&#64;DoomHammer · 142 followers</sub></td>
 <td align="right"><b>680</b></td>
 <td align="right">606</td>
 <td align="right">40</td>
@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/fracz"><img src="https://avatars.githubusercontent.com/u/3918865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fracz"><b>Wojciech Frącz</b></a><br><sub>&#64;fracz · 79 followers</sub></td>
+<td><a href="https://github.com/fracz"><img src="https://avatars.githubusercontent.com/u/3918865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fracz"><b>Wojciech Frącz</b></a><br><sub>&#64;fracz · 80 followers</sub></td>
 <td align="right"><b>524</b></td>
 <td align="right">469</td>
 <td align="right">32</td>
@@ -818,6 +818,15 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/pjastr"><img src="https://avatars.githubusercontent.com/u/24464854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjastr"><b>pjastr</b></a><br><sub>&#64;pjastr · 188 followers</sub></td>
+<td align="right"><b>405</b></td>
+<td align="right">293</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">54</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/zielmicha"><img src="https://avatars.githubusercontent.com/u/364357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zielmicha"><b>Michał Zieliński</b></a><br><sub>&#64;zielmicha · 216 followers</sub></td>
 <td align="right"><b>402</b></td>
 <td align="right">401</td>
@@ -826,7 +835,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/bibixx"><img src="https://avatars.githubusercontent.com/u/14880213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bibixx"><b>Bartosz Legięć</b></a><br><sub>&#64;bibixx · 113 followers</sub></td>
 <td align="right"><b>397</b></td>
 <td align="right">386</td>
@@ -835,22 +844,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
-<td><a href="https://github.com/swistaczek"><img src="https://avatars.githubusercontent.com/u/13238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swistaczek"><b>Ernest Bursa</b></a><br><sub>&#64;swistaczek · 132 followers</sub></td>
+<td align="right">92</td>
+<td><a href="https://github.com/swistaczek"><img src="https://avatars.githubusercontent.com/u/13238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swistaczek"><b>Ernest Bursa</b></a><br><sub>&#64;swistaczek · 131 followers</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">252</td>
 <td align="right">93</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/pjastr"><img src="https://avatars.githubusercontent.com/u/24464854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjastr"><b>pjastr</b></a><br><sub>&#64;pjastr · 188 followers</sub></td>
-<td align="right"><b>372</b></td>
-<td align="right">273</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">52</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -908,7 +908,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/jaceklaskowski"><img src="https://avatars.githubusercontent.com/u/62313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaceklaskowski"><b>Jacek Laskowski</b></a><br><sub>&#64;jaceklaskowski · 2,229 followers</sub></td>
+<td><a href="https://github.com/jaceklaskowski"><img src="https://avatars.githubusercontent.com/u/62313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaceklaskowski"><b>Jacek Laskowski</b></a><br><sub>&#64;jaceklaskowski · 2,228 followers</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">226</td>
 <td align="right">25</td>
@@ -1046,7 +1046,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 1,345 discovered developers (1,186 awaiting measurement).
+- **Measured:** 159 of 1,324 discovered developers (1,165 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 170 in round 1.

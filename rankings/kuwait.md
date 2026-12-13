@@ -409,318 +409,318 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><img src="https://github.com/asjrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asjrx/ASJTok"><b>asjrx/ASJTok</b></a><br><sub>Privacy, download and playback options for TikTok, in 53 languages. Add the source: https://apt.ahmadrashed.com</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/vaygeth89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vaygeth89/reactive_flutter_todo_database_app"><b>vaygeth89/reactive&#95;flutter&#95;todo&#95;database&#95;app</b></a><br><sub>A reactive todo Flutter app that uses different design patterns like BLoC and Reactive programming</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">28</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/njRAT-0.7d-Stub-CSharp"><b>NYAN-x-CAT/njRAT-0.7d-Stub-CSharp</b></a><br><sub>njRAT C# Stub - Fixed For PowerShell</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">30</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/JS-Downloader"><b>NYAN-x-CAT/JS-Downloader</b></a><br><sub>JS Jscript - download file from url then run it</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">26</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/knro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knro/indiwebmanager"><b>knro/indiwebmanager</b></a><br><sub>Web Manager for INDI Server</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/alahammad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alahammad/ShowEdittextPassword"><b>alahammad/ShowEdittextPassword</b></a><br><sub>new concept to shown password in edittext</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">24</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/SharpShell"><b>NYAN-x-CAT/SharpShell</b></a><br><sub>Injecting shellcode into a process memory and executing it in C#</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">18</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/SharpPanel"><b>NYAN-x-CAT/SharpPanel</b></a><br><sub>C# Admin Control Panel Finder For Windows</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">23</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Nyan-Compiler"><b>NYAN-x-CAT/Nyan-Compiler</b></a><br><sub>a basic IDE compiler for C# and VB.NET using codedom</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">22</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/abdallahelsokary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdallahelsokary/TwitterSniper"><b>abdallahelsokary/TwitterSniper</b></a><br><sub>Brute force attack on twitter</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Bot-Killer"><b>NYAN-x-CAT/Bot-Killer</b></a><br><sub>Simple example of how to remove all malwares from disk and registry.</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">24</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/react-native-auth"><b>obytes/react-native-auth</b></a> <sub>archived</sub><br><sub>Authentication in React Native, Easy, Secure, and Reusable solution</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/VBS-Shell"><b>NYAN-x-CAT/VBS-Shell</b></a><br><sub>using VBS to download and install a powershell malware</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">22</td>
 <td>Visual Basic</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/DesktopUploader"><b>NYAN-x-CAT/DesktopUploader</b></a><br><sub>The payload will search for specific files in desktop then upload them as &#42;zip to your web server</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">18</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/alhaddado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alhaddado/unity-scrolly"><b>alhaddado/unity-scrolly</b></a><br><sub>A Touch/Drag scroll list implementation using Unity GUI (4.6+)</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">6</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Abdulkader-Safi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdulkader-Safi/filament-atelier"><b>Abdulkader-Safi/filament-atelier</b></a><br><sub>A visual page builder for Laravel and Filament. Code-defined blocks, a live preview that is the real page, bilingual ou…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Lime-Dropper"><b>NYAN-x-CAT/Lime-Dropper</b></a><br><sub>Download payload to disk and install it to startup then melt.</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">27</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/asmaaeltawil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmaaeltawil/django-discussion-board-tutorial"><b>asmaaeltawil/django-discussion-board-tutorial</b></a><br><sub>Code samples from the Django tutorial videos. https://www.youtube.com/channel/UCUGC4ks3qfq5fLN8ElzuKhA</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/AutoIt-PowerShell-Loader"><b>NYAN-x-CAT/AutoIt-PowerShell-Loader</b></a><br><sub>Download and loader .NET payload</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">17</td>
 <td>AutoIt</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/DesktopGrabber"><b>NYAN-x-CAT/DesktopGrabber</b></a><br><sub>Simple class to search and upload files</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">15</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/dmakwt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmakwt/flutter_foundation_models_framework"><b>dmakwt/flutter&#95;foundation&#95;models&#95;framework</b></a><br><sub>A Flutter package for integrating with Apple&#39;s Foundation Models framework on iOS devices.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">9</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/hashemi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashemi/cloxpp"><b>hashemi/cloxpp</b></a><br><sub>Lox bytecode VM written in C++ - Based on Part III of Bob Nystrom&#39;s Book &quot;Crafting Interpreters&quot;</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Tap-Payments.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tap-Payments/goSellSDK-iOS"><b>Tap-Payments/goSellSDK-iOS</b></a><br><sub>goSell iOS SDK</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">25</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Maryom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maryom/Git-Arabic-Cheat-Sheet"><b>Maryom/Git-Arabic-Cheat-Sheet</b></a><br><sub>This is a cheat sheet for Git book written by &#64;abdullaheid</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/RovianDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RovianDev/PixelSuite"><b>RovianDev/PixelSuite</b></a><br><sub>Pixel Suite: LSPosed customization for Pixel, with Super Dark-Mode, drawer folders, live app names and icons, gestures,…</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/CodeDomExample"><b>NYAN-x-CAT/CodeDomExample</b></a><br><sub>C# Codedom example / builder</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">13</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/MahmoudIbrahim3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MahmoudIbrahim3/android-compose-charts"><b>MahmoudIbrahim3/android-compose-charts</b></a><br><sub>This is an open source library used to draw charts in Android with Jetpack Compose with a simple and easy to use.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/aabouissa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aabouissa/blog-django-ar"><b>aabouissa/blog-django-ar</b></a><br><sub>Arabic Blogger Using Django Framework</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">53</td>
 <td>Roff</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Im-Usif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Im-Usif/CSGO-Ping-Tester"><b>Im-Usif/CSGO-Ping-Tester</b></a><br><sub>A tool that allows you to check your ping on different regions for Matchmaking, FaceIT, and ESEA servers with only 1-cl…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">15</td>
 <td>Batchfile</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/abetten.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abetten/orbiter"><b>abetten/orbiter</b></a><br><sub>Classification of combinatorial objects</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">12</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/msa1618.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msa1618/old_slash"><b>msa1618/old&#95;slash</b></a><br><sub>A new, modern shell currently in development</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/OopsBeacon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OopsBeacon/Snapchat-checker"><b>OopsBeacon/Snapchat-checker</b></a><br><sub>Snapchat-checker</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/alfoudari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alfoudari/tictactoe-pytorch"><b>alfoudari/tictactoe-pytorch</b></a><br><sub>Reinforcement Learning agent that plays Tic-tac-toe</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/nelsondsouza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nelsondsouza/iitm-pdsa"><b>nelsondsouza/iitm-pdsa</b></a><br><sub>Programming, Data Structures and Algorithms using Python (PDSA)</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/agatho-daemon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agatho-daemon/crispy_print"><b>agatho-daemon/crispy&#95;print</b></a><br><sub>Print system based on Typst using Vue UI on top of Frappe Frameworks</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/fmalazemi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fmalazemi/Garnet2.0_tutorial"><b>fmalazemi/Garnet2.0&#95;tutorial</b></a><br><sub>A short tutorial on Gem5 with focus on how to run and modify Garnet2.0</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Eazy2Code.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eazy2Code/Ecommerce-React-Native"><b>Eazy2Code/Ecommerce-React-Native</b></a><br><sub>Create Full Stack E-commerce App with React Native.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Yourstress.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yourstress/NetworkScopes"><b>Yourstress/NetworkScopes</b></a><br><sub>A powerful and lightweight Networking library for Unity built on UNet LLAPI.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">5</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/vpnplatform.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vpnplatform/VPN-Platform"><b>vpnplatform/VPN-Platform</b></a><br><sub>An easy web based interface to manage multiple VPN services via a web browser</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">12</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/bluebit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bluebit/django-firewall"><b>bluebit/django-firewall</b></a><br><sub>A Django app that acts as a firewall to block visitors from certain parts of the website</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/EdwardMuturi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdwardMuturi/Sare"><b>EdwardMuturi/Sare</b></a><br><sub>A personal finance app for tracking your expenses and viewing your set budget status</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/codedlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codedlabs/KC-FinalProject"><b>codedlabs/KC-FinalProject</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">399</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/drhema.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drhema/digital-marketing-agency-nextjs"><b>drhema/digital-marketing-agency-nextjs</b></a><br><sub>Modern, bilingual (Arabic/English) digital marketing agency website built with Next.js 15.1.6</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">23</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/terraform-aws-ecs-superset"><b>obytes/terraform-aws-ecs-superset</b></a> <sub>archived</sub><br><sub>Superset on AWS ECS using Terraform</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">10</td>
 <td>HCL</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/aesmail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aesmail/ecto_flex"><b>aesmail/ecto&#95;flex</b></a><br><sub>A flexible way to query your schemas</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>Elixir</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/JoinCODED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoinCODED/django_advanced_03"><b>JoinCODED/django&#95;advanced&#95;03</b></a><br><sub>Customizing Admin Page / Page Not Found (404)</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">37</td>
-<td>CSS</td>
 </tr>
 </tbody>
 </table>
@@ -737,29 +737,29 @@
 | TypeScript | 5 | █▌ | 5.2k | #1 <a href="https://github.com/obytes/react-native-template-obytes">obytes/react-native-template-obytes</a> |
 | Java | 5 | █▌ | 1.2k | #8 <a href="https://github.com/telly/MrVector">telly/MrVector</a> |
 | JavaScript | 5 | █▌ | 602 | #22 <a href="https://github.com/iZaL/real-estate-app-ui">iZaL/real-estate-app-ui</a> |
+| No language detected | 5 | █▌ | 283 | #29 <a href="https://github.com/LafiAlmutairi/Pentest-Handbook">LafiAlmutairi/Pentest-Handbook</a> |
 | Kotlin | 4 | █▎ | 661 | #10 <a href="https://github.com/geniusforapp/fancyDialog">geniusforapp/fancyDialog</a> |
 | Swift | 4 | █▎ | 317 | #31 <a href="https://github.com/mshll/ghostwriter">mshll/ghostwriter</a> |
-| No language detected | 4 | █▎ | 219 | #29 <a href="https://github.com/LafiAlmutairi/Pentest-Handbook">LafiAlmutairi/Pentest-Handbook</a> |
 | C++ | 4 | █▎ | 212 | #32 <a href="https://github.com/hassanyousufx/Simple-Server-and-Chat-Program">hassanyousufx/Simple-Server-and-Chat-Pr…</a> |
 | Visual Basic | 3 | ▉ | 1.4k | #6 <a href="https://github.com/NYAN-x-CAT/Lime-RAT">NYAN-x-CAT/Lime-RAT</a> |
 | Objective-C | 2 | ▋ | 3.8k | #2 <a href="https://github.com/telly/TLYShyNavBar">telly/TLYShyNavBar</a> |
 | PHP | 2 | ▋ | 1.7k | #4 <a href="https://github.com/arabcoders/watchstate">arabcoders/watchstate</a> |
 | Elixir | 2 | ▋ | 1.4k | #5 <a href="https://github.com/aesmail/kaffy">aesmail/kaffy</a> |
 | Lua | 2 | ▋ | 238 | #30 <a href="https://github.com/selmux/Alhasawi-ICS-OT-Security-projetcs">selmux/Alhasawi-ICS-OT-Security-projetcs</a> |
-| CSS | 2 | ▋ | 187 | #27 <a href="https://github.com/smokeme/airstrike">smokeme/airstrike</a> |
 | C | 2 | ▋ | 174 | #45 <a href="https://github.com/MaaSTaaR/SSFS">MaaSTaaR/SSFS</a> |
 | Shell | 2 | ▋ | 91 | #50 <a href="https://github.com/kutometa/carnet">kutometa/carnet</a> |
 | Assembly | 1 | ▎ | 258 | #16 <a href="https://github.com/MaaSTaaR/539kernel">MaaSTaaR/539kernel</a> |
+| CSS | 1 | ▎ | 175 | #27 <a href="https://github.com/smokeme/airstrike">smokeme/airstrike</a> |
 | Ruby | 1 | ▎ | 169 | #28 <a href="https://github.com/Dreamersoul/administrate-field-active_storage">Dreamersoul/administrate-field-active&#95;s…</a> |
 | VBScript | 1 | ▎ | 118 | #37 <a href="https://github.com/NYAN-x-CAT/Bypass-Windows-Defender-VBS">NYAN-x-CAT/Bypass-Windows-Defender-VBS</a> |
 | Rust | 1 | ▎ | 83 | #48 <a href="https://github.com/moalhaddar/docx-to-pdf">moalhaddar/docx-to-pdf</a> |
 | PowerShell | 1 | ▎ | 64 | #55 <a href="https://github.com/NYAN-x-CAT/MalwareShell">NYAN-x-CAT/MalwareShell</a> |
-| Dart | 1 | ▎ | 61 | #56 <a href="https://github.com/vaygeth89/reactive_flutter_todo_database_app">vaygeth89/reactive&#95;flutter&#95;todo&#95;databas…</a> |
-| AutoIt | 1 | ▎ | 33 | #73 <a href="https://github.com/NYAN-x-CAT/AutoIt-PowerShell-Loader">NYAN-x-CAT/AutoIt-PowerShell-Loader</a> |
-| Batchfile | 1 | ▎ | 21 | #83 <a href="https://github.com/Im-Usif/CSGO-Ping-Tester">Im-Usif/CSGO-Ping-Tester</a> |
-| Roff | 1 | ▎ | 21 | #82 <a href="https://github.com/aabouissa/blog-django-ar">aabouissa/blog-django-ar</a> |
-| HCL | 1 | ▎ | 13 | #98 <a href="https://github.com/obytes/terraform-aws-ecs-superset">obytes/terraform-aws-ecs-superset</a> |
-| HTML | 1 | ▎ | 13 | #97 <a href="https://github.com/drhema/digital-marketing-agency-nextjs">drhema/digital-marketing-agency-nextjs</a> |
+| Dart | 1 | ▎ | 61 | #57 <a href="https://github.com/vaygeth89/reactive_flutter_todo_database_app">vaygeth89/reactive&#95;flutter&#95;todo&#95;databas…</a> |
+| AutoIt | 1 | ▎ | 33 | #74 <a href="https://github.com/NYAN-x-CAT/AutoIt-PowerShell-Loader">NYAN-x-CAT/AutoIt-PowerShell-Loader</a> |
+| Batchfile | 1 | ▎ | 21 | #84 <a href="https://github.com/Im-Usif/CSGO-Ping-Tester">Im-Usif/CSGO-Ping-Tester</a> |
+| Roff | 1 | ▎ | 21 | #83 <a href="https://github.com/aabouissa/blog-django-ar">aabouissa/blog-django-ar</a> |
+| HCL | 1 | ▎ | 13 | #99 <a href="https://github.com/obytes/terraform-aws-ecs-superset">obytes/terraform-aws-ecs-superset</a> |
+| HTML | 1 | ▎ | 13 | #98 <a href="https://github.com/drhema/digital-marketing-agency-nextjs">drhema/digital-marketing-agency-nextjs</a> |
 
 </details>
 
@@ -768,7 +768,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 12 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 13 stars; 150 attributed candidates are tracked.
 - 146 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

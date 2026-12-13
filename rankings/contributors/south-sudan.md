@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 39</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 373</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 93</sub> |
+| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 69</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 374</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 93</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/davelee001"><img src="https://avatars.githubusercontent.com/u/209218865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davelee001"><b>David Leek</b></a><br><sub>&#64;davelee001 · 10 followers</sub></td>
+<td><a href="https://github.com/davelee001"><img src="https://avatars.githubusercontent.com/u/209218865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davelee001"><b>David Leek</b></a><br><sub>&#64;davelee001 · 9 followers</sub></td>
 <td align="right"><b>5,823</b></td>
 <td align="right">5,800</td>
 <td align="right">5</td>
@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/mathyeoyel"><img src="https://avatars.githubusercontent.com/u/103266724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathyeoyel"><b>Mathew Yelose</b></a><br><sub>&#64;mathyeoyel · 9 followers</sub></td>
+<td><a href="https://github.com/mathyeoyel"><img src="https://avatars.githubusercontent.com/u/103266724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathyeoyel"><b>Mathew Yelose</b></a><br><sub>&#64;mathyeoyel · 8 followers</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">124</td>
 <td align="right">0</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/mtmy1990"><img src="https://avatars.githubusercontent.com/u/76185467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtmy1990"><b>Mohammed Tarig yousif</b></a><br><sub>&#64;mtmy1990 · 7 followers</sub></td>
+<td><a href="https://github.com/mtmy1990"><img src="https://avatars.githubusercontent.com/u/76185467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtmy1990"><b>Mohammed Tarig yousif</b></a><br><sub>&#64;mtmy1990 · 6 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">29</td>
 <td align="right">0</td>
@@ -918,7 +918,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 155 of 373 discovered developers (218 awaiting measurement).
+- **Measured:** 155 of 374 discovered developers (219 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 19 of 47 in round 1.

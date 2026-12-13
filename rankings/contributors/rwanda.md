@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/rwanda.md">👥<br><sub>Developers</sub><br><sub>🟡 713</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 118</sub> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/rwanda.md">👥<br><sub>Developers</sub><br><sub>🟡 934</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 118</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -71,9 +71,9 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/kkipngenokoech"><img src="https://avatars.githubusercontent.com/u/84391547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kkipngenokoech"><b>kkipngenokoech</b></a><br><sub>&#64;kkipngenokoech · 130 followers</sub></td>
-<td align="right"><b>1,729</b></td>
-<td align="right">396</td>
+<td><a href="https://github.com/kkipngenokoech"><img src="https://avatars.githubusercontent.com/u/84391547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kkipngenokoech"><b>kkipngenokoech</b></a><br><sub>&#64;kkipngenokoech · 129 followers</sub></td>
+<td align="right"><b>1,798</b></td>
+<td align="right">463</td>
 <td align="right">73</td>
 <td align="right">1</td>
 <td align="right">1,214</td>
@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Edouard144"><img src="https://avatars.githubusercontent.com/u/182372855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouard144"><b>Edouard</b></a><br><sub>&#64;Edouard144 · 1,855 followers</sub></td>
+<td><a href="https://github.com/Edouard144"><img src="https://avatars.githubusercontent.com/u/182372855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouard144"><b>Edouard</b></a><br><sub>&#64;Edouard144 · 1,845 followers</sub></td>
 <td align="right"><b>1,173</b></td>
 <td align="right">1,060</td>
 <td align="right">24</td>
@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/pacifiquem"><img src="https://avatars.githubusercontent.com/u/96472682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pacifiquem"><b>Murangwa Pacifique</b></a><br><sub>&#64;pacifiquem · 212 followers</sub></td>
+<td><a href="https://github.com/pacifiquem"><img src="https://avatars.githubusercontent.com/u/96472682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pacifiquem"><b>Murangwa Pacifique</b></a><br><sub>&#64;pacifiquem · 208 followers</sub></td>
 <td align="right"><b>571</b></td>
 <td align="right">474</td>
 <td align="right">70</td>
@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/ndungtse"><img src="https://avatars.githubusercontent.com/u/95475354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndungtse"><b>Ndungutse Charles</b></a><br><sub>&#64;ndungtse · 115 followers</sub></td>
+<td><a href="https://github.com/ndungtse"><img src="https://avatars.githubusercontent.com/u/95475354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndungtse"><b>Ndungutse Charles</b></a><br><sub>&#64;ndungtse · 113 followers</sub></td>
 <td align="right"><b>432</b></td>
 <td align="right">301</td>
 <td align="right">117</td>
@@ -539,7 +539,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/API-Imperfect"><img src="https://avatars.githubusercontent.com/u/3863497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/API-Imperfect"><b>Alpha Omondi Ogilo</b></a><br><sub>&#64;API-Imperfect · 222 followers</sub></td>
+<td><a href="https://github.com/API-Imperfect"><img src="https://avatars.githubusercontent.com/u/3863497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/API-Imperfect"><b>Alpha Omondi Ogilo</b></a><br><sub>&#64;API-Imperfect · 224 followers</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">72</td>
 <td align="right">0</td>
@@ -656,7 +656,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/ikuzweelisa"><img src="https://avatars.githubusercontent.com/u/163114861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikuzweelisa"><b>Ikuzwe</b></a><br><sub>&#64;ikuzweelisa · 1,659 followers</sub></td>
+<td><a href="https://github.com/ikuzweelisa"><img src="https://avatars.githubusercontent.com/u/163114861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikuzweelisa"><b>Ikuzwe</b></a><br><sub>&#64;ikuzweelisa · 1,657 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">33</td>
 <td align="right">0</td>
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/habibundayishimiye"><img src="https://avatars.githubusercontent.com/u/108430936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habibundayishimiye"><b>SPM&#95;Habibu</b></a><br><sub>&#64;habibundayishimiye · 1,432 followers</sub></td>
+<td><a href="https://github.com/habibundayishimiye"><img src="https://avatars.githubusercontent.com/u/108430936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habibundayishimiye"><b>SPM&#95;Habibu</b></a><br><sub>&#64;habibundayishimiye · 1,426 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">20</td>
 <td align="right">0</td>
@@ -1015,7 +1015,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 157 of 713 discovered developers (556 awaiting measurement).
+- **Measured:** 157 of 934 discovered developers (777 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 36 in round 1.

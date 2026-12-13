@@ -340,8 +340,8 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/long1eu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/long1eu/SpaceTabLayout"><b>long1eu/SpaceTabLayout</b></a><br><sub>Not actively maintained, but PR are welcomed</sub></td>
-<td align="right"><b>1,585</b></td>
-<td align="right">263</td>
+<td align="right"><b>1,584</b></td>
+<td align="right">262</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/acidb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acidb/mobiscroll"><b>acidb/mobiscroll</b></a><br><sub>Scheduling, event calendar and resource management UI components, and Mobiscroll Connect, the calendar connectivity lay…</sub></td>
-<td align="right"><b>1,543</b></td>
+<td align="right"><b>1,542</b></td>
 <td align="right">426</td>
 <td>TypeScript</td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/mustvlad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mustvlad/ChatGPT-System-Prompts"><b>mustvlad/ChatGPT-System-Prompts</b></a><br><sub>This repository contains a collection of the best system prompts for ChatGPT, a conversational AI model developed by Op…</sub></td>
-<td align="right"><b>1,239</b></td>
+<td align="right"><b>1,238</b></td>
 <td align="right">144</td>
 <td>—</td>
 </tr>
@@ -501,44 +501,44 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/renoki-co.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/renoki-co/laravel-eloquent-query-cache"><b>renoki-co/laravel-eloquent-query-cache</b></a><br><sub>Adding cache on your Laravel Eloquent queries&#39; results is now a breeze.</sub></td>
-<td align="right"><b>1,120</b></td>
+<td align="right"><b>1,119</b></td>
 <td align="right">139</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/bitdefender.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitdefender/bddisasm"><b>bitdefender/bddisasm</b></a><br><sub>bddisasm is a fast, lightweight, x86/x64 instruction decoder. The project also features a fast, basic, x86/x64 instruct…</sub></td>
-<td align="right"><b>1,098</b></td>
+<td align="right"><b>1,097</b></td>
 <td align="right">125</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/ovexro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovexro/dockpanel"><b>ovexro/dockpanel</b></a><br><sub>Modern server management panel built with Rust and React. Sites, databases, Docker apps, Git deploy, mail, DNS, monitor…</sub></td>
+<td align="right"><b>1,096</b></td>
+<td align="right">175</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/BinarCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BinarCode/vue-form-wizard"><b>BinarCode/vue-form-wizard</b></a> <sub>archived</sub><br><sub>Vue.js 2 wizard</sub></td>
 <td align="right"><b>1,094</b></td>
 <td align="right">229</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/ovexro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovexro/dockpanel"><b>ovexro/dockpanel</b></a><br><sub>Modern server management panel built with Rust and React. Sites, databases, Docker apps, Git deploy, mail, DNS, monitor…</sub></td>
-<td align="right"><b>1,092</b></td>
-<td align="right">174</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">73</td>
-<td><img src="https://github.com/bitpoke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitpoke/mysql-operator"><b>bitpoke/mysql-operator</b></a><br><sub>Asynchronous MySQL Replication on Kubernetes using Percona Server and Openark&#39;s Orchestrator.</sub></td>
-<td align="right"><b>1,091</b></td>
-<td align="right">274</td>
-<td>Go</td>
+<td><img src="https://github.com/laravel-enso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laravel-enso/enso"><b>laravel-enso/enso</b></a><br><sub>Laravel Vue SPA, Bulma themed. For demo login use &#96;&#91;email&#93;&#96; &amp; &#96;password&#96; -</sub></td>
+<td align="right"><b>1,093</b></td>
+<td align="right">270</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/laravel-enso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laravel-enso/enso"><b>laravel-enso/enso</b></a><br><sub>Laravel Vue SPA, Bulma themed. For demo login use &#96;&#91;email&#93;&#96; &amp; &#96;password&#96; -</sub></td>
+<td><img src="https://github.com/bitpoke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitpoke/mysql-operator"><b>bitpoke/mysql-operator</b></a><br><sub>Asynchronous MySQL Replication on Kubernetes using Percona Server and Openark&#39;s Orchestrator.</sub></td>
 <td align="right"><b>1,091</b></td>
-<td align="right">270</td>
-<td>PHP</td>
+<td align="right">273</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/FuzzyIdeas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FuzzyIdeas/Cling"><b>FuzzyIdeas/Cling</b></a><br><sub>Instant fuzzy find any file on macOS</sub></td>
-<td align="right"><b>955</b></td>
+<td align="right"><b>958</b></td>
 <td align="right">41</td>
 <td>Swift</td>
 </tr>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/invergent-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/invergent-ai/surogate"><b>invergent-ai/surogate</b></a><br><sub>Train and serve LLMs at extreme speed and massive throughput.</sub></td>
 <td align="right"><b>900</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/CanciuCostin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CanciuCostin/android-spyware"><b>CanciuCostin/android-spyware</b></a><br><sub>Rails c&amp;c web application for spying Android devices</sub></td>
-<td align="right"><b>832</b></td>
+<td align="right"><b>833</b></td>
 <td align="right">191</td>
 <td>HTML</td>
 </tr>
@@ -703,17 +703,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/decebals.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decebals/claude-code-java"><b>decebals/claude-code-java</b></a><br><sub>Reusable AI development infrastructure for Java projects, optimized for Claude Code</sub></td>
+<td align="right"><b>786</b></td>
+<td align="right">154</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/ClimenteA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClimenteA/flaskwebgui"><b>ClimenteA/flaskwebgui</b></a><br><sub>Create desktop applications with Flask/Django/FastAPI!</sub></td>
 <td align="right"><b>785</b></td>
 <td align="right">75</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/decebals.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decebals/claude-code-java"><b>decebals/claude-code-java</b></a><br><sub>Reusable AI development infrastructure for Java projects, optimized for Claude Code</sub></td>
-<td align="right"><b>783</b></td>
-<td align="right">155</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -746,14 +746,14 @@
 | C# | 2 | ▋ | 24k | #5 <a href="https://github.com/ntdevlabs/tiny11builder">ntdevlabs/tiny11builder</a> |
 | Vue | 2 | ▋ | 5.8k | #16 <a href="https://github.com/DavidHDev/vue-bits">DavidHDev/vue-bits</a> |
 | Rust | 2 | ▋ | 3.1k | #37 <a href="https://github.com/razvandimescu/numa">razvandimescu/numa</a> |
-| Go | 2 | ▋ | 2.1k | #73 <a href="https://github.com/bitpoke/mysql-operator">bitpoke/mysql-operator</a> |
+| Go | 2 | ▋ | 2.1k | #74 <a href="https://github.com/bitpoke/mysql-operator">bitpoke/mysql-operator</a> |
 | Batchfile | 1 | ▎ | 8.9k | #9 <a href="https://github.com/ionuttbara/windows-defender-remover">ionuttbara/windows-defender-remover</a> |
 | CSS | 1 | ▎ | 5.4k | #14 <a href="https://github.com/froala/wysiwyg-editor">froala/wysiwyg-editor</a> |
 | Markdown | 1 | ▎ | 3.2k | #26 <a href="https://github.com/Bogdanp/awesome-advent-of-code">Bogdanp/awesome-advent-of-code</a> |
 | Lua | 1 | ▎ | 2.1k | #36 <a href="https://github.com/3rd/image.nvim">3rd/image.nvim</a> |
 | CMake | 1 | ▎ | 1.9k | #39 <a href="https://github.com/filipdutescu/modern-cpp-template">filipdutescu/modern-cpp-template</a> |
 | Assembly | 1 | ▎ | 935 | #83 <a href="https://github.com/icebreaker/floppybird">icebreaker/floppybird</a> |
-| Shell | 1 | ▎ | 783 | #99 <a href="https://github.com/decebals/claude-code-java">decebals/claude-code-java</a> |
+| Shell | 1 | ▎ | 786 | #98 <a href="https://github.com/decebals/claude-code-java">decebals/claude-code-java</a> |
 
 </details>
 
@@ -763,7 +763,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 782 stars; 150 attributed candidates are tracked.
-- 110 multi-repository owners are queued for expansion.
+- 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

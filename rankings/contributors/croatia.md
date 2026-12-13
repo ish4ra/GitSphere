@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 986</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 153</sub> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 990</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 153</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>153</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;87k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>153</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;88k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HR.json">JSON</a>
 
 </div>
 
@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/ralfbecher"><img src="https://avatars.githubusercontent.com/u/3512714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ralfbecher"><b>Ralfo Becher</b></a><br><sub>&#64;ralfbecher · 204 followers</sub></td>
-<td align="right"><b>4,283</b></td>
-<td align="right">2,612</td>
-<td align="right">1,549</td>
+<td align="right"><b>4,642</b></td>
+<td align="right">2,800</td>
+<td align="right">1,721</td>
 <td align="right">3</td>
-<td align="right">101</td>
+<td align="right">102</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/stamparm"><img src="https://avatars.githubusercontent.com/u/921555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stamparm"><b>Miroslav Stampar</b></a><br><sub>&#64;stamparm · 2,960 followers</sub></td>
+<td><a href="https://github.com/stamparm"><img src="https://avatars.githubusercontent.com/u/921555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stamparm"><b>Miroslav Stampar</b></a><br><sub>&#64;stamparm · 2,961 followers</sub></td>
 <td align="right"><b>2,936</b></td>
 <td align="right">2,931</td>
 <td align="right">0</td>
@@ -251,12 +251,12 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/dpavlin"><img src="https://avatars.githubusercontent.com/u/15665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpavlin"><b>Dobrica Pavlinušić</b></a><br><sub>&#64;dpavlin · 166 followers</sub></td>
-<td align="right"><b>735</b></td>
-<td align="right">673</td>
+<td><a href="https://github.com/dpavlin"><img src="https://avatars.githubusercontent.com/u/15665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpavlin"><b>Dobrica Pavlinušić</b></a><br><sub>&#64;dpavlin · 165 followers</sub></td>
+<td align="right"><b>816</b></td>
+<td align="right">752</td>
 <td align="right">24</td>
 <td align="right">0</td>
-<td align="right">13</td>
+<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/adrianhajdin"><img src="https://avatars.githubusercontent.com/u/24898559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a><br><sub>&#64;adrianhajdin · 37,597 followers</sub></td>
+<td><a href="https://github.com/adrianhajdin"><img src="https://avatars.githubusercontent.com/u/24898559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a><br><sub>&#64;adrianhajdin · 37,594 followers</sub></td>
 <td align="right"><b>499</b></td>
 <td align="right">349</td>
 <td align="right">124</td>
@@ -944,13 +944,13 @@
 | 108 | [Dario Miličić](https://github.com/dmilicic) <sub>&#64;dmilicic</sub> | **42** | 37 | 4 | 0 | 0 |
 | 109 | [jte](https://github.com/jte) <sub>&#64;jte</sub> | **39** | 28 | 0 | 0 | 0 |
 | 110 | [dstar55](https://github.com/dstar55) <sub>&#64;dstar55</sub> | **39** | 22 | 7 | 1 | 7 |
-| 111 | [Saša Jurić](https://github.com/sasa1977) <sub>&#64;sasa1977</sub> | **33** | 30 | 0 | 2 | 1 |
-| 112 | [Branko Ajzele](https://github.com/brankoajzele) <sub>&#64;brankoajzele</sub> | **33** | 23 | 0 | 0 | 0 |
-| 113 | [Zoran Regvart](https://github.com/zregvart) <sub>&#64;zregvart</sub> | **29** | 11 | 9 | 2 | 4 |
-| 114 | [mat1jaczyyy](https://github.com/mat1jaczyyy) <sub>&#64;mat1jaczyyy</sub> | **27** | 19 | 2 | 1 | 0 |
-| 115 | [Tomislav Jakopec](https://github.com/tjakopec) <sub>&#64;tjakopec</sub> | **26** | 24 | 0 | 0 | 0 |
-| 116 | [Marko Elezović](https://github.com/melezov) <sub>&#64;melezov</sub> | **24** | 21 | 0 | 0 | 0 |
-| 117 | [Nikola Brežnjak](https://github.com/NikolaBreznjak) <sub>&#64;NikolaBreznjak</sub> | **22** | 18 | 1 | 0 | 0 |
+| 111 | [Nikola Brežnjak](https://github.com/NikolaBreznjak) <sub>&#64;NikolaBreznjak</sub> | **37** | 32 | 1 | 0 | 0 |
+| 112 | [Saša Jurić](https://github.com/sasa1977) <sub>&#64;sasa1977</sub> | **33** | 30 | 0 | 2 | 1 |
+| 113 | [Branko Ajzele](https://github.com/brankoajzele) <sub>&#64;brankoajzele</sub> | **33** | 23 | 0 | 0 | 0 |
+| 114 | [Zoran Regvart](https://github.com/zregvart) <sub>&#64;zregvart</sub> | **29** | 11 | 9 | 2 | 4 |
+| 115 | [mat1jaczyyy](https://github.com/mat1jaczyyy) <sub>&#64;mat1jaczyyy</sub> | **27** | 19 | 2 | 1 | 0 |
+| 116 | [Tomislav Jakopec](https://github.com/tjakopec) <sub>&#64;tjakopec</sub> | **26** | 24 | 0 | 0 | 0 |
+| 117 | [Marko Elezović](https://github.com/melezov) <sub>&#64;melezov</sub> | **24** | 21 | 0 | 0 | 0 |
 | 118 | [Šime](https://github.com/simevidas) <sub>&#64;simevidas</sub> | **22** | 16 | 0 | 0 | 6 |
 | 119 | [Filip Todic](https://github.com/fitodic) <sub>&#64;fitodic</sub> | **21** | 15 | 3 | 0 | 0 |
 | 120 | [Mario Loncarek](https://github.com/marioloncarek) <sub>&#64;marioloncarek</sub> | **21** | 13 | 2 | 0 | 4 |
@@ -997,7 +997,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ralfo Becher](https://github.com/ralfbecher) <sub>&#64;ralfbecher</sub> | **1,549** | #4 |
+| 🥇 | [Ralfo Becher](https://github.com/ralfbecher) <sub>&#64;ralfbecher</sub> | **1,721** | #4 |
 | 🥈 | [Stevica Kuharski](https://github.com/kstevica) <sub>&#64;kstevica</sub> | **870** | #5 |
 | 🥉 | [Elenore23](https://github.com/Elenore23) <sub>&#64;Elenore23</sub> | **550** | #32 |
 | 4 | [Nevio Vesić](https://github.com/0x19) <sub>&#64;0x19</sub> | **522** | #21 |
@@ -1037,7 +1037,7 @@
 | 🥈 | [Mladen Macanović](https://github.com/stsrki) <sub>&#64;stsrki</sub> | **116** | #15 |
 | 🥉 | [Davor Runje](https://github.com/davorrunje) <sub>&#64;davorrunje</sub> | **111** | #16 |
 | 4 | [Mihovil Ilakovac](https://github.com/infomiho) <sub>&#64;infomiho</sub> | **106** | #10 |
-| 5 | [Ralfo Becher](https://github.com/ralfbecher) <sub>&#64;ralfbecher</sub> | **101** | #4 |
+| 5 | [Ralfo Becher](https://github.com/ralfbecher) <sub>&#64;ralfbecher</sub> | **102** | #4 |
 | 6 | [Dalibor Karlović](https://github.com/dkarlovi) <sub>&#64;dkarlovi</sub> | **81** | #45 |
 | 7 | [razorblade23](https://github.com/razorblade23) <sub>&#64;razorblade23</sub> | **58** | #27 |
 | 8 | [Marin Petrunić](https://github.com/mpetrunic) <sub>&#64;mpetrunic</sub> | **55** | #56 |
@@ -1050,7 +1050,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 182 of 986 discovered developers (804 awaiting measurement).
+- **Measured:** 182 of 990 discovered developers (808 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 145 in round 1.

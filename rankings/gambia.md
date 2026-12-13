@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;240 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GM.json">JSON</a>
 
-> **Not yet re-verified.** 15 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -628,28 +626,28 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><img src="https://github.com/bbah74.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbah74/ECNN"><b>bbah74/ECNN</b></a></td>
+<td><img src="https://github.com/bbah74.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbah74/ECNN"><b>bbah74/ECNN</b></a><br><sub>Error Correction Neural Network</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/muhammedlahai28260-code.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muhammedlahai28260-code/DE-MODULE1-ASSIGNMENT"><b>muhammedlahai28260-code/DE-MODULE1-ASSIGNMENT</b></a></td>
+<td><img src="https://github.com/muhammedlahai28260-code.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muhammedlahai28260-code/DE-MODULE1-ASSIGNMENT"><b>muhammedlahai28260-code/DE-MODULE1-ASSIGNMENT</b></a><br><sub>PROJECT ASSIGNMENT-Module1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/sorobonto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sorobonto/xamnit"><b>sorobonto/xamnit</b></a></td>
+<td><img src="https://github.com/sorobonto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sorobonto/xamnit"><b>sorobonto/xamnit</b></a><br><sub>Gambia Citizen Digital Identity - Backend</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/University-of-The-Gambia-SCIT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/University-of-The-Gambia-SCIT/github-starter-course"><b>University-of-The-Gambia-SCIT/github-starter-course</b></a></td>
+<td><img src="https://github.com/University-of-The-Gambia-SCIT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/University-of-The-Gambia-SCIT/github-starter-course"><b>University-of-The-Gambia-SCIT/github-starter-course</b></a><br><sub>github-starter-course created by GitHub Classroom</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
@@ -663,7 +661,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/AallmAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AallmAX/skills-copilot-codespaces-vscode"><b>AallmAX/skills-copilot-codespaces-vscode</b></a></td>
+<td><img src="https://github.com/AallmAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AallmAX/skills-copilot-codespaces-vscode"><b>AallmAX/skills-copilot-codespaces-vscode</b></a><br><sub>My clone repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -691,7 +689,7 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/AbdouSamad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbdouSamad/AbdouSamad"><b>AbdouSamad/AbdouSamad</b></a></td>
+<td><img src="https://github.com/AbdouSamad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbdouSamad/AbdouSamad"><b>AbdouSamad/AbdouSamad</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -705,7 +703,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/abjallow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abjallow/booom-master"><b>abjallow/booom-master</b></a></td>
+<td><img src="https://github.com/abjallow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abjallow/booom-master"><b>abjallow/booom-master</b></a><br><sub>booom</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Objective-C</td>
@@ -719,7 +717,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/africsinc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/africsinc/coming-soon"><b>africsinc/coming-soon</b></a></td>
+<td><img src="https://github.com/africsinc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/africsinc/coming-soon"><b>africsinc/coming-soon</b></a><br><sub>Coming Soon Website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
@@ -764,8 +762,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 147 attributed candidates are tracked.
-- 15 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 145 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 22 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

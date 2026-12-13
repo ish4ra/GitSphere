@@ -422,21 +422,21 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/KINOLOCK"><img src="https://avatars.githubusercontent.com/u/31101995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KINOLOCK"><b>KINO LOCKHART</b></a><br><sub>&#64;KINOLOCK · 2 followers</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/scott-mackenzie"><img src="https://avatars.githubusercontent.com/u/1774915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scott-mackenzie"><b>Scott E. MacKenzie</b></a><br><sub>&#64;scott-mackenzie · 4 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/KINOLOCK"><img src="https://avatars.githubusercontent.com/u/31101995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KINOLOCK"><b>KINO LOCKHART</b></a><br><sub>&#64;KINOLOCK · 2 followers</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -593,7 +593,7 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/mroker242"><img src="https://avatars.githubusercontent.com/u/7065886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mroker242"><b>Michael Roker</b></a><br><sub>&#64;mroker242 · 16 followers</sub></td>
+<td><a href="https://github.com/mroker242"><img src="https://avatars.githubusercontent.com/u/7065886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mroker242"><b>Michael Roker</b></a><br><sub>&#64;mroker242 · 15 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -734,7 +734,7 @@
 | 4 | [Cheng&#95;FANG](https://github.com/AmoyNo9) <sub>&#64;AmoyNo9</sub> | **5** | #57 |
 | 5 | [KSSOMSMIL3S](https://github.com/KSSOMSMIL3S) <sub>&#64;KSSOMSMIL3S</sub> | **3** | #43 |
 | 6 | [Just&#95;Nardo](https://github.com/justnardo) <sub>&#64;justnardo</sub> | **2** | #21 |
-| 7 | [Scott E. MacKenzie](https://github.com/scott-mackenzie) <sub>&#64;scott-mackenzie</sub> | **2** | #46 |
+| 7 | [Scott E. MacKenzie](https://github.com/scott-mackenzie) <sub>&#64;scott-mackenzie</sub> | **2** | #45 |
 | 8 | [btcwoot](https://github.com/btcwoot) <sub>&#64;btcwoot</sub> | **2** | #55 |
 | 9 | [Jacon11](https://github.com/Jace-Mc) <sub>&#64;Jace-Mc</sub> | **1** | #11 |
 | 10 | [Nathan](https://github.com/NtGitG) <sub>&#64;NtGitG</sub> | **1** | #36 |

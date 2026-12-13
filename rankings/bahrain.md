@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/waelisa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waelisa/Best-blocklist"><b>waelisa/Best-blocklist</b></a><br><sub>Looking for a nice and complete blocklist for torrent sonftware can be a pain, especially if you’re not sure of which o…</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>191</b></td>
 <td align="right">6</td>
 <td>Shell</td>
 </tr>

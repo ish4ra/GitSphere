@@ -62,7 +62,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/damieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng/setledsmac"><b>damieng/setledsmac</b></a><br><sub>Set your keyboard LEDs from the Mac OS X command-line</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>173</b></td>
 <td align="right">39</td>
 <td>C</td>
 </tr>
@@ -740,7 +740,7 @@
 | C# | 9 | ██▏ | 368 | #2 <a href="https://github.com/damieng/DamienGKit">damieng/DamienGKit</a> |
 | Lua | 5 | █▏ | 1.9k | #1 <a href="https://github.com/tris203/precognition.nvim">tris203/precognition.nvim</a> |
 | TypeScript | 5 | █▏ | 11 | #13 <a href="https://github.com/tris203/disftp">tris203/disftp</a> |
-| C | 4 | █ | 192 | #6 <a href="https://github.com/damieng/setledsmac">damieng/setledsmac</a> |
+| C | 4 | █ | 193 | #6 <a href="https://github.com/damieng/setledsmac">damieng/setledsmac</a> |
 | C++ | 3 | ▊ | 6 | #14 <a href="https://github.com/ormermodular/shoal">ormermodular/shoal</a> |
 | JavaScript | 3 | ▊ | 3 | #18 <a href="https://github.com/wooki/nuisancevalue">wooki/nuisancevalue</a> |
 | CSS | 3 | ▊ | 1 | #26 <a href="https://github.com/TheCodingCarlson/flexbox-templates">TheCodingCarlson/flexbox-templates</a> |

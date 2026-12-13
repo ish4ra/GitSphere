@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jbaci"><img src="https://avatars.githubusercontent.com/u/60344290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbaci"><b>J.Baci</b></a><br><sub>&#64;jbaci</sub></td>
-<td align="right"><b>1,886</b></td>
+<td align="right"><b>1,885</b></td>
 <td align="right">20</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/gutogalego"><img src="https://avatars.githubusercontent.com/u/31139680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gutogalego"><b>Augusto Miranda Galego</b></a><br><sub>&#64;gutogalego</sub></td>
-<td align="right"><b>1,175</b></td>
+<td align="right"><b>1,174</b></td>
 <td align="right">30</td>
 <td><sub>CET</sub></td>
 </tr>
@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/redianmarku"><img src="https://avatars.githubusercontent.com/u/42848358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redianmarku"><b>Redian Marku</b></a><br><sub>&#64;redianmarku</sub></td>
+<td><a href="https://github.com/redianmarku"><img src="https://avatars.githubusercontent.com/u/42848358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redianmarku"><b>Redian</b></a><br><sub>&#64;redianmarku</sub></td>
 <td align="right"><b>780</b></td>
 <td align="right">115</td>
 <td><sub>Albania</sub></td>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/james-see"><img src="https://avatars.githubusercontent.com/u/616585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/james-see"><b>JC</b></a><br><sub>&#64;james-see</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>155</b></td>
 <td align="right">193</td>
 <td><sub>Planet</sub></td>
 </tr>

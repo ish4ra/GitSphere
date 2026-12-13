@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/DesktopECHO"><img src="https://avatars.githubusercontent.com/u/33142753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DesktopECHO"><b>DesktopECHO</b></a><br><sub>&#64;DesktopECHO · 210 followers</sub></td>
+<td><a href="https://github.com/DesktopECHO"><img src="https://avatars.githubusercontent.com/u/33142753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DesktopECHO"><b>DesktopECHO</b></a><br><sub>&#64;DesktopECHO · 211 followers</sub></td>
 <td align="right"><b>1,414</b></td>
 <td align="right">1,396</td>
 <td align="right">5</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/augustoproiete"><img src="https://avatars.githubusercontent.com/u/177608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/augustoproiete"><b>Augusto Proiete</b></a><br><sub>&#64;augustoproiete · 329 followers</sub></td>
+<td><a href="https://github.com/augustoproiete"><img src="https://avatars.githubusercontent.com/u/177608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/augustoproiete"><b>Augusto Proiete</b></a><br><sub>&#64;augustoproiete · 328 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">15</td>
 <td align="right">0</td>

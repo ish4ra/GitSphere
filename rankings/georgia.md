@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/lukakldiashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukakldiashvili/Unified-Universal-Blur"><b>lukakldiashvili/Unified-Universal-Blur</b></a><br><sub>UI blur (translucent) effect for Unity.</sub></td>
-<td align="right"><b>995</b></td>
+<td align="right"><b>994</b></td>
 <td align="right">89</td>
 <td>C#</td>
 </tr>
@@ -250,7 +250,7 @@
 <td align="right">33</td>
 <td><img src="https://github.com/h-mdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-mdm/hmdm-server"><b>h-mdm/hmdm-server</b></a><br><sub>Mobile Device Management System for Android: web control panel. Manage Android devices, install and update apps, get de…</sub></td>
 <td align="right"><b>575</b></td>
-<td align="right">275</td>
+<td align="right">274</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -305,8 +305,8 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/NullTale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NullTale/LutLight2D"><b>NullTale/LutLight2D</b></a><br><sub>⚪ Stylized 🌈 Pixel Art Lighting</sub></td>
-<td align="right"><b>447</b></td>
-<td align="right">26</td>
+<td align="right"><b>450</b></td>
+<td align="right">27</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -347,8 +347,8 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/h-mdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-mdm/hmdm-android"><b>h-mdm/hmdm-android</b></a><br><sub>Mobile Device Management (MDM) System for Android (mobile agent - launcher). Used for silent app installation and sendi…</sub></td>
-<td align="right"><b>380</b></td>
-<td align="right">214</td>
+<td align="right"><b>381</b></td>
+<td align="right">213</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -398,7 +398,7 @@
 <td><img src="https://github.com/sokomishalov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sokomishalov/skraper"><b>sokomishalov/skraper</b></a><br><sub>Kotlin/Java library and cli tool for scraping posts and media from various sources with neither authorization nor full…</sub></td>
 <td align="right"><b>352</b></td>
 <td align="right">49</td>
-<td>Kotlin</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/zmievsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zmievsa/cadwyn"><b>zmievsa/cadwyn</b></a><br><sub>Stripe-like API versioning in FastAPI</sub></td>
 <td align="right"><b>312</b></td>
-<td align="right">57</td>
+<td align="right">60</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by TypeScript (19 repositories)</summary>
+<summary><b>21 languages</b> — led by TypeScript (19 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -739,9 +739,9 @@
 | PHP | 10 | ████▎ | 5.4k | #7 <a href="https://github.com/Stichoza/google-translate-php">Stichoza/google-translate-php</a> |
 | No language detected | 6 | ██▌ | 5.3k | #4 <a href="https://github.com/thecodeholic/php-developer-roadmap">thecodeholic/php-developer-roadmap</a> |
 | Shell | 3 | █▎ | 3.0k | #10 <a href="https://github.com/ViktorUJ/cks">ViktorUJ/cks</a> |
+| HTML | 3 | █▎ | 1.8k | #15 <a href="https://github.com/bumbeishvili/org-chart">bumbeishvili/org-chart</a> |
 | Swift | 3 | █▎ | 1.1k | #30 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
-| HTML | 2 | ▉ | 1.4k | #15 <a href="https://github.com/bumbeishvili/org-chart">bumbeishvili/org-chart</a> |
-| Java | 2 | ▉ | 955 | #33 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
+| Java | 2 | ▉ | 956 | #33 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
 | Objective-C | 2 | ▉ | 809 | #34 <a href="https://github.com/andreyvit/SoloComponents-iOS">andreyvit/SoloComponents-iOS</a> |
 | CSS | 2 | ▉ | 480 | #77 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |
 | Dart | 1 | ▍ | 4.6k | #3 <a href="https://github.com/gokadzev/Musify">gokadzev/Musify</a> |
@@ -752,7 +752,6 @@
 | GDScript | 1 | ▍ | 423 | #42 <a href="https://github.com/H2xDev/GodotVMF">H2xDev/GodotVMF</a> |
 | Pascal | 1 | ▍ | 394 | #45 <a href="https://github.com/pozitronik/CloudMailRu">pozitronik/CloudMailRu</a> |
 | C | 1 | ▍ | 364 | #50 <a href="https://github.com/Paxa/fast_excel">Paxa/fast&#95;excel</a> |
-| Kotlin | 1 | ▍ | 352 | #54 <a href="https://github.com/sokomishalov/skraper">sokomishalov/skraper</a> |
 | Ruby | 1 | ▍ | 281 | #71 <a href="https://github.com/7even/vkontakte_api">7even/vkontakte&#95;api</a> |
 
 </details>
@@ -763,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 188 stars; 150 attributed candidates are tracked.
-- 141 multi-repository owners are queued for expansion.
+- 140 multi-repository owners are queued for expansion.
 - **Location discovery:** term 6 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

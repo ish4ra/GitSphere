@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>21</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ER.json">JSON</a>
 
-> **Not yet re-verified.** 17 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -54,14 +52,14 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/AbelNebay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbelNebay/soira-wall"><b>AbelNebay/soira-wall</b></a></td>
+<td><img src="https://github.com/AbelNebay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbelNebay/soira-wall"><b>AbelNebay/soira-wall</b></a><br><sub>SoiraPlayer&#39;s accompanying app that generates SoiraPlayer compatible media copies ready for transactions among sellers</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/branskreelan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/branskreelan/branskreelan"><b>branskreelan/branskreelan</b></a></td>
+<td><img src="https://github.com/branskreelan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/branskreelan/branskreelan"><b>branskreelan/branskreelan</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -75,21 +73,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/EStudioApps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EStudioApps/Ripebanana"><b>EStudioApps/Ripebanana</b></a></td>
+<td><img src="https://github.com/EStudioApps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EStudioApps/Ripebanana"><b>EStudioApps/Ripebanana</b></a><br><sub>This is a VB.net based windows desktop software made with pretty much plain VB.net language and forms. It was made for…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/kudustekle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kudustekle/chatbot-complaint-tracker"><b>kudustekle/chatbot-complaint-tracker</b></a></td>
+<td><img src="https://github.com/kudustekle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kudustekle/chatbot-complaint-tracker"><b>kudustekle/chatbot-complaint-tracker</b></a><br><sub>This is an AI-powered Customer Support Chatbot built using Flask, GPT-2, and SQL Server. It allows users to query compl…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/LowkeyEditing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LowkeyEditing/.github"><b>LowkeyEditing/.github</b></a></td>
+<td><img src="https://github.com/LowkeyEditing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LowkeyEditing/.github"><b>LowkeyEditing/.github</b></a><br><sub>The team responsible for Lowkey™ editing software</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -117,14 +115,14 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/robelzemicheal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robelzemicheal/foramting-disk-using-cmd"><b>robelzemicheal/foramting-disk-using-cmd</b></a></td>
+<td><img src="https://github.com/robelzemicheal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robelzemicheal/foramting-disk-using-cmd"><b>robelzemicheal/foramting-disk-using-cmd</b></a><br><sub>formatting using cmd and changing disk file name.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/SamoneII.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamoneII/githubsample.io"><b>SamoneII/githubsample.io</b></a></td>
+<td><img src="https://github.com/SamoneII.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamoneII/githubsample.io"><b>SamoneII/githubsample.io</b></a><br><sub>A test website in gihub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -138,7 +136,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/tesitsolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tesitsolutions/android-traffic-rules-for-Eritrea"><b>tesitsolutions/android-traffic-rules-for-Eritrea</b></a></td>
+<td><img src="https://github.com/tesitsolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tesitsolutions/android-traffic-rules-for-Eritrea"><b>tesitsolutions/android-traffic-rules-for-Eritrea</b></a><br><sub>Android Mobile app for Eritrea traffic rules. It has all the international standard Traffic rules as a question and ans…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -159,14 +157,14 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/Utikeles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Utikeles/MiscMinecraft"><b>Utikeles/MiscMinecraft</b></a></td>
+<td><img src="https://github.com/Utikeles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Utikeles/MiscMinecraft"><b>Utikeles/MiscMinecraft</b></a><br><sub>Random things for minecraft such as my texture packs / schematics / image2map source images</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/zeroprinmrzadrot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zeroprinmrzadrot/zeroprinmrzadrot"><b>zeroprinmrzadrot/zeroprinmrzadrot</b></a></td>
+<td><img src="https://github.com/zeroprinmrzadrot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zeroprinmrzadrot/zeroprinmrzadrot"><b>zeroprinmrzadrot/zeroprinmrzadrot</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -196,7 +194,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 21 attributed candidates are tracked.
-- 17 entries were carried over from the previous dataset and are pending revalidation.
 - 24 multi-repository owners are queued for expansion.
 - **Location discovery:** term 27 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

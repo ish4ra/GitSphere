@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../svalbard-jan-mayen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 32</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 61</sub> | <a href="../contributors/svalbard-jan-mayen.md">🔥<br><sub>Contributors</sub><br><sub>🟢 27</sub></a> |
+| <a href="../svalbard-jan-mayen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 59</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 61</sub> | <a href="../contributors/svalbard-jan-mayen.md">🔥<br><sub>Contributors</sub><br><sub>🟢 27</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -276,38 +276,38 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/bue8"><img src="https://avatars.githubusercontent.com/u/220533244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bue8"><b>bue8</b></a><br><sub>&#64;bue8</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>svalbard</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/JoshiReh"><img src="https://avatars.githubusercontent.com/u/218289317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshiReh"><b>Joshua Rehlinghaus</b></a><br><sub>&#64;JoshiReh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>University Centre in Svalbard</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/109228"><img src="https://avatars.githubusercontent.com/u/229954098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/109228"><b>Maddy Billups</b></a><br><sub>&#64;109228</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Longyearbyen, Svalbard</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/eivindtr"><img src="https://avatars.githubusercontent.com/u/43775330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eivindtr"><b>Eivind Trondsen</b></a><br><sub>&#64;eivindtr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Longyearbyen</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Maya-SV"><img src="https://avatars.githubusercontent.com/u/188689942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maya-SV"><b>Turchian Mioara Iuga (Maya)</b></a><br><sub>&#64;Maya-SV</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Svalbard &amp; Jan Mayen</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/Pooppoopo"><img src="https://avatars.githubusercontent.com/u/220533244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pooppoopo"><b>gulp</b></a><br><sub>&#64;Pooppoopo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>svalbard</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>

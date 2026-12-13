@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 986</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 990</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_corona_tracker"><b>adrianhajdin/project&#95;corona&#95;tracker</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial, we are going to build and deploy a cor…</sub></td>
 <td align="right"><b>1,464</b></td>
-<td align="right">514</td>
+<td align="right">513</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -396,14 +396,14 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/ai_saas_app"><b>adrianhajdin/ai&#95;saas&#95;app</b></a><br><sub>Build a REAL Software-as-a-Service app with AI features and payments &amp; credits system that you might even turn into a s…</sub></td>
-<td align="right"><b>1,368</b></td>
+<td align="right"><b>1,369</b></td>
 <td align="right">423</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/3D_portfolio"><b>adrianhajdin/3D&#95;portfolio</b></a><br><sub>Let&#39;s build a cool 3D website together! You&#39;ll learn how to make a portfolio with fun interactive parts, like a floatin…</sub></td>
-<td align="right"><b>1,362</b></td>
+<td align="right"><b>1,363</b></td>
 <td align="right">314</td>
 <td>JavaScript</td>
 </tr>
@@ -411,14 +411,14 @@
 <td align="right">56</td>
 <td><img src="https://github.com/nmdias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nmdias/FeedKit"><b>nmdias/FeedKit</b></a><br><sub>FeedKit is a Swift library for Reading and Generating RSS, Atom, and JSON feeds.</sub></td>
 <td align="right"><b>1,361</b></td>
-<td align="right">204</td>
+<td align="right">205</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_cryptoverse"><b>adrianhajdin/project&#95;cryptoverse</b></a><br><sub>Cryptocurrency App powered by RapidAPI</sub></td>
 <td align="right"><b>1,359</b></td>
-<td align="right">413</td>
+<td align="right">414</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_ai_mern_image_generation"><b>adrianhajdin/project&#95;ai&#95;mern&#95;image&#95;generation</b></a><br><sub>Build and Deploy a Full Stack MERN AI Image Generation App MidJourney &amp; DALL E Clone</sub></td>
-<td align="right"><b>1,198</b></td>
+<td align="right"><b>1,197</b></td>
 <td align="right">339</td>
 <td>JavaScript</td>
 </tr>
@@ -474,13 +474,13 @@
 <td align="right">65</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_fitness_app"><b>adrianhajdin/project&#95;fitness&#95;app</b></a></td>
 <td align="right"><b>1,179</b></td>
-<td align="right">426</td>
+<td align="right">425</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/award-winning-website"><b>adrianhajdin/award-winning-website</b></a><br><sub>A step-by-step course teaching you how to build an award-winning animated website that became an Awwwards Site Of The M…</sub></td>
-<td align="right"><b>1,154</b></td>
+<td align="right"><b>1,155</b></td>
 <td align="right">331</td>
 <td>JavaScript</td>
 </tr>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/zoom-clone"><b>adrianhajdin/zoom-clone</b></a><br><sub>Learn to develop a professional enterprise-ready video conferencing app in hours using Next.js 14, Stream, and Tailwind…</sub></td>
 <td align="right"><b>1,152</b></td>
-<td align="right">456</td>
+<td align="right">455</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -536,15 +536,15 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_music_player"><b>adrianhajdin/project&#95;music&#95;player</b></a><br><sub>Master modern web development by building an improved version of Spotify. With a modern homepage, fully-fledged music p…</sub></td>
-<td align="right"><b>1,070</b></td>
+<td align="right"><b>1,069</b></td>
 <td align="right">302</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/bytechefhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytechefhq/bytechef"><b>bytechefhq/bytechef</b></a><br><sub>Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapie…</sub></td>
-<td align="right"><b>1,068</b></td>
-<td align="right">188</td>
+<td align="right"><b>1,069</b></td>
+<td align="right">189</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/threejs-portfolio"><b>adrianhajdin/threejs-portfolio</b></a><br><sub>Learn how to build 3D websites from scratch with the Three.js Crash Course. It&#39;s a fun and practical way to create a po…</sub></td>
-<td align="right"><b>1,039</b></td>
+<td align="right"><b>1,038</b></td>
 <td align="right">234</td>
 <td>JavaScript</td>
 </tr>
@@ -593,14 +593,14 @@
 <td align="right">82</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/event_platform"><b>adrianhajdin/event&#95;platform</b></a><br><sub>Build an event organization web app like Eventbrite or Meetup with authentication, event management, search, filtering,…</sub></td>
 <td align="right"><b>959</b></td>
-<td align="right">275</td>
+<td align="right">276</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/mariosemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariosemes/PornHub-downloader-python"><b>mariosemes/PornHub-downloader-python</b></a><br><sub>Download stuff from PH the easy way.</sub></td>
 <td align="right"><b>948</b></td>
-<td align="right">227</td>
+<td align="right">228</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/yc_directory"><b>adrianhajdin/yc&#95;directory</b></a><br><sub>This project showcases the latest features of Next.js 15, including Next.js Form for seamless client-side form submissi…</sub></td>
-<td align="right"><b>936</b></td>
+<td align="right"><b>935</b></td>
 <td align="right">191</td>
 <td>TypeScript</td>
 </tr>
@@ -655,8 +655,8 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/travel_ui_ux"><b>adrianhajdin/travel&#95;ui&#95;ux</b></a><br><sub>Build and Deploy a Fully Responsive Modern UI/UX Website, React.js, Next.js 13, Tailwind CSS</sub></td>
-<td align="right"><b>868</b></td>
-<td align="right">223</td>
+<td align="right"><b>867</b></td>
+<td align="right">222</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_crowdfunding"><b>adrianhajdin/project&#95;crowdfunding</b></a><br><sub>With a stunning design, connected to the blockchain, metamask pairing, interaction with smart contracts, sending Ethere…</sub></td>
-<td align="right"><b>781</b></td>
+<td align="right"><b>780</b></td>
 <td align="right">396</td>
 <td>JavaScript</td>
 </tr>

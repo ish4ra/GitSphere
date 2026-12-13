@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 408</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 412</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,14 +193,14 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/gemini-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gemini-testing/gemini"><b>gemini-testing/gemini</b></a> <sub>archived</sub><br><sub>💀💀💀&#91;DEPRECATED&#93; Use hermione</sub></td>
-<td align="right"><b>1,509</b></td>
+<td align="right"><b>1,508</b></td>
 <td align="right">147</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/vydd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vydd/sketch"><b>vydd/sketch</b></a><br><sub>A Common Lisp framework for the creation of electronic art, visual design, game prototyping, game making, computer grap…</sub></td>
-<td align="right"><b>1,505</b></td>
+<td align="right"><b>1,504</b></td>
 <td align="right">67</td>
 <td>Common Lisp</td>
 </tr>
@@ -214,15 +214,15 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/xelaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xelaj/mtproto"><b>xelaj/mtproto</b></a><br><sub>🦋 Full-native go implementation of Telegram API</sub></td>
-<td align="right"><b>1,349</b></td>
+<td align="right"><b>1,350</b></td>
 <td align="right">134</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/volotat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/volotat/mini-AGI"><b>volotat/mini-AGI</b></a><br><sub>Continual learning model trained from scratch on 8GB VRAM laptop with batch-1 stream of data.</sub></td>
-<td align="right"><b>1,334</b></td>
-<td align="right">205</td>
+<td align="right"><b>1,337</b></td>
+<td align="right">206</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/whaleyxbt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whaleyxbt/claude-motion"><b>whaleyxbt/claude-motion</b></a><br><sub>A motion design toolkit for coding agents.</sub></td>
-<td align="right"><b>1,134</b></td>
+<td align="right"><b>1,146</b></td>
 <td align="right">148</td>
 <td>JavaScript</td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/petrovicstefanrs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/petrovicstefanrs/30_seconds_of_knowledge"><b>petrovicstefanrs/30&#95;seconds&#95;of&#95;knowledge</b></a><br><sub>Google Chrome Extension that lets you gain new developer skills, every time you open a New Tab.</sub></td>
-<td align="right"><b>963</b></td>
+<td align="right"><b>964</b></td>
 <td align="right">119</td>
 <td>JavaScript</td>
 </tr>
@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><img src="https://github.com/kutovoys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kutovoys/xray-checker"><b>kutovoys/xray-checker</b></a><br><sub>Xray Checker: A Prometheus exporter for monitoring Xray proxies</sub></td>
 <td align="right"><b>952</b></td>
-<td align="right">101</td>
+<td align="right">102</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/namishh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namishh/crystal"><b>namishh/crystal</b></a><br><sub>nix dotfiles for chilly people</sub></td>
-<td align="right"><b>894</b></td>
+<td align="right"><b>893</b></td>
 <td align="right">21</td>
 <td>Nix</td>
 </tr>
@@ -355,27 +355,27 @@
 <td align="right">48</td>
 <td><img src="https://github.com/YuriSizov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YuriSizov/boscaceoil-blue"><b>YuriSizov/boscaceoil-blue</b></a><br><sub>A beginner-friendly music making app.</sub></td>
 <td align="right"><b>848</b></td>
-<td align="right">43</td>
+<td align="right">42</td>
 <td>GDScript</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/gemini-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gemini-testing/testplane"><b>gemini-testing/testplane</b></a><br><sub>Testplane (ex-hermione) browser test runner based on mocha and wdio</sub></td>
 <td align="right"><b>833</b></td>
-<td align="right">82</td>
+<td align="right">83</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/gemini-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gemini-testing/looks-same"><b>gemini-testing/looks-same</b></a><br><sub>Node.js library for comparing images</sub></td>
-<td align="right"><b>826</b></td>
+<td align="right"><b>825</b></td>
 <td align="right">55</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/volotat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/volotat/SD-CN-Animation"><b>volotat/SD-CN-Animation</b></a><br><sub>This script allows to automate video stylization task using StableDiffusion and ControlNet.</sub></td>
-<td align="right"><b>822</b></td>
+<td align="right"><b>821</b></td>
 <td align="right">64</td>
 <td>Python</td>
 </tr>
@@ -396,8 +396,8 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/stefanpejcic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanpejcic/OpenPanel"><b>stefanpejcic/OpenPanel</b></a><br><sub>Open source web hosting control panel built around containers ✌️</sub></td>
-<td align="right"><b>788</b></td>
-<td align="right">118</td>
+<td align="right"><b>792</b></td>
+<td align="right">119</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -410,8 +410,8 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/mr-fatalyst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-fatalyst/oxyde"><b>mr-fatalyst/oxyde</b></a><br><sub>Oxyde ORM is a type-safe, Pydantic-centric asynchronous ORM with a high-performance Rust core designed for clarity, spe…</sub></td>
-<td align="right"><b>784</b></td>
-<td align="right">17</td>
+<td align="right"><b>785</b></td>
+<td align="right">16</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -752,7 +752,7 @@
 | Common Lisp | 1 | ▌ | 1.5k | #26 <a href="https://github.com/vydd/sketch">vydd/sketch</a> |
 | Ruby | 1 | ▌ | 1.1k | #35 <a href="https://github.com/nikolalsvk/render_async">nikolalsvk/render&#95;async</a> |
 | Vue | 1 | ▌ | 975 | #39 <a href="https://github.com/Wlada/vue-carousel-3d">Wlada/vue-carousel-3d</a> |
-| Nix | 1 | ▌ | 894 | #46 <a href="https://github.com/namishh/crystal">namishh/crystal</a> |
+| Nix | 1 | ▌ | 893 | #46 <a href="https://github.com/namishh/crystal">namishh/crystal</a> |
 | GDScript | 1 | ▌ | 848 | #48 <a href="https://github.com/YuriSizov/boscaceoil-blue">YuriSizov/boscaceoil-blue</a> |
 | CSS | 1 | ▌ | 705 | #64 <a href="https://github.com/StefanKovac/flex-layout-attribute">StefanKovac/flex-layout-attribute</a> |
 | Markdown | 1 | ▌ | 575 | #79 <a href="https://github.com/stn1slv/awesome-integration">stn1slv/awesome-integration</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 465 stars; 150 attributed candidates are tracked.
-- 16 multi-repository owners are queued for expansion.
+- 14 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

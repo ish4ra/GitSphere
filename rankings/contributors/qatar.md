@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟡 528</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 127</sub> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟡 729</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 127</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -386,15 +386,6 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/s4rv4d"><img src="https://avatars.githubusercontent.com/u/28919497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s4rv4d"><b>serverConnected</b></a><br><sub>&#64;s4rv4d · 87 followers</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">112</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/Huzaifa184"><img src="https://avatars.githubusercontent.com/u/97247821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Huzaifa184"><b>Huzaifa Ahmed</b></a><br><sub>&#64;Huzaifa184 · 4 followers</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">122</td>
@@ -403,11 +394,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/mfaizanatiq"><img src="https://avatars.githubusercontent.com/u/7628901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfaizanatiq"><b>Mohammad Faizan Atiq</b></a><br><sub>&#64;mfaizanatiq · 3 followers</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">110</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/s4rv4d"><img src="https://avatars.githubusercontent.com/u/28919497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s4rv4d"><b>serverConnected</b></a><br><sub>&#64;s4rv4d · 87 followers</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">109</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -530,7 +530,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/ziakn"><img src="https://avatars.githubusercontent.com/u/50925153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ziakn"><b>Zia Muhammad</b></a><br><sub>&#64;ziakn · 4 followers</sub></td>
+<td><a href="https://github.com/ziakn"><img src="https://avatars.githubusercontent.com/u/50925153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ziakn"><b>Zia Muhammad</b></a><br><sub>&#64;ziakn · 5 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">66</td>
 <td align="right">1</td>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/Offensive-Panda"><img src="https://avatars.githubusercontent.com/u/76246439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Offensive-Panda"><b>Usman Sikander</b></a><br><sub>&#64;Offensive-Panda · 533 followers</sub></td>
+<td><a href="https://github.com/Offensive-Panda"><img src="https://avatars.githubusercontent.com/u/76246439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Offensive-Panda"><b>Usman Sikander</b></a><br><sub>&#64;Offensive-Panda · 535 followers</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">58</td>
 <td align="right">0</td>
@@ -692,7 +692,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/mrpaziresh"><img src="https://avatars.githubusercontent.com/u/90142173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrpaziresh"><b>Ali Reza Paziresh</b></a><br><sub>&#64;mrpaziresh · 3,116 followers</sub></td>
+<td><a href="https://github.com/mrpaziresh"><img src="https://avatars.githubusercontent.com/u/90142173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrpaziresh"><b>Ali Reza Paziresh</b></a><br><sub>&#64;mrpaziresh · 3,113 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">46</td>
 <td align="right">0</td>
@@ -1024,7 +1024,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 528 discovered developers (369 awaiting measurement).
+- **Measured:** 159 of 729 discovered developers (570 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 43 in round 1.

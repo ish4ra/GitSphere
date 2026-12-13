@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../faroe-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 99</sub></a> | <a href="../developers/faroe-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 120</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 55</sub> |
+| <a href="../faroe-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 98</sub></a> | <a href="../developers/faroe-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 120</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 55</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/kruseio"><img src="https://avatars.githubusercontent.com/u/46799551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kruseio"><b>Ragnar Kruse</b></a><br><sub>&#64;kruseio · 190 followers</sub></td>
+<td><a href="https://github.com/kruseio"><img src="https://avatars.githubusercontent.com/u/46799551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kruseio"><b>Ragnar Kruse</b></a><br><sub>&#64;kruseio · 189 followers</sub></td>
 <td align="right"><b>1,017</b></td>
 <td align="right">956</td>
 <td align="right">8</td>

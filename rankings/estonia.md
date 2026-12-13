@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 958</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 960</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/dockovpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dockovpn/dockovpn"><b>dockovpn/dockovpn</b></a><br><sub>🔐 Out of the box stateless openvpn-server docker image which starts in less than 2 seconds</sub></td>
 <td align="right"><b>1,427</b></td>
-<td align="right">280</td>
+<td align="right">281</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -256,22 +256,22 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/digitalfruit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digitalfruit/limejs"><b>digitalfruit/limejs</b></a><br><sub>HTML5 game framework for web and iOS</sub></td>
-<td align="right"><b>1,386</b></td>
+<td align="right"><b>1,385</b></td>
 <td align="right">270</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/zeroturnaround.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zeroturnaround/zt-zip"><b>zeroturnaround/zt-zip</b></a><br><sub>ZeroTurnaround ZIP Library</sub></td>
-<td align="right"><b>1,382</b></td>
+<td align="right"><b>1,383</b></td>
 <td align="right">253</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/fastcrw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fastcrw/crw"><b>fastcrw/crw</b></a><br><sub>Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler &amp; search API with MCP server for AI agents…</sub></td>
-<td align="right"><b>1,371</b></td>
-<td align="right">114</td>
+<td align="right"><b>1,376</b></td>
+<td align="right">112</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -340,8 +340,8 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/emotixco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emotixco/claude-skills-founder"><b>emotixco/claude-skills-founder</b></a><br><sub>Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM p…</sub></td>
-<td align="right"><b>1,010</b></td>
-<td align="right">90</td>
+<td align="right"><b>1,035</b></td>
+<td align="right">91</td>
 <td>Markdown</td>
 </tr>
 <tr>
@@ -361,14 +361,14 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/zeroturnaround.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zeroturnaround/zt-exec"><b>zeroturnaround/zt-exec</b></a><br><sub>ZeroTurnaround Process Executor</sub></td>
-<td align="right"><b>920</b></td>
+<td align="right"><b>921</b></td>
 <td align="right">112</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/smtp-server"><b>nodemailer/smtp-server</b></a><br><sub>Create custom SMTP servers on the fly</sub></td>
-<td align="right"><b>919</b></td>
+<td align="right"><b>920</b></td>
 <td align="right">152</td>
 <td>TypeScript</td>
 </tr>
@@ -382,14 +382,14 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/jpmml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpmml/jpmml-evaluator"><b>jpmml/jpmml-evaluator</b></a><br><sub>Java Evaluator API for PMML</sub></td>
-<td align="right"><b>906</b></td>
+<td align="right"><b>905</b></td>
 <td align="right">252</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/wp-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wp-statistics/GeoLite2-City"><b>wp-statistics/GeoLite2-City</b></a><br><sub>Free MaxMind GeoLite2-City database for IP geolocation. Auto-updated, served via jsDelivr CDN. No API keys required.</sub></td>
-<td align="right"><b>895</b></td>
+<td align="right"><b>897</b></td>
 <td align="right">102</td>
 <td>—</td>
 </tr>
@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><img src="https://github.com/janesmae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janesmae/awesome-drones"><b>janesmae/awesome-drones</b></a><br><sub>A curated list of Awesome Drones resources</sub></td>
 <td align="right"><b>684</b></td>
-<td align="right">111</td>
+<td align="right">110</td>
 <td>—</td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/daniilrobnikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daniilrobnikov/vits2"><b>daniilrobnikov/vits2</b></a><br><sub>VITS2: Improving Quality and Efficiency of Single-Stage Text-to-Speech with Adversarial Learning and Architecture Design</sub></td>
-<td align="right"><b>645</b></td>
+<td align="right"><b>644</b></td>
 <td align="right">75</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -599,8 +599,8 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/itsbalamurali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsbalamurali/gpui-mobile"><b>itsbalamurali/gpui-mobile</b></a><br><sub>Mobile platform support for GPUI — iOS (wgpu/Metal) and Android (wgpu/Vulkan)</sub></td>
-<td align="right"><b>602</b></td>
-<td align="right">70</td>
+<td align="right"><b>611</b></td>
+<td align="right">71</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 487 stars; 150 attributed candidates are tracked.
-- 124 multi-repository owners are queued for expansion.
+- 112 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

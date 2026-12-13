@@ -276,52 +276,52 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/nyassian"><img src="https://avatars.githubusercontent.com/u/56849017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyassian"><b>EBRIMA NYASSI</b></a><br><sub>&#64;nyassian</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">4</td>
-<td><sub>Banjul,THE GAMBIA</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/gambiaplay"><img src="https://avatars.githubusercontent.com/u/197351583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gambiaplay"><b>Gambia Play</b></a><br><sub>&#64;gambiaplay</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Banjulinding, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/FrancisMario"><img src="https://avatars.githubusercontent.com/u/23318448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrancisMario"><b>Marxlo</b></a><br><sub>&#64;FrancisMario</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">75</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/cyberdavinci"><img src="https://avatars.githubusercontent.com/u/116584020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberdavinci"><b>CyberDavinci</b></a><br><sub>&#64;cyberdavinci</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">30</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Dion-verse"><img src="https://avatars.githubusercontent.com/u/246143059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dion-verse"><b>Dawda Mbowe</b></a><br><sub>&#64;Dion-verse</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">26</td>
 <td><sub>gambia</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/thanos14million605"><img src="https://avatars.githubusercontent.com/u/217688750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thanos14million605"><b>Ebrima Gajaga</b></a><br><sub>&#64;thanos14million605</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">12</td>
 <td><sub>Brikama, Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/molaminJabbi"><img src="https://avatars.githubusercontent.com/u/178023784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/molaminJabbi"><b>Muhammed Lamin Jabbi</b></a><br><sub>&#64;molaminJabbi</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">8</td>
 <td><sub>Faraba, WCR, The Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/nyassian"><img src="https://avatars.githubusercontent.com/u/56849017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyassian"><b>EBRIMA NYASSI</b></a><br><sub>&#64;nyassian</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">4</td>
+<td><sub>Banjul,THE GAMBIA</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -577,17 +577,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/cheboy14"><img src="https://avatars.githubusercontent.com/u/93978877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cheboy14"><b>Cherno Omar Senghore</b></a><br><sub>&#64;cheboy14</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td><sub>Banjul, The Gambia</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/musaflux"><img src="https://avatars.githubusercontent.com/u/310469053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musaflux"><b>Musa</b></a><br><sub>&#64;musaflux</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/cheboy14"><img src="https://avatars.githubusercontent.com/u/93978877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cheboy14"><b>Cherno Omar Senghore</b></a><br><sub>&#64;cheboy14</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td><sub>Banjul, The Gambia</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -743,7 +743,7 @@
 | 109 | [AIxRichlian 🇬🇲](https://github.com/aixrichlian) <sub>&#64;aixrichlian</sub> | **2** | 0 | <sub>The Gambia</sub> |
 | 110 | [Amadu Bayoh](https://github.com/amadubayoh95) <sub>&#64;amadubayoh95</sub> | **2** | 0 | <sub>The Gambia</sub> |
 | 111 | [Pycon Senegambia](https://github.com/pyconsenegambia) <sub>&#64;pyconsenegambia</sub> | **2** | 0 | <sub>The Gambia</sub> |
-| 112 | [sulayman bah](https://github.com/bahsulayman689-hash) <sub>&#64;bahsulayman689-hash</sub> | **1** | 64 | <sub>Banjul</sub> |
+| 112 | [sulayman bah](https://github.com/bahsulayman689-hash) <sub>&#64;bahsulayman689-hash</sub> | **1** | 65 | <sub>Banjul</sub> |
 | 113 | [Jordan Nwabuike](https://github.com/Jordanlopez546) <sub>&#64;Jordanlopez546</sub> | **1** | 49 | <sub>Gambia</sub> |
 | 114 | [Lamin Jawneh](https://github.com/fiture99) <sub>&#64;fiture99</sub> | **1** | 31 | <sub>Banjul, Gambia</sub> |
 | 115 | [Momodou Jarju](https://github.com/asembereng) <sub>&#64;asembereng</sub> | **1** | 29 | <sub>The Gambia</sub> |
@@ -820,8 +820,8 @@
 | 186 | [Muhammed lamin Saidykhan](https://github.com/Amel-saidy) <sub>&#64;Amel-saidy</sub> | **0** | 14 | <sub>Gambia</sub> |
 | 187 | [Essu Fonny](https://github.com/Essu4u) <sub>&#64;Essu4u</sub> | **0** | 13 | <sub>The Gambia</sub> |
 | 188 | [Lax](https://github.com/laxtechs) <sub>&#64;laxtechs</sub> | **0** | 13 | <sub>Banjul , The Gambia</sub> |
-| 189 | [Yusupha Sinjanka](https://github.com/YusuphaSinjanka) <sub>&#64;YusuphaSinjanka</sub> | **0** | 12 | <sub>Fajara, The Gambia</sub> |
-| 190 | [Alhagie Kebba Nyass](https://github.com/Kebba-Nyass) <sub>&#64;Kebba-Nyass</sub> | **0** | 11 | <sub>The Gambia, Banjul</sub> |
+| 189 | [Alhagie Kebba Nyass](https://github.com/Kebba-Nyass) <sub>&#64;Kebba-Nyass</sub> | **0** | 12 | <sub>The Gambia, Banjul</sub> |
+| 190 | [Yusupha Sinjanka](https://github.com/YusuphaSinjanka) <sub>&#64;YusuphaSinjanka</sub> | **0** | 12 | <sub>Fajara, The Gambia</sub> |
 | 191 | [Mariam](https://github.com/CisseK) <sub>&#64;CisseK</sub> | **0** | 10 | <sub>Gambia</sub> |
 | 192 | [sulayman kinteh](https://github.com/Kinterious69) <sub>&#64;Kinterious69</sub> | **0** | 10 | <sub>The Gambia</sub> |
 | 193 | [Sarah Shuman](https://github.com/SarahShumann) <sub>&#64;SarahShumann</sub> | **0** | 10 | <sub>The Gambia</sub> |

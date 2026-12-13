@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/JustinDouglas16"><img src="https://avatars.githubusercontent.com/u/74329413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JustinDouglas16"><b>Justin Douglas</b></a><br><sub>&#64;JustinDouglas16 · 7 followers</sub></td>
-<td align="right"><b>258</b></td>
-<td align="right">236</td>
+<td align="right"><b>253</b></td>
+<td align="right">230</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">3</td>

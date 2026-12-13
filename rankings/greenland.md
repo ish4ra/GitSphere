@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GL.json">JSON</a>
 
-> **Not yet re-verified.** 18 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -572,7 +570,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/agroprojekt-ilua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agroprojekt-ilua/ilua-open-source"><b>agroprojekt-ilua/ilua-open-source</b></a></td>
+<td><img src="https://github.com/agroprojekt-ilua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agroprojekt-ilua/ilua-open-source"><b>agroprojekt-ilua/ilua-open-source</b></a><br><sub>Open source agricultural infrastructure, greenhouse systems and microclimate solutions for Arctic food production. Pass…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -600,126 +598,126 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/arcticbreak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arcticbreak/test-blocked-1772548265"><b>arcticbreak/test-blocked-1772548265</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><img src="https://github.com/artfu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artfu/data_struc"><b>artfu/data&#95;struc</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/BabkaGit1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BabkaGit1/bmrXMWLc"><b>BabkaGit1/bmrXMWLc</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
-<td><img src="https://github.com/beeduq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beeduq/kiras-haiku"><b>beeduq/kiras-haiku</b></a></td>
+<td align="right">85</td>
+<td><img src="https://github.com/beeduq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beeduq/kiras-haiku"><b>beeduq/kiras-haiku</b></a><br><sub>Discord bots weekly haikus</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
-<td><img src="https://github.com/Bench02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bench02/EuropeanUltimatumWop1Game"><b>Bench02/EuropeanUltimatumWop1Game</b></a></td>
+<td align="right">86</td>
+<td><img src="https://github.com/Bench02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bench02/EuropeanUltimatumWop1Game"><b>Bench02/EuropeanUltimatumWop1Game</b></a><br><sub>Game voor Wop1 :3</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/biobad20.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/biobad20/Catchment-to-Coast"><b>biobad20/Catchment-to-Coast</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><img src="https://github.com/censn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/censn/big-scope-rpg"><b>censn/big-scope-rpg</b></a></td>
+<td align="right">88</td>
+<td><img src="https://github.com/censn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/censn/big-scope-rpg"><b>censn/big-scope-rpg</b></a><br><sub>big cool rpg with world of warcraft</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">90</td>
-<td><img src="https://github.com/codex-yml2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codex-yml2/wifi-scanner"><b>codex-yml2/wifi-scanner</b></a></td>
+<td align="right">89</td>
+<td><img src="https://github.com/codex-yml2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codex-yml2/wifi-scanner"><b>codex-yml2/wifi-scanner</b></a><br><sub>Scan People</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/CodingLover2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodingLover2000/GlosCol_B2"><b>CodingLover2000/GlosCol&#95;B2</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
-<td><img src="https://github.com/coolfirefelix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coolfirefelix/coolfirefelix"><b>coolfirefelix/coolfirefelix</b></a></td>
+<td align="right">91</td>
+<td><img src="https://github.com/coolfirefelix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coolfirefelix/coolfirefelix"><b>coolfirefelix/coolfirefelix</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><img src="https://github.com/DaniEstevezBarcia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DaniEstevezBarcia/DUMMY"><b>DaniEstevezBarcia/DUMMY</b></a></td>
+<td align="right">92</td>
+<td><img src="https://github.com/DaniEstevezBarcia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DaniEstevezBarcia/DUMMY"><b>DaniEstevezBarcia/DUMMY</b></a><br><sub>Dummy repo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/dannyfisker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dannyfisker/odin-recipes"><b>dannyfisker/odin-recipes</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/dataniel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dataniel/lazer"><b>dataniel/lazer</b></a></td>
+<td align="right">94</td>
+<td><img src="https://github.com/dataniel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dataniel/lazer"><b>dataniel/lazer</b></a><br><sub>Read and write the files an economics team works with</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/dataniel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dataniel/mimic"><b>dataniel/mimic</b></a><br><sub>Synthetic data and output control for register data on small populations (R package)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Digitariat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Digitariat/.github"><b>Digitariat/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/dumbestdevalive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dumbestdevalive/Idle-Emotes"><b>dumbestdevalive/Idle-Emotes</b></a></td>
+<td align="right">97</td>
+<td><img src="https://github.com/dumbestdevalive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dumbestdevalive/Idle-Emotes"><b>dumbestdevalive/Idle-Emotes</b></a><br><sub>Plays random emotes when the player stands still. Uses rpemotes and vanilla GTA animations.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/EfrenLB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EfrenLB/KST"><b>EfrenLB/KST</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Fadeneor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fadeneor/123"><b>Fadeneor/123</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/FandyHanz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FandyHanz/SelfOperated-LLM-with-512M-parameter"><b>FandyHanz/SelfOperated-LLM-with-512M-parameter</b></a><br><sub>still in development</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -751,7 +749,7 @@
 | TeX | 1 | ▎ | 64 | #4 <a href="https://github.com/Nelson-Cheung/latex-book-template">Nelson-Cheung/latex-book-template</a> |
 | Solidity | 1 | ▎ | 2 | #40 <a href="https://github.com/piaere/ETHDenver-solidity-bootcamp">piaere/ETHDenver-solidity-bootcamp</a> |
 | Swift | 1 | ▎ | 1 | #63 <a href="https://github.com/masalaempire/OnTimely">masalaempire/OnTimely</a> |
-| Lua | 1 | ▎ | 0 | #98 <a href="https://github.com/dumbestdevalive/Idle-Emotes">dumbestdevalive/Idle-Emotes</a> |
+| Lua | 1 | ▎ | 0 | #97 <a href="https://github.com/dumbestdevalive/Idle-Emotes">dumbestdevalive/Idle-Emotes</a> |
 
 </details>
 
@@ -760,8 +758,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 18 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
 - 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 25 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

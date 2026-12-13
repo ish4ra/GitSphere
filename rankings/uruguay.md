@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 738</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 86</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 740</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 86</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/SongTube.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SongTube/SongTube-App"><b>SongTube/SongTube-App</b></a><br><sub>Simple &amp; Beautiful App (Tool) made in Flutter to Download Media from YouTube</sub></td>
-<td align="right"><b>1,415</b></td>
+<td align="right"><b>1,416</b></td>
 <td align="right">162</td>
 <td>Dart</td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/simonsanchezart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simonsanchezart/textract"><b>simonsanchezart/textract</b></a><br><sub>An application to extract textures from photos.</sub></td>
-<td align="right"><b>404</b></td>
+<td align="right"><b>405</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
@@ -514,24 +514,24 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/git-artes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/git-artes/gr-isdbt"><b>git-artes/gr-isdbt</b></a><br><sub>DTV ISDB-T in GNURadio</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">44</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/ismamz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismamz/react-bootstrap-icons"><b>ismamz/react-bootstrap-icons</b></a><br><sub>React component for Bootstrap Icons</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/leopiney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leopiney/deep-forest"><b>leopiney/deep-forest</b></a><br><sub>An on going implementation of the gcForest algorithm</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">53</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/git-artes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/git-artes/gr-isdbt"><b>git-artes/gr-isdbt</b></a><br><sub>DTV ISDB-T in GNURadio</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">44</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/matiaszanolli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiaszanolli/sega-vr-disasm"><b>matiaszanolli/sega-vr-disasm</b></a><br><sub>Complete static recompilation of Virtua Racing for the Sega 32X (optimization in progress)</sub></td>
 <td align="right"><b>192</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td>Assembly</td>
 </tr>
 <tr>
@@ -745,7 +745,7 @@
 | Kotlin | 3 | █▏ | 562 | #61 <a href="https://github.com/kohesive/injekt">kohesive/injekt</a> |
 | Jupyter Notebook | 2 | ▊ | 1.8k | #15 <a href="https://github.com/gmonce/scikit-learn-book">gmonce/scikit-learn-book</a> |
 | Dart | 2 | ▊ | 1.6k | #10 <a href="https://github.com/SongTube/SongTube-App">SongTube/SongTube-App</a> |
-| C++ | 2 | ▊ | 859 | #22 <a href="https://github.com/git-artes/gr-tempest">git-artes/gr-tempest</a> |
+| C++ | 2 | ▊ | 860 | #22 <a href="https://github.com/git-artes/gr-tempest">git-artes/gr-tempest</a> |
 | Clojure | 2 | ▊ | 366 | #77 <a href="https://github.com/jpmonettas/clograms">jpmonettas/clograms</a> |
 | Batchfile | 1 | ▍ | 815 | #17 <a href="https://github.com/Vextil/Wwise-Unpacker">Vextil/Wwise-Unpacker</a> |
 | PHP | 1 | ▍ | 683 | #21 <a href="https://github.com/andres-montanez/Magallanes">andres-montanez/Magallanes</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
-- 138 multi-repository owners are queued for expansion.
+- 134 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

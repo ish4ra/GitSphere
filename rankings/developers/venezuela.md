@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/mardous"><img src="https://avatars.githubusercontent.com/u/37917778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mardous"><b>Christian</b></a><br><sub>&#64;mardous</sub></td>
-<td align="right"><b>173</b></td>
+<td align="right"><b>172</b></td>
 <td align="right">4</td>
 <td><sub>Venezuela</sub></td>
 </tr>
@@ -988,8 +988,8 @@
 | 346 | [Manuel Henriquez](https://github.com/manuelhm1993) <sub>&#64;manuelhm1993</sub> | **26** | 14 | <sub>Maracaibo. Venezuela</sub> |
 | 347 | [Joseph Quevedo](https://github.com/dewstend) <sub>&#64;dewstend</sub> | **26** | 10 | <sub>Venezuela</sub> |
 | 348 | [Luis Enrique Rodríguez Cheng](https://github.com/luuissroodri) <sub>&#64;luuissroodri</sub> | **26** | 4 | <sub>Venezuela</sub> |
-| 349 | [Guillermo Galavis](https://github.com/druxorey) <sub>&#64;druxorey</sub> | **25** | 0 | <sub>Venezuela</sub> |
-| 350 | [Cobis](https://github.com/cobisja) <sub>&#64;cobisja</sub> | **24** | 0 | <sub>Bolivarian Republic of Venezuela</sub> |
+| 349 | [Cobis](https://github.com/cobisja) <sub>&#64;cobisja</sub> | **24** | 0 | <sub>Bolivarian Republic of Venezuela</sub> |
+| 350 | [Guillermo Galavis](https://github.com/druxorey) <sub>&#64;druxorey</sub> | **24** | 0 | <sub>Venezuela</sub> |
 | 351 | [Engelbert Vizcaya](https://github.com/engeldlgado) <sub>&#64;engeldlgado</sub> | **24** | 0 | <sub>Venezuela</sub> |
 | 352 | [Theizer](https://github.com/theizerg) <sub>&#64;theizerg</sub> | **21** | 0 | <sub>Caracas-Venezuela</sub> |
 | 353 | [Gabominated](https://github.com/Gabominated) <sub>&#64;Gabominated</sub> | **17** | 0 | <sub>Monagas, Venezuela</sub> |

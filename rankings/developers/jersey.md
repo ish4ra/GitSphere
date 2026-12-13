@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/simonbrowndotje"><img src="https://avatars.githubusercontent.com/u/1009874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonbrowndotje"><b>Simon Brown</b></a><br><sub>&#64;simonbrowndotje</sub></td>
-<td align="right"><b>766</b></td>
+<td align="right"><b>768</b></td>
 <td align="right">5</td>
 <td><sub>Jersey, Channel Islands</sub></td>
 </tr>

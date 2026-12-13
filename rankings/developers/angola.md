@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ismaely"><img src="https://avatars.githubusercontent.com/u/14112690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismaely"><b>Gunza Ismael</b></a><br><sub>&#64;ismaely</sub></td>
-<td align="right"><b>1,109</b></td>
+<td align="right"><b>1,102</b></td>
 <td align="right">29</td>
 <td><sub>Luanda - Angola</sub></td>
 </tr>
@@ -881,7 +881,7 @@
 | 247 | [Joaquim Fernando](https://github.com/joaquimjfernandes) <sub>&#64;joaquimjfernandes</sub> | **25** | 6 | <sub>Luanda, Angola</sub> |
 | 248 | [Cláudio Bravo](https://github.com/claudio-bravo) <sub>&#64;claudio-bravo</sub> | **25** | 5 | <sub>Angola-Malanje</sub> |
 | 249 | [Dedaldino Daniel](https://github.com/dedaldinodev4) <sub>&#64;dedaldinodev4</sub> | **24** | 106 | <sub>Luanda-Angola</sub> |
-| 250 | [Celestino Lopes](https://github.com/celestinolopes) <sub>&#64;celestinolopes</sub> | **24** | 70 | <sub>Luanda, Angola.</sub> |
+| 250 | [Manuel Pires Luis](https://github.com/ManuelPiresLuis01) <sub>&#64;ManuelPiresLuis01</sub> | **24** | 61 | <sub>ANGOLA</sub> |
 
 </details>
 
@@ -890,17 +890,17 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Manuel Pires Luis](https://github.com/ManuelPiresLuis01) <sub>&#64;ManuelPiresLuis01</sub> | **24** | 61 | <sub>ANGOLA</sub> |
-| 252 | [Geovane&#95;Chivas#99s](https://github.com/GeoChivas99s) <sub>&#64;GeoChivas99s</sub> | **24** | 36 | <sub>Angola</sub> |
-| 253 | [Frederico Canoeira](https://github.com/FredericoCanoeira) <sub>&#64;FredericoCanoeira</sub> | **24** | 35 | <sub>Luanda-Angola</sub> |
-| 254 | [António Amândio](https://github.com/antonioamandio) <sub>&#64;antonioamandio</sub> | **24** | 20 | <sub>Luanda, Angola</sub> |
-| 255 | [Délcio Capolo](https://github.com/delciocapolo) <sub>&#64;delciocapolo</sub> | **24** | 18 | <sub>África, Angola, Luanda</sub> |
-| 256 | [Domingos Henriques](https://github.com/dominghuz) <sub>&#64;dominghuz</sub> | **24** | 15 | <sub>Luanda-Angola</sub> |
-| 257 | [Bruno Vivaldo](https://github.com/brunovivaldodev) <sub>&#64;brunovivaldodev</sub> | **24** | 11 | <sub>Angola/Luanda</sub> |
-| 258 | [Crisbelo Neto](https://github.com/crisbeloneto) <sub>&#64;crisbeloneto</sub> | **24** | 6 | <sub>Luanda, Angola</sub> |
-| 259 | [Edson Prince Alemão](https://github.com/Edson921) <sub>&#64;Edson921</sub> | **24** | 2 | <sub>Angola-Luanda</sub> |
-| 260 | [Angola Open-source Community](https://github.com/aosccode) <sub>&#64;aosccode</sub> | **24** | 0 | <sub>Angola</sub> |
-| 261 | [Sebastião Dias Lutonda](https://github.com/lutonda) <sub>&#64;lutonda</sub> | **23** | 86 | <sub>luanda, Angola</sub> |
+| 251 | [Geovane&#95;Chivas#99s](https://github.com/GeoChivas99s) <sub>&#64;GeoChivas99s</sub> | **24** | 36 | <sub>Angola</sub> |
+| 252 | [Frederico Canoeira](https://github.com/FredericoCanoeira) <sub>&#64;FredericoCanoeira</sub> | **24** | 35 | <sub>Luanda-Angola</sub> |
+| 253 | [António Amândio](https://github.com/antonioamandio) <sub>&#64;antonioamandio</sub> | **24** | 20 | <sub>Luanda, Angola</sub> |
+| 254 | [Délcio Capolo](https://github.com/delciocapolo) <sub>&#64;delciocapolo</sub> | **24** | 18 | <sub>África, Angola, Luanda</sub> |
+| 255 | [Domingos Henriques](https://github.com/dominghuz) <sub>&#64;dominghuz</sub> | **24** | 15 | <sub>Luanda-Angola</sub> |
+| 256 | [Bruno Vivaldo](https://github.com/brunovivaldodev) <sub>&#64;brunovivaldodev</sub> | **24** | 11 | <sub>Angola/Luanda</sub> |
+| 257 | [Crisbelo Neto](https://github.com/crisbeloneto) <sub>&#64;crisbeloneto</sub> | **24** | 6 | <sub>Luanda, Angola</sub> |
+| 258 | [Edson Prince Alemão](https://github.com/Edson921) <sub>&#64;Edson921</sub> | **24** | 2 | <sub>Angola-Luanda</sub> |
+| 259 | [Angola Open-source Community](https://github.com/aosccode) <sub>&#64;aosccode</sub> | **24** | 0 | <sub>Angola</sub> |
+| 260 | [Sebastião Dias Lutonda](https://github.com/lutonda) <sub>&#64;lutonda</sub> | **23** | 86 | <sub>luanda, Angola</sub> |
+| 261 | [Celestino Lopes](https://github.com/celestinolopes) <sub>&#64;celestinolopes</sub> | **23** | 70 | <sub>Luanda, Angola.</sub> |
 | 262 | [Emanuel dos Santos](https://github.com/SW-Wanted) <sub>&#64;SW-Wanted</sub> | **23** | 64 | <sub>Angola</sub> |
 | 263 | [Juciano Silva](https://github.com/JucianoSilva153) <sub>&#64;JucianoSilva153</sub> | **23** | 40 | <sub>Angola, Luanda</sub> |
 | 264 | [Jorge Lucas js](https://github.com/jorgelucasjs) <sub>&#64;jorgelucasjs</sub> | **23** | 36 | <sub>Angola</sub> |

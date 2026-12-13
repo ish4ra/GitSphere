@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;392k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;392k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CZ.json">JSON</a>
 
 </div>
 
@@ -690,8 +690,8 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/matejak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matejak/argbash"><b>matejak/argbash</b></a><br><sub>Bash argument parsing code generator</sub></td>
-<td align="right"><b>1,486</b></td>
-<td align="right">65</td>
+<td align="right"><b>1,487</b></td>
+<td align="right">64</td>
 <td>M4</td>
 </tr>
 <tr>
@@ -703,23 +703,23 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/slevomat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slevomat/coding-standard"><b>slevomat/coding-standard</b></a><br><sub>Slevomat Coding Standard for PHP&#95;CodeSniffer provides many useful sniffs</sub></td>
-<td align="right"><b>1,481</b></td>
-<td align="right">202</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><img src="https://github.com/igorkulman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/igorkulman/iOSLocalizationEditor"><b>igorkulman/iOSLocalizationEditor</b></a><br><sub>Simple macOS editor app to help you manage iOS and macOS app localizations by allowing you to edit all the translations…</sub></td>
 <td align="right"><b>1,481</b></td>
 <td align="right">120</td>
 <td>Swift</td>
 </tr>
 <tr>
+<td align="right">99</td>
+<td><img src="https://github.com/slevomat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slevomat/coding-standard"><b>slevomat/coding-standard</b></a><br><sub>Slevomat Coding Standard for PHP&#95;CodeSniffer provides many useful sniffs</sub></td>
+<td align="right"><b>1,480</b></td>
+<td align="right">202</td>
+<td>PHP</td>
+</tr>
+<tr>
 <td align="right">100</td>
 <td><img src="https://github.com/xmikos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xmikos/qspectrumanalyzer"><b>xmikos/qspectrumanalyzer</b></a><br><sub>Spectrum analyzer for multiple SDR platforms (PyQtGraph based GUI for soapy&#95;power, hackrf&#95;sweep, rtl&#95;power, rx&#95;power an…</sub></td>
-<td align="right"><b>1,473</b></td>
-<td align="right">283</td>
+<td align="right"><b>1,472</b></td>
+<td align="right">284</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -767,7 +767,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,473 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,472 stars; 150 attributed candidates are tracked.
 - 142 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

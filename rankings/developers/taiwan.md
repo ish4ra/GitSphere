@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/appleboy"><b>Bo-Yi Wu</b></a><br><sub>&#64;appleboy</sub></td>
-<td align="right"><b>7,588</b></td>
+<td align="right"><b>7,587</b></td>
 <td align="right">609</td>
 <td><sub>Hsinchu, Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doggy8088"><b>Will 保哥</b></a><br><sub>&#64;doggy8088</sub></td>
-<td align="right"><b>4,638</b></td>
+<td align="right"><b>4,639</b></td>
 <td align="right">870</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/xdite"><img src="https://avatars.githubusercontent.com/u/9004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xdite"><b>Yi-Ting Cheng</b></a><br><sub>&#64;xdite</sub></td>
-<td align="right"><b>2,716</b></td>
+<td align="right"><b>2,715</b></td>
 <td align="right">213</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/peter279k"><img src="https://avatars.githubusercontent.com/u/9021747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peter279k"><b>Chun-Sheng, Li</b></a><br><sub>&#64;peter279k</sub></td>
-<td align="right"><b>2,325</b></td>
+<td align="right"><b>2,318</b></td>
 <td align="right">1,008</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
@@ -123,21 +123,21 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/aszx87410"><img src="https://avatars.githubusercontent.com/u/2755720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aszx87410"><b>Huli</b></a><br><sub>&#64;aszx87410</sub></td>
-<td align="right"><b>2,060</b></td>
+<td align="right"><b>2,061</b></td>
 <td align="right">74</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/chentsulin"><img src="https://avatars.githubusercontent.com/u/3382565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chentsulin"><b>C. T. Lin</b></a><br><sub>&#64;chentsulin</sub></td>
-<td align="right"><b>1,948</b></td>
+<td align="right"><b>1,947</b></td>
 <td align="right">387</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/PeterDaveHello"><img src="https://avatars.githubusercontent.com/u/3691490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeterDaveHello"><b>Peter Dave Hello</b></a><br><sub>&#64;PeterDaveHello</sub></td>
-<td align="right"><b>1,901</b></td>
+<td align="right"><b>1,900</b></td>
 <td align="right">717</td>
 <td><sub>Taiwan, R.O.C</sub></td>
 </tr>
@@ -151,8 +151,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/kaochenlong"><img src="https://avatars.githubusercontent.com/u/33090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaochenlong"><b>Eddie Kao 高見龍</b></a><br><sub>&#64;kaochenlong</sub></td>
-<td align="right"><b>1,688</b></td>
-<td align="right">240</td>
+<td align="right"><b>1,686</b></td>
+<td align="right">241</td>
 <td><sub>Taiwan, Taipei</sub></td>
 </tr>
 <tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/uranusjr"><img src="https://avatars.githubusercontent.com/u/605277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uranusjr"><b>Tzu-ping Chung</b></a><br><sub>&#64;uranusjr</sub></td>
-<td align="right"><b>1,232</b></td>
+<td align="right"><b>1,234</b></td>
 <td align="right">180</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/maple3142"><img src="https://avatars.githubusercontent.com/u/9370547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maple3142"><b>maple</b></a><br><sub>&#64;maple3142</sub></td>
-<td align="right"><b>1,125</b></td>
+<td align="right"><b>1,124</b></td>
 <td align="right">186</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/qazbnm456"><img src="https://avatars.githubusercontent.com/u/6451933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qazbnm456"><b>Syue Siang Su</b></a><br><sub>&#64;qazbnm456</sub></td>
-<td align="right"><b>1,084</b></td>
+<td align="right"><b>1,083</b></td>
 <td align="right">142</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/max32002"><img src="https://avatars.githubusercontent.com/u/4498233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/max32002"><b>Max</b></a><br><sub>&#64;max32002</sub></td>
-<td align="right"><b>863</b></td>
+<td align="right"><b>864</b></td>
 <td align="right">100</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/L4ys"><img src="https://avatars.githubusercontent.com/u/5360374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/L4ys"><b>Lays</b></a><br><sub>&#64;L4ys</sub></td>
-<td align="right"><b>661</b></td>
+<td align="right"><b>662</b></td>
 <td align="right">51</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -778,11 +778,11 @@
 | 144 | [Andrew Wu](https://github.com/andrew0928) <sub>&#64;andrew0928</sub> | **368** | 47 | <sub>Taipei, Taiwan</sub> |
 | 145 | [Jeffrey Lee](https://github.com/darkthread) <sub>&#64;darkthread</sub> | **366** | 228 | <sub>Taipei, Taiwan</sub> |
 | 146 | [Engine Bai](https://github.com/enginebai) <sub>&#64;enginebai</sub> | **366** | 12 | <sub>Taipei, Taiwan</sub> |
-| 147 | [Rueian](https://github.com/rueian) <sub>&#64;rueian</sub> | **358** | 140 | <sub>Taiwan</sub> |
-| 148 | [Lîm Tsú-thuàn](https://github.com/dannypsnl) <sub>&#64;dannypsnl</sub> | **358** | 125 | <sub>Taiwan</sub> |
-| 149 | [Jou-ching (George) Sung](https://github.com/georgesung) <sub>&#64;georgesung</sub> | **358** | 41 | <sub>Taipei, Taiwan</sub> |
-| 150 | [miao&#95;miao](https://github.com/miaomiaosoft) <sub>&#64;miaomiaosoft</sub> | **358** | 34 | <sub>taiwan</sub> |
-| 151 | [Wu Che Yu](https://github.com/frank890417) <sub>&#64;frank890417</sub> | **357** | 102 | <sub>Taipei</sub> |
+| 147 | [Wu Che Yu](https://github.com/frank890417) <sub>&#64;frank890417</sub> | **363** | 102 | <sub>Taipei</sub> |
+| 148 | [Rueian](https://github.com/rueian) <sub>&#64;rueian</sub> | **358** | 140 | <sub>Taiwan</sub> |
+| 149 | [Lîm Tsú-thuàn](https://github.com/dannypsnl) <sub>&#64;dannypsnl</sub> | **358** | 125 | <sub>Taiwan</sub> |
+| 150 | [Jou-ching (George) Sung](https://github.com/georgesung) <sub>&#64;georgesung</sub> | **358** | 41 | <sub>Taipei, Taiwan</sub> |
+| 151 | [miao&#95;miao](https://github.com/miaomiaosoft) <sub>&#64;miaomiaosoft</sub> | **358** | 34 | <sub>taiwan</sub> |
 | 152 | [YuanHsing](https://github.com/YuanHsing) <sub>&#64;YuanHsing</sub> | **357** | 12 | <sub>Taiwan</sub> |
 | 153 | [tzangms](https://github.com/tzangms) <sub>&#64;tzangms</sub> | **355** | 61 | <sub>Taipei, Taiwan</sub> |
 | 154 | [Chih Cheng Liang](https://github.com/ChihChengLiang) <sub>&#64;ChihChengLiang</sub> | **354** | 233 | <sub>Taiwan</sub> |
@@ -987,7 +987,7 @@
 | 345 | [ChaosAttractor](https://github.com/LostAttractor) <sub>&#64;LostAttractor</sub> | **189** | 89 | <sub>Shanghai, Republic of China</sub> |
 | 346 | [lulalala](https://github.com/lulalala) <sub>&#64;lulalala</sub> | **188** | 118 | <sub>Taiwan</sub> |
 | 347 | [日下部 詩](https://github.com/KusakabeShi) <sub>&#64;KusakabeShi</sub> | **188** | 56 | <sub>Taiwan</sub> |
-| 348 | [林博仁 Buo-ren Lin](https://github.com/brlin-tw) <sub>&#64;brlin-tw</sub> | **187** | 662 | <sub>Taiwan</sub> |
+| 348 | [林博仁 Buo-ren Lin](https://github.com/brlin-tw) <sub>&#64;brlin-tw</sub> | **187** | 663 | <sub>Taiwan</sub> |
 | 349 | [Hans Chiu](https://github.com/chiuhans111) <sub>&#64;chiuhans111</sub> | **187** | 64 | <sub>Taipei</sub> |
 | 350 | [JingShing](https://github.com/JingShing) <sub>&#64;JingShing</sub> | **187** | 44 | <sub>Taiwan</sub> |
 | 351 | [WeiWei](https://github.com/WeiYun0912) <sub>&#64;WeiYun0912</sub> | **186** | 150 | <sub>Kaohsiung, TW</sub> |
@@ -1261,14 +1261,14 @@
 | 611 | [William Mou](https://github.com/William-Mou) <sub>&#64;William-Mou</sub> | **111** | 108 | <sub>Taiwan</sub> |
 | 612 | [AJ](https://github.com/ajhsu) <sub>&#64;ajhsu</sub> | **111** | 95 | <sub>Taiwan</sub> |
 | 613 | [Jia Cheng She](https://github.com/TARKZiM) <sub>&#64;TARKZiM</sub> | **111** | 70 | <sub>Taiwan</sub> |
-| 614 | [Shih-Yang Su](https://github.com/LemonATsu) <sub>&#64;LemonATsu</sub> | **111** | 52 | <sub>Taiwan</sub> |
-| 615 | [Chuck Yang](https://github.com/chiehwen) <sub>&#64;chiehwen</sub> | **111** | 35 | <sub>Taiwan</sub> |
-| 616 | [KT](https://github.com/KT-Yeh) <sub>&#64;KT-Yeh</sub> | **111** | 14 | <sub>Taiwan</sub> |
-| 617 | [guessi](https://github.com/guessi) <sub>&#64;guessi</sub> | **110** | 104 | <sub>Taipei, Taiwan</sub> |
-| 618 | [d9k6s](https://github.com/d9k6s) <sub>&#64;d9k6s</sub> | **110** | 93 | <sub>Tainan, Taiwan</sub> |
-| 619 | [Po-chiang Chao](https://github.com/bobchao) <sub>&#64;bobchao</sub> | **110** | 87 | <sub>Taiwan</sub> |
-| 620 | [Maras Chen](https://github.com/Maras0830) <sub>&#64;Maras0830</sub> | **110** | 76 | <sub>Taipei</sub> |
-| 621 | [idben](https://github.com/idben) <sub>&#64;idben</sub> | **110** | 64 | <sub>Taiwan</sub> |
+| 614 | [Chuck Yang](https://github.com/chiehwen) <sub>&#64;chiehwen</sub> | **111** | 35 | <sub>Taiwan</sub> |
+| 615 | [KT](https://github.com/KT-Yeh) <sub>&#64;KT-Yeh</sub> | **111** | 14 | <sub>Taiwan</sub> |
+| 616 | [guessi](https://github.com/guessi) <sub>&#64;guessi</sub> | **110** | 104 | <sub>Taipei, Taiwan</sub> |
+| 617 | [d9k6s](https://github.com/d9k6s) <sub>&#64;d9k6s</sub> | **110** | 93 | <sub>Tainan, Taiwan</sub> |
+| 618 | [Po-chiang Chao](https://github.com/bobchao) <sub>&#64;bobchao</sub> | **110** | 87 | <sub>Taiwan</sub> |
+| 619 | [Maras Chen](https://github.com/Maras0830) <sub>&#64;Maras0830</sub> | **110** | 76 | <sub>Taipei</sub> |
+| 620 | [idben](https://github.com/idben) <sub>&#64;idben</sub> | **110** | 64 | <sub>Taiwan</sub> |
+| 621 | [Shih-Yang Su](https://github.com/LemonATsu) <sub>&#64;LemonATsu</sub> | **110** | 52 | <sub>Taiwan</sub> |
 | 622 | [Matthew](https://github.com/ZongSingHuang) <sub>&#64;ZongSingHuang</sub> | **110** | 49 | <sub>Taiwan</sub> |
 | 623 | [VINCENT L.](https://github.com/v1nc3ntlaw) <sub>&#64;v1nc3ntlaw</sub> | **110** | 21 | <sub>Taiwan, Taipei</sub> |
 | 624 | [yaodehuang(Nick Huang)](https://github.com/yaodehaung) <sub>&#64;yaodehaung</sub> | **110** | 17 | <sub>Taipei</sub> |
@@ -1360,15 +1360,15 @@
 | 710 | [Minidoracat](https://github.com/Minidoracat) <sub>&#64;Minidoracat</sub> | **92** | 0 | <sub>Taiwan</sub> |
 | 711 | [xTaiwanPingLord](https://github.com/xTaiwanPingLord) <sub>&#64;xTaiwanPingLord</sub> | **92** | 0 | <sub>Taoyuan City, Taiwan</sub> |
 | 712 | [Kai-Chu Chung](https://github.com/cage1016) <sub>&#64;cage1016</sub> | **91** | 225 | <sub>Taipei</sub> |
-| 713 | [sepfy](https://github.com/sepfy) <sub>&#64;sepfy</sub> | **91** | 50 | <sub>Taipei, Taiwan</sub> |
+| 713 | [sepfy](https://github.com/sepfy) <sub>&#64;sepfy</sub> | **91** | 51 | <sub>Taipei, Taiwan</sub> |
 | 714 | [Tseng Kuan Lun](https://github.com/tkuanlun350) <sub>&#64;tkuanlun350</sub> | **91** | 17 | <sub>Taipei</sub> |
 | 715 | [Chien-Chi Kao](https://github.com/Mickey0521) <sub>&#64;Mickey0521</sub> | **91** | 9 | <sub>Taiwan</sub> |
 | 716 | [Jung-Chi Wang](https://github.com/snowwolf725) <sub>&#64;snowwolf725</sub> | **91** | 0 | <sub>Taipei</sub> |
 | 717 | [ChiChieh Huang](https://github.com/wsxqaza12) <sub>&#64;wsxqaza12</sub> | **91** | 0 | <sub>Taipei, Taiwan</sub> |
-| 718 | [Ric Huang](https://github.com/ric2k1) <sub>&#64;ric2k1</sub> | **90** | 34 | <sub>Taipei, Taiwan</sub> |
-| 719 | [Ethen Tso](https://github.com/sakura26) <sub>&#64;sakura26</sub> | **90** | 18 | <sub>Taiwan</sub> |
-| 720 | [vitotai](https://github.com/vitotai) <sub>&#64;vitotai</sub> | **90** | 17 | <sub>Taiwan</sub> |
-| 721 | [Ching-Han Ho](https://github.com/chinghanho) <sub>&#64;chinghanho</sub> | **90** | 0 | <sub>Taipei, Taiwan</sub> |
+| 718 | [Ching-Han Ho](https://github.com/chinghanho) <sub>&#64;chinghanho</sub> | **90** | 53 | <sub>Taipei, Taiwan</sub> |
+| 719 | [Ric Huang](https://github.com/ric2k1) <sub>&#64;ric2k1</sub> | **90** | 34 | <sub>Taipei, Taiwan</sub> |
+| 720 | [Ethen Tso](https://github.com/sakura26) <sub>&#64;sakura26</sub> | **90** | 18 | <sub>Taiwan</sub> |
+| 721 | [vitotai](https://github.com/vitotai) <sub>&#64;vitotai</sub> | **90** | 17 | <sub>Taiwan</sub> |
 | 722 | [emisjerry](https://github.com/emisjerry) <sub>&#64;emisjerry</sub> | **90** | 0 | <sub>Taipei, Taiwan</sub> |
 | 723 | [Ronald Hsu (hothero)](https://github.com/hothero) <sub>&#64;hothero</sub> | **90** | 0 | <sub>Taiwan</sub> |
 | 724 | [David Lin](https://github.com/yoxisem544) <sub>&#64;yoxisem544</sub> | **89** | 112 | <sub>Taipei, Taiwan</sub> |
@@ -1393,11 +1393,11 @@
 | 743 | [Noob Tsai](https://github.com/NoobTW) <sub>&#64;NoobTW</sub> | **82** | 0 | <sub>Taiwan</sub> |
 | 744 | [Ian Chen](https://github.com/iangithub) <sub>&#64;iangithub</sub> | **81** | 85 | <sub>Taiwan</sub> |
 | 745 | [Alexander Synaptic](https://github.com/xsynaptic) <sub>&#64;xsynaptic</sub> | **81** | 41 | <sub>Taipei, Taiwan</sub> |
-| 746 | [Chieh Chang](https://github.com/hazdzz) <sub>&#64;hazdzz</sub> | **80** | 36 | <sub>Taiwan</sub> |
+| 746 | [Chieh Chang](https://github.com/hazdzz) <sub>&#64;hazdzz</sub> | **81** | 36 | <sub>Taiwan</sub> |
 | 747 | [Askeing Yen (fyen)](https://github.com/askeing) <sub>&#64;askeing</sub> | **80** | 0 | <sub>Taipei</sub> |
 | 748 | [Justin Lee](https://github.com/lis186) <sub>&#64;lis186</sub> | **79** | 162 | <sub>Taipei</sub> |
 | 749 | [Bill](https://github.com/StillFantastic) <sub>&#64;StillFantastic</sub> | **79** | 60 | <sub>Taiwan</sub> |
-| 750 | [Louis Tsai](https://github.com/LouisTsai-Csie) <sub>&#64;LouisTsai-Csie</sub> | **79** | 36 | <sub>Taipei, Taiwan</sub> |
+| 750 | [Lay](https://github.com/brownsugar) <sub>&#64;brownsugar</sub> | **79** | 37 | <sub>Taiwan</sub> |
 
 </details>
 
@@ -1406,18 +1406,18 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Droidtown Linguistic. Tech. Co., Ltd.](https://github.com/Droidtown) <sub>&#64;Droidtown</sub> | **79** | 31 | <sub>Taiwan</sub> |
-| 752 | [Sujay Phadke](https://github.com/electronicsguy) <sub>&#64;electronicsguy</sub> | **79** | 28 | <sub>Taiwan</sub> |
-| 753 | [Lay](https://github.com/brownsugar) <sub>&#64;brownsugar</sub> | **79** | 0 | <sub>Taiwan</sub> |
+| 751 | [Louis Tsai](https://github.com/LouisTsai-Csie) <sub>&#64;LouisTsai-Csie</sub> | **79** | 36 | <sub>Taipei, Taiwan</sub> |
+| 752 | [Droidtown Linguistic. Tech. Co., Ltd.](https://github.com/Droidtown) <sub>&#64;Droidtown</sub> | **79** | 31 | <sub>Taiwan</sub> |
+| 753 | [Sujay Phadke](https://github.com/electronicsguy) <sub>&#64;electronicsguy</sub> | **79** | 28 | <sub>Taiwan</sub> |
 | 754 | [范植貿(Chi-Mao Fan)](https://github.com/FanChiMao) <sub>&#64;FanChiMao</sub> | **78** | 0 | <sub>Taiwan</sub> |
 | 755 | [Cyan](https://github.com/pilagod) <sub>&#64;pilagod</sub> | **77** | 76 | <sub>Taipei, Taiwan</sub> |
 | 756 | [Raku Zeta](https://github.com/zetaraku) <sub>&#64;zetaraku</sub> | **77** | 76 | <sub>Taiwan</sub> |
-| 757 | [牛牛](https://github.com/momocow) <sub>&#64;momocow</sub> | **77** | 69 | <sub>Taiwan</sub> |
-| 758 | [Yu-Kai Lin](https://github.com/StephLin) <sub>&#64;StephLin</sub> | **77** | 39 | <sub>Hsinchu, Taiwan</sub> |
-| 759 | [Jason](https://github.com/JasonLiTW) <sub>&#64;JasonLiTW</sub> | **77** | 26 | <sub>Taiwan</sub> |
-| 760 | [Shaun](https://github.com/shaunlee) <sub>&#64;shaunlee</sub> | **77** | 19 | <sub>Taiwan</sub> |
-| 761 | [Po-Wei Chen](https://github.com/drpwchen) <sub>&#64;drpwchen</sub> | **77** | 0 | <sub>Hualien, Taiwan</sub> |
-| 762 | [Kashiwa](https://github.com/ksw2000) <sub>&#64;ksw2000</sub> | **77** | 0 | <sub>Taiwan</sub> |
+| 757 | [Kashiwa](https://github.com/ksw2000) <sub>&#64;ksw2000</sub> | **77** | 74 | <sub>Taiwan</sub> |
+| 758 | [牛牛](https://github.com/momocow) <sub>&#64;momocow</sub> | **77** | 69 | <sub>Taiwan</sub> |
+| 759 | [Yu-Kai Lin](https://github.com/StephLin) <sub>&#64;StephLin</sub> | **77** | 39 | <sub>Hsinchu, Taiwan</sub> |
+| 760 | [Jason](https://github.com/JasonLiTW) <sub>&#64;JasonLiTW</sub> | **77** | 26 | <sub>Taiwan</sub> |
+| 761 | [Shaun](https://github.com/shaunlee) <sub>&#64;shaunlee</sub> | **77** | 19 | <sub>Taiwan</sub> |
+| 762 | [Po-Wei Chen](https://github.com/drpwchen) <sub>&#64;drpwchen</sub> | **77** | 0 | <sub>Hualien, Taiwan</sub> |
 | 763 | [Shiny](https://github.com/ShinyChang) <sub>&#64;ShinyChang</sub> | **76** | 56 | <sub>Taiwan</sub> |
 | 764 | [Hank Chen](https://github.com/kuanhungchen) <sub>&#64;kuanhungchen</sub> | **76** | 0 | <sub>Taipei, Taiwan</sub> |
 | 765 | [Mario Dian](https://github.com/mariodian) <sub>&#64;mariodian</sub> | **76** | 0 | <sub>Taiwan</sub> |
@@ -1436,9 +1436,9 @@
 | 778 | [Laurence Chen](https://github.com/humorless) <sub>&#64;humorless</sub> | **72** | 107 | <sub>Taipei</sub> |
 | 779 | [Ding](https://github.com/mirkat1206) <sub>&#64;mirkat1206</sub> | **72** | 14 | <sub>Taiwan</sub> |
 | 780 | [Po-chun Hsu](https://github.com/BogiHsu) <sub>&#64;BogiHsu</sub> | **72** | 12 | <sub>Taiwan</sub> |
-| 781 | [awd](https://github.com/AWeirdDev) <sub>&#64;AWeirdDev</sub> | **72** | 0 | <sub>NTPC, Taiwan</sub> |
-| 782 | [一介資男](https://github.com/nczz) <sub>&#64;nczz</sub> | **72** | 0 | <sub>Taiwan</sub> |
-| 783 | [Yu-Siang Huang](https://github.com/remyhuang) <sub>&#64;remyhuang</sub> | **72** | 0 | <sub>Taipei, Taiwan</sub> |
+| 781 | [Yu-Siang Huang](https://github.com/remyhuang) <sub>&#64;remyhuang</sub> | **72** | 5 | <sub>Taipei, Taiwan</sub> |
+| 782 | [awd](https://github.com/AWeirdDev) <sub>&#64;AWeirdDev</sub> | **72** | 0 | <sub>NTPC, Taiwan</sub> |
+| 783 | [一介資男](https://github.com/nczz) <sub>&#64;nczz</sub> | **72** | 0 | <sub>Taiwan</sub> |
 | 784 | [Randy](https://github.com/randylien) <sub>&#64;randylien</sub> | **71** | 578 | <sub>Taipei, Taiwan</sub> |
 | 785 | [Li Ying-Zhi](https://github.com/Darktt) <sub>&#64;Darktt</sub> | **71** | 195 | <sub>Taiwan</sub> |
 | 786 | [sean](https://github.com/funningboy) <sub>&#64;funningboy</sub> | **71** | 112 | <sub>Taiwan</sub> |
@@ -1474,188 +1474,188 @@
 | 816 | [Weirenlan](https://github.com/MIBlue119) <sub>&#64;MIBlue119</sub> | **66** | 0 | <sub>Taipei</sub> |
 | 817 | [James58899](https://github.com/james58899) <sub>&#64;james58899</sub> | **65** | 46 | <sub>Taiwan</sub> |
 | 818 | [Raymond Wu](https://github.com/virus-warnning) <sub>&#64;virus-warnning</sub> | **65** | 12 | <sub>Taiwan</sub> |
-| 819 | [Chih-Yang Li](https://github.com/taipingeric) <sub>&#64;taipingeric</sub> | **64** | 123 | <sub>Taipei</sub> |
-| 820 | [Domi](https://github.com/Domiii) <sub>&#64;Domiii</sub> | **64** | 80 | <sub>Taipei, Taiwan</sub> |
-| 821 | [AkilarLiao](https://github.com/AkilarLiao) <sub>&#64;AkilarLiao</sub> | **64** | 0 | <sub>Taiwan</sub> |
-| 822 | [Naga](https://github.com/NagaChiang) <sub>&#64;NagaChiang</sub> | **64** | 0 | <sub>Taiwan</sub> |
-| 823 | [Cychih](https://github.com/pi314) <sub>&#64;pi314</sub> | **64** | 0 | <sub>Taiwan, HsinChu</sub> |
-| 824 | [Don](https://github.com/slamdon) <sub>&#64;slamdon</sub> | **64** | 0 | <sub>Taiwan Tainan City</sub> |
-| 825 | [Green](https://github.com/greenchiu) <sub>&#64;greenchiu</sub> | **63** | 0 | <sub>Taiwan, Taipei</sub> |
-| 826 | [Hans](https://github.com/hans00) <sub>&#64;hans00</sub> | **63** | 0 | <sub>Taiwan</sub> |
-| 827 | [Howard Weng](https://github.com/howarder3) <sub>&#64;howarder3</sub> | **62** | 112 | <sub>Taipei</sub> |
-| 828 | [PeterLee](https://github.com/peterlee0127) <sub>&#64;peterlee0127</sub> | **62** | 61 | <sub>Taipei, Taiwan</sub> |
-| 829 | [Brandon](https://github.com/parkghost) <sub>&#64;parkghost</sub> | **62** | 56 | <sub>New Taipei City, Taiwan</sub> |
-| 830 | [Bo-Yu Chen](https://github.com/ChenPaulYu) <sub>&#64;ChenPaulYu</sub> | **62** | 32 | <sub>Taipei</sub> |
-| 831 | [hcjohn463](https://github.com/hcjohn463) <sub>&#64;hcjohn463</sub> | **62** | 23 | <sub>Taipei Taiwan</sub> |
-| 832 | [Yu-hsuan Yeh](https://github.com/yuhsuanyeh) <sub>&#64;yuhsuanyeh</sub> | **62** | 12 | <sub>Taiwan</sub> |
-| 833 | [Hsiao-Ting Yu](https://github.com/littlebtc) <sub>&#64;littlebtc</sub> | **62** | 0 | <sub>Taichung, Taiwan</sub> |
-| 834 | [Yao Hsiao](https://github.com/tomhsiao1260) <sub>&#64;tomhsiao1260</sub> | **62** | 0 | <sub>Taiwan</sub> |
-| 835 | [余小章](https://github.com/yaochangyu) <sub>&#64;yaochangyu</sub> | **62** | 0 | <sub>Taipei</sub> |
-| 836 | [Julian Shen](https://github.com/julianshen) <sub>&#64;julianshen</sub> | **61** | 166 | <sub>Taipei</sub> |
-| 837 | [hung anna](https://github.com/annahung31) <sub>&#64;annahung31</sub> | **61** | 79 | <sub>Taipei</sub> |
-| 838 | [Yu Lun Hsu](https://github.com/alan890104) <sub>&#64;alan890104</sub> | **61** | 0 | <sub>Taiwan</sub> |
-| 839 | [Calvert](https://github.com/calvertyang) <sub>&#64;calvertyang</sub> | **61** | 0 | <sub>Taipei, Taiwan</sub> |
-| 840 | [Kent Chen](https://github.com/chenkaie) <sub>&#64;chenkaie</sub> | **61** | 0 | <sub>Taipei, Taiwan</sub> |
-| 841 | [Shiny](https://github.com/ruyaoyao) <sub>&#64;ruyaoyao</sub> | **61** | 0 | <sub>Taipei, Taiwan</sub> |
-| 842 | [Y. S. Huang](https://github.com/tw-yshuang) <sub>&#64;tw-yshuang</sub> | **60** | 28 | <sub>Taipei, Taiwan</sub> |
-| 843 | [fallingCAT](https://github.com/fallingcat) <sub>&#64;fallingcat</sub> | **60** | 17 | <sub>Taiwan</sub> |
-| 844 | [fboris](https://github.com/fboris) <sub>&#64;fboris</sub> | **60** | 0 | <sub>Taiwan</sub> |
-| 845 | [Frank Su](https://github.com/jenhausu) <sub>&#64;jenhausu</sub> | **60** | 0 | <sub>Taipei, Taiwan</sub> |
-| 846 | [Ivan Yang](https://github.com/rifleak74) <sub>&#64;rifleak74</sub> | **60** | 0 | <sub>Taiwan</sub> |
-| 847 | [mission.liao](https://github.com/mission-liao) <sub>&#64;mission-liao</sub> | **59** | 27 | <sub>Taipei, Taiwan</sub> |
-| 848 | [Heng-Yi Wu](https://github.com/henry40408) <sub>&#64;henry40408</sub> | **59** | 0 | <sub>Taipei, Taiwan</sub> |
-| 849 | [Gary Ching-Pang Lin](https://github.com/lcp) <sub>&#64;lcp</sub> | **59** | 0 | <sub>Taiwan, Taipei</sub> |
-| 850 | [YU-YEN HSU](https://github.com/sabpprook) <sub>&#64;sabpprook</sub> | **59** | 0 | <sub>Taiwan</sub> |
-| 851 | [Shin-Cheng Mu](https://github.com/scmu) <sub>&#64;scmu</sub> | **59** | 0 | <sub>Taiwan</sub> |
-| 852 | [Yaaan](https://github.com/skyyen999) <sub>&#64;skyyen999</sub> | **59** | 0 | <sub>Taipei, Taiwan</sub> |
-| 853 | [Donma Hsu](https://github.com/donma) <sub>&#64;donma</sub> | **58** | 174 | <sub>Taipei</sub> |
-| 854 | [Victor Tseng](https://github.com/Palatis) <sub>&#64;Palatis</sub> | **58** | 51 | <sub>Taipei, Republic of China</sub> |
-| 855 | [aevitas](https://github.com/aevitas) <sub>&#64;aevitas</sub> | **58** | 26 | <sub>Taipei, Taiwan</sub> |
-| 856 | [Charley Wu](https://github.com/akunzai) <sub>&#64;akunzai</sub> | **58** | 0 | <sub>Taipei,Taiwan</sub> |
-| 857 | [Jacob Chen](https://github.com/chenjr0719) <sub>&#64;chenjr0719</sub> | **58** | 0 | <sub>Taipei, Taiwan</sub> |
-| 858 | [JxCode](https://github.com/jxcodetw) <sub>&#64;jxcodetw</sub> | **58** | 0 | <sub>Taiwan, Taichung</sub> |
-| 859 | [永格天](https://github.com/we684123) <sub>&#64;we684123</sub> | **57** | 69 | <sub>Taiwan</sub> |
-| 860 | [Xuan](https://github.com/jason89521) <sub>&#64;jason89521</sub> | **57** | 0 | <sub>Taiwan</sub> |
-| 861 | [Yu-Che Tsai](https://github.com/Roytsai27) <sub>&#64;Roytsai27</sub> | **57** | 0 | <sub>Taipei</sub> |
-| 862 | [Tzeng Yuxio](https://github.com/tzengyuxio) <sub>&#64;tzengyuxio</sub> | **56** | 76 | <sub>Sanchong, New Taipei City</sub> |
-| 863 | [Hao Chen](https://github.com/azurechen) <sub>&#64;azurechen</sub> | **56** | 0 | <sub>Taipei, Taiwan</sub> |
-| 864 | [JunXiang](https://github.com/Lin-jun-xiang) <sub>&#64;Lin-jun-xiang</sub> | **55** | 31 | <sub>Taipei, Taiwan</sub> |
-| 865 | [Guan-Lin, Chen](https://github.com/zeroshine) <sub>&#64;zeroshine</sub> | **55** | 19 | <sub>Taipei,Taiwan</sub> |
-| 866 | [Mikhail Manturov](https://github.com/insolor) <sub>&#64;insolor</sub> | **55** | 0 | <sub>Taiwan, Taichung</sub> |
-| 867 | [Ryan Chu](https://github.com/jj811208) <sub>&#64;jj811208</sub> | **55** | 0 | <sub>Taiwan</sub> |
-| 868 | [Kun-Yi Li](https://github.com/LanKuDot) <sub>&#64;LanKuDot</sub> | **55** | 0 | <sub>Tainan, Taiwan</sub> |
-| 869 | [En-Ming Huang](https://github.com/samuel21119) <sub>&#64;samuel21119</sub> | **55** | 0 | <sub>Kaohsiung, Taiwan</sub> |
-| 870 | [CY Wang](https://github.com/JimCurryWang) <sub>&#64;JimCurryWang</sub> | **54** | 130 | <sub>Taiwan / Netherland</sub> |
-| 871 | [Chiao](https://github.com/itisjoe) <sub>&#64;itisjoe</sub> | **54** | 25 | <sub>Taiwan</sub> |
-| 872 | [Bosh Kuo](https://github.com/Bosh-Kuo) <sub>&#64;Bosh-Kuo</sub> | **54** | 0 | <sub>Taiwan</sub> |
-| 873 | [Ryan.Chou-ggl](https://github.com/hsuanyi-chou) <sub>&#64;hsuanyi-chou</sub> | **54** | 0 | <sub>Taiwan</sub> |
-| 874 | [Johnny](https://github.com/johnnywang1994) <sub>&#64;johnnywang1994</sub> | **54** | 0 | <sub>Taipei</sub> |
-| 875 | [Rumble Huang](https://github.com/khiav223577) <sub>&#64;khiav223577</sub> | **53** | 79 | <sub>Taiwan</sub> |
-| 876 | [Wang Yu](https://github.com/kevin861222) <sub>&#64;kevin861222</sub> | **53** | 38 | <sub>Taiwan, Hsinchu</sub> |
-| 877 | [Michael Chen](https://github.com/yuhua-chen) <sub>&#64;yuhua-chen</sub> | **53** | 25 | <sub>Taipei</sub> |
-| 878 | [Chia Xin Lin](https://github.com/chiaxin) <sub>&#64;chiaxin</sub> | **53** | 0 | <sub>Taipei, Taiwan</sub> |
-| 879 | [Edward Chiang](https://github.com/edwardinubuntu) <sub>&#64;edwardinubuntu</sub> | **53** | 0 | <sub>Taipei, Taiwan</sub> |
-| 880 | [Roya](https://github.com/awdr74100) <sub>&#64;awdr74100</sub> | **52** | 149 | <sub>Taiwan</sub> |
-| 881 | [Jaesung Choe](https://github.com/LifeBeyondExpectations) <sub>&#64;LifeBeyondExpectations</sub> | **52** | 12 | <sub>Taipei</sub> |
-| 882 | [aianlinb](https://github.com/aianlinb) <sub>&#64;aianlinb</sub> | **52** | 9 | <sub>Taiwan</sub> |
-| 883 | [Astolfo Proto](https://github.com/fortes1219) <sub>&#64;fortes1219</sub> | **52** | 0 | <sub>Taipei</sub> |
-| 884 | [Guilherme Henrique Galelli Christmann](https://github.com/guichristmann) <sub>&#64;guichristmann</sub> | **52** | 0 | <sub>Taiwan</sub> |
-| 885 | [osk2](https://github.com/osk2) <sub>&#64;osk2</sub> | **51** | 35 | <sub>Taiwan</sub> |
-| 886 | [canaria](https://github.com/canaria3406) <sub>&#64;canaria3406</sub> | **51** | 33 | <sub>Taiwan</sub> |
-| 887 | [Chun-Han, Hsiao](https://github.com/chhsiao90) <sub>&#64;chhsiao90</sub> | **51** | 23 | <sub>Taiwan</sub> |
-| 888 | [ABoyNameOrange](https://github.com/hankshyu) <sub>&#64;hankshyu</sub> | **51** | 16 | <sub>Hsinchu, Taiwan</sub> |
-| 889 | [野理](https://github.com/8bit2qubit) <sub>&#64;8bit2qubit</sub> | **51** | 9 | <sub>Taiwan</sub> |
-| 890 | [REIJI007](https://github.com/REIJI007) <sub>&#64;REIJI007</sub> | **51** | 5 | <sub>Taiwan</sub> |
-| 891 | [雲豹 ΦωΦ](https://github.com/Nebulosa-Cat) <sub>&#64;Nebulosa-Cat</sub> | **51** | 0 | <sub>Taiwan</sub> |
-| 892 | [Vladimir Gladkov](https://github.com/vovkos) <sub>&#64;vovkos</sub> | **51** | 0 | <sub>Moscow, Russia/Taipei, Taiwan</sub> |
-| 893 | [Steven Fong](https://github.com/roadmanfong) <sub>&#64;roadmanfong</sub> | **50** | 67 | <sub>Taipei</sub> |
-| 894 | [maou shonen(魔王少年)](https://github.com/maou-shonen) <sub>&#64;maou-shonen</sub> | **50** | 51 | <sub>Taiwan</sub> |
-| 895 | [Pin-Yen Huang](https://github.com/pm25) <sub>&#64;pm25</sub> | **50** | 40 | <sub>Taichung, Taiwan</sub> |
-| 896 | [Thomas Tsai](https://github.com/Thomas-Tsai) <sub>&#64;Thomas-Tsai</sub> | **50** | 31 | <sub>Taiwan</sub> |
-| 897 | [SD0](https://github.com/sd0xdev) <sub>&#64;sd0xdev</sub> | **50** | 30 | <sub>Taipei, Taiwan</sub> |
-| 898 | [duduru](https://github.com/hgalytoby) <sub>&#64;hgalytoby</sub> | **50** | 7 | <sub>Taiwan</sub> |
-| 899 | [Yi-Lun Wu](https://github.com/w86763777) <sub>&#64;w86763777</sub> | **50** | 7 | <sub>Hsinchu, Taiwan</sub> |
-| 900 | [Po-Yu Kao](https://github.com/pykao) <sub>&#64;pykao</sub> | **50** | 0 | <sub>New Taipei City, Taiwan</sub> |
-| 901 | [setsal Lan](https://github.com/setsal) <sub>&#64;setsal</sub> | **50** | 0 | <sub>Taiwan. Tainan</sub> |
-| 902 | [james&#95;lin](https://github.com/jneo8) <sub>&#64;jneo8</sub> | **49** | 162 | <sub>Taiwan</sub> |
-| 903 | [Yunchih Chen](https://github.com/yunchih) <sub>&#64;yunchih</sub> | **49** | 47 | <sub>Hsinchu , Taiwan</sub> |
-| 904 | [David Day](https://github.com/daviddaytw) <sub>&#64;daviddaytw</sub> | **49** | 21 | <sub>Taipei,Taiwan</sub> |
-| 905 | [Boya Chiou](https://github.com/boyac) <sub>&#64;boyac</sub> | **49** | 19 | <sub>Taipei, TAIWAN</sub> |
-| 906 | [Pin-Yi](https://github.com/880831ian) <sub>&#64;880831ian</sub> | **49** | 0 | <sub>Taiwan</sub> |
-| 907 | [ACh](https://github.com/ACh-K) <sub>&#64;ACh-K</sub> | **49** | 0 | <sub>Taiwan</sub> |
-| 908 | [HeyMrSalt](https://github.com/HeyMrSalt) <sub>&#64;HeyMrSalt</sub> | **49** | 0 | <sub>Taipei, Taiwan</sub> |
-| 909 | [Χηλή 🐾 Κέρβερος](https://github.com/KerberosClaw) <sub>&#64;KerberosClaw</sub> | **49** | 0 | <sub>Taiwan</sub> |
-| 910 | [Kuang-Cheng Chien](https://github.com/kcchien) <sub>&#64;kcchien</sub> | **48** | 145 | <sub>Taichung, Taiwan</sub> |
-| 911 | [Carl Huang](https://github.com/carlcarl) <sub>&#64;carlcarl</sub> | **48** | 91 | <sub>Taipei, Taiwan</sub> |
-| 912 | [搋兔 Tryto](https://github.com/huibizhang) <sub>&#64;huibizhang</sub> | **48** | 88 | <sub>Taiwan</sub> |
-| 913 | [Allen Cheng](https://github.com/sdlong) <sub>&#64;sdlong</sub> | **48** | 0 | <sub>Taipei, Taiwan</sub> |
-| 914 | [Yan-K](https://github.com/Yan-K) <sub>&#64;Yan-K</sub> | **48** | 0 | <sub>Taiwan</sub> |
-| 915 | [Yong-Yuan Chen](https://github.com/yoychen) <sub>&#64;yoychen</sub> | **47** | 86 | <sub>Taiwan</sub> |
-| 916 | [Died](https://github.com/died) <sub>&#64;died</sub> | **47** | 35 | <sub>Taipei, Taiwan</sub> |
-| 917 | [Falldog](https://github.com/Falldog) <sub>&#64;Falldog</sub> | **47** | 20 | <sub>Taiwan</sub> |
-| 918 | [Thomas Wang](https://github.com/1am9trash) <sub>&#64;1am9trash</sub> | **47** | 0 | <sub>Taiwan</sub> |
-| 919 | [wspsxing](https://github.com/biluohc) <sub>&#64;biluohc</sub> | **47** | 0 | <sub>Taipei</sub> |
-| 920 | [SecKit 3DP Design](https://github.com/SecKit) <sub>&#64;SecKit</sub> | **47** | 0 | <sub>Taipei</sub> |
-| 921 | [Kien Ngam^2](https://github.com/lmxxf) <sub>&#64;lmxxf</sub> | **46** | 91 | <sub>Taipei</sub> |
-| 922 | [MarTinX](https://github.com/martinx72) <sub>&#64;martinx72</sub> | **46** | 39 | <sub>Taiwan</sub> |
-| 923 | [Shih-Chin Weng](https://github.com/shihchinw) <sub>&#64;shihchinw</sub> | **46** | 19 | <sub>Taipei, Taiwan</sub> |
-| 924 | [James](https://github.com/jamessa) <sub>&#64;jamessa</sub> | **46** | 0 | <sub>Taiwan</sub> |
-| 925 | [Justin Ruan](https://github.com/Justin900429) <sub>&#64;Justin900429</sub> | **46** | 0 | <sub>Hsinchu, Taiwan</sub> |
-| 926 | [Mason](https://github.com/mason276752) <sub>&#64;mason276752</sub> | **45** | 127 | <sub>Taiwan</sub> |
-| 927 | [Michael](https://github.com/m24927605) <sub>&#64;m24927605</sub> | **45** | 93 | <sub>Taiwan,Taipei</sub> |
-| 928 | [Aristo Chen](https://github.com/AristoChen) <sub>&#64;AristoChen</sub> | **45** | 51 | <sub>Taipei, Taiwan</sub> |
-| 929 | [Che-Hsun Liu](https://github.com/chehsunliu) <sub>&#64;chehsunliu</sub> | **45** | 0 | <sub>Taipei, Taiwan</sub> |
-| 930 | [Jacob Mei](https://github.com/notoriouslab) <sub>&#64;notoriouslab</sub> | **45** | 0 | <sub>Taipei</sub> |
-| 931 | [Heng-Shiou Sheu](https://github.com/Heng-xiu) <sub>&#64;Heng-xiu</sub> | **44** | 208 | <sub>Taiwan</sub> |
-| 932 | [Hsien Wei](https://github.com/HsienW) <sub>&#64;HsienW</sub> | **44** | 112 | <sub>Taiwan</sub> |
-| 933 | [Alan Wang](https://github.com/alankrantas) <sub>&#64;alankrantas</sub> | **44** | 44 | <sub>Taipei, Taiwan</sub> |
-| 934 | [Isken Huang](https://github.com/IskenHuang) <sub>&#64;IskenHuang</sub> | **44** | 0 | <sub>Taiwan</sub> |
-| 935 | [suzuke](https://github.com/suzuke) <sub>&#64;suzuke</sub> | **44** | 0 | <sub>Taiwan</sub> |
-| 936 | [sao-coding](https://github.com/sao-coding) <sub>&#64;sao-coding</sub> | **43** | 85 | <sub>Taipei</sub> |
-| 937 | [Ryan Tsai](https://github.com/ryantsai) <sub>&#64;ryantsai</sub> | **43** | 76 | <sub>Taiwan</sub> |
-| 938 | [Alex.Hsieh](https://github.com/qwedsazxc78) <sub>&#64;qwedsazxc78</sub> | **43** | 52 | <sub>Taipei</sub> |
-| 939 | [Riddle](https://github.com/testwhat) <sub>&#64;testwhat</sub> | **43** | 16 | <sub>Taiwan</sub> |
-| 940 | [Bill chen](https://github.com/billchen198318) <sub>&#64;billchen198318</sub> | **43** | 10 | <sub>Taipei, Taoyuan, Taiwan, ROC</sub> |
-| 941 | [Rick](https://github.com/Ricks-Lab) <sub>&#64;Ricks-Lab</sub> | **43** | 10 | <sub>Taiwan</sub> |
-| 942 | [Sheng Wen Tsai](https://github.com/c1mone) <sub>&#64;c1mone</sub> | **43** | 6 | <sub>Tapei, Taiwan</sub> |
-| 943 | [Neuro Saki](https://github.com/NeuroSaki987) <sub>&#64;NeuroSaki987</sub> | **43** | 0 | <sub>Taiwan</sub> |
-| 944 | [棉被](https://github.com/QuiltMeow) <sub>&#64;QuiltMeow</sub> | **43** | 0 | <sub>臺灣</sub> |
-| 945 | [Legend Chen](https://github.com/s884812) <sub>&#64;s884812</sub> | **43** | 0 | <sub>Taipei, Taiwan</sub> |
-| 946 | [Laurent Cazanove](https://github.com/Strift) <sub>&#64;Strift</sub> | **43** | 0 | <sub>Taipei</sub> |
-| 947 | [Henry Chen](https://github.com/chenhunghan) <sub>&#64;chenhunghan</sub> | **42** | 116 | <sub>Taiwan</sub> |
-| 948 | [Yu Hsuan Yen](https://github.com/YenYuHsuan) <sub>&#64;YenYuHsuan</sub> | **42** | 24 | <sub>Taiwan</sub> |
-| 949 | [Brendon Hogger](https://github.com/brendonh) <sub>&#64;brendonh</sub> | **42** | 0 | <sub>Taipei, Taiwan</sub> |
-| 950 | [DreaM117er](https://github.com/DreaM117er) <sub>&#64;DreaM117er</sub> | **42** | 0 | <sub>Taiwan</sub> |
-| 951 | [Aleksandr Kunin](https://github.com/skyksandr) <sub>&#64;skyksandr</sub> | **42** | 0 | <sub>Taipei, Taiwan</sub> |
-| 952 | [Tang Lee](https://github.com/WeiTang114) <sub>&#64;WeiTang114</sub> | **42** | 0 | <sub>Taipei</sub> |
-| 953 | [yuecen](https://github.com/yuecen) <sub>&#64;yuecen</sub> | **42** | 0 | <sub>Taiwan</sub> |
-| 954 | [Yuan Chang](https://github.com/KmolYuan) <sub>&#64;KmolYuan</sub> | **41** | 70 | <sub>Taipei, Taiwan</sub> |
-| 955 | [Xaree Lee](https://github.com/xareelee) <sub>&#64;xareelee</sub> | **41** | 56 | <sub>Taiwan</sub> |
-| 956 | [Liang](https://github.com/lianghsun) <sub>&#64;lianghsun</sub> | **41** | 44 | <sub>Taiwan</sub> |
-| 957 | [徐灝](https://github.com/h30190) <sub>&#64;h30190</sub> | **41** | 43 | <sub>New Taipei City</sub> |
-| 958 | [Gipong](https://github.com/gipong) <sub>&#64;gipong</sub> | **41** | 35 | <sub>Taiwan</sub> |
-| 959 | [KinoLien](https://github.com/KinoLien) <sub>&#64;KinoLien</sub> | **41** | 17 | <sub>Taipei</sub> |
-| 960 | [David Peng](https://github.com/wd-David) <sub>&#64;wd-David</sub> | **41** | 11 | <sub>Taiwan</sub> |
-| 961 | [Kai Chun, Li](https://github.com/jason-li-831202) <sub>&#64;jason-li-831202</sub> | **41** | 7 | <sub>Taiwan</sub> |
-| 962 | [A-baoYang](https://github.com/A-baoYang) <sub>&#64;A-baoYang</sub> | **41** | 0 | <sub>Taiwan</sub> |
-| 963 | [Chung-Yu Chang](https://github.com/curist) <sub>&#64;curist</sub> | **41** | 0 | <sub>Taiwan</sub> |
-| 964 | [EnriqueSolarte](https://github.com/EnriqueSolarte) <sub>&#64;EnriqueSolarte</sub> | **41** | 0 | <sub>Taiwan</sub> |
-| 965 | [qtlinTW](https://github.com/pinetum) <sub>&#64;pinetum</sub> | **40** | 108 | <sub>Taipei</sub> |
-| 966 | [Jean Pan](https://github.com/jeanpan) <sub>&#64;jeanpan</sub> | **40** | 68 | <sub>Taiwan</sub> |
-| 967 | [Lu Shueh Chou](https://github.com/evan361425) <sub>&#64;evan361425</sub> | **40** | 67 | <sub>Taiwan</sub> |
-| 968 | [David Tai](https://github.com/didavid61202) <sub>&#64;didavid61202</sub> | **40** | 50 | <sub>Taiwan</sub> |
-| 969 | [pH](https://github.com/pH200) <sub>&#64;pH200</sub> | **40** | 45 | <sub>Taipei, Taiwan</sub> |
-| 970 | [hmes98318](https://github.com/hmes98318) <sub>&#64;hmes98318</sub> | **40** | 37 | <sub>Taiwan</sub> |
-| 971 | [Paul Chen](https://github.com/tsenghungchen) <sub>&#64;tsenghungchen</sub> | **40** | 11 | <sub>Taiwan</sub> |
-| 972 | [Chia-Wei Wang](https://github.com/GlacierW) <sub>&#64;GlacierW</sub> | **40** | 8 | <sub>Taiwan</sub> |
-| 973 | [hhchen1105](https://github.com/hhchen1105) <sub>&#64;hhchen1105</sub> | **40** | 0 | <sub>Taiwan</sub> |
-| 974 | [JoeAngel.tw](https://github.com/joeangel) <sub>&#64;joeangel</sub> | **40** | 0 | <sub>Taipei, Taiwan</sub> |
-| 975 | [Picker Weng](https://github.com/pickerweng) <sub>&#64;pickerweng</sub> | **40** | 0 | <sub>Taiwan</sub> |
-| 976 | [AndyAWD](https://github.com/AndyAWD) <sub>&#64;AndyAWD</sub> | **39** | 42 | <sub>Taiwan</sub> |
-| 977 | [Frank](https://github.com/haunchen) <sub>&#64;haunchen</sub> | **39** | 34 | <sub>Tainan, Taiwan</sub> |
-| 978 | [Jia-Ping Chu](https://github.com/jumpingchu) <sub>&#64;jumpingchu</sub> | **39** | 26 | <sub>Taiwan</sub> |
-| 979 | [Shawn](https://github.com/ShawnLin013) <sub>&#64;ShawnLin013</sub> | **39** | 5 | <sub>Taiwan</sub> |
-| 980 | [TedChen](https://github.com/tedchen0001) <sub>&#64;tedchen0001</sub> | **39** | 4 | <sub>Taiwan</sub> |
-| 981 | [Casper Lai](https://github.com/CasperLaiTW) <sub>&#64;CasperLaiTW</sub> | **39** | 0 | <sub>Taichung, Taiwan</sub> |
-| 982 | [DriftKingTW](https://github.com/DriftKingTW) <sub>&#64;DriftKingTW</sub> | **39** | 0 | <sub>Taiwan</sub> |
-| 983 | [Wolke](https://github.com/Wolke) <sub>&#64;Wolke</sub> | **39** | 0 | <sub>taiwan</sub> |
-| 984 | [Tommy Lin](https://github.com/tommy60703) <sub>&#64;tommy60703</sub> | **38** | 12 | <sub>Taipei, Taiwan</sub> |
-| 985 | [Wei Hong-Lin](https://github.com/IvanWei) <sub>&#64;IvanWei</sub> | **38** | 0 | <sub>Taiwan</sub> |
-| 986 | [LSChyi](https://github.com/LSChyi) <sub>&#64;LSChyi</sub> | **38** | 0 | <sub>Taiwan</sub> |
-| 987 | [DennySORA](https://github.com/DennySORA) <sub>&#64;DennySORA</sub> | **37** | 0 | <sub>Taiwan</sub> |
-| 988 | [dylandy.chang](https://github.com/dylandy) <sub>&#64;dylandy</sub> | **37** | 0 | <sub>Taiwan</sub> |
-| 989 | [OAwan](https://github.com/GeorgioWan) <sub>&#64;GeorgioWan</sub> | **37** | 0 | <sub>Taipei, Taiwan</sub> |
-| 990 | [王子瑋 (WANG TZU WEI)](https://github.com/JeffWang0325) <sub>&#64;JeffWang0325</sub> | **37** | 0 | <sub>Taipei</sub> |
-| 991 | [Henry Hu](https://github.com/ninedter) <sub>&#64;ninedter</sub> | **36** | 23 | <sub>Taipei, Taiwan</sub> |
-| 992 | [Carlos](https://github.com/echoulen) <sub>&#64;echoulen</sub> | **36** | 13 | <sub>Taipei, Taiwan</sub> |
-| 993 | [chunghe](https://github.com/chunghe) <sub>&#64;chunghe</sub> | **36** | 0 | <sub>Taipei</sub> |
-| 994 | [Elliot](https://github.com/ElliotCHEN37) <sub>&#64;ElliotCHEN37</sub> | **36** | 0 | <sub>Republic of China (Taiwan)</sub> |
-| 995 | [Garfield](https://github.com/myyang) <sub>&#64;myyang</sub> | **36** | 0 | <sub>Taiwan</sub> |
-| 996 | [SJ Chou](https://github.com/samejack) <sub>&#64;samejack</sub> | **36** | 0 | <sub>Taiwan Kaohsiung</sub> |
-| 997 | [caa1211](https://github.com/caa1211) <sub>&#64;caa1211</sub> | **35** | 163 | <sub>Taiwan</sub> |
-| 998 | [Chih-Fan Hsu](https://github.com/chihfanhsu) <sub>&#64;chihfanhsu</sub> | **35** | 9 | <sub>Taiwan</sub> |
-| 999 | [Derek](https://github.com/ComPDF-derek) <sub>&#64;ComPDF-derek</sub> | **35** | 0 | <sub>Tainan City, Taiwan</sub> |
-| 1000 | [Hui-Jun Chen](https://github.com/huijunchen9260) <sub>&#64;huijunchen9260</sub> | **35** | 0 | <sub>Hsinchu</sub> |
+| 819 | [陳羿豐 Yi-Feng Chen](https://github.com/stdio2016) <sub>&#64;stdio2016</sub> | **65** | 0 | <sub>Taiwan</sub> |
+| 820 | [Chih-Yang Li](https://github.com/taipingeric) <sub>&#64;taipingeric</sub> | **64** | 123 | <sub>Taipei</sub> |
+| 821 | [Domi](https://github.com/Domiii) <sub>&#64;Domiii</sub> | **64** | 80 | <sub>Taipei, Taiwan</sub> |
+| 822 | [AkilarLiao](https://github.com/AkilarLiao) <sub>&#64;AkilarLiao</sub> | **64** | 0 | <sub>Taiwan</sub> |
+| 823 | [Naga](https://github.com/NagaChiang) <sub>&#64;NagaChiang</sub> | **64** | 0 | <sub>Taiwan</sub> |
+| 824 | [Cychih](https://github.com/pi314) <sub>&#64;pi314</sub> | **64** | 0 | <sub>Taiwan, HsinChu</sub> |
+| 825 | [Don](https://github.com/slamdon) <sub>&#64;slamdon</sub> | **64** | 0 | <sub>Taiwan Tainan City</sub> |
+| 826 | [Green](https://github.com/greenchiu) <sub>&#64;greenchiu</sub> | **63** | 0 | <sub>Taiwan, Taipei</sub> |
+| 827 | [Hans](https://github.com/hans00) <sub>&#64;hans00</sub> | **63** | 0 | <sub>Taiwan</sub> |
+| 828 | [Howard Weng](https://github.com/howarder3) <sub>&#64;howarder3</sub> | **62** | 112 | <sub>Taipei</sub> |
+| 829 | [Hsiao-Ting Yu](https://github.com/littlebtc) <sub>&#64;littlebtc</sub> | **62** | 65 | <sub>Taichung, Taiwan</sub> |
+| 830 | [PeterLee](https://github.com/peterlee0127) <sub>&#64;peterlee0127</sub> | **62** | 61 | <sub>Taipei, Taiwan</sub> |
+| 831 | [Brandon](https://github.com/parkghost) <sub>&#64;parkghost</sub> | **62** | 56 | <sub>New Taipei City, Taiwan</sub> |
+| 832 | [Bo-Yu Chen](https://github.com/ChenPaulYu) <sub>&#64;ChenPaulYu</sub> | **62** | 32 | <sub>Taipei</sub> |
+| 833 | [hcjohn463](https://github.com/hcjohn463) <sub>&#64;hcjohn463</sub> | **62** | 23 | <sub>Taipei Taiwan</sub> |
+| 834 | [Yu-hsuan Yeh](https://github.com/yuhsuanyeh) <sub>&#64;yuhsuanyeh</sub> | **62** | 12 | <sub>Taiwan</sub> |
+| 835 | [taipeitechmmslab](https://github.com/taipeitechmmslab) <sub>&#64;taipeitechmmslab</sub> | **62** | 0 | <sub>Taiwan</sub> |
+| 836 | [Yao Hsiao](https://github.com/tomhsiao1260) <sub>&#64;tomhsiao1260</sub> | **62** | 0 | <sub>Taiwan</sub> |
+| 837 | [余小章](https://github.com/yaochangyu) <sub>&#64;yaochangyu</sub> | **62** | 0 | <sub>Taipei</sub> |
+| 838 | [Shiny](https://github.com/ruyaoyao) <sub>&#64;ruyaoyao</sub> | **61** | 205 | <sub>Taipei, Taiwan</sub> |
+| 839 | [Julian Shen](https://github.com/julianshen) <sub>&#64;julianshen</sub> | **61** | 166 | <sub>Taipei</sub> |
+| 840 | [hung anna](https://github.com/annahung31) <sub>&#64;annahung31</sub> | **61** | 79 | <sub>Taipei</sub> |
+| 841 | [Yu Lun Hsu](https://github.com/alan890104) <sub>&#64;alan890104</sub> | **61** | 0 | <sub>Taiwan</sub> |
+| 842 | [Calvert](https://github.com/calvertyang) <sub>&#64;calvertyang</sub> | **61** | 0 | <sub>Taipei, Taiwan</sub> |
+| 843 | [Kent Chen](https://github.com/chenkaie) <sub>&#64;chenkaie</sub> | **61** | 0 | <sub>Taipei, Taiwan</sub> |
+| 844 | [fboris](https://github.com/fboris) <sub>&#64;fboris</sub> | **60** | 73 | <sub>Taiwan</sub> |
+| 845 | [Y. S. Huang](https://github.com/tw-yshuang) <sub>&#64;tw-yshuang</sub> | **60** | 28 | <sub>Taipei, Taiwan</sub> |
+| 846 | [fallingCAT](https://github.com/fallingcat) <sub>&#64;fallingcat</sub> | **60** | 17 | <sub>Taiwan</sub> |
+| 847 | [Frank Su](https://github.com/jenhausu) <sub>&#64;jenhausu</sub> | **60** | 0 | <sub>Taipei, Taiwan</sub> |
+| 848 | [Ivan Yang](https://github.com/rifleak74) <sub>&#64;rifleak74</sub> | **60** | 0 | <sub>Taiwan</sub> |
+| 849 | [mission.liao](https://github.com/mission-liao) <sub>&#64;mission-liao</sub> | **59** | 27 | <sub>Taipei, Taiwan</sub> |
+| 850 | [Jacky Hu](https://github.com/flameddd) <sub>&#64;flameddd</sub> | **59** | 0 | <sub>Taipei, Taiwan</sub> |
+| 851 | [Heng-Yi Wu](https://github.com/henry40408) <sub>&#64;henry40408</sub> | **59** | 0 | <sub>Taipei, Taiwan</sub> |
+| 852 | [Gary Ching-Pang Lin](https://github.com/lcp) <sub>&#64;lcp</sub> | **59** | 0 | <sub>Taiwan, Taipei</sub> |
+| 853 | [YU-YEN HSU](https://github.com/sabpprook) <sub>&#64;sabpprook</sub> | **59** | 0 | <sub>Taiwan</sub> |
+| 854 | [Shin-Cheng Mu](https://github.com/scmu) <sub>&#64;scmu</sub> | **59** | 0 | <sub>Taiwan</sub> |
+| 855 | [Yaaan](https://github.com/skyyen999) <sub>&#64;skyyen999</sub> | **59** | 0 | <sub>Taipei, Taiwan</sub> |
+| 856 | [Donma Hsu](https://github.com/donma) <sub>&#64;donma</sub> | **58** | 174 | <sub>Taipei</sub> |
+| 857 | [Victor Tseng](https://github.com/Palatis) <sub>&#64;Palatis</sub> | **58** | 51 | <sub>Taipei, Republic of China</sub> |
+| 858 | [aevitas](https://github.com/aevitas) <sub>&#64;aevitas</sub> | **58** | 26 | <sub>Taipei, Taiwan</sub> |
+| 859 | [Charley Wu](https://github.com/akunzai) <sub>&#64;akunzai</sub> | **58** | 0 | <sub>Taipei,Taiwan</sub> |
+| 860 | [Jacob Chen](https://github.com/chenjr0719) <sub>&#64;chenjr0719</sub> | **58** | 0 | <sub>Taipei, Taiwan</sub> |
+| 861 | [JxCode](https://github.com/jxcodetw) <sub>&#64;jxcodetw</sub> | **58** | 0 | <sub>Taiwan, Taichung</sub> |
+| 862 | [永格天](https://github.com/we684123) <sub>&#64;we684123</sub> | **57** | 69 | <sub>Taiwan</sub> |
+| 863 | [Tim Wu](https://github.com/exeex) <sub>&#64;exeex</sub> | **57** | 0 | <sub>Hsichu, Taiwan, Asia</sub> |
+| 864 | [Xuan](https://github.com/jason89521) <sub>&#64;jason89521</sub> | **57** | 0 | <sub>Taiwan</sub> |
+| 865 | [Yu-Che Tsai](https://github.com/Roytsai27) <sub>&#64;Roytsai27</sub> | **57** | 0 | <sub>Taipei</sub> |
+| 866 | [Tzeng Yuxio](https://github.com/tzengyuxio) <sub>&#64;tzengyuxio</sub> | **56** | 76 | <sub>Sanchong, New Taipei City</sub> |
+| 867 | [Hao Chen](https://github.com/azurechen) <sub>&#64;azurechen</sub> | **56** | 47 | <sub>Taipei, Taiwan</sub> |
+| 868 | [JunXiang](https://github.com/Lin-jun-xiang) <sub>&#64;Lin-jun-xiang</sub> | **55** | 31 | <sub>Taipei, Taiwan</sub> |
+| 869 | [Guan-Lin, Chen](https://github.com/zeroshine) <sub>&#64;zeroshine</sub> | **55** | 19 | <sub>Taipei,Taiwan</sub> |
+| 870 | [Mikhail Manturov](https://github.com/insolor) <sub>&#64;insolor</sub> | **55** | 0 | <sub>Taiwan, Taichung</sub> |
+| 871 | [Ryan Chu](https://github.com/jj811208) <sub>&#64;jj811208</sub> | **55** | 0 | <sub>Taiwan</sub> |
+| 872 | [Kun-Yi Li](https://github.com/LanKuDot) <sub>&#64;LanKuDot</sub> | **55** | 0 | <sub>Tainan, Taiwan</sub> |
+| 873 | [En-Ming Huang](https://github.com/samuel21119) <sub>&#64;samuel21119</sub> | **55** | 0 | <sub>Kaohsiung, Taiwan</sub> |
+| 874 | [CY Wang](https://github.com/JimCurryWang) <sub>&#64;JimCurryWang</sub> | **54** | 130 | <sub>Taiwan / Netherland</sub> |
+| 875 | [Chiao](https://github.com/itisjoe) <sub>&#64;itisjoe</sub> | **54** | 25 | <sub>Taiwan</sub> |
+| 876 | [Bosh Kuo](https://github.com/Bosh-Kuo) <sub>&#64;Bosh-Kuo</sub> | **54** | 0 | <sub>Taiwan</sub> |
+| 877 | [Ryan.Chou-ggl](https://github.com/hsuanyi-chou) <sub>&#64;hsuanyi-chou</sub> | **54** | 0 | <sub>Taiwan</sub> |
+| 878 | [Johnny](https://github.com/johnnywang1994) <sub>&#64;johnnywang1994</sub> | **54** | 0 | <sub>Taipei</sub> |
+| 879 | [Rumble Huang](https://github.com/khiav223577) <sub>&#64;khiav223577</sub> | **53** | 79 | <sub>Taiwan</sub> |
+| 880 | [Wang Yu](https://github.com/kevin861222) <sub>&#64;kevin861222</sub> | **53** | 38 | <sub>Taiwan, Hsinchu</sub> |
+| 881 | [Michael Chen](https://github.com/yuhua-chen) <sub>&#64;yuhua-chen</sub> | **53** | 25 | <sub>Taipei</sub> |
+| 882 | [Chia Xin Lin](https://github.com/chiaxin) <sub>&#64;chiaxin</sub> | **53** | 0 | <sub>Taipei, Taiwan</sub> |
+| 883 | [Edward Chiang](https://github.com/edwardinubuntu) <sub>&#64;edwardinubuntu</sub> | **53** | 0 | <sub>Taipei, Taiwan</sub> |
+| 884 | [Roya](https://github.com/awdr74100) <sub>&#64;awdr74100</sub> | **52** | 149 | <sub>Taiwan</sub> |
+| 885 | [Jaesung Choe](https://github.com/LifeBeyondExpectations) <sub>&#64;LifeBeyondExpectations</sub> | **52** | 12 | <sub>Taipei</sub> |
+| 886 | [aianlinb](https://github.com/aianlinb) <sub>&#64;aianlinb</sub> | **52** | 9 | <sub>Taiwan</sub> |
+| 887 | [Astolfo Proto](https://github.com/fortes1219) <sub>&#64;fortes1219</sub> | **52** | 0 | <sub>Taipei</sub> |
+| 888 | [Guilherme Henrique Galelli Christmann](https://github.com/guichristmann) <sub>&#64;guichristmann</sub> | **52** | 0 | <sub>Taiwan</sub> |
+| 889 | [osk2](https://github.com/osk2) <sub>&#64;osk2</sub> | **51** | 35 | <sub>Taiwan</sub> |
+| 890 | [canaria](https://github.com/canaria3406) <sub>&#64;canaria3406</sub> | **51** | 33 | <sub>Taiwan</sub> |
+| 891 | [Chun-Han, Hsiao](https://github.com/chhsiao90) <sub>&#64;chhsiao90</sub> | **51** | 23 | <sub>Taiwan</sub> |
+| 892 | [ABoyNameOrange](https://github.com/hankshyu) <sub>&#64;hankshyu</sub> | **51** | 16 | <sub>Hsinchu, Taiwan</sub> |
+| 893 | [野理](https://github.com/8bit2qubit) <sub>&#64;8bit2qubit</sub> | **51** | 9 | <sub>Taiwan</sub> |
+| 894 | [REIJI007](https://github.com/REIJI007) <sub>&#64;REIJI007</sub> | **51** | 5 | <sub>Taiwan</sub> |
+| 895 | [雲豹 ΦωΦ](https://github.com/Nebulosa-Cat) <sub>&#64;Nebulosa-Cat</sub> | **51** | 0 | <sub>Taiwan</sub> |
+| 896 | [Vladimir Gladkov](https://github.com/vovkos) <sub>&#64;vovkos</sub> | **51** | 0 | <sub>Moscow, Russia/Taipei, Taiwan</sub> |
+| 897 | [Steven Fong](https://github.com/roadmanfong) <sub>&#64;roadmanfong</sub> | **50** | 67 | <sub>Taipei</sub> |
+| 898 | [maou shonen(魔王少年)](https://github.com/maou-shonen) <sub>&#64;maou-shonen</sub> | **50** | 51 | <sub>Taiwan</sub> |
+| 899 | [Pin-Yen Huang](https://github.com/pm25) <sub>&#64;pm25</sub> | **50** | 40 | <sub>Taichung, Taiwan</sub> |
+| 900 | [Thomas Tsai](https://github.com/Thomas-Tsai) <sub>&#64;Thomas-Tsai</sub> | **50** | 31 | <sub>Taiwan</sub> |
+| 901 | [SD0](https://github.com/sd0xdev) <sub>&#64;sd0xdev</sub> | **50** | 30 | <sub>Taipei, Taiwan</sub> |
+| 902 | [Po-Yu Kao](https://github.com/pykao) <sub>&#64;pykao</sub> | **50** | 29 | <sub>New Taipei City, Taiwan</sub> |
+| 903 | [duduru](https://github.com/hgalytoby) <sub>&#64;hgalytoby</sub> | **50** | 7 | <sub>Taiwan</sub> |
+| 904 | [Yi-Lun Wu](https://github.com/w86763777) <sub>&#64;w86763777</sub> | **50** | 7 | <sub>Hsinchu, Taiwan</sub> |
+| 905 | [setsal Lan](https://github.com/setsal) <sub>&#64;setsal</sub> | **50** | 0 | <sub>Taiwan. Tainan</sub> |
+| 906 | [james&#95;lin](https://github.com/jneo8) <sub>&#64;jneo8</sub> | **49** | 162 | <sub>Taiwan</sub> |
+| 907 | [Yunchih Chen](https://github.com/yunchih) <sub>&#64;yunchih</sub> | **49** | 47 | <sub>Hsinchu , Taiwan</sub> |
+| 908 | [David Day](https://github.com/daviddaytw) <sub>&#64;daviddaytw</sub> | **49** | 21 | <sub>Taipei,Taiwan</sub> |
+| 909 | [Boya Chiou](https://github.com/boyac) <sub>&#64;boyac</sub> | **49** | 19 | <sub>Taipei, TAIWAN</sub> |
+| 910 | [Pin-Yi](https://github.com/880831ian) <sub>&#64;880831ian</sub> | **49** | 0 | <sub>Taiwan</sub> |
+| 911 | [ACh](https://github.com/ACh-K) <sub>&#64;ACh-K</sub> | **49** | 0 | <sub>Taiwan</sub> |
+| 912 | [HeyMrSalt](https://github.com/HeyMrSalt) <sub>&#64;HeyMrSalt</sub> | **49** | 0 | <sub>Taipei, Taiwan</sub> |
+| 913 | [Χηλή 🐾 Κέρβερος](https://github.com/KerberosClaw) <sub>&#64;KerberosClaw</sub> | **49** | 0 | <sub>Taiwan</sub> |
+| 914 | [Kuang-Cheng Chien](https://github.com/kcchien) <sub>&#64;kcchien</sub> | **48** | 145 | <sub>Taichung, Taiwan</sub> |
+| 915 | [Carl Huang](https://github.com/carlcarl) <sub>&#64;carlcarl</sub> | **48** | 91 | <sub>Taipei, Taiwan</sub> |
+| 916 | [搋兔 Tryto](https://github.com/huibizhang) <sub>&#64;huibizhang</sub> | **48** | 88 | <sub>Taiwan</sub> |
+| 917 | [Allen Cheng](https://github.com/sdlong) <sub>&#64;sdlong</sub> | **48** | 0 | <sub>Taipei, Taiwan</sub> |
+| 918 | [Yan-K](https://github.com/Yan-K) <sub>&#64;Yan-K</sub> | **48** | 0 | <sub>Taiwan</sub> |
+| 919 | [Yong-Yuan Chen](https://github.com/yoychen) <sub>&#64;yoychen</sub> | **47** | 86 | <sub>Taiwan</sub> |
+| 920 | [Died](https://github.com/died) <sub>&#64;died</sub> | **47** | 35 | <sub>Taipei, Taiwan</sub> |
+| 921 | [Falldog](https://github.com/Falldog) <sub>&#64;Falldog</sub> | **47** | 20 | <sub>Taiwan</sub> |
+| 922 | [Thomas Wang](https://github.com/1am9trash) <sub>&#64;1am9trash</sub> | **47** | 0 | <sub>Taiwan</sub> |
+| 923 | [wspsxing](https://github.com/biluohc) <sub>&#64;biluohc</sub> | **47** | 0 | <sub>Taipei</sub> |
+| 924 | [SecKit 3DP Design](https://github.com/SecKit) <sub>&#64;SecKit</sub> | **47** | 0 | <sub>Taipei</sub> |
+| 925 | [Kien Ngam^2](https://github.com/lmxxf) <sub>&#64;lmxxf</sub> | **46** | 91 | <sub>Taipei</sub> |
+| 926 | [MarTinX](https://github.com/martinx72) <sub>&#64;martinx72</sub> | **46** | 39 | <sub>Taiwan</sub> |
+| 927 | [Shih-Chin Weng](https://github.com/shihchinw) <sub>&#64;shihchinw</sub> | **46** | 19 | <sub>Taipei, Taiwan</sub> |
+| 928 | [James](https://github.com/jamessa) <sub>&#64;jamessa</sub> | **46** | 0 | <sub>Taiwan</sub> |
+| 929 | [Justin Ruan](https://github.com/Justin900429) <sub>&#64;Justin900429</sub> | **46** | 0 | <sub>Hsinchu, Taiwan</sub> |
+| 930 | [Mason](https://github.com/mason276752) <sub>&#64;mason276752</sub> | **45** | 127 | <sub>Taiwan</sub> |
+| 931 | [Michael](https://github.com/m24927605) <sub>&#64;m24927605</sub> | **45** | 93 | <sub>Taiwan,Taipei</sub> |
+| 932 | [Aristo Chen](https://github.com/AristoChen) <sub>&#64;AristoChen</sub> | **45** | 51 | <sub>Taipei, Taiwan</sub> |
+| 933 | [Che-Hsun Liu](https://github.com/chehsunliu) <sub>&#64;chehsunliu</sub> | **45** | 0 | <sub>Taipei, Taiwan</sub> |
+| 934 | [Jacob Mei](https://github.com/notoriouslab) <sub>&#64;notoriouslab</sub> | **45** | 0 | <sub>Taipei</sub> |
+| 935 | [Heng-Shiou Sheu](https://github.com/Heng-xiu) <sub>&#64;Heng-xiu</sub> | **44** | 208 | <sub>Taiwan</sub> |
+| 936 | [Hsien Wei](https://github.com/HsienW) <sub>&#64;HsienW</sub> | **44** | 112 | <sub>Taiwan</sub> |
+| 937 | [Alan Wang](https://github.com/alankrantas) <sub>&#64;alankrantas</sub> | **44** | 44 | <sub>Taipei, Taiwan</sub> |
+| 938 | [Isken Huang](https://github.com/IskenHuang) <sub>&#64;IskenHuang</sub> | **44** | 0 | <sub>Taiwan</sub> |
+| 939 | [suzuke](https://github.com/suzuke) <sub>&#64;suzuke</sub> | **44** | 0 | <sub>Taiwan</sub> |
+| 940 | [sao-coding](https://github.com/sao-coding) <sub>&#64;sao-coding</sub> | **43** | 85 | <sub>Taipei</sub> |
+| 941 | [Ryan Tsai](https://github.com/ryantsai) <sub>&#64;ryantsai</sub> | **43** | 76 | <sub>Taiwan</sub> |
+| 942 | [Alex.Hsieh](https://github.com/qwedsazxc78) <sub>&#64;qwedsazxc78</sub> | **43** | 52 | <sub>Taipei</sub> |
+| 943 | [Riddle](https://github.com/testwhat) <sub>&#64;testwhat</sub> | **43** | 16 | <sub>Taiwan</sub> |
+| 944 | [Bill chen](https://github.com/billchen198318) <sub>&#64;billchen198318</sub> | **43** | 10 | <sub>Taipei, Taoyuan, Taiwan, ROC</sub> |
+| 945 | [Rick](https://github.com/Ricks-Lab) <sub>&#64;Ricks-Lab</sub> | **43** | 10 | <sub>Taiwan</sub> |
+| 946 | [Sheng Wen Tsai](https://github.com/c1mone) <sub>&#64;c1mone</sub> | **43** | 6 | <sub>Tapei, Taiwan</sub> |
+| 947 | [Neuro Saki](https://github.com/NeuroSaki987) <sub>&#64;NeuroSaki987</sub> | **43** | 0 | <sub>Taiwan</sub> |
+| 948 | [棉被](https://github.com/QuiltMeow) <sub>&#64;QuiltMeow</sub> | **43** | 0 | <sub>臺灣</sub> |
+| 949 | [Legend Chen](https://github.com/s884812) <sub>&#64;s884812</sub> | **43** | 0 | <sub>Taipei, Taiwan</sub> |
+| 950 | [Laurent Cazanove](https://github.com/Strift) <sub>&#64;Strift</sub> | **43** | 0 | <sub>Taipei</sub> |
+| 951 | [Henry Chen](https://github.com/chenhunghan) <sub>&#64;chenhunghan</sub> | **42** | 116 | <sub>Taiwan</sub> |
+| 952 | [Yu Hsuan Yen](https://github.com/YenYuHsuan) <sub>&#64;YenYuHsuan</sub> | **42** | 24 | <sub>Taiwan</sub> |
+| 953 | [Brendon Hogger](https://github.com/brendonh) <sub>&#64;brendonh</sub> | **42** | 0 | <sub>Taipei, Taiwan</sub> |
+| 954 | [DreaM117er](https://github.com/DreaM117er) <sub>&#64;DreaM117er</sub> | **42** | 0 | <sub>Taiwan</sub> |
+| 955 | [Aleksandr Kunin](https://github.com/skyksandr) <sub>&#64;skyksandr</sub> | **42** | 0 | <sub>Taipei, Taiwan</sub> |
+| 956 | [Tang Lee](https://github.com/WeiTang114) <sub>&#64;WeiTang114</sub> | **42** | 0 | <sub>Taipei</sub> |
+| 957 | [yuecen](https://github.com/yuecen) <sub>&#64;yuecen</sub> | **42** | 0 | <sub>Taiwan</sub> |
+| 958 | [Yuan Chang](https://github.com/KmolYuan) <sub>&#64;KmolYuan</sub> | **41** | 70 | <sub>Taipei, Taiwan</sub> |
+| 959 | [Xaree Lee](https://github.com/xareelee) <sub>&#64;xareelee</sub> | **41** | 56 | <sub>Taiwan</sub> |
+| 960 | [Liang](https://github.com/lianghsun) <sub>&#64;lianghsun</sub> | **41** | 44 | <sub>Taiwan</sub> |
+| 961 | [徐灝](https://github.com/h30190) <sub>&#64;h30190</sub> | **41** | 43 | <sub>New Taipei City</sub> |
+| 962 | [Gipong](https://github.com/gipong) <sub>&#64;gipong</sub> | **41** | 35 | <sub>Taiwan</sub> |
+| 963 | [KinoLien](https://github.com/KinoLien) <sub>&#64;KinoLien</sub> | **41** | 17 | <sub>Taipei</sub> |
+| 964 | [David Peng](https://github.com/wd-David) <sub>&#64;wd-David</sub> | **41** | 11 | <sub>Taiwan</sub> |
+| 965 | [Kai Chun, Li](https://github.com/jason-li-831202) <sub>&#64;jason-li-831202</sub> | **41** | 7 | <sub>Taiwan</sub> |
+| 966 | [A-baoYang](https://github.com/A-baoYang) <sub>&#64;A-baoYang</sub> | **41** | 0 | <sub>Taiwan</sub> |
+| 967 | [Chung-Yu Chang](https://github.com/curist) <sub>&#64;curist</sub> | **41** | 0 | <sub>Taiwan</sub> |
+| 968 | [EnriqueSolarte](https://github.com/EnriqueSolarte) <sub>&#64;EnriqueSolarte</sub> | **41** | 0 | <sub>Taiwan</sub> |
+| 969 | [qtlinTW](https://github.com/pinetum) <sub>&#64;pinetum</sub> | **40** | 108 | <sub>Taipei</sub> |
+| 970 | [Jean Pan](https://github.com/jeanpan) <sub>&#64;jeanpan</sub> | **40** | 68 | <sub>Taiwan</sub> |
+| 971 | [Lu Shueh Chou](https://github.com/evan361425) <sub>&#64;evan361425</sub> | **40** | 67 | <sub>Taiwan</sub> |
+| 972 | [David Tai](https://github.com/didavid61202) <sub>&#64;didavid61202</sub> | **40** | 50 | <sub>Taiwan</sub> |
+| 973 | [pH](https://github.com/pH200) <sub>&#64;pH200</sub> | **40** | 45 | <sub>Taipei, Taiwan</sub> |
+| 974 | [hmes98318](https://github.com/hmes98318) <sub>&#64;hmes98318</sub> | **40** | 37 | <sub>Taiwan</sub> |
+| 975 | [Paul Chen](https://github.com/tsenghungchen) <sub>&#64;tsenghungchen</sub> | **40** | 11 | <sub>Taiwan</sub> |
+| 976 | [Chia-Wei Wang](https://github.com/GlacierW) <sub>&#64;GlacierW</sub> | **40** | 8 | <sub>Taiwan</sub> |
+| 977 | [hhchen1105](https://github.com/hhchen1105) <sub>&#64;hhchen1105</sub> | **40** | 0 | <sub>Taiwan</sub> |
+| 978 | [JoeAngel.tw](https://github.com/joeangel) <sub>&#64;joeangel</sub> | **40** | 0 | <sub>Taipei, Taiwan</sub> |
+| 979 | [Picker Weng](https://github.com/pickerweng) <sub>&#64;pickerweng</sub> | **40** | 0 | <sub>Taiwan</sub> |
+| 980 | [AndyAWD](https://github.com/AndyAWD) <sub>&#64;AndyAWD</sub> | **39** | 42 | <sub>Taiwan</sub> |
+| 981 | [Frank](https://github.com/haunchen) <sub>&#64;haunchen</sub> | **39** | 34 | <sub>Tainan, Taiwan</sub> |
+| 982 | [Jia-Ping Chu](https://github.com/jumpingchu) <sub>&#64;jumpingchu</sub> | **39** | 26 | <sub>Taiwan</sub> |
+| 983 | [Shawn](https://github.com/ShawnLin013) <sub>&#64;ShawnLin013</sub> | **39** | 5 | <sub>Taiwan</sub> |
+| 984 | [TedChen](https://github.com/tedchen0001) <sub>&#64;tedchen0001</sub> | **39** | 4 | <sub>Taiwan</sub> |
+| 985 | [Casper Lai](https://github.com/CasperLaiTW) <sub>&#64;CasperLaiTW</sub> | **39** | 0 | <sub>Taichung, Taiwan</sub> |
+| 986 | [DriftKingTW](https://github.com/DriftKingTW) <sub>&#64;DriftKingTW</sub> | **39** | 0 | <sub>Taiwan</sub> |
+| 987 | [Wolke](https://github.com/Wolke) <sub>&#64;Wolke</sub> | **39** | 0 | <sub>taiwan</sub> |
+| 988 | [Tommy Lin](https://github.com/tommy60703) <sub>&#64;tommy60703</sub> | **38** | 12 | <sub>Taipei, Taiwan</sub> |
+| 989 | [Wei Hong-Lin](https://github.com/IvanWei) <sub>&#64;IvanWei</sub> | **38** | 0 | <sub>Taiwan</sub> |
+| 990 | [LSChyi](https://github.com/LSChyi) <sub>&#64;LSChyi</sub> | **38** | 0 | <sub>Taiwan</sub> |
+| 991 | [DennySORA](https://github.com/DennySORA) <sub>&#64;DennySORA</sub> | **37** | 7 | <sub>Taiwan</sub> |
+| 992 | [dylandy.chang](https://github.com/dylandy) <sub>&#64;dylandy</sub> | **37** | 0 | <sub>Taiwan</sub> |
+| 993 | [OAwan](https://github.com/GeorgioWan) <sub>&#64;GeorgioWan</sub> | **37** | 0 | <sub>Taipei, Taiwan</sub> |
+| 994 | [王子瑋 (WANG TZU WEI)](https://github.com/JeffWang0325) <sub>&#64;JeffWang0325</sub> | **37** | 0 | <sub>Taipei</sub> |
+| 995 | [SJ Chou](https://github.com/samejack) <sub>&#64;samejack</sub> | **36** | 71 | <sub>Taiwan Kaohsiung</sub> |
+| 996 | [Garfield](https://github.com/myyang) <sub>&#64;myyang</sub> | **36** | 38 | <sub>Taiwan</sub> |
+| 997 | [Henry Hu](https://github.com/ninedter) <sub>&#64;ninedter</sub> | **36** | 23 | <sub>Taipei, Taiwan</sub> |
+| 998 | [Carlos](https://github.com/echoulen) <sub>&#64;echoulen</sub> | **36** | 13 | <sub>Taipei, Taiwan</sub> |
+| 999 | [chunghe](https://github.com/chunghe) <sub>&#64;chunghe</sub> | **36** | 0 | <sub>Taipei</sub> |
+| 1000 | [Elliot](https://github.com/ElliotCHEN37) <sub>&#64;ElliotCHEN37</sub> | **36** | 0 | <sub>Republic of China (Taiwan)</sub> |
 
 </details>
 
@@ -1666,8 +1666,8 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Taipei | 354 | ████████ | #5 <a href="https://github.com/doggy8088">&#64;doggy8088</a> |
-| Hsinchu | 27 | ▋ | #4 <a href="https://github.com/appleboy">&#64;appleboy</a> |
+| Taipei | 355 | ████████ | #5 <a href="https://github.com/doggy8088">&#64;doggy8088</a> |
+| Hsinchu | 26 | ▋ | #4 <a href="https://github.com/appleboy">&#64;appleboy</a> |
 | Kaohsiung | 15 | ▍ | #31 <a href="https://github.com/JustinSDK">&#64;JustinSDK</a> |
 | Taichung | 14 | ▍ | #20 <a href="https://github.com/hoochanlon">&#64;hoochanlon</a> |
 | Taipei City | 11 | ▎ | #6 <a href="https://github.com/jserv">&#64;jserv</a> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,409 attributed developers are tracked; the cutoff is 35 followers.
+- Organizations are excluded. 1,397 attributed developers are tracked; the cutoff is 36 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

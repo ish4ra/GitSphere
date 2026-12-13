@@ -44,11 +44,11 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/Noro18"><img src="https://avatars.githubusercontent.com/u/162452103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noro18"><b>Ezequiel Vieira Gonzaga Macedo</b></a><br><sub>&#64;Noro18 · 35 followers</sub></td>
-<td align="right"><b>1,566</b></td>
-<td align="right">1,159</td>
+<td><a href="https://github.com/Noro18"><img src="https://avatars.githubusercontent.com/u/162452103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noro18"><b>Ezequiel Vieira Gonzaga Macedo</b></a><br><sub>&#64;Noro18 · 34 followers</sub></td>
+<td align="right"><b>1,568</b></td>
+<td align="right">1,160</td>
 <td align="right">173</td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td align="right">126</td>
 </tr>
 <tr>
@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/sergiojosevalente"><img src="https://avatars.githubusercontent.com/u/74915846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiojosevalente"><b>Sergio Jose Valente Da Cruz</b></a><br><sub>&#64;sergiojosevalente · 14 followers</sub></td>
+<td><a href="https://github.com/sergiojosevalente"><img src="https://avatars.githubusercontent.com/u/74915846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiojosevalente"><b>Sergio Jose Valente Da Cruz</b></a><br><sub>&#64;sergiojosevalente · 13 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -639,7 +639,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Roberto Nunes](https://github.com/Akokonunes) <sub>&#64;Akokonunes</sub> | **570** | #1 |
 | 🥈 | [Brigida de Carvalho Carmo](https://github.com/abindacarmo) <sub>&#64;abindacarmo</sub> | **86** | #5 |
-| 🥉 | [Ezequiel Vieira Gonzaga Macedo](https://github.com/Noro18) <sub>&#64;Noro18</sub> | **63** | #3 |
+| 🥉 | [Ezequiel Vieira Gonzaga Macedo](https://github.com/Noro18) <sub>&#64;Noro18</sub> | **64** | #3 |
 | 4 | [Joshua Brooks](https://github.com/joshbrooks) <sub>&#64;joshbrooks</sub> | **13** | #4 |
 | 5 | [Noe Ferreira](https://github.com/codeferrel) <sub>&#64;codeferrel</sub> | **1** | #7 |
 

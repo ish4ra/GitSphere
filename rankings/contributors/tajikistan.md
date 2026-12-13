@@ -71,6 +71,15 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/komilovsg"><img src="https://avatars.githubusercontent.com/u/130964745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/komilovsg"><b>Shakhron Komilov</b></a><br><sub>&#64;komilovsg · 12 followers</sub></td>
+<td align="right"><b>799</b></td>
+<td align="right">648</td>
+<td align="right">108</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/UMARJO9"><img src="https://avatars.githubusercontent.com/u/147089850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UMARJO9"><b>Умарджон Нурмадов</b></a><br><sub>&#64;UMARJO9 · 14 followers</sub></td>
 <td align="right"><b>783</b></td>
 <td align="right">763</td>
@@ -79,20 +88,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/bezhan2009"><img src="https://avatars.githubusercontent.com/u/157696306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bezhan2009"><b>Karimov Bezhan</b></a><br><sub>&#64;bezhan2009 · 27 followers</sub></td>
 <td align="right"><b>733</b></td>
 <td align="right">727</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/komilovsg"><img src="https://avatars.githubusercontent.com/u/130964745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/komilovsg"><b>Shakhron Komilov</b></a><br><sub>&#64;komilovsg · 12 followers</sub></td>
-<td align="right"><b>717</b></td>
-<td align="right">611</td>
-<td align="right">68</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -965,7 +965,7 @@
 | 🥇 | [Абдураҳмонов Хайём Орифхуҷаевич](https://github.com/Khayom1) <sub>&#64;Khayom1</sub> | **186** | #1 |
 | 🥈 | [Ahmad](https://github.com/Dodikhudoev-Ahmad) <sub>&#64;Dodikhudoev-Ahmad</sub> | **144** | #12 |
 | 🥉 | [Shekhov Ismoil](https://github.com/veyxov) <sub>&#64;veyxov</sub> | **135** | #2 |
-| 4 | [Shakhron Komilov](https://github.com/komilovsg) <sub>&#64;komilovsg</sub> | **68** | #8 |
+| 4 | [Shakhron Komilov](https://github.com/komilovsg) <sub>&#64;komilovsg</sub> | **108** | #6 |
 | 5 | [Ismoil](https://github.com/flutter-dev7) <sub>&#64;flutter-dev7</sub> | **65** | #10 |
 | 6 | [Orasta Mirdadoeva](https://github.com/mirora95) <sub>&#64;mirora95</sub> | **63** | #18 |
 | 7 | [Абубакр Акрамов](https://github.com/abushShooh) <sub>&#64;abushShooh</sub> | **36** | #14 |

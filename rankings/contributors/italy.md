@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/mudler"><img src="https://avatars.githubusercontent.com/u/2420543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mudler"><b>Ettore Di Giacinto</b></a><br><sub>&#64;mudler · 2,670 followers</sub></td>
+<td><a href="https://github.com/mudler"><img src="https://avatars.githubusercontent.com/u/2420543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mudler"><b>Ettore Di Giacinto</b></a><br><sub>&#64;mudler · 2,667 followers</sub></td>
 <td align="right"><b>15,388</b></td>
 <td align="right">13,878</td>
 <td align="right">491</td>
@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/rennf93"><img src="https://avatars.githubusercontent.com/u/45401804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rennf93"><b>Renzo Franceschini</b></a><br><sub>&#64;rennf93 · 1,393 followers</sub></td>
+<td><a href="https://github.com/rennf93"><img src="https://avatars.githubusercontent.com/u/45401804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rennf93"><b>Renzo Franceschini</b></a><br><sub>&#64;rennf93 · 1,384 followers</sub></td>
 <td align="right"><b>9,949</b></td>
 <td align="right">5,949</td>
 <td align="right">2,980</td>
@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/remorses"><img src="https://avatars.githubusercontent.com/u/31321188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/remorses"><b>Tommy D. Rossi</b></a><br><sub>&#64;remorses · 1,191 followers</sub></td>
+<td><a href="https://github.com/remorses"><img src="https://avatars.githubusercontent.com/u/31321188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/remorses"><b>Tommy D. Rossi</b></a><br><sub>&#64;remorses · 1,190 followers</sub></td>
 <td align="right"><b>8,476</b></td>
 <td align="right">8,107</td>
 <td align="right">197</td>
@@ -485,7 +485,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/pietroppeter"><img src="https://avatars.githubusercontent.com/u/4997234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pietroppeter"><b>Pietro Peterlongo</b></a><br><sub>&#64;pietroppeter · 205 followers</sub></td>
+<td><a href="https://github.com/pietroppeter"><img src="https://avatars.githubusercontent.com/u/4997234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pietroppeter"><b>Pietro Peterlongo</b></a><br><sub>&#64;pietroppeter · 204 followers</sub></td>
 <td align="right"><b>1,480</b></td>
 <td align="right">707</td>
 <td align="right">727</td>
@@ -656,21 +656,21 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/albanobattistella"><img src="https://avatars.githubusercontent.com/u/34811668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albanobattistella"><b>albanobattistella</b></a><br><sub>&#64;albanobattistella · 180 followers</sub></td>
-<td align="right"><b>918</b></td>
-<td align="right">494</td>
-<td align="right">284</td>
-<td align="right">0</td>
-<td align="right">38</td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/gragusa"><img src="https://avatars.githubusercontent.com/u/512386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gragusa"><b>Giuseppe Ragusa</b></a><br><sub>&#64;gragusa · 144 followers</sub></td>
 <td align="right"><b>915</b></td>
 <td align="right">795</td>
 <td align="right">89</td>
 <td align="right">1</td>
 <td align="right">6</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/albanobattistella"><img src="https://avatars.githubusercontent.com/u/34811668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albanobattistella"><b>albanobattistella</b></a><br><sub>&#64;albanobattistella · 180 followers</sub></td>
+<td align="right"><b>906</b></td>
+<td align="right">486</td>
+<td align="right">283</td>
+<td align="right">0</td>
+<td align="right">35</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/kristoff-it"><img src="https://avatars.githubusercontent.com/u/1950733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristoff-it"><b>Loris Cro</b></a><br><sub>&#64;kristoff-it · 1,540 followers</sub></td>
+<td><a href="https://github.com/kristoff-it"><img src="https://avatars.githubusercontent.com/u/1950733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristoff-it"><b>Loris Cro</b></a><br><sub>&#64;kristoff-it · 1,541 followers</sub></td>
 <td align="right"><b>684</b></td>
 <td align="right">640</td>
 <td align="right">8</td>

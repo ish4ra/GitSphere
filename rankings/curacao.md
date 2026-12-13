@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 72</sub> | <a href="./developers/curacao.md">👥<br><sub>Developers</sub><br><sub>🟢 84</sub></a> | <a href="./contributors/curacao.md">🔥<br><sub>Contributors</sub><br><sub>🟢 37</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 70</sub> | <a href="./developers/curacao.md">👥<br><sub>Developers</sub><br><sub>🟢 84</sub></a> | <a href="./contributors/curacao.md">🔥<br><sub>Contributors</sub><br><sub>🟢 37</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>72</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;602 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CW.json">JSON</a>
-
-> **Not yet re-verified.** 49 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>70</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;602 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CW.json">JSON</a>
 
 </div>
 
@@ -187,7 +185,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/girasol-cw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/girasol-cw/arbitrum-iso8583"><b>girasol-cw/arbitrum-iso8583</b></a></td>
+<td><img src="https://github.com/girasol-cw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/girasol-cw/arbitrum-iso8583"><b>girasol-cw/arbitrum-iso8583</b></a><br><sub>Arbitrum Settlement Core: Experimental ISO 8583 Mapping for Onchain Card Clearin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
@@ -208,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/Agenics-N-V.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Agenics-N-V/ip-checker"><b>Agenics-N-V/ip-checker</b></a></td>
+<td><img src="https://github.com/Agenics-N-V.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Agenics-N-V/ip-checker"><b>Agenics-N-V/ip-checker</b></a><br><sub>A lightweight FastAPI-based service that checks the geolocation and proxy/VPN status of any IP address.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -236,14 +234,14 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/ArmandoGalviz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArmandoGalviz/ArmandoGalviz"><b>ArmandoGalviz/ArmandoGalviz</b></a></td>
+<td><img src="https://github.com/ArmandoGalviz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArmandoGalviz/ArmandoGalviz"><b>ArmandoGalviz/ArmandoGalviz</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/betvast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/betvast/betvast"><b>betvast/betvast</b></a></td>
+<td><img src="https://github.com/betvast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/betvast/betvast"><b>betvast/betvast</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -264,266 +262,252 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/cattlea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cattlea/HTML_Template_IT"><b>cattlea/HTML&#95;Template&#95;IT</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/cattlea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cattlea/HTML_Template_IT"><b>cattlea/HTML&#95;Template&#95;IT</b></a> <sub>archived</sub><br><sub>PEAR HTML Template IT repo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/cbs-curacao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cbs-curacao/sdg-data"><b>cbs-curacao/sdg-data</b></a></td>
+<td><img src="https://github.com/cbs-curacao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cbs-curacao/sdg-data"><b>cbs-curacao/sdg-data</b></a><br><sub>OpenSDG Data</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/celery-payroll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/celery-payroll/odoo-integration"><b>celery-payroll/odoo-integration</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><img src="https://github.com/CosmosCompany.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CosmosCompany/vite-swr-2gjq-924"><b>CosmosCompany/vite-swr-2gjq-924</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
+<td align="right">38</td>
+<td><img src="https://github.com/ctrlemo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctrlemo/epos-react-hook"><b>ctrlemo/epos-react-hook</b></a><br><sub>A React hook for managing Epson ePOS thermal printer connections.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
 <td align="right">39</td>
-<td><img src="https://github.com/ctrlemo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctrlemo/epos-react-hook"><b>ctrlemo/epos-react-hook</b></a></td>
+<td><img src="https://github.com/Cura-dao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cura-dao/curadai"><b>Cura-dao/curadai</b></a><br><sub>Solidity repository for the CuraDAI (CURA) token</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/Cura-dao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cura-dao/curadai"><b>Cura-dao/curadai</b></a></td>
+<td><img src="https://github.com/Curacao-Web-Studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Curacao-Web-Studio/restaurants-AIO"><b>Curacao-Web-Studio/restaurants-AIO</b></a><br><sub>AIO website for all delivery, reserving</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/Curacao-Web-Studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Curacao-Web-Studio/restaurants-AIO"><b>Curacao-Web-Studio/restaurants-AIO</b></a></td>
+<td><img src="https://github.com/Cursoft-Development-Consultancy-NV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cursoft-Development-Consultancy-NV/zabbix-cli"><b>Cursoft-Development-Consultancy-NV/zabbix-cli</b></a><br><sub>Agent-friendly CLI for safely managing Zabbix through its API</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/Cursoft-Development-Consultancy-NV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cursoft-Development-Consultancy-NV/zabbix-cli"><b>Cursoft-Development-Consultancy-NV/zabbix-cli</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><img src="https://github.com/CXPay-Global.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CXPay-Global/api-samples"><b>CXPay-Global/api-samples</b></a></td>
+<td><img src="https://github.com/CXPay-Global.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CXPay-Global/api-samples"><b>CXPay-Global/api-samples</b></a><br><sub>CX Pay integration samples: a Node.js and vanilla JavaScript embedded checkout with server-side payment verification.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><img src="https://github.com/dalesbillions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalesbillions/dalesbillions"><b>dalesbillions/dalesbillions</b></a></td>
+<td align="right">43</td>
+<td><img src="https://github.com/dalesbillions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalesbillions/dalesbillions"><b>dalesbillions/dalesbillions</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">45</td>
-<td><img src="https://github.com/drasil-apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drasil-apps/storacha-ucan"><b>drasil-apps/storacha-ucan</b></a></td>
+<td align="right">44</td>
+<td><img src="https://github.com/drasil-apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drasil-apps/storacha-ucan"><b>drasil-apps/storacha-ucan</b></a><br><sub>A Rust implementation of the UCAN protocol for Storacha uploads</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">46</td>
-<td><img src="https://github.com/drosalia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drosalia/xov-xcg-currency"><b>drosalia/xov-xcg-currency</b></a></td>
+<td align="right">45</td>
+<td><img src="https://github.com/drosalia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drosalia/xov-xcg-currency"><b>drosalia/xov-xcg-currency</b></a><br><sub>A WordPress plugin that adds the Caribbean Guilder (XCG) as a currency for WooCommerce. Supports manual conversion rate…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><img src="https://github.com/enunezblanco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enunezblanco/technical-questions"><b>enunezblanco/technical-questions</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
-<td><img src="https://github.com/Hinamizawa-Forks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hinamizawa-Forks/crispr"><b>Hinamizawa-Forks/crispr</b></a></td>
+<td align="right">47</td>
+<td><img src="https://github.com/Hinamizawa-Forks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hinamizawa-Forks/crispr"><b>Hinamizawa-Forks/crispr</b></a><br><sub>Gene Editor for Horsey Game</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><img src="https://github.com/JaityGitHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JaityGitHub/odin-recipes"><b>JaityGitHub/odin-recipes</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><img src="https://github.com/kavdb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kavdb/web-development"><b>kavdb/web-development</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">51</td>
-<td><img src="https://github.com/kloostermanw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kloostermanw/wietty.com"><b>kloostermanw/wietty.com</b></a></td>
+<td align="right">50</td>
+<td><img src="https://github.com/kloostermanw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kloostermanw/wietty.com"><b>kloostermanw/wietty.com</b></a><br><sub>Webpage for wietty.com</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><img src="https://github.com/Lightzino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lightzino/.github"><b>Lightzino/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
-<td><img src="https://github.com/maczo-co.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maczo-co/originals-lantern-drop"><b>maczo-co/originals-lantern-drop</b></a></td>
+<td align="right">52</td>
+<td><img src="https://github.com/maczo-co.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maczo-co/originals-lantern-drop"><b>maczo-co/originals-lantern-drop</b></a><br><sub>Lantern Drop — provably-fair verifier for the maczo Originals &quot;Lantern Drop&quot; game. MIT.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><img src="https://github.com/MaicaLoui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaicaLoui/patternAPI"><b>MaicaLoui/patternAPI</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">55</td>
-<td><img src="https://github.com/michaelfinies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelfinies/michaelfinies"><b>michaelfinies/michaelfinies</b></a></td>
+<td align="right">54</td>
+<td><img src="https://github.com/michaelfinies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelfinies/michaelfinies"><b>michaelfinies/michaelfinies</b></a><br><sub>my profile README</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><img src="https://github.com/mvcjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvcjs/deno-framework"><b>mvcjs/deno-framework</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><img src="https://github.com/Nashmod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nashmod/Remindr"><b>Nashmod/Remindr</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
+<td align="right">57</td>
+<td><img src="https://github.com/Obsidianlab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Obsidianlab/Obsidianlab"><b>Obsidianlab/Obsidianlab</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">58</td>
-<td><img src="https://github.com/Obsidianlab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Obsidianlab/Obsidianlab"><b>Obsidianlab/Obsidianlab</b></a></td>
+<td><img src="https://github.com/papiando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/papiando/php-solid"><b>papiando/php-solid</b></a><br><sub>Trying to get a Solid server working under PHP</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/papiando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/papiando/php-solid"><b>papiando/php-solid</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><img src="https://github.com/ProCreationCuracao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ProCreationCuracao/VDC-Review"><b>ProCreationCuracao/VDC-Review</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><img src="https://github.com/rekorbetbaglanti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rekorbetbaglanti/RTP-Calculator-"><b>rekorbetbaglanti/RTP-Calculator-</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
-<td><img src="https://github.com/Riec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Riec/informami"><b>Riec/informami</b></a></td>
+<td align="right">61</td>
+<td><img src="https://github.com/Riec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Riec/informami"><b>Riec/informami</b></a><br><sub>Informami-school</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Riick97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Riick97/true-home-electric"><b>Riick97/true-home-electric</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
+<td align="right">63</td>
+<td><img src="https://github.com/scorpioandygarcia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scorpioandygarcia/scorpioandygarcia"><b>scorpioandygarcia/scorpioandygarcia</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">64</td>
-<td><img src="https://github.com/scorpioandygarcia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scorpioandygarcia/scorpioandygarcia"><b>scorpioandygarcia/scorpioandygarcia</b></a></td>
+<td><img src="https://github.com/silva7dollar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silva7dollar/Storebot"><b>silva7dollar/Storebot</b></a><br><sub>by marock00</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/silva7dollar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silva7dollar/Storebot"><b>silva7dollar/Storebot</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/sjaanii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sjaanii/sjaanii.github.io"><b>sjaanii/sjaanii.github.io</b></a></td>
+<td><img src="https://github.com/sjaanii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sjaanii/sjaanii.github.io"><b>sjaanii/sjaanii.github.io</b></a><br><sub>Redirection link from old name webpage bcs still on some business cards</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Stargue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stargue/docker-rainloop"><b>Stargue/docker-rainloop</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><img src="https://github.com/sunliferealtyllc-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunliferealtyllc-creator/Sunlife"><b>sunliferealtyllc-creator/Sunlife</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><img src="https://github.com/sxanthony06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sxanthony06/gtd_firmware"><b>sxanthony06/gtd&#95;firmware</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">70</td>
+<td align="right">68</td>
 <td><img src="https://github.com/theowlsden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theowlsden/portfolio"><b>theowlsden/portfolio</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/Tigerannaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tigerannaid/Chuchubi-festivo"><b>Tigerannaid/Chuchubi-festivo</b></a></td>
+<td align="right">69</td>
+<td><img src="https://github.com/Tigerannaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tigerannaid/Chuchubi-festivo"><b>Tigerannaid/Chuchubi-festivo</b></a><br><sub>first code trainings</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/VerticalStudio-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VerticalStudio-ai/vertai-token"><b>VerticalStudio-ai/vertai-token</b></a></td>
+<td align="right">70</td>
+<td><img src="https://github.com/VerticalStudio-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VerticalStudio-ai/vertai-token"><b>VerticalStudio-ai/vertai-token</b></a><br><sub>This is the official source code of the $VERTAI token deployment.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
@@ -534,28 +518,27 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by No language detected (24 repositories)</summary>
+<summary><b>17 languages</b> — led by No language detected (23 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 24 | ████████ | 136 | #1 <a href="https://github.com/Whale-io/lets-play-a-game">Whale-io/lets-play-a-game</a> |
-| JavaScript | 12 | ████ | 117 | #3 <a href="https://github.com/schroef/AnimDessin2">schroef/AnimDessin2</a> |
-| TypeScript | 9 | ███ | 11 | #10 <a href="https://github.com/Kolektivo/geonft-registry-monorepo">Kolektivo/geonft-registry-monorepo</a> |
-| HTML | 6 | ██ | 0 | #25 <a href="https://github.com/Iceberg-Multiservices/Iceberg-Multiservices.github.io">Iceberg-Multiservices/Iceberg-Multiserv…</a> |
+| No language detected | 23 | ████████ | 136 | #1 <a href="https://github.com/Whale-io/lets-play-a-game">Whale-io/lets-play-a-game</a> |
+| JavaScript | 12 | ████▏ | 117 | #3 <a href="https://github.com/schroef/AnimDessin2">schroef/AnimDessin2</a> |
+| TypeScript | 9 | ███▏ | 11 | #10 <a href="https://github.com/Kolektivo/geonft-registry-monorepo">Kolektivo/geonft-registry-monorepo</a> |
+| HTML | 6 | ██▏ | 0 | #25 <a href="https://github.com/Iceberg-Multiservices/Iceberg-Multiservices.github.io">Iceberg-Multiservices/Iceberg-Multiserv…</a> |
 | Python | 4 | █▍ | 78 | #5 <a href="https://github.com/schroef/Extra-Image-List">schroef/Extra-Image-List</a> |
-| C# | 2 | ▋ | 8 | #7 <a href="https://github.com/rust-app-io/plugin">rust-app-io/plugin</a> |
-| Solidity | 2 | ▋ | 2 | #12 <a href="https://github.com/EcoLabsHQ/Ecosystem-Accounts">EcoLabsHQ/Ecosystem-Accounts</a> |
-| Java | 2 | ▋ | 0 | #54 <a href="https://github.com/MaicaLoui/patternAPI">MaicaLoui/patternAPI</a> |
-| PHP | 2 | ▋ | 0 | #35 <a href="https://github.com/cattlea/HTML_Template_IT">cattlea/HTML&#95;Template&#95;IT</a> |
+| C# | 2 | ▊ | 8 | #7 <a href="https://github.com/rust-app-io/plugin">rust-app-io/plugin</a> |
+| Solidity | 2 | ▊ | 2 | #12 <a href="https://github.com/EcoLabsHQ/Ecosystem-Accounts">EcoLabsHQ/Ecosystem-Accounts</a> |
+| Java | 2 | ▊ | 0 | #53 <a href="https://github.com/MaicaLoui/patternAPI">MaicaLoui/patternAPI</a> |
+| PHP | 2 | ▊ | 0 | #35 <a href="https://github.com/cattlea/HTML_Template_IT">cattlea/HTML&#95;Template&#95;IT</a> |
 | Swift | 1 | ▍ | 119 | #2 <a href="https://github.com/spreadpaper/SpreadPaper">spreadpaper/SpreadPaper</a> |
 | ASP | 1 | ▍ | 91 | #4 <a href="https://github.com/RubenCUR/ShaderGraph-Examples">RubenCUR/ShaderGraph-Examples</a> |
 | Kotlin | 1 | ▍ | 32 | #6 <a href="https://github.com/JObersi10/apple-music-tv">JObersi10/apple-music-tv</a> |
 | Pascal | 1 | ▍ | 6 | #8 <a href="https://github.com/dwarfland/Steps">dwarfland/Steps</a> |
 | Shell | 1 | ▍ | 1 | #23 <a href="https://github.com/Smart-Outsourcing-Business-Consulting/odoo_iot_research">Smart-Outsourcing-Business-Consulting/o…</a> |
 | Vim Script | 1 | ▍ | 1 | #21 <a href="https://github.com/r3c4ll/my-vim-config">r3c4ll/my-vim-config</a> |
-| C++ | 1 | ▍ | 0 | #69 <a href="https://github.com/sxanthony06/gtd_firmware">sxanthony06/gtd&#95;firmware</a> |
-| Dockerfile | 1 | ▍ | 0 | #67 <a href="https://github.com/Stargue/docker-rainloop">Stargue/docker-rainloop</a> |
-| Rust | 1 | ▍ | 0 | #45 <a href="https://github.com/drasil-apps/storacha-ucan">drasil-apps/storacha-ucan</a> |
+| Dockerfile | 1 | ▍ | 0 | #66 <a href="https://github.com/Stargue/docker-rainloop">Stargue/docker-rainloop</a> |
+| Rust | 1 | ▍ | 0 | #44 <a href="https://github.com/drasil-apps/storacha-ucan">drasil-apps/storacha-ucan</a> |
 
 </details>
 
@@ -564,8 +547,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 72 attributed candidates are tracked.
-- 49 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 70 attributed candidates are tracked.
 - 76 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 06 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

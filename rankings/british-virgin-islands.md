@@ -13,9 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VG.json">JSON</a>
-
-> **Not yet re-verified.** 46 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VG.json">JSON</a>
 
 </div>
 
@@ -390,91 +388,91 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/kasamila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kasamila/kasamila-dev"><b>kasamila/kasamila-dev</b></a><br><sub>About kasamila API/SDk development and demos.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/na3er-faraji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/na3er-faraji/nestjs-monog-rabbitmq"><b>na3er-faraji/nestjs-monog-rabbitmq</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/ucoincurrency.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ucoincurrency/ucoin"><b>ucoincurrency/ucoin</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">55</td>
-<td><img src="https://github.com/DeCash-Official.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeCash-Official/decash-utils"><b>DeCash-Official/decash-utils</b></a></td>
+<td align="right">56</td>
+<td><img src="https://github.com/DeCash-Official.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeCash-Official/decash-utils"><b>DeCash-Official/decash-utils</b></a><br><sub>Different utilities for development on top of DeCash.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
-<td><img src="https://github.com/TexasHoldemPokerChain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TexasHoldemPokerChain/TexasHoldemPokerChain"><b>TexasHoldemPokerChain/TexasHoldemPokerChain</b></a></td>
+<td align="right">57</td>
+<td><img src="https://github.com/TexasHoldemPokerChain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TexasHoldemPokerChain/TexasHoldemPokerChain"><b>TexasHoldemPokerChain/TexasHoldemPokerChain</b></a><br><sub>THPC builds the world&#39;s first weakly centralised Texas hold &#39;em poker ecosystem based on block chain bottom technology.…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>CMake</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/3Base-Labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3Base-Labs/3base-assets"><b>3Base-Labs/3base-assets</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/alphascan-xyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alphascan-xyz/alphascan-contracts"><b>alphascan-xyz/alphascan-contracts</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/b3x-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/b3x-ai/wm-clob-tokens"><b>b3x-ai/wm-clob-tokens</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
-<td><img src="https://github.com/Barzillin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Barzillin/sibcoin_autoinstall"><b>Barzillin/sibcoin&#95;autoinstall</b></a></td>
+<td align="right">61</td>
+<td><img src="https://github.com/Barzillin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Barzillin/sibcoin_autoinstall"><b>Barzillin/sibcoin&#95;autoinstall</b></a><br><sub>sibcoin&#95;autoinstall&#95;node&#95;script</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/BazaarsBZR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BazaarsBZR/Bazaars-contracts"><b>BazaarsBZR/Bazaars-contracts</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/bluelink-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bluelink-os/bluelink-brand-assets"><b>bluelink-os/bluelink-brand-assets</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/CatPlanetOSS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CatPlanetOSS/.github"><b>CatPlanetOSS/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
-<td><img src="https://github.com/cdzexchange98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cdzexchange98/cdzexchange98"><b>cdzexchange98/cdzexchange98</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">65</td>
-<td><img src="https://github.com/ChengZhu-Science-Repository.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChengZhu-Science-Repository/Introduction"><b>ChengZhu-Science-Repository/Introduction</b></a></td>
+<td><img src="https://github.com/cdzexchange98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cdzexchange98/cdzexchange98"><b>cdzexchange98/cdzexchange98</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -495,14 +493,14 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/darklightleon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darklightleon/darklightleon"><b>darklightleon/darklightleon</b></a></td>
+<td><img src="https://github.com/darklightleon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darklightleon/darklightleon"><b>darklightleon/darklightleon</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/dedoai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dedoai/ddai-ms-telegram"><b>dedoai/ddai-ms-telegram</b></a></td>
+<td><img src="https://github.com/dedoai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dedoai/ddai-ms-telegram"><b>dedoai/ddai-ms-telegram</b></a><br><sub>ChatBot Telegram to manage Producers C4D</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -523,14 +521,14 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/Fraodd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fraodd/drivers"><b>Fraodd/drivers</b></a></td>
+<td><img src="https://github.com/Fraodd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fraodd/drivers"><b>Fraodd/drivers</b></a><br><sub>ignore this</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/gabbyqueenidea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabbyqueenidea/gabbyqueenidea"><b>gabbyqueenidea/gabbyqueenidea</b></a></td>
+<td><img src="https://github.com/gabbyqueenidea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabbyqueenidea/gabbyqueenidea"><b>gabbyqueenidea/gabbyqueenidea</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -544,185 +542,185 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/HighBankio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HighBankio/TokenInformation"><b>HighBankio/TokenInformation</b></a></td>
+<td><img src="https://github.com/HighBankio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HighBankio/TokenInformation"><b>HighBankio/TokenInformation</b></a><br><sub>This Repository contains HighBank Token related information</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/Hoody-Network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hoody-Network/Hoody-Network.github.io"><b>Hoody-Network/Hoody-Network.github.io</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/kasamila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kasamila/kasamila-dev"><b>kasamila/kasamila-dev</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/KulaDao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KulaDao/titled-asset-standards"><b>KulaDao/titled-asset-standards</b></a></td>
+<td><img src="https://github.com/KulaDao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KulaDao/titled-asset-standards"><b>KulaDao/titled-asset-standards</b></a><br><sub>Reference implementations and test suites for the proposed family of six new standalone Ethereum standards for tokenize…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><img src="https://github.com/Likvidi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Likvidi/SUMA-Litepaper"><b>Likvidi/SUMA-Litepaper</b></a></td>
+<td align="right">77</td>
+<td><img src="https://github.com/Likvidi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Likvidi/SUMA-Litepaper"><b>Likvidi/SUMA-Litepaper</b></a><br><sub>Litepaper of SUMA Protocol</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">78</td>
 <td><img src="https://github.com/MiltonFi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MiltonFi/whitepaper"><b>MiltonFi/whitepaper</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">79</td>
+<td><img src="https://github.com/MisterHD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MisterHD/MisterHD"><b>MisterHD/MisterHD</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/monzeroqwelcer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/monzeroqwelcer/monzeroqwelcer"><b>monzeroqwelcer/monzeroqwelcer</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">81</td>
-<td><img src="https://github.com/MisterHD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MisterHD/MisterHD"><b>MisterHD/MisterHD</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/monzeroqwelcer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/monzeroqwelcer/monzeroqwelcer"><b>monzeroqwelcer/monzeroqwelcer</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><img src="https://github.com/moovyio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moovyio/contracts"><b>moovyio/contracts</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
+<td align="right">82</td>
+<td><img src="https://github.com/MSERMONSTER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MSERMONSTER/monster_api"><b>MSERMONSTER/monster&#95;api</b></a><br><sub>monster&#95;api</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/murazorblackguard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/murazorblackguard/murazorblackguard"><b>murazorblackguard/murazorblackguard</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">84</td>
-<td><img src="https://github.com/MSERMONSTER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MSERMONSTER/monster_api"><b>MSERMONSTER/monster&#95;api</b></a></td>
+<td><img src="https://github.com/nighthunterlopd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nighthunterlopd/nighthunterlopd"><b>nighthunterlopd/nighthunterlopd</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/murazorblackguard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/murazorblackguard/murazorblackguard"><b>murazorblackguard/murazorblackguard</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/nighthunterlopd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nighthunterlopd/nighthunterlopd"><b>nighthunterlopd/nighthunterlopd</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><img src="https://github.com/notdotmarket.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/notdotmarket/.github"><b>notdotmarket/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
-<td><img src="https://github.com/NU-MODEL-STUDIO-PRODUCTIONS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NU-MODEL-STUDIO-PRODUCTIONS/MUA5G"><b>NU-MODEL-STUDIO-PRODUCTIONS/MUA5G</b></a></td>
+<td align="right">86</td>
+<td><img src="https://github.com/NU-MODEL-STUDIO-PRODUCTIONS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NU-MODEL-STUDIO-PRODUCTIONS/MUA5G"><b>NU-MODEL-STUDIO-PRODUCTIONS/MUA5G</b></a><br><sub>WADCHAIN</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><img src="https://github.com/operose-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/operose-io/operose"><b>operose-io/operose</b></a></td>
+<td align="right">87</td>
+<td><img src="https://github.com/operose-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/operose-io/operose"><b>operose-io/operose</b></a><br><sub>Operose - Change Life Token</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">90</td>
-<td><img src="https://github.com/Oppalina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oppalina/website"><b>Oppalina/website</b></a></td>
+<td align="right">88</td>
+<td><img src="https://github.com/Oppalina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oppalina/website"><b>Oppalina/website</b></a><br><sub>Oppalina website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">91</td>
-<td><img src="https://github.com/orbis86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orbis86/wordpressnftmembership"><b>orbis86/wordpressnftmembership</b></a></td>
+<td align="right">89</td>
+<td><img src="https://github.com/orbis86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orbis86/wordpressnftmembership"><b>orbis86/wordpressnftmembership</b></a><br><sub>A membership plugin for wordpress sites for hedera or ethereum NFT token gating</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
-<td><img src="https://github.com/Orbtofficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orbtofficial/docs"><b>Orbtofficial/docs</b></a></td>
+<td align="right">90</td>
+<td><img src="https://github.com/Orbtofficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orbtofficial/docs"><b>Orbtofficial/docs</b></a><br><sub>The ORBT protocol is a unified liquidity and asset management system centered around the Unified Collateral Engine (UCE…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">91</td>
 <td><img src="https://github.com/osufuquila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osufuquila/fuquila-pp-py"><b>osufuquila/fuquila-pp-py</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">92</td>
 <td><img src="https://github.com/polkacipher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/polkacipher/substrate-base"><b>polkacipher/substrate-base</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/Protogon-Research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Protogon-Research/megalinter-custom-flavor-protogon"><b>Protogon-Research/megalinter-custom-flavor-protogon</b></a></td>
+<td align="right">93</td>
+<td><img src="https://github.com/Protogon-Research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Protogon-Research/megalinter-custom-flavor-protogon"><b>Protogon-Research/megalinter-custom-flavor-protogon</b></a><br><sub>Custom MegaLinter flavor for Protogon CI: only the linters monorepo actually runs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">94</td>
 <td><img src="https://github.com/randxmGeek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/randxmGeek/Lise100"><b>randxmGeek/Lise100</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/react-native-web-rs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/react-native-web-rs/revostack"><b>react-native-web-rs/revostack</b></a></td>
+<td align="right">95</td>
+<td><img src="https://github.com/react-native-web-rs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/react-native-web-rs/revostack"><b>react-native-web-rs/revostack</b></a><br><sub>An open-source platform for making universal native apps with React. Revo runs on Windows, macOS, Linux and the web.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Rocciavelli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rocciavelli/jobfinder.server"><b>Rocciavelli/jobfinder.server</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">97</td>
 <td><img src="https://github.com/SantaBrowser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SantaBrowser/strapi-cloud-template-blog-504a91e916"><b>SantaBrowser/strapi-cloud-template-blog-504a91e916</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Scadenet-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Scadenet-com/Uniswap-Widget"><b>Scadenet-com/Uniswap-Widget</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/Sekstrin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sekstrin/Step_5"><b>Sekstrin/Step&#95;5</b></a><br><sub>Detailed E-R Diagram Creator</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/sgtmarkets.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgtmarkets/start"><b>sgtmarkets/start</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -730,15 +728,15 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by No language detected (32 repositories)</summary>
+<summary><b>22 languages</b> — led by No language detected (33 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 32 | ████████ | 211 | #6 <a href="https://github.com/Galxe/protocol-whitepaper">Galxe/protocol-whitepaper</a> |
-| TypeScript | 13 | ███▎ | 180 | #8 <a href="https://github.com/hot-dao/hot-sdk-js">hot-dao/hot-sdk-js</a> |
-| JavaScript | 11 | ██▊ | 940 | #1 <a href="https://github.com/justmoon/node-bignum">justmoon/node-bignum</a> |
-| Solidity | 10 | ██▌ | 243 | #3 <a href="https://github.com/Galxe/galxe-contracts">Galxe/galxe-contracts</a> |
-| HTML | 8 | ██ | 10 | #21 <a href="https://github.com/AltEstate/altestate">AltEstate/altestate</a> |
+| No language detected | 33 | ████████ | 211 | #6 <a href="https://github.com/Galxe/protocol-whitepaper">Galxe/protocol-whitepaper</a> |
+| TypeScript | 13 | ███▏ | 180 | #8 <a href="https://github.com/hot-dao/hot-sdk-js">hot-dao/hot-sdk-js</a> |
+| JavaScript | 11 | ██▋ | 941 | #1 <a href="https://github.com/justmoon/node-bignum">justmoon/node-bignum</a> |
+| Solidity | 10 | ██▍ | 243 | #3 <a href="https://github.com/Galxe/galxe-contracts">Galxe/galxe-contracts</a> |
+| HTML | 7 | █▊ | 10 | #21 <a href="https://github.com/AltEstate/altestate">AltEstate/altestate</a> |
 | Rust | 5 | █▎ | 174 | #4 <a href="https://github.com/ForetagInc/alchemy">ForetagInc/alchemy</a> |
 | Python | 4 | █ | 13 | #20 <a href="https://github.com/flare-research/flare-ai-consensus">flare-research/flare-ai-consensus</a> |
 | Shell | 2 | ▌ | 69 | #9 <a href="https://github.com/OmniFlix/testnets">OmniFlix/testnets</a> |
@@ -753,9 +751,9 @@
 | WebAssembly | 1 | ▎ | 3 | #36 <a href="https://github.com/CryptoUnit-blockchain/cryptounit">CryptoUnit-blockchain/cryptounit</a> |
 | Dart | 1 | ▎ | 2 | #38 <a href="https://github.com/JDI-Group/moonchain-wallet-shared">JDI-Group/moonchain-wallet-shared</a> |
 | Jupyter Notebook | 1 | ▎ | 2 | #39 <a href="https://github.com/AI-Isaiah/CodeAcademy-Data_Scientist_Machine_Learning">AI-Isaiah/CodeAcademy-Data&#95;Scientist&#95;Ma…</a> |
-| CMake | 1 | ▎ | 0 | #56 <a href="https://github.com/TexasHoldemPokerChain/TexasHoldemPokerChain">TexasHoldemPokerChain/TexasHoldemPokerC…</a> |
+| CMake | 1 | ▎ | 0 | #57 <a href="https://github.com/TexasHoldemPokerChain/TexasHoldemPokerChain">TexasHoldemPokerChain/TexasHoldemPokerC…</a> |
 | CSS | 1 | ▎ | 0 | #67 <a href="https://github.com/dApployxyz/docs">dApployxyz/docs</a> |
-| PHP | 1 | ▎ | 0 | #98 <a href="https://github.com/Rocciavelli/jobfinder.server">Rocciavelli/jobfinder.server</a> |
+| PHP | 1 | ▎ | 0 | #96 <a href="https://github.com/Rocciavelli/jobfinder.server">Rocciavelli/jobfinder.server</a> |
 
 </details>
 
@@ -764,8 +762,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 114 attributed candidates are tracked.
-- 46 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 112 attributed candidates are tracked.
 - 112 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

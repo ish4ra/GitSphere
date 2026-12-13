@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 63</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 91</sub> | <a href="../contributors/dominica.md">🔥<br><sub>Contributors</sub><br><sub>🟢 38</sub></a> |
+| <a href="../dominica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 61</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 91</sub> | <a href="../contributors/dominica.md">🔥<br><sub>Contributors</sub><br><sub>🟢 38</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

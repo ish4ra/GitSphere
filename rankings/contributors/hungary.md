@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;104k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;104k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HU.json">JSON</a>
 
 </div>
 
@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/zkochan"><img src="https://avatars.githubusercontent.com/u/1927579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zkochan"><b>Zoltan Kochan</b></a><br><sub>&#64;zkochan · 2,285 followers</sub></td>
+<td><a href="https://github.com/zkochan"><img src="https://avatars.githubusercontent.com/u/1927579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zkochan"><b>Zoltan Kochan</b></a><br><sub>&#64;zkochan · 2,286 followers</sub></td>
 <td align="right"><b>12,792</b></td>
 <td align="right">5,503</td>
 <td align="right">4,612</td>
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/sagikazarmark"><img src="https://avatars.githubusercontent.com/u/1226384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sagikazarmark"><b>Márk Sági-Kazár</b></a><br><sub>&#64;sagikazarmark · 1,406 followers</sub></td>
+<td><a href="https://github.com/sagikazarmark"><img src="https://avatars.githubusercontent.com/u/1226384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sagikazarmark"><b>Márk Sági-Kazár</b></a><br><sub>&#64;sagikazarmark · 1,405 followers</sub></td>
 <td align="right"><b>9,736</b></td>
 <td align="right">6,773</td>
 <td align="right">787</td>
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/balcsida"><img src="https://avatars.githubusercontent.com/u/1768446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/balcsida"><b>Dávid Balatoni</b></a><br><sub>&#64;balcsida · 98 followers</sub></td>
+<td><a href="https://github.com/balcsida"><img src="https://avatars.githubusercontent.com/u/1768446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/balcsida"><b>Dávid Balatoni</b></a><br><sub>&#64;balcsida · 99 followers</sub></td>
 <td align="right"><b>4,658</b></td>
 <td align="right">3,932</td>
 <td align="right">583</td>
@@ -683,12 +683,12 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/coderofsalvation"><img src="https://avatars.githubusercontent.com/u/180068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coderofsalvation"><b>Coder of Salvation / Leon van Kammen</b></a><br><sub>&#64;coderofsalvation · 164 followers</sub></td>
-<td align="right"><b>216</b></td>
-<td align="right">101</td>
-<td align="right">42</td>
+<td><a href="https://github.com/coderofsalvation"><img src="https://avatars.githubusercontent.com/u/180068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coderofsalvation"><b>Coder of Salvation / Leon van Kammen</b></a><br><sub>&#64;coderofsalvation · 163 followers</sub></td>
+<td align="right"><b>217</b></td>
+<td align="right">100</td>
+<td align="right">41</td>
 <td align="right">0</td>
-<td align="right">56</td>
+<td align="right">59</td>
 </tr>
 <tr>
 <td align="right">75</td>

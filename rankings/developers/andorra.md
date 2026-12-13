@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/niwinz"><img src="https://avatars.githubusercontent.com/u/843689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niwinz"><b>Andrey Antukh</b></a><br><sub>&#64;niwinz</sub></td>
-<td align="right"><b>894</b></td>
+<td align="right"><b>893</b></td>
 <td align="right">149</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco</sub></td>
-<td align="right"><b>281</b></td>
+<td align="right"><b>282</b></td>
 <td align="right">52</td>
 <td><sub>Andorra</sub></td>
 </tr>
@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/roboticswithjulia"><img src="https://avatars.githubusercontent.com/u/16271579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roboticswithjulia"><b>Júlia Marsal Perendreu</b></a><br><sub>&#64;roboticswithjulia</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">37</td>
+<td><sub>Andorra la Vella, Andorra</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/XaviTorello"><img src="https://avatars.githubusercontent.com/u/8709244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XaviTorello"><b>Xavi Torelló</b></a><br><sub>&#64;XaviTorello</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">83</td>
 <td><sub>Andorra</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/roboticswithjulia"><img src="https://avatars.githubusercontent.com/u/16271579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roboticswithjulia"><b>Júlia Marsal Perendreu</b></a><br><sub>&#64;roboticswithjulia</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">37</td>
-<td><sub>Andorra la Vella, Andorra</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -1150,7 +1150,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Andorra la Vella | 41 | ████████ | #15 <a href="https://github.com/roboticswithjulia">&#64;roboticswithjulia</a> |
+| Andorra la Vella | 41 | ████████ | #14 <a href="https://github.com/roboticswithjulia">&#64;roboticswithjulia</a> |
 | Andorre | 8 | █▌ | #126 <a href="https://github.com/squirrells">&#64;squirrells</a> |
 | Ordino | 6 | █▏ | #61 <a href="https://github.com/lluisfranco">&#64;lluisfranco</a> |
 | La Massana | 6 | █▏ | #108 <a href="https://github.com/Spiderbezno">&#64;Spiderbezno</a> |

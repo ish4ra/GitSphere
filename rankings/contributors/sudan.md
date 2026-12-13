@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 574</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 108</sub> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 696</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 108</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -323,15 +323,6 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/vzool"><img src="https://avatars.githubusercontent.com/u/4952736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vzool"><b>Abdelaziz Elrashed</b></a><br><sub>&#64;vzool · 62 followers</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">57</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/Mohammd420"><img src="https://avatars.githubusercontent.com/u/211868789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammd420"><b>Mohammed Alyas</b></a><br><sub>&#64;Mohammd420 · 0 followers</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">75</td>
@@ -340,7 +331,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/ZuhairAhmed0"><img src="https://avatars.githubusercontent.com/u/78954298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZuhairAhmed0"><b>Zuhair Ahmed</b></a><br><sub>&#64;ZuhairAhmed0 · 7 followers</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">79</td>
@@ -349,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/harithsiddiq"><img src="https://avatars.githubusercontent.com/u/21970011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harithsiddiq"><b>Harith Siddiq</b></a><br><sub>&#64;harithsiddiq · 3 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">66</td>
@@ -358,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/assadabdo"><img src="https://avatars.githubusercontent.com/u/192583456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assadabdo"><b>Ass&#64;d</b></a><br><sub>&#64;assadabdo · 1 followers</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">74</td>
@@ -367,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/DrRoot85"><img src="https://avatars.githubusercontent.com/u/12204231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrRoot85"><b>Mahmoud Hassan Ahmed</b></a><br><sub>&#64;DrRoot85 · 43 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">61</td>
@@ -376,7 +367,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/osmankiv"><img src="https://avatars.githubusercontent.com/u/73757409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osmankiv"><b>osman&#95;alsmanie</b></a><br><sub>&#64;osmankiv · 7 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">75</td>
@@ -385,7 +376,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/sealsoro"><img src="https://avatars.githubusercontent.com/u/190374577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sealsoro"><b>kino / soro , FROGGYDUDE&#39;S NUMBER #1 GLAZER</b></a><br><sub>&#64;sealsoro · 435 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">71</td>
@@ -394,7 +385,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/cezaryt5"><img src="https://avatars.githubusercontent.com/u/94798484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cezaryt5"><b>Mohamed Musa</b></a><br><sub>&#64;cezaryt5 · 4 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">64</td>
@@ -403,7 +394,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/phr3nzy"><img src="https://avatars.githubusercontent.com/u/16164793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phr3nzy"><b>Osama Adil</b></a><br><sub>&#64;phr3nzy · 88 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">50</td>
@@ -412,7 +403,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/MohdMuslim92"><img src="https://avatars.githubusercontent.com/u/122816330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohdMuslim92"><b>Mohammed Saeed</b></a><br><sub>&#64;MohdMuslim92 · 105 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">56</td>
@@ -421,8 +412,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
-<td><a href="https://github.com/oqbahdx"><img src="https://avatars.githubusercontent.com/u/70256509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oqbahdx"><b>oqbah dx</b></a><br><sub>&#64;oqbahdx · 11 followers</sub></td>
+<td align="right">44</td>
+<td><a href="https://github.com/oqbahdx"><img src="https://avatars.githubusercontent.com/u/70256509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oqbahdx"><b>oqbah dx</b></a><br><sub>&#64;oqbahdx · 10 followers</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">42</td>
 <td align="right">17</td>
@@ -430,7 +421,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Gabril-Pro"><img src="https://avatars.githubusercontent.com/u/91784784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gabril-Pro"><b>Gabril Ahmed</b></a><br><sub>&#64;Gabril-Pro · 0 followers</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">51</td>
@@ -439,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/Alexeidragovich"><img src="https://avatars.githubusercontent.com/u/245873259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexeidragovich"><b>Ahmed El-tayeb</b></a><br><sub>&#64;Alexeidragovich · 2 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">41</td>
@@ -448,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/Kubomu"><img src="https://avatars.githubusercontent.com/u/145732466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kubomu"><b>IdrisK</b></a><br><sub>&#64;Kubomu · 131 followers</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">52</td>
@@ -457,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Bejo-btc"><img src="https://avatars.githubusercontent.com/u/199889956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bejo-btc"><b>mustafa-haider</b></a><br><sub>&#64;Bejo-btc · 1 followers</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">41</td>
@@ -466,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/AbdullahHatim"><img src="https://avatars.githubusercontent.com/u/182906341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdullahHatim"><b>عبدالله حاتم</b></a><br><sub>&#64;AbdullahHatim · 0 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">45</td>
@@ -475,12 +466,21 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/yousifani16-source"><img src="https://avatars.githubusercontent.com/u/226441070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousifani16-source"><b>Ani1966</b></a><br><sub>&#64;yousifani16-source · 9 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">6</td>
 <td align="right">8</td>
 <td align="right">4</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/vzool"><img src="https://avatars.githubusercontent.com/u/4952736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vzool"><b>Abdelaziz Elrashed</b></a><br><sub>&#64;vzool · 62 followers</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">3</td>
+<td align="right">1</td>
+<td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -956,8 +956,8 @@
 | 🥈 | [ALi Abdellatif](https://github.com/249f) <sub>&#64;249f</sub> | **38** | #6 |
 | 🥉 | [Asim Abdelgadir](https://github.com/asimsharf) <sub>&#64;asimsharf</sub> | **35** | #52 |
 | 4 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **34** | #2 |
-| 5 | [Osama Adil](https://github.com/phr3nzy) <sub>&#64;phr3nzy</sub> | **21** | #43 |
-| 6 | [Mohammed Saeed](https://github.com/MohdMuslim92) <sub>&#64;MohdMuslim92</sub> | **21** | #44 |
+| 5 | [Osama Adil](https://github.com/phr3nzy) <sub>&#64;phr3nzy</sub> | **21** | #42 |
+| 6 | [Mohammed Saeed](https://github.com/MohdMuslim92) <sub>&#64;MohdMuslim92</sub> | **21** | #43 |
 | 7 | [Elmahdi Abdallh](https://github.com/almhdy24) <sub>&#64;almhdy24</sub> | **20** | #1 |
 | 8 | [MohammedKamaEldian](https://github.com/MohammedkamalEL) <sub>&#64;MohammedkamalEL</sub> | **20** | #22 |
 | 9 | [Mohammed-Moniem](https://github.com/Mohammed-Moniem) <sub>&#64;Mohammed-Moniem</sub> | **19** | #7 |
@@ -971,11 +971,11 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **14** | #2 |
-| 🥈 | [Ani1966](https://github.com/yousifani16-source) <sub>&#64;yousifani16-source</sub> | **4** | #51 |
+| 🥈 | [Ani1966](https://github.com/yousifani16-source) <sub>&#64;yousifani16-source</sub> | **4** | #50 |
 | 🥉 | [abdulla bashir](https://github.com/3bdalla3adil) <sub>&#64;3bdalla3adil</sub> | **1** | #10 |
 | 4 | [Majzoub Al siddig](https://github.com/majzoub-alsiddig) <sub>&#64;majzoub-alsiddig</sub> | **1** | #14 |
 | 5 | [Mohamed Sulieman Alomda](https://github.com/hamadax2) <sub>&#64;hamadax2</sub> | **1** | #20 |
-| 6 | [Osama Adil](https://github.com/phr3nzy) <sub>&#64;phr3nzy</sub> | **1** | #43 |
+| 6 | [Osama Adil](https://github.com/phr3nzy) <sub>&#64;phr3nzy</sub> | **1** | #42 |
 | 7 | [Abdalla Elmardi](https://github.com/aelmardhi) <sub>&#64;aelmardhi</sub> | **1** | #60 |
 | 8 | [yhia ahmed](https://github.com/yhiayhia) <sub>&#64;yhiayhia</sub> | **1** | #65 |
 
@@ -990,9 +990,9 @@
 | 🥈 | [shareef](https://github.com/sherif414) <sub>&#64;sherif414</sub> | **15** | #5 |
 | 🥉 | [Majzoub Al siddig](https://github.com/majzoub-alsiddig) <sub>&#64;majzoub-alsiddig</sub> | **9** | #14 |
 | 4 | [noor aldeen](https://github.com/noor-tg) <sub>&#64;noor-tg</sub> | **9** | #54 |
-| 5 | [Mohamed Musa](https://github.com/cezaryt5) <sub>&#64;cezaryt5</sub> | **8** | #42 |
+| 5 | [Mohamed Musa](https://github.com/cezaryt5) <sub>&#64;cezaryt5</sub> | **8** | #41 |
 | 6 | [Amar](https://github.com/Amar-Dev1) <sub>&#64;Amar-Dev1</sub> | **4** | #24 |
-| 7 | [kino / soro , FROGGYDUDE&#39;S NUMBER #1 GL…](https://github.com/sealsoro) <sub>&#64;sealsoro</sub> | **4** | #41 |
+| 7 | [kino / soro , FROGGYDUDE&#39;S NUMBER #1 GL…](https://github.com/sealsoro) <sub>&#64;sealsoro</sub> | **4** | #40 |
 | 8 | [John Tongun Wani](https://github.com/John-Tongun) <sub>&#64;John-Tongun</sub> | **3** | #12 |
 | 9 | [Mohamed Elhabib](https://github.com/m-elhabib-dev) <sub>&#64;m-elhabib-dev</sub> | **3** | #13 |
 | 10 | [Mustafa Online](https://github.com/mustafa-online) <sub>&#64;mustafa-online</sub> | **3** | #68 |
@@ -1003,7 +1003,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 155 of 574 discovered developers (419 awaiting measurement).
+- **Measured:** 155 of 696 discovered developers (541 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 106 in round 1.

@@ -737,7 +737,7 @@
 | 103 | [IRISA Jakin](https://github.com/jakin6) <sub>&#64;jakin6</sub> | **7** | 92 | <sub>Burundi-Bujumbura</sub> |
 | 104 | [Eddy Poli](https://github.com/Evran0) <sub>&#64;Evran0</sub> | **7** | 79 | <sub>Bujumbura, Burundi</sub> |
 | 105 | [Daniel ciroy](https://github.com/DanielCiroy) <sub>&#64;DanielCiroy</sub> | **7** | 70 | <sub>bujumbura</sub> |
-| 106 | [Ericsson ISHAKA](https://github.com/ericsson048) <sub>&#64;ericsson048</sub> | **7** | 67 | <sub>Bujumbura</sub> |
+| 106 | [Ericsson ISHAKA](https://github.com/ericsson048) <sub>&#64;ericsson048</sub> | **7** | 68 | <sub>Bujumbura</sub> |
 | 107 | [Clever Creative](https://github.com/clevercreativeofficial) <sub>&#64;clevercreativeofficial</sub> | **7** | 54 | <sub>Burundi</sub> |
 | 108 | [Urbain](https://github.com/urbain32) <sub>&#64;urbain32</sub> | **7** | 48 | <sub>Burundi, Bujumbura</sub> |
 | 109 | [Bonheur Chris S. ISHIMWE](https://github.com/Leseul0-1) <sub>&#64;Leseul0-1</sub> | **7** | 38 | <sub>bujumbura</sub> |

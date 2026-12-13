@@ -485,15 +485,6 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/PLGuerraDesigns"><img src="https://avatars.githubusercontent.com/u/42278635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PLGuerraDesigns"><b>Pablo L. Guerra</b></a><br><sub>&#64;PLGuerraDesigns · 9 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/gaguilar2015"><img src="https://avatars.githubusercontent.com/u/11161145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaguilar2015"><b>Gian Aguilar</b></a><br><sub>&#64;gaguilar2015 · 2 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
@@ -502,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/mediad02"><img src="https://avatars.githubusercontent.com/u/20409010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mediad02"><b>Adolfo Medina</b></a><br><sub>&#64;mediad02 · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
@@ -511,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/jorgenordonez"><img src="https://avatars.githubusercontent.com/u/85005637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgenordonez"><b>Jorgen Ordonez</b></a><br><sub>&#64;jorgenordonez · 1 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
@@ -520,7 +511,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/myrr2k4"><img src="https://avatars.githubusercontent.com/u/2035757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/myrr2k4"><b>Musatov Roman</b></a><br><sub>&#64;myrr2k4 · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
@@ -529,7 +520,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/azielKu"><img src="https://avatars.githubusercontent.com/u/25937112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azielKu"><b>Aziel&#95;ku</b></a><br><sub>&#64;azielKu · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
@@ -538,7 +529,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/TheBlippo"><img src="https://avatars.githubusercontent.com/u/272056856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheBlippo"><b>Blippo Blippster</b></a><br><sub>&#64;TheBlippo · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
@@ -547,7 +538,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/jaesonnn"><img src="https://avatars.githubusercontent.com/u/73304756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaesonnn"><b>Floyd Ack</b></a><br><sub>&#64;jaesonnn · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
@@ -556,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/GuilioM"><img src="https://avatars.githubusercontent.com/u/18596451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GuilioM"><b>Guilio Marin</b></a><br><sub>&#64;GuilioM · 9 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
@@ -565,13 +556,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/carlossit"><img src="https://avatars.githubusercontent.com/u/213656196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlossit"><b>Carlos Monterrosa</b></a><br><sub>&#64;carlossit · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/PLGuerraDesigns"><img src="https://avatars.githubusercontent.com/u/42278635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PLGuerraDesigns"><b>Pablo L. Guerra</b></a><br><sub>&#64;PLGuerraDesigns · 9 followers</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">62</td>

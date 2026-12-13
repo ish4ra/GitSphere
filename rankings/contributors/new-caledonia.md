@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>83</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>83</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
 
 </div>
 
@@ -125,21 +125,21 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/ellisp"><img src="https://avatars.githubusercontent.com/u/5740570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ellisp"><b>Peter Ellis</b></a><br><sub>&#64;ellisp · 235 followers</sub></td>
+<td align="right"><b>293</b></td>
+<td align="right">270</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">16</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/maximcuynat"><img src="https://avatars.githubusercontent.com/u/93578199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maximcuynat"><b>Maxim</b></a><br><sub>&#64;maximcuynat · 5 followers</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">220</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">34</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/ellisp"><img src="https://avatars.githubusercontent.com/u/5740570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ellisp"><b>Peter Ellis</b></a><br><sub>&#64;ellisp · 235 followers</sub></td>
-<td align="right"><b>241</b></td>
-<td align="right">222</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -818,10 +818,10 @@
 | 🥇 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **392** | #1 |
 | 🥈 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **291** | #2 |
 | 🥉 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **35** | #10 |
-| 4 | [Maxim](https://github.com/maximcuynat) <sub>&#64;maximcuynat</sub> | **34** | #12 |
+| 4 | [Maxim](https://github.com/maximcuynat) <sub>&#64;maximcuynat</sub> | **34** | #13 |
 | 5 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **20** | #7 |
-| 6 | [Damien DALY](https://github.com/maitredede) <sub>&#64;maitredede</sub> | **14** | #24 |
-| 7 | [Peter Ellis](https://github.com/ellisp) <sub>&#64;ellisp</sub> | **12** | #13 |
+| 6 | [Peter Ellis](https://github.com/ellisp) <sub>&#64;ellisp</sub> | **16** | #12 |
+| 7 | [Damien DALY](https://github.com/maitredede) <sub>&#64;maitredede</sub> | **14** | #24 |
 | 8 | [Julien](https://github.com/Julien-Fruteau) <sub>&#64;Julien-Fruteau</sub> | **11** | #17 |
 | 9 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **6** | #4 |
 | 10 | [TiffanyVidal](https://github.com/TiffanyVidal) <sub>&#64;TiffanyVidal</sub> | **3** | #50 |
@@ -835,7 +835,7 @@
 - **Measured:** 159 of 247 discovered developers (88 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 20 of 65 in round 1.
+- **Location discovery:** term 21 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

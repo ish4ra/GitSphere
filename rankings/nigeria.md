@@ -172,28 +172,28 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/libracoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libracoder/bootstrap-offline-docs"><b>libracoder/bootstrap-offline-docs</b></a><br><sub>Bootstrap offline documentation (v4.4 - v5.3)</sub></td>
-<td align="right"><b>974</b></td>
+<td align="right"><b>972</b></td>
 <td align="right">247</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/sirrobot01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sirrobot01/decypharr"><b>sirrobot01/decypharr</b></a><br><sub>Media gateway for Debrid &amp; Usenet.</sub></td>
-<td align="right"><b>952</b></td>
-<td align="right">158</td>
-<td>Go</td>
+<td><img src="https://github.com/eyeke04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyeke04/Books"><b>eyeke04/Books</b></a></td>
+<td align="right"><b>961</b></td>
+<td align="right">199</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/eyeke04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyeke04/Books"><b>eyeke04/Books</b></a></td>
-<td align="right"><b>951</b></td>
-<td align="right">197</td>
-<td>—</td>
+<td><img src="https://github.com/sirrobot01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sirrobot01/decypharr"><b>sirrobot01/decypharr</b></a><br><sub>Media gateway for Debrid &amp; Usenet.</sub></td>
+<td align="right"><b>954</b></td>
+<td align="right">159</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/IzyPro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IzyPro/WatchDog"><b>IzyPro/WatchDog</b></a><br><sub>WatchDog is a Realtime Message, Event, HTTP (Request &amp; Response) and Exception logger and viewer for ASP.Net Core Web A…</sub></td>
-<td align="right"><b>903</b></td>
+<td align="right"><b>902</b></td>
 <td align="right">135</td>
 <td>C#</td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/thecodearcher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodearcher/limen"><b>thecodearcher/limen</b></a><br><sub>Modern, composable authentication for Go</sub></td>
-<td align="right"><b>600</b></td>
+<td align="right"><b>599</b></td>
 <td align="right">29</td>
 <td>Go</td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/DavidCyrilTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidCyrilTech/Anita-V4"><b>DavidCyrilTech/Anita-V4</b></a><br><sub>Powered by David Cyril Tech</sub></td>
-<td align="right"><b>586</b></td>
+<td align="right"><b>587</b></td>
 <td align="right">1,798</td>
 <td>JavaScript</td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Youngestdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Youngestdev/fastapi-mongo"><b>Youngestdev/fastapi-mongo</b></a><br><sub>Template for building FastAPI applications with MongoDB.</sub></td>
-<td align="right"><b>543</b></td>
+<td align="right"><b>542</b></td>
 <td align="right">98</td>
 <td>Python</td>
 </tr>
@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/flexcomng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flexcomng/erpnext_quick_install"><b>flexcomng/erpnext&#95;quick&#95;install</b></a><br><sub>Unattended install script for ERPNext Versions, 13 to 16</sub></td>
 <td align="right"><b>383</b></td>
-<td align="right">246</td>
+<td align="right">245</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -375,23 +375,23 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/adeolaadeoti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adeolaadeoti/adeolaadeoti-portfolio"><b>adeolaadeoti/adeolaadeoti-portfolio</b></a><br><sub>My personal website</sub></td>
-<td align="right"><b>364</b></td>
+<td align="right"><b>365</b></td>
 <td align="right">74</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/DavidCyrilTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidCyrilTech/Anita-V5"><b>DavidCyrilTech/Anita-V5</b></a><br><sub>Powered by David Cyril Tech</sub></td>
+<td align="right"><b>356</b></td>
+<td align="right">1,007</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/Temitayo-spec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Temitayo-spec/Raft-Landing-Page"><b>Temitayo-spec/Raft-Landing-Page</b></a><br><sub>A landing page built with, Next.js, Styled-Components, GSAP and Framer-Motion 😎✨</sub></td>
 <td align="right"><b>355</b></td>
 <td align="right">59</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/DavidCyrilTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidCyrilTech/Anita-V5"><b>DavidCyrilTech/Anita-V5</b></a><br><sub>Powered by David Cyril Tech</sub></td>
-<td align="right"><b>354</b></td>
-<td align="right">1,007</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/Temidtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Temidtech/Flutter-Cheat-Sheet"><b>Temidtech/Flutter-Cheat-Sheet</b></a><br><sub>You need to get started quickly with Flutter? Here are some cheats that will help you build your next billion dollar ap…</sub></td>
-<td align="right"><b>323</b></td>
+<td align="right"><b>322</b></td>
 <td align="right">81</td>
 <td>—</td>
 </tr>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/amirsanni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amirsanni/Video-Call-App"><b>amirsanni/Video-Call-App</b></a><br><sub>A text, audio and video chat application built with webRTC and Ratchet (PHP WebSocket)</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>244</b></td>
 <td align="right">140</td>
 <td>JavaScript</td>
 </tr>
@@ -758,7 +758,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 174 stars; 150 attributed candidates are tracked.
-- 135 multi-repository owners are queued for expansion.
+- 129 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

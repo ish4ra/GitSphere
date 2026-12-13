@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CI.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sidevesh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sidevesh/Luminance"><b>sidevesh/Luminance</b></a><br><sub>A simple GTK application to control brightness of displays including external displays supporting DDC/CI</sub></td>
-<td align="right"><b>185</b></td>
+<td align="right"><b>187</b></td>
 <td align="right">19</td>
 <td>C</td>
 </tr>
@@ -747,7 +747,7 @@
 | Vue | 2 | █▏ | 280 | #3 <a href="https://github.com/catchain/tonscan">catchain/tonscan</a> |
 | Kotlin | 2 | █▏ | 51 | #14 <a href="https://github.com/agnamc9/ArcsView">agnamc9/ArcsView</a> |
 | V | 2 | █▏ | 16 | #20 <a href="https://github.com/ske-ci/vite">ske-ci/vite</a> |
-| C | 1 | ▌ | 185 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
+| C | 1 | ▌ | 187 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
 | MDX | 1 | ▌ | 45 | #13 <a href="https://github.com/lomiafrica/lomi.">lomiafrica/lomi.</a> |
 | C++ | 1 | ▌ | 9 | #33 <a href="https://github.com/sanayasfp/WirelessAudioStream">sanayasfp/WirelessAudioStream</a> |
 | PowerShell | 1 | ▌ | 7 | #44 <a href="https://github.com/AngeTia/CheckUACBypass">AngeTia/CheckUACBypass</a> |

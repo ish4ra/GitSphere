@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 868</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/bishwaghimire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bishwaghimire/ai-learning-roadmaps"><b>bishwaghimire/ai-learning-roadmaps</b></a><br><sub>A complete, structured hub for learning Artificial Intelligence — covering AI, Machine Learning, Deep Learning, and Dat…</sub></td>
-<td align="right"><b>1,226</b></td>
+<td align="right"><b>1,228</b></td>
 <td align="right">139</td>
 <td>—</td>
 </tr>
@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/dondai1234.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dondai1234/master-fetch"><b>dondai1234/master-fetch</b></a><br><sub>MCP server for web fetching with Cloudflare bypass, Trafilatura extraction, and smart routing. Free, self-hosted, no AP…</sub></td>
-<td align="right"><b>910</b></td>
-<td align="right">79</td>
+<td align="right"><b>911</b></td>
+<td align="right">80</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -129,8 +129,8 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/bhimrazy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhimrazy/receipt-ocr"><b>bhimrazy/receipt-ocr</b></a><br><sub>An efficient OCR engine for receipt image processing.</sub></td>
-<td align="right"><b>771</b></td>
+<td><img src="https://github.com/bhimrazy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhimrazy/receipt-ocr"><b>bhimrazy/receipt-ocr</b></a><br><sub>Receipt OCR: turn receipt photos into structured JSON with vision LLMs. CLI, library and API for any OpenAI-compatible…</sub></td>
+<td align="right"><b>772</b></td>
 <td align="right">92</td>
 <td>Python</td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/ThinamXx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThinamXx/300Days__MachineLearningDeepLearning"><b>ThinamXx/300Days&#95;&#95;MachineLearningDeepLearning</b></a><br><sub>I am sharing my Journey of 300DaysOfData in Machine Learning and Deep Learning.</sub></td>
-<td align="right"><b>598</b></td>
+<td align="right"><b>599</b></td>
 <td align="right">169</td>
 <td>—</td>
 </tr>
@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/Dovakiin0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dovakiin0/Kitsune"><b>Dovakiin0/Kitsune</b></a><br><sub>Stream anime with no Ads</sub></td>
-<td align="right"><b>590</b></td>
-<td align="right">247</td>
+<td align="right"><b>591</b></td>
+<td align="right">250</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/hemantapkh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hemantapkh/TorrentHunt"><b>hemantapkh/TorrentHunt</b></a><br><sub>🏴☠️ The ultimate torrent bot on telegram</sub></td>
 <td align="right"><b>374</b></td>
-<td align="right">121</td>
+<td align="right">122</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><img src="https://github.com/hemantapkh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hemantapkh/PyBirthdayWish"><b>hemantapkh/PyBirthdayWish</b></a><br><sub>🎈🎁 Wish your loved one a warm Happy Birthday in a pythonic way inside a terminal.</sub></td>
 <td align="right"><b>343</b></td>
-<td align="right">238</td>
+<td align="right">237</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/Kyutefox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kyutefox/Iconify"><b>Kyutefox/Iconify</b></a><br><sub>Upgrade your designs with our browser extension! Download premium SVG icons and stickers from Flaticon, Icons8, and Ico…</sub></td>
 <td align="right"><b>304</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -614,7 +614,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/adityathebe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adityathebe/telegramForwarder"><b>adityathebe/telegramForwarder</b></a> <sub>archived</sub><br><sub>Telegram bot to forward messages</sub></td>
 <td align="right"><b>172</b></td>
-<td align="right">112</td>
+<td align="right">111</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -760,7 +760,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 155 stars; 150 attributed candidates are tracked.
-- 139 multi-repository owners are queued for expansion.
+- 134 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"SC","name":"Seychelles","slug":"seychelles"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":52,"ownerExpansionBacklog":149,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":22,"terms":39,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":52,"ownerExpansionBacklog":149,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":25,"terms":39,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMTU1MjA5NQ==","name":"api-connectors","nameWithOwner":"BitMEX/api-connectors","url":"https://github.com/BitMEX/api-connectors","description":"Libraries for connecting to the BitMEX API.","stars":906,"forks":772,"primaryLanguage":"C++","license":null,"createdAt":"2014-07-07T01:07:10Z","pushedAt":"2024-05-29T01:29:07Z","archived":false,"owner":{"login":"BitMEX","name":"BitMEX: Bitcoin Mercantile Exchange","type":"Organization","url":"https://github.com/BitMEX","location":"Mahé, Seychelles","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-10"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk1MzE0MjQwMA==","name":"google_inception_v3_for_caffe","nameWithOwner":"smichalowski/google_inception_v3_for_caffe","url":"https://github.com/smichalowski/google_inception_v3_for_caffe","description":"Google Inception (deepdream) v3 for Caffe","stars":159,"forks":108,"primaryLanguage":null,"license":null,"createdAt":"2016-03-04T14:52:53Z","pushedAt":"2016-07-05T19:53:10Z","archived":false,"owner":{"login":"smichalowski","name":"Sebastian Michalowski","type":"User","url":"https://github.com/smichalowski","location":"Victoria, Seychelles","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":null,"name":"SampleReact","nameWithOwner":"Keerthii-r/SampleReact","url":"https://github.com/Keerthii-r/SampleReact","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2022-05-09T08:51:01Z","pushedAt":"2022-05-09T08:51:03Z","archived":false,"owner":{"login":"Keerthii-r","name":"KEERTHIVASAN RAVICHANDRAN","type":"User","url":"https://github.com/Keerthii-r","location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-03","pendingRevalidation":true},
   {"rank":100,"id":null,"name":"refal","nameWithOwner":"larp-devs/refal","url":"https://github.com/larp-devs/refal","description":null,"stars":0,"forks":0,"primaryLanguage":"Rust","license":null,"createdAt":"2025-04-08T15:46:07Z","pushedAt":"2025-04-08T16:36:42Z","archived":false,"owner":{"login":"larp-devs","name":"larp devs","type":"Organization","url":"https://github.com/larp-devs","location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-03","pendingRevalidation":true}
 ],
-"contentHash": "0d66dd29dd8261c7",
-"updatedAt": "2026-12-13T08:06:23.782Z",
+"contentHash": "46fed1da153a0d2a",
+"updatedAt": "2026-12-13T21:59:58.102Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T08:06:23.782Z"
+"generatedAt": "2026-12-13T21:59:58.102Z"
 }

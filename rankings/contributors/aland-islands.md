@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../aland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 64</sub></a> | <a href="../developers/aland-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 136</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 56</sub> |
+| <a href="../aland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 65</sub></a> | <a href="../developers/aland-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 136</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 56</sub> |
 | :---: | :---: | :---: |
 
 </div>

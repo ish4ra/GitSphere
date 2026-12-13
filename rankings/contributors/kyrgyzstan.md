@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 796</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 111</sub> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 797</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 111</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/toksaitov"><img src="https://avatars.githubusercontent.com/u/97272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toksaitov"><b>Toksaitov Dmitrii Alexandrovich</b></a><br><sub>&#64;toksaitov · 182 followers</sub></td>
-<td align="right"><b>14,617</b></td>
-<td align="right">9,321</td>
+<td align="right"><b>15,009</b></td>
+<td align="right">9,515</td>
 <td align="right">10</td>
 <td align="right">0</td>
-<td align="right">5,274</td>
+<td align="right">5,473</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -674,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/CyberLight"><img src="https://avatars.githubusercontent.com/u/2742061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyberLight"><b>Aleksandr Vishniakov</b></a><br><sub>&#64;CyberLight · 123 followers</sub></td>
+<td><a href="https://github.com/CyberLight"><img src="https://avatars.githubusercontent.com/u/2742061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyberLight"><b>Aleksandr Vishniakov</b></a><br><sub>&#64;CyberLight · 122 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">13</td>
 <td align="right">0</td>
@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/temirovazat"><img src="https://avatars.githubusercontent.com/u/79245174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/temirovazat"><b>Temirov Azat</b></a><br><sub>&#64;temirovazat · 2,212 followers</sub></td>
+<td><a href="https://github.com/temirovazat"><img src="https://avatars.githubusercontent.com/u/79245174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/temirovazat"><b>Temirov Azat</b></a><br><sub>&#64;temirovazat · 2,211 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td align="right">1</td>
@@ -990,7 +990,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Toksaitov Dmitrii Alexandrovich](https://github.com/toksaitov) <sub>&#64;toksaitov</sub> | **5,274** | #1 |
+| 🥇 | [Toksaitov Dmitrii Alexandrovich](https://github.com/toksaitov) <sub>&#64;toksaitov</sub> | **5,473** | #1 |
 | 🥈 | [Mansurshakh Japarov](https://github.com/oxura) <sub>&#64;oxura</sub> | **246** | #4 |
 | 🥉 | [Evgeny Dontsov](https://github.com/dontsovcmc) <sub>&#64;dontsovcmc</sub> | **32** | #3 |
 | 4 | [Teimur Gasanov](https://github.com/teimurjan) <sub>&#64;teimurjan</sub> | **20** | #7 |
@@ -1007,7 +1007,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 168 of 796 discovered developers (628 awaiting measurement).
+- **Measured:** 168 of 797 discovered developers (629 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 89 in round 1.

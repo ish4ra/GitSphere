@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/StaticMania.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StaticMania/keep-react"><b>StaticMania/keep-react</b></a><br><sub>Keep React is an open-source component library built on Tailwind CSS and React.js. It provides a versatile set of pre-d…</sub></td>
-<td align="right"><b>1,432</b></td>
+<td align="right"><b>1,431</b></td>
 <td align="right">114</td>
 <td>TypeScript</td>
 </tr>
@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/seraui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seraui/seraui"><b>seraui/seraui</b></a><br><sub>UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful…</sub></td>
+<td align="right"><b>1,345</b></td>
+<td align="right">94</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/thedevsaddam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedevsaddam/govalidator"><b>thedevsaddam/govalidator</b></a><br><sub>Validate Golang request data with simple rules. Highly inspired by Laravel&#39;s request validation.</sub></td>
 <td align="right"><b>1,343</b></td>
 <td align="right">121</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><img src="https://github.com/seraui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seraui/seraui"><b>seraui/seraui</b></a><br><sub>UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful…</sub></td>
-<td align="right"><b>1,343</b></td>
-<td align="right">94</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -319,23 +319,23 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/sjsakib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sjsakib/cfviz"><b>sjsakib/cfviz</b></a><br><sub>Visualizes user data from codeforces.com using the official API</sub></td>
-<td align="right"><b>1,189</b></td>
+<td align="right"><b>1,191</b></td>
 <td align="right">67</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/abubakarsiddik31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abubakarsiddik31/claude-skills-collection"><b>abubakarsiddik31/claude-skills-collection</b></a><br><sub>A curated collection of official and community-built Claude Skills – extend Anthropic&#39;s Claude with powerful, modular c…</sub></td>
+<td align="right"><b>1,160</b></td>
+<td align="right">238</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/hrshadhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hrshadhin/school-management-system"><b>hrshadhin/school-management-system</b></a><br><sub>Another School Management System</sub></td>
 <td align="right"><b>1,159</b></td>
 <td align="right">1,000</td>
 <td>Blade</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><img src="https://github.com/abubakarsiddik31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abubakarsiddik31/claude-skills-collection"><b>abubakarsiddik31/claude-skills-collection</b></a><br><sub>A curated collection of official and community-built Claude Skills – extend Anthropic&#39;s Claude with powerful, modular c…</sub></td>
-<td align="right"><b>1,157</b></td>
-<td align="right">236</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/devsonket.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devsonket/devsonket.github.io"><b>devsonket/devsonket.github.io</b></a><br><sub>🎨🛠📌 সম্পূর্ণ বাংলায় ডেভেলপার চিটশিট 🎨🛠📌</sub></td>
-<td align="right"><b>1,038</b></td>
+<td align="right"><b>1,037</b></td>
 <td align="right">599</td>
 <td>JavaScript</td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/samayun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samayun/devbooks"><b>samayun/devbooks</b></a><br><sub>Open Source Resources</sub></td>
-<td align="right"><b>1,006</b></td>
+<td align="right"><b>1,005</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
@@ -474,14 +474,14 @@
 <td align="right">65</td>
 <td><img src="https://github.com/adar2378.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adar2378/pin_code_fields"><b>adar2378/pin&#95;code&#95;fields</b></a><br><sub>A flutter package which will help you to generate pin code fields with beautiful design and animations. Can be useful f…</sub></td>
 <td align="right"><b>795</b></td>
-<td align="right">384</td>
+<td align="right">385</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/iamismile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamismile/web-dev-resources"><b>iamismile/web-dev-resources</b></a><br><sub>The complete web development resources you ever need. More than 150+ resources for your web development.</sub></td>
-<td align="right"><b>792</b></td>
-<td align="right">204</td>
+<td align="right"><b>793</b></td>
+<td align="right">210</td>
 <td>—</td>
 </tr>
 <tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/ShaifArfan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ShaifArfan/one-page-website-html-css-project"><b>ShaifArfan/one-page-website-html-css-project</b></a><br><sub>This project is for html &amp; css practice. We made this for youtube tutorial purpose.</sub></td>
 <td align="right"><b>698</b></td>
-<td align="right">734</td>
+<td align="right">733</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -647,23 +647,23 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/siambhau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siambhau/FreeFireApi"><b>siambhau/FreeFireApi</b></a><br><sub>Free Fire Centralized REST API — 34 endpoints across 19 groups. Player Info, JWT, Ban Check, Guild Tools, Bind/Unbind,…</sub></td>
+<td align="right"><b>631</b></td>
+<td align="right">70</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/OpenBangla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenBangla/OpenBangla-Keyboard"><b>OpenBangla/OpenBangla-Keyboard</b></a><br><sub>An OpenSource, Unicode compliant Bengali Input Method</sub></td>
 <td align="right"><b>628</b></td>
 <td align="right">94</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">91</td>
-<td><img src="https://github.com/siambhau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siambhau/FreeFireApi"><b>siambhau/FreeFireApi</b></a><br><sub>Free Fire Centralized REST API — 34 endpoints across 19 groups. Player Info, JWT, Ban Check, Guild Tools, Bind/Unbind,…</sub></td>
-<td align="right"><b>624</b></td>
-<td align="right">70</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">92</td>
 <td><img src="https://github.com/manjurulhoque.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manjurulhoque/django-job-portal"><b>manjurulhoque/django-job-portal</b></a><br><sub>Job portal application using Django</sub></td>
-<td align="right"><b>622</b></td>
-<td align="right">277</td>
+<td align="right"><b>623</b></td>
+<td align="right">278</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -749,7 +749,7 @@
 | Jupyter Notebook | 1 | ▍ | 3.2k | #10 <a href="https://github.com/darkprinx/break-the-ice-with-python">darkprinx/break-the-ice-with-python</a> |
 | Java | 1 | ▍ | 1.7k | #25 <a href="https://github.com/Agontuk/react-native-geolocation-service">Agontuk/react-native-geolocation-service</a> |
 | Rust | 1 | ▍ | 668 | #80 <a href="https://github.com/mdgaziur/findex">mdgaziur/findex</a> |
-| C++ | 1 | ▍ | 628 | #90 <a href="https://github.com/OpenBangla/OpenBangla-Keyboard">OpenBangla/OpenBangla-Keyboard</a> |
+| C++ | 1 | ▍ | 628 | #91 <a href="https://github.com/OpenBangla/OpenBangla-Keyboard">OpenBangla/OpenBangla-Keyboard</a> |
 
 </details>
 
@@ -759,7 +759,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 576 stars; 150 attributed candidates are tracked.
-- 122 multi-repository owners are queued for expansion.
+- 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 172 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../curacao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 72</sub></a> | <a href="../developers/curacao.md">👥<br><sub>Developers</sub><br><sub>🟢 84</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 37</sub> |
+| <a href="../curacao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 70</sub></a> | <a href="../developers/curacao.md">👥<br><sub>Developers</sub><br><sub>🟢 84</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 37</sub> |
 | :---: | :---: | :---: |
 
 </div>

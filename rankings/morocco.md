@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/Santofer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Santofer/Remindian"><b>Santofer/Remindian</b></a><br><sub>Sync Obsidian Tasks or TaskNotes with Apple Reminders or Things 3 — two-way sync, surgical edits, tag mapping, menu-bar…</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">26</td>
 <td>Swift</td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/khaouitiabdelhakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khaouitiabdelhakim/Gmail-Creation-Automation-Python"><b>khaouitiabdelhakim/Gmail-Creation-Automation-Python</b></a><br><sub>This script allows you to automate the creation of Gmail accounts using the Selenium automation framework with the Chro…</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>353</b></td>
 <td align="right">103</td>
 <td>Python</td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ZOUHAIRFGRA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZOUHAIRFGRA/100-Project-Ideas-for-Full-Stack-Developers"><b>ZOUHAIRFGRA/100-Project-Ideas-for-Full-Stack-Developers</b></a><br><sub>Welcome to the &quot;100 Project Ideas for Full Stack Developers&quot; repository. This project was created with the aim of provi…</sub></td>
-<td align="right"><b>329</b></td>
+<td align="right"><b>330</b></td>
 <td align="right">37</td>
 <td>—</td>
 </tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/xM0kht4r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xM0kht4r/AV-EDR-Killer"><b>xM0kht4r/AV-EDR-Killer</b></a><br><sub>AV/EDR processes termination by exploiting a vulnerable driver (BYOVD)</sub></td>
-<td align="right"><b>311</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">55</td>
 <td>Rust</td>
 </tr>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/sheafui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheafui/components"><b>sheafui/components</b></a><br><sub>Open source Blade components with Alpine.js and Livewire support for Laravel applications. Install directly into your c…</sub></td>
 <td align="right"><b>307</b></td>
-<td align="right">23</td>
+<td align="right">22</td>
 <td>Blade</td>
 </tr>
 <tr>
@@ -501,8 +501,8 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/ImadSaddik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ImadSaddik/Train_Your_Language_Model_Course"><b>ImadSaddik/Train&#95;Your&#95;Language&#95;Model&#95;Course</b></a><br><sub>Train a language model to chat like you using your personal conversations from WhatsApp, Telegram, Signal, or other pla…</sub></td>
-<td align="right"><b>299</b></td>
-<td align="right">162</td>
+<td align="right"><b>300</b></td>
+<td align="right">163</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -689,24 +689,24 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/DahSidiAbdallah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DahSidiAbdallah/ConkerBFDReloaded"><b>DahSidiAbdallah/ConkerBFDReloaded</b></a><br><sub>Conker&#39;s Bad Fur Day running natively on PC: an N64 recompilation with a Classic mode true to the N64 and a Modern mode…</sub></td>
+<td align="right"><b>217</b></td>
+<td align="right">14</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/elghazal-a.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elghazal-a/autowire"><b>elghazal-a/autowire</b></a><br><sub>Automatically configure Wireguard interfaces in distributed system. It supports Consul as backend.</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">20</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/salahhusa9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salahhusa9/laravel-updater"><b>salahhusa9/laravel-updater</b></a><br><sub>Laravel Updater is a simple yet powerful package for updater your Laravel applications. It makes it easy to upgrade you…</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">19</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/DahSidiAbdallah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DahSidiAbdallah/ConkerBFDReloaded"><b>DahSidiAbdallah/ConkerBFDReloaded</b></a><br><sub>Conker&#39;s Bad Fur Day running natively on PC: an N64 recompilation with a Classic mode true to the N64 and a Modern mode…</sub></td>
-<td align="right"><b>214</b></td>
-<td align="right">14</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 15 | ████████ | 9.1k | #4 <a href="https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template">wassim249/fastapi-langgraph-agent-produ…</a> |
 | JavaScript | 10 | █████▍ | 28k | #2 <a href="https://github.com/benweet/stackedit">benweet/stackedit</a> |
-| C++ | 9 | ████▊ | 3.5k | #16 <a href="https://github.com/SaadAhla/FilelessPELoader">SaadAhla/FilelessPELoader</a> |
+| C++ | 9 | ████▊ | 3.6k | #16 <a href="https://github.com/SaadAhla/FilelessPELoader">SaadAhla/FilelessPELoader</a> |
 | PHP | 8 | ████▎ | 3.9k | #14 <a href="https://github.com/devaslanphp/project-management">devaslanphp/project-management</a> |
 | Go | 7 | ███▊ | 6.4k | #5 <a href="https://github.com/yassinebenaid/bunster">yassinebenaid/bunster</a> |
 | TypeScript | 7 | ███▊ | 4.6k | #8 <a href="https://github.com/yjose/reactjs-popup">yjose/reactjs-popup</a> |
@@ -751,7 +751,7 @@
 | PLSQL | 1 | ▌ | 28k | #1 <a href="https://github.com/NawfalMotii79/PLFM_RADAR">NawfalMotii79/PLFM&#95;RADAR</a> |
 | Kotlin | 1 | ▌ | 586 | #30 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
 | C# | 1 | ▌ | 511 | #32 <a href="https://github.com/itisnajim/SocketIOUnity">itisnajim/SocketIOUnity</a> |
-| Swift | 1 | ▌ | 378 | #49 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |
+| Swift | 1 | ▌ | 379 | #49 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |
 | R | 1 | ▌ | 363 | #55 <a href="https://github.com/salimk/Rcrawler">salimk/Rcrawler</a> |
 | OCaml | 1 | ▌ | 322 | #60 <a href="https://github.com/mirleft/ocaml-tls">mirleft/ocaml-tls</a> |
 | Blade | 1 | ▌ | 307 | #67 <a href="https://github.com/sheafui/components">sheafui/components</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 210 stars; 150 attributed candidates are tracked.
-- 130 multi-repository owners are queued for expansion.
+- 126 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/ianharrigan"><img src="https://avatars.githubusercontent.com/u/3024242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianharrigan"><b>Ian Harrigan</b></a><br><sub>&#64;ianharrigan · 125 followers</sub></td>
+<td><a href="https://github.com/ianharrigan"><img src="https://avatars.githubusercontent.com/u/3024242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianharrigan"><b>Ian Harrigan</b></a><br><sub>&#64;ianharrigan · 124 followers</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">91</td>
 <td align="right">0</td>
@@ -458,6 +458,15 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/dottedmag"><img src="https://avatars.githubusercontent.com/u/16120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dottedmag"><b>Mikhail Gusarov</b></a><br><sub>&#64;dottedmag · 95 followers</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">62</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">9</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/Matthias-VP-UoM"><img src="https://avatars.githubusercontent.com/u/129401057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matthias-VP-UoM"><b>Matthias Vassallo Pulis</b></a><br><sub>&#64;Matthias-VP-UoM · 4 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">62</td>
@@ -466,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/andrezammit"><img src="https://avatars.githubusercontent.com/u/1511456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrezammit"><b>André Zammit</b></a><br><sub>&#64;andrezammit · 4 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">62</td>
@@ -475,22 +484,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Allysh0w"><img src="https://avatars.githubusercontent.com/u/33167123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Allysh0w"><b>Allyson Martins</b></a><br><sub>&#64;Allysh0w · 48 followers</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">15</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/dottedmag"><img src="https://avatars.githubusercontent.com/u/16120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dottedmag"><b>Mikhail Gusarov</b></a><br><sub>&#64;dottedmag · 95 followers</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">47</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -737,7 +737,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/nevillegrech"><img src="https://avatars.githubusercontent.com/u/4048285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nevillegrech"><b>Neville Grech</b></a><br><sub>&#64;nevillegrech · 111 followers</sub></td>
+<td><a href="https://github.com/nevillegrech"><img src="https://avatars.githubusercontent.com/u/4048285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nevillegrech"><b>Neville Grech</b></a><br><sub>&#64;nevillegrech · 112 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">5</td>
 <td align="right">2</td>

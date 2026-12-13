@@ -702,8 +702,8 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/jovyzabel"><img src="https://avatars.githubusercontent.com/u/97224435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jovyzabel"><b>Jovy Monka</b></a><br><sub>&#64;jovyzabel · 3 followers</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">16</td>
+<td align="right"><b>20</b></td>
+<td align="right">15</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 964</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 965</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/driftingly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/driftingly/rector-laravel"><b>driftingly/rector-laravel</b></a><br><sub>Rector upgrades rules for Laravel</sub></td>
-<td align="right"><b>1,304</b></td>
-<td align="right">123</td>
+<td align="right"><b>1,305</b></td>
+<td align="right">124</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Nolovenodie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nolovenodie/emby-crx"><b>Nolovenodie/emby-crx</b></a><br><sub>Emby 增强/美化 插件 (适用于 Chrome 内核浏览器 / EmbyServer)</sub></td>
-<td align="right"><b>1,252</b></td>
+<td align="right"><b>1,251</b></td>
 <td align="right">110</td>
 <td>JavaScript</td>
 </tr>
@@ -403,14 +403,14 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/phunterlau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phunterlau/wangfeng-rnn"><b>phunterlau/wangfeng-rnn</b></a><br><sub>Multi-layer RNN building Wang Feng style lyric</sub></td>
-<td align="right"><b>331</b></td>
+<td align="right"><b>330</b></td>
 <td align="right">81</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/swlkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swlkr/ryde"><b>swlkr/ryde</b></a><br><sub>ryde is a single person, single file web framework for rust</sub></td>
-<td align="right"><b>325</b></td>
+<td align="right"><b>324</b></td>
 <td align="right">8</td>
 <td>Rust</td>
 </tr>
@@ -689,17 +689,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/thordursk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thordursk/gauge-ui"><b>thordursk/gauge-ui</b></a><br><sub>Composable SVG gauges for React, distributed as a shadcn registry.</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">8</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/SHsuperCM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHsuperCM/CITResewn"><b>SHsuperCM/CITResewn</b></a> <sub>archived</sub><br><sub>Fabric implementation of mcpatcher&#39;s cit</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">143</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/thordursk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thordursk/gauge-ui"><b>thordursk/gauge-ui</b></a><br><sub>Composable SVG gauges for React, distributed as a shadcn registry.</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">8</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -712,14 +712,14 @@
 <td align="right">99</td>
 <td><img src="https://github.com/NoOfficeLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoOfficeLabs/how-to-work-remotely"><b>NoOfficeLabs/how-to-work-remotely</b></a><br><sub>A list of companies or job boards advertising Remote Jobs.</sub></td>
 <td align="right"><b>192</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/DahnJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DahnJ/EO-jobs"><b>DahnJ/EO-jobs</b></a><br><sub>🛰️ List of earth observation companies and job sites</sub></td>
 <td align="right"><b>189</b></td>
-<td align="right">14</td>
+<td align="right">15</td>
 <td>Haskell</td>
 </tr>
 </tbody>
@@ -746,14 +746,14 @@
 | HTML | 3 | █▍ | 1.4k | #31 <a href="https://github.com/jh3y/driveway">jh3y/driveway</a> |
 | Kotlin | 2 | █ | 4.3k | #5 <a href="https://github.com/EhViewer-NekoInverter/EhViewer">EhViewer-NekoInverter/EhViewer</a> |
 | C | 2 | █ | 2.8k | #11 <a href="https://github.com/HermannBjorgvin/Clawdmeter">HermannBjorgvin/Clawdmeter</a> |
-| Rust | 2 | █ | 524 | #56 <a href="https://github.com/swlkr/ryde">swlkr/ryde</a> |
+| Rust | 2 | █ | 523 | #56 <a href="https://github.com/swlkr/ryde">swlkr/ryde</a> |
 | Java | 2 | █ | 426 | #79 <a href="https://github.com/penguin-statistics/backend">penguin-statistics/backend</a> |
 | SCSS | 1 | ▌ | 1.8k | #13 <a href="https://github.com/jh3y/whirl">jh3y/whirl</a> |
 | TeX | 1 | ▌ | 922 | #21 <a href="https://github.com/SuprDewd/T-414-AFLV">SuprDewd/T-414-AFLV</a> |
 | Vue | 1 | ▌ | 411 | #46 <a href="https://github.com/penguin-statistics/frontend-v2">penguin-statistics/frontend-v2</a> |
 | Mathematica | 1 | ▌ | 403 | #48 <a href="https://github.com/szhorvat/MaTeX">szhorvat/MaTeX</a> |
 | C# | 1 | ▌ | 371 | #50 <a href="https://github.com/ncatlin/rgat">ncatlin/rgat</a> |
-| Shell | 1 | ▌ | 331 | #55 <a href="https://github.com/phunterlau/wangfeng-rnn">phunterlau/wangfeng-rnn</a> |
+| Shell | 1 | ▌ | 330 | #55 <a href="https://github.com/phunterlau/wangfeng-rnn">phunterlau/wangfeng-rnn</a> |
 | Solidity | 1 | ▌ | 242 | #76 <a href="https://github.com/imbue-bit/no_JIT">imbue-bit/no&#95;JIT</a> |
 | Jupyter Notebook | 1 | ▌ | 223 | #82 <a href="https://github.com/DahnJ/H3-Pandas">DahnJ/H3-Pandas</a> |
 | OCaml | 1 | ▌ | 215 | #88 <a href="https://github.com/technomancy/grenchman">technomancy/grenchman</a> |
@@ -768,7 +768,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 189 stars; 150 attributed candidates are tracked.
-- 139 multi-repository owners are queued for expansion.
+- 138 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../faroe-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 99</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 120</sub> | <a href="../contributors/faroe-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 55</sub></a> |
+| <a href="../faroe-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 98</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 120</sub> | <a href="../contributors/faroe-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 55</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>120</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;666 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>120</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;663 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FO.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/kruseio"><img src="https://avatars.githubusercontent.com/u/46799551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kruseio"><b>Ragnar Kruse</b></a><br><sub>&#64;kruseio</sub></td>
-<td align="right"><b>190</b></td>
+<td align="right"><b>189</b></td>
 <td align="right">22</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
@@ -213,51 +213,51 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/bxtal-lsn"><img src="https://avatars.githubusercontent.com/u/28003381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bxtal-lsn"><b>Bartal Læarsson</b></a><br><sub>&#64;bxtal-lsn</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">36</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/BergurDavidsen"><img src="https://avatars.githubusercontent.com/u/98157384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BergurDavidsen"><b>BergurDavidsen</b></a><br><sub>&#64;BergurDavidsen</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">28</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/slang123"><img src="https://avatars.githubusercontent.com/u/7000708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slang123"><b>Tummas Joensen</b></a><br><sub>&#64;slang123</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">23</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Yalany"><img src="https://avatars.githubusercontent.com/u/11879147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yalany"><b>Yalany Ofar</b></a><br><sub>&#64;Yalany</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">9</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/sprklng"><img src="https://avatars.githubusercontent.com/u/11649195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sprklng"><b>luisa</b></a><br><sub>&#64;sprklng</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td><sub>Tórshavn, Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/SigmundurMorkore"><img src="https://avatars.githubusercontent.com/u/39065262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SigmundurMorkore"><b>Sigmundur Mørkøre</b></a><br><sub>&#64;SigmundurMorkore</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">6</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/c-zz-u-zz-t"><img src="https://avatars.githubusercontent.com/u/20896228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c-zz-u-zz-t"><b>Cut</b></a><br><sub>&#64;c-zz-u-zz-t</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
+<td><sub>Faroe Islands</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/bxtal-lsn"><img src="https://avatars.githubusercontent.com/u/28003381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bxtal-lsn"><b>Bartal Læarsson</b></a><br><sub>&#64;bxtal-lsn</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">36</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>

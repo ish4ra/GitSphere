@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>85</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>85</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
 
 </div>
 
@@ -44,21 +44,21 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/laurentqro"><img src="https://avatars.githubusercontent.com/u/3141541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurentqro"><b>Laurent Curau</b></a><br><sub>&#64;laurentqro · 39 followers</sub></td>
-<td align="right"><b>824</b></td>
-<td align="right">724</td>
-<td align="right">40</td>
-<td align="right">0</td>
-<td align="right">50</td>
-</tr>
-<tr>
-<td align="right">4</td>
 <td><a href="https://github.com/LovelessCodes"><img src="https://avatars.githubusercontent.com/u/45143926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LovelessCodes"><b>LovelessCodes</b></a><br><sub>&#64;LovelessCodes · 22 followers</sub></td>
 <td align="right"><b>774</b></td>
 <td align="right">427</td>
 <td align="right">254</td>
 <td align="right">10</td>
 <td align="right">50</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td><a href="https://github.com/laurentqro"><img src="https://avatars.githubusercontent.com/u/3141541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurentqro"><b>Laurent Curau</b></a><br><sub>&#64;laurentqro · 39 followers</sub></td>
+<td align="right"><b>656</b></td>
+<td align="right">588</td>
+<td align="right">30</td>
+<td align="right">0</td>
+<td align="right">28</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -800,12 +800,12 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Kristof Moeller](https://github.com/KristofM854) <sub>&#64;KristofM854</sub> | **541** | #2 |
-| 🥈 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **254** | #4 |
+| 🥈 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **254** | #3 |
 | 🥉 | [𝐀𝐱𝐞𝐥𝐥𝐞 💫](https://github.com/MissAxelle) <sub>&#64;MissAxelle</sub> | **200** | #5 |
 | 4 | [Cocotsubo](https://github.com/cocotsubo) <sub>&#64;cocotsubo</sub> | **82** | #14 |
 | 5 | [Stéphane](https://github.com/auvents-brave) <sub>&#64;auvents-brave</sub> | **70** | #6 |
 | 6 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **46** | #8 |
-| 7 | [Laurent Curau](https://github.com/laurentqro) <sub>&#64;laurentqro</sub> | **40** | #3 |
+| 7 | [Laurent Curau](https://github.com/laurentqro) <sub>&#64;laurentqro</sub> | **30** | #4 |
 | 8 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **24** | #7 |
 | 9 | [ProbablyRadi](https://github.com/ProbablyRadi) <sub>&#64;ProbablyRadi</sub> | **18** | #10 |
 | 10 | [PierTho](https://github.com/PierreThoumsin) <sub>&#64;PierreThoumsin</sub> | **14** | #32 |
@@ -818,7 +818,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **12** | #8 |
-| 🥈 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **10** | #4 |
+| 🥈 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **10** | #3 |
 | 🥉 | [mortii](https://github.com/mortii) <sub>&#64;mortii</sub> | **3** | #29 |
 | 4 | [HedgeQuant𝕏](https://github.com/HedgeQuantX) <sub>&#64;HedgeQuantX</sub> | **2** | #30 |
 | 5 | [Aleksandr Vallejo-Sánchez](https://github.com/alekzandev) <sub>&#64;alekzandev</sub> | **2** | #68 |
@@ -835,8 +835,8 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Laurent Curau](https://github.com/laurentqro) <sub>&#64;laurentqro</sub> | **50** | #3 |
-| 🥈 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **50** | #4 |
+| 🥇 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **50** | #3 |
+| 🥈 | [Laurent Curau](https://github.com/laurentqro) <sub>&#64;laurentqro</sub> | **28** | #4 |
 | 🥉 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **21** | #8 |
 | 4 | [Constantine](https://github.com/co-stig) <sub>&#64;co-stig</sub> | **15** | #9 |
 | 5 | [Matteo De Venuto](https://github.com/matteodevenuto) <sub>&#64;matteodevenuto</sub> | **9** | #26 |

@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/MS-WEB-BN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MS-WEB-BN/h4rpy"><b>MS-WEB-BN/h4rpy</b></a><br><sub>Automated WPA/WPA2 PSK attack tool.</sub></td>
 <td align="right"><b>678</b></td>
-<td align="right">90</td>
+<td align="right">89</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -257,13 +257,13 @@
 <td align="right">34</td>
 <td><img src="https://github.com/adnanrahic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanrahic/securing-restful-apis-with-jwt"><b>adnanrahic/securing-restful-apis-with-jwt</b></a><br><sub>How to secure a Nodejs RESTful CRUD API using JSON web tokens?</sub></td>
 <td align="right"><b>335</b></td>
-<td align="right">142</td>
+<td align="right">141</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/adnanrahic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanrahic/nodejs-restful-api"><b>adnanrahic/nodejs-restful-api</b></a><br><sub>How to create a RESTful CRUD API using Nodejs?</sub></td>
-<td align="right"><b>330</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">160</td>
 <td>JavaScript</td>
 </tr>
@@ -763,7 +763,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 71 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- 138 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

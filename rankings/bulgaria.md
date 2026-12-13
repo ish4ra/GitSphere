@@ -389,8 +389,8 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/kiwitcms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiwitcms/kiwitcms"><b>kiwitcms/kiwitcms</b></a><br><sub>open source test management system with over 2 million downloads!</sub></td>
-<td align="right"><b>1,310</b></td>
-<td align="right">381</td>
+<td align="right"><b>1,311</b></td>
+<td align="right">382</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -542,16 +542,16 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/krasimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krasimir/cssx"><b>krasimir/cssx</b></a><br><sub>CSS in JavaScript</sub></td>
-<td align="right"><b>1,000</b></td>
-<td align="right">36</td>
+<td><img src="https://github.com/PactInteractive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PactInteractive/image-downloader"><b>PactInteractive/image-downloader</b></a><br><sub>⬇️ Download images from the web with ease. A browser extension for Google Chrome, Microsoft Edge, and Brave.</sub></td>
+<td align="right"><b>1,001</b></td>
+<td align="right">323</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/PactInteractive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PactInteractive/image-downloader"><b>PactInteractive/image-downloader</b></a><br><sub>⬇️ Download images from the web with ease. A browser extension for Google Chrome, Microsoft Edge, and Brave.</sub></td>
-<td align="right"><b>999</b></td>
-<td align="right">323</td>
+<td><img src="https://github.com/krasimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krasimir/cssx"><b>krasimir/cssx</b></a><br><sub>CSS in JavaScript</sub></td>
+<td align="right"><b>1,000</b></td>
+<td align="right">36</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/eNMS-automation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eNMS-automation/eNMS"><b>eNMS-automation/eNMS</b></a><br><sub>An enterprise-grade vendor-agnostic network automation platform.</sub></td>
-<td align="right"><b>847</b></td>
+<td align="right"><b>846</b></td>
 <td align="right">160</td>
 <td>Python</td>
 </tr>
@@ -763,7 +763,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 691 stars; 150 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

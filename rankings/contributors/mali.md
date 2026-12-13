@@ -503,21 +503,21 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/alkaou"><img src="https://avatars.githubusercontent.com/u/50831171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alkaou"><b>Alkaou Dit Baba Dembele</b></a><br><sub>&#64;alkaou · 18 followers</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">32</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/yacouba01"><img src="https://avatars.githubusercontent.com/u/77977689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yacouba01"><b>Yacouba Doumbia</b></a><br><sub>&#64;yacouba01 · 24 followers</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">18</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">6</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/alkaou"><img src="https://avatars.githubusercontent.com/u/50831171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alkaou"><b>Alkaou Dit Baba Dembele</b></a><br><sub>&#64;alkaou · 17 followers</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">30</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -1012,7 +1012,7 @@
 | 4 | [sed](https://github.com/sudoping01) <sub>&#64;sudoping01</sub> | **27** | #3 |
 | 5 | [Sékou Dayifourou KEITA](https://github.com/Dayifour) <sub>&#64;Dayifour</sub> | **13** | #8 |
 | 6 | [Sidaty Moulaye KOUREICHY](https://github.com/Sidaty) <sub>&#64;Sidaty</sub> | **7** | #56 |
-| 7 | [Yacouba Doumbia](https://github.com/yacouba01) <sub>&#64;yacouba01</sub> | **6** | #55 |
+| 7 | [Yacouba Doumbia](https://github.com/yacouba01) <sub>&#64;yacouba01</sub> | **6** | #54 |
 | 8 | [Fatoumata HAIDARA](https://github.com/fatimahaidara) <sub>&#64;fatimahaidara</sub> | **5** | #68 |
 | 9 | [Mahamadou Issiaka MAIGA (MAIGUS)](https://github.com/maigus223) <sub>&#64;maigus223</sub> | **4** | #17 |
 | 10 | [Kante Mahamadou](https://github.com/mkantem) <sub>&#64;mkantem</sub> | **4** | #29 |

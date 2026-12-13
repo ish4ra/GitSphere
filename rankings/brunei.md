@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;366 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BN.json">JSON</a>
 
-> **Not yet re-verified.** 37 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -467,7 +465,7 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/19FTT1068.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/19FTT1068/BozaWebsite"><b>19FTT1068/BozaWebsite</b></a></td>
+<td><img src="https://github.com/19FTT1068.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/19FTT1068/BozaWebsite"><b>19FTT1068/BozaWebsite</b></a><br><sub>creating a PROTOTYPE website for Boza Remittance</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -488,21 +486,21 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/8185485.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/8185485/Spatial-Programming"><b>8185485/Spatial-Programming</b></a></td>
+<td><img src="https://github.com/8185485.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/8185485/Spatial-Programming"><b>8185485/Spatial-Programming</b></a><br><sub>A beginner to spatial information and analysis</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/90XV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/90XV/alpineserv"><b>90XV/alpineserv</b></a></td>
+<td><img src="https://github.com/90XV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/90XV/alpineserv"><b>90XV/alpineserv</b></a><br><sub>Repo for documenting setting up an Alpine Linux server.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/918Kissbrunei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/918Kissbrunei/918Kiss-Brunei"><b>918Kissbrunei/918Kiss-Brunei</b></a></td>
+<td><img src="https://github.com/918Kissbrunei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/918Kissbrunei/918Kiss-Brunei"><b>918Kissbrunei/918Kiss-Brunei</b></a><br><sub>And as the old argument goes, if your number finally does come in and you catch lightning in a bottle, do you really wa…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -523,14 +521,14 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/aepa97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aepa97/Data-Specilaisation-Repo"><b>aepa97/Data-Specilaisation-Repo</b></a></td>
+<td><img src="https://github.com/aepa97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aepa97/Data-Specilaisation-Repo"><b>aepa97/Data-Specilaisation-Repo</b></a><br><sub>Repo used for online study for the Data Specialistion Course</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/afifNurzakwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afifNurzakwan/running-community"><b>afifNurzakwan/running-community</b></a></td>
+<td><img src="https://github.com/afifNurzakwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afifNurzakwan/running-community"><b>afifNurzakwan/running-community</b></a><br><sub>Web Development 2 Assignment. A website for a running club (Nice Run Club). Admins can upload running events, with weat…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -544,14 +542,14 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/AgladeSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AgladeSoftware/.github"><b>AgladeSoftware/.github</b></a></td>
+<td><img src="https://github.com/AgladeSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AgladeSoftware/.github"><b>AgladeSoftware/.github</b></a><br><sub>Organisation profile for Aglade.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/AimanSafwanSarifulrizal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AimanSafwanSarifulrizal/dopas02"><b>AimanSafwanSarifulrizal/dopas02</b></a></td>
+<td><img src="https://github.com/AimanSafwanSarifulrizal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AimanSafwanSarifulrizal/dopas02"><b>AimanSafwanSarifulrizal/dopas02</b></a><br><sub>Dop-as02</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Blade</td>
@@ -565,7 +563,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/aku1997.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aku1997/news-headline-polarity"><b>aku1997/news-headline-polarity</b></a></td>
+<td><img src="https://github.com/aku1997.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aku1997/news-headline-polarity"><b>aku1997/news-headline-polarity</b></a><br><sub>This program finds and performs and displays the sentiment analysis of all of the headlines from Borneo Bulletin,a news…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -593,14 +591,14 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/alijanah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alijanah/calculate-anything-alfred"><b>alijanah/calculate-anything-alfred</b></a></td>
+<td><img src="https://github.com/alijanah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alijanah/calculate-anything-alfred"><b>alijanah/calculate-anything-alfred</b></a><br><sub>Alfred workflow: live currency, weight, distance, and temperature conversion — no keyword needed. Type directly into Al…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/aliminjuna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliminjuna/myPages"><b>aliminjuna/myPages</b></a></td>
+<td><img src="https://github.com/aliminjuna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliminjuna/myPages"><b>aliminjuna/myPages</b></a><br><sub>This repository is everything pertaining my Pages website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -656,14 +654,14 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/badlialrashid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/badlialrashid/badlialrashid.github.io"><b>badlialrashid/badlialrashid.github.io</b></a></td>
+<td><img src="https://github.com/badlialrashid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/badlialrashid/badlialrashid.github.io"><b>badlialrashid/badlialrashid.github.io</b></a><br><sub>Badli AL Rashid</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/bahit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bahit/iib-as2"><b>bahit/iib-as2</b></a></td>
+<td><img src="https://github.com/bahit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bahit/iib-as2"><b>bahit/iib-as2</b></a><br><sub>AS2 Requirements for IIB Assignment (temporary - delete soon)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
@@ -698,28 +696,28 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/Boboi324.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boboi324/studious-robot"><b>Boboi324/studious-robot</b></a></td>
+<td><img src="https://github.com/Boboi324.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boboi324/studious-robot"><b>Boboi324/studious-robot</b></a><br><sub>science</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/bugemm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bugemm/bugemm"><b>bugemm/bugemm</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><img src="https://github.com/bumplzz69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bumplzz69/natcats-renderer"><b>bumplzz69/natcats-renderer</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
+<td align="right">99</td>
+<td><img src="https://github.com/ChiE-71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChiE-71/learning-CRM"><b>ChiE-71/learning-CRM</b></a><br><sub>A CRM website built with React and node.js, TypeORM and MySQL. This project includes jest for testing.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/ChiE-71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChiE-71/learning-CRM"><b>ChiE-71/learning-CRM</b></a></td>
+<td><img src="https://github.com/chriswalker-afk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chriswalker-afk/alevel-calculus"><b>chriswalker-afk/alevel-calculus</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -730,12 +728,12 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by No language detected (30 repositories)</summary>
+<summary><b>18 languages</b> — led by No language detected (29 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 30 | ████████ | 24 | #16 <a href="https://github.com/mfirdaus/html5-match3">mfirdaus/html5-match3</a> |
-| JavaScript | 18 | ████▊ | 36 | #5 <a href="https://github.com/thewheat/intercom-postman-collection">thewheat/intercom-postman-collection</a> |
+| No language detected | 29 | ████████ | 24 | #16 <a href="https://github.com/mfirdaus/html5-match3">mfirdaus/html5-match3</a> |
+| JavaScript | 19 | █████▎ | 36 | #5 <a href="https://github.com/thewheat/intercom-postman-collection">thewheat/intercom-postman-collection</a> |
 | Python | 12 | ███▎ | 165 | #1 <a href="https://github.com/ailabspace/drl-based-mapless-crowd-navigation-with-perceived-risk">ailabspace/drl-based-mapless-crowd-navi…</a> |
 | PHP | 7 | █▉ | 76 | #2 <a href="https://github.com/Zylioth/Nuqtah-Inventory_Management_System">Zylioth/Nuqtah-Inventory&#95;Management&#95;Sys…</a> |
 | HTML | 7 | █▉ | 3 | #53 <a href="https://github.com/ibrahimsatria/portfolio">ibrahimsatria/portfolio</a> |
@@ -760,8 +758,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 147 attributed candidates are tracked.
-- 37 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 143 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 23 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

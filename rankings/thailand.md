@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/PrithivirajDamodaran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrithivirajDamodaran/Gramformer"><b>PrithivirajDamodaran/Gramformer</b></a><br><sub>A framework for detecting, highlighting and correcting grammatical errors on natural language text. Created by Prithivi…</sub></td>
-<td align="right"><b>1,581</b></td>
+<td align="right"><b>1,579</b></td>
 <td align="right">172</td>
 <td>Python</td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/thClaws.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thClaws/thClaws"><b>thClaws/thClaws</b></a><br><sub>Open-source AI agent harness in native Rust — GUI, CLI, headless, and webapp from one binary. Multi-provider, MCP, skil…</sub></td>
-<td align="right"><b>1,280</b></td>
+<td align="right"><b>1,281</b></td>
 <td align="right">192</td>
 <td>Rust</td>
 </tr>
@@ -347,8 +347,8 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/PyThaiNLP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PyThaiNLP/pythainlp"><b>PyThaiNLP/pythainlp</b></a><br><sub>Thai natural language processing in Python</sub></td>
-<td align="right"><b>1,177</b></td>
-<td align="right">307</td>
+<td align="right"><b>1,178</b></td>
+<td align="right">308</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/Aethersailor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aethersailor/SubConverter-Extended"><b>Aethersailor/SubConverter-Extended</b></a><br><sub>A subconverter-based subscription conversion backend for multiple proxy clients, with support for Mihomo Proxy Provider…</sub></td>
-<td align="right"><b>1,109</b></td>
+<td align="right"><b>1,110</b></td>
 <td align="right">137</td>
 <td>C++</td>
 </tr>
@@ -396,8 +396,8 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/PrithivirajDamodaran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrithivirajDamodaran/FlashRank"><b>PrithivirajDamodaran/FlashRank</b></a><br><sub>Lite &amp; Super-fast re-ranking for your search &amp; retrieval pipelines. Supports SoTA Listwise and Pairwise reranking based…</sub></td>
-<td align="right"><b>1,017</b></td>
-<td align="right">75</td>
+<td align="right"><b>1,018</b></td>
+<td align="right">76</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -523,7 +523,7 @@
 <td align="right">72</td>
 <td><img src="https://github.com/technyon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technyon/nuki_hub"><b>technyon/nuki&#95;hub</b></a><br><sub>Use an ESP32 as a Hub between a NUKI Lock and your smarthome.</sub></td>
 <td align="right"><b>761</b></td>
-<td align="right">60</td>
+<td align="right">61</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/tanvirarjel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tanvirarjel/EFCore.GenericRepository"><b>tanvirarjel/EFCore.GenericRepository</b></a><br><sub>This repository contains Generic Repository implementation for Entity Framework Core</sub></td>
-<td align="right"><b>631</b></td>
+<td align="right"><b>630</b></td>
 <td align="right">91</td>
 <td>C#</td>
 </tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/zdk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zdk/lowfat"><b>zdk/lowfat</b></a><br><sub>lowfat - slim your command output. strips noise, saves tokens.</sub></td>
-<td align="right"><b>589</b></td>
+<td align="right"><b>590</b></td>
 <td align="right">15</td>
 <td>Rust</td>
 </tr>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/SaltyAom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaltyAom/bun-http-framework-benchmark"><b>SaltyAom/bun-http-framework-benchmark</b></a><br><sub>Compare throughput benchmark from various Bun HTTP framework</sub></td>
 <td align="right"><b>579</b></td>
-<td align="right">66</td>
+<td align="right">67</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 547 stars; 150 attributed candidates are tracked.
-- 112 multi-repository owners are queued for expansion.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

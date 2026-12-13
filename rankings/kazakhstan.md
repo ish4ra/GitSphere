@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 548</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 96</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 549</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 96</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Marker284.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marker284/yandex-station-extended"><b>Marker284/yandex-station-extended</b></a></td>
-<td align="right"><b>1,256</b></td>
+<td align="right"><b>1,269</b></td>
 <td align="right">174</td>
 <td>Shell</td>
 </tr>
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/millida.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/millida/launcher"><b>millida/launcher</b></a><br><sub>Minecraft launcher for Windows, macOS and Linux: Modrinth and CurseForge mods, Forge/Fabric/Quilt/NeoForge, automatic J…</sub></td>
-<td align="right"><b>1,101</b></td>
-<td align="right">36</td>
+<td align="right"><b>1,146</b></td>
+<td align="right">38</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/QymIs-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QymIs-Tech/QymCAD"><b>QymIs-Tech/QymCAD</b></a><br><sub>Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)</sub></td>
-<td align="right"><b>973</b></td>
-<td align="right">75</td>
+<td align="right"><b>981</b></td>
+<td align="right">76</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -227,17 +227,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/Nai64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nai64/Nai64Patches"><b>Nai64/Nai64Patches</b></a><br><sub>A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks,…</sub></td>
+<td align="right"><b>648</b></td>
+<td align="right">17</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/it-projects-llc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/it-projects-llc/odoo-saas-tools"><b>it-projects-llc/odoo-saas-tools</b></a><br><sub>Odoo SaaS Tools — tools for SaaS Businesses. Sale and manage Odoo databases.</sub></td>
 <td align="right"><b>638</b></td>
 <td align="right">598</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/Nai64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nai64/Nai64Patches"><b>Nai64/Nai64Patches</b></a><br><sub>A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks,…</sub></td>
-<td align="right"><b>634</b></td>
-<td align="right">15</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/creewick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creewick/MontereyRainmeter"><b>creewick/MontereyRainmeter</b></a> <sub>archived</sub><br><sub>MacOS style widget pack for Windows</sub></td>
-<td align="right"><b>524</b></td>
+<td align="right"><b>522</b></td>
 <td align="right">62</td>
 <td>C++</td>
 </tr>
@@ -368,23 +368,23 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/creewick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creewick/uWidgets"><b>creewick/uWidgets</b></a><br><sub>Standalone .NET application with a variety of customizable widgets</sub></td>
-<td align="right"><b>399</b></td>
+<td align="right"><b>401</b></td>
 <td align="right">33</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/ViaAnthroposBenevolentia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViaAnthroposBenevolentia/gemini-2-live-api-demo"><b>ViaAnthroposBenevolentia/gemini-2-live-api-demo</b></a><br><sub>Vanilla JS web interface for Gemini 2.0 flash-exp Multimodal API with text, audio, camera, screen inputs and audio resp…</sub></td>
-<td align="right"><b>390</b></td>
-<td align="right">158</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><img src="https://github.com/mixdesign.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mixdesign/AAShareBubbles"><b>mixdesign/AAShareBubbles</b></a><br><sub>Animated Social share buttons control for iOS</sub></td>
 <td align="right"><b>390</b></td>
 <td align="right">79</td>
 <td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/ViaAnthroposBenevolentia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViaAnthroposBenevolentia/gemini-2-live-api-demo"><b>ViaAnthroposBenevolentia/gemini-2-live-api-demo</b></a><br><sub>Vanilla JS web interface for Gemini 2.0 flash-exp Multimodal API with text, audio, camera, screen inputs and audio resp…</sub></td>
+<td align="right"><b>389</b></td>
+<td align="right">158</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/ninsent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ninsent/Ore-UI-theme-pack"><b>ninsent/Ore-UI-theme-pack</b></a><br><sub>Minecraft Bedrock inspired Ore UI theme for Prism Launcher.</sub></td>
-<td align="right"><b>337</b></td>
+<td align="right"><b>344</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/kolesa-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kolesa-team/go-webp"><b>kolesa-team/go-webp</b></a><br><sub>Native Go WebP encoder and decoder: pure Go, no cgo, no libwebp. Lossy, lossless and alpha, with SIMD on amd64 and arm6…</sub></td>
-<td align="right"><b>321</b></td>
+<td align="right"><b>325</b></td>
 <td align="right">37</td>
 <td>Go</td>
 </tr>
@@ -719,7 +719,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/d2r2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d2r2/go-i2c"><b>d2r2/go-i2c</b></a><br><sub>Implementation of I2C-bus written in Golang. Forked from davecheney/i2c.</sub></td>
 <td align="right"><b>186</b></td>
-<td align="right">58</td>
+<td align="right">57</td>
 <td>Go</td>
 </tr>
 </tbody>
@@ -744,13 +744,13 @@
 | Java | 4 | ██▎ | 1.6k | #37 <a href="https://github.com/shinovon/KEmulator">shinovon/KEmulator</a> |
 | PHP | 4 | ██▎ | 1.1k | #43 <a href="https://github.com/franzose/ClosureTable">franzose/ClosureTable</a> |
 | Dart | 4 | ██▎ | 1.1k | #57 <a href="https://github.com/kekland/equinox">kekland/equinox</a> |
-| C# | 3 | █▊ | 1.6k | #25 <a href="https://github.com/Sh3lldon/FullBypass">Sh3lldon/FullBypass</a> |
 | TypeScript | 3 | █▊ | 1.6k | #18 <a href="https://github.com/millida/launcher">millida/launcher</a> |
+| C# | 3 | █▊ | 1.6k | #25 <a href="https://github.com/Sh3lldon/FullBypass">Sh3lldon/FullBypass</a> |
 | Rust | 2 | █▏ | 1.4k | #22 <a href="https://github.com/QymIs-Tech/QymCAD">QymIs-Tech/QymCAD</a> |
 | Rich Text Format | 1 | ▋ | 6.8k | #4 <a href="https://github.com/Hexlet/ru-test-assignments">Hexlet/ru-test-assignments</a> |
 | SCSS | 1 | ▋ | 436 | #48 <a href="https://github.com/Hexlet/hexletguides.github.io">Hexlet/hexletguides.github.io</a> |
-| Objective-C | 1 | ▋ | 390 | #52 <a href="https://github.com/mixdesign/AAShareBubbles">mixdesign/AAShareBubbles</a> |
-| CSS | 1 | ▋ | 337 | #55 <a href="https://github.com/ninsent/Ore-UI-theme-pack">ninsent/Ore-UI-theme-pack</a> |
+| Objective-C | 1 | ▋ | 390 | #51 <a href="https://github.com/mixdesign/AAShareBubbles">mixdesign/AAShareBubbles</a> |
+| CSS | 1 | ▋ | 344 | #55 <a href="https://github.com/ninsent/Ore-UI-theme-pack">ninsent/Ore-UI-theme-pack</a> |
 | Vue | 1 | ▋ | 220 | #85 <a href="https://github.com/hiyali/vue-smooth-picker">hiyali/vue-smooth-picker</a> |
 | MATLAB | 1 | ▋ | 215 | #87 <a href="https://github.com/olzhas/rrt_toolbox">olzhas/rrt&#95;toolbox</a> |
 
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 186 stars; 150 attributed candidates are tracked.
-- 136 multi-repository owners are queued for expansion.
+- 132 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -1015,7 +1015,7 @@
 | 373 | [Faridun Dodarov](https://github.com/afniyum) <sub>&#64;afniyum</sub> | **1** | 1 | <sub>Dushanbe, Tajikistan.</sub> |
 | 374 | [Muhsin](https://github.com/c0dy-97) <sub>&#64;c0dy-97</sub> | **1** | 1 | <sub>Tajikistan, Dushanbe</sub> |
 | 375 | [Muhammadsaid Vosidov](https://github.com/VosidovMuhammadsaid) <sub>&#64;VosidovMuhammadsaid</sub> | **0** | 35 | <sub>Tajikistan</sub> |
-| 376 | [Alijon](https://github.com/alert3002) <sub>&#64;alert3002</sub> | **0** | 20 | <sub>Tajikistan</sub> |
+| 376 | [Alijon](https://github.com/alert3002) <sub>&#64;alert3002</sub> | **0** | 21 | <sub>Tajikistan</sub> |
 | 377 | [tw1nz](https://github.com/Musi596) <sub>&#64;Musi596</sub> | **0** | 15 | <sub>Tajikistan,Dushanbe</sub> |
 | 378 | [Fakhridin Ibragimov](https://github.com/neyron357-boop) <sub>&#64;neyron357-boop</sub> | **0** | 15 | <sub>Tajikistan</sub> |
 | 379 | [olim50](https://github.com/olim50) <sub>&#64;olim50</sub> | **0** | 15 | <sub>Dushanbe, Tajikistan</sub> |

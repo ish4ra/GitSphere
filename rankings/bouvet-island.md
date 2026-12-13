@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;113 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BV.json">JSON</a>
 
-> **Not yet re-verified.** 13 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -61,24 +59,24 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/anayadoramrdoors.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anayadoramrdoors/anayadoramrdoors"><b>anayadoramrdoors/anayadoramrdoors</b></a></td>
+<td><img src="https://github.com/Blockchain707.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blockchain707/SharpPusher1"><b>Blockchain707/SharpPusher1</b></a><br><sub>A simple GUI to broadcast bitcoin transactions to the network.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/anayadoramrdoors.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anayadoramrdoors/anayadoramrdoors"><b>anayadoramrdoors/anayadoramrdoors</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><img src="https://github.com/atomicmaildev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atomicmaildev/chat0006y4"><b>atomicmaildev/chat0006y4</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><img src="https://github.com/Blockchain707.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blockchain707/SharpPusher1"><b>Blockchain707/SharpPusher1</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -89,28 +87,28 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/chucklesjoseph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chucklesjoseph/chucklesjoseph"><b>chucklesjoseph/chucklesjoseph</b></a></td>
+<td><img src="https://github.com/chucklesjoseph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chucklesjoseph/chucklesjoseph"><b>chucklesjoseph/chucklesjoseph</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/heidaromrdemolol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heidaromrdemolol/heidaromrdemolol"><b>heidaromrdemolol/heidaromrdemolol</b></a></td>
+<td><img src="https://github.com/heidaromrdemolol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heidaromrdemolol/heidaromrdemolol"><b>heidaromrdemolol/heidaromrdemolol</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/jojoramarmrdemolol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jojoramarmrdemolol/jojoramarmrdemolol"><b>jojoramarmrdemolol/jojoramarmrdemolol</b></a></td>
+<td><img src="https://github.com/jojoramarmrdemolol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jojoramarmrdemolol/jojoramarmrdemolol"><b>jojoramarmrdemolol/jojoramarmrdemolol</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/mcpoweradeduck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcpoweradeduck/mcpoweradeduck"><b>mcpoweradeduck/mcpoweradeduck</b></a></td>
+<td><img src="https://github.com/mcpoweradeduck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcpoweradeduck/mcpoweradeduck"><b>mcpoweradeduck/mcpoweradeduck</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -124,21 +122,21 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/New0101.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/New0101/github"><b>New0101/github</b></a></td>
+<td><img src="https://github.com/New0101.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/New0101/github"><b>New0101/github</b></a><br><sub>Публичный</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/northprogibator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/northprogibator/northprogibator"><b>northprogibator/northprogibator</b></a></td>
+<td><img src="https://github.com/northprogibator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/northprogibator/northprogibator"><b>northprogibator/northprogibator</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/PixelTracksAlpaka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PixelTracksAlpaka/trackingRecHitChanges"><b>PixelTracksAlpaka/trackingRecHitChanges</b></a></td>
+<td><img src="https://github.com/PixelTracksAlpaka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PixelTracksAlpaka/trackingRecHitChanges"><b>PixelTracksAlpaka/trackingRecHitChanges</b></a><br><sub>Temporary repo to keep the files changed in the RecHit section</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
@@ -165,9 +163,9 @@
 | Python | 1 | █ | 82 | #1 <a href="https://github.com/KirarinSnow/Google-Code-Jam">KirarinSnow/Google-Code-Jam</a> |
 | Go | 1 | █ | 4 | #4 <a href="https://github.com/hexahigh/yapc">hexahigh/yapc</a> |
 | C | 1 | █ | 0 | #14 <a href="https://github.com/N844AA/Stuxnet-Source-main">N844AA/Stuxnet-Source-main</a> |
-| C# | 1 | █ | 0 | #8 <a href="https://github.com/Blockchain707/SharpPusher1">Blockchain707/SharpPusher1</a> |
+| C# | 1 | █ | 0 | #6 <a href="https://github.com/Blockchain707/SharpPusher1">Blockchain707/SharpPusher1</a> |
 | C++ | 1 | █ | 0 | #17 <a href="https://github.com/PixelTracksAlpaka/trackingRecHitChanges">PixelTracksAlpaka/trackingRecHitChanges</a> |
-| HTML | 1 | █ | 0 | #7 <a href="https://github.com/atomicmaildev/chat0006y4">atomicmaildev/chat0006y4</a> |
+| HTML | 1 | █ | 0 | #8 <a href="https://github.com/atomicmaildev/chat0006y4">atomicmaildev/chat0006y4</a> |
 | Objective-C | 1 | █ | 0 | #9 <a href="https://github.com/bode35210/500px-iOS-api">bode35210/500px-iOS-api</a> |
 | Solidity | 1 | █ | 0 | #18 <a href="https://github.com/st3v3ballm3r/bobo-finance">st3v3ballm3r/bobo-finance</a> |
 
@@ -179,7 +177,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 18 attributed candidates are tracked.
-- 13 entries were carried over from the previous dataset and are pending revalidation.
 - 19 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 08 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

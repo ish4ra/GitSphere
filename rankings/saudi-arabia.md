@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 759</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/SamiEnazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamiEnazi/infamous2-port"><b>SamiEnazi/infamous2-port</b></a><br><sub>inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilat…</sub></td>
-<td align="right"><b>382</b></td>
+<td align="right"><b>398</b></td>
 <td align="right">15</td>
 <td>C</td>
 </tr>
@@ -269,17 +269,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/Yarob50.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yarob50/Tarmeez-React-Course"><b>Yarob50/Tarmeez-React-Course</b></a><br><sub>كل الأكواد الخاصة بسلسلة رياكت مقسمة في الفروع حسب الدرس</sub></td>
+<td align="right"><b>371</b></td>
+<td align="right">119</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/zaidalyafeai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zaidalyafeai/Notebooks"><b>zaidalyafeai/Notebooks</b></a><br><sub>Machine learning notebooks in different subjects optimized to run in google collaboratory</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">79</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/Yarob50.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yarob50/Tarmeez-React-Course"><b>Yarob50/Tarmeez-React-Course</b></a><br><sub>كل الأكواد الخاصة بسلسلة رياكت مقسمة في الفروع حسب الدرس</sub></td>
-<td align="right"><b>369</b></td>
-<td align="right">118</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><img src="https://github.com/BotolMehedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BotolMehedi/BDROID"><b>BotolMehedi/BDROID</b></a><br><sub>ANDROID BOTNET &#124; ANDROID RAT &#124; EASY TO USE &#124; EASY TO CONTROL &#124; WITHOUT ROOT &#124; REMOTELY CONTROL ANDROID 2022</sub></td>
 <td align="right"><b>335</b></td>
-<td align="right">111</td>
+<td align="right">110</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/OthmanAba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OthmanAba/TeamFortress2"><b>OthmanAba/TeamFortress2</b></a><br><sub>TF2 Source Code leaked on 22/4/2020</sub></td>
-<td align="right"><b>323</b></td>
+<td align="right"><b>324</b></td>
 <td align="right">126</td>
 <td>C++</td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/mahmoudrabie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahmoudrabie/agentic-ai"><b>mahmoudrabie/agentic-ai</b></a><br><sub>Agentic AI research papers, benchmarks, frameworks, and tools curated across 24 domains.</sub></td>
-<td align="right"><b>193</b></td>
+<td align="right"><b>194</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/tavern-labs-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tavern-labs-ai/persona-ai-sdk"><b>tavern-labs-ai/persona-ai-sdk</b></a><br><sub>Persona AI SDK: default personas, durable character memory, and Bedrock/OpenAI adapters in one package.</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>171</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
@@ -735,14 +735,14 @@
 | Python | 18 | ████████ | 8.3k | #3 <a href="https://github.com/Matrix07ksa/Brute_Force">Matrix07ksa/Brute&#95;Force</a> |
 | No language detected | 9 | ████ | 5.7k | #1 <a href="https://github.com/orangci/walls-catppuccin-mocha">orangci/walls-catppuccin-mocha</a> |
 | TypeScript | 9 | ████ | 3.0k | #8 <a href="https://github.com/REVENGE977/stremio-enhanced">REVENGE977/stremio-enhanced</a> |
-| JavaScript | 8 | ███▌ | 2.3k | #13 <a href="https://github.com/zaidalyafeai/ml-projects">zaidalyafeai/ml-projects</a> |
+| JavaScript | 8 | ███▌ | 2.4k | #13 <a href="https://github.com/zaidalyafeai/ml-projects">zaidalyafeai/ml-projects</a> |
 | Jupyter Notebook | 7 | ███▏ | 3.3k | #4 <a href="https://github.com/ialhashim/DenseDepth">ialhashim/DenseDepth</a> |
 | Kotlin | 7 | ███▏ | 3.2k | #5 <a href="https://github.com/SEAbdulbasit/MusicApp-KMP">SEAbdulbasit/MusicApp-KMP</a> |
 | PHP | 5 | ██▎ | 2.6k | #6 <a href="https://github.com/awssat/tailwindo">awssat/tailwindo</a> |
 | Java | 4 | █▊ | 1.4k | #21 <a href="https://github.com/qapqap/TimelineView">qapqap/TimelineView</a> |
 | Rust | 4 | █▊ | 1.4k | #16 <a href="https://github.com/xlmnxp/blue-recorder">xlmnxp/blue-recorder</a> |
 | Dart | 4 | █▊ | 1.0k | #28 <a href="https://github.com/YazeedAlKhalaf/Flutter_Installer">YazeedAlKhalaf/Flutter&#95;Installer</a> |
-| C++ | 4 | █▊ | 978 | #44 <a href="https://github.com/OthmanAba/TeamFortress2">OthmanAba/TeamFortress2</a> |
+| C++ | 4 | █▊ | 979 | #44 <a href="https://github.com/OthmanAba/TeamFortress2">OthmanAba/TeamFortress2</a> |
 | C | 3 | █▍ | 3.2k | #2 <a href="https://github.com/BandarHL/BHTwitter">BandarHL/BHTwitter</a> |
 | Go | 3 | █▍ | 1.5k | #19 <a href="https://github.com/cc1a2b/JShunter">cc1a2b/JShunter</a> |
 | Shell | 3 | █▍ | 1.1k | #25 <a href="https://github.com/orangci/walls">orangci/walls</a> |
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- 136 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

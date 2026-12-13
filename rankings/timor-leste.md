@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;273 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;274 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TL.json">JSON</a>
 
 > **Not yet re-verified.** 12 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Akokonunes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akokonunes/Private-Nuclei-Templates"><b>Akokonunes/Private-Nuclei-Templates</b></a></td>
-<td align="right"><b>181</b></td>
-<td align="right">47</td>
+<td align="right"><b>182</b></td>
+<td align="right">48</td>
 <td>—</td>
 </tr>
 <tr>
@@ -146,7 +146,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 12 | ████████ | 181 | #1 <a href="https://github.com/Akokonunes/Private-Nuclei-Templates">Akokonunes/Private-Nuclei-Templates</a> |
+| No language detected | 12 | ████████ | 182 | #1 <a href="https://github.com/Akokonunes/Private-Nuclei-Templates">Akokonunes/Private-Nuclei-Templates</a> |
 | Python | 2 | █▍ | 1 | #4 <a href="https://github.com/marobo/project_hub">marobo/project&#95;hub</a> |
 | CSS | 1 | ▋ | 90 | #2 <a href="https://github.com/Noro18/linux-ricing-dotfiles">Noro18/linux-ricing-dotfiles</a> |
 | HTML | 1 | ▋ | 1 | #3 <a href="https://github.com/Celio-err/Team-Project-SJD">Celio-err/Team-Project-SJD</a> |

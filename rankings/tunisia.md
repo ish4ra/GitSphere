@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 761</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 124</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 764</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 124</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;51k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;52k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TN.json">JSON</a>
 
 </div>
 
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/hamedbaatour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hamedbaatour/minimus"><b>hamedbaatour/minimus</b></a><br><sub>🌦️ A fully featured production ready Angular weather app (tutorial)</sub></td>
-<td align="right"><b>630</b></td>
+<td align="right"><b>629</b></td>
 <td align="right">327</td>
 <td>HTML</td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/miled.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miled/wordpress-social-login"><b>miled/wordpress-social-login</b></a><br><sub>WordPress Social Login</sub></td>
-<td align="right"><b>399</b></td>
+<td align="right"><b>398</b></td>
 <td align="right">219</td>
 <td>PHP</td>
 </tr>
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/kiraaziz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiraaziz/Neoflow"><b>kiraaziz/Neoflow</b></a><br><sub>Neoflow is an open-source whiteboard application designed for seamless collaboration and creativity. It combines simpli…</sub></td>
 <td align="right"><b>381</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/Website-Cloner"><b>X-SLAYER/Website-Cloner</b></a><br><sub>It allows you to download a website from the Internet to a local directory, building recursively all directories, getti…</sub></td>
-<td align="right"><b>371</b></td>
+<td align="right"><b>372</b></td>
 <td align="right">100</td>
 <td>Visual Basic .NET</td>
 </tr>
@@ -570,17 +570,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/medahmedkrichen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medahmedkrichen/ViDubb"><b>medahmedkrichen/ViDubb</b></a><br><sub>AI Video dubbing / dubber / Video dubbing / AI dubbing AI 視訊配音</sub></td>
-<td align="right"><b>142</b></td>
-<td align="right">39</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><img src="https://github.com/salvia-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salvia-kit/svelte-dashboards"><b>salvia-kit/svelte-dashboards</b></a><br><sub>Salvia-kit Svelte dashboards templates</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">22</td>
 <td>Svelte</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/medahmedkrichen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medahmedkrichen/ViDubb"><b>medahmedkrichen/ViDubb</b></a><br><sub>AI Video dubbing / dubber / Video dubbing / AI dubbing AI 視訊配音</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">39</td>
+<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -612,73 +612,73 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/design-patterns-in-multiple-languages"><b>JawherKl/design-patterns-in-multiple-languages</b></a><br><sub>In this project, I will provide examples of all major design patterns and demonstrate how they are implemented in PHP,…</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">23</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/FirasLatrech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FirasLatrech/reqlog"><b>FirasLatrech/reqlog</b></a></td>
 <td align="right"><b>137</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/svdwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/svdwi/OSWE-Labs-Poc"><b>svdwi/OSWE-Labs-Poc</b></a><br><sub>Dockerized labs For Web Expert (OSWE) certification. Preparation for coming AWAE Training ...</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Goodnight77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Goodnight77/Just-RAG"><b>Goodnight77/Just-RAG</b></a><br><sub>A collection of some RAG tutorials where i share what i learned in my own way.</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">16</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
+<td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/devops-guide"><b>JawherKl/devops-guide</b></a><br><sub>This project serves as a comprehensive resource for anyone interested in learning and implementing DevOps tools, and wo…</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">34</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/aliammari1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliammari1/awesome-ai-tools"><b>aliammari1/awesome-ai-tools</b></a><br><sub>Curated collection of 500+ AI tools designed to enhance productivity and creativity, featuring live demos and APIs for…</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">273</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/design-patterns-in-multiple-languages"><b>JawherKl/design-patterns-in-multiple-languages</b></a><br><sub>In this project, I will provide examples of all major design patterns and demonstrate how they are implemented in PHP,…</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">23</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/turbopape.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turbopape/milestones"><b>turbopape/milestones</b></a><br><sub>The Automagic Project Planner</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">21</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/azizamari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azizamari/Ncodi"><b>azizamari/Ncodi</b></a><br><sub>Tunisian Programming Language, Ncodi - Code in your own words.</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">11</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/HoussemTN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HoussemTN/Al-quran-Al-karim"><b>HoussemTN/Al-quran-Al-karim</b></a> <sub>archived</sub><br><sub>The Noble Qur’an - Hafs from Asim &#91;Arabic Edition&#93;</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">38</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/cascader-shadcn"><b>Ademking/cascader-shadcn</b></a><br><sub>A cascading dropdown menu component for selecting hierarchical data like locations, categories, or organizational struc…</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/devops-guide"><b>JawherKl/devops-guide</b></a><br><sub>This project serves as a comprehensive resource for anyone interested in learning and implementing DevOps tools, and wo…</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">34</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 13 | ████████ | 5.7k | #4 <a href="https://github.com/anouarbensaad/vulnx">anouarbensaad/vulnx</a> |
 | TypeScript | 13 | ████████ | 4.4k | #9 <a href="https://github.com/Ademking/MD-This-Page">Ademking/MD-This-Page</a> |
-| Shell | 10 | ██████▏ | 6.7k | #5 <a href="https://github.com/Cyb0r9/SocialBox">Cyb0r9/SocialBox</a> |
+| Shell | 10 | ██████▏ | 6.8k | #5 <a href="https://github.com/Cyb0r9/SocialBox">Cyb0r9/SocialBox</a> |
 | JavaScript | 10 | ██████▏ | 2.6k | #25 <a href="https://github.com/miled/cssviewer">miled/cssviewer</a> |
 | Dart | 7 | ████▎ | 1.4k | #24 <a href="https://github.com/medyas/flutter_zoom_drawer">medyas/flutter&#95;zoom&#95;drawer</a> |
 | Kotlin | 6 | ███▊ | 5.7k | #7 <a href="https://github.com/MohamedRejeb/compose-rich-editor">MohamedRejeb/compose-rich-editor</a> |
@@ -743,10 +743,10 @@
 | No language detected | 4 | ██▌ | 1.2k | #14 <a href="https://github.com/omarabid/rust-companies">omarabid/rust-companies</a> |
 | C# | 3 | █▉ | 5.9k | #1 <a href="https://github.com/rayenghanmi/RyTuneX">rayenghanmi/RyTuneX</a> |
 | Rust | 3 | █▉ | 4.7k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
-| HTML | 3 | █▉ | 984 | #17 <a href="https://github.com/hamedbaatour/minimus">hamedbaatour/minimus</a> |
-| Jupyter Notebook | 3 | █▉ | 540 | #42 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
+| HTML | 3 | █▉ | 983 | #17 <a href="https://github.com/hamedbaatour/minimus">hamedbaatour/minimus</a> |
+| Jupyter Notebook | 3 | █▉ | 539 | #42 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
 | Clojure | 3 | █▉ | 429 | #68 <a href="https://github.com/turbopape/postagga">turbopape/postagga</a> |
-| Visual Basic .NET | 2 | █▎ | 484 | #34 <a href="https://github.com/X-SLAYER/Website-Cloner">X-SLAYER/Website-Cloner</a> |
+| Visual Basic .NET | 2 | █▎ | 485 | #34 <a href="https://github.com/X-SLAYER/Website-Cloner">X-SLAYER/Website-Cloner</a> |
 | Svelte | 2 | █▎ | 380 | #47 <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte">RiadhAdrani/slick-portfolio-svelte</a> |
 | Go | 1 | ▋ | 4.0k | #2 <a href="https://github.com/Adembc/lazyssh">Adembc/lazyssh</a> |
 | ASL | 1 | ▋ | 1.0k | #11 <a href="https://github.com/Zephkek/Asus-ROG-Aml-Deep-Dive">Zephkek/Asus-ROG-Aml-Deep-Dive</a> |
@@ -763,7 +763,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 112 stars; 150 attributed candidates are tracked.
-- 140 multi-repository owners are queued for expansion.
+- 136 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

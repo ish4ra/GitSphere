@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../comoros.md">⭐<br><sub>Repositories</sub><br><sub>🟡 43</sub></a> | <a href="../developers/comoros.md">👥<br><sub>Developers</sub><br><sub>🟡 53</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 24</sub> |
+| <a href="../comoros.md">⭐<br><sub>Repositories</sub><br><sub>🟡 42</sub></a> | <a href="../developers/comoros.md">👥<br><sub>Developers</sub><br><sub>🟡 53</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 24</sub> |
 | :---: | :---: | :---: |
 
 </div>

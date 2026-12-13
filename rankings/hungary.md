@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/szenergy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szenergy/awesome-lidar"><b>szenergy/awesome-lidar</b></a><br><sub>😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud…</sub></td>
-<td align="right"><b>1,386</b></td>
+<td align="right"><b>1,389</b></td>
 <td align="right">146</td>
 <td>—</td>
 </tr>
@@ -326,8 +326,8 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/foxssake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxssake/netfox"><b>foxssake/netfox</b></a><br><sub>Addons for building multiplayer games with Godot</sub></td>
-<td align="right"><b>1,152</b></td>
-<td align="right">100</td>
+<td align="right"><b>1,155</b></td>
+<td align="right">101</td>
 <td>GDScript</td>
 </tr>
 <tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/fsbolero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fsbolero/Bolero"><b>fsbolero/Bolero</b></a><br><sub>Bolero brings Blazor to F# developers with an easy to use Model-View-Update architecture, HTML combinators, hot reloade…</sub></td>
-<td align="right"><b>1,139</b></td>
+<td align="right"><b>1,138</b></td>
 <td align="right">58</td>
 <td>F#</td>
 </tr>
@@ -361,8 +361,8 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/l7mp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l7mp/stunner"><b>l7mp/stunner</b></a><br><sub>A Kubernetes media gateway for WebRTC. Contact: &#91;email&#93;</sub></td>
-<td align="right"><b>1,074</b></td>
-<td align="right">99</td>
+<td align="right"><b>1,075</b></td>
+<td align="right">101</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -410,14 +410,14 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/janosmiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janosmiko/lfk"><b>janosmiko/lfk</b></a><br><sub>⚡ LFK is a lightning-fast, keyboard-focused, yazi-inspired terminal user interface for navigating and managing Kubernet…</sub></td>
-<td align="right"><b>949</b></td>
+<td align="right"><b>952</b></td>
 <td align="right">42</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/fitbit-grafana"><b>arpanghosh8453/fitbit-grafana</b></a><br><sub>A script to fetch data from Fitbit servers using their API and store the data in a local influxdb database and visualiz…</sub></td>
-<td align="right"><b>932</b></td>
+<td align="right"><b>933</b></td>
 <td align="right">84</td>
 <td>Python</td>
 </tr>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/everit-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/everit-org/json-schema"><b>everit-org/json-schema</b></a><br><sub>JSON Schema validator for java, based on the org.json API</sub></td>
 <td align="right"><b>898</b></td>
-<td align="right">280</td>
+<td align="right">279</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -458,17 +458,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/xobotyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xobotyi/react-scrollbars-custom"><b>xobotyi/react-scrollbars-custom</b></a> <sub>archived</sub><br><sub>The best React custom scrollbars component</sub></td>
-<td align="right"><b>852</b></td>
-<td align="right">72</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><img src="https://github.com/rdbende.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdbende/Azure-ttk-theme"><b>rdbende/Azure-ttk-theme</b></a><br><sub>A stunning modern theme for ttk inspired by Fluent Design 💠</sub></td>
 <td align="right"><b>851</b></td>
 <td align="right">141</td>
 <td>Tcl</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/xobotyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xobotyi/react-scrollbars-custom"><b>xobotyi/react-scrollbars-custom</b></a> <sub>archived</sub><br><sub>The best React custom scrollbars component</sub></td>
+<td align="right"><b>851</b></td>
+<td align="right">72</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/patrikx3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patrikx3/redis-ui"><b>patrikx3/redis-ui</b></a><br><sub>📡 P3X Redis UI: A highly functional and convenient database GUI that fits in your pocket, accessible on both responsiv…</sub></td>
-<td align="right"><b>812</b></td>
+<td align="right"><b>811</b></td>
 <td align="right">75</td>
 <td>JavaScript</td>
 </tr>
@@ -514,24 +514,24 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/UltimateHackingKeyboard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UltimateHackingKeyboard/agent"><b>UltimateHackingKeyboard/agent</b></a><br><sub>Ultimate Hacking Keyboard configurator</sub></td>
+<td align="right"><b>776</b></td>
+<td align="right">101</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/omnetpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omnetpp/omnetpp"><b>omnetpp/omnetpp</b></a><br><sub>OMNeT++ Discrete Event Simulator</sub></td>
 <td align="right"><b>775</b></td>
 <td align="right">179</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/raszi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raszi/node-tmp"><b>raszi/node-tmp</b></a><br><sub>Temporary file and directory creator for node.js</sub></td>
 <td align="right"><b>775</b></td>
 <td align="right">105</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/UltimateHackingKeyboard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UltimateHackingKeyboard/agent"><b>UltimateHackingKeyboard/agent</b></a><br><sub>Ultimate Hacking Keyboard configurator</sub></td>
-<td align="right"><b>775</b></td>
-<td align="right">100</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/VoidXH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VoidXH/Cavern"><b>VoidXH/Cavern</b></a><br><sub>Object-based audio engine and codec pack with Dolby Atmos rendering, room correction, HRTF, one-click Unity audio takeo…</sub></td>
-<td align="right"><b>621</b></td>
+<td align="right"><b>622</b></td>
 <td align="right">49</td>
 <td>C#</td>
 </tr>
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 599 stars; 150 attributed candidates are tracked.
-- 117 multi-repository owners are queued for expansion.
+- 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

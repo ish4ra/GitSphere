@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MM.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/netgoat-xyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netgoat-xyz/netgoat"><b>netgoat-xyz/netgoat</b></a><br><sub>A Cloudflare alternative for local and cloud use, can be used ontop of cloudflare for cloudflares paid features, but fo…</sub></td>
-<td align="right"><b>904</b></td>
+<td align="right"><b>903</b></td>
 <td align="right">51</td>
 <td>Go</td>
 </tr>
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/ko-htut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ko-htut/yoyo-player"><b>ko-htut/yoyo-player</b></a><br><sub>YoYo Video Player is a HLS(.m3u8) video player for flutter.</sub></td>
 <td align="right"><b>106</b></td>
-<td align="right">58</td>
+<td align="right">57</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -346,381 +346,381 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/spata"><b>eimg/spata</b></a><br><sub>SPA Starter</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">10</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/HiveOracle"><b>sailay1996/HiveOracle</b></a><br><sub>Raw NTFS volume oracle: locked-file read and offline SAM hashes without LSASS</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">9</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/tokenx_privEsc"><b>sailay1996/tokenx&#95;privEsc</b></a><br><sub>with metasploit</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">20</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/eternal-pulsar"><b>sailay1996/eternal-pulsar</b></a><br><sub>Eternalblue-Doublepulsar without Metasploit or python</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">19</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/tharhtetsan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tharhtetsan/ML-in-Prod-batch-1"><b>tharhtetsan/ML-in-Prod-batch-1</b></a></td>
 <td align="right"><b>51</b></td>
 <td align="right">31</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">52</td>
+<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/cve-2022-21882-poc"><b>sailay1996/cve-2022-21882-poc</b></a><br><sub>lpe poc for cve-2022-21882</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">20</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/CVE-2025-53772"><b>sailay1996/CVE-2025-53772</b></a><br><sub>poc for cve-2025-53772</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/ScamsungFonts"><b>KhunHtetzNaing/ScamsungFonts</b></a> <sub>archived</sub><br><sub>Font manager for Samsung Galaxy (OneUI) via System shell or Root.</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">55</td>
 <td><img src="https://github.com/thenayjourney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thenayjourney/react-livestream"><b>thenayjourney/react-livestream</b></a><br><sub>Custom Streaming platform is built in React + Redux &lt;3</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">56</td>
 <td><img src="https://github.com/minlwin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/minlwin/learning-flutter"><b>minlwin/learning-flutter</b></a><br><sub>Learning Flutter Repository</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">19</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">57</td>
+<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/offsec_WE"><b>sailay1996/offsec&#95;WE</b></a><br><sub>learning case to prepare OSWE</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">17</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/SECOMN_EoP"><b>sailay1996/SECOMN&#95;EoP</b></a><br><sub>Sound Research SECOMN service Privilege Escalation (windows 10)</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">12</td>
+<td>Batchfile</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/thitlwincoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thitlwincoder/direct_link"><b>thitlwincoder/direct&#95;link</b></a><br><sub>Direct link extractor from URL to stream and download directly</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">21</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">60</td>
 <td><img src="https://github.com/MinSiThu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MinSiThu/MyanmarGPT"><b>MinSiThu/MyanmarGPT</b></a><br><sub>The very first and largest Burmese GPT in Myanmar</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">61</td>
+<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/amd_eop_poc"><b>sailay1996/amd&#95;eop&#95;poc</b></a><br><sub>CVE-2020-8950 AMD User Experience Program Launcher from Radeon Software Privilege Escalation ( FileWrite eop)</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">5</td>
+<td>Batchfile</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/XAPKInstaller"><b>KhunHtetzNaing/XAPKInstaller</b></a></td>
 <td align="right"><b>25</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">63</td>
 <td><img src="https://github.com/theaungmyatmoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theaungmyatmoe/panify"><b>theaungmyatmoe/panify</b></a><br><sub>Credit card generator that can use for free trial and valid but not allow to store money and it&#39;s not owned by anyone.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">64</td>
+<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/cursor-agent-mcp"><b>sailay1996/cursor-agent-mcp</b></a><br><sub>Cursor-agent MCP: cost‑efficient repo analysis and edits inside Claude Code.</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">7</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/windows-stuff"><b>sailay1996/windows-stuff</b></a><br><sub>my learning case about windows</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/etherealTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etherealTech/fuse-angular-demo"><b>etherealTech/fuse-angular-demo</b></a><br><sub>v13.6.2</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">67</td>
+<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/FileWrite2system"><b>sailay1996/FileWrite2system</b></a><br><sub>File Write Weapon for Privilege Escalation To get SYSTEM</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">8</td>
+<td>PowerShell</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/InstagramDownloader"><b>KhunHtetzNaing/InstagramDownloader</b></a><br><sub>Photos &amp; Videos Downloader For Instagram</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">7</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">69</td>
 <td><img src="https://github.com/HlaingMinThan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HlaingMinThan/Laravel-Basic-To-Advance-Course"><b>HlaingMinThan/Laravel-Basic-To-Advance-Course</b></a><br><sub>Laravel-Full-Blog-System</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">70</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/miui-custom-font"><b>KhunHtetzNaing/miui-custom-font</b></a><br><sub>MIUI Custom Font Installer</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">3</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">71</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/AppUpdater"><b>KhunHtetzNaing/AppUpdater</b></a><br><sub>Simple Updater Lib</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">12</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">72</td>
+<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/misc-bin"><b>sailay1996/misc-bin</b></a><br><sub>testing123</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">4</td>
+<td>PowerShell</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/YawStar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YawStar/Proxy-Hunter"><b>YawStar/Proxy-Hunter</b></a><br><sub>Aggregates multi-protocol configs from Telegram, base64 subs, &amp; SSCONF. Integrated Xray &amp; Sing-box core&#39;s for real-time…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">74</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/zFont"><b>KhunHtetzNaing/zFont</b></a><br><sub>Free cool fonts,emoji,color and custom font installer!</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">75</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/KingRoot"><b>KhunHtetzNaing/KingRoot</b></a><br><sub>1.0</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">8</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">76</td>
 <td><img src="https://github.com/myanmarlinks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myanmarlinks/flutter_api_example"><b>myanmarlinks/flutter&#95;api&#95;example</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">6</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">77</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/GDriveX"><b>KhunHtetzNaing/GDriveX</b></a><br><sub>Google Drive direct link f&#42;cker</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">78</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/SuperSu_Pro_Installer"><b>KhunHtetzNaing/SuperSu&#95;Pro&#95;Installer</b></a><br><sub>v1.0</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">79</td>
 <td><img src="https://github.com/GoLangsam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoLangsam/pipe"><b>GoLangsam/pipe</b></a><br><sub>A pipers bag - generic functions to gain concurrency - batteries included :-)</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">80</td>
 <td><img src="https://github.com/sawmon71293.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sawmon71293/sawmon71293"><b>sawmon71293/sawmon71293</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">81</td>
+<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/origin_client_LPE"><b>sailay1996/origin&#95;client&#95;LPE</b></a><br><sub>Ea&#39;s Origin Client LPE</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">4</td>
+<td>PowerShell</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/GInstallerMaker"><b>KhunHtetzNaing/GInstallerMaker</b></a><br><sub>Game App Installer Obb+Data Maker</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">83</td>
 <td><img src="https://github.com/waiferkolar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waiferkolar/BMVC"><b>waiferkolar/BMVC</b></a><br><sub>BM MVC Project for student</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Nmk78.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nmk78/ERP"><b>Nmk78/ERP</b></a><br><sub>Enterprise Recourse Planning System With Node.Js and Next.Js</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">85</td>
+<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/msi_installed_search"><b>sailay1996/msi&#95;installed&#95;search</b></a><br><sub>Just cpp version of msi&#95;search which is useful for third party windows installer EoPs</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">3</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/zFont_Fonts"><b>KhunHtetzNaing/zFont&#95;Fonts</b></a><br><sub>Fonts in zFont</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">87</td>
 <td><img src="https://github.com/KaungZinLin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KaungZinLin/PixTools"><b>KaungZinLin/PixTools</b></a><br><sub>This is an app written in Python to easily Unlock/ Lock the Bootloader on Google Pixels and Stock Android while offerin…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">88</td>
 <td><img src="https://github.com/nureon22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nureon22/gfont"><b>nureon22/gfont</b></a><br><sub>Browse and install google fonts using terminal</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">89</td>
+<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/app-sec-checklist"><b>sailay1996/app-sec-checklist</b></a><br><sub>checklist for Application penetration Testing</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">4</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/PaOhMyanmarDictionary"><b>KhunHtetzNaing/PaOhMyanmarDictionary</b></a> <sub>archived</sub><br><sub>Simple PaOh Myanmar Dictionary</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">91</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/zFontMaker"><b>KhunHtetzNaing/zFontMaker</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Hein-HtetSan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hein-HtetSan/myanmar-asr"><b>Hein-HtetSan/myanmar-asr</b></a><br><sub>Fine-tuning state-of-the-art transformer models for Burmese speech recognition</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">93</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/gdrive"><b>KhunHtetzNaing/gdrive</b></a><br><sub>GDrive Downloader</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">94</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/Mediafire-Fucker"><b>KhunHtetzNaing/Mediafire-Fucker</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">95</td>
 <td><img src="https://github.com/9Shiro9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/9Shiro9/voice-chatbot-whisper-gpt-tts"><b>9Shiro9/voice-chatbot-whisper-gpt-tts</b></a><br><sub>Here is step by step description.receives voice input from user &gt; save as audio file &gt; passes audio file to Whisper (Op…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">96</td>
 <td><img src="https://github.com/0xL30N3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xL30N3/manga-kitty"><b>0xL30N3/manga-kitty</b></a><br><sub>Manga reader for Kitty terminal</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">97</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/AndroidCloneChecker"><b>KhunHtetzNaing/AndroidCloneChecker</b></a><br><sub>Check your android phone original or clone!</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">98</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/MIUI_Font_Maker"><b>KhunHtetzNaing/MIUI&#95;Font&#95;Maker</b></a> <sub>archived</sub><br><sub>1.0</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">99</td>
 <td><img src="https://github.com/lazyprogrammer-create.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lazyprogrammer-create/Sketchy-Codex"><b>lazyprogrammer-create/Sketchy-Codex</b></a><br><sub>Sketchy Codex was built with a clear purpose: to accelerate Sketchware Pro development through shared knowledge, reusab…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/why-a-en.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/why-a-en/slice-ninja"><b>why-a-en/slice-ninja</b></a></td>
+<td align="right">100</td>
+<td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/JustFunctions"><b>sailay1996/JustFunctions</b></a><br><sub>Dangerous Functions of Programming Languages</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/SMS_Unlocker-Bypass_Pattern_Pin_Password"><b>KhunHtetzNaing/SMS&#95;Unlocker-Bypass&#95;Pattern&#95;Pin&#95;Password</b></a><br><sub>SMS Unlocker Project File For B4A</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">5</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/google-currency-converter-api"><b>KhunHtetzNaing/google-currency-converter-api</b></a><br><sub>This is simple currency converter base on google search</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">3</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/Windows-PaOh-Keyboard"><b>KhunHtetzNaing/Windows-PaOh-Keyboard</b></a><br><sub>Pa-O &#124; Pa-Oh &#124; PaO &#124; Pa&#39;O &#124; PaOh Keyboard layout for Windows</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">3</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/mmUniToolkit"><b>KhunHtetzNaing/mmUniToolkit</b></a><br><sub>Change your zawgyi contacts,file name and mp3 tag names to unicode</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/AndroidBackgroundChanger"><b>KhunHtetzNaing/AndroidBackgroundChanger</b></a><br><sub>Android Background Changer</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/B4A-Crack-Versions"><b>KhunHtetzNaing/B4A-Crack-Versions</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/MyApps"><b>KhunHtetzNaing/MyApps</b></a><br><sub>My Apps List</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/GoGoal92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoGoal92/GitserverGoal"><b>GoGoal92/GitserverGoal</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/SS_zFont"><b>KhunHtetzNaing/SS&#95;zFont</b></a><br><sub>zFont Project For Samsung One UI Android 10</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/Linzarnishwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Linzarnishwe/super-giggle"><b>Linzarnishwe/super-giggle</b></a><br><sub>Linzarnishwe</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/win-than-htike.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/win-than-htike/compose-sample-clean"><b>win-than-htike/compose-sample-clean</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/winkhaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/winkhaing/Img2TypTeX"><b>winkhaing/Img2TypTeX</b></a><br><sub>OCR math equations to Typst markup — a Mathpix Snipping Tool clone built with Tauri</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/heinzawaung-hack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heinzawaung-hack/BEP-20-Standard-Token"><b>heinzawaung-hack/BEP-20-Standard-Token</b></a><br><sub>Smart Contract for Binance Smart Chain</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td>Solidity</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/aunthtoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aunthtoo/MCPC2019UCSY"><b>aunthtoo/MCPC2019UCSY</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/etherio97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etherio97/etherio-pay-angular"><b>etherio97/etherio-pay-angular</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/jacmoez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jacmoez/QAJulyMoe"><b>jacmoez/QAJulyMoe</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,28 +728,28 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by Java (19 repositories)</summary>
+<summary><b>18 languages</b> — led by Java (15 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Java | 19 | ████████ | 1.4k | #1 <a href="https://github.com/KhunHtetzNaing/ADB-OTG">KhunHtetzNaing/ADB-OTG</a> |
-| No language detected | 14 | █████▉ | 962 | #7 <a href="https://github.com/eimg/Books-by-Ei-Maung">eimg/Books-by-Ei-Maung</a> |
-| Python | 10 | ████▎ | 500 | #14 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
-| JavaScript | 9 | ███▊ | 1.4k | #3 <a href="https://github.com/ronaldaug/gramateria">ronaldaug/gramateria</a> |
-| HTML | 7 | ███ | 210 | #30 <a href="https://github.com/lwinmoepaing/html-and-css-beginner-to-super-beginner-ebook">lwinmoepaing/html-and-css-beginner-to-s…</a> |
-| C | 6 | ██▌ | 1.5k | #4 <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild">sailay1996/UAC&#95;Bypass&#95;In&#95;The&#95;Wild</a> |
-| PHP | 6 | ██▌ | 588 | #11 <a href="https://github.com/myokyawhtun/PDFMerger">myokyawhtun/PDFMerger</a> |
-| TypeScript | 6 | ██▌ | 466 | #20 <a href="https://github.com/myanmar-software-engineers/myanmar-software-engineers.github.io">myanmar-software-engineers/myanmar-soft…</a> |
-| Dart | 5 | ██▏ | 198 | #27 <a href="https://github.com/ko-htut/yoyo-player">ko-htut/yoyo-player</a> |
-| Kotlin | 4 | █▋ | 244 | #22 <a href="https://github.com/KhunHtetzNaing/SRPatch-X">KhunHtetzNaing/SRPatch-X</a> |
-| C++ | 3 | █▎ | 598 | #8 <a href="https://github.com/sailay1996/WerTrigger">sailay1996/WerTrigger</a> |
-| Shell | 3 | █▎ | 153 | #36 <a href="https://github.com/naingyeminn/ntfsx">naingyeminn/ntfsx</a> |
-| Go | 2 | ▉ | 912 | #2 <a href="https://github.com/netgoat-xyz/netgoat">netgoat-xyz/netgoat</a> |
-| PowerShell | 2 | ▉ | 306 | #17 <a href="https://github.com/sailay1996/cve-2020-1337-poc">sailay1996/cve-2020-1337-poc</a> |
-| VBScript | 1 | ▍ | 604 | #5 <a href="https://github.com/sailay1996/awesome_windows_logical_bugs">sailay1996/awesome&#95;windows&#95;logical&#95;bugs</a> |
-| Clojure | 1 | ▍ | 65 | #45 <a href="https://github.com/trhura/clojure-term-colors">trhura/clojure-term-colors</a> |
-| Jupyter Notebook | 1 | ▍ | 51 | #47 <a href="https://github.com/tharhtetsan/ML-in-Prod-batch-1">tharhtetsan/ML-in-Prod-batch-1</a> |
-| Solidity | 1 | ▍ | 2 | #97 <a href="https://github.com/heinzawaung-hack/BEP-20-Standard-Token">heinzawaung-hack/BEP-20-Standard-Token</a> |
+| Java | 15 | ████████ | 1.4k | #1 <a href="https://github.com/KhunHtetzNaing/ADB-OTG">KhunHtetzNaing/ADB-OTG</a> |
+| No language detected | 14 | ███████▌ | 1.0k | #7 <a href="https://github.com/eimg/Books-by-Ei-Maung">eimg/Books-by-Ei-Maung</a> |
+| Python | 12 | ██████▍ | 661 | #14 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
+| JavaScript | 8 | ████▎ | 1.4k | #3 <a href="https://github.com/ronaldaug/gramateria">ronaldaug/gramateria</a> |
+| TypeScript | 7 | ███▊ | 530 | #20 <a href="https://github.com/myanmar-software-engineers/myanmar-software-engineers.github.io">myanmar-software-engineers/myanmar-soft…</a> |
+| C | 6 | ███▎ | 1.5k | #4 <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild">sailay1996/UAC&#95;Bypass&#95;In&#95;The&#95;Wild</a> |
+| C++ | 6 | ███▎ | 717 | #8 <a href="https://github.com/sailay1996/WerTrigger">sailay1996/WerTrigger</a> |
+| PHP | 5 | ██▋ | 585 | #11 <a href="https://github.com/myokyawhtun/PDFMerger">myokyawhtun/PDFMerger</a> |
+| PowerShell | 5 | ██▋ | 345 | #17 <a href="https://github.com/sailay1996/cve-2020-1337-poc">sailay1996/cve-2020-1337-poc</a> |
+| HTML | 5 | ██▋ | 205 | #30 <a href="https://github.com/lwinmoepaing/html-and-css-beginner-to-super-beginner-ebook">lwinmoepaing/html-and-css-beginner-to-s…</a> |
+| Dart | 4 | ██▏ | 195 | #27 <a href="https://github.com/ko-htut/yoyo-player">ko-htut/yoyo-player</a> |
+| Kotlin | 3 | █▋ | 241 | #22 <a href="https://github.com/KhunHtetzNaing/SRPatch-X">KhunHtetzNaing/SRPatch-X</a> |
+| Shell | 3 | █▋ | 153 | #36 <a href="https://github.com/naingyeminn/ntfsx">naingyeminn/ntfsx</a> |
+| Go | 2 | █▏ | 911 | #2 <a href="https://github.com/netgoat-xyz/netgoat">netgoat-xyz/netgoat</a> |
+| Batchfile | 2 | █▏ | 65 | #58 <a href="https://github.com/sailay1996/SECOMN_EoP">sailay1996/SECOMN&#95;EoP</a> |
+| VBScript | 1 | ▌ | 604 | #5 <a href="https://github.com/sailay1996/awesome_windows_logical_bugs">sailay1996/awesome&#95;windows&#95;logical&#95;bugs</a> |
+| Clojure | 1 | ▌ | 65 | #45 <a href="https://github.com/trhura/clojure-term-colors">trhura/clojure-term-colors</a> |
+| Jupyter Notebook | 1 | ▌ | 51 | #51 <a href="https://github.com/tharhtetsan/ML-in-Prod-batch-1">tharhtetsan/ML-in-Prod-batch-1</a> |
 
 </details>
 
@@ -758,8 +758,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 149 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

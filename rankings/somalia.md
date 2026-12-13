@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟡 486</sub></a> | <a href="./contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 119</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟡 579</sub></a> | <a href="./contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 119</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SO.json">JSON</a>
 
 </div>
 
@@ -458,268 +458,268 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/engacs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/engacs/chatwoot"><b>engacs/chatwoot</b></a></td>
+<td><img src="https://github.com/cawilyare9885.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cawilyare9885/youtube"><b>cawilyare9885/youtube</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">64</td>
+<td><img src="https://github.com/engacs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/engacs/chatwoot"><b>engacs/chatwoot</b></a></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/mohamedturaab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamedturaab/Application-BanlingSystem"><b>mohamedturaab/Application-BanlingSystem</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Omar-Moha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Omar-Moha/Omar"><b>Omar-Moha/Omar</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/abdirisakmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdirisakmo/school-management-system"><b>abdirisakmo/school-management-system</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/mohamed-tsx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamed-tsx/EVCPLUS-CLONE"><b>mohamed-tsx/EVCPLUS-CLONE</b></a><br><sub>This clone project is local payment method in somalia by local telecommunication in somalia called HORMUUD TELECOM</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/TheAbdusalam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAbdusalam/omr-fastapi"><b>TheAbdusalam/omr-fastapi</b></a><br><sub>an exam paper marking api using OpenCV</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/AbdifatahYasin1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbdifatahYasin1/AbdifatahYasin1"><b>AbdifatahYasin1/AbdifatahYasin1</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/ENG-CJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ENG-CJ/llm-analyzer-tool"><b>ENG-CJ/llm-analyzer-tool</b></a><br><sub>Local LLM Analyzer is a CLI tool that analyzes your computer’s hardware and recommends which local LLMs, quantizations,…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/fahad-albasrawie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fahad-albasrawie/Evc-3-attempt-Pin"><b>fahad-albasrawie/Evc-3-attempt-Pin</b></a><br><sub>This program allows the user to enter 3 times of the Evc-PIN. Now Hormuud EVC-PIN allows EVC user to enter their PIN on…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/HiboCalasow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HiboCalasow/RAMADAAN_CODING_CHALLENGE"><b>HiboCalasow/RAMADAAN&#95;CODING&#95;CHALLENGE</b></a><br><sub>group 2 RAMADAAN&#95;CODING&#95;CHALLENGE</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
+<td><img src="https://github.com/IbraahimLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IbraahimLab/Agentic-RAG-with-FastAPI-and-Streamlit"><b>IbraahimLab/Agentic-RAG-with-FastAPI-and-Streamlit</b></a><br><sub>Agentic RAG system using FastAPI, Streamlit, LangGraph, Chroma, Serper, and arXiv search with built-in evaluation and o…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/IQRA-ABDI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IQRA-ABDI/Cpp-Programming"><b>IQRA-ABDI/Cpp-Programming</b></a><br><sub>C++ Programming Language</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/jeebo9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeebo9/ClinicCare-Pro"><b>jeebo9/ClinicCare-Pro</b></a><br><sub>A modern clinic management system built to simplify appointments, patient records, billing, inventory, and healthcare s…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/kingqabil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kingqabil/premium-hotel-frontend"><b>kingqabil/premium-hotel-frontend</b></a><br><sub>The project we are going to build for the Final Capstone Project is based on an app to book an appointment to the hotel…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/mohamedabdifitah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamedabdifitah/web-chat"><b>mohamedabdifitah/web-chat</b></a><br><sub>live version of webchat is</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/aaqyaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aaqyaar/sooyaal-app"><b>aaqyaar/sooyaal-app</b></a><br><sub>sooyaal-app</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Abdihakiin8393.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdihakiin8393/Rent-management-system"><b>Abdihakiin8393/Rent-management-system</b></a><br><sub>This project is a Rental Management System where anyone can rent their items. It is built using Flask, MySQL, React, an…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Abdikani-Ahmed0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdikani-Ahmed0/cybersecurity-learning"><b>Abdikani-Ahmed0/cybersecurity-learning</b></a><br><sub>Hands-on cybersecurity learning using Kali Linux. Practicing networking, Python sockets, and basic scanners in a safe l…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Abdirazak-Qoryooley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdirazak-Qoryooley/wallet_app-UI"><b>Abdirazak-Qoryooley/wallet&#95;app-UI</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/abdirizakdevdevfuture-byte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdirizakdevdevfuture-byte/Banking-react"><b>abdirizakdevdevfuture-byte/Banking-react</b></a><br><sub>A Banking website very simple in react-js I created to level up how the state in react hold value and how the local sto…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/ahmedunshur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedunshur/synthetic-data-generation-pycon-somalia-2025"><b>ahmedunshur/synthetic-data-generation-pycon-somalia-2025</b></a><br><sub>Demo project for the PyCon Somalia 2025 talk “Synthetic Data Generation with Python and LLMs”.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Ashakour1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ashakour1/Full-Javascript-Course"><b>Ashakour1/Full-Javascript-Course</b></a><br><sub>This course is a full js course..</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/caga-dahab8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/caga-dahab8/University_Management_system"><b>caga-dahab8/University&#95;Management&#95;system</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/fr3g0nass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fr3g0nass/fr3g0nass"><b>fr3g0nass/fr3g0nass</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Hajiabdi213.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hajiabdi213/Learning-Management-System"><b>Hajiabdi213/Learning-Management-System</b></a><br><sub>This project is just for learning purpose.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/ibrahim-ahmed-5280.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahim-ahmed-5280/projects2"><b>ibrahim-ahmed-5280/projects2</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/ibrozdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrozdev/hotel-ms"><b>ibrozdev/hotel-ms</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/MDahirAbdi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MDahirAbdi/MDahirAbdi"><b>MDahirAbdi/MDahirAbdi</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/moa14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moa14/moa14"><b>moa14/moa14</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/mohamed-yonis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamed-yonis/MAQAAYAD"><b>mohamed-yonis/MAQAAYAD</b></a><br><sub>MAQAAYAD FICAN WAYE</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Mustafaa4A.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mustafaa4A/exam-system"><b>Mustafaa4A/exam-system</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Nasir-gaayte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasir-gaayte/portfolio"><b>Nasir-gaayte/portfolio</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Raiiz01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raiiz01/Flutter-e-commerce-app"><b>Raiiz01/Flutter-e-commerce-app</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Sharmasheeno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sharmasheeno/testapp"><b>Sharmasheeno/testapp</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/shukrishariif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shukrishariif/shukrishariif"><b>shukrishariif/shukrishariif</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/XudayfiIbra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XudayfiIbra/eDahab"><b>XudayfiIbra/eDahab</b></a><br><sub>making edahab for fun</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/cbyare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cbyare/CRM"><b>cbyare/CRM</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Qoslaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Qoslaye/Flask-Students-Management-App"><b>Qoslaye/Flask-Students-Management-App</b></a><br><sub>Flask Students Management App: A simple web application to manage student records with Flask, SQLAlchemy, and SQLite, f…</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">10</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/AbdallahAlii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbdallahAlii/just-click"><b>AbdallahAlii/just-click</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">3</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -728,20 +728,20 @@
 ## 🧩 By language
 
 <details>
-<summary><b>16 languages</b> — led by No language detected (20 repositories)</summary>
+<summary><b>16 languages</b> — led by No language detected (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 20 | ████████ | 524 | #4 <a href="https://github.com/Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link">Abdinajibahmed/MadCam---Termux-Hack-Fro…</a> |
-| JavaScript | 20 | ████████ | 151 | #19 <a href="https://github.com/dugsiiyeinc/dhaqsoPay">dugsiiyeinc/dhaqsoPay</a> |
-| Python | 13 | █████▎ | 651 | #1 <a href="https://github.com/Cabdulahi/pish">Cabdulahi/pish</a> |
-| Dart | 9 | ███▋ | 95 | #18 <a href="https://github.com/BigO-Moha/Telegram-DropperRat">BigO-Moha/Telegram-DropperRat</a> |
-| TypeScript | 8 | ███▎ | 181 | #15 <a href="https://github.com/ahmedibra28/NEXTjs-boilerplate">ahmedibra28/NEXTjs-boilerplate</a> |
-| HTML | 6 | ██▍ | 21 | #54 <a href="https://github.com/yousumohamed/Sendpilot-email-bulk-message">yousumohamed/Sendpilot-email-bulk-messa…</a> |
-| Jupyter Notebook | 5 | ██ | 407 | #5 <a href="https://github.com/somastllc/Jun-ds-ml-bootcamp-2026">somastllc/Jun-ds-ml-bootcamp-2026</a> |
-| Rust | 3 | █▎ | 457 | #3 <a href="https://github.com/soplang/soplang">soplang/soplang</a> |
-| C++ | 3 | █▎ | 141 | #9 <a href="https://github.com/NullHooks/NullHooks">NullHooks/NullHooks</a> |
-| CSS | 3 | █▎ | 14 | #39 <a href="https://github.com/Maryama-Mohamed/Travel-Agency-Website">Maryama-Mohamed/Travel-Agency-Website</a> |
+| No language detected | 21 | ████████ | 528 | #4 <a href="https://github.com/Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link">Abdinajibahmed/MadCam---Termux-Hack-Fro…</a> |
+| JavaScript | 20 | ███████▋ | 151 | #19 <a href="https://github.com/dugsiiyeinc/dhaqsoPay">dugsiiyeinc/dhaqsoPay</a> |
+| Python | 12 | ████▋ | 650 | #1 <a href="https://github.com/Cabdulahi/pish">Cabdulahi/pish</a> |
+| Dart | 9 | ███▍ | 95 | #18 <a href="https://github.com/BigO-Moha/Telegram-DropperRat">BigO-Moha/Telegram-DropperRat</a> |
+| TypeScript | 8 | ███ | 181 | #15 <a href="https://github.com/ahmedibra28/NEXTjs-boilerplate">ahmedibra28/NEXTjs-boilerplate</a> |
+| HTML | 6 | ██▎ | 21 | #54 <a href="https://github.com/yousumohamed/Sendpilot-email-bulk-message">yousumohamed/Sendpilot-email-bulk-messa…</a> |
+| Jupyter Notebook | 5 | █▉ | 407 | #5 <a href="https://github.com/somastllc/Jun-ds-ml-bootcamp-2026">somastllc/Jun-ds-ml-bootcamp-2026</a> |
+| Rust | 3 | █▏ | 457 | #3 <a href="https://github.com/soplang/soplang">soplang/soplang</a> |
+| C++ | 3 | █▏ | 141 | #9 <a href="https://github.com/NullHooks/NullHooks">NullHooks/NullHooks</a> |
+| CSS | 3 | █▏ | 14 | #39 <a href="https://github.com/Maryama-Mohamed/Travel-Agency-Website">Maryama-Mohamed/Travel-Agency-Website</a> |
 | PHP | 2 | ▊ | 254 | #2 <a href="https://github.com/rgranadino/mage2_vagrant">rgranadino/mage2&#95;vagrant</a> |
 | Swift | 2 | ▊ | 186 | #8 <a href="https://github.com/abdorizak/Expense-Tracker-App">abdorizak/Expense-Tracker-App</a> |
 | Java | 2 | ▊ | 12 | #34 <a href="https://github.com/ShurieJr/Ds-Using-JAVA-2024">ShurieJr/Ds-Using-JAVA-2024</a> |
@@ -756,7 +756,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2 stars; 147 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 99 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

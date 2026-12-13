@@ -71,21 +71,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/ricard33"><img src="https://avatars.githubusercontent.com/u/1162576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricard33"><b>Cédric RICARD</b></a><br><sub>&#64;ricard33 · 3 followers</sub></td>
+<td align="right"><b>409</b></td>
+<td align="right">385</td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/esrid"><img src="https://avatars.githubusercontent.com/u/132313796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esrid"><b>ADS</b></a><br><sub>&#64;esrid · 4 followers</sub></td>
 <td align="right"><b>395</b></td>
 <td align="right">371</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/ricard33"><img src="https://avatars.githubusercontent.com/u/1162576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricard33"><b>Cédric RICARD</b></a><br><sub>&#64;ricard33 · 3 followers</sub></td>
-<td align="right"><b>391</b></td>
-<td align="right">367</td>
-<td align="right">13</td>
-<td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -731,7 +731,7 @@
 | 🥈 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **57** | #8 |
 | 🥉 | [Marie-Angélique PIED](https://github.com/marieangeliquepied) <sub>&#64;marieangeliquepied</sub> | **20** | #16 |
 | 4 | [Célia JEAN-BART](https://github.com/Jb-Analytics) <sub>&#64;Jb-Analytics</sub> | **18** | #15 |
-| 5 | [Cédric RICARD](https://github.com/ricard33) <sub>&#64;ricard33</sub> | **13** | #7 |
+| 5 | [Cédric RICARD](https://github.com/ricard33) <sub>&#64;ricard33</sub> | **13** | #6 |
 | 6 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **9** | #14 |
 | 7 | [Xavier GRANDJEAN](https://github.com/xgrandjean) <sub>&#64;xgrandjean</sub> | **8** | #18 |
 | 8 | [Yann Morgan](https://github.com/morgan2023972) <sub>&#64;morgan2023972</sub> | **7** | #17 |
@@ -763,10 +763,10 @@
 | 🥉 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **169** | #3 |
 | 4 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **27** | #28 |
 | 5 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **11** | #8 |
-| 6 | [Cédric RICARD](https://github.com/ricard33) <sub>&#64;ricard33</sub> | **4** | #7 |
+| 6 | [Cédric RICARD](https://github.com/ricard33) <sub>&#64;ricard33</sub> | **4** | #6 |
 | 7 | [Jayyy ⋆˚✿˖°](https://github.com/kodzukye) <sub>&#64;kodzukye</sub> | **4** | #20 |
 | 8 | [Hervé de CHAVIGNY](https://github.com/vevedh) <sub>&#64;vevedh</sub> | **3** | #11 |
-| 9 | [ADS](https://github.com/esrid) <sub>&#64;esrid</sub> | **2** | #6 |
+| 9 | [ADS](https://github.com/esrid) <sub>&#64;esrid</sub> | **2** | #7 |
 | 10 | [Yann Morgan](https://github.com/morgan2023972) <sub>&#64;morgan2023972</sub> | **2** | #17 |
 
 </details>

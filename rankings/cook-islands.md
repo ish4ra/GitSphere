@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 33</sub> | <a href="./developers/cook-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 34</sub></a> | <a href="./contributors/cook-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 10</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 32</sub> | <a href="./developers/cook-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 34</sub></a> | <a href="./contributors/cook-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 10</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>33</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;38 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CK.json">JSON</a>
-
-> **Not yet re-verified.** 21 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>32</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;38 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CK.json">JSON</a>
 
 </div>
 
@@ -89,7 +87,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/alchemada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alchemada/index.html-style.css-app.js"><b>alchemada/index.html-style.css-app.js</b></a></td>
+<td><img src="https://github.com/alchemada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alchemada/index.html-style.css-app.js"><b>alchemada/index.html-style.css-app.js</b></a><br><sub>index.html, style.css, app.js</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -103,7 +101,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/ano-tisam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ano-tisam/SmartQRLauncher"><b>ano-tisam/SmartQRLauncher</b></a></td>
+<td><img src="https://github.com/ano-tisam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ano-tisam/SmartQRLauncher"><b>ano-tisam/SmartQRLauncher</b></a><br><sub>A simple app to track where your scans are coming from</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -117,7 +115,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/batmansmaster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/batmansmaster/IB-Mathematics-Helper-Textbook"><b>batmansmaster/IB-Mathematics-Helper-Textbook</b></a></td>
+<td><img src="https://github.com/batmansmaster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/batmansmaster/IB-Mathematics-Helper-Textbook"><b>batmansmaster/IB-Mathematics-Helper-Textbook</b></a><br><sub>IBO Discord Mathematics Helper Textbook</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TeX</td>
@@ -131,21 +129,21 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/ciiag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ciiag/ciiag.github.io"><b>ciiag/ciiag.github.io</b></a></td>
+<td><img src="https://github.com/ciiag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ciiag/ciiag.github.io"><b>ciiag/ciiag.github.io</b></a><br><sub>Website of the Cook Islands Internet Action Group — a Pacific voice in the global internet, since 2010.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/flatlystudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flatlystudio/KeyLeash"><b>flatlystudio/KeyLeash</b></a></td>
+<td><img src="https://github.com/flatlystudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flatlystudio/KeyLeash"><b>flatlystudio/KeyLeash</b></a><br><sub>The consent screen Tempo doesn&#39;t have yet.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/Galaxy-Maps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galaxy-Maps/gm-new-infra-sim"><b>Galaxy-Maps/gm-new-infra-sim</b></a></td>
+<td><img src="https://github.com/Galaxy-Maps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galaxy-Maps/gm-new-infra-sim"><b>Galaxy-Maps/gm-new-infra-sim</b></a><br><sub>Galaxy Maps system-architecture simulator — build-ready implementation specs (foundations + 5 phases) and companion des…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -166,7 +164,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/KGaufAktien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KGaufAktien/WirLernenGit"><b>KGaufAktien/WirLernenGit</b></a></td>
+<td><img src="https://github.com/KGaufAktien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KGaufAktien/WirLernenGit"><b>KGaufAktien/WirLernenGit</b></a><br><sub>Der beraubende Vortrag von den 1,5 Admins (nach Knowledge) möchte uns git näherbringen. Ob sie das schaffen?</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -180,21 +178,21 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/OffshoreCoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OffshoreCoin/OffshoreCoin"><b>OffshoreCoin/OffshoreCoin</b></a></td>
+<td><img src="https://github.com/OffshoreCoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OffshoreCoin/OffshoreCoin"><b>OffshoreCoin/OffshoreCoin</b></a><br><sub>Original OffshoreCoin Repo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/okiefunnyfun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okiefunnyfun/okiefunnyfun"><b>okiefunnyfun/okiefunnyfun</b></a></td>
+<td><img src="https://github.com/okiefunnyfun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okiefunnyfun/okiefunnyfun"><b>okiefunnyfun/okiefunnyfun</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/romashkavegas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romashkavegas/romashkavegas"><b>romashkavegas/romashkavegas</b></a></td>
+<td><img src="https://github.com/romashkavegas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romashkavegas/romashkavegas"><b>romashkavegas/romashkavegas</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -208,21 +206,21 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/SchanielDiffmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SchanielDiffmann/SchanielDiffmann"><b>SchanielDiffmann/SchanielDiffmann</b></a></td>
+<td><img src="https://github.com/SchanielDiffmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SchanielDiffmann/SchanielDiffmann"><b>SchanielDiffmann/SchanielDiffmann</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/stavrosflyingjoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stavrosflyingjoe/stavrosflyingjoe"><b>stavrosflyingjoe/stavrosflyingjoe</b></a></td>
+<td><img src="https://github.com/stavrosflyingjoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stavrosflyingjoe/stavrosflyingjoe"><b>stavrosflyingjoe/stavrosflyingjoe</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/stoneworkerlopd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stoneworkerlopd/stoneworkerlopd"><b>stoneworkerlopd/stoneworkerlopd</b></a></td>
+<td><img src="https://github.com/stoneworkerlopd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stoneworkerlopd/stoneworkerlopd"><b>stoneworkerlopd/stoneworkerlopd</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -236,21 +234,14 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/TokenLabsLLC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TokenLabsLLC/marbles-20180425203037792"><b>TokenLabsLLC/marbles-20180425203037792</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><img src="https://github.com/weareomniscienti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weareomniscienti/Zoomka"><b>weareomniscienti/Zoomka</b></a></td>
+<td><img src="https://github.com/weareomniscienti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weareomniscienti/Zoomka"><b>weareomniscienti/Zoomka</b></a><br><sub>Zoomka App is a pwa mobile first to generate business cards and flyers as QR code format to facilitate business across…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">33</td>
-<td><img src="https://github.com/ziziskalexander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ziziskalexander/ziziskalexander"><b>ziziskalexander/ziziskalexander</b></a></td>
+<td align="right">32</td>
+<td><img src="https://github.com/ziziskalexander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ziziskalexander/ziziskalexander"><b>ziziskalexander/ziziskalexander</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -266,9 +257,9 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 16 | ████████ | 7 | #2 <a href="https://github.com/kortizol2/contrib-pool-3-694">kortizol2/contrib-pool-3-694</a> |
-| JavaScript | 3 | █▌ | 0 | #15 <a href="https://github.com/btangatakino/cse121b">btangatakino/cse121b</a> |
 | C++ | 2 | █ | 24 | #1 <a href="https://github.com/cacamelio/fatality-source-fixed">cacamelio/fatality-source-fixed</a> |
 | Python | 2 | █ | 1 | #7 <a href="https://github.com/Pirate-Treasure-Haunts/tarot">Pirate-Treasure-Haunts/tarot</a> |
+| JavaScript | 2 | █ | 0 | #15 <a href="https://github.com/btangatakino/cse121b">btangatakino/cse121b</a> |
 | TypeScript | 2 | █ | 0 | #17 <a href="https://github.com/flatlystudio/KeyLeash">flatlystudio/KeyLeash</a> |
 | Java | 1 | ▌ | 3 | #3 <a href="https://github.com/Freakybob-Team-Games/MurderBob">Freakybob-Team-Games/MurderBob</a> |
 | Go | 1 | ▌ | 1 | #9 <a href="https://github.com/System-of-Charety/hello-world">System-of-Charety/hello-world</a> |
@@ -277,7 +268,7 @@
 | HTML | 1 | ▌ | 0 | #16 <a href="https://github.com/ciiag/ciiag.github.io">ciiag/ciiag.github.io</a> |
 | Kotlin | 1 | ▌ | 0 | #13 <a href="https://github.com/Bacon-Sausage-Spaghetti/My-Lovely-Girlfriend">Bacon-Sausage-Spaghetti/My-Lovely-Girlf…</a> |
 | TeX | 1 | ▌ | 0 | #14 <a href="https://github.com/batmansmaster/IB-Mathematics-Helper-Textbook">batmansmaster/IB-Mathematics-Helper-Tex…</a> |
-| Vue | 1 | ▌ | 0 | #32 <a href="https://github.com/weareomniscienti/Zoomka">weareomniscienti/Zoomka</a> |
+| Vue | 1 | ▌ | 0 | #31 <a href="https://github.com/weareomniscienti/Zoomka">weareomniscienti/Zoomka</a> |
 
 </details>
 
@@ -286,8 +277,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 33 attributed candidates are tracked.
-- 21 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 32 attributed candidates are tracked.
 - 33 multi-repository owners are queued for expansion.
 - **Location discovery:** term 27 of 29 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

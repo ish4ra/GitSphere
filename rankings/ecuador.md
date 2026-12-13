@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 912</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 100</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 913</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 100</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/GataBot-MD"><b>GataNina-Li/GataBot-MD</b></a><br><sub>🐈 Este es el Repositorio Oficial de GataBot-MD. Si te ha gustado lo que ves, ¡nos encantaría que nos apoyaras con una…</sub></td>
-<td align="right"><b>680</b></td>
+<td align="right"><b>681</b></td>
 <td align="right">1,971</td>
 <td>JavaScript</td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/SETSMS"><b>Darkmux/SETSMS</b></a><br><sub>Es una herramienta de automatización de spam de mensajes de texto a un número telefónico de manera gratuita y anónima.…</sub></td>
-<td align="right"><b>545</b></td>
+<td align="right"><b>544</b></td>
 <td align="right">71</td>
 <td>Shell</td>
 </tr>
@@ -138,13 +138,13 @@
 <td align="right">17</td>
 <td><img src="https://github.com/DevCoreXOfficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevCoreXOfficial/core-termux"><b>DevCoreXOfficial/core-termux</b></a><br><sub>Turn Termux into a complete development workstation with AI coding agents, a modern code editor, databases, automation,…</sub></td>
 <td align="right"><b>539</b></td>
-<td align="right">72</td>
+<td align="right">71</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/r1vs3c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r1vs3c/auto-bspwm"><b>r1vs3c/auto-bspwm</b></a><br><sub>Bash script that automates the setup of a professional hacking environment for Kali Linux using the tiled window manage…</sub></td>
-<td align="right"><b>533</b></td>
+<td align="right"><b>534</b></td>
 <td align="right">78</td>
 <td>Shell</td>
 </tr>
@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><img src="https://github.com/moonstar-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moonstar-x/discord-tts-bot"><b>moonstar-x/discord-tts-bot</b></a><br><sub>A Text-to-Speech bot for Discord.</sub></td>
 <td align="right"><b>105</b></td>
-<td align="right">92</td>
+<td align="right">91</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/mat1520.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mat1520/telegram-bot-cc-checker-"><b>mat1520/telegram-bot-cc-checker-</b></a><br><sub>Bot de Telegram diseñado con fines educativos para validar medeiante gateways números de tarjetas generadas medainte el…</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">77</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/Patio"><b>asantibanez/Patio</b></a><br><sub>A minimalistic Android view widget for selecting multiple images</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">18</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/mat1520.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mat1520/telegram-bot-cc-checker-"><b>mat1520/telegram-bot-cc-checker-</b></a><br><sub>Bot de Telegram diseñado con fines educativos para validar medeiante gateways números de tarjetas generadas medainte el…</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">75</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
-- 140 multi-repository owners are queued for expansion.
+- 136 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

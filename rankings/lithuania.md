@@ -130,8 +130,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/piratuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piratuks/invoice-builder"><b>piratuks/invoice-builder</b></a><br><sub>Open-source, offline-first invoicing and quoting for freelancers and small businesses. Create, customize, and export PD…</sub></td>
-<td align="right"><b>1,725</b></td>
-<td align="right">267</td>
+<td align="right"><b>1,737</b></td>
+<td align="right">270</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -285,20 +285,20 @@
 <td align="right">38</td>
 <td><img src="https://github.com/mvarnagiris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvarnagiris/financius"><b>mvarnagiris/financius</b></a><br><sub>Personal expense manager</sub></td>
 <td align="right"><b>624</b></td>
-<td align="right">251</td>
+<td align="right">250</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/podo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/podo/awesome-framer"><b>podo/awesome-framer</b></a><br><sub>A curated list of awesome things related to Framer prototyping tool</sub></td>
-<td align="right"><b>622</b></td>
-<td align="right">57</td>
+<td align="right"><b>623</b></td>
+<td align="right">58</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/Insality.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Insality/druid"><b>Insality/druid</b></a><br><sub>Powerful Defold UI component framework</sub></td>
-<td align="right"><b>621</b></td>
+<td align="right"><b>620</b></td>
 <td align="right">60</td>
 <td>Lua</td>
 </tr>
@@ -312,15 +312,15 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/ekvedaras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ekvedaras/redis-gui"><b>ekvedaras/redis-gui</b></a><br><sub>🔬 Modern graphical user interface to peek into redis database</sub></td>
-<td align="right"><b>592</b></td>
+<td align="right"><b>590</b></td>
 <td align="right">39</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/if-not-nil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/if-not-nil/revo"><b>if-not-nil/revo</b></a><br><sub>a dynamic language for the joy of programming</sub></td>
-<td align="right"><b>587</b></td>
-<td align="right">25</td>
+<td align="right"><b>588</b></td>
+<td align="right">26</td>
 <td>Zig</td>
 </tr>
 <tr>
@@ -473,8 +473,8 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/kasteckis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kasteckis/TempFastMail"><b>kasteckis/TempFastMail</b></a><br><sub>Self Hosted Temporary Fast Email Box</sub></td>
-<td align="right"><b>403</b></td>
-<td align="right">49</td>
+<td align="right"><b>405</b></td>
+<td align="right">50</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -487,14 +487,14 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/it-incubator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/it-incubator/musicfun-react-all-stacks"><b>it-incubator/musicfun-react-all-stacks</b></a><br><sub>Musicfun - state management showcase</sub></td>
-<td align="right"><b>401</b></td>
+<td align="right"><b>399</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/gytis-ivaskevicius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gytis-ivaskevicius/high-quality-nix-content"><b>gytis-ivaskevicius/high-quality-nix-content</b></a><br><sub>GitHub repository containing highest quality Nix/NixOS content</sub></td>
-<td align="right"><b>398</b></td>
+<td align="right"><b>397</b></td>
 <td align="right">26</td>
 <td>Nix</td>
 </tr>
@@ -542,23 +542,23 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/kedder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kedder/ofxstatement"><b>kedder/ofxstatement</b></a><br><sub>Tool to convert proprietary bank statement to OFX format, suitable for importing to GnuCash or other personal finance a…</sub></td>
+<td align="right"><b>368</b></td>
+<td align="right">82</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/Miceuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Miceuz/PlantWateringAlarm"><b>Miceuz/PlantWateringAlarm</b></a><br><sub>A soil humidity level sensor based on ATTINY44. Uses capacitive sensing.</sub></td>
 <td align="right"><b>367</b></td>
 <td align="right">83</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">76</td>
-<td><img src="https://github.com/kedder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kedder/ofxstatement"><b>kedder/ofxstatement</b></a><br><sub>Tool to convert proprietary bank statement to OFX format, suitable for importing to GnuCash or other personal finance a…</sub></td>
-<td align="right"><b>367</b></td>
-<td align="right">82</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">77</td>
 <td><img src="https://github.com/jasonbaciulis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasonbaciulis/javascript-understanding-the-weird-parts"><b>jasonbaciulis/javascript-understanding-the-weird-parts</b></a><br><sub>Notes from the JavaScript course by Tony Alicea</sub></td>
 <td align="right"><b>359</b></td>
-<td align="right">114</td>
+<td align="right">113</td>
 <td>—</td>
 </tr>
 <tr>
@@ -614,7 +614,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/rokups.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rokups/hello-vue-django"><b>rokups/hello-vue-django</b></a> <sub>archived</sub><br><sub>vuejs and Django integration with hot code reload. Dont use this, use https://github.com/NdagiStanley/vue-django or htt…</sub></td>
 <td align="right"><b>329</b></td>
-<td align="right">93</td>
+<td align="right">92</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -683,8 +683,8 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/walmis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walmis/blackmagic-espidf"><b>walmis/blackmagic-espidf</b></a><br><sub>Blackmagic Wireless SWD Debug probe hosted on esp-idf SDK (for ESP8266) with UART on Telnet port and HTTP using xterm.js</sub></td>
-<td align="right"><b>300</b></td>
-<td align="right">60</td>
+<td align="right"><b>301</b></td>
+<td align="right">61</td>
 <td>C</td>
 </tr>
 <tr>
@@ -751,10 +751,10 @@
 | Lua | 2 | █▎ | 1.1k | #40 <a href="https://github.com/Insality/druid">Insality/druid</a> |
 | F# | 1 | ▋ | 1.0k | #28 <a href="https://github.com/razzmatazz/csharp-language-server">razzmatazz/csharp-language-server</a> |
 | Shell | 1 | ▋ | 628 | #37 <a href="https://github.com/schors/tgdante2">schors/tgdante2</a> |
-| Zig | 1 | ▋ | 587 | #43 <a href="https://github.com/if-not-nil/revo">if-not-nil/revo</a> |
+| Zig | 1 | ▋ | 588 | #43 <a href="https://github.com/if-not-nil/revo">if-not-nil/revo</a> |
 | Kotlin | 1 | ▋ | 571 | #46 <a href="https://github.com/olshevski/compose-navigation-reimagined">olshevski/compose-navigation-reimagined</a> |
 | Clojure | 1 | ▋ | 378 | #72 <a href="https://github.com/zmedelis/bosquet">zmedelis/bosquet</a> |
-| Jupyter Notebook | 1 | ▋ | 367 | #75 <a href="https://github.com/Miceuz/PlantWateringAlarm">Miceuz/PlantWateringAlarm</a> |
+| Jupyter Notebook | 1 | ▋ | 367 | #76 <a href="https://github.com/Miceuz/PlantWateringAlarm">Miceuz/PlantWateringAlarm</a> |
 | MDX | 1 | ▋ | 325 | #88 <a href="https://github.com/bring-shrubbery/squircle-js">bring-shrubbery/squircle-js</a> |
 | Ruby | 1 | ▋ | 320 | #90 <a href="https://github.com/spajus/hubot-control">spajus/hubot-control</a> |
 
@@ -766,7 +766,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 293 stars; 150 attributed candidates are tracked.
-- 135 multi-repository owners are queued for expansion.
+- 121 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

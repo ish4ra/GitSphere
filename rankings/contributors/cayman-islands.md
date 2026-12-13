@@ -162,9 +162,9 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/lhermoso"><img src="https://avatars.githubusercontent.com/u/99146184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lhermoso"><b>Leo Hermoso</b></a><br><sub>&#64;lhermoso · 56 followers</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>192</b></td>
 <td align="right">107</td>
-<td align="right">41</td>
+<td align="right">37</td>
 <td align="right">7</td>
 <td align="right">30</td>
 </tr>
@@ -706,7 +706,7 @@
 | 4 | [Yash Saraswat](https://github.com/0xpanicError) <sub>&#64;0xpanicError</sub> | **77** | #4 |
 | 5 | [Pankaj Jagtap](https://github.com/pankajjagtapp) <sub>&#64;pankajjagtapp</sub> | **68** | #5 |
 | 6 | [Mohit Talniya](https://github.com/SuperMohit) <sub>&#64;SuperMohit</sub> | **65** | #19 |
-| 7 | [Leo Hermoso](https://github.com/lhermoso) <sub>&#64;lhermoso</sub> | **41** | #16 |
+| 7 | [Leo Hermoso](https://github.com/lhermoso) <sub>&#64;lhermoso</sub> | **37** | #16 |
 | 8 | [Damola Olutoke](https://github.com/Adedamola18) <sub>&#64;Adedamola18</sub> | **33** | #12 |
 | 9 | [Nery](https://github.com/renannery) <sub>&#64;renannery</sub> | **31** | #9 |
 | 10 | [Orin](https://github.com/saviro-orin) <sub>&#64;saviro-orin</sub> | **22** | #27 |

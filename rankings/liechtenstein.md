@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/vodtv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vodtv/api"><b>vodtv/api</b></a><br><sub>MoonTV/LunaTV源配置，每日自动检测API状态，可在CF部署CORSAPI中转被墙API，本人提供的CORSAPI仅为测试使用，请勿滥用！</sub></td>
 <td align="right"><b>174</b></td>
-<td align="right">51</td>
+<td align="right">52</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/niklasfrick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niklasfrick/spark-dashboard"><b>niklasfrick/spark-dashboard</b></a><br><sub>Real-time hardware and LLM inference monitoring — GPU, CPU, memory, and vLLM metrics streamed to a dashboard.</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">38</td>
+<td align="right"><b>147</b></td>
+<td align="right">39</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -740,7 +740,7 @@
 | C# | 5 | ██▉ | 349 | #5 <a href="https://github.com/danheron/Heron.MudCalendar">danheron/Heron.MudCalendar</a> |
 | Java | 5 | ██▉ | 76 | #30 <a href="https://github.com/pitschr/knx-core">pitschr/knx-core</a> |
 | Go | 5 | ██▉ | 72 | #26 <a href="https://github.com/ixofoundation/ixo-blockchain">ixofoundation/ixo-blockchain</a> |
-| TypeScript | 4 | ██▎ | 474 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
+| TypeScript | 4 | ██▎ | 476 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
 | C++ | 4 | ██▎ | 256 | #15 <a href="https://github.com/IDNI/TML">IDNI/TML</a> |
 | Nix | 4 | ██▎ | 72 | #31 <a href="https://github.com/msanft/ida-pro-overlay">msanft/ida-pro-overlay</a> |
 | Shell | 3 | █▊ | 295 | #6 <a href="https://github.com/TOLDOTECHNIK/buildroot-webkit">TOLDOTECHNIK/buildroot-webkit</a> |

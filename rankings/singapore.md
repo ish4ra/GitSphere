@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/cobaltdisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cobaltdisco/Google-Chinese-Results-Blocklist"><b>cobaltdisco/Google-Chinese-Results-Blocklist</b></a><br><sub>我终于能用谷歌搜中文了……</sub></td>
-<td align="right"><b>7,438</b></td>
+<td align="right"><b>7,437</b></td>
 <td align="right">275</td>
 <td>—</td>
 </tr>
@@ -755,7 +755,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 6,248 stars; 150 attributed candidates are tracked.
-- 109 multi-repository owners are queued for expansion.
+- 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

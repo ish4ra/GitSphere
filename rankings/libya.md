@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LY.json">JSON</a>
 
 </div>
 
@@ -388,339 +388,339 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/mohn93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohn93/ff-mcp"><b>mohn93/ff-mcp</b></a></td>
+<td align="right"><b>9</b></td>
+<td align="right">4</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/abdelsalamshahlol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdelsalamshahlol/Toyota-VIN-Decoder-TVD.js"><b>abdelsalamshahlol/Toyota-VIN-Decoder-TVD.js</b></a><br><sub>JavaScript library to decode VIN number for Toyota vehicles.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/monabbous.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/monabbous/ng-api-wrapper"><b>monabbous/ng-api-wrapper</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/MrLibya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrLibya/SalesManagement"><b>MrLibya/SalesManagement</b></a><br><sub>Sales Mangment ( POS )</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/DANCH0U.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DANCH0U/Unity3D-Target-Lock-System"><b>DANCH0U/Unity3D-Target-Lock-System</b></a><br><sub>Unity3D third person target lock system with cinemachine free lock cam.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/erabti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erabti/jserializer_library"><b>erabti/jserializer&#95;library</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/AhmedAlboishe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedAlboishe/arabic_justified_text"><b>AhmedAlboishe/arabic&#95;justified&#95;text</b></a><br><sub>Arabic Justified Text is a Flutter package that provides beautiful text justification for Arabic text using Kashida (ـ)…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/MosaabShalek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MosaabShalek/Air-Defence-system-simulation"><b>MosaabShalek/Air-Defence-system-simulation</b></a><br><sub>This Code is a small project to mimic an air defence system where an object is being intercepted by a missile, while th…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/Taimurian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Taimurian/fa5-icons-for-uikit-3"><b>Taimurian/fa5-icons-for-uikit-3</b></a><br><sub>Extend your UIkit 3 icon library with Font Awesome 5 Icons.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/ZeroGDrive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeroGDrive/Lyon"><b>ZeroGDrive/Lyon</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/fathialamre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fathialamre/ticketcher"><b>fathialamre/ticketcher</b></a><br><sub>A Flutter package for creating customizable and animated ticket-style widgets with tear-off effects, perforated edges,…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/getplutu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/getplutu/plutu-laravel"><b>getplutu/plutu-laravel</b></a><br><sub>Plutu Laravel is the official package that builds upon the Plutu PHP package to simplify the integration of Plutu servi…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/HAMEDNGOMA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HAMEDNGOMA/moamalatPayment"><b>HAMEDNGOMA/moamalatPayment</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Callme3lee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Callme3lee/Phishing-URL-Detection-Using-Generative-Adversarial-Networks"><b>Callme3lee/Phishing-URL-Detection-Using-Generative-Adversarial-Networks</b></a><br><sub>This is a repository for my graduation project from Computer Engineering University of Tripoli</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/khengari77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khengari77/PyParsec"><b>khengari77/PyParsec</b></a><br><sub>PyParsec is a Python library that brings the power of Haskell&#39;s Parsec parser combinator framework to Python</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Mo7ammedXD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mo7ammedXD/Tigerbeetle-studio"><b>Mo7ammedXD/Tigerbeetle-studio</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/ahmedrhuma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedrhuma/LediaEA_Assistant"><b>ahmedrhuma/LediaEA&#95;Assistant</b></a><br><sub>MetaTrader EA Trading assistant</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td>MQL5</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/AldeabAhmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AldeabAhmed/Filza-27"><b>AldeabAhmed/Filza-27</b></a><br><sub>Modified Filza Jailed for iOS 27.x using the hotd0g / blobswap sandbox escape for mobile-owned /private/var access with…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Tellesy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tellesy/fcms-client"><b>Tellesy/fcms-client</b></a><br><sub>Kotlin/Java SDK for FCMS APIs — fast, lightweight, no Spring.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/2quick2Eazy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2quick2Eazy/osint"><b>2quick2Eazy/osint</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/abdalraheemKshinba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdalraheemKshinba/stories_player"><b>abdalraheemKshinba/stories&#95;player</b></a><br><sub>A stories player for Flutter: images, video, Lottie and any widget, with honest progress, RTL, caching and prefetch.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/MohammedAlkutrani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohammedAlkutrani/validator"><b>MohammedAlkutrani/validator</b></a><br><sub>simple php validation package</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/AhmedAboughosen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedAboughosen/WhatsApp"><b>AhmedAboughosen/WhatsApp</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/ayagaidi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayagaidi/libyancityseeds"><b>ayagaidi/libyancityseeds</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/EmadAbushofa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EmadAbushofa/demo-event-sourcing-on-azure"><b>EmadAbushofa/demo-event-sourcing-on-azure</b></a><br><sub>This is a demo Event sourcing, CQRS and Domain Driven Design project based on Azure cloud services.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Sokanon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sokanon/muslim-statusline"><b>Sokanon/muslim-statusline</b></a><br><sub>Prayer times, hijri date, and rotating dhikr in your Claude Code statusline. No API keys, works offline once cached.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/zakariasassi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakariasassi/zakariasassi"><b>zakariasassi/zakariasassi</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Ali-Saud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ali-Saud/ML-in-PE"><b>Ali-Saud/ML-in-PE</b></a><br><sub>Application of Machine Learning to predict future performances, and to do sensitivity analysis in reservoir simulations…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/gomanajah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gomanajah/Emotion-Estimation-From-Facial-Images"><b>gomanajah/Emotion-Estimation-From-Facial-Images</b></a><br><sub>Emotion Estimation From Facial Images using HOG &amp; KNN Algorithms</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
+<td><img src="https://github.com/mohn93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohn93/AdvancedJson2Dart"><b>mohn93/AdvancedJson2Dart</b></a></td>
+<td align="right"><b>5</b></td>
+<td align="right">2</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/MomenFathi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MomenFathi/Path-Fuzzer-V4"><b>MomenFathi/Path-Fuzzer-V4</b></a><br><sub>Host, IP, Domain, URL / Path Fuzzer</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/salememd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salememd/AR-Engine"><b>salememd/AR-Engine</b></a><br><sub>Resources Sharing Platform Using Augmented Reality</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/farajshuaib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/farajshuaib/flutter_mediator"><b>farajshuaib/flutter&#95;mediator</b></a><br><sub>Simple, unambitious mediator implementation in Flutter</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/FaysilAlshareef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FaysilAlshareef/dotnet-ai-kit"><b>FaysilAlshareef/dotnet-ai-kit</b></a><br><sub>AI dev tool plugin for the full .NET development lifecycle. 124 skills, 13 agents, 27 commands.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/ABD2005LY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ABD2005LY/ux-ui-product-audit-repo"><b>ABD2005LY/ux-ui-product-audit-repo</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Ahmedelforjani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahmedelforjani/etheract"><b>Ahmedelforjani/etheract</b></a><br><sub>web tool that allows users to interact with unverified smart contract methods with simple UI.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/MahmoudThePeltist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MahmoudThePeltist/BOB-Node-Typescript-Bootstrapper"><b>MahmoudThePeltist/BOB-Node-Typescript-Bootstrapper</b></a><br><sub>NodeJS bootstrapper with ExpressJS using the MVC pattern, with built-in Seeding, CRON operations, Mongoose and Prisma c…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/monsefrock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/monsefrock/laravel-solar-icons"><b>monsefrock/laravel-solar-icons</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/x414i.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x414i/DSA-Collection"><b>x414i/DSA-Collection</b></a><br><sub>Explore fundamental data structures and algorithms with examples and implementations</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/devanasly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devanasly/fastapi-production-starter"><b>devanasly/fastapi-production-starter</b></a><br><sub>Production-ready FastAPI starter with PostgreSQL, async SQLAlchemy, Alembic, JWT authentication, Docker, testing, Ruff,…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/moneermasoud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneermasoud/Lord_Of_War_Mailer"><b>moneermasoud/Lord&#95;Of&#95;War&#95;Mailer</b></a><br><sub>Lord Of War Mailer</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Visual Basic .NET</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/ahmedalkabir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedalkabir/GigaWiFiSolver"><b>ahmedalkabir/GigaWiFiSolver</b></a><br><sub>if you encountered an issue of enabling WiFi of Arduino Giga R1 WiFi maybe this library can help you</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/ARnoon-Media.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ARnoon-Media/Edfa3ly-Template"><b>ARnoon-Media/Edfa3ly-Template</b></a><br><sub>Edfa3ly-Template</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Kremed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kremed/Maukito"><b>Kremed/Maukito</b></a><br><sub>Maukito - .Net MAUI User interfaces &amp; User Experience App</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Omar25Muhammad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Omar25Muhammad/frappe_omar_utils"><b>Omar25Muhammad/frappe&#95;omar&#95;utils</b></a><br><sub>Scripts to speed, automate, and ease working with Frappe/ERPNext</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/RodwanRamzi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RodwanRamzi/MyGraphicEngineOpenGL"><b>RodwanRamzi/MyGraphicEngineOpenGL</b></a><br><sub>A custom OpenGL 4.6 Deferred PBR Renderer &amp; Game Engine with Bloom, HDR, and a full ImGui Level Editor. Built entirely…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Abdullah-Arab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdullah-Arab/flutter_starter"><b>Abdullah-Arab/flutter&#95;starter</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/AlgeRiany01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlgeRiany01/libyan-guard"><b>AlgeRiany01/libyan-guard</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Benjaber-98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Benjaber-98/laravel-https"><b>Benjaber-98/laravel-https</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/boomeradhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boomeradhd/Dropdowns"><b>boomeradhd/Dropdowns</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>CSS</td>
 </tr>
 </tbody>
 </table>
@@ -733,31 +733,31 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 18 | ████████ | 493 | #3 <a href="https://github.com/absholi7ly/POC-CVE-2025-24813">absholi7ly/POC-CVE-2025-24813</a> |
-| PHP | 11 | ████▉ | 131 | #20 <a href="https://github.com/KhawlahElshah/dynamic-relations-includes">KhawlahElshah/dynamic-relations-includes</a> |
+| PHP | 10 | ████▌ | 127 | #20 <a href="https://github.com/KhawlahElshah/dynamic-relations-includes">KhawlahElshah/dynamic-relations-includes</a> |
 | Dart | 10 | ████▌ | 86 | #29 <a href="https://github.com/Flutter-Libya/Full_Functional_Chess_Game">Flutter-Libya/Full&#95;Functional&#95;Chess&#95;Game</a> |
 | No language detected | 9 | ████ | 120 | #18 <a href="https://github.com/3sluz/taraddud">3sluz/taraddud</a> |
-| TypeScript | 7 | ███▏ | 140 | #12 <a href="https://github.com/Mahamed-Belkheir/qufl">Mahamed-Belkheir/qufl</a> |
+| TypeScript | 8 | ███▌ | 149 | #12 <a href="https://github.com/Mahamed-Belkheir/qufl">Mahamed-Belkheir/qufl</a> |
+| Kotlin | 6 | ██▋ | 456 | #2 <a href="https://github.com/tahaak67/Farhan">tahaak67/Farhan</a> |
 | C# | 6 | ██▋ | 106 | #7 <a href="https://github.com/omsharp/BetterComments">omsharp/BetterComments</a> |
-| Kotlin | 5 | ██▎ | 451 | #2 <a href="https://github.com/tahaak67/Farhan">tahaak67/Farhan</a> |
 | HTML | 5 | ██▎ | 125 | #8 <a href="https://github.com/mared4reall/Floating-Context-Panels">mared4reall/Floating-Context-Panels</a> |
 | C++ | 5 | ██▎ | 44 | #30 <a href="https://github.com/FaisalFaraj/screentasia">FaisalFaraj/screentasia</a> |
 | Shell | 3 | █▍ | 166 | #4 <a href="https://github.com/qw46478/BlackHacker">qw46478/BlackHacker</a> |
-| CSS | 3 | █▍ | 20 | #43 <a href="https://github.com/CODE-NAME-IN-B/FRP_MOBILE">CODE-NAME-IN-B/FRP&#95;MOBILE</a> |
 | Rust | 2 | ▉ | 67 | #11 <a href="https://github.com/almontasser/crust">almontasser/crust</a> |
 | JavaScript | 2 | ▉ | 63 | #13 <a href="https://github.com/torgodly/Html2Media">torgodly/Html2Media</a> |
 | Jupyter Notebook | 2 | ▉ | 17 | #42 <a href="https://github.com/rema17/Python-For-Petroleum-Engineering">rema17/Python-For-Petroleum-Engineering</a> |
+| CSS | 2 | ▉ | 16 | #43 <a href="https://github.com/CODE-NAME-IN-B/FRP_MOBILE">CODE-NAME-IN-B/FRP&#95;MOBILE</a> |
 | Swift | 1 | ▌ | 666 | #1 <a href="https://github.com/mohn93/AdvancedPageControl">mohn93/AdvancedPageControl</a> |
 | GLSL | 1 | ▌ | 63 | #10 <a href="https://github.com/IMYdev/OpenFPS">IMYdev/OpenFPS</a> |
 | Go | 1 | ▌ | 46 | #15 <a href="https://github.com/iskaa02/qalam">iskaa02/qalam</a> |
 | Batchfile | 1 | ▌ | 17 | #31 <a href="https://github.com/K4PS3/ps4-dlc-unlocker-maker">K4PS3/ps4-dlc-unlocker-maker</a> |
 | MQL4 | 1 | ▌ | 14 | #34 <a href="https://github.com/ehabyahia/MT4-Martingale-Bot-With-Reinforcement-Learning">ehabyahia/MT4-Martingale-Bot-With-Reinf…</a> |
-| Vue | 1 | ▌ | 7 | #67 <a href="https://github.com/Mo7ammedXD/Tigerbeetle-studio">Mo7ammedXD/Tigerbeetle-studio</a> |
-| MQL5 | 1 | ▌ | 6 | #68 <a href="https://github.com/ahmedrhuma/LediaEA_Assistant">ahmedrhuma/LediaEA&#95;Assistant</a> |
-| Objective-C | 1 | ▌ | 6 | #69 <a href="https://github.com/AldeabAhmed/Filza-27">AldeabAhmed/Filza-27</a> |
-| Java | 1 | ▌ | 5 | #82 <a href="https://github.com/salememd/AR-Engine">salememd/AR-Engine</a> |
-| MATLAB | 1 | ▌ | 5 | #80 <a href="https://github.com/gomanajah/Emotion-Estimation-From-Facial-Images">gomanajah/Emotion-Estimation-From-Facia…</a> |
-| C | 1 | ▌ | 4 | #92 <a href="https://github.com/ahmedalkabir/GigaWiFiSolver">ahmedalkabir/GigaWiFiSolver</a> |
-| Visual Basic .NET | 1 | ▌ | 4 | #91 <a href="https://github.com/moneermasoud/Lord_Of_War_Mailer">moneermasoud/Lord&#95;Of&#95;War&#95;Mailer</a> |
+| Vue | 1 | ▌ | 7 | #68 <a href="https://github.com/Mo7ammedXD/Tigerbeetle-studio">Mo7ammedXD/Tigerbeetle-studio</a> |
+| MQL5 | 1 | ▌ | 6 | #69 <a href="https://github.com/ahmedrhuma/LediaEA_Assistant">ahmedrhuma/LediaEA&#95;Assistant</a> |
+| Objective-C | 1 | ▌ | 6 | #70 <a href="https://github.com/AldeabAhmed/Filza-27">AldeabAhmed/Filza-27</a> |
+| Java | 1 | ▌ | 5 | #84 <a href="https://github.com/salememd/AR-Engine">salememd/AR-Engine</a> |
+| MATLAB | 1 | ▌ | 5 | #81 <a href="https://github.com/gomanajah/Emotion-Estimation-From-Facial-Images">gomanajah/Emotion-Estimation-From-Facia…</a> |
+| C | 1 | ▌ | 4 | #94 <a href="https://github.com/ahmedalkabir/GigaWiFiSolver">ahmedalkabir/GigaWiFiSolver</a> |
+| Visual Basic .NET | 1 | ▌ | 4 | #93 <a href="https://github.com/moneermasoud/Lord_Of_War_Mailer">moneermasoud/Lord&#95;Of&#95;War&#95;Mailer</a> |
 
 </details>
 
@@ -767,7 +767,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
-- 150 multi-repository owners are queued for expansion.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

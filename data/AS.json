@@ -5,7 +5,7 @@
 "country": {"code":"AS","name":"American Samoa","slug":"american-samoa"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":58,"candidates":67,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":25,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":57,"candidates":67,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":25,"terms":34,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMzE3NzA0MjI=","name":"coc.nvim","nameWithOwner":"neoclide/coc.nvim","url":"https://github.com/neoclide/coc.nvim","description":"Nodejs extension host for vim & neovim, load extensions like VSCode and host language servers.","stars":25133,"forks":946,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2018-05-01T22:39:02Z","pushedAt":"2026-12-11T16:05:38Z","archived":false,"owner":{"login":"neoclide","name":"Neoclide","type":"Organization","url":"https://github.com/neoclide","location":"American Samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"R_kgDOQARMJQ","name":"fulling","nameWithOwner":"FullAgent/fulling","url":"https://github.com/FullAgent/fulling","description":"Fulling is an AI-powered Full-stack Engineer Agent. Built with Next.js, Claude, shadcn/ui, and PostgreSQL. Use kubernetes as infra.","stars":2446,"forks":233,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2025-10-11T02:31:07Z","pushedAt":"2026-08-17T01:11:41Z","archived":false,"owner":{"login":"FullAgent","name":"fulling","type":"Organization","url":"https://github.com/FullAgent","location":"American Samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -75,8 +75,8 @@
   {"rank":66,"id":"R_kgDOQ9S0xg","name":"sturdy-octo-tribble","nameWithOwner":"https-example/sturdy-octo-tribble","url":"https://github.com/https-example/sturdy-octo-tribble","description":"sturdy-octo-tribble","stars":0,"forks":0,"primaryLanguage":null,"license":{"spdxId":"CC0-1.0"},"createdAt":"2026-01-20T06:11:14Z","pushedAt":"2026-01-20T06:16:20Z","archived":false,"owner":{"login":"https-example","name":"Cttnhhkiau","type":"Organization","url":"https://github.com/https-example","location":"Samoa thuộc Mỹ","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":67,"id":"R_kgDOMxn8qw","name":"sweetypieredhulk","nameWithOwner":"sweetypieredhulk/sweetypieredhulk","url":"https://github.com/sweetypieredhulk/sweetypieredhulk","description":"Config files for my GitHub profile.","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2024-09-14T11:55:20Z","pushedAt":"2024-09-14T11:55:31Z","archived":false,"owner":{"login":"sweetypieredhulk","name":null,"type":"User","url":"https://github.com/sweetypieredhulk","location":"Amerikaans-Samoa (AS)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "8d28d5c37e37e665",
-"updatedAt": "2026-12-13T08:06:23.782Z",
+"contentHash": "945a77f690b929d2",
+"updatedAt": "2026-12-13T21:59:58.102Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T08:06:23.782Z"
+"generatedAt": "2026-12-13T21:59:58.102Z"
 }

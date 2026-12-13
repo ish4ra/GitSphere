@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/Risto-Stevcev"><img src="https://avatars.githubusercontent.com/u/6767374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Risto-Stevcev"><b>Risto Stevcev</b></a><br><sub>&#64;Risto-Stevcev</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">304</td>
 <td><sub>Skopje, North Macedonia</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/fikisipi"><img src="https://avatars.githubusercontent.com/u/8115972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fikisipi"><b>Filip Dimitrovski</b></a><br><sub>&#64;fikisipi</sub></td>
-<td align="right"><b>45</b></td>
+<td align="right"><b>44</b></td>
 <td align="right">0</td>
 <td><sub>Skopje</sub></td>
 </tr>
@@ -740,7 +740,7 @@
 | 106 | [Vane Spasov](https://github.com/vanespasov) <sub>&#64;vanespasov</sub> | **12** | 6 | <sub>Skopje, North Macedonia</sub> |
 | 107 | [Ditlir Emush](https://github.com/ditlir01) <sub>&#64;ditlir01</sub> | **12** | 1 | <sub>North Macedonia</sub> |
 | 108 | [Darko Stojkovski](https://github.com/macstr1k3r) <sub>&#64;macstr1k3r</sub> | **12** | 0 | <sub>Skopje</sub> |
-| 109 | [Kujtim Rahmani](https://github.com/kujta1) <sub>&#64;kujta1</sub> | **11** | 80 | <sub>North Macedonia</sub> |
+| 109 | [Kujtim Rahmani](https://github.com/kujta1) <sub>&#64;kujta1</sub> | **11** | 81 | <sub>North Macedonia</sub> |
 | 110 | [David Stojkov](https://github.com/ScipioDS) <sub>&#64;ScipioDS</sub> | **11** | 34 | <sub>Skopje, North Macedonia</sub> |
 | 111 | [Filip Murgovski](https://github.com/murgovgram) <sub>&#64;murgovgram</sub> | **11** | 29 | <sub>Bitola , Macedonia</sub> |
 | 112 | [Narcis](https://github.com/NarcisNacev1) <sub>&#64;NarcisNacev1</sub> | **11** | 26 | <sub>North Macedonia</sub> |
@@ -809,7 +809,7 @@
 | 175 | [Hristijan Chochevski](https://github.com/HristijanCH) <sub>&#64;HristijanCH</sub> | **5** | 24 | <sub>Berovo,Macedonia</sub> |
 | 176 | [Dimitar Mitrevski](https://github.com/DimitarMitrevski) <sub>&#64;DimitarMitrevski</sub> | **5** | 23 | <sub>Bitola, Macedonia</sub> |
 | 177 | [Martin Gelevski](https://github.com/martinGele) <sub>&#64;martinGele</sub> | **5** | 22 | <sub>Skopje, North Macedonia</sub> |
-| 178 | [Artian Rika](https://github.com/artianRika) <sub>&#64;artianRika</sub> | **5** | 20 | <sub>Kicevo, North Macedonia</sub> |
+| 178 | [Artian Rika](https://github.com/artianRika) <sub>&#64;artianRika</sub> | **5** | 19 | <sub>Kicevo, North Macedonia</sub> |
 | 179 | [Atanas Velchevski](https://github.com/Oathkeeper235) <sub>&#64;Oathkeeper235</sub> | **5** | 18 | <sub>Skopje, North Macedonia</sub> |
 | 180 | [Amar Jahiji](https://github.com/amarjahiji) <sub>&#64;amarjahiji</sub> | **5** | 16 | <sub>North Macedonia</sub> |
 | 181 | [Angelov0Angel](https://github.com/Angelov0Angel) <sub>&#64;Angelov0Angel</sub> | **5** | 15 | <sub>Skopje, North Macedonia</sub> |

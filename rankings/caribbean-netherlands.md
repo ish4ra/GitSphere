@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 16</sub> | <a href="./developers/caribbean-netherlands.md">👥<br><sub>Developers</sub><br><sub>🟢 48</sub></a> | <a href="./contributors/caribbean-netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 11</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 15</sub> | <a href="./developers/caribbean-netherlands.md">👥<br><sub>Developers</sub><br><sub>🟢 48</sub></a> | <a href="./contributors/caribbean-netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 11</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;264 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BQ.json">JSON</a>
-
-> **Not yet re-verified.** 9 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;264 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BQ.json">JSON</a>
 
 </div>
 
@@ -77,60 +75,53 @@
 <td align="right">8</td>
 <td><img src="https://github.com/AgentsTrading.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AgentsTrading/gcli2api"><b>AgentsTrading/gcli2api</b></a></td>
 <td align="right"><b>0</b></td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/AugustusEngine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AugustusEngine/vast-gpu-market"><b>AugustusEngine/vast-gpu-market</b></a></td>
+<td><img src="https://github.com/AugustusEngine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AugustusEngine/vast-gpu-market"><b>AugustusEngine/vast-gpu-market</b></a><br><sub>Toolchain for collecting and analyzing vast.ai GPU spot-market data: logger, feature pipeline, risk-scoring API, and ba…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/bandymedic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bandymedic/cat-clicker"><b>bandymedic/cat-clicker</b></a></td>
+<td><img src="https://github.com/bandymedic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bandymedic/cat-clicker"><b>bandymedic/cat-clicker</b></a><br><sub>Cat Clicker project for Udacity</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/oliviervet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliviervet/DataScience"><b>oliviervet/DataScience</b></a></td>
+<td><img src="https://github.com/oliviervet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliviervet/DataScience"><b>oliviervet/DataScience</b></a><br><sub>DataScience Github notebook</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/Opdambonaire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Opdambonaire/btb-website-preview"><b>Opdambonaire/btb-website-preview</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><img src="https://github.com/PickuphurenBonaire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PickuphurenBonaire/pickupbonaire"><b>PickuphurenBonaire/pickupbonaire</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">14</td>
-<td><img src="https://github.com/polamierzejewska.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/polamierzejewska/machine-learning"><b>polamierzejewska/machine-learning</b></a></td>
+<td align="right">13</td>
+<td><img src="https://github.com/polamierzejewska.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/polamierzejewska/machine-learning"><b>polamierzejewska/machine-learning</b></a><br><sub>Assignments for Fundamentals of Machine Learning</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">15</td>
-<td><img src="https://github.com/tgkinney1351.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tgkinney1351/tgkinney"><b>tgkinney1351/tgkinney</b></a></td>
+<td align="right">14</td>
+<td><img src="https://github.com/tgkinney1351.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tgkinney1351/tgkinney"><b>tgkinney1351/tgkinney</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><img src="https://github.com/TheCactusGuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheCactusGuy/enlive"><b>TheCactusGuy/enlive</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -150,9 +141,9 @@
 | Python | 3 | ██████ | 1 | #7 <a href="https://github.com/cwiswell/python_pluralsight_excercises">cwiswell/python&#95;pluralsight&#95;excercises</a> |
 | Shell | 2 | ████ | 75 | #2 <a href="https://github.com/UncleJ4ck/CVE-2021-41091">UncleJ4ck/CVE-2021-41091</a> |
 | JavaScript | 2 | ████ | 68 | #3 <a href="https://github.com/inversepolarity/ZYT">inversepolarity/ZYT</a> |
-| HTML | 2 | ████ | 0 | #12 <a href="https://github.com/Opdambonaire/btb-website-preview">Opdambonaire/btb-website-preview</a> |
 | Jupyter Notebook | 2 | ████ | 0 | #11 <a href="https://github.com/oliviervet/DataScience">oliviervet/DataScience</a> |
 | Java | 1 | ██ | 1 | #6 <a href="https://github.com/yes91/Slick2dRPGEngine">yes91/Slick2dRPGEngine</a> |
+| HTML | 1 | ██ | 0 | #12 <a href="https://github.com/PickuphurenBonaire/pickupbonaire">PickuphurenBonaire/pickupbonaire</a> |
 
 </details>
 
@@ -161,8 +152,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 16 attributed candidates are tracked.
-- 9 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 15 attributed candidates are tracked.
 - 29 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 08 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

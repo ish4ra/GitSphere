@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../british-indian-ocean-territory.md">⭐<br><sub>Repositories</sub><br><sub>🟡 18</sub></a> | <a href="../developers/british-indian-ocean-territory.md">👥<br><sub>Developers</sub><br><sub>🟢 8</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 2</sub> |
+| <a href="../british-indian-ocean-territory.md">⭐<br><sub>Repositories</sub><br><sub>🟡 17</sub></a> | <a href="../developers/british-indian-ocean-territory.md">👥<br><sub>Developers</sub><br><sub>🟢 8</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 2</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/LixvYang"><img src="https://avatars.githubusercontent.com/u/66065674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LixvYang"><b>Larson</b></a><br><sub>&#64;LixvYang · 89 followers</sub></td>
+<td><a href="https://github.com/LixvYang"><img src="https://avatars.githubusercontent.com/u/66065674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LixvYang"><b>Larson</b></a><br><sub>&#64;LixvYang · 88 followers</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">274</td>
 <td align="right">28</td>

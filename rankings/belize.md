@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;500 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BZ.json">JSON</a>
 
-> **Not yet re-verified.** 32 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -502,14 +500,14 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/cybcsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cybcsec/cybcsec"><b>cybcsec/cybcsec</b></a></td>
+<td><img src="https://github.com/cybcsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cybcsec/cybcsec"><b>cybcsec/cybcsec</b></a><br><sub>CybCSec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/bitokdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitokdev/BitCent"><b>bitokdev/BitCent</b></a></td>
+<td><img src="https://github.com/bitokdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitokdev/BitCent"><b>bitokdev/BitCent</b></a><br><sub>A POS Cryptocurrency</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>C</td>
@@ -523,7 +521,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/fernando856.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fernando856/telegram-invite-bot"><b>fernando856/telegram-invite-bot</b></a></td>
+<td><img src="https://github.com/fernando856.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fernando856/telegram-invite-bot"><b>fernando856/telegram-invite-bot</b></a><br><sub>Bot de ranking de convites para Telegram com sistema anti-stand-by</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Python</td>
@@ -537,7 +535,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/40518402.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/40518402/Webtech"><b>40518402/Webtech</b></a></td>
+<td><img src="https://github.com/40518402.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/40518402/Webtech"><b>40518402/Webtech</b></a><br><sub>Web Technology</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -558,7 +556,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/AbbyRodriguez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbbyRodriguez/Abby"><b>AbbyRodriguez/Abby</b></a></td>
+<td><img src="https://github.com/AbbyRodriguez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbbyRodriguez/Abby"><b>AbbyRodriguez/Abby</b></a><br><sub>Friendly</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -586,21 +584,21 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/alegriajavier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alegriajavier/HYSM"><b>alegriajavier/HYSM</b></a></td>
+<td><img src="https://github.com/alegriajavier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alegriajavier/HYSM"><b>alegriajavier/HYSM</b></a><br><sub>heal your soul and mind site</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/alexanderrivera96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexanderrivera96/cse579-reminders"><b>alexanderrivera96/cse579-reminders</b></a></td>
+<td><img src="https://github.com/alexanderrivera96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexanderrivera96/cse579-reminders"><b>alexanderrivera96/cse579-reminders</b></a><br><sub>Daily SMS reminders for CSE 579 quiz deadlines via Twilio + GitHub Actions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/alvarohulse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvarohulse/nsgsm"><b>alvarohulse/nsgsm</b></a></td>
+<td><img src="https://github.com/alvarohulse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvarohulse/nsgsm"><b>alvarohulse/nsgsm</b></a><br><sub>Non-Steam Games Shortcuts Manipulator - Targets the &#96;shortcuts.vdf&#96; file</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -614,7 +612,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/AMIRBELIZE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AMIRBELIZE/AMIR_START-_CODING"><b>AMIRBELIZE/AMIR&#95;START-&#95;CODING</b></a></td>
+<td><img src="https://github.com/AMIRBELIZE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AMIRBELIZE/AMIR_START-_CODING"><b>AMIRBELIZE/AMIR&#95;START-&#95;CODING</b></a><br><sub>CODING with AMIR</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -628,101 +626,101 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><img src="https://github.com/andrebze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrebze/Color-gradient-landing-page-HTML-CSS"><b>andrebze/Color-gradient-landing-page-HTML-CSS</b></a></td>
+<td><img src="https://github.com/andrebze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrebze/Color-gradient-landing-page-HTML-CSS"><b>andrebze/Color-gradient-landing-page-HTML-CSS</b></a><br><sub>A super cool and simple gradient landing page made with css and HTML.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/Andrew-Shal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrew-Shal/nametag_tool"><b>Andrew-Shal/nametag&#95;tool</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/AntoCobRamos2003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntoCobRamos2003/PE_AADelivery"><b>AntoCobRamos2003/PE&#95;AADelivery</b></a></td>
+<td><img src="https://github.com/AntoCobRamos2003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntoCobRamos2003/PE_AADelivery"><b>AntoCobRamos2003/PE&#95;AADelivery</b></a><br><sub>CS206 Project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Visual Basic .NET</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/arunyperez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arunyperez/student"><b>arunyperez/student</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/asfer3031.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asfer3031/My-portfolio"><b>asfer3031/My-portfolio</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">92</td>
-<td><img src="https://github.com/AsherDMckoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AsherDMckoy/flow-editor"><b>AsherDMckoy/flow-editor</b></a></td>
+<td align="right">91</td>
+<td><img src="https://github.com/AsherDMckoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AsherDMckoy/flow-editor"><b>AsherDMckoy/flow-editor</b></a><br><sub>A simple and fast text editor for my coding needs.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/aussiedigitalofficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aussiedigitalofficial/AUDB"><b>aussiedigitalofficial/AUDB</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/azulnaturalbz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azulnaturalbz/site_tech_trend_bz"><b>azulnaturalbz/site&#95;tech&#95;trend&#95;bz</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/bbl-dmcintosh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbl-dmcintosh/WebDevBBL2"><b>bbl-dmcintosh/WebDevBBL2</b></a></td>
+<td align="right">94</td>
+<td><img src="https://github.com/bbl-dmcintosh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbl-dmcintosh/WebDevBBL2"><b>bbl-dmcintosh/WebDevBBL2</b></a><br><sub>This is an updated repo. for the web dev training</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/Belize-Telemedia-Limited.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belize-Telemedia-Limited/OracleDBExecutor"><b>Belize-Telemedia-Limited/OracleDBExecutor</b></a></td>
+<td align="right">95</td>
+<td><img src="https://github.com/Belize-Telemedia-Limited.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belize-Telemedia-Limited/OracleDBExecutor"><b>Belize-Telemedia-Limited/OracleDBExecutor</b></a><br><sub>SQL &#42;PLUS execution does not throw an OS level error for certain warnings such as ORA-24344: success with compilation e…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/belizediscgolf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/belizediscgolf/ap"><b>belizediscgolf/ap</b></a></td>
+<td align="right">96</td>
+<td><img src="https://github.com/belizediscgolf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/belizediscgolf/ap"><b>belizediscgolf/ap</b></a><br><sub>Belize Disc Golf App</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/BelizeVacationsTours.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BelizeVacationsTours/OldHTML"><b>BelizeVacationsTours/OldHTML</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">98</td>
+<td><img src="https://github.com/beta-side.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beta-side/PowerBI"><b>beta-side/PowerBI</b></a><br><sub>Power BI Course</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">99</td>
-<td><img src="https://github.com/beta-side.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beta-side/PowerBI"><b>beta-side/PowerBI</b></a></td>
+<td><img src="https://github.com/BigKad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BigKad/PGTV-News-Application"><b>BigKad/PGTV-News-Application</b></a><br><sub>PGTV new application created using Ionic following the Udemy tutorials of Mr. Samarth Agarwal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/BigKad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BigKad/PGTV-News-Application"><b>BigKad/PGTV-News-Application</b></a></td>
+<td><img src="https://github.com/blackpantherofc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackpantherofc/Jessimd"><b>blackpantherofc/Jessimd</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -735,12 +733,12 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 23 | ████████ | 148 | #1 <a href="https://github.com/astros3x/Astri">astros3x/Astri</a> |
-| JavaScript | 13 | ████▌ | 30 | #7 <a href="https://github.com/nova-network-inc/nova-swap">nova-network-inc/nova-swap</a> |
+| JavaScript | 14 | ████▉ | 30 | #7 <a href="https://github.com/nova-network-inc/nova-swap">nova-network-inc/nova-swap</a> |
 | HTML | 10 | ███▌ | 17 | #9 <a href="https://github.com/Prufio/PRUF">Prufio/PRUF</a> |
 | Python | 8 | ██▊ | 65 | #3 <a href="https://github.com/Privex/postfix-parser">Privex/postfix-parser</a> |
 | TypeScript | 5 | █▊ | 5 | #21 <a href="https://github.com/DavidAMcIntosh/winston-app">DavidAMcIntosh/winston-app</a> |
 | C | 5 | █▊ | 3 | #23 <a href="https://github.com/iamnotamecha/PIN2DMD-v1.37">iamnotamecha/PIN2DMD-v1.37</a> |
-| C# | 5 | █▊ | 3 | #62 <a href="https://github.com/MounsC/CSV-ORM">MounsC/CSV-ORM</a> |
+| C# | 4 | █▍ | 3 | #62 <a href="https://github.com/MounsC/CSV-ORM">MounsC/CSV-ORM</a> |
 | Rust | 3 | █ | 56 | #4 <a href="https://github.com/DrianeDiojanPerez/lazyssh">DrianeDiojanPerez/lazyssh</a> |
 | PHP | 3 | █ | 40 | #5 <a href="https://github.com/AlexDev404/4chan-main">AlexDev404/4chan-main</a> |
 | CSS | 3 | █ | 6 | #18 <a href="https://github.com/BenjaminBenitez-cmd/deliverypro">BenjaminBenitez-cmd/deliverypro</a> |
@@ -758,9 +756,9 @@
 | Ruby | 1 | ▍ | 1 | #57 <a href="https://github.com/JevonMckenzie/redmine">JevonMckenzie/redmine</a> |
 | Shell | 1 | ▍ | 1 | #67 <a href="https://github.com/ReynerioSamos/bashscripts">ReynerioSamos/bashscripts</a> |
 | QML | 1 | ▍ | 0 | #73 <a href="https://github.com/sierrab1989/omarchy-pingscope">sierrab1989/omarchy-pingscope</a> |
-| Solidity | 1 | ▍ | 0 | #93 <a href="https://github.com/aussiedigitalofficial/AUDB">aussiedigitalofficial/AUDB</a> |
+| Solidity | 1 | ▍ | 0 | #92 <a href="https://github.com/aussiedigitalofficial/AUDB">aussiedigitalofficial/AUDB</a> |
 | Swift | 1 | ▍ | 0 | #71 <a href="https://github.com/AllenGuerra/scrollviewios">AllenGuerra/scrollviewios</a> |
-| Visual Basic .NET | 1 | ▍ | 0 | #89 <a href="https://github.com/AntoCobRamos2003/PE_AADelivery">AntoCobRamos2003/PE&#95;AADelivery</a> |
+| Visual Basic .NET | 1 | ▍ | 0 | #88 <a href="https://github.com/AntoCobRamos2003/PE_AADelivery">AntoCobRamos2003/PE&#95;AADelivery</a> |
 
 </details>
 
@@ -769,8 +767,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 148 attributed candidates are tracked.
-- 32 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 145 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 23 of 48 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

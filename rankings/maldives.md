@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/Z3d0X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Z3d0X/filament-logger"><b>Z3d0X/filament-logger</b></a> <sub>archived</sub><br><sub>Extensible activity logger for filament that works out-of-the-box.</sub></td>
 <td align="right"><b>387</b></td>
-<td align="right">75</td>
+<td align="right">76</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/athphane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/athphane/userbot"><b>athphane/userbot</b></a><br><sub>Telegram Userbot built with Pyrogram</sub></td>
 <td align="right"><b>189</b></td>
-<td align="right">117</td>
+<td align="right">118</td>
 <td>Python</td>
 </tr>
 <tr>

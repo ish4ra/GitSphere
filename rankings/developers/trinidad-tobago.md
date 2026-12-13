@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Spartanlasergun"><img src="https://avatars.githubusercontent.com/u/71204349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Spartanlasergun"><b>Narendra Singh</b></a><br><sub>&#64;Spartanlasergun</sub></td>
-<td align="right"><b>1,601</b></td>
+<td align="right"><b>1,598</b></td>
 <td align="right">11</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/toniblyx"><img src="https://avatars.githubusercontent.com/u/3985464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toniblyx"><b>Toni de la Fuente</b></a><br><sub>&#64;toniblyx</sub></td>
-<td align="right"><b>855</b></td>
+<td align="right"><b>856</b></td>
 <td align="right">56</td>
 <td><sub>GRX-SFO</sub></td>
 </tr>
@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/regalstreak"><img src="https://avatars.githubusercontent.com/u/7759208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/regalstreak"><b>Neil Agarwal</b></a><br><sub>&#64;regalstreak</sub></td>
-<td align="right"><b>260</b></td>
-<td align="right">145</td>
+<td align="right"><b>261</b></td>
+<td align="right">146</td>
 <td><sub>Nomad (currently, SFO)</sub></td>
 </tr>
 <tr>
@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/Emille1723"><img src="https://avatars.githubusercontent.com/u/22212587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emille1723"><b>Emille Henry</b></a><br><sub>&#64;Emille1723</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">120</td>
-<td><sub>Trinidad and Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/premarafael108-jpg"><img src="https://avatars.githubusercontent.com/u/258431781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/premarafael108-jpg"><b>Anahata.Agent</b></a><br><sub>&#64;premarafael108-jpg</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">3</td>
 <td><sub>Trinidad and tobago</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/Emille1723"><img src="https://avatars.githubusercontent.com/u/22212587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emille1723"><b>Emille Henry</b></a><br><sub>&#64;Emille1723</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">121</td>
+<td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -819,7 +819,7 @@
 | 185 | [Marcus Rawlins](https://github.com/marcusrawl) <sub>&#64;marcusrawl</sub> | **3** | 0 | <sub>Trinidad &amp; Tobago</sub> |
 | 186 | [Peter Chai-Hong](https://github.com/pchtt) <sub>&#64;pchtt</sub> | **3** | 0 | <sub>Trinidad &amp; Tobago</sub> |
 | 187 | [Radha Sookan](https://github.com/Radz2399) <sub>&#64;Radz2399</sub> | **3** | 0 | <sub>Trinidad and Tobago</sub> |
-| 188 | [David Mc Ken](https://github.com/dmcken) <sub>&#64;dmcken</sub> | **2** | 103 | <sub>Trinidad and Tobago</sub> |
+| 188 | [David Mc Ken](https://github.com/dmcken) <sub>&#64;dmcken</sub> | **2** | 104 | <sub>Trinidad and Tobago</sub> |
 | 189 | [kai](https://github.com/totalkyos) <sub>&#64;totalkyos</sub> | **2** | 41 | <sub>san juan , trinidad&amp;tobago</sub> |
 | 190 | [Anastasia Mendoza](https://github.com/anascnm) <sub>&#64;anascnm</sub> | **2** | 35 | <sub>Trinidad and Tobago</sub> |
 | 191 | [Rishi Latchmepersad](https://github.com/rishi-latchmepersad) <sub>&#64;rishi-latchmepersad</sub> | **2** | 35 | <sub>Trinidad and Tobago</sub> |

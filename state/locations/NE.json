@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T01:04:00.487Z",
 "terms": {"count":65,"fingerprint":"65:10a23f60"},
-"termIndex": 14,
+"termIndex": 17,
 "specIndex": 0,
-"active": {"term":"Niamey","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-13T04:05:52.192Z","stats":{"pages":5}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":48,"pages":48,"accounts":1077},
-"updatedAt": "2026-12-13T04:05:52.192Z"
+"stats": {"requests":54,"pages":54,"accounts":1114},
+"updatedAt": "2026-12-13T21:32:37.618Z"
 }

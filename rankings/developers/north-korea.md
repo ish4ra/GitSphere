@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><a href="https://github.com/AkulaD"><img src="https://avatars.githubusercontent.com/u/142792940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AkulaD"><b>shaka banuasta</b></a><br><sub>&#64;AkulaD</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><sub>North Korea</sub></td>
 </tr>
 <tr>
