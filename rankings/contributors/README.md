@@ -9,7 +9,9 @@ Discover GitHub users ranked by public contribution activity.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | <a href="../developers/README.md">👥<br><sub>Developers</sub></a> | 🔥<br><sub><b>Contributors</b></sub> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **24,761** contributors ranked
+**250** countries and territories · **24,761** contributors listed
+
+<sub>Each country lists at most its top 1,000 contributors — counts are list sizes, not national totals.</sub>
 
 <sub>🟢 28 published · 🟡 222 provisional</sub>
 
@@ -21,9 +23,9 @@ Discover GitHub users ranked by public contribution activity.
 
 ## 🏆 Leading countries
 
-Ranked by the combined public contributions of each country’s top 100 contributors. <a href="../global/countries-by-contributions.md">Full scoreboard →</a> &nbsp;·&nbsp; <a href="../global/contributors.md">Top 100 worldwide →</a>
+Ranked by the sum of public contributions across each country’s 100 highest-ranked contributors (all of them, if fewer are listed). <a href="../global/countries-by-contributions.md">Full scoreboard →</a> &nbsp;·&nbsp; <a href="../global/contributors.md">Top 100 worldwide →</a>
 
-| # | Country | Combined contributions | | Leader |
+| # | Country | Contributions<br><sub>top-100 sum</sub> | | Leader |
 | --: | :-- | --: | :-- | :-- |
 | 🥇 | 🇵🇰 <a href="./pakistan.md">Pakistan</a> | **1.3M** | ██████████ | <sub>&#64;Awan · 1.0M</sub> |
 | 🥈 | 🇨🇦 <a href="./canada.md">Canada</a> | **605k** | ████▉ | <sub>&#64;Interested-Deving-1896 · 150k</sub> |
@@ -43,13 +45,15 @@ Ranked by the combined public contributions of each country’s top 100 contribu
 
 ## 🌐 Browse by region
 
-Countries are grouped by region and sorted by the combined public contributions of each country’s top 100 contributors. The dot before each count is the ranking status.
+Countries are grouped by region and sorted by the sum of public contributions across each country’s 100 highest-ranked contributors (all of them, if fewer are listed). The dot before each count is the ranking status.
+
+<sub>ℹ️ <b>Listed</b> is how many contributors a country’s page ranks, capped at the top 1,000 — not the country’s total contributors on GitHub. A full list shows 1,000. <b>Contributions (top-100 sum)</b> adds up the public contributions of only the 100 highest-ranked contributors per country; contributors outside the list, and listed contributors ranked below #100, are not counted. It compares countries’ top tiers, not national totals.</sub>
 
 ### 🌍 Africa
 
 <sub>59 countries and territories · 59 with results · 🟢 1 published · 🟡 58 provisional · <a href="../regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Contributors | Combined contributions | Leader |
+| # | Country | Listed<br><sub>max 1,000</sub> | Contributions<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇬🇭 [Ghana](./ghana.md) | 🟡 148 | 300k | <sub>&#64;0x15BA88FF · 175k</sub> |
 | 2 | 🇹🇳 [Tunisia](./tunisia.md) | 🟡 124 | 230k | <sub>&#64;haythemgalelem · 149k</sub> |
@@ -115,7 +119,7 @@ Countries are grouped by region and sorted by the combined public contributions 
 
 <sub>51 countries and territories · 51 with results · 🟡 51 provisional · <a href="../regions/asia.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Contributors | Combined contributions | Leader |
+| # | Country | Listed<br><sub>max 1,000</sub> | Contributions<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇵🇰 [Pakistan](./pakistan.md) | 🟡 144 | 1.3M | <sub>&#64;Awan · 1.0M</sub> |
 | 2 | 🇯🇵 [Japan](./japan.md) | 🟡 167 | 593k | <sub>&#64;tokuhirom · 44k</sub> |
@@ -173,7 +177,7 @@ Countries are grouped by region and sorted by the combined public contributions 
 
 <sub>52 countries and territories · 52 with results · 🟢 3 published · 🟡 49 provisional · <a href="../regions/europe.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Contributors | Combined contributions | Leader |
+| # | Country | Listed<br><sub>max 1,000</sub> | Contributions<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇫🇷 [France](./france.md) | 🟡 170 | 428k | <sub>&#64;benoittgt · 23k</sub> |
 | 2 | 🇬🇧 [United Kingdom](./united-kingdom.md) | 🟡 140 | 419k | <sub>&#64;hyperpolymath · 83k</sub> |
@@ -232,7 +236,7 @@ Countries are grouped by region and sorted by the combined public contributions 
 
 <sub>41 countries and territories · 41 with results · 🟢 10 published · 🟡 31 provisional · <a href="../regions/north-america.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Contributors | Combined contributions | Leader |
+| # | Country | Listed<br><sub>max 1,000</sub> | Contributions<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇨🇦 [Canada](./canada.md) | 🟡 178 | 605k | <sub>&#64;Interested-Deving-1896 · 150k</sub> |
 | 2 | 🇺🇸 [United States](./united-states.md) | 🟡 131 | 433k | <sub>&#64;Raynos · 45k</sub> |
@@ -280,7 +284,7 @@ Countries are grouped by region and sorted by the combined public contributions 
 
 <sub>14 countries and territories · 14 with results · 🟢 1 published · 🟡 13 provisional · <a href="../regions/south-america.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Contributors | Combined contributions | Leader |
+| # | Country | Listed<br><sub>max 1,000</sub> | Contributions<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇧🇷 [Brazil](./brazil.md) | 🟡 174 | 186k | <sub>&#64;jeffersongoncalves · 29k</sub> |
 | 2 | 🇦🇷 [Argentina](./argentina.md) | 🟡 173 | 135k | <sub>&#64;ulises-jeremias · 22k</sub> |
@@ -301,7 +305,7 @@ Countries are grouped by region and sorted by the combined public contributions 
 
 <sub>28 countries and territories · 28 with results · 🟢 10 published · 🟡 18 provisional · <a href="../regions/oceania.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Contributors | Combined contributions | Leader |
+| # | Country | Listed<br><sub>max 1,000</sub> | Contributions<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇦🇺 [Australia](./australia.md) | 🟡 187 | 400k | <sub>&#64;kim-em · 62k</sub> |
 | 2 | 🇳🇿 [New Zealand](./new-zealand.md) | 🟡 145 | 207k | <sub>&#64;passcod · 17k</sub> |
@@ -336,7 +340,7 @@ Countries are grouped by region and sorted by the combined public contributions 
 
 <sub>5 countries and territories · 5 with results · 🟢 3 published · 🟡 2 provisional · <a href="../regions/antarctica.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Contributors | Combined contributions | Leader |
+| # | Country | Listed<br><sub>max 1,000</sub> | Contributions<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇦🇶 [Antarctica](./antarctica.md) | 🟡 149 | 53k | <sub>&#64;ethicnology · 7.5k</sub> |
 | 2 | 🇬🇸 [South Georgia &amp; South Sandwich Islands](./south-georgia-south-sandwich-islands.md) | 🟢 3 | 674 | <sub>&#64;Voblit · 574</sub> |

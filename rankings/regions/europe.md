@@ -66,11 +66,13 @@
 
 ## 📋 Compare countries
 
-Every country of Europe side by side. Select a count to open that ranking; the dot is its status. Countries are sorted by the combined stars of each country’s top 100 repositories.
+Every country of Europe side by side. Select a count to open that ranking; the dot is its status. Countries are sorted by the sum of stars across each country’s 100 highest-ranked repositories (all of them, if fewer are listed).
+
+<sub>ℹ️ Counts are list sizes, not national totals: each country lists at most its top 100 repositories, 1,000 developers and 1,000 contributors, so a full list shows the cap.</sub>
 
 ### Northern Europe
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇬🇧 <a href="../united-kingdom.md">United Kingdom</a> | 🟢 <a href="../united-kingdom.md">100</a> | 3.1M | 🟢 <a href="../developers/united-kingdom.md">1,000</a> | 🟡 <a href="../contributors/united-kingdom.md">140</a> |
 | 🇸🇪 <a href="../sweden.md">Sweden</a> | 🟢 <a href="../sweden.md">100</a> | 1.1M | 🟡 <a href="../developers/sweden.md">1,000</a> | 🟡 <a href="../contributors/sweden.md">151</a> |
@@ -91,7 +93,7 @@ Every country of Europe side by side. Select a count to open that ranking; the d
 
 ### Western Europe
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇩🇪 <a href="../germany.md">Germany</a> | 🟢 <a href="../germany.md">100</a> | 2.9M | 🟢 <a href="../developers/germany.md">1,000</a> | 🟡 <a href="../contributors/germany.md">171</a> |
 | 🇫🇷 <a href="../france.md">France</a> | 🟢 <a href="../france.md">100</a> | 1.9M | 🟢 <a href="../developers/france.md">1,000</a> | 🟡 <a href="../contributors/france.md">170</a> |
@@ -105,7 +107,7 @@ Every country of Europe side by side. Select a count to open that ranking; the d
 
 ### Southern Europe
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇪🇸 <a href="../spain.md">Spain</a> | 🟢 <a href="../spain.md">100</a> | 1.2M | 🟢 <a href="../developers/spain.md">1,000</a> | 🟡 <a href="../contributors/spain.md">147</a> |
 | 🇮🇹 <a href="../italy.md">Italy</a> | 🟢 <a href="../italy.md">100</a> | 925k | 🟡 <a href="../developers/italy.md">1,000</a> | 🟡 <a href="../contributors/italy.md">161</a> |
@@ -127,7 +129,7 @@ Every country of Europe side by side. Select a count to open that ranking; the d
 
 ### Eastern Europe
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇵🇱 <a href="../poland.md">Poland</a> | 🟢 <a href="../poland.md">100</a> | 1.1M | 🟡 <a href="../developers/poland.md">1,000</a> | 🟡 <a href="../contributors/poland.md">149</a> |
 | 🇺🇦 <a href="../ukraine.md">Ukraine</a> | 🟢 <a href="../ukraine.md">100</a> | 599k | 🟡 <a href="../developers/ukraine.md">1,000</a> | 🟡 <a href="../contributors/ukraine.md">133</a> |

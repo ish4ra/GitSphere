@@ -5,7 +5,7 @@ import { PROJECT_DESCRIPTION, PROJECT_TAGLINE, REPOSITORY_URL } from '../core/id
 import { COUNTRIES } from '../countries.js';
 import { regionGrid } from './explore.js';
 import { compactNumber, formatDate, formatNumber, MODE_META, relative, STATUS_LABELS } from './format.js';
-import { anchor, countryLink, countryScore, GLOBAL, leaderboard, medal, MODES, SCORE_DEPTH, siteNav, top } from './layout.js';
+import { anchor, countryLink, countryScore, GLOBAL, leaderboard, LIST_CAP, medal, MODES, SCORE_DEPTH, scoreHeader, siteNav, top } from './layout.js';
 import { rankCountries } from './pages.js';
 import { REGION_INDEX } from './regions.js';
 
@@ -48,7 +48,7 @@ export function renderRootReadme(summary, { rankings = null } = {}) {
       '<br>',
       `<a href="./${meta.directory}"><b>Browse ${COUNTRIES.length} countries →</b></a>`,
       '<br>',
-      `<sub>${formatNumber(stats.entries)} ${meta.noun} ranked · ${formatNumber(stats.countriesWithResults)} countries with results</sub>`,
+      `<sub>${formatNumber(stats.entries)} ${meta.noun} ranked (top ${formatNumber(LIST_CAP[mode])} per country max) · ${formatNumber(stats.countriesWithResults)} countries with results</sub>`,
       '</td>',
     ].join('\n');
   };
@@ -105,6 +105,7 @@ export function renderRootReadme(summary, { rankings = null } = {}) {
     '- **Country attribution** comes from the public GitHub profile location — of the repository owner or of the developer — resolved by one shared, population-aware gazetteer of 250 countries and territories, 5,800+ subdivisions and 700,000+ places with native and alternate names. Ambiguous locations such as `Portland` or `Georgia` are never forced into a country.',
     '- **Repositories** are discovered by a continuous global scan of public non-fork repositories in descending star order, recursively partitioned by stars and creation time to work within GitHub’s 1,000-result search window, plus per-country location discovery for smaller ecosystems.',
     '- **Developers** are ranked by public follower count. Organizations are excluded.',
+    `- **List caps:** each country lists at most its top ${formatNumber(LIST_CAP.repositories)} repositories, ${formatNumber(LIST_CAP.developers)} developers and ${formatNumber(LIST_CAP.contributors)} contributors. A count at the cap means the list is full, not that the country has only that many. Country comparisons add up each country’s top ${SCORE_DEPTH} entries only.`,
     '- **Contributors** are ranked by public contributions over a rolling 12-month window (contribution-calendar total minus restricted private contributions), measured independently of follower rankings.',
     '- Every candidate is re-verified by stable GitHub node ID before publication, so renamed, transferred, deleted and relocated repositories and accounts are handled.',
     '',
@@ -178,9 +179,9 @@ function discovery(rankings) {
     '',
     '### 🌐 Leading countries',
     '',
-    `<sub>Combined metric of each country’s top ${SCORE_DEPTH} entries per ranking. Sort the full scoreboard by ${link(GLOBAL.countries.repositories, '★ stars')}, ${link(GLOBAL.countries.developers, '👥 followers')} or ${link(GLOBAL.countries.contributors, '🔥 contributions')}.</sub>`,
+    `<sub>Each figure is a top-${SCORE_DEPTH} sum: the stars, followers or contributions of only a country’s ${SCORE_DEPTH} highest-ranked repositories, developers or contributors — not a national total. Sort the full scoreboard by ${link(GLOBAL.countries.repositories, '★ stars')}, ${link(GLOBAL.countries.developers, '👥 followers')} or ${link(GLOBAL.countries.contributors, '🔥 contributions')}.</sub>`,
     '',
-    '| # | Country | ★ Stars | 👥 Followers | 🔥 Contributions |',
+    `| # | Country | ${MODES.map((mode) => scoreHeader(mode, { emoji: true })).join(' | ')} |`,
     '| --: | :-- | --: | --: | --: |',
     ...popular.slice(0, 10).map((item, index) => `| ${medal(index + 1)} | ${countryLink(FILE, 'repositories', item.country)} | **${compactNumber(item.score)}** | ${MODES.slice(1).map((mode) => {
       const score = countryScore(mode, rankings[mode].get(item.country.code));

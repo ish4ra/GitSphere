@@ -66,11 +66,13 @@
 
 ## 📋 Compare countries
 
-Every country of North America side by side. Select a count to open that ranking; the dot is its status. Countries are sorted by the combined stars of each country’s top 100 repositories.
+Every country of North America side by side. Select a count to open that ranking; the dot is its status. Countries are sorted by the sum of stars across each country’s 100 highest-ranked repositories (all of them, if fewer are listed).
+
+<sub>ℹ️ Counts are list sizes, not national totals: each country lists at most its top 100 repositories, 1,000 developers and 1,000 contributors, so a full list shows the cap.</sub>
 
 ### Northern America
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇺🇸 <a href="../united-states.md">United States</a> | 🟢 <a href="../united-states.md">100</a> | 12M | 🟢 <a href="../developers/united-states.md">1,000</a> | 🟡 <a href="../contributors/united-states.md">131</a> |
 | 🇨🇦 <a href="../canada.md">Canada</a> | 🟢 <a href="../canada.md">100</a> | 2.1M | 🟢 <a href="../developers/canada.md">1,000</a> | 🟡 <a href="../contributors/canada.md">178</a> |
@@ -80,7 +82,7 @@ Every country of North America side by side. Select a count to open that ranking
 
 ### Central America
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇲🇽 <a href="../mexico.md">Mexico</a> | 🟢 <a href="../mexico.md">100</a> | 131k | 🟡 <a href="../developers/mexico.md">1,000</a> | 🟡 <a href="../contributors/mexico.md">148</a> |
 | 🇸🇻 <a href="../el-salvador.md">El Salvador</a> | 🟢 <a href="../el-salvador.md">100</a> | 92k | 🟡 <a href="../developers/el-salvador.md">646</a> | 🟡 <a href="../contributors/el-salvador.md">130</a> |
@@ -93,7 +95,7 @@ Every country of North America side by side. Select a count to open that ranking
 
 ### Caribbean
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇹🇹 <a href="../trinidad-tobago.md">Trinidad &amp; Tobago</a> | 🟡 <a href="../trinidad-tobago.md">100</a> | 63k | 🟡 <a href="../developers/trinidad-tobago.md">825</a> | 🟡 <a href="../contributors/trinidad-tobago.md">100</a> |
 | 🇵🇷 <a href="../puerto-rico.md">Puerto Rico</a> | 🟡 <a href="../puerto-rico.md">100</a> | 49k | 🟡 <a href="../developers/puerto-rico.md">579</a> | 🟡 <a href="../contributors/puerto-rico.md">106</a> |

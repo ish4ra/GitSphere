@@ -66,11 +66,13 @@
 
 ## 📋 Compare countries
 
-Every country of Asia side by side. Select a count to open that ranking; the dot is its status. Countries are sorted by the combined stars of each country’s top 100 repositories.
+Every country of Asia side by side. Select a count to open that ranking; the dot is its status. Countries are sorted by the sum of stars across each country’s 100 highest-ranked repositories (all of them, if fewer are listed).
+
+<sub>ℹ️ Counts are list sizes, not national totals: each country lists at most its top 100 repositories, 1,000 developers and 1,000 contributors, so a full list shows the cap.</sub>
 
 ### Eastern Asia
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇨🇳 <a href="../china.md">China</a> | 🟢 <a href="../china.md">100</a> | 5.3M | 🟢 <a href="../developers/china.md">1,000</a> | 🟡 <a href="../contributors/china.md">157</a> |
 | 🇭🇰 <a href="../hong-kong.md">Hong Kong</a> | 🟢 <a href="../hong-kong.md">100</a> | 1.3M | 🟡 <a href="../developers/hong-kong.md">1,000</a> | 🟡 <a href="../contributors/hong-kong.md">158</a> |
@@ -83,7 +85,7 @@ Every country of Asia side by side. Select a count to open that ranking; the dot
 
 ### South-eastern Asia
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇸🇬 <a href="../singapore.md">Singapore</a> | 🟢 <a href="../singapore.md">100</a> | 1.9M | 🟡 <a href="../developers/singapore.md">1,000</a> | 🟡 <a href="../contributors/singapore.md">148</a> |
 | 🇻🇳 <a href="../vietnam.md">Vietnam</a> | 🟢 <a href="../vietnam.md">100</a> | 491k | 🟡 <a href="../developers/vietnam.md">1,000</a> | 🟡 <a href="../contributors/vietnam.md">133</a> |
@@ -99,7 +101,7 @@ Every country of Asia side by side. Select a count to open that ranking; the dot
 
 ### Southern Asia
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇮🇳 <a href="../india.md">India</a> | 🟢 <a href="../india.md">100</a> | 2.3M | 🟢 <a href="../developers/india.md">1,000</a> | 🟡 <a href="../contributors/india.md">153</a> |
 | 🇵🇰 <a href="../pakistan.md">Pakistan</a> | 🟢 <a href="../pakistan.md">100</a> | 387k | 🟡 <a href="../developers/pakistan.md">1,000</a> | 🟡 <a href="../contributors/pakistan.md">144</a> |
@@ -113,7 +115,7 @@ Every country of Asia side by side. Select a count to open that ranking; the dot
 
 ### Central Asia
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇰🇿 <a href="../kazakhstan.md">Kazakhstan</a> | 🟢 <a href="../kazakhstan.md">100</a> | 124k | 🟡 <a href="../developers/kazakhstan.md">548</a> | 🟡 <a href="../contributors/kazakhstan.md">96</a> |
 | 🇺🇿 <a href="../uzbekistan.md">Uzbekistan</a> | 🟢 <a href="../uzbekistan.md">100</a> | 31k | 🟡 <a href="../developers/uzbekistan.md">758</a> | 🟡 <a href="../contributors/uzbekistan.md">118</a> |
@@ -123,7 +125,7 @@ Every country of Asia side by side. Select a count to open that ranking; the dot
 
 ### Western Asia
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇮🇱 <a href="../israel.md">Israel</a> | 🟢 <a href="../israel.md">100</a> | 821k | 🟡 <a href="../developers/israel.md">1,000</a> | 🟡 <a href="../contributors/israel.md">157</a> |
 | 🇹🇷 <a href="../turkiye.md">Türkiye</a> | 🟢 <a href="../turkiye.md">100</a> | 689k | 🟢 <a href="../developers/turkiye.md">1,000</a> | 🟡 <a href="../contributors/turkiye.md">134</a> |

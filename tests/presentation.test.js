@@ -72,3 +72,31 @@ test('generated Markdown stays well inside GitHub rendering limits', () => {
   assert.deepEqual(oversized, []);
   assert.ok(statSync(path.join(root, 'README.md')).size < 64 * 1024, 'README stays light');
 });
+
+test('list caps and top-100 sums are labelled so they never read as national totals', async () => {
+  const { MODES: RANKING_MODES } = await import('../src/rankings/build.js');
+  const { LIST_CAP, SCORE_DEPTH, capNote, countryScore, listedHeader, scoreHeader } = await import('../src/publish/layout.js');
+  for (const mode of Object.keys(LIST_CAP)) assert.equal(LIST_CAP[mode], RANKING_MODES[mode].limit, `${mode} cap follows the ranking builder`);
+  assert.equal(listedHeader('developers'), 'Listed<br><sub>max 1,000</sub>');
+  assert.equal(scoreHeader('developers'), `Followers<br><sub>top-${SCORE_DEPTH} sum</sub>`);
+  assert.match(capNote('developers'), /not the country’s total developers/);
+  assert.match(capNote('developers'), /ranked below #100, are not counted/);
+  assert.doesNotMatch(capNote('repositories'), /ranked below/, 'repository lists are no longer than the score depth');
+
+  // The score really is the sum of the first SCORE_DEPTH entries only.
+  const entries = Array.from({ length: 150 }, () => ({ followers: 1 }));
+  assert.equal(countryScore('developers', { entries }), SCORE_DEPTH);
+
+  for (const mode of Object.keys(MODE_META)) {
+    const page = read(MODE_META[mode].directory);
+    assert.ok(!/Combined (★|followers|contributions)/.test(page), `${mode} directory drops the ambiguous “Combined” header`);
+    assert.ok(page.includes(`| # | Country | ${listedHeader(mode)} | ${scoreHeader(mode)} | Leader |`), `${mode} region tables label the cap`);
+    assert.ok(page.includes(capNote(mode)), `${mode} directory explains the cap and the sum`);
+  }
+  for (const file of [...Object.values(GLOBAL.countries), 'README.md', ...REGIONS.map((region) => region.page)]) {
+    assert.ok(!read(file).includes('Combined ★'), `${file} drops the ambiguous “Combined ★” header`);
+  }
+  const china = read(MODE_META.developers.page('china'));
+  assert.match(china, /Developers&nbsp;listed<\/sub>&nbsp;<b>1,000<\/b>&nbsp;<sub>of&nbsp;max&nbsp;1,000<\/sub>/);
+  assert.match(china, /This list stops at the top 1,000 developers/);
+});

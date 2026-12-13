@@ -66,11 +66,13 @@
 
 ## 📋 Compare countries
 
-Every country of Oceania side by side. Select a count to open that ranking; the dot is its status. Countries are sorted by the combined stars of each country’s top 100 repositories.
+Every country of Oceania side by side. Select a count to open that ranking; the dot is its status. Countries are sorted by the sum of stars across each country’s 100 highest-ranked repositories (all of them, if fewer are listed).
+
+<sub>ℹ️ Counts are list sizes, not national totals: each country lists at most its top 100 repositories, 1,000 developers and 1,000 contributors, so a full list shows the cap.</sub>
 
 ### Australia and New Zealand
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇦🇺 <a href="../australia.md">Australia</a> | 🟢 <a href="../australia.md">100</a> | 1.4M | 🟢 <a href="../developers/australia.md">1,000</a> | 🟡 <a href="../contributors/australia.md">187</a> |
 | 🇳🇿 <a href="../new-zealand.md">New Zealand</a> | 🟢 <a href="../new-zealand.md">100</a> | 389k | 🟡 <a href="../developers/new-zealand.md">1,000</a> | 🟡 <a href="../contributors/new-zealand.md">145</a> |
@@ -80,7 +82,7 @@ Every country of Oceania side by side. Select a count to open that ranking; the 
 
 ### Melanesia
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇫🇯 <a href="../fiji.md">Fiji</a> | 🟡 <a href="../fiji.md">100</a> | 2.3k | 🟡 <a href="../developers/fiji.md">478</a> | 🟡 <a href="../contributors/fiji.md">117</a> |
 | 🇳🇨 <a href="../new-caledonia.md">New Caledonia</a> | 🟡 <a href="../new-caledonia.md">100</a> | 1.8k | 🟡 <a href="../developers/new-caledonia.md">247</a> | 🟡 <a href="../contributors/new-caledonia.md">83</a> |
@@ -90,7 +92,7 @@ Every country of Oceania side by side. Select a count to open that ranking; the 
 
 ### Micronesia
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇲🇭 <a href="../marshall-islands.md">Marshall Islands</a> | 🟡 <a href="../marshall-islands.md">83</a> | 7.7k | 🟡 <a href="../developers/marshall-islands.md">39</a> | 🟡 <a href="../contributors/marshall-islands.md">8</a> |
 | 🇫🇲 <a href="../micronesia.md">Micronesia</a> | 🟡 <a href="../micronesia.md">20</a> | 182 | 🟡 <a href="../developers/micronesia.md">27</a> | 🟡 <a href="../contributors/micronesia.md">6</a> |
@@ -103,7 +105,7 @@ Every country of Oceania side by side. Select a count to open that ranking; the 
 
 ### Polynesia
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇦🇸 <a href="../american-samoa.md">American Samoa</a> | 🟡 <a href="../american-samoa.md">67</a> | 40k | 🟡 <a href="../developers/american-samoa.md">29</a> | 🟡 <a href="../contributors/american-samoa.md">13</a> |
 | 🇵🇫 <a href="../french-polynesia.md">French Polynesia</a> | 🟡 <a href="../french-polynesia.md">88</a> | 1.3k | 🟡 <a href="../developers/french-polynesia.md">144</a> | 🟡 <a href="../contributors/french-polynesia.md">51</a> |
