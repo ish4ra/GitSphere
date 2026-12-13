@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br>Repositories<br><sub>🟢 100</sub></a> | <a href="../developers/georgia.md">👥<br>Developers<br><sub>🟡 500</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 108</sub> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 500</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 108</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **108** | 74k | 25 Nov 2026 | <a href="../../data/contributors/GE.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>108</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 74k &nbsp;·&nbsp; <sub>Oldest verification</sub> 25 Nov 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/GE.json">JSON</a>
 
 </div>
 

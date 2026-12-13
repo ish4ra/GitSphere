@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../andorra.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/andorra.md">👥<br>Developers<br><sub>🟡 500</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 124</sub> |
+| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟡 500</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 124</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **124** | 98k | 26 Nov 2026 | <a href="../../data/contributors/AD.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>124</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 98k &nbsp;·&nbsp; <sub>Oldest verification</sub> 26 Nov 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/AD.json">JSON</a>
 
 </div>
 

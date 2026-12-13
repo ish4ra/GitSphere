@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 27</sub> | <a href="./developers/heard-mcdonald-islands.md">👥<br>Developers<br><sub>🟢 13</sub></a> | <a href="./contributors/heard-mcdonald-islands.md">🔥<br>Contributors<br><sub>🟢 8</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 27</sub> | <a href="./developers/heard-mcdonald-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 13</sub></a> | <a href="./contributors/heard-mcdonald-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 8</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | ★ 216 | Python | 11 Dec 2026 | <a href="../data/HM.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>27</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 216 &nbsp;·&nbsp; <sub>Top language</sub> Python &nbsp;·&nbsp; <sub>Oldest verification</sub> 11 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/HM.json">JSON</a>
 
 > **Not yet re-verified.** 19 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br>Developers<br><sub>🟡 685</sub></a> | <a href="./contributors/tanzania.md">🔥<br>Contributors<br><sub>🟡 106</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 685</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 106</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | ★ 23k | Python | 10 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>100</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 23k &nbsp;·&nbsp; <sub>Top language</sub> Python &nbsp;·&nbsp; <sub>Oldest verification</sub> 10 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/TZ.json">JSON</a>
 
 </div>
 

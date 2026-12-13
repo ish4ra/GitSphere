@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../south-georgia-south-sandwich-islands.md">⭐<br>Repositories<br><sub>🟡 5</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 15</sub> | <a href="../contributors/south-georgia-south-sandwich-islands.md">🔥<br>Contributors<br><sub>🟢 3</sub></a> |
+| <a href="../south-georgia-south-sandwich-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 5</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 15</sub> | <a href="../contributors/south-georgia-south-sandwich-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 3</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **15** | 36 | 06 Dec 2026 | <a href="../../data/developers/GS.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Developers</sub> <b>15</b> &nbsp;·&nbsp; <sub>Total followers</sub> 36 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/GS.json">JSON</a>
 
 </div>
 

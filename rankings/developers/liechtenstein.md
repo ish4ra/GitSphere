@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../liechtenstein.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 288</sub> | <a href="../contributors/liechtenstein.md">🔥<br>Contributors<br><sub>🟡 79</sub></a> |
+| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 288</sub> | <a href="../contributors/liechtenstein.md">🔥<br><sub>Contributors</sub><br><sub>🟡 79</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **288** | 1.4k | 06 Dec 2026 | <a href="../../data/developers/LI.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Developers</sub> <b>288</b> &nbsp;·&nbsp; <sub>Total followers</sub> 1.4k &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/LI.json">JSON</a>
 
 </div>
 

@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cayman-islands.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 306</sub> | <a href="../contributors/cayman-islands.md">🔥<br>Contributors<br><sub>🟡 74</sub></a> |
+| <a href="../cayman-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 306</sub> | <a href="../contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 74</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **306** | 1.3k | 06 Dec 2026 | <a href="../../data/developers/KY.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Developers</sub> <b>306</b> &nbsp;·&nbsp; <sub>Total followers</sub> 1.3k &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/KY.json">JSON</a>
 
 </div>
 

@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br>Repositories<br><sub>🟢 100</sub></a> | <a href="../developers/estonia.md">👥<br>Developers<br><sub>🟡 958</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 149</sub> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 958</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 149</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **149** | 171k | 25 Nov 2026 | <a href="../../data/contributors/EE.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>149</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 171k &nbsp;·&nbsp; <sub>Oldest verification</sub> 25 Nov 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/EE.json">JSON</a>
 
 </div>
 

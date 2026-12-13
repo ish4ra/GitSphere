@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 70</sub> | <a href="./developers/french-guiana.md">👥<br>Developers<br><sub>🟡 81</sub></a> | <a href="./contributors/french-guiana.md">🔥<br>Contributors<br><sub>🟡 32</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 70</sub> | <a href="./developers/french-guiana.md">👥<br><sub>Developers</sub><br><sub>🟡 81</sub></a> | <a href="./contributors/french-guiana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 32</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **70** | ★ 3.3k | JavaScript | 10 Dec 2026 | <a href="../data/GF.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>70</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 3.3k &nbsp;·&nbsp; <sub>Top language</sub> JavaScript &nbsp;·&nbsp; <sub>Oldest verification</sub> 10 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/GF.json">JSON</a>
 
 > **Not yet re-verified.** 40 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

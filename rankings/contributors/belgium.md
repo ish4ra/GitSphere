@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br>Repositories<br><sub>🟢 100</sub></a> | <a href="../developers/belgium.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 177</sub> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/belgium.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 177</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **177** | 266k | 26 Nov 2026 | <a href="../../data/contributors/BE.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>177</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 266k &nbsp;·&nbsp; <sub>Oldest verification</sub> 26 Nov 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/BE.json">JSON</a>
 
 </div>
 

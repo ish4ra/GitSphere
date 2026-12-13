@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 89</sub> | <a href="./developers/jersey.md">👥<br>Developers<br><sub>🟡 89</sub></a> | <a href="./contributors/jersey.md">🔥<br>Contributors<br><sub>🟡 23</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 89</sub> | <a href="./developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 89</sub></a> | <a href="./contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 23</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **89** | ★ 4.5k | HTML | 10 Dec 2026 | <a href="../data/JE.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>89</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 4.5k &nbsp;·&nbsp; <sub>Top language</sub> HTML &nbsp;·&nbsp; <sub>Oldest verification</sub> 10 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/JE.json">JSON</a>
 
 > **Not yet re-verified.** 55 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

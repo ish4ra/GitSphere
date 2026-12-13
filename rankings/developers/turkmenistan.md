@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 623</sub> | <a href="../contributors/turkmenistan.md">🔥<br>Contributors<br><sub>🟡 112</sub></a> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 623</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 112</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **623** | 5.8k | 07 Dec 2026 | <a href="../../data/developers/TM.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Developers</sub> <b>623</b> &nbsp;·&nbsp; <sub>Total followers</sub> 5.8k &nbsp;·&nbsp; <sub>Oldest verification</sub> 07 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/TM.json">JSON</a>
 
 </div>
 

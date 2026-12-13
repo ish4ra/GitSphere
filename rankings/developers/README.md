@@ -6,7 +6,7 @@
 
 Discover GitHub users ranked by followers.
 
-| <a href="../README.md">⭐<br>Repositories</a> | 👥<br><b>Developers</b> | <a href="../contributors/README.md">🔥<br>Contributors</a> |
+| <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
 **250** countries and territories · **137,058** developers ranked

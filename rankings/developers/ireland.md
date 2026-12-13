@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br>Repositories<br><sub>🟢 100</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br>Contributors<br><sub>🟡 162</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1,000** | 183k | 06 Dec 2026 | <a href="../../data/developers/IE.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Developers</sub> <b>1,000</b> &nbsp;·&nbsp; <sub>Total followers</sub> 183k &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/IE.json">JSON</a>
 
 </div>
 

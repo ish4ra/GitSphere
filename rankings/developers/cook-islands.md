@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../cook-islands.md">⭐<br>Repositories<br><sub>🟡 33</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 34</sub> | <a href="../contributors/cook-islands.md">🔥<br>Contributors<br><sub>🟡 10</sub></a> |
+| <a href="../cook-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 33</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 34</sub> | <a href="../contributors/cook-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 10</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 45 | 06 Dec 2026 | <a href="../../data/developers/CK.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Developers</sub> <b>34</b> &nbsp;·&nbsp; <sub>Total followers</sub> 45 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/CK.json">JSON</a>
 
 </div>
 

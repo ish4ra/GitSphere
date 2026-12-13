@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../turks-caicos-islands.md">⭐<br>Repositories<br><sub>🟡 25</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 35</sub> | <a href="../contributors/turks-caicos-islands.md">🔥<br>Contributors<br><sub>🟡 10</sub></a> |
+| <a href="../turks-caicos-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 25</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 35</sub> | <a href="../contributors/turks-caicos-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 10</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 76 | 08 Dec 2026 | <a href="../../data/developers/TC.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Developers</sub> <b>35</b> &nbsp;·&nbsp; <sub>Total followers</sub> 76 &nbsp;·&nbsp; <sub>Oldest verification</sub> 08 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/TC.json">JSON</a>
 
 </div>
 

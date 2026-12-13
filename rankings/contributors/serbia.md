@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br>Repositories<br><sub>🟢 100</sub></a> | <a href="../developers/serbia.md">👥<br>Developers<br><sub>🟡 408</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 142</sub> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 408</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 142</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **142** | 101k | 26 Nov 2026 | <a href="../../data/contributors/RS.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>142</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 101k &nbsp;·&nbsp; <sub>Oldest verification</sub> 26 Nov 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/RS.json">JSON</a>
 
 </div>
 

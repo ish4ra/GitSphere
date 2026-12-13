@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-barthelemy.md">⭐<br>Repositories<br><sub>🟡 4</sub></a> | <a href="../developers/st-barthelemy.md">👥<br>Developers<br><sub>🟢 15</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 7</sub> |
+| <a href="../st-barthelemy.md">⭐<br><sub>Repositories</sub><br><sub>🟡 4</sub></a> | <a href="../developers/st-barthelemy.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 7</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **7** | 53 | 08 Dec 2026 | <a href="../../data/contributors/BL.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Contributors</sub> <b>7</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 53 &nbsp;·&nbsp; <sub>Oldest verification</sub> 08 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/BL.json">JSON</a>
 
 </div>
 

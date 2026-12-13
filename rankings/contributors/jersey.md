@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../jersey.md">⭐<br>Repositories<br><sub>🟡 89</sub></a> | <a href="../developers/jersey.md">👥<br>Developers<br><sub>🟡 89</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 23</sub> |
+| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 89</sub></a> | <a href="../developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 89</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 23</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 4.4k | 04 Dec 2026 | <a href="../../data/contributors/JE.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>23</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 4.4k &nbsp;·&nbsp; <sub>Oldest verification</sub> 04 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/JE.json">JSON</a>
 
 </div>
 

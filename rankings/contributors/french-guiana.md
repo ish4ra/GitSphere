@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../french-guiana.md">⭐<br>Repositories<br><sub>🟡 70</sub></a> | <a href="../developers/french-guiana.md">👥<br>Developers<br><sub>🟡 81</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 32</sub> |
+| <a href="../french-guiana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 70</sub></a> | <a href="../developers/french-guiana.md">👥<br><sub>Developers</sub><br><sub>🟡 81</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 32</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 1.8k | 04 Dec 2026 | <a href="../../data/contributors/GF.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>32</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 1.8k &nbsp;·&nbsp; <sub>Oldest verification</sub> 04 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/GF.json">JSON</a>
 
 </div>
 

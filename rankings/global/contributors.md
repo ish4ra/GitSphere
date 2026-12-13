@@ -10,7 +10,7 @@ Public contributions over a rolling 12-month window, across every country GitSph
 
 <sub><b>Sort by</b></sub>
 
-| 🔥<br><b>Contributions</b> | <a href="./contributors-by-pull-requests.md">🔀<br>Pull requests</a> | <a href="./contributors-by-reviews.md">👀<br>Code reviews</a> |
+| 🔥<br><sub><b>Contributions</b></sub> | <a href="./contributors-by-pull-requests.md">🔀<br><sub>Pull requests</sub></a> | <a href="./contributors-by-reviews.md">👀<br><sub>Code reviews</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

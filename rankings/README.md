@@ -6,7 +6,7 @@
 
 Discover the most-starred GitHub repositories by country.
 
-| ⭐<br><b>Repositories</b> | <a href="./developers/README.md">👥<br>Developers</a> | <a href="./contributors/README.md">🔥<br>Contributors</a> |
+| ⭐<br><sub><b>Repositories</b></sub> | <a href="./developers/README.md">👥<br><sub>Developers</sub></a> | <a href="./contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
 **250** countries and territories · **20,980** repositories ranked

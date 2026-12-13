@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../british-indian-ocean-territory.md">⭐<br>Repositories<br><sub>🟡 18</sub></a> | <a href="../developers/british-indian-ocean-territory.md">👥<br>Developers<br><sub>🟢 8</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 2</sub> |
+| <a href="../british-indian-ocean-territory.md">⭐<br><sub>Repositories</sub><br><sub>🟡 18</sub></a> | <a href="../developers/british-indian-ocean-territory.md">👥<br><sub>Developers</sub><br><sub>🟢 8</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 2</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **2** | 356 | 06 Dec 2026 | <a href="../../data/contributors/IO.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Contributors</sub> <b>2</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 356 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/IO.json">JSON</a>
 
 </div>
 

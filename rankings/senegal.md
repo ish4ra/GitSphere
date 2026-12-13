@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br>Developers<br><sub>🟡 448</sub></a> | <a href="./contributors/senegal.md">🔥<br>Contributors<br><sub>🟡 134</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 448</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 134</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | ★ 15k | Python | 10 Dec 2026 | <a href="../data/SN.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>100</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 15k &nbsp;·&nbsp; <sub>Top language</sub> Python &nbsp;·&nbsp; <sub>Oldest verification</sub> 10 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/SN.json">JSON</a>
 
 </div>
 

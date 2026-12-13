@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-vincent-grenadines.md">⭐<br>Repositories<br><sub>🟡 35</sub></a> | <a href="../developers/st-vincent-grenadines.md">👥<br>Developers<br><sub>🟡 44</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 15</sub> |
+| <a href="../st-vincent-grenadines.md">⭐<br><sub>Repositories</sub><br><sub>🟡 35</sub></a> | <a href="../developers/st-vincent-grenadines.md">👥<br><sub>Developers</sub><br><sub>🟡 44</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 15</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 848 | 05 Dec 2026 | <a href="../../data/contributors/VC.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>15</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 848 &nbsp;·&nbsp; <sub>Oldest verification</sub> 05 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/VC.json">JSON</a>
 
 </div>
 

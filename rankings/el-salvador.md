@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br>Developers<br><sub>🟡 646</sub></a> | <a href="./contributors/el-salvador.md">🔥<br>Contributors<br><sub>🟡 130</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 646</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | ★ 92k | Java | 10 Dec 2026 | <a href="../data/SV.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Repositories</sub> <b>100</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 92k &nbsp;·&nbsp; <sub>Top language</sub> Java &nbsp;·&nbsp; <sub>Oldest verification</sub> 10 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/SV.json">JSON</a>
 
 </div>
 

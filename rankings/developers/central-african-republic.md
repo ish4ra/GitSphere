@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../central-african-republic.md">⭐<br>Repositories<br><sub>🟡 26</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 33</sub> | <a href="../contributors/central-african-republic.md">🔥<br>Contributors<br><sub>🟡 12</sub></a> |
+| <a href="../central-african-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟡 26</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 33</sub> | <a href="../contributors/central-african-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 12</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 141 | 06 Dec 2026 | <a href="../../data/developers/CF.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Developers</sub> <b>33</b> &nbsp;·&nbsp; <sub>Total followers</sub> 141 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/CF.json">JSON</a>
 
 </div>
 

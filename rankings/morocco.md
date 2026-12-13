@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br>Contributors<br><sub>🟡 140</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 140</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | ★ 115k | Python | 10 Dec 2026 | <a href="../data/MA.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Repositories</sub> <b>100</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 115k &nbsp;·&nbsp; <sub>Top language</sub> Python &nbsp;·&nbsp; <sub>Oldest verification</sub> 10 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/MA.json">JSON</a>
 
 </div>
 

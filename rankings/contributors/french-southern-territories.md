@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../french-southern-territories.md">⭐<br>Repositories<br><sub>🟡 9</sub></a> | <a href="../developers/french-southern-territories.md">👥<br>Developers<br><sub>🟡 16</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 1</sub> |
+| <a href="../french-southern-territories.md">⭐<br><sub>Repositories</sub><br><sub>🟡 9</sub></a> | <a href="../developers/french-southern-territories.md">👥<br><sub>Developers</sub><br><sub>🟡 16</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 1</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1** | 1 | 09 Dec 2026 | <a href="../../data/contributors/TF.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>1</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 1 &nbsp;·&nbsp; <sub>Oldest verification</sub> 09 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/TF.json">JSON</a>
 
 </div>
 

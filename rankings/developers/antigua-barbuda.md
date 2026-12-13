@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../antigua-barbuda.md">⭐<br>Repositories<br><sub>🟡 52</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 61</sub> | <a href="../contributors/antigua-barbuda.md">🔥<br>Contributors<br><sub>🟡 23</sub></a> |
+| <a href="../antigua-barbuda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 52</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 61</sub> | <a href="../contributors/antigua-barbuda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 23</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **61** | 281 | 08 Dec 2026 | <a href="../../data/developers/AG.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Developers</sub> <b>61</b> &nbsp;·&nbsp; <sub>Total followers</sub> 281 &nbsp;·&nbsp; <sub>Oldest verification</sub> 08 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/AG.json">JSON</a>
 
 </div>
 

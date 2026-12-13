@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../monaco.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 384</sub> | <a href="../contributors/monaco.md">🔥<br>Contributors<br><sub>🟡 85</sub></a> |
+| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 384</sub> | <a href="../contributors/monaco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 85</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **384** | 1.2k | 06 Dec 2026 | <a href="../../data/developers/MC.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Developers</sub> <b>384</b> &nbsp;·&nbsp; <sub>Total followers</sub> 1.2k &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/MC.json">JSON</a>
 
 </div>
 

@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 22</sub> | <a href="./developers/tuvalu.md">👥<br>Developers<br><sub>🟢 25</sub></a> | <a href="./contributors/tuvalu.md">🔥<br>Contributors<br><sub>🟢 7</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 22</sub> | <a href="./developers/tuvalu.md">👥<br><sub>Developers</sub><br><sub>🟢 25</sub></a> | <a href="./contributors/tuvalu.md">🔥<br><sub>Contributors</sub><br><sub>🟢 7</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | ★ 39 | HTML | 13 Dec 2026 | <a href="../data/TV.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>22</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 39 &nbsp;·&nbsp; <sub>Top language</sub> HTML &nbsp;·&nbsp; <sub>Oldest verification</sub> 13 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/TV.json">JSON</a>
 
 > **Not yet re-verified.** 15 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

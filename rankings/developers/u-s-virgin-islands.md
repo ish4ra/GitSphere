@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../u-s-virgin-islands.md">⭐<br>Repositories<br><sub>🟡 14</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 43</sub> | <a href="../contributors/u-s-virgin-islands.md">🔥<br>Contributors<br><sub>🟡 14</sub></a> |
+| <a href="../u-s-virgin-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 14</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 43</sub> | <a href="../contributors/u-s-virgin-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 14</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **43** | 49 | 06 Dec 2026 | <a href="../../data/developers/VI.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Developers</sub> <b>43</b> &nbsp;·&nbsp; <sub>Total followers</sub> 49 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/VI.json">JSON</a>
 
 </div>
 

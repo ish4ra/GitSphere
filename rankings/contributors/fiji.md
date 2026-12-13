@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../fiji.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/fiji.md">👥<br>Developers<br><sub>🟡 478</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 117</sub> |
+| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟡 478</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **117** | 7.6k | 25 Nov 2026 | <a href="../../data/contributors/FJ.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>117</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 7.6k &nbsp;·&nbsp; <sub>Oldest verification</sub> 25 Nov 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/FJ.json">JSON</a>
 
 </div>
 

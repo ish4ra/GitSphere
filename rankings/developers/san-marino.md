@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../san-marino.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 129</sub> | <a href="../contributors/san-marino.md">🔥<br>Contributors<br><sub>🟢 58</sub></a> |
+| <a href="../san-marino.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 129</sub> | <a href="../contributors/san-marino.md">🔥<br><sub>Contributors</sub><br><sub>🟢 58</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **129** | 580 | 06 Dec 2026 | <a href="../../data/developers/SM.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Developers</sub> <b>129</b> &nbsp;·&nbsp; <sub>Total followers</sub> 580 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/SM.json">JSON</a>
 
 </div>
 

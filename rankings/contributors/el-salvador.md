@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br>Repositories<br><sub>🟢 100</sub></a> | <a href="../developers/el-salvador.md">👥<br>Developers<br><sub>🟡 646</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 130</sub> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 646</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 130</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **130** | 36k | 25 Nov 2026 | <a href="../../data/contributors/SV.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>130</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 36k &nbsp;·&nbsp; <sub>Oldest verification</sub> 25 Nov 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/SV.json">JSON</a>
 
 </div>
 

@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <a href="./oceania.md">🌏 Oceania</a> · <b>🧊 Antarctica</b></sub>
 
-| <a href="./antarctica.md#-top-repositories-in-antarctica">⭐<br>Repositories<br><sub>159 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-developers-in-antarctica">👥<br>Developers<br><sub>618 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-contributors-in-antarctica">🔥<br>Contributors<br><sub>166 ranked · 5 countries</sub></a> |
+| <a href="./antarctica.md#-top-repositories-in-antarctica">⭐<br><sub>Repositories</sub><br><sub>159 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-developers-in-antarctica">👥<br><sub>Developers</sub><br><sub>618 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-contributors-in-antarctica">🔥<br><sub>Contributors</sub><br><sub>166 ranked · 5 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../st-pierre-miquelon.md">⭐<br>Repositories<br><sub>🟡 21</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 24</sub> | <a href="../contributors/st-pierre-miquelon.md">🔥<br>Contributors<br><sub>🟢 5</sub></a> |
+| <a href="../st-pierre-miquelon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 21</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 24</sub> | <a href="../contributors/st-pierre-miquelon.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **24** | 0 | 13 Dec 2026 | <a href="../../data/developers/PM.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Developers</sub> <b>24</b> &nbsp;·&nbsp; <sub>Total followers</sub> 0 &nbsp;·&nbsp; <sub>Oldest verification</sub> 13 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/PM.json">JSON</a>
 
 </div>
 

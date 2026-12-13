@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 8</sub> | <a href="./developers/u-s-outlying-islands.md">👥<br>Developers<br><sub>🟡 16</sub></a> | <a href="./contributors/u-s-outlying-islands.md">🔥<br>Contributors<br><sub>🟡 3</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 8</sub> | <a href="./developers/u-s-outlying-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 16</sub></a> | <a href="./contributors/u-s-outlying-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 3</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | ★ 32 | Python | 13 Dec 2026 | <a href="../data/UM.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>8</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 32 &nbsp;·&nbsp; <sub>Top language</sub> Python &nbsp;·&nbsp; <sub>Oldest verification</sub> 13 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/UM.json">JSON</a>
 
 > **Not yet re-verified.** 3 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

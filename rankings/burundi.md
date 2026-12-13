@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/burundi.md">👥<br>Developers<br><sub>🟡 592</sub></a> | <a href="./contributors/burundi.md">🔥<br>Contributors<br><sub>🟡 139</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟡 592</sub></a> | <a href="./contributors/burundi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | ★ 307 | Python | 13 Dec 2026 | <a href="../data/BI.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>100</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 307 &nbsp;·&nbsp; <sub>Top language</sub> Python &nbsp;·&nbsp; <sub>Oldest verification</sub> 13 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/BI.json">JSON</a>
 
 </div>
 

@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../norfolk-island.md">⭐<br>Repositories<br><sub>🟡 5</sub></a> | <a href="../developers/norfolk-island.md">👥<br>Developers<br><sub>🟢 6</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 2</sub> |
+| <a href="../norfolk-island.md">⭐<br><sub>Repositories</sub><br><sub>🟡 5</sub></a> | <a href="../developers/norfolk-island.md">👥<br><sub>Developers</sub><br><sub>🟢 6</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 2</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **2** | 737 | 06 Dec 2026 | <a href="../../data/contributors/NF.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Contributors</sub> <b>2</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 737 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/NF.json">JSON</a>
 
 </div>
 

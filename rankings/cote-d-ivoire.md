@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br>Developers<br><sub>🟡 471</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br>Contributors<br><sub>🟡 147</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 471</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | ★ 2.9k | TypeScript | 10 Dec 2026 | <a href="../data/CI.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>100</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 2.9k &nbsp;·&nbsp; <sub>Top language</sub> TypeScript &nbsp;·&nbsp; <sub>Oldest verification</sub> 10 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/CI.json">JSON</a>
 
 </div>
 

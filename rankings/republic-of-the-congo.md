@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 60</sub> | <a href="./developers/republic-of-the-congo.md">👥<br>Developers<br><sub>🟡 360</sub></a> | <a href="./contributors/republic-of-the-congo.md">🔥<br>Contributors<br><sub>🟡 119</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 60</sub> | <a href="./developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 360</sub></a> | <a href="./contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 119</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **60** | ★ 590 | HTML | 11 Dec 2026 | <a href="../data/CG.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>60</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 590 &nbsp;·&nbsp; <sub>Top language</sub> HTML &nbsp;·&nbsp; <sub>Oldest verification</sub> 11 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/CG.json">JSON</a>
 
 > **Not yet re-verified.** 20 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 56</sub> | <a href="./developers/vanuatu.md">👥<br>Developers<br><sub>🟡 80</sub></a> | <a href="./contributors/vanuatu.md">🔥<br>Contributors<br><sub>🟡 20</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 56</sub> | <a href="./developers/vanuatu.md">👥<br><sub>Developers</sub><br><sub>🟡 80</sub></a> | <a href="./contributors/vanuatu.md">🔥<br><sub>Contributors</sub><br><sub>🟡 20</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **56** | ★ 49 | JavaScript | 13 Dec 2026 | <a href="../data/VU.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>56</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 49 &nbsp;·&nbsp; <sub>Top language</sub> JavaScript &nbsp;·&nbsp; <sub>Oldest verification</sub> 13 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/VU.json">JSON</a>
 
 > **Not yet re-verified.** 45 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

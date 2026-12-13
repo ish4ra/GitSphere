@@ -102,7 +102,8 @@ export function siteNav(file, current = null) {
  */
 export function tabs(file, items) {
   const cells = items.map((item) => {
-    const label = `${item.emoji}<br>${item.current ? `<b>${item.label}</b>` : item.label}${item.note != null ? `<br><sub>${item.note}</sub>` : ''}`;
+    // Compact labels keep three tabs within a phone-width screen.
+    const label = `${item.emoji}<br><sub>${item.current ? `<b>${item.label}</b>` : item.label}</sub>${item.note != null ? `<br><sub>${item.note}</sub>` : ''}`;
     return item.current ? label : `<a href="${relative(file, item.target)}">${label}</a>`;
   });
   return [`| ${cells.join(' | ')} |`, `| ${cells.map(() => ':---:').join(' | ')} |`];

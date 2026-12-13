@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 17</sub> | <a href="./developers/palau.md">👥<br>Developers<br><sub>🟡 17</sub></a> | <a href="./contributors/palau.md">🔥<br>Contributors<br><sub>🟡 4</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 17</sub> | <a href="./developers/palau.md">👥<br><sub>Developers</sub><br><sub>🟡 17</sub></a> | <a href="./contributors/palau.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | ★ 15 | Java | 13 Dec 2026 | <a href="../data/PW.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>17</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 15 &nbsp;·&nbsp; <sub>Top language</sub> Java &nbsp;·&nbsp; <sub>Oldest verification</sub> 13 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/PW.json">JSON</a>
 
 > **Not yet re-verified.** 10 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

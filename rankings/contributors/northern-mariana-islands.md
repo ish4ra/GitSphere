@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../northern-mariana-islands.md">⭐<br>Repositories<br><sub>🟡 19</sub></a> | <a href="../developers/northern-mariana-islands.md">👥<br>Developers<br><sub>🟢 18</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 5</sub> |
+| <a href="../northern-mariana-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 19</sub></a> | <a href="../developers/northern-mariana-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 18</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 5</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **5** | 245 | 06 Dec 2026 | <a href="../../data/contributors/MP.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Contributors</sub> <b>5</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 245 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/MP.json">JSON</a>
 
 </div>
 

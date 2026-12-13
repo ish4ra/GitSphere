@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../timor-leste.md">⭐<br>Repositories<br><sub>🟡 16</sub></a> | <a href="../developers/timor-leste.md">👥<br>Developers<br><sub>🟡 216</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 65</sub> |
+| <a href="../timor-leste.md">⭐<br><sub>Repositories</sub><br><sub>🟡 16</sub></a> | <a href="../developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟡 216</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 65</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **65** | 12k | 26 Nov 2026 | <a href="../../data/contributors/TL.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>65</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 12k &nbsp;·&nbsp; <sub>Oldest verification</sub> 26 Nov 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/TL.json">JSON</a>
 
 </div>
 

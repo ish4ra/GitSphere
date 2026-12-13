@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mayotte.md">⭐<br>Repositories<br><sub>🟡 50</sub></a> | <a href="../developers/mayotte.md">👥<br>Developers<br><sub>🟡 66</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 18</sub> |
+| <a href="../mayotte.md">⭐<br><sub>Repositories</sub><br><sub>🟡 50</sub></a> | <a href="../developers/mayotte.md">👥<br><sub>Developers</sub><br><sub>🟡 66</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 18</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 1.4k | 05 Dec 2026 | <a href="../../data/contributors/YT.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>18</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 1.4k &nbsp;·&nbsp; <sub>Oldest verification</sub> 05 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/YT.json">JSON</a>
 
 </div>
 

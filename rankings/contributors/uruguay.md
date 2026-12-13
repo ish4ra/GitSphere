@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br>Repositories<br><sub>🟢 100</sub></a> | <a href="../developers/uruguay.md">👥<br>Developers<br><sub>🟡 738</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 86</sub> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 738</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 86</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **86** | 50k | 26 Nov 2026 | <a href="../../data/contributors/UY.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>86</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 50k &nbsp;·&nbsp; <sub>Oldest verification</sub> 26 Nov 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/UY.json">JSON</a>
 
 </div>
 

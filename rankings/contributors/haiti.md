@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../haiti.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/haiti.md">👥<br>Developers<br><sub>🟡 737</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 105</sub> |
+| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/haiti.md">👥<br><sub>Developers</sub><br><sub>🟡 737</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 105</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **105** | 14k | 25 Nov 2026 | <a href="../../data/contributors/HT.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>105</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 14k &nbsp;·&nbsp; <sub>Oldest verification</sub> 25 Nov 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/HT.json">JSON</a>
 
 </div>
 

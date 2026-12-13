@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../tonga.md">⭐<br>Repositories<br><sub>🟡 43</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 115</sub> | <a href="../contributors/tonga.md">🔥<br>Contributors<br><sub>🟡 38</sub></a> |
+| <a href="../tonga.md">⭐<br><sub>Repositories</sub><br><sub>🟡 43</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 115</sub> | <a href="../contributors/tonga.md">🔥<br><sub>Contributors</sub><br><sub>🟡 38</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **115** | 245 | 06 Dec 2026 | <a href="../../data/developers/TO.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Developers</sub> <b>115</b> &nbsp;·&nbsp; <sub>Total followers</sub> 245 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/TO.json">JSON</a>
 
 </div>
 

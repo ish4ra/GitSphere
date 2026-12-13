@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 35</sub> | <a href="./developers/st-vincent-grenadines.md">👥<br>Developers<br><sub>🟡 44</sub></a> | <a href="./contributors/st-vincent-grenadines.md">🔥<br>Contributors<br><sub>🟡 15</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 35</sub> | <a href="./developers/st-vincent-grenadines.md">👥<br><sub>Developers</sub><br><sub>🟡 44</sub></a> | <a href="./contributors/st-vincent-grenadines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 15</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | ★ 102 | JavaScript | 13 Dec 2026 | <a href="../data/VC.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>35</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 102 &nbsp;·&nbsp; <sub>Top language</sub> JavaScript &nbsp;·&nbsp; <sub>Oldest verification</sub> 13 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/VC.json">JSON</a>
 
 > **Not yet re-verified.** 23 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

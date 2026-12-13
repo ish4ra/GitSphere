@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../guinea-bissau.md">⭐<br>Repositories<br><sub>🟡 16</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 57</sub> | <a href="../contributors/guinea-bissau.md">🔥<br>Contributors<br><sub>🟡 23</sub></a> |
+| <a href="../guinea-bissau.md">⭐<br><sub>Repositories</sub><br><sub>🟡 16</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 57</sub> | <a href="../contributors/guinea-bissau.md">🔥<br><sub>Contributors</sub><br><sub>🟡 23</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **57** | 146 | 06 Dec 2026 | <a href="../../data/developers/GW.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Developers</sub> <b>57</b> &nbsp;·&nbsp; <sub>Total followers</sub> 146 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/GW.json">JSON</a>
 
 </div>
 

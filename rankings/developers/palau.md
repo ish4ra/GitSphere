@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../palau.md">⭐<br>Repositories<br><sub>🟡 17</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 17</sub> | <a href="../contributors/palau.md">🔥<br>Contributors<br><sub>🟡 4</sub></a> |
+| <a href="../palau.md">⭐<br><sub>Repositories</sub><br><sub>🟡 17</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 17</sub> | <a href="../contributors/palau.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **17** | 40 | 06 Dec 2026 | <a href="../../data/developers/PW.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Developers</sub> <b>17</b> &nbsp;·&nbsp; <sub>Total followers</sub> 40 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/PW.json">JSON</a>
 
 </div>
 

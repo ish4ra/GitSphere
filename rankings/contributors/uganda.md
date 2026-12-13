@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/uganda.md">👥<br>Developers<br><sub>🟡 724</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 90</sub> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 724</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 90</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **90** | 42k | 26 Nov 2026 | <a href="../../data/contributors/UG.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>90</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 42k &nbsp;·&nbsp; <sub>Oldest verification</sub> 26 Nov 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/UG.json">JSON</a>
 
 </div>
 

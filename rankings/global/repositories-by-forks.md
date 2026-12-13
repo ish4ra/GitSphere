@@ -10,7 +10,7 @@ The most-forked repositories among every repository GitSphere ranks.
 
 <sub><b>Sort by</b></sub>
 
-| <a href="./repositories.md">★<br>Stars</a> | 🍴<br><b>Forks</b> | <a href="./languages.md">🧩<br>Languages</a> |
+| <a href="./repositories.md">★<br><sub>Stars</sub></a> | 🍴<br><sub><b>Forks</b></sub> | <a href="./languages.md">🧩<br><sub>Languages</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

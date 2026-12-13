@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../curacao.md">⭐<br>Repositories<br><sub>🟡 72</sub></a> | <a href="../developers/curacao.md">👥<br>Developers<br><sub>🟢 84</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 37</sub> |
+| <a href="../curacao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 72</sub></a> | <a href="../developers/curacao.md">👥<br><sub>Developers</sub><br><sub>🟢 84</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 37</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **37** | 7.0k | 04 Dec 2026 | <a href="../../data/contributors/CW.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Contributors</sub> <b>37</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 7.0k &nbsp;·&nbsp; <sub>Oldest verification</sub> 04 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/CW.json">JSON</a>
 
 </div>
 

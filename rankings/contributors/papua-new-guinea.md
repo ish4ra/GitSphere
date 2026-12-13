@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../papua-new-guinea.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/papua-new-guinea.md">👥<br>Developers<br><sub>🟡 554</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 92</sub> |
+| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/papua-new-guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 554</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 92</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **92** | 14k | 26 Nov 2026 | <a href="../../data/contributors/PG.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>92</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 14k &nbsp;·&nbsp; <sub>Oldest verification</sub> 26 Nov 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/PG.json">JSON</a>
 
 </div>
 

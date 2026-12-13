@@ -10,7 +10,7 @@ The most-starred repositories across every country GitSphere ranks.
 
 <sub><b>Sort by</b></sub>
 
-| ★<br><b>Stars</b> | <a href="./repositories-by-forks.md">🍴<br>Forks</a> | <a href="./languages.md">🧩<br>Languages</a> |
+| ★<br><sub><b>Stars</b></sub> | <a href="./repositories-by-forks.md">🍴<br><sub>Forks</sub></a> | <a href="./languages.md">🧩<br><sub>Languages</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

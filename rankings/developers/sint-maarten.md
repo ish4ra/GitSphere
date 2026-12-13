@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../sint-maarten.md">⭐<br>Repositories<br><sub>🟡 23</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 27</sub> | <a href="../contributors/sint-maarten.md">🔥<br>Contributors<br><sub>🟢 5</sub></a> |
+| <a href="../sint-maarten.md">⭐<br><sub>Repositories</sub><br><sub>🟡 23</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 27</sub> | <a href="../contributors/sint-maarten.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **27** | 15 | 07 Dec 2026 | <a href="../../data/developers/SX.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Developers</sub> <b>27</b> &nbsp;·&nbsp; <sub>Total followers</sub> 15 &nbsp;·&nbsp; <sub>Oldest verification</sub> 07 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/SX.json">JSON</a>
 
 </div>
 

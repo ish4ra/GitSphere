@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 21</sub> | <a href="./developers/st-pierre-miquelon.md">👥<br>Developers<br><sub>🟢 24</sub></a> | <a href="./contributors/st-pierre-miquelon.md">🔥<br>Contributors<br><sub>🟢 5</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 21</sub> | <a href="./developers/st-pierre-miquelon.md">👥<br><sub>Developers</sub><br><sub>🟢 24</sub></a> | <a href="./contributors/st-pierre-miquelon.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | ★ 0 | C++ | 13 Dec 2026 | <a href="../data/PM.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>21</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 0 &nbsp;·&nbsp; <sub>Top language</sub> C++ &nbsp;·&nbsp; <sub>Oldest verification</sub> 13 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/PM.json">JSON</a>
 
 > **Not yet re-verified.** 2 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

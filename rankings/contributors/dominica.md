@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominica.md">⭐<br>Repositories<br><sub>🟡 63</sub></a> | <a href="../developers/dominica.md">👥<br>Developers<br><sub>🟢 91</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 38</sub> |
+| <a href="../dominica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 63</sub></a> | <a href="../developers/dominica.md">👥<br><sub>Developers</sub><br><sub>🟢 91</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 38</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **38** | 2.7k | 04 Dec 2026 | <a href="../../data/contributors/DM.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Contributors</sub> <b>38</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 2.7k &nbsp;·&nbsp; <sub>Oldest verification</sub> 04 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/DM.json">JSON</a>
 
 </div>
 

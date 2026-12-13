@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-martin.md">⭐<br>Repositories<br><sub>🟡 6</sub></a> | <a href="../developers/st-martin.md">👥<br>Developers<br><sub>🟢 26</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 5</sub> |
+| <a href="../st-martin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 6</sub></a> | <a href="../developers/st-martin.md">👥<br><sub>Developers</sub><br><sub>🟢 26</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 5</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **5** | 100 | 06 Dec 2026 | <a href="../../data/contributors/MF.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Contributors</sub> <b>5</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 100 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/MF.json">JSON</a>
 
 </div>
 

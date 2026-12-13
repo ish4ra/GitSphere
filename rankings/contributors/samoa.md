@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../samoa.md">⭐<br>Repositories<br><sub>🟡 38</sub></a> | <a href="../developers/samoa.md">👥<br>Developers<br><sub>🟡 45</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 18</sub> |
+| <a href="../samoa.md">⭐<br><sub>Repositories</sub><br><sub>🟡 38</sub></a> | <a href="../developers/samoa.md">👥<br><sub>Developers</sub><br><sub>🟡 45</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 18</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 2.5k | 05 Dec 2026 | <a href="../../data/contributors/WS.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>18</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 2.5k &nbsp;·&nbsp; <sub>Oldest verification</sub> 05 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/WS.json">JSON</a>
 
 </div>
 

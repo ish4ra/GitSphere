@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 270</sub> | <a href="../contributors/benin.md">🔥<br>Contributors<br><sub>🟡 46</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 270</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 46</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **270** | 11k | 07 Dec 2026 | <a href="../../data/developers/BJ.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Developers</sub> <b>270</b> &nbsp;·&nbsp; <sub>Total followers</sub> 11k &nbsp;·&nbsp; <sub>Oldest verification</sub> 07 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/BJ.json">JSON</a>
 
 </div>
 

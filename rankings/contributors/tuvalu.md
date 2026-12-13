@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../tuvalu.md">⭐<br>Repositories<br><sub>🟡 22</sub></a> | <a href="../developers/tuvalu.md">👥<br>Developers<br><sub>🟢 25</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 7</sub> |
+| <a href="../tuvalu.md">⭐<br><sub>Repositories</sub><br><sub>🟡 22</sub></a> | <a href="../developers/tuvalu.md">👥<br><sub>Developers</sub><br><sub>🟢 25</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 7</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **7** | 113 | 08 Dec 2026 | <a href="../../data/contributors/TV.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Contributors</sub> <b>7</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 113 &nbsp;·&nbsp; <sub>Oldest verification</sub> 08 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/TV.json">JSON</a>
 
 </div>
 

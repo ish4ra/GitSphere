@@ -80,18 +80,18 @@ function summaryTable(ranking, published) {
   const total = ranking.entries.reduce((sum, entry) => sum + metric.of(entry), 0);
   const columns = [
     ['Status', statusText(ranking.status)],
-    [capitalize(meta.noun), `**${formatNumber(ranking.entries.length)}**`],
+    [capitalize(meta.noun), `<b>${formatNumber(ranking.entries.length)}</b>`],
     [`Total ${metric.label.toLowerCase()}`, ranking.entries.length ? `${ranking.mode === 'repositories' ? '★ ' : ''}${compactNumber(total)}` : '—'],
     ...(ranking.mode === 'repositories' ? [['Top language', escapeHtml(topLanguage(ranking.entries) || '—')]] : []),
     ['Oldest verification', published.verifiedOn ? formatDate(published.verifiedOn) : '—'],
     ['Data', `<a href="${published.dataLink}">JSON</a>`],
   ];
+  // A wrapping line of label/value pairs rather than a table, so it never
+  // needs horizontal scrolling on narrow screens.
   return [
     '<div align="center">',
     '',
-    `| ${columns.map(([label]) => label).join(' | ')} |`,
-    `| ${columns.map(() => ':---:').join(' | ')} |`,
-    `| ${columns.map(([, value]) => value).join(' | ')} |`,
+    columns.map(([label, value]) => `<sub>${label}</sub> ${value.replace(/^\*\*(.*)\*\*$/, '<b>$1</b>')}`).join(' &nbsp;·&nbsp; '),
     '',
     ...(ranking.coverage.legacyEntriesPendingRevalidation
       ? [`> **Not yet re-verified.** ${formatNumber(ranking.coverage.legacyEntriesPendingRevalidation)} of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.`, '']

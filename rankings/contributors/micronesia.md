@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../micronesia.md">⭐<br>Repositories<br><sub>🟡 20</sub></a> | <a href="../developers/micronesia.md">👥<br>Developers<br><sub>🟡 27</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 6</sub> |
+| <a href="../micronesia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 20</sub></a> | <a href="../developers/micronesia.md">👥<br><sub>Developers</sub><br><sub>🟡 27</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 6</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 7.4k | 05 Dec 2026 | <a href="../../data/contributors/FM.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>6</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 7.4k &nbsp;·&nbsp; <sub>Oldest verification</sub> 05 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/FM.json">JSON</a>
 
 </div>
 

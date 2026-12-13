@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 21</sub> | <a href="./developers/eritrea.md">👥<br>Developers<br><sub>🟡 27</sub></a> | <a href="./contributors/eritrea.md">🔥<br>Contributors<br><sub>🟡 6</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 21</sub> | <a href="./developers/eritrea.md">👥<br><sub>Developers</sub><br><sub>🟡 27</sub></a> | <a href="./contributors/eritrea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 6</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | ★ 8 | Python | 13 Dec 2026 | <a href="../data/ER.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>21</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 8 &nbsp;·&nbsp; <sub>Top language</sub> Python &nbsp;·&nbsp; <sub>Oldest verification</sub> 13 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/ER.json">JSON</a>
 
 > **Not yet re-verified.** 17 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

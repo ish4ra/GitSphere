@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 57</sub> | <a href="./developers/equatorial-guinea.md">👥<br>Developers<br><sub>🟡 88</sub></a> | <a href="./contributors/equatorial-guinea.md">🔥<br>Contributors<br><sub>🟡 42</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 57</sub> | <a href="./developers/equatorial-guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 88</sub></a> | <a href="./contributors/equatorial-guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 42</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **57** | ★ 617 | HTML | 10 Dec 2026 | <a href="../data/GQ.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>57</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 617 &nbsp;·&nbsp; <sub>Top language</sub> HTML &nbsp;·&nbsp; <sub>Oldest verification</sub> 10 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/GQ.json">JSON</a>
 
 > **Not yet re-verified.** 20 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

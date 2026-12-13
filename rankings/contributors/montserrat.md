@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../montserrat.md">⭐<br>Repositories<br><sub>🟡 68</sub></a> | <a href="../developers/montserrat.md">👥<br>Developers<br><sub>🟢 20</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 4</sub> |
+| <a href="../montserrat.md">⭐<br><sub>Repositories</sub><br><sub>🟡 68</sub></a> | <a href="../developers/montserrat.md">👥<br><sub>Developers</sub><br><sub>🟢 20</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 4</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 69 | 06 Dec 2026 | <a href="../../data/contributors/MS.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>4</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 69 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/MS.json">JSON</a>
 
 </div>
 

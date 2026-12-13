@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../greenland.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 172</sub> | <a href="../contributors/greenland.md">🔥<br>Contributors<br><sub>🟡 49</sub></a> |
+| <a href="../greenland.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 172</sub> | <a href="../contributors/greenland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 49</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **172** | 3.9k | 06 Dec 2026 | <a href="../../data/developers/GL.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Developers</sub> <b>172</b> &nbsp;·&nbsp; <sub>Total followers</sub> 3.9k &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/GL.json">JSON</a>
 
 </div>
 

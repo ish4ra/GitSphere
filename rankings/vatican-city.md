@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 58</sub> | <a href="./developers/vatican-city.md">👥<br>Developers<br><sub>🟢 100</sub></a> | <a href="./contributors/vatican-city.md">🔥<br>Contributors<br><sub>🟢 42</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 58</sub> | <a href="./developers/vatican-city.md">👥<br><sub>Developers</sub><br><sub>🟢 100</sub></a> | <a href="./contributors/vatican-city.md">🔥<br><sub>Contributors</sub><br><sub>🟢 42</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **58** | ★ 344 | Python | 12 Dec 2026 | <a href="../data/VA.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>58</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 344 &nbsp;·&nbsp; <sub>Top language</sub> Python &nbsp;·&nbsp; <sub>Oldest verification</sub> 12 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/VA.json">JSON</a>
 
 > **Not yet re-verified.** 35 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

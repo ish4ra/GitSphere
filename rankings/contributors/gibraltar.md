@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../gibraltar.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/gibraltar.md">👥<br>Developers<br><sub>🟢 272</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 64</sub> |
+| <a href="../gibraltar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gibraltar.md">👥<br><sub>Developers</sub><br><sub>🟢 272</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 64</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **64** | 18k | 25 Nov 2026 | <a href="../../data/contributors/GI.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>64</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 18k &nbsp;·&nbsp; <sub>Oldest verification</sub> 25 Nov 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/GI.json">JSON</a>
 
 </div>
 

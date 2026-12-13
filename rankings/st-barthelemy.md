@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 4</sub> | <a href="./developers/st-barthelemy.md">👥<br>Developers<br><sub>🟢 15</sub></a> | <a href="./contributors/st-barthelemy.md">🔥<br>Contributors<br><sub>🟢 7</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 4</sub> | <a href="./developers/st-barthelemy.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/st-barthelemy.md">🔥<br><sub>Contributors</sub><br><sub>🟢 7</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | ★ 0 | Python | — | <a href="../data/BL.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>4</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 0 &nbsp;·&nbsp; <sub>Top language</sub> Python &nbsp;·&nbsp; <sub>Oldest verification</sub> — &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/BL.json">JSON</a>
 
 > **Not yet re-verified.** 4 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

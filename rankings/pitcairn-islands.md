@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 5</sub> | <a href="./developers/pitcairn-islands.md">👥<br>Developers<br><sub>🟢 16</sub></a> | <a href="./contributors/pitcairn-islands.md">🔥<br>Contributors<br><sub>🟢 2</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 5</sub> | <a href="./developers/pitcairn-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 16</sub></a> | <a href="./contributors/pitcairn-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 2</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **5** | ★ 2 | Jupyter Notebook | 13 Dec 2026 | <a href="../data/PN.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>5</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 2 &nbsp;·&nbsp; <sub>Top language</sub> Jupyter Notebook &nbsp;·&nbsp; <sub>Oldest verification</sub> 13 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/PN.json">JSON</a>
 
 > **Not yet re-verified.** 4 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

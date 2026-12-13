@@ -10,7 +10,7 @@
 
 <sub><b>Sort by</b></sub>
 
-| <a href="./countries-by-stars.md">★<br>Stars</a> | <a href="./countries-by-followers.md">👥<br>Followers</a> | 🔥<br><b>Contributions</b> |
+| <a href="./countries-by-stars.md">★<br><sub>Stars</sub></a> | <a href="./countries-by-followers.md">👥<br><sub>Followers</sub></a> | 🔥<br><sub><b>Contributions</b></sub> |
 | :---: | :---: | :---: |
 
 </div>

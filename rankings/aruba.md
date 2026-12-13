@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 96</sub> | <a href="./developers/aruba.md">👥<br>Developers<br><sub>🟢 156</sub></a> | <a href="./contributors/aruba.md">🔥<br>Contributors<br><sub>🟢 52</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 96</sub> | <a href="./developers/aruba.md">👥<br><sub>Developers</sub><br><sub>🟢 156</sub></a> | <a href="./contributors/aruba.md">🔥<br><sub>Contributors</sub><br><sub>🟢 52</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **96** | ★ 285 | JavaScript | 12 Dec 2026 | <a href="../data/AW.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>96</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 285 &nbsp;·&nbsp; <sub>Top language</sub> JavaScript &nbsp;·&nbsp; <sub>Oldest verification</sub> 12 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/AW.json">JSON</a>
 
 </div>
 

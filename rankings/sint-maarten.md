@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 23</sub> | <a href="./developers/sint-maarten.md">👥<br>Developers<br><sub>🟢 27</sub></a> | <a href="./contributors/sint-maarten.md">🔥<br>Contributors<br><sub>🟢 5</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 23</sub> | <a href="./developers/sint-maarten.md">👥<br><sub>Developers</sub><br><sub>🟢 27</sub></a> | <a href="./contributors/sint-maarten.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | ★ 15 | PHP | 13 Dec 2026 | <a href="../data/SX.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>23</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 15 &nbsp;·&nbsp; <sub>Top language</sub> PHP &nbsp;·&nbsp; <sub>Oldest verification</sub> 13 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/SX.json">JSON</a>
 
 > **Not yet re-verified.** 19 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

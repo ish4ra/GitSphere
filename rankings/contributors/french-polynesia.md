@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../french-polynesia.md">⭐<br>Repositories<br><sub>🟡 88</sub></a> | <a href="../developers/french-polynesia.md">👥<br>Developers<br><sub>🟡 144</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 51</sub> |
+| <a href="../french-polynesia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 88</sub></a> | <a href="../developers/french-polynesia.md">👥<br><sub>Developers</sub><br><sub>🟡 144</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 51</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **51** | 9.9k | 26 Nov 2026 | <a href="../../data/contributors/PF.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>51</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 9.9k &nbsp;·&nbsp; <sub>Oldest verification</sub> 26 Nov 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/PF.json">JSON</a>
 
 </div>
 

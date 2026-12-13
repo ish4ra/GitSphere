@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../western-sahara.md">⭐<br>Repositories<br><sub>🟡 20</sub></a> | <a href="../developers/western-sahara.md">👥<br>Developers<br><sub>🟡 22</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 4</sub> |
+| <a href="../western-sahara.md">⭐<br><sub>Repositories</sub><br><sub>🟡 20</sub></a> | <a href="../developers/western-sahara.md">👥<br><sub>Developers</sub><br><sub>🟡 22</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 4</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **4** | 862 | 07 Dec 2026 | <a href="../../data/contributors/EH.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>4</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 862 &nbsp;·&nbsp; <sub>Oldest verification</sub> 07 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/EH.json">JSON</a>
 
 </div>
 

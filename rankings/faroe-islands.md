@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 99</sub> | <a href="./developers/faroe-islands.md">👥<br>Developers<br><sub>🟡 120</sub></a> | <a href="./contributors/faroe-islands.md">🔥<br>Contributors<br><sub>🟡 55</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 99</sub> | <a href="./developers/faroe-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 120</sub></a> | <a href="./contributors/faroe-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 55</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **99** | ★ 691 | JavaScript | 10 Dec 2026 | <a href="../data/FO.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>99</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 691 &nbsp;·&nbsp; <sub>Top language</sub> JavaScript &nbsp;·&nbsp; <sub>Oldest verification</sub> 10 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/FO.json">JSON</a>
 
 > **Not yet re-verified.** 55 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

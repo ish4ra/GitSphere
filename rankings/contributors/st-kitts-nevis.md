@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-kitts-nevis.md">⭐<br>Repositories<br><sub>🟡 86</sub></a> | <a href="../developers/st-kitts-nevis.md">👥<br>Developers<br><sub>🟡 58</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 18</sub> |
+| <a href="../st-kitts-nevis.md">⭐<br><sub>Repositories</sub><br><sub>🟡 86</sub></a> | <a href="../developers/st-kitts-nevis.md">👥<br><sub>Developers</sub><br><sub>🟡 58</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 18</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 1.3k | 05 Dec 2026 | <a href="../../data/contributors/KN.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>18</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 1.3k &nbsp;·&nbsp; <sub>Oldest verification</sub> 05 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/KN.json">JSON</a>
 
 </div>
 

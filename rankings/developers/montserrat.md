@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../montserrat.md">⭐<br>Repositories<br><sub>🟡 68</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 20</sub> | <a href="../contributors/montserrat.md">🔥<br>Contributors<br><sub>🟡 4</sub></a> |
+| <a href="../montserrat.md">⭐<br><sub>Repositories</sub><br><sub>🟡 68</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 20</sub> | <a href="../contributors/montserrat.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **20** | 48 | 13 Dec 2026 | <a href="../../data/developers/MS.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Developers</sub> <b>20</b> &nbsp;·&nbsp; <sub>Total followers</sub> 48 &nbsp;·&nbsp; <sub>Oldest verification</sub> 13 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/MS.json">JSON</a>
 
 </div>
 

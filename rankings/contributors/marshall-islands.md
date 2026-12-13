@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../marshall-islands.md">⭐<br>Repositories<br><sub>🟡 83</sub></a> | <a href="../developers/marshall-islands.md">👥<br>Developers<br><sub>🟡 39</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 8</sub> |
+| <a href="../marshall-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 83</sub></a> | <a href="../developers/marshall-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 39</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 8</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | 2.0k | 06 Dec 2026 | <a href="../../data/contributors/MH.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>8</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 2.0k &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/MH.json">JSON</a>
 
 </div>
 

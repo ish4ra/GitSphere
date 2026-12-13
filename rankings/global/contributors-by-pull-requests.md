@@ -10,7 +10,7 @@ Ranked contributors with the most public pull requests in the rolling 12-month w
 
 <sub><b>Sort by</b></sub>
 
-| <a href="./contributors.md">🔥<br>Contributions</a> | 🔀<br><b>Pull requests</b> | <a href="./contributors-by-reviews.md">👀<br>Code reviews</a> |
+| <a href="./contributors.md">🔥<br><sub>Contributions</sub></a> | 🔀<br><sub><b>Pull requests</b></sub> | <a href="./contributors-by-reviews.md">👀<br><sub>Code reviews</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

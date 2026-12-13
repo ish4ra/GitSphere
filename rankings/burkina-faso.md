@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 24</sub> | <a href="./developers/burkina-faso.md">👥<br>Developers<br><sub>🟡 713</sub></a> | <a href="./contributors/burkina-faso.md">🔥<br>Contributors<br><sub>🟡 162</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 24</sub> | <a href="./developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 713</sub></a> | <a href="./contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | ★ 2.5k | Lua | 11 Dec 2026 | <a href="../data/BF.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>24</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 2.5k &nbsp;·&nbsp; <sub>Top language</sub> Lua &nbsp;·&nbsp; <sub>Oldest verification</sub> 11 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/BF.json">JSON</a>
 
 > **Not yet re-verified.** 14 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

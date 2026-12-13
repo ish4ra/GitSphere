@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../vatican-city.md">⭐<br>Repositories<br><sub>🟡 58</sub></a> | <a href="../developers/vatican-city.md">👥<br>Developers<br><sub>🟢 100</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 42</sub> |
+| <a href="../vatican-city.md">⭐<br><sub>Repositories</sub><br><sub>🟡 58</sub></a> | <a href="../developers/vatican-city.md">👥<br><sub>Developers</sub><br><sub>🟢 100</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 42</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **42** | 2.6k | 05 Dec 2026 | <a href="../../data/contributors/VA.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Contributors</sub> <b>42</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 2.6k &nbsp;·&nbsp; <sub>Oldest verification</sub> 05 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/VA.json">JSON</a>
 
 </div>
 

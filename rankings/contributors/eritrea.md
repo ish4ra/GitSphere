@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../eritrea.md">⭐<br>Repositories<br><sub>🟡 21</sub></a> | <a href="../developers/eritrea.md">👥<br>Developers<br><sub>🟡 27</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 6</sub> |
+| <a href="../eritrea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 21</sub></a> | <a href="../developers/eritrea.md">👥<br><sub>Developers</sub><br><sub>🟡 27</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 6</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **6** | 187 | 06 Dec 2026 | <a href="../../data/contributors/ER.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>6</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 187 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/ER.json">JSON</a>
 
 </div>
 

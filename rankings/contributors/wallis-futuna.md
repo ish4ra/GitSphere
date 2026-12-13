@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../wallis-futuna.md">⭐<br>Repositories<br><sub>🟡 8</sub></a> | <a href="../developers/wallis-futuna.md">👥<br>Developers<br><sub>🟢 9</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 1</sub> |
+| <a href="../wallis-futuna.md">⭐<br><sub>Repositories</sub><br><sub>🟡 8</sub></a> | <a href="../developers/wallis-futuna.md">👥<br><sub>Developers</sub><br><sub>🟢 9</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 1</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **1** | 8 | 06 Dec 2026 | <a href="../../data/contributors/WF.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Contributors</sub> <b>1</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 8 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/WF.json">JSON</a>
 
 </div>
 

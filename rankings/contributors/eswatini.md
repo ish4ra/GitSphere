@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../eswatini.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/eswatini.md">👥<br>Developers<br><sub>🟡 363</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 99</sub> |
+| <a href="../eswatini.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/eswatini.md">👥<br><sub>Developers</sub><br><sub>🟡 363</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 99</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **99** | 9.2k | 25 Nov 2026 | <a href="../../data/contributors/SZ.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>99</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 9.2k &nbsp;·&nbsp; <sub>Oldest verification</sub> 25 Nov 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/SZ.json">JSON</a>
 
 </div>
 

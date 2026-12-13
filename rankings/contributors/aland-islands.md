@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../aland-islands.md">⭐<br>Repositories<br><sub>🟡 64</sub></a> | <a href="../developers/aland-islands.md">👥<br>Developers<br><sub>🟡 136</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 56</sub> |
+| <a href="../aland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 64</sub></a> | <a href="../developers/aland-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 136</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 56</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **56** | 15k | 04 Dec 2026 | <a href="../../data/contributors/AX.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>56</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 15k &nbsp;·&nbsp; <sub>Oldest verification</sub> 04 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/AX.json">JSON</a>
 
 </div>
 

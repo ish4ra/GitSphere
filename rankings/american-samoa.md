@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 67</sub> | <a href="./developers/american-samoa.md">👥<br>Developers<br><sub>🟡 29</sub></a> | <a href="./contributors/american-samoa.md">🔥<br>Contributors<br><sub>🟡 13</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 67</sub> | <a href="./developers/american-samoa.md">👥<br><sub>Developers</sub><br><sub>🟡 29</sub></a> | <a href="./contributors/american-samoa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 13</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **67** | ★ 40k | TypeScript | 10 Dec 2026 | <a href="../data/AS.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>67</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 40k &nbsp;·&nbsp; <sub>Top language</sub> TypeScript &nbsp;·&nbsp; <sub>Oldest verification</sub> 10 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/AS.json">JSON</a>
 
 </div>
 

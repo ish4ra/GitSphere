@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 86</sub> | <a href="./developers/christmas-island.md">👥<br>Developers<br><sub>🟢 67</sub></a> | <a href="./contributors/christmas-island.md">🔥<br>Contributors<br><sub>🟢 18</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 86</sub> | <a href="./developers/christmas-island.md">👥<br><sub>Developers</sub><br><sub>🟢 67</sub></a> | <a href="./contributors/christmas-island.md">🔥<br><sub>Contributors</sub><br><sub>🟢 18</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **86** | ★ 2.7k | Kotlin | 10 Dec 2026 | <a href="../data/CX.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>86</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 2.7k &nbsp;·&nbsp; <sub>Top language</sub> Kotlin &nbsp;·&nbsp; <sub>Oldest verification</sub> 10 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/CX.json">JSON</a>
 
 > **Not yet re-verified.** 49 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

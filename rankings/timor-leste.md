@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 16</sub> | <a href="./developers/timor-leste.md">👥<br>Developers<br><sub>🟡 216</sub></a> | <a href="./contributors/timor-leste.md">🔥<br>Contributors<br><sub>🟡 65</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 16</sub> | <a href="./developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟡 216</sub></a> | <a href="./contributors/timor-leste.md">🔥<br><sub>Contributors</sub><br><sub>🟡 65</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | ★ 273 | Python | 10 Dec 2026 | <a href="../data/TL.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>16</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 273 &nbsp;·&nbsp; <sub>Top language</sub> Python &nbsp;·&nbsp; <sub>Oldest verification</sub> 10 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/TL.json">JSON</a>
 
 > **Not yet re-verified.** 12 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

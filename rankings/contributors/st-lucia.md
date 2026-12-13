@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-lucia.md">⭐<br>Repositories<br><sub>🟡 54</sub></a> | <a href="../developers/st-lucia.md">👥<br>Developers<br><sub>🟡 206</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 66</sub> |
+| <a href="../st-lucia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 54</sub></a> | <a href="../developers/st-lucia.md">👥<br><sub>Developers</sub><br><sub>🟡 206</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 66</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **66** | 11k | 26 Nov 2026 | <a href="../../data/contributors/LC.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>66</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 11k &nbsp;·&nbsp; <sub>Oldest verification</sub> 26 Nov 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/LC.json">JSON</a>
 
 </div>
 

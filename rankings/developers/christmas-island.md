@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../christmas-island.md">⭐<br>Repositories<br><sub>🟡 86</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 67</sub> | <a href="../contributors/christmas-island.md">🔥<br>Contributors<br><sub>🟢 18</sub></a> |
+| <a href="../christmas-island.md">⭐<br><sub>Repositories</sub><br><sub>🟡 86</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 67</sub> | <a href="../contributors/christmas-island.md">🔥<br><sub>Contributors</sub><br><sub>🟢 18</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **67** | 258 | 06 Dec 2026 | <a href="../../data/developers/CX.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Developers</sub> <b>67</b> &nbsp;·&nbsp; <sub>Total followers</sub> 258 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/CX.json">JSON</a>
 
 </div>
 

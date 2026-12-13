@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 43</sub> | <a href="./developers/comoros.md">👥<br>Developers<br><sub>🟡 53</sub></a> | <a href="./contributors/comoros.md">🔥<br>Contributors<br><sub>🟡 24</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 43</sub> | <a href="./developers/comoros.md">👥<br><sub>Developers</sub><br><sub>🟡 53</sub></a> | <a href="./contributors/comoros.md">🔥<br><sub>Contributors</sub><br><sub>🟡 24</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **43** | ★ 16 | JavaScript | 13 Dec 2026 | <a href="../data/KM.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>43</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 16 &nbsp;·&nbsp; <sub>Top language</sub> JavaScript &nbsp;·&nbsp; <sub>Oldest verification</sub> 13 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/KM.json">JSON</a>
 
 > **Not yet re-verified.** 35 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../svalbard-jan-mayen.md">⭐<br>Repositories<br><sub>🟡 32</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 61</sub> | <a href="../contributors/svalbard-jan-mayen.md">🔥<br>Contributors<br><sub>🟢 27</sub></a> |
+| <a href="../svalbard-jan-mayen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 32</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 61</sub> | <a href="../contributors/svalbard-jan-mayen.md">🔥<br><sub>Contributors</sub><br><sub>🟢 27</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **61** | 364 | 06 Dec 2026 | <a href="../../data/developers/SJ.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Developers</sub> <b>61</b> &nbsp;·&nbsp; <sub>Total followers</sub> 364 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/SJ.json">JSON</a>
 
 </div>
 

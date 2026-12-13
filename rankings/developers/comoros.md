@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../comoros.md">⭐<br>Repositories<br><sub>🟡 43</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 53</sub> | <a href="../contributors/comoros.md">🔥<br>Contributors<br><sub>🟡 24</sub></a> |
+| <a href="../comoros.md">⭐<br><sub>Repositories</sub><br><sub>🟡 43</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 53</sub> | <a href="../contributors/comoros.md">🔥<br><sub>Contributors</sub><br><sub>🟡 24</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **53** | 35 | 06 Dec 2026 | <a href="../../data/developers/KM.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Developers</sub> <b>53</b> &nbsp;·&nbsp; <sub>Total followers</sub> 35 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/KM.json">JSON</a>
 
 </div>
 

@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 18</sub> | <a href="./developers/british-indian-ocean-territory.md">👥<br>Developers<br><sub>🟢 8</sub></a> | <a href="./contributors/british-indian-ocean-territory.md">🔥<br>Contributors<br><sub>🟢 2</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 18</sub> | <a href="./developers/british-indian-ocean-territory.md">👥<br><sub>Developers</sub><br><sub>🟢 8</sub></a> | <a href="./contributors/british-indian-ocean-territory.md">🔥<br><sub>Contributors</sub><br><sub>🟢 2</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | ★ 269 | Java | 10 Dec 2026 | <a href="../data/IO.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>18</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 269 &nbsp;·&nbsp; <sub>Top language</sub> Java &nbsp;·&nbsp; <sub>Oldest verification</sub> 10 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/IO.json">JSON</a>
 
 > **Not yet re-verified.** 12 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

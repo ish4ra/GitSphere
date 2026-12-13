@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../heard-mcdonald-islands.md">⭐<br>Repositories<br><sub>🟡 27</sub></a> | <a href="../developers/heard-mcdonald-islands.md">👥<br>Developers<br><sub>🟢 13</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 8</sub> |
+| <a href="../heard-mcdonald-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 27</sub></a> | <a href="../developers/heard-mcdonald-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 13</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 8</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **8** | 496 | 06 Dec 2026 | <a href="../../data/contributors/HM.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Contributors</sub> <b>8</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 496 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/HM.json">JSON</a>
 
 </div>
 

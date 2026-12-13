@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../st-helena.md">⭐<br>Repositories<br><sub>🟡 15</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 37</sub> | <a href="../contributors/st-helena.md">🔥<br>Contributors<br><sub>🟡 13</sub></a> |
+| <a href="../st-helena.md">⭐<br><sub>Repositories</sub><br><sub>🟡 15</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 37</sub> | <a href="../contributors/st-helena.md">🔥<br><sub>Contributors</sub><br><sub>🟡 13</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **37** | 97 | 08 Dec 2026 | <a href="../../data/developers/SH.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Developers</sub> <b>37</b> &nbsp;·&nbsp; <sub>Total followers</sub> 97 &nbsp;·&nbsp; <sub>Oldest verification</sub> 08 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/SH.json">JSON</a>
 
 </div>
 

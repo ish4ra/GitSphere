@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../anguilla.md">⭐<br>Repositories<br><sub>🟡 24</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 25</sub> | <a href="../contributors/anguilla.md">🔥<br>Contributors<br><sub>🟢 10</sub></a> |
+| <a href="../anguilla.md">⭐<br><sub>Repositories</sub><br><sub>🟡 24</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 25</sub> | <a href="../contributors/anguilla.md">🔥<br><sub>Contributors</sub><br><sub>🟢 10</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **25** | 32 | 06 Dec 2026 | <a href="../../data/developers/AI.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Developers</sub> <b>25</b> &nbsp;·&nbsp; <sub>Total followers</sub> 32 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/AI.json">JSON</a>
 
 </div>
 

@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 24</sub> | <a href="./developers/anguilla.md">👥<br>Developers<br><sub>🟢 25</sub></a> | <a href="./contributors/anguilla.md">🔥<br>Contributors<br><sub>🟢 10</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 24</sub> | <a href="./developers/anguilla.md">👥<br><sub>Developers</sub><br><sub>🟢 25</sub></a> | <a href="./contributors/anguilla.md">🔥<br><sub>Contributors</sub><br><sub>🟢 10</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | ★ 43 | Python | 13 Dec 2026 | <a href="../data/AI.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>24</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 43 &nbsp;·&nbsp; <sub>Top language</sub> Python &nbsp;·&nbsp; <sub>Oldest verification</sub> 13 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/AI.json">JSON</a>
 
 </div>
 

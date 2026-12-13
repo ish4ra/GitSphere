@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../sao-tome-principe.md">⭐<br>Repositories<br><sub>🟡 18</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 21</sub> | <a href="../contributors/sao-tome-principe.md">🔥<br>Contributors<br><sub>🟡 7</sub></a> |
+| <a href="../sao-tome-principe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 18</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 21</sub> | <a href="../contributors/sao-tome-principe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 7</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 135 | 08 Dec 2026 | <a href="../../data/developers/ST.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Developers</sub> <b>21</b> &nbsp;·&nbsp; <sub>Total followers</sub> 135 &nbsp;·&nbsp; <sub>Oldest verification</sub> 08 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/ST.json">JSON</a>
 
 </div>
 

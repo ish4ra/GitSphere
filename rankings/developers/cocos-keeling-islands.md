@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../cocos-keeling-islands.md">⭐<br>Repositories<br><sub>🟡 7</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 3</sub> | <a href="../contributors/cocos-keeling-islands.md">🔥<br>Contributors<br><sub>🟢 1</sub></a> |
+| <a href="../cocos-keeling-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 7</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 3</sub> | <a href="../contributors/cocos-keeling-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 1</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **3** | 147 | 06 Dec 2026 | <a href="../../data/developers/CC.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Developers</sub> <b>3</b> &nbsp;·&nbsp; <sub>Total followers</sub> 147 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/CC.json">JSON</a>
 
 </div>
 

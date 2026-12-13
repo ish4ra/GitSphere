@@ -6,7 +6,7 @@
 
 Discover GitHub users ranked by public contribution activity.
 
-| <a href="../README.md">⭐<br>Repositories</a> | <a href="../developers/README.md">👥<br>Developers</a> | 🔥<br><b>Contributors</b> |
+| <a href="../README.md">⭐<br><sub>Repositories</sub></a> | <a href="../developers/README.md">👥<br><sub>Developers</sub></a> | 🔥<br><sub><b>Contributors</b></sub> |
 | :---: | :---: | :---: |
 
 **250** countries and territories · **24,761** contributors ranked

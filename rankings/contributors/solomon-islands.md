@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../solomon-islands.md">⭐<br>Repositories<br><sub>🟡 49</sub></a> | <a href="../developers/solomon-islands.md">👥<br>Developers<br><sub>🟡 78</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 25</sub> |
+| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 49</sub></a> | <a href="../developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 78</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 25</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Total contributions | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 1.3k | 04 Dec 2026 | <a href="../../data/contributors/SB.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Contributors</sub> <b>25</b> &nbsp;·&nbsp; <sub>Total contributions</sub> 1.3k &nbsp;·&nbsp; <sub>Oldest verification</sub> 04 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/contributors/SB.json">JSON</a>
 
 </div>
 

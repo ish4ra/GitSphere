@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominica.md">⭐<br>Repositories<br><sub>🟡 63</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 91</sub> | <a href="../contributors/dominica.md">🔥<br>Contributors<br><sub>🟢 38</sub></a> |
+| <a href="../dominica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 63</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 91</sub> | <a href="../contributors/dominica.md">🔥<br><sub>Contributors</sub><br><sub>🟢 38</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **91** | 88 | 06 Dec 2026 | <a href="../../data/developers/DM.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Developers</sub> <b>91</b> &nbsp;·&nbsp; <sub>Total followers</sub> 88 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/DM.json">JSON</a>
 
 </div>
 

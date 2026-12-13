@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 43</sub> | <a href="./developers/tonga.md">👥<br>Developers<br><sub>🟡 115</sub></a> | <a href="./contributors/tonga.md">🔥<br>Contributors<br><sub>🟡 38</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 43</sub> | <a href="./developers/tonga.md">👥<br><sub>Developers</sub><br><sub>🟡 115</sub></a> | <a href="./contributors/tonga.md">🔥<br><sub>Contributors</sub><br><sub>🟡 38</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **43** | ★ 1.1k | Python | 11 Dec 2026 | <a href="../data/TO.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>43</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 1.1k &nbsp;·&nbsp; <sub>Top language</sub> Python &nbsp;·&nbsp; <sub>Oldest verification</sub> 11 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/TO.json">JSON</a>
 
 > **Not yet re-verified.** 33 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

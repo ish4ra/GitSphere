@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 19</sub> | <a href="./developers/northern-mariana-islands.md">👥<br>Developers<br><sub>🟢 18</sub></a> | <a href="./contributors/northern-mariana-islands.md">🔥<br>Contributors<br><sub>🟢 5</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 19</sub> | <a href="./developers/northern-mariana-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 18</sub></a> | <a href="./contributors/northern-mariana-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | ★ 17 | HTML | 13 Dec 2026 | <a href="../data/MP.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>19</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 17 &nbsp;·&nbsp; <sub>Top language</sub> HTML &nbsp;·&nbsp; <sub>Oldest verification</sub> 13 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/MP.json">JSON</a>
 
 > **Not yet re-verified.** 11 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

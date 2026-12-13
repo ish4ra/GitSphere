@@ -6,16 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../vatican-city.md">⭐<br>Repositories<br><sub>🟡 58</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 100</sub> | <a href="../contributors/vatican-city.md">🔥<br>Contributors<br><sub>🟢 42</sub></a> |
+| <a href="../vatican-city.md">⭐<br><sub>Repositories</sub><br><sub>🟡 58</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 100</sub> | <a href="../contributors/vatican-city.md">🔥<br><sub>Contributors</sub><br><sub>🟢 42</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Total followers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 330 | 06 Dec 2026 | <a href="../../data/developers/VA.json">JSON</a> |
+<sub>Status</sub> 🟢 Published &nbsp;·&nbsp; <sub>Developers</sub> <b>100</b> &nbsp;·&nbsp; <sub>Total followers</sub> 330 &nbsp;·&nbsp; <sub>Oldest verification</sub> 06 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../../data/developers/VA.json">JSON</a>
 
 </div>
 

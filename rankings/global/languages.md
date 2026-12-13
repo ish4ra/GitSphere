@@ -10,7 +10,7 @@ Every ranked repository grouped by its primary language.
 
 <sub><b>Sort by</b></sub>
 
-| <a href="./repositories.md">★<br>Stars</a> | <a href="./repositories-by-forks.md">🍴<br>Forks</a> | 🧩<br><b>Languages</b> |
+| <a href="./repositories.md">★<br><sub>Stars</sub></a> | <a href="./repositories-by-forks.md">🍴<br><sub>Forks</sub></a> | 🧩<br><sub><b>Languages</b></sub> |
 | :---: | :---: | :---: |
 
 </div>

@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 32</sub> | <a href="./developers/svalbard-jan-mayen.md">👥<br>Developers<br><sub>🟢 61</sub></a> | <a href="./contributors/svalbard-jan-mayen.md">🔥<br>Contributors<br><sub>🟢 27</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 32</sub> | <a href="./developers/svalbard-jan-mayen.md">👥<br><sub>Developers</sub><br><sub>🟢 61</sub></a> | <a href="./contributors/svalbard-jan-mayen.md">🔥<br><sub>Contributors</sub><br><sub>🟢 27</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | ★ 1.0k | Python | 10 Dec 2026 | <a href="../data/SJ.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>32</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 1.0k &nbsp;·&nbsp; <sub>Top language</sub> Python &nbsp;·&nbsp; <sub>Oldest verification</sub> 10 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/SJ.json">JSON</a>
 
 > **Not yet re-verified.** 16 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

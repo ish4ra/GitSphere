@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><b>Repositories</b><br><sub>🟡 64</sub> | <a href="./developers/aland-islands.md">👥<br>Developers<br><sub>🟡 136</sub></a> | <a href="./contributors/aland-islands.md">🔥<br>Contributors<br><sub>🟡 56</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 64</sub> | <a href="./developers/aland-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 136</sub></a> | <a href="./contributors/aland-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 56</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Total stars | Top language | Oldest verification | Data |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **64** | ★ 2.3k | Python | 10 Dec 2026 | <a href="../data/AX.json">JSON</a> |
+<sub>Status</sub> 🟡 Provisional &nbsp;·&nbsp; <sub>Repositories</sub> <b>64</b> &nbsp;·&nbsp; <sub>Total stars</sub> ★ 2.3k &nbsp;·&nbsp; <sub>Top language</sub> Python &nbsp;·&nbsp; <sub>Oldest verification</sub> 10 Dec 2026 &nbsp;·&nbsp; <sub>Data</sub> <a href="../data/AX.json">JSON</a>
 
 </div>
 
