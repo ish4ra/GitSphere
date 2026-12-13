@@ -18,19 +18,19 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>23 Nov 2025</b> to <b>23 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/HaoZeke"><img src="https://avatars.githubusercontent.com/u/4336207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaoZeke"><b>Rohit Goswami</b></a><br><sub>&#64;HaoZeke · 296 followers</sub></td>
-<td align="right"><b>49,630</b></td>
-<td align="right">44,084</td>
-<td align="right">4,892</td>
-<td align="right">228</td>
-<td align="right">382</td>
+<td><a href="https://github.com/HaoZeke"><img src="https://avatars.githubusercontent.com/u/4336207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaoZeke"><b>Rohit Goswami</b></a><br><sub>&#64;HaoZeke · 295 followers</sub></td>
+<td align="right"><b>72,950</b></td>
+<td align="right">65,677</td>
+<td align="right">6,614</td>
+<td align="right">221</td>
+<td align="right">400</td>
 </tr>
 <tr>
 <td align="right">2</td>
@@ -214,7 +214,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/YexuanXiao"><img src="https://avatars.githubusercontent.com/u/20025591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YexuanXiao"><b>Yexuan Xiao</b></a><br><sub>&#64;YexuanXiao · 118 followers</sub></td>
+<td><a href="https://github.com/YexuanXiao"><img src="https://avatars.githubusercontent.com/u/20025591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YexuanXiao"><b>Yexuan Xiao</b></a><br><sub>&#64;YexuanXiao · 120 followers</sub></td>
 <td align="right"><b>789</b></td>
 <td align="right">526</td>
 <td align="right">131</td>
@@ -718,15 +718,6 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/IcelandicCenterArtificialIntelligence"><img src="https://avatars.githubusercontent.com/u/170871719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IcelandicCenterArtificialIntelligence"><b>ICAI Icelandic Center for Artificial Intelligence</b></a><br><sub>&#64;IcelandicCenterArtificialIntelligence · 2 followers</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/gumeo"><img src="https://avatars.githubusercontent.com/u/10545006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gumeo"><b>Gumeo</b></a><br><sub>&#64;gumeo · 48 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">48</td>
@@ -735,7 +726,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/bensi94"><img src="https://avatars.githubusercontent.com/u/20007971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bensi94"><b>Benedikt Óskarsson</b></a><br><sub>&#64;bensi94 · 3 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">15</td>
@@ -744,7 +735,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Gamithra"><img src="https://avatars.githubusercontent.com/u/18244906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gamithra"><b>Gamithra Marga</b></a><br><sub>&#64;Gamithra · 81 followers</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">44</td>
@@ -753,13 +744,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/davidblurton"><img src="https://avatars.githubusercontent.com/u/1696979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidblurton"><b>David Blurton</b></a><br><sub>&#64;davidblurton · 56 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">40</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/IcelandicCenterArtificialIntelligence"><img src="https://avatars.githubusercontent.com/u/170871719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IcelandicCenterArtificialIntelligence"><b>ICAI Icelandic Center for Artificial Intelligence</b></a><br><sub>&#64;IcelandicCenterArtificialIntelligence · 2 followers</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">83</td>

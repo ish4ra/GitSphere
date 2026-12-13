@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/gh0stzk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gh0stzk/dotfiles"><b>gh0stzk/dotfiles</b></a><br><sub>BSPWM environment with 18 themes. With a theme selector to change on the fly.</sub></td>
-<td align="right"><b>4,807</b></td>
-<td align="right">319</td>
+<td align="right"><b>4,808</b></td>
+<td align="right">318</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 395 stars; 150 attributed candidates are tracked.
-- 150 multi-repository owners are queued for expansion.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/Islam-Raad-dev"><img src="https://avatars.githubusercontent.com/u/261770703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Islam-Raad-dev"><b>Islam Raad</b></a><br><sub>&#64;Islam-Raad-dev · 418 followers</sub></td>
+<td><a href="https://github.com/Islam-Raad-dev"><img src="https://avatars.githubusercontent.com/u/261770703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Islam-Raad-dev"><b>Islam Raad</b></a><br><sub>&#64;Islam-Raad-dev · 419 followers</sub></td>
 <td align="right"><b>5,433</b></td>
 <td align="right">5,400</td>
 <td align="right">5</td>
@@ -376,7 +376,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/RageOfKurd"><img src="https://avatars.githubusercontent.com/u/88142613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RageOfKurd"><b>Hevar</b></a><br><sub>&#64;RageOfKurd · 114 followers</sub></td>
+<td><a href="https://github.com/RageOfKurd"><img src="https://avatars.githubusercontent.com/u/88142613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RageOfKurd"><b>Hevar</b></a><br><sub>&#64;RageOfKurd · 113 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">26</td>
 <td align="right">0</td>
@@ -565,7 +565,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/omarnasser199789"><img src="https://avatars.githubusercontent.com/u/22509641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarnasser199789"><b>Omar Nasser</b></a><br><sub>&#64;omarnasser199789 · 227 followers</sub></td>
+<td><a href="https://github.com/omarnasser199789"><img src="https://avatars.githubusercontent.com/u/22509641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarnasser199789"><b>Omar Nasser</b></a><br><sub>&#64;omarnasser199789 · 226 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">11</td>
 <td align="right">0</td>
@@ -583,7 +583,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/MiranKm"><img src="https://avatars.githubusercontent.com/u/32594520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiranKm"><b>Miran Kamal</b></a><br><sub>&#64;MiranKm · 163 followers</sub></td>
+<td><a href="https://github.com/MiranKm"><img src="https://avatars.githubusercontent.com/u/32594520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiranKm"><b>Miran Kamal</b></a><br><sub>&#64;MiranKm · 162 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">11</td>
 <td align="right">0</td>
@@ -628,7 +628,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/wisammechano"><img src="https://avatars.githubusercontent.com/u/12988551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wisammechano"><b>Wisam Naji</b></a><br><sub>&#64;wisammechano · 102 followers</sub></td>
+<td><a href="https://github.com/wisammechano"><img src="https://avatars.githubusercontent.com/u/12988551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wisammechano"><b>Wisam Naji</b></a><br><sub>&#64;wisammechano · 101 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td align="right">0</td>
@@ -736,7 +736,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/devfalah"><img src="https://avatars.githubusercontent.com/u/68475489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devfalah"><b>Falah Hasan</b></a><br><sub>&#64;devfalah · 115 followers</sub></td>
+<td><a href="https://github.com/devfalah"><img src="https://avatars.githubusercontent.com/u/68475489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devfalah"><b>Falah Hasan</b></a><br><sub>&#64;devfalah · 114 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -970,7 +970,7 @@
 </tr>
 <tr>
 <td align="right">106</td>
-<td><a href="https://github.com/en-taha-saad"><img src="https://avatars.githubusercontent.com/u/59686887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/en-taha-saad"><b>Taha Saad</b></a><br><sub>&#64;en-taha-saad · 104 followers</sub></td>
+<td><a href="https://github.com/en-taha-saad"><img src="https://avatars.githubusercontent.com/u/59686887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/en-taha-saad"><b>Taha Saad</b></a><br><sub>&#64;en-taha-saad · 105 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1029,7 +1029,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 462 discovered developers (292 awaiting measurement).
+- **Measured:** 170 of 463 discovered developers (293 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 149 in round 2.

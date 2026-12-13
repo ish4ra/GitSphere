@@ -367,15 +367,6 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/EmenegildoMarques0"><img src="https://avatars.githubusercontent.com/u/161217126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmenegildoMarques0"><b>Emenegildo Marques</b></a><br><sub>&#64;EmenegildoMarques0 · 533 followers</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">59</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/julianasoba"><img src="https://avatars.githubusercontent.com/u/73260408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julianasoba"><b>Juliana Soba</b></a><br><sub>&#64;julianasoba · 95 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">54</td>
@@ -384,11 +375,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
-<td><a href="https://github.com/NzolaKiampava"><img src="https://avatars.githubusercontent.com/u/81561091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NzolaKiampava"><b>Nzola Kiampava</b></a><br><sub>&#64;NzolaKiampava · 108 followers</sub></td>
+<td align="right">40</td>
+<td><a href="https://github.com/NzolaKiampava"><img src="https://avatars.githubusercontent.com/u/81561091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NzolaKiampava"><b>Nzola Kiampava</b></a><br><sub>&#64;NzolaKiampava · 118 followers</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">34</td>
 <td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/EmenegildoMarques0"><img src="https://avatars.githubusercontent.com/u/161217126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmenegildoMarques0"><b>Emenegildo Marques</b></a><br><sub>&#64;EmenegildoMarques0 · 543 followers</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">45</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -439,7 +439,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/AfonsoAfony"><img src="https://avatars.githubusercontent.com/u/144967415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AfonsoAfony"><b>Afonso Narciso Da Silva</b></a><br><sub>&#64;AfonsoAfony · 147 followers</sub></td>
+<td><a href="https://github.com/AfonsoAfony"><img src="https://avatars.githubusercontent.com/u/144967415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AfonsoAfony"><b>Afonso Narciso Da Silva</b></a><br><sub>&#64;AfonsoAfony · 157 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">32</td>
 <td align="right">0</td>
@@ -1164,7 +1164,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 189 of 612 discovered developers (423 awaiting measurement).
+- **Measured:** 189 of 857 discovered developers (668 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 134 in round 1.

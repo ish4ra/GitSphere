@@ -205,7 +205,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/meain"><img src="https://avatars.githubusercontent.com/u/14259816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meain"><b>Abin Simon</b></a><br><sub>&#64;meain · 198 followers</sub></td>
+<td><a href="https://github.com/meain"><img src="https://avatars.githubusercontent.com/u/14259816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meain"><b>Abin Simon</b></a><br><sub>&#64;meain · 199 followers</sub></td>
 <td align="right"><b>1,501</b></td>
 <td align="right">1,451</td>
 <td align="right">13</td>
@@ -674,8 +674,8 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/tkmagesh"><img src="https://avatars.githubusercontent.com/u/136293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tkmagesh"><b>Magesh</b></a><br><sub>&#64;tkmagesh · 597 followers</sub></td>
-<td align="right"><b>304</b></td>
-<td align="right">287</td>
+<td align="right"><b>297</b></td>
+<td align="right">280</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1024,7 +1024,7 @@
 </tr>
 <tr>
 <td align="right">112</td>
-<td><a href="https://github.com/shashishailaj"><img src="https://avatars.githubusercontent.com/u/532022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shashishailaj"><b>ShashiShailaj-MSFT</b></a><br><sub>&#64;shashishailaj · 120 followers</sub></td>
+<td><a href="https://github.com/shashishailaj"><img src="https://avatars.githubusercontent.com/u/532022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shashishailaj"><b>ShashiShailaj-MSFT</b></a><br><sub>&#64;shashishailaj · 121 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1150,7 +1150,7 @@
 </tr>
 <tr>
 <td align="right">126</td>
-<td><a href="https://github.com/krishnaik06"><img src="https://avatars.githubusercontent.com/u/20041231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krishnaik06"><b>Krish C Naik</b></a><br><sub>&#64;krishnaik06 · 43,530 followers</sub></td>
+<td><a href="https://github.com/krishnaik06"><img src="https://avatars.githubusercontent.com/u/20041231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krishnaik06"><b>Krish C Naik</b></a><br><sub>&#64;krishnaik06 · 43,532 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">17</td>
 <td align="right">0</td>
@@ -1393,7 +1393,7 @@
 </tr>
 <tr>
 <td align="right">153</td>
-<td><a href="https://github.com/pranavlathigara"><img src="https://avatars.githubusercontent.com/u/6948067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pranavlathigara"><b>Pranav Lathigara</b></a><br><sub>&#64;pranavlathigara · 1,370 followers</sub></td>
+<td><a href="https://github.com/pranavlathigara"><img src="https://avatars.githubusercontent.com/u/6948067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pranavlathigara"><b>Pranav Lathigara</b></a><br><sub>&#64;pranavlathigara · 1,371 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

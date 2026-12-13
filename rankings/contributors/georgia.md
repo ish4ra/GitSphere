@@ -124,7 +124,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/akalongman"><img src="https://avatars.githubusercontent.com/u/423050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akalongman"><b>Avtandil Kikabidze</b></a><br><sub>&#64;akalongman · 262 followers</sub></td>
+<td><a href="https://github.com/akalongman"><img src="https://avatars.githubusercontent.com/u/423050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akalongman"><b>Avtandil Kikabidze</b></a><br><sub>&#64;akalongman · 264 followers</sub></td>
 <td align="right"><b>1,279</b></td>
 <td align="right">1,206</td>
 <td align="right">31</td>
@@ -142,7 +142,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/gokadzev"><img src="https://avatars.githubusercontent.com/u/79704324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gokadzev"><b>Valeri Gokadze</b></a><br><sub>&#64;gokadzev · 479 followers</sub></td>
+<td><a href="https://github.com/gokadzev"><img src="https://avatars.githubusercontent.com/u/79704324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gokadzev"><b>Valeri Gokadze</b></a><br><sub>&#64;gokadzev · 480 followers</sub></td>
 <td align="right"><b>1,171</b></td>
 <td align="right">1,098</td>
 <td align="right">53</td>
@@ -206,15 +206,15 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/andreyvit"><img src="https://avatars.githubusercontent.com/u/5364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreyvit"><b>Andrey Tarantsov</b></a><br><sub>&#64;andreyvit · 298 followers</sub></td>
-<td align="right"><b>548</b></td>
-<td align="right">535</td>
+<td align="right"><b>609</b></td>
+<td align="right">594</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/ddatunashvili"><img src="https://avatars.githubusercontent.com/u/71693187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ddatunashvili"><b>David Datunashvili</b></a><br><sub>&#64;ddatunashvili · 117 followers</sub></td>
+<td><a href="https://github.com/ddatunashvili"><img src="https://avatars.githubusercontent.com/u/71693187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ddatunashvili"><b>David Datunashvili</b></a><br><sub>&#64;ddatunashvili · 118 followers</sub></td>
 <td align="right"><b>469</b></td>
 <td align="right">410</td>
 <td align="right">2</td>
@@ -457,15 +457,6 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/kristina-makalatia"><img src="https://avatars.githubusercontent.com/u/33975427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristina-makalatia"><b>Kristina</b></a><br><sub>&#64;kristina-makalatia · 474 followers</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">66</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/Mrleani"><img src="https://avatars.githubusercontent.com/u/228307888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mrleani"><b>Jeko abuladze</b></a><br><sub>&#64;Mrleani · 2 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">54</td>
@@ -474,7 +465,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/posidoni"><img src="https://avatars.githubusercontent.com/u/89808617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/posidoni"><b>Mikhail Kuznetsov</b></a><br><sub>&#64;posidoni · 121 followers</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">59</td>
@@ -483,13 +474,22 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/pa7lux"><img src="https://avatars.githubusercontent.com/u/6544403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pa7lux"><b>Sasha Patlukh</b></a><br><sub>&#64;pa7lux · 120 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">56</td>
 <td align="right">10</td>
 <td align="right">8</td>
 <td align="right">3</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/kristina-makalatia"><img src="https://avatars.githubusercontent.com/u/33975427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristina-makalatia"><b>Kristina</b></a><br><sub>&#64;kristina-makalatia · 474 followers</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">59</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -520,7 +520,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/ZAlpaca"><img src="https://avatars.githubusercontent.com/u/169267185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZAlpaca"><b>Alpaca</b></a><br><sub>&#64;ZAlpaca · 115 followers</sub></td>
+<td><a href="https://github.com/ZAlpaca"><img src="https://avatars.githubusercontent.com/u/169267185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZAlpaca"><b>Alpaca</b></a><br><sub>&#64;ZAlpaca · 120 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">56</td>
 <td align="right">0</td>
@@ -1002,7 +1002,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 173 of 488 discovered developers (315 awaiting measurement).
+- **Measured:** 173 of 494 discovered developers (321 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 3 of 166 in round 2.

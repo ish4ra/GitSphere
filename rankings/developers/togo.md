@@ -205,17 +205,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/ABP01"><img src="https://avatars.githubusercontent.com/u/90875123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABP01"><b>Armel Bogue</b></a><br><sub>&#64;ABP01</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">63</td>
-<td><sub>Lomé,Togo</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/hezouBeke"><img src="https://avatars.githubusercontent.com/u/150078372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hezouBeke"><b>hèzou BEKE</b></a><br><sub>&#64;hezouBeke</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">8</td>
 <td><sub>LOME-TOGO</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/ABP01"><img src="https://avatars.githubusercontent.com/u/90875123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABP01"><b>Armel Bogue</b></a><br><sub>&#64;ABP01</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">63</td>
+<td><sub>Lomé,Togo</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>

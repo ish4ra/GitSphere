@@ -33,7 +33,7 @@
   {"rank":24,"id":"U_kgDOCeSXwQ","login":"rodrigobielo","name":"Rodrigo Boichekú Bielo","url":"https://github.com/rodrigobielo","avatarUrl":"https://avatars.githubusercontent.com/u/165976001?s=80&v=4","followers":0,"publicRepos":12,"location":"Guinea Ecuatorial, Djibloho, AAUCA","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12"},
   {"rank":25,"id":"MDQ6VXNlcjQxNDI2Mzk1","login":"jose19889","name":"Jose Martin Mbomio Edu","url":"https://github.com/jose19889","avatarUrl":"https://avatars.githubusercontent.com/u/41426395?s=80&v=4","followers":0,"publicRepos":11,"location":"Guinea Ecuatorial , malabo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":26,"id":"MDQ6VXNlcjYzNTk0NzMz","login":"egtechnology1","name":"EgTechnology1","url":"https://github.com/egtechnology1","avatarUrl":"https://avatars.githubusercontent.com/u/63594733?s=80&v=4","followers":0,"publicRepos":9,"location":"Equatorial Guinea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06"},
-  {"rank":27,"id":"MDQ6VXNlcjY4MjQ0Njgx","login":"dataegconsulting","name":"DATA EG CONSULTING","url":"https://github.com/dataegconsulting","avatarUrl":"https://avatars.githubusercontent.com/u/68244681?s=80&v=4","followers":0,"publicRepos":8,"location":"GUINEA ECUATORIAL","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-05"},
+  {"rank":27,"id":"MDQ6VXNlcjY4MjQ0Njgx","login":"dataegconsulting","name":"DATA EG CONSULTING","url":"https://github.com/dataegconsulting","avatarUrl":"https://avatars.githubusercontent.com/u/68244681?s=80&v=4","followers":0,"publicRepos":8,"location":"GUINEA ECUATORIAL","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":28,"id":"MDQ6VXNlcjg3MjEyNTkw","login":"ntutumu25","name":"Fortunato Clemente Nututmu Obono","url":"https://github.com/ntutumu25","avatarUrl":"https://avatars.githubusercontent.com/u/87212590?s=80&v=4","followers":0,"publicRepos":8,"location":"Malabo, Equatorial guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-06"},
   {"rank":29,"id":"U_kgDODSW7fA","login":"Adrian-sami","name":"Adrian Fernando","url":"https://github.com/Adrian-sami","avatarUrl":"https://avatars.githubusercontent.com/u/220576636?s=80&v=4","followers":0,"publicRepos":6,"location":"Equatorial Guinea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":30,"id":"U_kgDOC0Z2gg","login":"DavidBatton","name":"Francisco Ngua IWANGOU AYINGONO","url":"https://github.com/DavidBatton","avatarUrl":"https://avatars.githubusercontent.com/u/189167234?s=80&v=4","followers":0,"publicRepos":6,"location":"Guinea Ecuatorial","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-11"},
@@ -96,8 +96,8 @@
   {"rank":87,"id":"U_kgDOBlq8nQ","login":"Sima899","name":"Anacleto Sima","url":"https://github.com/Sima899","avatarUrl":"https://avatars.githubusercontent.com/u/106609821?s=80&v=4","followers":0,"publicRepos":0,"location":"Malabo/ Guinea Ecuatorial","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-10"},
   {"rank":88,"id":"U_kgDOFP5yCg","login":"yohnsue","name":"YoH-LaTHe","url":"https://github.com/yohnsue","avatarUrl":"https://avatars.githubusercontent.com/u/352219658?s=80&v=4","followers":0,"publicRepos":0,"location":"Guinea Ecuatorial","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-10"}
 ],
-"contentHash": "af0c78c3f46db6f3",
-"updatedAt": "2026-12-13T05:12:14.652Z",
+"contentHash": "bc80fe2715ac76ad",
+"updatedAt": "2026-12-13T05:55:23.527Z",
 "verifiedOn": "2026-12-05",
-"generatedAt": "2026-12-13T05:12:14.652Z"
+"generatedAt": "2026-12-13T05:55:23.527Z"
 }

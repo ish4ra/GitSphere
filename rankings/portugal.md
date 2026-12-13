@@ -81,7 +81,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/nunomaduro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunomaduro/phpinsights"><b>nunomaduro/phpinsights</b></a><br><sub>🔰 Instant PHP quality checks from your console</sub></td>
 <td align="right"><b>5,649</b></td>
-<td align="right">298</td>
+<td align="right">299</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -95,7 +95,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/dpgaspar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dpgaspar/Flask-AppBuilder"><b>dpgaspar/Flask-AppBuilder</b></a><br><sub>Simple and rapid application development framework, built on top of Flask. includes detailed security, auto CRUD genera…</sub></td>
 <td align="right"><b>4,963</b></td>
-<td align="right">1,441</td>
+<td align="right">1,442</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/rawfilejson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rawfilejson/awesome-osint-arsenal"><b>rawfilejson/awesome-osint-arsenal</b></a><br><sub>OSINT &amp; recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics &amp; more.</sub></td>
-<td align="right"><b>4,635</b></td>
+<td align="right"><b>4,636</b></td>
 <td align="right">744</td>
 <td>Shell</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,358 stars; 150 attributed candidates are tracked.
-- 143 multi-repository owners are queued for expansion.
+- 134 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

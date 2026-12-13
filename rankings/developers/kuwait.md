@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/ehabest"><img src="https://avatars.githubusercontent.com/u/11926230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ehabest"><b>Ehab ELKady</b></a><br><sub>&#64;ehabest</sub></td>
-<td align="right"><b>512</b></td>
+<td align="right"><b>526</b></td>
 <td align="right">3</td>
 <td><sub>kuwait</sub></td>
 </tr>

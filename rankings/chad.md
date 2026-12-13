@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/TD.json">JSON</a> |
 
-> **Not yet re-verified.** 84 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 77 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -123,42 +123,42 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><img src="https://github.com/adoumouangnamouemmanuel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adoumouangnamouemmanuel/alx-system_engineering-devops"><b>adoumouangnamouemmanuel/alx-system&#95;engineering-devops</b></a><br><sub>Being a full stack engineer is not a game.</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><img src="https://github.com/sulzokeboulin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sulzokeboulin/contrib-pool-3-781"><b>sulzokeboulin/contrib-pool-3-781</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">16</td>
-<td><img src="https://github.com/adoumouangnamouemmanuel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adoumouangnamouemmanuel/alx-system_engineering-devops"><b>adoumouangnamouemmanuel/alx-system&#95;engineering-devops</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">17</td>
-<td><img src="https://github.com/borkounou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borkounou/Wine_Recognizer_APP"><b>borkounou/Wine&#95;Recognizer&#95;APP</b></a></td>
+<td><img src="https://github.com/borkounou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borkounou/Wine_Recognizer_APP"><b>borkounou/Wine&#95;Recognizer&#95;APP</b></a><br><sub>This app is designed to recognize wine label through AI deep learning model. It has been developped using Flutter platf…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/Sanusihassan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sanusihassan/custom-bootstrap"><b>Sanusihassan/custom-bootstrap</b></a></td>
+<td><img src="https://github.com/Sanusihassan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sanusihassan/custom-bootstrap"><b>Sanusihassan/custom-bootstrap</b></a><br><sub>The Easiest way Customize BootstrapCss Based Styles</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/koubra-gaby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koubra-gaby/Translate_Chadian_Arabic-French"><b>koubra-gaby/Translate&#95;Chadian&#95;Arabic-French</b></a></td>
+<td><img src="https://github.com/koubra-gaby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koubra-gaby/Translate_Chadian_Arabic-French"><b>koubra-gaby/Translate&#95;Chadian&#95;Arabic-French</b></a><br><sub>Projet de NLP (traitement du langage naturel) pour construire un modèle de traduction Arabe Tchadien &lt;&gt; Français.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/LambSystems.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LambSystems/urbanlens"><b>LambSystems/urbanlens</b></a></td>
+<td><img src="https://github.com/LambSystems.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LambSystems/urbanlens"><b>LambSystems/urbanlens</b></a><br><sub>agentic urban heat analysis from satellite capture to thermal evidence, hotspot ranking, and planning recommendations</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
@@ -172,7 +172,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/NecroClient.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NecroClient/Updater"><b>NecroClient/Updater</b></a></td>
+<td><img src="https://github.com/NecroClient.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NecroClient/Updater"><b>NecroClient/Updater</b></a><br><sub>Necro Client Mods Updater</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 84 entries were carried over from the previous dataset and are pending revalidation.
+- 77 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 74 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

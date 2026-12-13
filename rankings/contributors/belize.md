@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **90** | 22 Nov 2026 | <a href="../../data/contributors/BZ.json">JSON</a> |
+| 🟡 Provisional | **90** | 23 Nov 2026 | <a href="../../data/contributors/BZ.json">JSON</a> |
 
 </div>
 
@@ -107,8 +107,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/jennxsierra"><img src="https://avatars.githubusercontent.com/u/143227481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jennxsierra"><b>Jennessa Sierra</b></a><br><sub>&#64;jennxsierra · 11 followers</sub></td>
-<td align="right"><b>293</b></td>
-<td align="right">259</td>
+<td align="right"><b>275</b></td>
+<td align="right">242</td>
 <td align="right">8</td>
 <td align="right">1</td>
 <td align="right">6</td>
@@ -403,15 +403,6 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/alexanderrivera96"><img src="https://avatars.githubusercontent.com/u/28688447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderrivera96"><b>ciacx007</b></a><br><sub>&#64;alexanderrivera96 · 5 followers</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">11</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/Nikki204"><img src="https://avatars.githubusercontent.com/u/190514856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nikki204"><b>Nicole Burke</b></a><br><sub>&#64;Nikki204 · 0 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">20</td>
@@ -420,7 +411,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/hubertdomagalaa"><img src="https://avatars.githubusercontent.com/u/141171501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hubertdomagalaa"><b>HD</b></a><br><sub>&#64;hubertdomagalaa · 10 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">17</td>
@@ -429,7 +420,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/revworxai"><img src="https://avatars.githubusercontent.com/u/13527039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revworxai"><b>Dale Smith</b></a><br><sub>&#64;revworxai · 2 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">2</td>
@@ -438,11 +429,20 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/donaldtmcknight"><img src="https://avatars.githubusercontent.com/u/32262562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donaldtmcknight"><b>Donald T. McKnight</b></a><br><sub>&#64;donaldtmcknight · 5 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">22</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/alexanderrivera96"><img src="https://avatars.githubusercontent.com/u/28688447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderrivera96"><b>ciacx007</b></a><br><sub>&#64;alexanderrivera96 · 5 followers</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">8</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

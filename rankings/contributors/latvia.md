@@ -98,9 +98,9 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/bodrovis"><img src="https://avatars.githubusercontent.com/u/646942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bodrovis"><b>Elijah S. Krukowski</b></a><br><sub>&#64;bodrovis · 533 followers</sub></td>
-<td align="right"><b>1,185</b></td>
-<td align="right">1,142</td>
-<td align="right">28</td>
+<td align="right"><b>1,238</b></td>
+<td align="right">1,195</td>
+<td align="right">27</td>
 <td align="right">3</td>
 <td align="right">0</td>
 </tr>
@@ -133,6 +133,15 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/wonderwhy-er"><img src="https://avatars.githubusercontent.com/u/1150639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wonderwhy-er"><b>Eduard Ruzga</b></a><br><sub>&#64;wonderwhy-er · 491 followers</sub></td>
+<td align="right"><b>638</b></td>
+<td align="right">507</td>
+<td align="right">97</td>
+<td align="right">15</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/lafriks"><img src="https://avatars.githubusercontent.com/u/165205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lafriks"><b>Lauris B</b></a><br><sub>&#64;lafriks · 107 followers</sub></td>
 <td align="right"><b>626</b></td>
 <td align="right">338</td>
@@ -141,21 +150,12 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/LatvianModder"><img src="https://avatars.githubusercontent.com/u/3844385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LatvianModder"><b>Kristiāns Micītis</b></a><br><sub>&#64;LatvianModder · 220 followers</sub></td>
 <td align="right"><b>623</b></td>
 <td align="right">621</td>
 <td align="right">1</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/wonderwhy-er"><img src="https://avatars.githubusercontent.com/u/1150639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wonderwhy-er"><b>Eduard Ruzga</b></a><br><sub>&#64;wonderwhy-er · 494 followers</sub></td>
-<td align="right"><b>613</b></td>
-<td align="right">483</td>
-<td align="right">98</td>
-<td align="right">15</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1074,7 +1074,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 167 of 657 discovered developers (490 awaiting measurement).
+- **Measured:** 167 of 660 discovered developers (493 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 136 in round 1.

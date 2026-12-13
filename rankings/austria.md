@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/pbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbek/QOwnNotes"><b>pbek/QOwnNotes</b></a><br><sub>QOwnNotes is a plain-text file notepad and todo-list manager with Markdown support and Nextcloud / ownCloud integration.</sub></td>
-<td align="right"><b>5,996</b></td>
+<td align="right"><b>5,997</b></td>
 <td align="right">496</td>
 <td>C++</td>
 </tr>
@@ -213,8 +213,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/chassing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chassing/linux-sysadmin-interview-questions"><b>chassing/linux-sysadmin-interview-questions</b></a><br><sub>Collection of Linux Sysadmin/DevOps interview questions</sub></td>
-<td align="right"><b>5,352</b></td>
-<td align="right">1,212</td>
+<td align="right"><b>5,354</b></td>
+<td align="right">1,213</td>
 <td>—</td>
 </tr>
 <tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/KingSora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KingSora/OverlayScrollbars"><b>KingSora/OverlayScrollbars</b></a><br><sub>A javascript scrollbar plugin that hides the native scrollbars, provides custom styleable overlay scrollbars, and prese…</sub></td>
-<td align="right"><b>5,254</b></td>
+<td align="right"><b>5,256</b></td>
 <td align="right">249</td>
 <td>TypeScript</td>
 </tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/rfjakob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rfjakob/gocryptfs"><b>rfjakob/gocryptfs</b></a><br><sub>Encrypted overlay filesystem written in Go</sub></td>
-<td align="right"><b>4,841</b></td>
+<td align="right"><b>4,843</b></td>
 <td align="right">312</td>
 <td>Go</td>
 </tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/rfjakob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rfjakob/earlyoom"><b>rfjakob/earlyoom</b></a><br><sub>earlyoom - Early OOM Daemon for Linux</sub></td>
-<td align="right"><b>4,437</b></td>
+<td align="right"><b>4,439</b></td>
 <td align="right">218</td>
 <td>C</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2,036 stars; 150 attributed candidates are tracked.
-- 134 multi-repository owners are queued for expansion.
+- 123 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

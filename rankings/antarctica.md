@@ -45,14 +45,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/rustformers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustformers/llm"><b>rustformers/llm</b></a> <sub>archived</sub><br><sub>&#91;Unmaintained, see README&#93; An ecosystem of Rust libraries for working with large language models</sub></td>
-<td align="right"><b>6,137</b></td>
+<td align="right"><b>6,139</b></td>
 <td align="right">380</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/FxEmbed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxEmbed/FxEmbed"><b>FxEmbed/FxEmbed</b></a><br><sub>Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and ot…</sub></td>
-<td align="right"><b>6,103</b></td>
+<td align="right"><b>6,115</b></td>
 <td align="right">312</td>
 <td>TypeScript</td>
 </tr>
@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/lingdojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lingdojo/kana-dojo"><b>lingdojo/kana-dojo</b></a><br><sub>Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype, built with Next.js and sponso…</sub></td>
 <td align="right"><b>3,985</b></td>
-<td align="right">4,141</td>
+<td align="right">4,143</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 108 stars; 150 attributed candidates are tracked.
-- 147 multi-repository owners are queued for expansion.
+- 144 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Azimka228"><img src="https://avatars.githubusercontent.com/u/71658005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azimka228"><b>Dmitriy&#95;Andreevich</b></a><br><sub>&#64;Azimka228</sub></td>
-<td align="right"><b>1,207</b></td>
+<td align="right"><b>1,209</b></td>
 <td align="right">26</td>
 <td><sub>Belarus, Minsk</sub></td>
 </tr>
@@ -289,17 +289,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/NexiusTailer"><img src="https://avatars.githubusercontent.com/u/13169094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NexiusTailer"><b>Nexius</b></a><br><sub>&#64;NexiusTailer</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">10</td>
-<td><sub>Gomel, Belarus</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/KostyaDanovsky"><img src="https://avatars.githubusercontent.com/u/773632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KostyaDanovsky"><b>Konstantin Danovsky</b></a><br><sub>&#64;KostyaDanovsky</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">9</td>
 <td><sub>Minsk, Belarus</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/NexiusTailer"><img src="https://avatars.githubusercontent.com/u/13169094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NexiusTailer"><b>Nexius</b></a><br><sub>&#64;NexiusTailer</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">8</td>
+<td><sub>Gomel, Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -1976,14 +1976,14 @@
 </tr>
 <tr>
 <td align="right">280</td>
-<td><a href="https://github.com/BasheerSience"><img src="https://avatars.githubusercontent.com/u/4263285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BasheerSience"><b>Basheer Malaa</b></a><br><sub>&#64;BasheerSience</sub></td>
+<td><a href="https://github.com/probeldev"><img src="https://avatars.githubusercontent.com/u/87811830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/probeldev"><b>Sergey</b></a><br><sub>&#64;probeldev</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">0</td>
+<td align="right">22</td>
 <td><sub>Minsk</sub></td>
 </tr>
 <tr>
 <td align="right">281</td>
-<td><a href="https://github.com/probeldev"><img src="https://avatars.githubusercontent.com/u/87811830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/probeldev"><b>Sergey</b></a><br><sub>&#64;probeldev</sub></td>
+<td><a href="https://github.com/BasheerSience"><img src="https://avatars.githubusercontent.com/u/4263285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BasheerSience"><b>Basheer Malaa</b></a><br><sub>&#64;BasheerSience</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>Minsk</sub></td>

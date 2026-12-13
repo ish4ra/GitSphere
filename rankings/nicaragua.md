@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/NI.json">JSON</a> |
 
-> **Not yet re-verified.** 12 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -431,136 +429,136 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/dnnyhr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dnnyhr/Piko-Aplicacion-para-el-aprendizaje-de-idiomas-"><b>dnnyhr/Piko-Aplicacion-para-el-aprendizaje-de-idiomas-</b></a><br><sub>Piko es una aplicación desarrollada para Hackathon Nicaragua 2026, dando solución al reto de aprendizaje de idiomas en…</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/JohnHernCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnHernCode/tnw-responsive-web"><b>JohnHernCode/tnw-responsive-web</b></a><br><sub>A clone of The Next Web for Microverse using Flexbox and Grid CSS and HTML5.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/Luis-Palacios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Luis-Palacios/django-project-template"><b>Luis-Palacios/django-project-template</b></a><br><sub>A django base project template including bower and gulp initial configurations</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/joseNic23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joseNic23/Practicas_Unicam"><b>joseNic23/Practicas&#95;Unicam</b></a><br><sub>En este repositorio voy a subir archivos de python</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/NT5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NT5/Sinusbot-Scripts"><b>NT5/Sinusbot-Scripts</b></a><br><sub>Script bundle for SinusBot, contains Youtube Search, Lyrics, LastFM Scrobbling and Osu! player statistics.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/byroncorrales.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byroncorrales/nicfont"><b>byroncorrales/nicfont</b></a><br><sub>Nicfont es un proyecto que aprovecha las virtudes de font-face y CSS3 para optimizar la forma de mostrar un mapa depart…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/LaurenceM10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LaurenceM10/graphql-jobs"><b>LaurenceM10/graphql-jobs</b></a><br><sub>GraphQL Jobs Mobile App built with React Native</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/neydroid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neydroid/sphinx-passwords"><b>neydroid/sphinx-passwords</b></a><br><sub>A command line, random password/key generator implemented with Rust</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Allymora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allymora/Red_neuronal_convolucional"><b>Allymora/Red&#95;neuronal&#95;convolucional</b></a><br><sub>Red Neuronal convolucional entrenada con un set de datos que reconoce y clasifica objetos plásticos y de cartón</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/AlvisonHunterArnuero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlvisonHunterArnuero/EinstiegPythonProgrammierung-"><b>AlvisonHunterArnuero/EinstiegPythonProgrammierung-</b></a><br><sub>Mein einstieg mit die erstaunliches Python programmierung</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/arbh89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arbh89/DropDownListChosen"><b>arbh89/DropDownListChosen</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/hbodan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hbodan/Primera-guia-ejercicios-cpp"><b>hbodan/Primera-guia-ejercicios-cpp</b></a><br><sub>Este repositorio contiene la Guía de 12 ejercicios de C/C++ (Universidad Americana)</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/pacisauctor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pacisauctor/geojson-nicaragua"><b>pacisauctor/geojson-nicaragua</b></a><br><sub>Los GeoJSON de todos los departamentos de Nicaragua</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Web50xni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Web50xni/Grupo-D-Web50x.ni-Y25C1"><b>Web50xni/Grupo-D-Web50x.ni-Y25C1</b></a><br><sub>Repositorio para todos los ejemplos del Grupo D de Web50x.ni del ciclo Y25C1.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/jdanieln.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jdanieln/unhsjm-plantilla-proyecto-grado"><b>jdanieln/unhsjm-plantilla-proyecto-grado</b></a><br><sub>Repositorio base para la gestión de código y documentación automatizada (LaTeX) de las Formas de Culminación de Estudio…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">6</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">73</td>
-<td><img src="https://github.com/chrux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrux/gitlab-bitbutcket-cicd"><b>chrux/gitlab-bitbutcket-cicd</b></a></td>
+<td align="right">74</td>
+<td><img src="https://github.com/chrux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrux/gitlab-bitbutcket-cicd"><b>chrux/gitlab-bitbutcket-cicd</b></a><br><sub>Export Gitlab CI/CD (.gitlab-ci.yml) file to Bitbucket Pipelines (bitbucket-pipelines.yml)</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Engel-167.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Engel-167/Opengl-virtual-tour-with-Raylib"><b>Engel-167/Opengl-virtual-tour-with-Raylib</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/mdelaossa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mdelaossa/fitbot"><b>mdelaossa/fitbot</b></a><br><sub>IRC bot with fitness-related modules based on the Cinch ruby framework</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/omenocal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omenocal/TelegramJovoHelloWorld"><b>omenocal/TelegramJovoHelloWorld</b></a><br><sub>Sample Template to create Telegram bots with the Jovo Framework.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/dnnyhr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dnnyhr/Piko-Aplicacion-para-el-aprendizaje-de-idiomas-"><b>dnnyhr/Piko-Aplicacion-para-el-aprendizaje-de-idiomas-</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -592,7 +590,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/Foxomax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Foxomax/Roverfy"><b>Foxomax/Roverfy</b></a></td>
+<td><img src="https://github.com/Foxomax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Foxomax/Roverfy"><b>Foxomax/Roverfy</b></a><br><sub>Roverfy is a web framework written in Rust</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Rust</td>
@@ -641,7 +639,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/Bryam98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bryam98/Proyectos-JavaScript"><b>Bryam98/Proyectos-JavaScript</b></a></td>
+<td><img src="https://github.com/Bryam98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bryam98/Proyectos-JavaScript"><b>Bryam98/Proyectos-JavaScript</b></a><br><sub>Este repositorio contienen diversos proyectos hechos con javascript durante mi curso de JS Moderno</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
@@ -655,21 +653,21 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/Gerard-170.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gerard-170/SHM_FDD"><b>Gerard-170/SHM&#95;FDD</b></a></td>
+<td><img src="https://github.com/Gerard-170.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gerard-170/SHM_FDD"><b>Gerard-170/SHM&#95;FDD</b></a><br><sub>An embedded appliance of Frecuency Domain Decomposition for Structural Health Monitoring focus on Modal adquisition sys…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/gustavochavarria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gustavochavarria/vue-epic-io"><b>gustavochavarria/vue-epic-io</b></a></td>
+<td><img src="https://github.com/gustavochavarria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gustavochavarria/vue-epic-io"><b>gustavochavarria/vue-epic-io</b></a><br><sub>Easy vue intersection observer</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/CruzJavier13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CruzJavier13/Daytona"><b>CruzJavier13/Daytona</b></a></td>
+<td><img src="https://github.com/CruzJavier13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CruzJavier13/Daytona"><b>CruzJavier13/Daytona</b></a><br><sub>Sistema venta facturación e inventario.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C#</td>
@@ -711,7 +709,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/QuesilloLover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuesilloLover/Basic-authentication-with-DRF-and-React"><b>QuesilloLover/Basic-authentication-with-DRF-and-React</b></a></td>
+<td><img src="https://github.com/QuesilloLover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuesilloLover/Basic-authentication-with-DRF-and-React"><b>QuesilloLover/Basic-authentication-with-DRF-and-React</b></a><br><sub>React + DRF</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -732,7 +730,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
-- 12 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

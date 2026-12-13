@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MR.json">JSON</a> |
 
-> **Not yet re-verified.** 86 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 73 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -123,14 +123,14 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/leloufadel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leloufadel/capstone-1"><b>leloufadel/capstone-1</b></a></td>
+<td><img src="https://github.com/leloufadel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leloufadel/capstone-1"><b>leloufadel/capstone-1</b></a><br><sub>This website provides information about the sectors of payments, banking, and financial services, as well as conference…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/SidiahmedHABIB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SidiahmedHABIB/e2e-data-engineering"><b>SidiahmedHABIB/e2e-data-engineering</b></a></td>
+<td><img src="https://github.com/SidiahmedHABIB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SidiahmedHABIB/e2e-data-engineering"><b>SidiahmedHABIB/e2e-data-engineering</b></a><br><sub>This project is an end-to-end data engineering pipeline that orchestrates data ingestion, processing, and storage using…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Python</td>
@@ -144,7 +144,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/exotev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exotev/public_presentations"><b>exotev/public&#95;presentations</b></a></td>
+<td><img src="https://github.com/exotev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exotev/public_presentations"><b>exotev/public&#95;presentations</b></a><br><sub>Public Presentations of exotev activities</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
@@ -158,38 +158,38 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/mohameden19961.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohameden19961/itqan"><b>mohameden19961/itqan</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><img src="https://github.com/beillahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beillahi/smart-contract-simulation-data"><b>beillahi/smart-contract-simulation-data</b></a></td>
+<td><img src="https://github.com/beillahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beillahi/smart-contract-simulation-data"><b>beillahi/smart-contract-simulation-data</b></a><br><sub>Smart Simulation Contracts</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><img src="https://github.com/Chemsdine223.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chemsdine223/neu_social"><b>Chemsdine223/neu&#95;social</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><img src="https://github.com/Hashimi01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hashimi01/ai-translate-summarize-api"><b>Hashimi01/ai-translate-summarize-api</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">24</td>
-<td><img src="https://github.com/Hexendi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexendi/REPEASEL-rps-"><b>Hexendi/REPEASEL-rps-</b></a></td>
+<td align="right">23</td>
+<td><img src="https://github.com/Hexendi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexendi/RPS"><b>Hexendi/RPS</b></a><br><sub>An adapter between Windows and WSL that facilitates the interaction between them, allowing you to convert, navigate, an…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Shell</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/mohameden19961.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohameden19961/itqan"><b>mohameden19961/itqan</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 86 entries were carried over from the previous dataset and are pending revalidation.
+- 73 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

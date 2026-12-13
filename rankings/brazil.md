@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/srizzon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/srizzon/git-city"><b>srizzon/git-city</b></a><br><sub>Your GitHub profile as a 3D pixel art building in an interactive city</sub></td>
-<td align="right"><b>6,022</b></td>
+<td align="right"><b>6,021</b></td>
 <td align="right">294</td>
 <td>TypeScript</td>
 </tr>
@@ -465,7 +465,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/ramon-victor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramon-victor/freegpt-webui"><b>ramon-victor/freegpt-webui</b></a> <sub>archived</sub><br><sub>GPT 3.5/4 with a Chat Web UI. No API key required.</sub></td>
-<td align="right"><b>5,586</b></td>
+<td align="right"><b>5,584</b></td>
 <td align="right">1,183</td>
 <td>Python</td>
 </tr>
@@ -479,8 +479,8 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/filipecalegario.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filipecalegario/awesome-vibe-coding"><b>filipecalegario/awesome-vibe-coding</b></a><br><sub>A curated list of vibe coding references, collaborating with AI to write code.</sub></td>
-<td align="right"><b>5,487</b></td>
-<td align="right">948</td>
+<td align="right"><b>5,488</b></td>
+<td align="right">955</td>
 <td>—</td>
 </tr>
 <tr>
@@ -494,7 +494,7 @@
 <td align="right">68</td>
 <td><img src="https://github.com/kelvins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kelvins/awesome-mlops"><b>kelvins/awesome-mlops</b></a><br><sub>:sunglasses: A curated list of awesome MLOps tools</sub></td>
 <td align="right"><b>5,330</b></td>
-<td align="right">869</td>
+<td align="right">871</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3,418 stars; 150 attributed candidates are tracked.
-- 123 multi-repository owners are queued for expansion.
+- 113 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 156 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

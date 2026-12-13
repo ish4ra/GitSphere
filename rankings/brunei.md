@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/BN.json">JSON</a> |
 
-> **Not yet re-verified.** 86 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 84 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -123,14 +123,14 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/mfirdaus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mfirdaus/html5-match3"><b>mfirdaus/html5-match3</b></a></td>
+<td><img src="https://github.com/mfirdaus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mfirdaus/html5-match3"><b>mfirdaus/html5-match3</b></a><br><sub>A generic match 3 puzzle game built in HTML5</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/MirzaMukri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MirzaMukri/KitBattle-Web-Stats"><b>MirzaMukri/KitBattle-Web-Stats</b></a></td>
+<td><img src="https://github.com/MirzaMukri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MirzaMukri/KitBattle-Web-Stats"><b>MirzaMukri/KitBattle-Web-Stats</b></a><br><sub>KitBattle stats viewer templates</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>PHP</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 148 attributed candidates are tracked.
-- 86 entries were carried over from the previous dataset and are pending revalidation.
+- 84 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

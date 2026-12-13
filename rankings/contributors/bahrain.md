@@ -970,18 +970,18 @@
 </tr>
 <tr>
 <td align="right">106</td>
-<td><a href="https://github.com/13aziahshakeel"><img src="https://avatars.githubusercontent.com/u/239135640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/13aziahshakeel"><b>Aziah(Shakeel)D</b></a><br><sub>&#64;13aziahshakeel · 2 followers</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">19</td>
+<td><a href="https://github.com/RahulKirtoniya"><img src="https://avatars.githubusercontent.com/u/111060462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahulKirtoniya"><b>Rahul Kirtoniya</b></a><br><sub>&#64;RahulKirtoniya · 4 followers</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">24</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">107</td>
-<td><a href="https://github.com/RahulKirtoniya"><img src="https://avatars.githubusercontent.com/u/111060462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahulKirtoniya"><b>Rahul Kirtoniya</b></a><br><sub>&#64;RahulKirtoniya · 4 followers</sub></td>
+<td><a href="https://github.com/13aziahshakeel"><img src="https://avatars.githubusercontent.com/u/239135640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/13aziahshakeel"><b>Aziah(Shakeel)D</b></a><br><sub>&#64;13aziahshakeel · 2 followers</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">24</td>
+<td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

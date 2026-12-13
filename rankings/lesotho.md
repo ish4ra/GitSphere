@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LS.json">JSON</a> |
 
-> **Not yet re-verified.** 94 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 87 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -67,17 +67,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/mohaumpoti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohaumpoti/swift-blurred-background-modal-view"><b>mohaumpoti/swift-blurred-background-modal-view</b></a></td>
-<td align="right"><b>4</b></td>
+<td><img src="https://github.com/PholohoHlaha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PholohoHlaha/Wastewater-treatment-monitoring-software"><b>PholohoHlaha/Wastewater-treatment-monitoring-software</b></a><br><sub>This software has an AI integrated system that predicts the disposal of treated effluent from the wastewater treatment…</sub></td>
+<td align="right"><b>5</b></td>
 <td align="right">1</td>
-<td>Swift</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/PholohoHlaha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PholohoHlaha/Wastewater-treatment-monitoring-software"><b>PholohoHlaha/Wastewater-treatment-monitoring-software</b></a></td>
+<td><img src="https://github.com/mohaumpoti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohaumpoti/swift-blurred-background-modal-view"><b>mohaumpoti/swift-blurred-background-modal-view</b></a><br><sub>A simple implementation of a semi-transparent, blurred background modal view, written in Swift 3.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
-<td>Python</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -95,21 +95,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/KNkoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KNkoe/Tourist-personal-assistant-app"><b>KNkoe/Tourist-personal-assistant-app</b></a></td>
+<td><img src="https://github.com/KNkoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KNkoe/Tourist-personal-assistant-app"><b>KNkoe/Tourist-personal-assistant-app</b></a><br><sub>A mobile app to help make touring easy in Lesotho</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/AtomLaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AtomLaw/booking"><b>AtomLaw/booking</b></a></td>
+<td><img src="https://github.com/AtomLaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AtomLaw/booking"><b>AtomLaw/booking</b></a><br><sub>PHP appointment booking</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/JusticeNtoi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JusticeNtoi/ChatterBox"><b>JusticeNtoi/ChatterBox</b></a></td>
+<td><img src="https://github.com/JusticeNtoi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JusticeNtoi/ChatterBox"><b>JusticeNtoi/ChatterBox</b></a><br><sub>A Flutter-based chat application featuring a sleek WhatsApp-style UI clone. Designed with clean and responsive Flutter…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 94 entries were carried over from the previous dataset and are pending revalidation.
+- 87 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 16 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

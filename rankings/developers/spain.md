@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/trishagee"><img src="https://avatars.githubusercontent.com/u/1479352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trishagee"><b>Trisha Gee</b></a><br><sub>&#64;trishagee</sub></td>
-<td align="right"><b>1,509</b></td>
+<td align="right"><b>1,511</b></td>
 <td align="right">84</td>
 <td><sub>Sevilla, Spain</sub></td>
 </tr>
@@ -514,7 +514,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/therealdreg"><img src="https://avatars.githubusercontent.com/u/9882181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/therealdreg"><b>Dreg</b></a><br><sub>&#64;therealdreg</sub></td>
-<td align="right"><b>1,148</b></td>
+<td align="right"><b>1,146</b></td>
 <td align="right">100</td>
 <td><sub>Spain</sub></td>
 </tr>
@@ -1479,24 +1479,24 @@
 </tr>
 <tr>
 <td align="right">209</td>
+<td><a href="https://github.com/david415"><img src="https://avatars.githubusercontent.com/u/50611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david415"><b>David Stainton</b></a><br><sub>&#64;david415</sub></td>
+<td align="right"><b>467</b></td>
+<td align="right">154</td>
+<td><sub>Vigo, Spain</sub></td>
+</tr>
+<tr>
+<td align="right">210</td>
 <td><a href="https://github.com/CESARDELATORRE"><img src="https://avatars.githubusercontent.com/u/1712635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CESARDELATORRE"><b>Cesar De la Torre</b></a><br><sub>&#64;CESARDELATORRE</sub></td>
 <td align="right"><b>467</b></td>
 <td align="right">147</td>
 <td><sub>Spain</sub></td>
 </tr>
 <tr>
-<td align="right">210</td>
+<td align="right">211</td>
 <td><a href="https://github.com/Bitxo92"><img src="https://avatars.githubusercontent.com/u/113416139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bitxo92"><b>Alejandro Patiño</b></a><br><sub>&#64;Bitxo92</sub></td>
 <td align="right"><b>467</b></td>
 <td align="right">42</td>
 <td><sub>Galicia, Spain</sub></td>
-</tr>
-<tr>
-<td align="right">211</td>
-<td><a href="https://github.com/david415"><img src="https://avatars.githubusercontent.com/u/50611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david415"><b>David Stainton</b></a><br><sub>&#64;david415</sub></td>
-<td align="right"><b>466</b></td>
-<td align="right">154</td>
-<td><sub>Vigo, Spain</sub></td>
 </tr>
 <tr>
 <td align="right">212</td>

@@ -129,8 +129,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Karimov-Akbar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karimov-Akbar/sa-coop"><b>Karimov-Akbar/sa-coop</b></a><br><sub>Cooperative mod for GTA: San Andreas</sub></td>
-<td align="right"><b>435</b></td>
-<td align="right">46</td>
+<td align="right"><b>447</b></td>
+<td align="right">47</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/akhatkulov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akhatkulov/InstaCracker-CLI"><b>akhatkulov/InstaCracker-CLI</b></a><br><sub>Instagram password cracker - CLI</sub></td>
 <td align="right"><b>251</b></td>
-<td align="right">97</td>
+<td align="right">98</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -248,8 +248,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/BernieTv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BernieTv/ElevenLabs-Clone"><b>BernieTv/ElevenLabs-Clone</b></a><br><sub>A self-hosted ElevenLabs clone for text-to-speech, voice conversion, and AI audio generation with Docker, FastAPI, and…</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">74</td>
+<td align="right"><b>208</b></td>
+<td align="right">75</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -590,17 +590,17 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/incrediblesy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/incrediblesy/Meloplay"><b>incrediblesy/Meloplay</b></a><br><sub>A clean, fast, offline-first local music player for Android built with Flutter and Material 3.</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">28</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><img src="https://github.com/kurikomi-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurikomi-labs/komi-learn"><b>kurikomi-labs/komi-learn</b></a> <sub>archived</sub><br><sub>Continuous memory + self-improvement for AI agents. Learns how you work, recalls it automatically, no commands. Claude…</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">3</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/incrediblesy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/incrediblesy/Meloplay"><b>incrediblesy/Meloplay</b></a><br><sub>A clean, fast, offline-first local music player for Android built with Flutter and Material 3.</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">28</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -646,78 +646,78 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/python019.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/python019/graphical-user-interfaces-customtkinter"><b>python019/graphical-user-interfaces-customtkinter</b></a><br><sub>Graphical user interfaces in customtkinter</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">7</td>
-<td>Python</td>
+<td><img src="https://github.com/kugaevsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kugaevsky/outline-server-arm64"><b>kugaevsky/outline-server-arm64</b></a><br><sub>Oultine server with arm64 support</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">13</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/hayase-app.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hayase-app/interface"><b>hayase-app/interface</b></a></td>
-<td align="right"><b>47</b></td>
-<td align="right">26</td>
-<td>Svelte</td>
+<td><img src="https://github.com/azamjonbro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azamjonbro/azamjonbro"><b>azamjonbro/azamjonbro</b></a></td>
+<td align="right"><b>71</b></td>
+<td align="right">2</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/Iqbolshoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iqbolshoh/php-mysql-marketplace"><b>Iqbolshoh/php-mysql-marketplace</b></a><br><sub>🛒 PHP Marketplace Platform — A robust 🧱 and dynamic marketplace built using PHP 💻 and MySQL 🗃️. 👤 Create accounts…</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">6</td>
-<td>CSS</td>
+<td><img src="https://github.com/abadovsardor45-alt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abadovsardor45-alt/10"><b>abadovsardor45-alt/10</b></a></td>
+<td align="right"><b>71</b></td>
+<td align="right">0</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/dFarkhod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dFarkhod/NodeJS-Topshiriqlari"><b>dFarkhod/NodeJS-Topshiriqlari</b></a><br><sub>Bu repozitoryda &quot;NodeJS-To&#39;liq qo&#39;llanma&quot; kursiga oid bo&#39;lgan topshiriqlar kodlari saqlanadi.</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">35</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/abadovsardor45-alt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abadovsardor45-alt/11"><b>abadovsardor45-alt/11</b></a></td>
+<td align="right"><b>71</b></td>
+<td align="right">0</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/dotnetgoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dotnetgoo/FleetFlow"><b>dotnetgoo/FleetFlow</b></a><br><sub>The best open-source delivering system using RESTful and GraphQL APIs in .NET</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">36</td>
-<td>C#</td>
+<td><img src="https://github.com/abadovsardor45-alt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abadovsardor45-alt/4"><b>abadovsardor45-alt/4</b></a></td>
+<td align="right"><b>71</b></td>
+<td align="right">0</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/yetimdasturchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yetimdasturchi/openbudget-vote-bot"><b>yetimdasturchi/openbudget-vote-bot</b></a></td>
-<td align="right"><b>29</b></td>
-<td align="right">17</td>
-<td>PHP</td>
+<td><img src="https://github.com/abadovsardor45-alt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abadovsardor45-alt/5"><b>abadovsardor45-alt/5</b></a></td>
+<td align="right"><b>71</b></td>
+<td align="right">0</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/ElbekDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElbekDeveloper/CashOverflow"><b>ElbekDeveloper/CashOverflow</b></a><br><sub>Cash Knowlege Here</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">17</td>
-<td>C#</td>
+<td><img src="https://github.com/abadovsardor45-alt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abadovsardor45-alt/6"><b>abadovsardor45-alt/6</b></a></td>
+<td align="right"><b>71</b></td>
+<td align="right">0</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/yunuscode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yunuscode/yunusai"><b>yunuscode/yunusai</b></a></td>
-<td align="right"><b>24</b></td>
-<td align="right">2</td>
-<td>EJS</td>
+<td><img src="https://github.com/abadovsardor45-alt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abadovsardor45-alt/7"><b>abadovsardor45-alt/7</b></a></td>
+<td align="right"><b>71</b></td>
+<td align="right">0</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/OybekKayumov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OybekKayumov/portfolio-project"><b>OybekKayumov/portfolio-project</b></a><br><sub>This is my portfolio page that I built with HTML/CSS and JavaScript</sub></td>
-<td align="right"><b>24</b></td>
+<td><img src="https://github.com/abadovsardor45-alt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abadovsardor45-alt/8"><b>abadovsardor45-alt/8</b></a></td>
+<td align="right"><b>71</b></td>
 <td align="right">0</td>
-<td>CSS</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/codeby-umar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeby-umar/codeby-umar"><b>codeby-umar/codeby-umar</b></a><br><sub>💻 Frontend Developer &#124; 1 years of experience 🛠️ Currently learning &#124; Backend Development 📂 Passionate about &#124; coding…</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">5</td>
-<td>—</td>
+<td><img src="https://github.com/abadovsardor45-alt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abadovsardor45-alt/9"><b>abadovsardor45-alt/9</b></a></td>
+<td align="right"><b>71</b></td>
+<td align="right">0</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/KhujamovCodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhujamovCodes/Portifolio"><b>KhujamovCodes/Portifolio</b></a></td>
-<td align="right"><b>22</b></td>
+<td><img src="https://github.com/abadovsardor45-alt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abadovsardor45-alt/1"><b>abadovsardor45-alt/1</b></a></td>
+<td align="right"><b>70</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
@@ -729,7 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 22 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

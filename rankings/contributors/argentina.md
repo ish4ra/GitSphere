@@ -79,10 +79,10 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/sammwyy"><img src="https://avatars.githubusercontent.com/u/44925968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammwyy"><b>Sammwy</b></a><br><sub>&#64;sammwyy · 2,745 followers</sub></td>
-<td align="right"><b>4,014</b></td>
-<td align="right">3,770</td>
-<td align="right">165</td>
+<td><a href="https://github.com/sammwyy"><img src="https://avatars.githubusercontent.com/u/44925968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammwyy"><b>Sammwy</b></a><br><sub>&#64;sammwyy · 2,744 followers</sub></td>
+<td align="right"><b>4,219</b></td>
+<td align="right">3,875</td>
+<td align="right">265</td>
 <td align="right">8</td>
 <td align="right">2</td>
 </tr>
@@ -106,7 +106,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/spalladino"><img src="https://avatars.githubusercontent.com/u/429604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spalladino"><b>Santiago Palladino</b></a><br><sub>&#64;spalladino · 756 followers</sub></td>
+<td><a href="https://github.com/spalladino"><img src="https://avatars.githubusercontent.com/u/429604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spalladino"><b>Santiago Palladino</b></a><br><sub>&#64;spalladino · 755 followers</sub></td>
 <td align="right"><b>3,033</b></td>
 <td align="right">1,615</td>
 <td align="right">946</td>
@@ -241,7 +241,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/avdata99"><img src="https://avatars.githubusercontent.com/u/3237309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avdata99"><b>Andres Vazquez</b></a><br><sub>&#64;avdata99 · 117 followers</sub></td>
+<td><a href="https://github.com/avdata99"><img src="https://avatars.githubusercontent.com/u/3237309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avdata99"><b>Andres Vazquez</b></a><br><sub>&#64;avdata99 · 118 followers</sub></td>
 <td align="right"><b>1,409</b></td>
 <td align="right">1,073</td>
 <td align="right">186</td>
@@ -538,7 +538,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/dacap"><img src="https://avatars.githubusercontent.com/u/39654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dacap"><b>David Capello</b></a><br><sub>&#64;dacap · 1,017 followers</sub></td>
+<td><a href="https://github.com/dacap"><img src="https://avatars.githubusercontent.com/u/39654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dacap"><b>David Capello</b></a><br><sub>&#64;dacap · 1,018 followers</sub></td>
 <td align="right"><b>433</b></td>
 <td align="right">252</td>
 <td align="right">62</td>
@@ -1587,7 +1587,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 188 of 1,213 discovered developers (1,025 awaiting measurement).
+- **Measured:** 188 of 1,300 discovered developers (1,112 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 109 in round 1.

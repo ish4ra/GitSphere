@@ -106,6 +106,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/bahdcoder"><img src="https://avatars.githubusercontent.com/u/19477966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahdcoder"><b>Frantz Kati</b></a><br><sub>&#64;bahdcoder · 869 followers</sub></td>
+<td align="right"><b>2,595</b></td>
+<td align="right">2,233</td>
+<td align="right">254</td>
+<td align="right">3</td>
+<td align="right">103</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/ALIPHATICHYD"><img src="https://avatars.githubusercontent.com/u/105937740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALIPHATICHYD"><b>ALIPHATIC D. فؤاد</b></a><br><sub>&#64;ALIPHATICHYD · 242 followers</sub></td>
 <td align="right"><b>2,311</b></td>
 <td align="right">1,295</td>
@@ -114,7 +123,7 @@
 <td align="right">604</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/appcypher"><img src="https://avatars.githubusercontent.com/u/20358651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/appcypher"><b>Stephen Akinyemi</b></a><br><sub>&#64;appcypher · 832 followers</sub></td>
 <td align="right"><b>2,265</b></td>
 <td align="right">1,185</td>
@@ -123,7 +132,7 @@
 <td align="right">17</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/influx6"><img src="https://avatars.githubusercontent.com/u/131629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/influx6"><b>Ewetumo Alexander</b></a><br><sub>&#64;influx6 · 382 followers</sub></td>
 <td align="right"><b>2,097</b></td>
 <td align="right">1,265</td>
@@ -132,22 +141,13 @@
 <td align="right">548</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/bytegen-dev"><img src="https://avatars.githubusercontent.com/u/105110746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bytegen-dev"><b>Isaac.</b></a><br><sub>&#64;bytegen-dev · 112 followers</sub></td>
 <td align="right"><b>2,045</b></td>
 <td align="right">1,712</td>
 <td align="right">245</td>
 <td align="right">38</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/bahdcoder"><img src="https://avatars.githubusercontent.com/u/19477966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahdcoder"><b>Frantz Kati</b></a><br><sub>&#64;bahdcoder · 869 followers</sub></td>
-<td align="right"><b>1,748</b></td>
-<td align="right">1,530</td>
-<td align="right">137</td>
-<td align="right">3</td>
-<td align="right">76</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -179,10 +179,10 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/adelowo"><img src="https://avatars.githubusercontent.com/u/12677701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adelowo"><b>Lanre Adelowo</b></a><br><sub>&#64;adelowo · 558 followers</sub></td>
-<td align="right"><b>1,438</b></td>
-<td align="right">455</td>
-<td align="right">416</td>
-<td align="right">552</td>
+<td align="right"><b>1,437</b></td>
+<td align="right">451</td>
+<td align="right">413</td>
+<td align="right">558</td>
 <td align="right">1</td>
 </tr>
 <tr>

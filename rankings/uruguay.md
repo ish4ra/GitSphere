@@ -275,17 +275,17 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/rogsme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rogsme/yams"><b>rogsme/yams</b></a><br><sub>yams: Yet Another Media Server. My personal media server, easy to install in a bash script. This repository is a mirror…</sub></td>
+<td align="right"><b>327</b></td>
+<td align="right">27</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/ismamz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismamz/postcss-utilities"><b>ismamz/postcss-utilities</b></a><br><sub>PostCSS plugin to add a collection of mixins, shortcuts, helpers and tools for your CSS</sub></td>
 <td align="right"><b>327</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><img src="https://github.com/rogsme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rogsme/yams"><b>rogsme/yams</b></a><br><sub>yams: Yet Another Media Server. My personal media server, easy to install in a bash script. This repository is a mirror…</sub></td>
-<td align="right"><b>325</b></td>
-<td align="right">27</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -688,38 +688,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/germanalvarez15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/germanalvarez15/nfsmw-vita"><b>germanalvarez15/nfsmw-vita</b></a><br><sub>Need for Speed: Most Wanted (PS2) port to PS Vita</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/gerfagerfa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerfagerfa/car_rental"><b>gerfagerfa/car&#95;rental</b></a><br><sub>Car Rental App in Flutter</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">65</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/g3rv4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/g3rv4/Refined"><b>g3rv4/Refined</b></a> <sub>archived</sub><br><sub>An extension to personalize Slack</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">121</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ElMassimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElMassimo/types_from_serializers"><b>ElMassimo/types&#95;from&#95;serializers</b></a><br><sub>✅ Generate TypeScript interfaces from your JSON serializers</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">17</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/fedekau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fedekau/terraform-with-circleci-example"><b>fedekau/terraform-with-circleci-example</b></a><br><sub>This is an example of automatic deployments of your infrastructure using terraform and CircleCI 2.0 workflows</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">58</td>
 <td>HCL</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/SantiagoGdaR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SantiagoGdaR/vanilla-spa"><b>SantiagoGdaR/vanilla-spa</b></a></td>
-<td align="right"><b>153</b></td>
-<td align="right">66</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 153 stars; 150 attributed candidates are tracked.
-- 149 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

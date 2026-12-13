@@ -125,8 +125,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/xiv3r"><img src="https://avatars.githubusercontent.com/u/117867334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiv3r"><b>𝑹𝒂𝒇𝒇 𝑨𝒍𝒅𝒔</b></a><br><sub>&#64;xiv3r · 832 followers</sub></td>
-<td align="right"><b>3,986</b></td>
-<td align="right">3,880</td>
+<td align="right"><b>3,985</b></td>
+<td align="right">3,879</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">4</td>
@@ -655,7 +655,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/tjmonsi"><img src="https://avatars.githubusercontent.com/u/2645718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tjmonsi"><b>Toni-Jan Keith Monserrat</b></a><br><sub>&#64;tjmonsi · 121 followers</sub></td>
+<td><a href="https://github.com/tjmonsi"><img src="https://avatars.githubusercontent.com/u/2645718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tjmonsi"><b>Toni-Jan Keith Monserrat</b></a><br><sub>&#64;tjmonsi · 122 followers</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">276</td>
 <td align="right">0</td>
@@ -1398,7 +1398,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 996 discovered developers (837 awaiting measurement).
+- **Measured:** 159 of 999 discovered developers (840 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 210 in round 1.

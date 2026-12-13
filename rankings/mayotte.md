@@ -14,9 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **49** | 13 Dec 2026 | <a href="../data/YT.json">JSON</a> |
+| 🟡 Provisional | **51** | 13 Dec 2026 | <a href="../data/YT.json">JSON</a> |
 
-> **Not yet re-verified.** 48 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 46 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -32,14 +32,14 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><img src="https://github.com/nuthered.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuthered/contrib-pool-3-984"><b>nuthered/contrib-pool-3-984</b></a></td>
+<td><img src="https://github.com/nuthered.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuthered/contrib-pool-3-984"><b>nuthered/contrib-pool-3-984</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">3</td>
-<td><img src="https://github.com/nykopol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nykopol/gpsd-client"><b>nykopol/gpsd-client</b></a></td>
+<td><img src="https://github.com/nykopol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nykopol/gpsd-client"><b>nykopol/gpsd-client</b></a><br><sub>PHP Client for GPSD service</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
@@ -249,118 +249,132 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/MAY97670.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MAY97670/chatbox-shimaore"><b>MAY97670/chatbox-shimaore</b></a></td>
+<td><img src="https://github.com/mattoiras90-netizen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattoiras90-netizen/Entreprises-et-Associations-de-Tsingoni"><b>mattoiras90-netizen/Entreprises-et-Associations-de-Tsingoni</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/MAY97670.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MAY97670/chatbox-shimaore"><b>MAY97670/chatbox-shimaore</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/michelc976.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michelc976/projet1"><b>michelc976/projet1</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/mirghaneoussenisamirdine-create.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mirghaneoussenisamirdine-create/Site-pour-des-sensibilit-s-free_fire"><b>mirghaneoussenisamirdine-create/Site-pour-des-sensibilit-s-free&#95;fire</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
+<td><img src="https://github.com/moussa976-mayotte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moussa976-mayotte/shiny-meme"><b>moussa976-mayotte/shiny-meme</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/naoufalitp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naoufalitp/backend"><b>naoufalitp/backend</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">39</td>
 <td><img src="https://github.com/ndzakou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndzakou/SAYNA-SITE-TEST"><b>ndzakou/SAYNA-SITE-TEST</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">40</td>
 <td><img src="https://github.com/NSI976.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NSI976/jeudi"><b>NSI976/jeudi</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">41</td>
 <td><img src="https://github.com/shamounni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shamounni/Keyminder"><b>shamounni/Keyminder</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">42</td>
 <td><img src="https://github.com/sirel976ent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sirel976ent/maecha-vow-vow"><b>sirel976ent/maecha-vow-vow</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">43</td>
 <td><img src="https://github.com/spartapidoras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spartapidoras/spartapidoras"><b>spartapidoras/spartapidoras</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">44</td>
 <td><img src="https://github.com/tadjiddine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tadjiddine/275961"><b>tadjiddine/275961</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">45</td>
 <td><img src="https://github.com/TechNerdSam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TechNerdSam/silver-octo-disco"><b>TechNerdSam/silver-octo-disco</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Thanane15M.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thanane15M/telegram-agent-router"><b>Thanane15M/telegram-agent-router</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PLpgSQL</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">47</td>
 <td><img src="https://github.com/Tilin-apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tilin-apps/Tilinder"><b>Tilin-apps/Tilinder</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">48</td>
 <td><img src="https://github.com/tuthur9A.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuthur9A/aggregatorvue"><b>tuthur9A/aggregatorvue</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">49</td>
 <td><img src="https://github.com/vyctoriamarillac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vyctoriamarillac/vyctoriamarillac"><b>vyctoriamarillac/vyctoriamarillac</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">50</td>
 <td><img src="https://github.com/w6srgsssbs-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/w6srgsssbs-ai/portailV3"><b>w6srgsssbs-ai/portailV3</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">51</td>
 <td><img src="https://github.com/ysirus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ysirus/sayna-Commentinternetfonctionne-Entrainementnternet"><b>ysirus/sayna-Commentinternetfonctionne-Entrainementnternet</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -374,10 +388,10 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 49 attributed candidates are tracked.
-- 48 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 51 attributed candidates are tracked.
+- 46 entries were carried over from the previous dataset and are pending revalidation.
 - 52 multi-repository owners are queued for expansion.
-- **Location discovery:** term 20 of 56 in round 1.
+- **Location discovery:** term 23 of 56 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

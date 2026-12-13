@@ -1493,52 +1493,52 @@
 </tr>
 <tr>
 <td align="right">211</td>
-<td><a href="https://github.com/gaye-lamine"><img src="https://avatars.githubusercontent.com/u/159743488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaye-lamine"><b>Lamine Gaye</b></a><br><sub>&#64;gaye-lamine</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">142</td>
-<td><sub>senegal</sub></td>
-</tr>
-<tr>
-<td align="right">212</td>
 <td><a href="https://github.com/cbag1"><img src="https://avatars.githubusercontent.com/u/20257926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cbag1"><b>Cheikh Babacar GOUDIABY</b></a><br><sub>&#64;cbag1</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">52</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">213</td>
+<td align="right">212</td>
 <td><a href="https://github.com/diallohouleymatou"><img src="https://avatars.githubusercontent.com/u/174140203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diallohouleymatou"><b>Houleymatou DIALLO</b></a><br><sub>&#64;diallohouleymatou</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">35</td>
 <td><sub>dakar, senegal</sub></td>
 </tr>
 <tr>
-<td align="right">214</td>
+<td align="right">213</td>
 <td><a href="https://github.com/ousseynou98"><img src="https://avatars.githubusercontent.com/u/39404373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ousseynou98"><b>el hadji ousseynou DJITE</b></a><br><sub>&#64;ousseynou98</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">25</td>
 <td><sub>Dakar,Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">215</td>
+<td align="right">214</td>
 <td><a href="https://github.com/MariemeKmr"><img src="https://avatars.githubusercontent.com/u/198469833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MariemeKmr"><b>Marième KAMARA</b></a><br><sub>&#64;MariemeKmr</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">22</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">216</td>
+<td align="right">215</td>
 <td><a href="https://github.com/devmagatte"><img src="https://avatars.githubusercontent.com/u/103048621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devmagatte"><b>Magatte Diallo</b></a><br><sub>&#64;devmagatte</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">13</td>
 <td><sub>Saint-louis Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">217</td>
+<td align="right">216</td>
 <td><a href="https://github.com/MMbodj"><img src="https://avatars.githubusercontent.com/u/63833108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MMbodj"><b>Mamadou Mbodj</b></a><br><sub>&#64;MMbodj</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">5</td>
 <td><sub>Dakar, Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">217</td>
+<td><a href="https://github.com/gaye-lamine"><img src="https://avatars.githubusercontent.com/u/159743488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaye-lamine"><b>Lamine Gaye</b></a><br><sub>&#64;gaye-lamine</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">142</td>
+<td><sub>senegal</sub></td>
 </tr>
 <tr>
 <td align="right">218</td>

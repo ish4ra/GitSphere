@@ -89,8 +89,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/omar-dulaimi"><img src="https://avatars.githubusercontent.com/u/11743389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omar-dulaimi"><b>Omar Dulaimi</b></a><br><sub>&#64;omar-dulaimi · 195 followers</sub></td>
-<td align="right"><b>1,875</b></td>
-<td align="right">1,627</td>
+<td align="right"><b>1,871</b></td>
+<td align="right">1,624</td>
 <td align="right">225</td>
 <td align="right">1</td>
 <td align="right">3</td>
@@ -179,8 +179,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/nancyalaswad90"><img src="https://avatars.githubusercontent.com/u/36210723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nancyalaswad90"><b>Ms. Nancy Al Aswad</b></a><br><sub>&#64;nancyalaswad90 · 330 followers</sub></td>
-<td align="right"><b>537</b></td>
-<td align="right">527</td>
+<td align="right"><b>512</b></td>
+<td align="right">502</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -286,7 +286,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/adanwosudev"><img src="https://avatars.githubusercontent.com/u/325333730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adanwosudev"><b>Omar</b></a><br><sub>&#64;adanwosudev · 112 followers</sub></td>
+<td><a href="https://github.com/adanwosudev"><img src="https://avatars.githubusercontent.com/u/325333730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adanwosudev"><b>Omar</b></a><br><sub>&#64;adanwosudev · 118 followers</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">128</td>
 <td align="right">15</td>

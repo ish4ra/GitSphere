@@ -161,11 +161,11 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/utilForever"><img src="https://avatars.githubusercontent.com/u/5622661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utilForever"><b>Chris Ohk</b></a><br><sub>&#64;utilForever · 4,156 followers</sub></td>
-<td align="right"><b>7,828</b></td>
-<td align="right">5,673</td>
-<td align="right">777</td>
-<td align="right">428</td>
-<td align="right">919</td>
+<td align="right"><b>7,988</b></td>
+<td align="right">5,755</td>
+<td align="right">787</td>
+<td align="right">464</td>
+<td align="right">951</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -322,7 +322,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/tmdgusya"><img src="https://avatars.githubusercontent.com/u/57784077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmdgusya"><b>roach</b></a><br><sub>&#64;tmdgusya · 256 followers</sub></td>
+<td><a href="https://github.com/tmdgusya"><img src="https://avatars.githubusercontent.com/u/57784077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmdgusya"><b>roach</b></a><br><sub>&#64;tmdgusya · 257 followers</sub></td>
 <td align="right"><b>2,517</b></td>
 <td align="right">2,284</td>
 <td align="right">144</td>
@@ -1389,7 +1389,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 154 of 1,584 discovered developers (1,430 awaiting measurement).
+- **Measured:** 154 of 1,587 discovered developers (1,433 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 152 in round 1.

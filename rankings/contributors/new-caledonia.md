@@ -35,11 +35,11 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/adriens"><img src="https://avatars.githubusercontent.com/u/5235127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adriens"><b>SALES</b></a><br><sub>&#64;adriens · 82 followers</sub></td>
-<td align="right"><b>3,350</b></td>
-<td align="right">2,773</td>
-<td align="right">293</td>
+<td align="right"><b>3,442</b></td>
+<td align="right">2,803</td>
+<td align="right">301</td>
 <td align="right">15</td>
-<td align="right">235</td>
+<td align="right">291</td>
 </tr>
 <tr>
 <td align="right">3</td>
@@ -367,15 +367,6 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/6pheR"><img src="https://avatars.githubusercontent.com/u/26140030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/6pheR"><b>CipheR&#95;</b></a><br><sub>&#64;6pheR · 8 followers</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">20</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/f-k-z"><img src="https://avatars.githubusercontent.com/u/2404347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f-k-z"><b>François</b></a><br><sub>&#64;f-k-z · 3 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">19</td>
@@ -384,7 +375,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/bpouzet"><img src="https://avatars.githubusercontent.com/u/1146675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bpouzet"><b>Benoît Pouzet</b></a><br><sub>&#64;bpouzet · 2 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">11</td>
@@ -393,11 +384,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Anth-Rak"><img src="https://avatars.githubusercontent.com/u/274680046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anth-Rak"><b>Anth-Rak</b></a><br><sub>&#64;Anth-Rak · 0 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">16</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/6pheR"><img src="https://avatars.githubusercontent.com/u/26140030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/6pheR"><b>CipheR&#95;</b></a><br><sub>&#64;6pheR · 8 followers</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">13</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

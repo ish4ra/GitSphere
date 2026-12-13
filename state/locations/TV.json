@@ -1,14 +1,16 @@
 {
 "schemaVersion": 3,
 "country": "TV",
-"round": 1,
-"roundStartedAt": "2026-11-24T11:14:12.071Z",
+"round": 2,
+"roundStartedAt": "2026-12-13T05:27:34.820Z",
 "terms": {"count":21,"fingerprint":"21:9e0b4d19"},
-"termIndex": 21,
+"termIndex": 0,
 "specIndex": 0,
 "active": null,
 "unresolved": [],
-"completedRounds": [],
+"completedRounds": [
+  {"round":1,"startedAt":"2026-11-24T11:14:12.071Z","completedAt":"2026-12-13T05:27:34.820Z","terms":21,"unresolved":0}
+],
 "stats": {"requests":42,"pages":42,"accounts":39},
 "updatedAt": "2026-12-10T18:18:19.867Z"
 }

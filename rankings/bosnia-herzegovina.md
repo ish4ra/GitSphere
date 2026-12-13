@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/BA.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/BA.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/inputsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inputsh/awesome-linux"><b>inputsh/awesome-linux</b></a> <sub>archived</sub><br><sub>:penguin: A list of awesome projects and resources that make Linux even more awesome. :penguin:</sub></td>
-<td align="right"><b>5,228</b></td>
+<td align="right"><b>5,227</b></td>
 <td align="right">425</td>
 <td>—</td>
 </tr>
@@ -359,367 +359,367 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/almir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/almir/docker-webhook"><b>almir/docker-webhook</b></a><br><sub>Dockerized https://github.com/adnanh/webhook</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">61</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/AleksaMCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AleksaMCode/Preferred-Network-List-Sniffer"><b>AleksaMCode/Preferred-Network-List-Sniffer</b></a><br><sub>A reconnaissance tool for capturing and displaying SSIDs from device&#39;s Preferred Network List.</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/BenjaminMahmic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenjaminMahmic/collapsible_drawer"><b>BenjaminMahmic/collapsible&#95;drawer</b></a><br><sub>Animated collapsible app drawer</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">50</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/mstijak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mstijak/tdo"><b>mstijak/tdo</b></a><br><sub>Keyboard driven, hackable TODO list</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">25</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/code-forge-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-forge-io/vite-plugin-icons-spritesheet"><b>code-forge-io/vite-plugin-icons-spritesheet</b></a><br><sub>Vite plugin that listens to an icon folder and outputs a spritesheet with optional types to specified location</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/admirhodzic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/admirhodzic/multiselect-dropdown"><b>admirhodzic/multiselect-dropdown</b></a><br><sub>Multiselect dropdown in pure JavaScript with no dependencies</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">66</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/adnanrahic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanrahic/a-crash-course-on-serverless-auth"><b>adnanrahic/a-crash-course-on-serverless-auth</b></a><br><sub>A short and easy boilerplate showcasing JWT auth with Nodejs, the Serverless framework, MongoDB and AWS Lambda.</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">38</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/xiprox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiprox/SimpleRatingView"><b>xiprox/SimpleRatingView</b></a><br><sub>A rating toggle for Android which switches between 3 rating levels: positive, neutral, and negative.</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">27</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/komljen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/komljen/helm-charts"><b>komljen/helm-charts</b></a><br><sub>Helm charts - Apps for Kubernetes</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">97</td>
 <td>Smarty</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/NurudinImsirovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NurudinImsirovic/windows-cursors-modern"><b>NurudinImsirovic/windows-cursors-modern</b></a><br><sub>Windows Modern Cursors – Improved Aero for DPI and Dark Mode</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/penumbra23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/penumbra23/pura"><b>penumbra23/pura</b></a><br><sub>Easy to use, extendable, OCI-compliant container runtime written in pure Rust</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">15</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/BenjaminMahmic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenjaminMahmic/shoes_shop"><b>BenjaminMahmic/shoes&#95;shop</b></a><br><sub>Flutter Shoes Shop App - UI</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">39</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/ribice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ribice/twisk"><b>ribice/twisk</b></a><br><sub>Golang RPC starter kit with Twirp</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">4</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/BranislavLazic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BranislavLazic/SwingTutorials"><b>BranislavLazic/SwingTutorials</b></a><br><sub>Tutorials for Java&#39;s Swing UI toolkit explaining how to use particular components</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">61</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/adnanrahic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanrahic/serverless-docker-image-resize"><b>adnanrahic/serverless-docker-image-resize</b></a><br><sub>Simple serverless image resize on-the-fly - Deploy with one command - Built with AWS Lambda and S3</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">27</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/adnanrahic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanrahic/serverless-side-rendering-react-next"><b>adnanrahic/serverless-side-rendering-react-next</b></a><br><sub>Sample repo for setting up Next and React on AWS Lambda with the Serverless Framework.</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">33</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/code-forge-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-forge-io/open-source-stack"><b>code-forge-io/open-source-stack</b></a><br><sub>Minimal stack to ship npm packages in CJS/ESM with Typescript</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/borisdj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borisdj/CsCodeGenerator"><b>borisdj/CsCodeGenerator</b></a><br><sub>Easy C# class and code generation, POCO object and Methods creation</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">17</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/adnanrahic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanrahic/serverless-side-rendering-vue-nuxt"><b>adnanrahic/serverless-side-rendering-vue-nuxt</b></a><br><sub>Sample project for using Nuxt.js to create a server-side rendered Vue.js app on AWS Lambda and AWS API Gateway.</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">35</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/BenjaminMahmic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenjaminMahmic/fashion_shop_ui"><b>BenjaminMahmic/fashion&#95;shop&#95;ui</b></a><br><sub>Fashion shop app UI made with Flutter</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">38</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/codaxy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codaxy/dashboards"><b>codaxy/dashboards</b></a><br><sub>Drag &amp; drop dashboard builder!</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/sake92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sake92/hepek"><b>sake92/hepek</b></a><br><sub>Typesafe HTML templates and static site generator in pure Scala</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">11</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/C-REMO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/C-REMO/Obscure-IP-Obfuscator"><b>C-REMO/Obscure-IP-Obfuscator</b></a><br><sub>Simple script you can use to convert and obscure any IP address of any host.</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/ribice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ribice/gorsk-gin"><b>ribice/gorsk-gin</b></a><br><sub>🔥 Idiomatic Golang Restful Starter Kit using Gin</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">26</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Innovic-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Innovic-io/angular-nestjs-rendering"><b>Innovic-io/angular-nestjs-rendering</b></a><br><sub>Angular 5+ server side rendering using NestJS :star: :fire: :boom:</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/vladotesanovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladotesanovic/typescript-mongoose-express"><b>vladotesanovic/typescript-mongoose-express</b></a><br><sub>Express and Mongoose ( async - await implementation )</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">29</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/code-forge-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-forge-io/seo-tools"><b>code-forge-io/seo-tools</b></a><br><sub>Set of helpers designed to help you create, maintain and develop your SEO</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/ssaaffaakk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssaaffaakk/Lilly"><b>ssaaffaakk/Lilly</b></a><br><sub>Bosnian-first offline assistant: type, speak, and snap street text → English. FastAPI app + Kaggle-trained listen/read…</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/BenjaminMahmic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenjaminMahmic/airplane_ticket_app"><b>BenjaminMahmic/airplane&#95;ticket&#95;app</b></a><br><sub>Airplane ticket app with animated drawer</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">38</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/SamirHodzic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamirHodzic/ngx-snake"><b>SamirHodzic/ngx-snake</b></a><br><sub>Snake arcade game implemented in Angular 7</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">72</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/ribice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ribice/golang-swaggerui-example"><b>ribice/golang-swaggerui-example</b></a><br><sub>SwaggerUI generation example for Golang</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">16</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/code-forge-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-forge-io/Remix-Forge"><b>code-forge-io/Remix-Forge</b></a><br><sub>VS Code extension that allows you to generate configurable Remix code</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/SamirHodzic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamirHodzic/ngx-youtube-player"><b>SamirHodzic/ngx-youtube-player</b></a><br><sub>YouTube player app built with Angular 7</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">45</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/adnanh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanh/webscrot"><b>adnanh/webscrot</b></a><br><sub>Render screenshots of given urls on Linux using Xvfb, midori, ratpoison &amp; ImageMagick</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">9</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/amerhukic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amerhukic/Browser"><b>amerhukic/Browser</b></a><br><sub>Clone of the redesigned Safari iOS app for iOS 15</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">12</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/komljen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/komljen/ceph-salt"><b>komljen/ceph-salt</b></a><br><sub>Ceph cluster deployment with SaltStack</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">17</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/adnanrahic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanrahic/lambda-mailer"><b>adnanrahic/lambda-mailer</b></a><br><sub>Simple module for receiving an email from a contact form on your website.</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/vernes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vernes/YiiMailer"><b>vernes/YiiMailer</b></a><br><sub>Yii extension for sending emails with layouts using PHPMailer</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">36</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/ATLANTBH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ATLANTBH/jmeter-components"><b>ATLANTBH/jmeter-components</b></a><br><sub>Apache jMeter components</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">49</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/goranefbl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goranefbl/wpgens-wordpress-react-admin-panel"><b>goranefbl/wpgens-wordpress-react-admin-panel</b></a><br><sub>Beautiful WordPress Plugin Admin Panel in React and REST API. Simple to use.</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/miroslavpopovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miroslavpopovic/aspnetcore-workshop"><b>miroslavpopovic/aspnetcore-workshop</b></a><br><sub>A sample code and instructions for ASP.NET Core 3.0 workshop</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">16</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/sake92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sake92/nand2tetris"><b>sake92/nand2tetris</b></a><br><sub>Nand2Tetris course solutions</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">26</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/miroslavvidovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miroslavvidovic/rofi-scripts"><b>miroslavvidovic/rofi-scripts</b></a><br><sub>Small scripts for rofi</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">7</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/inelpandzic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inelpandzic/imdgo"><b>inelpandzic/imdgo</b></a><br><sub>A simple In-Memory Data Grid in Go</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/BenjaminMahmic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenjaminMahmic/Chat-App-UI"><b>BenjaminMahmic/Chat-App-UI</b></a></td>
 <td align="right"><b>74</b></td>
 <td align="right">30</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/BranislavLazic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BranislavLazic/spring-thymeleaf-pagination"><b>BranislavLazic/spring-thymeleaf-pagination</b></a><br><sub>Spring Boot application that demonstrates pagination with Thymeleaf template engine</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">37</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/zoran-petrovic-87.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zoran-petrovic-87/WebApiBoilerplate"><b>zoran-petrovic-87/WebApiBoilerplate</b></a><br><sub>Boilerplate project for ASP.NET Core WebAPI: user registration and authentication, localization, logging, sending email…</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">14</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/awsbosnia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awsbosnia/devops-aws-mentorship-program"><b>awsbosnia/devops-aws-mentorship-program</b></a><br><sub>Repository used for AWS Community Bosnia DevOps Mentorship program</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">26</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/edinSahbaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edinSahbaz/clean-api-template"><b>edinSahbaz/clean-api-template</b></a><br><sub>Template for Asp.Net Core Web API with CLEAN architecture and CQRS Pattern.</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">26</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/amarsahinovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amarsahinovic/django-zurb-foundation"><b>amarsahinovic/django-zurb-foundation</b></a><br><sub>Django Zurb Foundation 5 package</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">20</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/emchooo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emchooo/mailness"><b>emchooo/mailness</b></a><br><sub>Mailness - self hosted email marketing platform</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">23</td>
-<td>PHP</td>
-</tr>
-<tr>
 <td align="right">99</td>
-<td><img src="https://github.com/Admer456.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Admer456/halflife-adm"><b>Admer456/halflife-adm</b></a> <sub>archived</sub><br><sub>Half-Life: Advanced Development Mod</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">1</td>
-<td>C++</td>
+<td><img src="https://github.com/klikaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klikaba/klika-os"><b>klikaba/klika-os</b></a><br><sub>Hobbyist and educational operating system written in C</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">13</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/hernad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hernad/easyrec"><b>hernad/easyrec</b></a> <sub>archived</sub><br><sub>easyrec</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">31</td>
-<td>Java</td>
+<td><img src="https://github.com/stefanvranjes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanvranjes/Vigilante2Unity"><b>stefanvranjes/Vigilante2Unity</b></a><br><sub>A project aimed to bring Vigilante 8: 2nd Offense to the Unity Engine. Support this project by donating! paypal.me/stef…</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">10</td>
+<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -727,10 +727,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 54 stars; 150 attributed candidates are tracked.
-- 149 multi-repository owners are queued for expansion.
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Cutoff:** the last listed repository has 71 stars; 150 attributed candidates are tracked.
+- 147 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

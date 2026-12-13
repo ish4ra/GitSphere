@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/HT.json">JSON</a> |
 
-> **Not yet re-verified.** 83 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 65 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -151,56 +151,56 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/Doberto555.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Doberto555/QUEEN-VALENTINA-MD"><b>Doberto555/QUEEN-VALENTINA-MD</b></a></td>
+<td><img src="https://github.com/Doberto555.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Doberto555/QUEEN-VALENTINA-MD"><b>Doberto555/QUEEN-VALENTINA-MD</b></a><br><sub>ᴛʜɪs ɪs sigma x ᴛᴇᴄʜ ʙᴏᴛ ᴄʀᴇᴀᴛᴇᴅ ʙʏ Sigma 2026 ᴛʜᴇ ʙᴇsᴛ ᴡʜᴀᴛsᴀᴘᴘ ʙᴏᴛ</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/AnnLite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnnLite/Annlite"><b>AnnLite/Annlite</b></a></td>
+<td><img src="https://github.com/raulincadet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raulincadet/forex"><b>raulincadet/forex</b></a><br><sub>A machine learning dashboard, forecasting the exchange rates of the most traded currencies.</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
+<td align="right">2</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/brucy34.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brucy34/Petite-Caisse"><b>brucy34/Petite-Caisse</b></a></td>
+<td><img src="https://github.com/AnnLite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnnLite/Annlite"><b>AnnLite/Annlite</b></a><br><sub>AnnLite is a Christian platform for prayer, Bible reading, reflection and transparent charitable giving. Web, mobile, a…</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/brucy34.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brucy34/Petite-Caisse"><b>brucy34/Petite-Caisse</b></a><br><sub>An application wich can journalized &quot;Petite Caisse&quot;</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">22</td>
-<td><img src="https://github.com/cterogene.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cterogene/NFTShowcase"><b>cterogene/NFTShowcase</b></a></td>
+<td align="right">23</td>
+<td><img src="https://github.com/cterogene.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cterogene/NFTShowcase"><b>cterogene/NFTShowcase</b></a><br><sub>Landing page for the NFT Mobile App</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">23</td>
-<td><img src="https://github.com/marctysonclebert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marctysonclebert/MarcTyson"><b>marctysonclebert/MarcTyson</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">24</td>
-<td><img src="https://github.com/twokecrypto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twokecrypto/Atelye"><b>twokecrypto/Atelye</b></a></td>
+<td><img src="https://github.com/marctysonclebert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marctysonclebert/MarcTyson"><b>marctysonclebert/MarcTyson</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/raulincadet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raulincadet/forex"><b>raulincadet/forex</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td>Python</td>
+<td><img src="https://github.com/twokecrypto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twokecrypto/Atelye"><b>twokecrypto/Atelye</b></a><br><sub>Sa se atelye pratik LIV komanse ak trading lan ki swiv metod kominote a</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/KeitelDOG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KeitelDOG/react-advanced-comment"><b>KeitelDOG/react-advanced-comment</b></a></td>
+<td><img src="https://github.com/KeitelDOG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KeitelDOG/react-advanced-comment"><b>KeitelDOG/react-advanced-comment</b></a><br><sub>A React library for giving opinion with advanced comment supporting mentions and emoji in contenteditable div</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
@@ -221,21 +221,21 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/acejrafael.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acejrafael/acejrafael"><b>acejrafael/acejrafael</b></a></td>
+<td><img src="https://github.com/acejrafael.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acejrafael/acejrafael"><b>acejrafael/acejrafael</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/Appogithub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Appogithub/marzipano-vr-mode"><b>Appogithub/marzipano-vr-mode</b></a></td>
+<td><img src="https://github.com/Appogithub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Appogithub/marzipano-vr-mode"><b>Appogithub/marzipano-vr-mode</b></a><br><sub>This module adds the following to a Marzipano Tool export: - Mobile Cardboard mode with stereo view and gyroscope; - Im…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/DevBeneymar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevBeneymar/gestion_tache_premium_standard"><b>DevBeneymar/gestion&#95;tache&#95;premium&#95;standard</b></a></td>
+<td><img src="https://github.com/DevBeneymar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevBeneymar/gestion_tache_premium_standard"><b>DevBeneymar/gestion&#95;tache&#95;premium&#95;standard</b></a><br><sub>Gestion Tache</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
@@ -249,21 +249,21 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/MarvelAmazon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarvelAmazon/couresa-ibm-capstone-project"><b>MarvelAmazon/couresa-ibm-capstone-project</b></a></td>
+<td><img src="https://github.com/MarvelAmazon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarvelAmazon/couresa-ibm-capstone-project"><b>MarvelAmazon/couresa-ibm-capstone-project</b></a><br><sub>The Battle of Neighbordhoods</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/midsonlajeanty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/midsonlajeanty/php-moncash-sdk"><b>midsonlajeanty/php-moncash-sdk</b></a></td>
+<td><img src="https://github.com/midsonlajeanty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/midsonlajeanty/php-moncash-sdk"><b>midsonlajeanty/php-moncash-sdk</b></a><br><sub>Minimum SDK to process payment with Digicel Moncash Payment Gateway</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/nico-arch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nico-arch/Konbit"><b>nico-arch/Konbit</b></a></td>
+<td><img src="https://github.com/nico-arch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nico-arch/Konbit"><b>nico-arch/Konbit</b></a><br><sub>Un language informatique en Créole.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C++</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 83 entries were carried over from the previous dataset and are pending revalidation.
+- 65 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

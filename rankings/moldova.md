@@ -31,8 +31,8 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/uptrace"><b>uptrace/uptrace</b></a><br><sub>Open source APM: OpenTelemetry traces, metrics, and logs</sub></td>
-<td align="right"><b>4,324</b></td>
-<td align="right">222</td>
+<td align="right"><b>4,323</b></td>
+<td align="right">221</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/bunrouter"><b>uptrace/bunrouter</b></a><br><sub>Golang HTTP router</sub></td>
-<td align="right"><b>782</b></td>
+<td align="right"><b>781</b></td>
 <td align="right">43</td>
 <td>Go</td>
 </tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/go-clickhouse"><b>uptrace/go-clickhouse</b></a><br><sub>Golang ClickHouse client</sub></td>
-<td align="right"><b>281</b></td>
+<td align="right"><b>280</b></td>
 <td align="right">36</td>
 <td>Go</td>
 </tr>
@@ -667,58 +667,58 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/go-treemux-realworld-example-app"><b>uptrace/go-treemux-realworld-example-app</b></a></td>
+<td align="right"><b>68</b></td>
+<td align="right">12</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/go-realworld-example-app"><b>uptrace/go-realworld-example-app</b></a><br><sub>Exemplary real world application built with Go, Gin, and go-pg</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">11</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/egor-n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egor-n/gunnner"><b>egor-n/gunnner</b></a><br><sub>A handy Dribbble client for Android.</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">9</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Borutsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Borutsky/neumorphism-android"><b>Borutsky/neumorphism-android</b></a><br><sub>Neumorphic components for Android</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">11</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Aragas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aragas/Bannerlord.MBOptionScreen"><b>Aragas/Bannerlord.MBOptionScreen</b></a><br><sub>Mod Configuration Menu. A Module for easy Setting integration. Documentation available.</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">18</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/vfarafonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarafonov/idea-intent-sender-plugin"><b>vfarafonov/idea-intent-sender-plugin</b></a><br><sub>Idea/AndroidStudio plugin for common operation that typically performed via adb shell</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Smekalisty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smekalisty/JustWebRTC"><b>Smekalisty/JustWebRTC</b></a><br><sub>WebRTC without signaling server for Android</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">6</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/mxm-mrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxm-mrz/backend_failure_lab"><b>mxm-mrz/backend&#95;failure&#95;lab</b></a><br><sub>Learn backend engineering through real production failure cases.</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">12</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/texpert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/texpert/shrine-lambda"><b>texpert/shrine-lambda</b></a> <sub>archived</sub><br><sub>AWS Lambda integration for Shrine File Attachment toolkit for Ruby applications</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">0</td>
-<td>Ruby</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/jadenpeek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jadenpeek/ProcessX"><b>jadenpeek/ProcessX</b></a></td>
-<td align="right"><b>19</b></td>
-<td align="right">5</td>
+<td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/uptrace-python"><b>uptrace/uptrace-python</b></a><br><sub>OpenTelemetry Python distribution for Uptrace</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">6</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -729,8 +729,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 19 stars; 148 attributed candidates are tracked.
-- 150 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 29 stars; 150 attributed candidates are tracked.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

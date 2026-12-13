@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **159** | 22 Nov 2026 | <a href="../../data/contributors/CM.json">JSON</a> |
+| 🟡 Provisional | **159** | 23 Nov 2026 | <a href="../../data/contributors/CM.json">JSON</a> |
 
 </div>
 
@@ -80,11 +80,11 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arielpetit"><b>arielpetit</b></a><br><sub>&#64;Arielpetit · 533 followers</sub></td>
-<td align="right"><b>1,693</b></td>
-<td align="right">1,188</td>
-<td align="right">204</td>
-<td align="right">100</td>
-<td align="right">169</td>
+<td align="right"><b>1,692</b></td>
+<td align="right">1,185</td>
+<td align="right">203</td>
+<td align="right">99</td>
+<td align="right">171</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -116,15 +116,15 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/JOELNATHAN544"><img src="https://avatars.githubusercontent.com/u/180976964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JOELNATHAN544"><b>Joel Nathan Wanko</b></a><br><sub>&#64;JOELNATHAN544 · 1,398 followers</sub></td>
-<td align="right"><b>1,391</b></td>
-<td align="right">1,228</td>
-<td align="right">93</td>
+<td align="right"><b>1,368</b></td>
+<td align="right">1,196</td>
+<td align="right">99</td>
 <td align="right">42</td>
-<td align="right">21</td>
+<td align="right">23</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Awambeng"><img src="https://avatars.githubusercontent.com/u/114798938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awambeng"><b>Awambeng</b></a><br><sub>&#64;Awambeng · 108 followers</sub></td>
+<td><a href="https://github.com/Awambeng"><img src="https://avatars.githubusercontent.com/u/114798938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awambeng"><b>Awambeng</b></a><br><sub>&#64;Awambeng · 116 followers</sub></td>
 <td align="right"><b>1,207</b></td>
 <td align="right">617</td>
 <td align="right">225</td>
@@ -1078,7 +1078,7 @@
 </tr>
 <tr>
 <td align="right">118</td>
-<td><a href="https://github.com/JennySimen"><img src="https://avatars.githubusercontent.com/u/44881714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JennySimen"><b>Jennifer Yakam</b></a><br><sub>&#64;JennySimen · 0 followers</sub></td>
+<td><a href="https://github.com/djonmaila"><img src="https://avatars.githubusercontent.com/u/165961723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djonmaila"><b>DJONMAILA PYTHAGORE</b></a><br><sub>&#64;djonmaila · 499 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">14</td>
 <td align="right">0</td>
@@ -1087,9 +1087,9 @@
 </tr>
 <tr>
 <td align="right">119</td>
-<td><a href="https://github.com/djonmaila"><img src="https://avatars.githubusercontent.com/u/165961723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djonmaila"><b>DJONMAILA PYTHAGORE</b></a><br><sub>&#64;djonmaila · 499 followers</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">13</td>
+<td><a href="https://github.com/JennySimen"><img src="https://avatars.githubusercontent.com/u/44881714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JennySimen"><b>Jennifer Yakam</b></a><br><sub>&#64;JennySimen · 0 followers</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">14</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

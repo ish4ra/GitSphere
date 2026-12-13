@@ -502,15 +502,6 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/07Manfaily"><img src="https://avatars.githubusercontent.com/u/68975545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/07Manfaily"><b>Manfaily Roland Yao</b></a><br><sub>&#64;07Manfaily · 3 followers</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">83</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/sackoba11"><img src="https://avatars.githubusercontent.com/u/112129838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sackoba11"><b>Sacko BA</b></a><br><sub>&#64;sackoba11 · 1 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">82</td>
@@ -519,7 +510,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/toure5013"><img src="https://avatars.githubusercontent.com/u/44227093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toure5013"><b>TOURE SOULEYMANE</b></a><br><sub>&#64;toure5013 · 15 followers</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">65</td>
@@ -528,10 +519,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/hadoukone0102"><img src="https://avatars.githubusercontent.com/u/91613084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hadoukone0102"><b>MrDev</b></a><br><sub>&#64;hadoukone0102 · 3 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">78</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/07Manfaily"><img src="https://avatars.githubusercontent.com/u/68975545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/07Manfaily"><b>Manfaily Roland Yao</b></a><br><sub>&#64;07Manfaily · 3 followers</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">73</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

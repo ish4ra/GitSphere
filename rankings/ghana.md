@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GH.json">JSON</a> |
 
-> **Not yet re-verified.** 13 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 7 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -634,35 +634,35 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/abudusamad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abudusamad/EduStream"><b>abudusamad/EduStream</b></a></td>
+<td><img src="https://github.com/sedegah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sedegah/Lumen"><b>sedegah/Lumen</b></a><br><sub>A command-line web browser that renders websites into a structured, readable terminal interface</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/abudusamad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abudusamad/EduStream"><b>abudusamad/EduStream</b></a><br><sub>Edustream is an innovative online learning platform designed to provide accessible, flexible, and high-quality educatio…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><img src="https://github.com/boasare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boasare/DisplaySeismic"><b>boasare/DisplaySeismic</b></a></td>
+<td align="right">90</td>
+<td><img src="https://github.com/boasare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boasare/DisplaySeismic"><b>boasare/DisplaySeismic</b></a><br><sub>I have written a python code to display seismic data in segy format using segyio library. I also extracted two seismic…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">90</td>
-<td><img src="https://github.com/sedegah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sedegah/Lumen"><b>sedegah/Lumen</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">91</td>
-<td><img src="https://github.com/devplacca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devplacca/chrome-IGmd"><b>devplacca/chrome-IGmd</b></a></td>
+<td><img src="https://github.com/devplacca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devplacca/chrome-IGmd"><b>devplacca/chrome-IGmd</b></a><br><sub>A chrome extension that allows you to easily download media (photos and video) on Instagram.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/JoojoB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoojoB/CPT"><b>JoojoB/CPT</b></a></td>
+<td><img src="https://github.com/JoojoB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoojoB/CPT"><b>JoojoB/CPT</b></a><br><sub>This repository contains a Cone Penetration Test (CPT) Data Analysis project aimed at subsurface characterization and g…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 13 entries were carried over from the previous dataset and are pending revalidation.
+- 7 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

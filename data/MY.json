@@ -5,7 +5,7 @@
 "country": {"code":"MY","name":"Malaysia","slug":"malaysia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":269,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":148,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":155,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":269,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":147,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":155,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOPctHXQ","name":"LunaTV","nameWithOwner":"MoonTechLab/LunaTV","url":"https://github.com/MoonTechLab/LunaTV","description":"本项目采用 CC BY-NC-SA 协议，禁止任何商业化行为，任何衍生项目必须保留本项目地址并以相同协议开源","stars":11098,"forks":9339,"primaryLanguage":"TypeScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2025-08-12T13:59:33Z","pushedAt":"2026-09-10T07:57:24Z","archived":false,"owner":{"login":"MoonTechLab","name":"MoonTechLab","type":"Organization","url":"https://github.com/MoonTechLab","location":"Malaysia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTQ2Mjk3NTE=","name":"Stock-Prediction-Models","nameWithOwner":"huseinzol05/Stock-Prediction-Models","url":"https://github.com/huseinzol05/Stock-Prediction-Models","description":"Gathers machine learning and deep learning models for Stock forecasting including trading bots and simulations","stars":9527,"forks":3043,"primaryLanguage":"Jupyter Notebook","license":{"spdxId":"Apache-2.0"},"createdAt":"2017-12-18T10:49:59Z","pushedAt":"2023-04-16T22:03:47Z","archived":true,"owner":{"login":"huseinzol05","name":"HUSEIN ZOLKEPLI","type":"User","url":"https://github.com/huseinzol05","location":"Kedah, Malaysia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyNTAzMjk3NzQ=","name":"JSScanner","nameWithOwner":"dark-warlord14/JSScanner","url":"https://github.com/dark-warlord14/JSScanner","description":"You can read the writeup on this script here","stars":269,"forks":63,"primaryLanguage":"Shell","license":null,"createdAt":"2020-03-26T17:44:04Z","pushedAt":"2020-07-12T07:25:28Z","archived":false,"owner":{"login":"dark-warlord14","name":null,"type":"User","url":"https://github.com/dark-warlord14","location":"Malaysia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
   {"rank":100,"id":"R_kgDORbi-Lw","name":"sage","nameWithOwner":"l33tdawg/sage","url":"https://github.com/l33tdawg/sage","description":"(S)AGE - (Sovereign) Agent Governed Experience","stars":269,"forks":30,"primaryLanguage":"Go","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-03-01T05:54:50Z","pushedAt":"2026-12-12T07:16:49Z","archived":false,"owner":{"login":"l33tdawg","name":"L33tdawg","type":"User","url":"https://github.com/l33tdawg","location":"Malaysia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"}
 ],
-"contentHash": "3b3de57d8ff3f117",
-"updatedAt": "2026-12-13T05:12:14.652Z",
+"contentHash": "b66979ddff85b73e",
+"updatedAt": "2026-12-13T05:55:23.527Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T05:12:14.652Z"
+"generatedAt": "2026-12-13T05:55:23.527Z"
 }

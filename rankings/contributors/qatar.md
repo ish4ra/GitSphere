@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **128** | 23 Nov 2026 | <a href="../../data/contributors/QA.json">JSON</a> |
+| 🟡 Provisional | **127** | 23 Nov 2026 | <a href="../../data/contributors/QA.json">JSON</a> |
 
 </div>
 
@@ -331,7 +331,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/thm-msror"><img src="https://avatars.githubusercontent.com/u/91428847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thm-msror"><b>Tehreem Masroor</b></a><br><sub>&#64;thm-msror · 103 followers</sub></td>
+<td><a href="https://github.com/thm-msror"><img src="https://avatars.githubusercontent.com/u/91428847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thm-msror"><b>Tehreem Masroor</b></a><br><sub>&#64;thm-msror · 102 followers</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">133</td>
 <td align="right">3</td>
@@ -610,7 +610,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/zahidchoudhury"><img src="https://avatars.githubusercontent.com/u/29434392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zahidchoudhury"><b>M Zahid Choudhury</b></a><br><sub>&#64;zahidchoudhury · 154 followers</sub></td>
+<td><a href="https://github.com/zahidchoudhury"><img src="https://avatars.githubusercontent.com/u/29434392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zahidchoudhury"><b>M Zahid Choudhury</b></a><br><sub>&#64;zahidchoudhury · 155 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">57</td>
 <td align="right">0</td>
@@ -1078,15 +1078,6 @@
 </tr>
 <tr>
 <td align="right">118</td>
-<td><a href="https://github.com/vahid-nejad"><img src="https://avatars.githubusercontent.com/u/7630781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vahid-nejad"><b>Vahid Nejad</b></a><br><sub>&#64;vahid-nejad · 477 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">119</td>
 <td><a href="https://github.com/Mhmd32"><img src="https://avatars.githubusercontent.com/u/31041316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mhmd32"><b>Mohammed Adil Yassin</b></a><br><sub>&#64;Mhmd32 · 3 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -1095,7 +1086,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">120</td>
+<td align="right">119</td>
 <td><a href="https://github.com/YKuvonchbek"><img src="https://avatars.githubusercontent.com/u/53338898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YKuvonchbek"><b>Kuvonchbek Yakubov</b></a><br><sub>&#64;YKuvonchbek · 3 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -1104,7 +1095,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">120</td>
 <td><a href="https://github.com/Abul-kalam800"><img src="https://avatars.githubusercontent.com/u/183980347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abul-kalam800"><b>Mohammad Abul Kalam</b></a><br><sub>&#64;Abul-kalam800 · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -1113,7 +1104,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">121</td>
 <td><a href="https://github.com/horpschenzy"><img src="https://avatars.githubusercontent.com/u/25959935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/horpschenzy"><b>Opeoluwa Lanre</b></a><br><sub>&#64;horpschenzy · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -1122,7 +1113,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">123</td>
+<td align="right">122</td>
 <td><a href="https://github.com/sahar-chatti"><img src="https://avatars.githubusercontent.com/u/109481343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sahar-chatti"><b>Sahar Chatti</b></a><br><sub>&#64;sahar-chatti · 112 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -1131,7 +1122,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">124</td>
+<td align="right">123</td>
 <td><a href="https://github.com/awaism551"><img src="https://avatars.githubusercontent.com/u/22662124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awaism551"><b>Awais Nasir</b></a><br><sub>&#64;awaism551 · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -1140,7 +1131,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">125</td>
+<td align="right">124</td>
 <td><a href="https://github.com/cantseeathing"><img src="https://avatars.githubusercontent.com/u/17046962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cantseeathing"><b>Mahmoud Mesleh</b></a><br><sub>&#64;cantseeathing · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -1149,7 +1140,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">126</td>
+<td align="right">125</td>
 <td><a href="https://github.com/maygjor"><img src="https://avatars.githubusercontent.com/u/25627374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maygjor"><b>Mustafa</b></a><br><sub>&#64;maygjor · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -1158,7 +1149,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">127</td>
+<td align="right">126</td>
 <td><a href="https://github.com/yhunlu"><img src="https://avatars.githubusercontent.com/u/22700324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yhunlu"><b>YAHYA UNLU</b></a><br><sub>&#64;yhunlu · 198 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1167,7 +1158,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">128</td>
+<td align="right">127</td>
 <td><a href="https://github.com/Samimust"><img src="https://avatars.githubusercontent.com/u/7847576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samimust"><b>Sami Mustafa</b></a><br><sub>&#64;Samimust · 67 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

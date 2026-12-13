@@ -709,17 +709,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/livewire-charts-demo"><b>asantibanez/livewire-charts-demo</b></a><br><sub>Livewire Charts demo app</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">20</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/Davichobits.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davichobits/Challenge-31-social-media-dashboard-with-theme-switcher"><b>Davichobits/Challenge-31-social-media-dashboard-with-theme-switcher</b></a><br><sub>Social media dashboard with theme switcher using React and Tailwind</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/monster555.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/monster555/flutter_elastic_list_view"><b>monster555/flutter&#95;elastic&#95;list&#95;view</b></a><br><sub>A Flutter package providing elastic scrolling effect in ListView.builder with enhanced functionality and customization.</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">9</td>
-<td>Dart</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 68 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
 - 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

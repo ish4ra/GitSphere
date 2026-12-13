@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **77** | 10 Dec 2026 | <a href="../data/CX.json">JSON</a> |
 
-> **Not yet re-verified.** 67 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 64 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -95,143 +95,143 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/0pen-crab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0pen-crab/BEAST"><b>0pen-crab/BEAST</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><img src="https://github.com/Altidias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Altidias/reforger-internal-hook-example"><b>Altidias/reforger-internal-hook-example</b></a></td>
+<td><img src="https://github.com/Altidias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Altidias/reforger-internal-hook-example"><b>Altidias/reforger-internal-hook-example</b></a><br><sub>POC of internal hook on enfusion engine rendering pipeline with minhook</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><img src="https://github.com/Tango-Club.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tango-Club/Sometime"><b>Tango-Club/Sometime</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><img src="https://github.com/louis1204.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/louis1204/MapNavigationDrawerExample"><b>louis1204/MapNavigationDrawerExample</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><img src="https://github.com/ECE-366-Final-Project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ECE-366-Final-Project/Back-End"><b>ECE-366-Final-Project/Back-End</b></a> <sub>archived</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><img src="https://github.com/IFREADLI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IFREADLI/Astro-Ownio-blogs"><b>IFREADLI/Astro-Ownio-blogs</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><img src="https://github.com/ScriptKitKat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ScriptKitKat/personalwebsite"><b>ScriptKitKat/personalwebsite</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><img src="https://github.com/Sonic-Riders-Tournament-Edition.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sonic-Riders-Tournament-Edition/sega-nn-gno-exporter"><b>Sonic-Riders-Tournament-Edition/sega-nn-gno-exporter</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><img src="https://github.com/teamhackme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teamhackme/teamhackme.github.io"><b>teamhackme/teamhackme.github.io</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><img src="https://github.com/toonshub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toonshub/beta"><b>toonshub/beta</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><img src="https://github.com/heroko2en.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heroko2en/TBL"><b>heroko2en/TBL</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><img src="https://github.com/litchirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/litchirui/algorithm-journey"><b>litchirui/algorithm-journey</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><img src="https://github.com/Mevissis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mevissis/Mevissis-Smart-Contract-Machine"><b>Mevissis/Mevissis-Smart-Contract-Machine</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><img src="https://github.com/Mr-Sk1ttle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mr-Sk1ttle/Mr-Sk1ttle"><b>Mr-Sk1ttle/Mr-Sk1ttle</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><img src="https://github.com/nv4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nv4/MEAN-auth-MD"><b>nv4/MEAN-auth-MD</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><img src="https://github.com/oerivers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oerivers/Compiler"><b>oerivers/Compiler</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><img src="https://github.com/tae-huseyin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tae-huseyin/MovieAPI"><b>tae-huseyin/MovieAPI</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><img src="https://github.com/zettaware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zettaware/ZettaOS"><b>zettaware/ZettaOS</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><img src="https://github.com/BOH-AG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BOH-AG/boh-site"><b>BOH-AG/boh-site</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><img src="https://github.com/OrbitClient.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OrbitClient/launcher-releases"><b>OrbitClient/launcher-releases</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/0pen-crab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0pen-crab/BEAST"><b>0pen-crab/BEAST</b></a><br><sub>It&#39;s BEAST, baby!</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -571,7 +571,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 77 attributed candidates are tracked.
-- 67 entries were carried over from the previous dataset and are pending revalidation.
+- 64 entries were carried over from the previous dataset and are pending revalidation.
 - 77 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 12 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

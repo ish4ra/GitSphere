@@ -115,7 +115,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/phemia-builds"><img src="https://avatars.githubusercontent.com/u/103880289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phemia-builds"><b>Euphemia Chikungulu</b></a><br><sub>&#64;phemia-builds · 88 followers</sub></td>
+<td><a href="https://github.com/phemia-builds"><img src="https://avatars.githubusercontent.com/u/103880289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phemia-builds"><b>Euphemia Chikungulu</b></a><br><sub>&#64;phemia-builds · 89 followers</sub></td>
 <td align="right"><b>675</b></td>
 <td align="right">657</td>
 <td align="right">9</td>
@@ -358,7 +358,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/Doreen2002"><img src="https://avatars.githubusercontent.com/u/50717922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Doreen2002"><b>MwapeDoreen</b></a><br><sub>&#64;Doreen2002 · 92 followers</sub></td>
+<td><a href="https://github.com/Doreen2002"><img src="https://avatars.githubusercontent.com/u/50717922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Doreen2002"><b>MwapeDoreen</b></a><br><sub>&#64;Doreen2002 · 93 followers</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">18</td>
 <td align="right">150</td>
@@ -439,7 +439,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/swengineermwi"><img src="https://avatars.githubusercontent.com/u/40128242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swengineermwi"><b>Mwila B.K.</b></a><br><sub>&#64;swengineermwi · 110 followers</sub></td>
+<td><a href="https://github.com/swengineermwi"><img src="https://avatars.githubusercontent.com/u/40128242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swengineermwi"><b>Mwila B.K.</b></a><br><sub>&#64;swengineermwi · 116 followers</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">77</td>
 <td align="right">12</td>
@@ -511,7 +511,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/YambwaImwaka"><img src="https://avatars.githubusercontent.com/u/88658526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YambwaImwaka"><b>Yambwa Imwaka</b></a><br><sub>&#64;YambwaImwaka · 106 followers</sub></td>
+<td><a href="https://github.com/YambwaImwaka"><img src="https://avatars.githubusercontent.com/u/88658526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YambwaImwaka"><b>Yambwa Imwaka</b></a><br><sub>&#64;YambwaImwaka · 107 followers</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">70</td>
 <td align="right">0</td>
@@ -745,7 +745,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/JojoBaPb"><img src="https://avatars.githubusercontent.com/u/117759646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JojoBaPb"><b>Sipo Joe Mudenda</b></a><br><sub>&#64;JojoBaPb · 96 followers</sub></td>
+<td><a href="https://github.com/JojoBaPb"><img src="https://avatars.githubusercontent.com/u/117759646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JojoBaPb"><b>Sipo Joe Mudenda</b></a><br><sub>&#64;JojoBaPb · 95 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">25</td>
 <td align="right">0</td>
@@ -1024,7 +1024,7 @@
 </tr>
 <tr>
 <td align="right">112</td>
-<td><a href="https://github.com/Beardless-sheik"><img src="https://avatars.githubusercontent.com/u/44676055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Beardless-sheik"><b>Alick Nyirenda</b></a><br><sub>&#64;Beardless-sheik · 106 followers</sub></td>
+<td><a href="https://github.com/Beardless-sheik"><img src="https://avatars.githubusercontent.com/u/44676055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Beardless-sheik"><b>Alick Nyirenda</b></a><br><sub>&#64;Beardless-sheik · 107 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td align="right">1</td>
@@ -1164,7 +1164,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 404 discovered developers (259 awaiting measurement).
+- **Measured:** 145 of 502 discovered developers (357 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 83 in round 1.

@@ -448,6 +448,15 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/olleolleolle"><img src="https://avatars.githubusercontent.com/u/211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olleolleolle"><b>Olle Jonsson</b></a><br><sub>&#64;olleolleolle · 425 followers</sub></td>
+<td align="right"><b>1,885</b></td>
+<td align="right">1,261</td>
+<td align="right">226</td>
+<td align="right">356</td>
+<td align="right">24</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/andreasabel"><img src="https://avatars.githubusercontent.com/u/1155218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreasabel"><b>Andreas Abel</b></a><br><sub>&#64;andreasabel · 309 followers</sub></td>
 <td align="right"><b>1,877</b></td>
 <td align="right">1,155</td>
@@ -456,7 +465,7 @@
 <td align="right">186</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/zcorpan"><img src="https://avatars.githubusercontent.com/u/244772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zcorpan"><b>Simon Pieters</b></a><br><sub>&#64;zcorpan · 432 followers</sub></td>
 <td align="right"><b>1,877</b></td>
 <td align="right">1,050</td>
@@ -465,22 +474,13 @@
 <td align="right">138</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/SCKelemen"><img src="https://avatars.githubusercontent.com/u/4325375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SCKelemen"><b>Samuel Kelemen</b></a><br><sub>&#64;SCKelemen · 117 followers</sub></td>
 <td align="right"><b>1,863</b></td>
 <td align="right">950</td>
 <td align="right">858</td>
 <td align="right">2</td>
 <td align="right">28</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/olleolleolle"><img src="https://avatars.githubusercontent.com/u/211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olleolleolle"><b>Olle Jonsson</b></a><br><sub>&#64;olleolleolle · 425 followers</sub></td>
-<td align="right"><b>1,803</b></td>
-<td align="right">1,202</td>
-<td align="right">210</td>
-<td align="right">346</td>
-<td align="right">29</td>
 </tr>
 <tr>
 <td align="right">52</td>

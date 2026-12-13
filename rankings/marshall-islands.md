@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **60** | 10 Dec 2026 | <a href="../data/MH.json">JSON</a> |
 
-> **Not yet re-verified.** 45 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 39 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -151,14 +151,14 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/trinity-tech-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinity-tech-io/feeds-capsule"><b>trinity-tech-io/feeds-capsule</b></a></td>
+<td><img src="https://github.com/trinity-tech-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinity-tech-io/feeds-capsule"><b>trinity-tech-io/feeds-capsule</b></a><br><sub>(Deprecated) Feeds Capsule is a decentralized social platform application where users remain in full control of their o…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/FxDAO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxDAO/FxDAO-SC"><b>FxDAO/FxDAO-SC</b></a></td>
+<td><img src="https://github.com/FxDAO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxDAO/FxDAO-SC"><b>FxDAO/FxDAO-SC</b></a><br><sub>Smart Contracts for the https://fxdao.io protocol</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Rust</td>
@@ -452,7 +452,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 60 attributed candidates are tracked.
-- 45 entries were carried over from the previous dataset and are pending revalidation.
+- 39 entries were carried over from the previous dataset and are pending revalidation.
 - 57 multi-repository owners are queued for expansion.
 - **Location discovery:** term 24 of 62 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

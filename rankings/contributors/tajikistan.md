@@ -268,15 +268,6 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/abdullokhonz"><img src="https://avatars.githubusercontent.com/u/153506949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullokhonz"><b>Abdullokhon Ghaibulloev</b></a><br><sub>&#64;abdullokhonz · 420 followers</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">142</td>
-<td align="right">1</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/Nazirjon02"><img src="https://avatars.githubusercontent.com/u/93354849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nazirjon02"><b>Nazirjon</b></a><br><sub>&#64;Nazirjon02 · 6 followers</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">142</td>
@@ -285,7 +276,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/biloltj"><img src="https://avatars.githubusercontent.com/u/177395292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biloltj"><b>Bilol Arzykulov</b></a><br><sub>&#64;biloltj · 3 followers</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">124</td>
@@ -294,12 +285,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/naimhakimov13"><img src="https://avatars.githubusercontent.com/u/108753643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naimhakimov13"><b>naimhakimov13</b></a><br><sub>&#64;naimhakimov13 · 4 followers</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">108</td>
 <td align="right">31</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/abdullokhonz"><img src="https://avatars.githubusercontent.com/u/153506949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullokhonz"><b>Abdullokhon Ghaibulloev</b></a><br><sub>&#64;abdullokhonz · 431 followers</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">128</td>
+<td align="right">1</td>
+<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>

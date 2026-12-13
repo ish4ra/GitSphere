@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/Correia-jpv"><img src="https://avatars.githubusercontent.com/u/16155781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Correia-jpv"><b>João Correia</b></a><br><sub>&#64;Correia-jpv · 501 followers</sub></td>
+<td><a href="https://github.com/Correia-jpv"><img src="https://avatars.githubusercontent.com/u/16155781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Correia-jpv"><b>João Correia</b></a><br><sub>&#64;Correia-jpv · 499 followers</sub></td>
 <td align="right"><b>33,967</b></td>
 <td align="right">33,954</td>
 <td align="right">13</td>
@@ -655,11 +655,11 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/waldyrious"><img src="https://avatars.githubusercontent.com/u/478237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waldyrious"><b>Waldir Pimenta</b></a><br><sub>&#64;waldyrious · 485 followers</sub></td>
-<td align="right"><b>447</b></td>
-<td align="right">222</td>
-<td align="right">86</td>
-<td align="right">15</td>
+<td><a href="https://github.com/waldyrious"><img src="https://avatars.githubusercontent.com/u/478237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waldyrious"><b>Waldir Pimenta</b></a><br><sub>&#64;waldyrious · 487 followers</sub></td>
+<td align="right"><b>408</b></td>
+<td align="right">200</td>
+<td align="right">73</td>
+<td align="right">12</td>
 <td align="right">84</td>
 </tr>
 <tr>
@@ -718,7 +718,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/rogeriopvl"><img src="https://avatars.githubusercontent.com/u/38240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rogeriopvl"><b>Rogério Vicente</b></a><br><sub>&#64;rogeriopvl · 304 followers</sub></td>
+<td><a href="https://github.com/rogeriopvl"><img src="https://avatars.githubusercontent.com/u/38240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rogeriopvl"><b>Rogério Vicente</b></a><br><sub>&#64;rogeriopvl · 303 followers</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">283</td>
 <td align="right">6</td>
@@ -1416,7 +1416,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 1,267 discovered developers (1,108 awaiting measurement).
+- **Measured:** 159 of 1,272 discovered developers (1,113 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 108 in round 1.

@@ -448,7 +448,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/ufocoder"><img src="https://avatars.githubusercontent.com/u/2094547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ufocoder"><b>Sergey</b></a><br><sub>&#64;ufocoder · 280 followers</sub></td>
+<td><a href="https://github.com/ufocoder"><img src="https://avatars.githubusercontent.com/u/2094547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ufocoder"><b>Sergey</b></a><br><sub>&#64;ufocoder · 279 followers</sub></td>
 <td align="right"><b>443</b></td>
 <td align="right">436</td>
 <td align="right">0</td>
@@ -592,7 +592,7 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/winterheart"><img src="https://avatars.githubusercontent.com/u/81112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/winterheart"><b>Azamat H. Hackimov</b></a><br><sub>&#64;winterheart · 70 followers</sub></td>
+<td><a href="https://github.com/winterheart"><img src="https://avatars.githubusercontent.com/u/81112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/winterheart"><b>Azamat H. Hackimov</b></a><br><sub>&#64;winterheart · 72 followers</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">166</td>
 <td align="right">46</td>
@@ -1151,7 +1151,7 @@
 <tr>
 <td align="right">126</td>
 <td><a href="https://github.com/ktaranov"><img src="https://avatars.githubusercontent.com/u/6460726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ktaranov"><b>Konstantin Taranov</b></a><br><sub>&#64;ktaranov · 429 followers</sub></td>
-<td align="right"><b>18</b></td>
+<td align="right"><b>17</b></td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>

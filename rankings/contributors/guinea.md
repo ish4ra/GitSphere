@@ -277,6 +277,15 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/hadpro24"><img src="https://avatars.githubusercontent.com/u/36333565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hadpro24"><b>Harouna Diallo</b></a><br><sub>&#64;hadpro24 · 76 followers</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">66</td>
+<td align="right">16</td>
+<td align="right">3</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/TheBlackDude"><img src="https://avatars.githubusercontent.com/u/16118296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheBlackDude"><b>Ousmane Seidy Diallo</b></a><br><sub>&#64;TheBlackDude · 24 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">80</td>
@@ -285,7 +294,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Alfredveve"><img src="https://avatars.githubusercontent.com/u/128948530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alfredveve"><b>BEAVOGUI</b></a><br><sub>&#64;Alfredveve · 2 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">74</td>
@@ -294,7 +303,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/gideonzozingao"><img src="https://avatars.githubusercontent.com/u/126525621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gideonzozingao"><b>Gideon Zozingao</b></a><br><sub>&#64;gideonzozingao · 3 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">41</td>
@@ -303,7 +312,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/BekoSagno"><img src="https://avatars.githubusercontent.com/u/174546579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BekoSagno"><b>BekoSagno</b></a><br><sub>&#64;BekoSagno · 1 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">57</td>
@@ -312,7 +321,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/hoseanahof-cmyk"><img src="https://avatars.githubusercontent.com/u/267536306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoseanahof-cmyk"><b>SSEC Health Services of Papua New Guinea</b></a><br><sub>&#64;hoseanahof-cmyk · 0 followers</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">20</td>
@@ -321,20 +330,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/soulmouctar"><img src="https://avatars.githubusercontent.com/u/20794515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soulmouctar"><b>Souleymane Mouctar Diallo</b></a><br><sub>&#64;soulmouctar · 6 followers</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">55</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/hadpro24"><img src="https://avatars.githubusercontent.com/u/36333565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hadpro24"><b>Harouna Diallo</b></a><br><sub>&#64;hadpro24 · 76 followers</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">48</td>
-<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **78** | 22 Nov 2026 | <a href="../../data/contributors/BM.json">JSON</a> |
+| 🟡 Provisional | **78** | 23 Nov 2026 | <a href="../../data/contributors/BM.json">JSON</a> |
 
 </div>
 
@@ -52,6 +52,15 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/raggi"><img src="https://avatars.githubusercontent.com/u/348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raggi"><b>James Tucker</b></a><br><sub>&#64;raggi · 912 followers</sub></td>
+<td align="right"><b>727</b></td>
+<td align="right">259</td>
+<td align="right">250</td>
+<td align="right">160</td>
+<td align="right">37</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/BermudaLocals"><img src="https://avatars.githubusercontent.com/u/31463815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BermudaLocals"><b>Dollar Double Empire</b></a><br><sub>&#64;BermudaLocals · 0 followers</sub></td>
 <td align="right"><b>697</b></td>
 <td align="right">639</td>
@@ -60,19 +69,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">5</td>
-<td><a href="https://github.com/raggi"><img src="https://avatars.githubusercontent.com/u/348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raggi"><b>James Tucker</b></a><br><sub>&#64;raggi · 912 followers</sub></td>
-<td align="right"><b>583</b></td>
-<td align="right">217</td>
-<td align="right">183</td>
-<td align="right">133</td>
-<td align="right">28</td>
-</tr>
-<tr>
 <td align="right">6</td>
 <td><a href="https://github.com/colinbate"><img src="https://avatars.githubusercontent.com/u/1060912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colinbate"><b>Colin Bate</b></a><br><sub>&#64;colinbate · 22 followers</sub></td>
-<td align="right"><b>439</b></td>
-<td align="right">418</td>
+<td align="right"><b>451</b></td>
+<td align="right">432</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">2</td>

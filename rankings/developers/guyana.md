@@ -142,24 +142,24 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/viciousfangs"><img src="https://avatars.githubusercontent.com/u/250455682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viciousfangs"><b>fang (deco 🎄)</b></a><br><sub>&#64;viciousfangs</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">1</td>
+<td><sub>anywhere or w/ friends</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/engrammed"><img src="https://avatars.githubusercontent.com/u/178596485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engrammed"><b>v (17- dni)</b></a><br><sub>&#64;engrammed</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">1</td>
 <td><sub>at 18+ docks or w/ friends</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/spl1tv1sion"><img src="https://avatars.githubusercontent.com/u/244632065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spl1tv1sion"><b>𓎟𓎟。aeros 🐾 𝜚</b></a><br><sub>&#64;spl1tv1sion</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">1</td>
 <td><sub>◟ &#96;&#96; ⸝⸝⠀˒ hh , crk , gm area , friends ! ◞</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/viciousfangs"><img src="https://avatars.githubusercontent.com/u/250455682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viciousfangs"><b>fang (deco 🎄)</b></a><br><sub>&#64;viciousfangs</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">1</td>
-<td><sub>anywhere or w/ friends</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/ktappdev"><img src="https://avatars.githubusercontent.com/u/66100652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ktappdev"><b>Ken Andrew Taylor</b></a><br><sub>&#64;ktappdev</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">137</td>
+<td align="right">139</td>
 <td><sub>Guyana</sub></td>
 </tr>
 <tr>

@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/HKUST-Aerial-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUST-Aerial-Robotics/VINS-Mono"><b>HKUST-Aerial-Robotics/VINS-Mono</b></a><br><sub>A Robust and Versatile Monocular Visual-Inertial State Estimator</sub></td>
-<td align="right"><b>6,094</b></td>
+<td align="right"><b>6,093</b></td>
 <td align="right">2,241</td>
 <td>C++</td>
 </tr>
@@ -360,8 +360,8 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/hku-mars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hku-mars/FAST_LIO"><b>hku-mars/FAST&#95;LIO</b></a><br><sub>A computationally efficient and robust LiDAR-inertial odometry (LIO) package</sub></td>
-<td align="right"><b>5,468</b></td>
-<td align="right">1,772</td>
+<td align="right"><b>5,472</b></td>
+<td align="right">1,773</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/hku-mars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hku-mars/FAST-LIVO2"><b>hku-mars/FAST-LIVO2</b></a><br><sub>FAST-LIVO2: Fast, Direct LiDAR-Inertial-Visual Odometry</sub></td>
-<td align="right"><b>4,965</b></td>
+<td align="right"><b>4,966</b></td>
 <td align="right">902</td>
 <td>C++</td>
 </tr>
@@ -388,14 +388,14 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/syhyz1990.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syhyz1990/baiduyun"><b>syhyz1990/baiduyun</b></a><br><sub>油猴脚本 - 一个免费开源的网盘下载助手</sub></td>
-<td align="right"><b>4,833</b></td>
+<td align="right"><b>4,835</b></td>
 <td align="right">463</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/HKUST-Aerial-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUST-Aerial-Robotics/VINS-Fusion"><b>HKUST-Aerial-Robotics/VINS-Fusion</b></a><br><sub>An optimization-based multi-sensor state estimator</sub></td>
-<td align="right"><b>4,810</b></td>
+<td align="right"><b>4,809</b></td>
 <td align="right">1,640</td>
 <td>C++</td>
 </tr>
@@ -409,7 +409,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/elliothux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elliothux/open-compute"><b>elliothux/open-compute</b></a><br><sub>Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectoriz…</sub></td>
-<td align="right"><b>4,662</b></td>
+<td align="right"><b>4,661</b></td>
 <td align="right">338</td>
 <td>Rust</td>
 </tr>
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/hunkim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hunkim/DeepLearningZeroToAll"><b>hunkim/DeepLearningZeroToAll</b></a><br><sub>TensorFlow Basic Tutorial Labs</sub></td>
-<td align="right"><b>4,477</b></td>
+<td align="right"><b>4,478</b></td>
 <td align="right">2,584</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -493,7 +493,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/hunkim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hunkim/PyTorchZeroToAll"><b>hunkim/PyTorchZeroToAll</b></a><br><sub>Simple PyTorch Tutorials Zero to ALL!</sub></td>
-<td align="right"><b>3,983</b></td>
+<td align="right"><b>3,984</b></td>
 <td align="right">1,184</td>
 <td>Python</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2,651 stars; 150 attributed candidates are tracked.
-- 135 multi-repository owners are queued for expansion.
+- 126 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -350,8 +350,8 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/0x4f53"><img src="https://avatars.githubusercontent.com/u/71916237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x4f53"><b>Owais Shaikh</b></a><br><sub>&#64;0x4f53 · 66 followers</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">30</td>
+<td align="right"><b>32</b></td>
+<td align="right">29</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>

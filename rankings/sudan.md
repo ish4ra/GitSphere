@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/SD.json">JSON</a> |
 
-> **Not yet re-verified.** 31 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 22 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -347,7 +347,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/mabudrais.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mabudrais/laz4py"><b>mabudrais/laz4py</b></a></td>
+<td><img src="https://github.com/mabudrais.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mabudrais/laz4py"><b>mabudrais/laz4py</b></a><br><sub>this project aiming to convert lazarus ide to python editor.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Pascal</td>
@@ -361,7 +361,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/attaryz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/attaryz/fastify-devtools"><b>attaryz/fastify-devtools</b></a></td>
+<td><img src="https://github.com/attaryz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/attaryz/fastify-devtools"><b>attaryz/fastify-devtools</b></a><br><sub>Development tools plugin for Fastify with live request dashboard, replay capabilities, and metrics tracking.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -375,7 +375,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/fgscripts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fgscripts/sudoTermux"><b>fgscripts/sudoTermux</b></a></td>
+<td><img src="https://github.com/fgscripts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fgscripts/sudoTermux"><b>fgscripts/sudoTermux</b></a><br><sub>Getting sudo privillege for Termux &quot;Android App&quot;</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Shell</td>
@@ -403,7 +403,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/msshahata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msshahata/WhatsApp-USSD-Twillo-"><b>msshahata/WhatsApp-USSD-Twillo-</b></a></td>
+<td><img src="https://github.com/msshahata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msshahata/WhatsApp-USSD-Twillo-"><b>msshahata/WhatsApp-USSD-Twillo-</b></a><br><sub>This trail APP make you create Unstructured Supplementary Service Data (USSD) service through whatsapp using Twillo API</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/AlWaleedMusa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlWaleedMusa/django-starter"><b>AlWaleedMusa/django-starter</b></a></td>
+<td><img src="https://github.com/AlWaleedMusa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlWaleedMusa/django-starter"><b>AlWaleedMusa/django-starter</b></a><br><sub>A Django boilerplate to get you started fast with development.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 31 entries were carried over from the previous dataset and are pending revalidation.
+- 22 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

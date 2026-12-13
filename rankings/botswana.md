@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/BW.json">JSON</a> |
 
-> **Not yet re-verified.** 75 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 61 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -158,84 +158,84 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/mulaxprime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mulaxprime/Tsala_Yame"><b>mulaxprime/Tsala&#95;Yame</b></a></td>
+<td align="right"><b>5</b></td>
+<td align="right">5</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/sadccsc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sadccsc/cft"><b>sadccsc/cft</b></a><br><sub>Climate Forecasting Tool - a tool developed at CSC for generation of statistical forecast at a regional scale</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/the-javatar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the-javatar/TechConnectBotswana"><b>the-javatar/TechConnectBotswana</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">23</td>
 <td><img src="https://github.com/GovanDBT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GovanDBT/Prep"><b>GovanDBT/Prep</b></a><br><sub>WebApp that provides free online school materials for students from Primary to Senior school around Botswana can have e…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">24</td>
 <td><img src="https://github.com/val922.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/val922/cyb3r53cur1ty"><b>val922/cyb3r53cur1ty</b></a><br><sub>Cyber scripts for infiltration and systems attacks</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">25</td>
 <td><img src="https://github.com/LuckyKatlegoChinaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuckyKatlegoChinaye/atom-expansion-engine"><b>LuckyKatlegoChinaye/atom-expansion-engine</b></a><br><sub>A high-performance gaming engine built with Vulkan and C++ for advanced graphics rendering and game development</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">26</td>
 <td><img src="https://github.com/mstoun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mstoun/contrib-pool-3-498"><b>mstoun/contrib-pool-3-498</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">27</td>
 <td><img src="https://github.com/Timbar09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Timbar09/Awesome-books-vol-2"><b>Timbar09/Awesome-books-vol-2</b></a><br><sub>This is a dynamic single page web app that displays a list of books and allows you to add and remove books from that li…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">26</td>
-<td><img src="https://github.com/mulaxprime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mulaxprime/Tsala_Yame"><b>mulaxprime/Tsala&#95;Yame</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">4</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><img src="https://github.com/sadccsc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sadccsc/cft"><b>sadccsc/cft</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">4</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">28</td>
-<td><img src="https://github.com/DreuDavids.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DreuDavids/Fade"><b>DreuDavids/Fade</b></a></td>
+<td><img src="https://github.com/DreuDavids.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DreuDavids/Fade"><b>DreuDavids/Fade</b></a><br><sub>A Flutter UI of a modern barbershop.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/ramokhua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramokhua/cavista2026"><b>ramokhua/cavista2026</b></a></td>
+<td><img src="https://github.com/ramokhua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramokhua/cavista2026"><b>ramokhua/cavista2026</b></a><br><sub>cavista intervarsity hackathon</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/TafadzwaMC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TafadzwaMC/Exploratory-Data-Analysis-Projects"><b>TafadzwaMC/Exploratory-Data-Analysis-Projects</b></a></td>
+<td><img src="https://github.com/TafadzwaMC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TafadzwaMC/Exploratory-Data-Analysis-Projects"><b>TafadzwaMC/Exploratory-Data-Analysis-Projects</b></a><br><sub>This is a repository demonstrating my various data analysis projects, utilizing Python, SQL, Excel ad Power BI.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/Abel-Moremi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abel-Moremi/covid-info-bw"><b>Abel-Moremi/covid-info-bw</b></a></td>
+<td><img src="https://github.com/Abel-Moremi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abel-Moremi/covid-info-bw"><b>Abel-Moremi/covid-info-bw</b></a><br><sub>Progressive Web-app that shows data and information relating to Covid-19 in Botswana</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">5</td>
 <td>Vue</td>
@@ -249,49 +249,49 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/Goitseone-Themba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Goitseone-Themba/git-thing"><b>Goitseone-Themba/git-thing</b></a></td>
+<td><img src="https://github.com/Goitseone-Themba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Goitseone-Themba/git-thing"><b>Goitseone-Themba/git-thing</b></a><br><sub>cli to manage a swarm of git profiles</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/DevMunashe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevMunashe/Farmsyt"><b>DevMunashe/Farmsyt</b></a></td>
+<td><img src="https://github.com/DevMunashe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevMunashe/Farmsyt"><b>DevMunashe/Farmsyt</b></a><br><sub>A Flutter based farm management tool to capture and receive farm data real-time</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/Chalebgwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalebgwa/kkfx"><b>Chalebgwa/kkfx</b></a></td>
+<td><img src="https://github.com/Chalebgwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalebgwa/kkfx"><b>Chalebgwa/kkfx</b></a><br><sub>forex app for kingofkingsforex.com using flutter</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/Ed1ezac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ed1ezac/soul_mate"><b>Ed1ezac/soul&#95;mate</b></a></td>
+<td><img src="https://github.com/Ed1ezac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ed1ezac/soul_mate"><b>Ed1ezac/soul&#95;mate</b></a><br><sub>A mobile dating app that suggests matches based on common interests.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/EngNormie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EngNormie/Projects-Portfolio"><b>EngNormie/Projects-Portfolio</b></a></td>
+<td><img src="https://github.com/EngNormie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EngNormie/Projects-Portfolio"><b>EngNormie/Projects-Portfolio</b></a><br><sub>Portfolio of my selected projects in Data Science, Data Analysis, Artificial Intelligence, Business Process Automation,…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/SandileDesmondMfazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SandileDesmondMfazi/FB_Group_Posts_Scraper"><b>SandileDesmondMfazi/FB&#95;Group&#95;Posts&#95;Scraper</b></a></td>
+<td><img src="https://github.com/SandileDesmondMfazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SandileDesmondMfazi/FB_Group_Posts_Scraper"><b>SandileDesmondMfazi/FB&#95;Group&#95;Posts&#95;Scraper</b></a><br><sub>Python script to scrape posts from the ConsumerWatchdogBW Facebook group. Extracts author, content, reactions, and comm…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/WyvernPirate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WyvernPirate/Employee-Training-Portal"><b>WyvernPirate/Employee-Training-Portal</b></a></td>
+<td><img src="https://github.com/WyvernPirate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WyvernPirate/Employee-Training-Portal"><b>WyvernPirate/Employee-Training-Portal</b></a><br><sub>Web application for automotive spare parts company&#39;s employee training portal</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 75 entries were carried over from the previous dataset and are pending revalidation.
+- 61 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

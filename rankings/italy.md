@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/alexcasalboni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexcasalboni/aws-lambda-power-tuning"><b>alexcasalboni/aws-lambda-power-tuning</b></a><br><sub>AWS Lambda Power Tuning is an open-source tool that can help you visualize and fine-tune the memory/power configuration…</sub></td>
-<td align="right"><b>6,077</b></td>
+<td align="right"><b>6,076</b></td>
 <td align="right">412</td>
 <td>JavaScript</td>
 </tr>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/orestbida.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orestbida/cookieconsent"><b>orestbida/cookieconsent</b></a><br><sub>:cookie: Simple cross-browser cookie-consent plugin written in vanilla js</sub></td>
-<td align="right"><b>5,809</b></td>
+<td align="right"><b>5,810</b></td>
 <td align="right">511</td>
 <td>JavaScript</td>
 </tr>
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/emanuele-f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emanuele-f/PCAPdroid"><b>emanuele-f/PCAPdroid</b></a><br><sub>No-root network monitor, firewall and PCAP dumper for Android</sub></td>
-<td align="right"><b>5,420</b></td>
+<td align="right"><b>5,426</b></td>
 <td align="right">606</td>
 <td>Java</td>
 </tr>
@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/pamoroso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pamoroso/free-python-books"><b>pamoroso/free-python-books</b></a> <sub>archived</sub><br><sub>Python books free to read online or download</sub></td>
-<td align="right"><b>5,088</b></td>
+<td align="right"><b>5,087</b></td>
 <td align="right">704</td>
 <td>—</td>
 </tr>
@@ -486,7 +486,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/sw33tLie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sw33tLie/macshot"><b>sw33tLie/macshot</b></a><br><sub>Feature-packed native macOS screenshot &amp; recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scrol…</sub></td>
-<td align="right"><b>4,550</b></td>
+<td align="right"><b>4,549</b></td>
 <td align="right">324</td>
 <td>Swift</td>
 </tr>
@@ -500,7 +500,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/Lucksi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucksi/Mr.Holmes"><b>Lucksi/Mr.Holmes</b></a><br><sub>A Complete Osint Tool :mag:</sub></td>
-<td align="right"><b>4,491</b></td>
+<td align="right"><b>4,492</b></td>
 <td align="right">674</td>
 <td>Python</td>
 </tr>
@@ -550,7 +550,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/remorses.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/remorses/playwriter"><b>remorses/playwriter</b></a><br><sub>Chrome extension &amp; CLI to let agents control your browser. Runs Playwright snippets in a stateful sandbox. Available as…</sub></td>
 <td align="right"><b>4,180</b></td>
-<td align="right">211</td>
+<td align="right">212</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3,211 stars; 150 attributed candidates are tracked.
-- 122 multi-repository owners are queued for expansion.
+- 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

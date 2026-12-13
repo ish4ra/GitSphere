@@ -385,7 +385,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/ZinWesamAslan"><img src="https://avatars.githubusercontent.com/u/215281237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZinWesamAslan"><b>Zin Wesam Aslan</b></a><br><sub>&#64;ZinWesamAslan · 75 followers</sub></td>
+<td><a href="https://github.com/ZinWesamAslan"><img src="https://avatars.githubusercontent.com/u/215281237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZinWesamAslan"><b>Zin Wesam Aslan</b></a><br><sub>&#64;ZinWesamAslan · 76 followers</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">93</td>
 <td align="right">2</td>

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **89** | 10 Dec 2026 | <a href="../data/PF.json">JSON</a> |
 
-> **Not yet re-verified.** 76 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 73 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -116,21 +116,21 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/ono7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ono7/dotfiles2"><b>ono7/dotfiles2</b></a></td>
+<td><img src="https://github.com/ono7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ono7/dotfiles2"><b>ono7/dotfiles2</b></a><br><sub>2021 nvim init.lua....</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/MartinBINARD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinBINARD/MartinBinard_7_02122021"><b>MartinBINARD/MartinBinard&#95;7&#95;02122021</b></a></td>
+<td><img src="https://github.com/MartinBINARD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinBINARD/MartinBinard_7_02122021"><b>MartinBINARD/MartinBinard&#95;7&#95;02122021</b></a><br><sub>GROUPOMANIA - A private social network using Quasar(VueJS 3), Babel, VueX, nodeJS, express, MySQL &amp; Sequelize</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/TToarii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TToarii/Envoy-control-plane"><b>TToarii/Envoy-control-plane</b></a></td>
+<td><img src="https://github.com/TToarii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TToarii/Envoy-control-plane"><b>TToarii/Envoy-control-plane</b></a><br><sub>A Java draft of Envoy Control Plane with gRPC</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
@@ -655,7 +655,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 89 attributed candidates are tracked.
-- 76 entries were carried over from the previous dataset and are pending revalidation.
+- 73 entries were carried over from the previous dataset and are pending revalidation.
 - 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 23 of 55 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

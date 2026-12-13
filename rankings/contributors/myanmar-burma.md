@@ -241,15 +241,6 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/KhunHtetzNaing"><img src="https://avatars.githubusercontent.com/u/12862097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhunHtetzNaing"><b>Khun Htetz Naing</b></a><br><sub>&#64;KhunHtetzNaing · 420 followers</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">108</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/Htut"><img src="https://avatars.githubusercontent.com/u/436740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Htut"><b>Thein Htut</b></a><br><sub>&#64;Htut · 1 followers</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">102</td>
@@ -258,7 +249,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/Noxety"><img src="https://avatars.githubusercontent.com/u/115130627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noxety"><b>Arkar Min</b></a><br><sub>&#64;Noxety · 5 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">103</td>
@@ -267,7 +258,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/abtolus"><img src="https://avatars.githubusercontent.com/u/301109589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abtolus"><b>Kaung Set Nyunt</b></a><br><sub>&#64;abtolus · 0 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">88</td>
@@ -276,7 +267,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/mango-ai-lab"><img src="https://avatars.githubusercontent.com/u/48912393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mango-ai-lab"><b>MANGO AI</b></a><br><sub>&#64;mango-ai-lab · 153 followers</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">96</td>
@@ -285,7 +276,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/kkm1991"><img src="https://avatars.githubusercontent.com/u/101306893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kkm1991"><b>KhaingKyaw Min</b></a><br><sub>&#64;kkm1991 · 1 followers</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">89</td>
@@ -294,7 +285,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/winkhaing"><img src="https://avatars.githubusercontent.com/u/748884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/winkhaing"><b>Win Khaing</b></a><br><sub>&#64;winkhaing · 9 followers</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">64</td>
@@ -303,13 +294,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/0xL30N3"><img src="https://avatars.githubusercontent.com/u/76763585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xL30N3"><b>Dipa</b></a><br><sub>&#64;0xL30N3 · 9 followers</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">77</td>
 <td align="right">0</td>
 <td align="right">2</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/KhunHtetzNaing"><img src="https://avatars.githubusercontent.com/u/12862097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhunHtetzNaing"><b>Khun Htetz Naing</b></a><br><sub>&#64;KhunHtetzNaing · 420 followers</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">76</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -772,7 +772,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/BrillianceOsprey"><img src="https://avatars.githubusercontent.com/u/56672040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrillianceOsprey"><b>Brilliance Osprey(MyatSoe)</b></a><br><sub>&#64;BrillianceOsprey · 119 followers</sub></td>
+<td><a href="https://github.com/BrillianceOsprey"><img src="https://avatars.githubusercontent.com/u/56672040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrillianceOsprey"><b>Brilliance Osprey(MyatSoe)</b></a><br><sub>&#64;BrillianceOsprey · 120 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td align="right">0</td>

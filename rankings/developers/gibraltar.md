@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><a href="https://github.com/Industrial"><img src="https://avatars.githubusercontent.com/u/3317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Industrial"><b>Tom Wieland</b></a><br><sub>&#64;Industrial</sub></td>
 <td align="right"><b>70</b></td>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/unigib"><img src="https://avatars.githubusercontent.com/u/229180236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unigib"><b>University of Gibraltar</b></a><br><sub>&#64;unigib</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">99</td>
+<td align="right">105</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>

@@ -500,8 +500,8 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/hacdias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hacdias/webdav"><b>hacdias/webdav</b></a><br><sub>A simple and standalone WebDAV server.</sub></td>
-<td align="right"><b>6,045</b></td>
-<td align="right">573</td>
+<td align="right"><b>6,047</b></td>
+<td align="right">574</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -515,7 +515,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/terrakok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terrakok/kmp-awesome"><b>terrakok/kmp-awesome</b></a><br><sub>An awesome list that curates the best Kotlin Multiplatform libraries, tools and more.</sub></td>
 <td align="right"><b>5,923</b></td>
-<td align="right">384</td>
+<td align="right">385</td>
 <td>—</td>
 </tr>
 <tr>
@@ -528,7 +528,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/lauragift21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lauragift21/awesome-learning-resources"><b>lauragift21/awesome-learning-resources</b></a><br><sub>🔥 Awesome list of resources on Web Development.</sub></td>
-<td align="right"><b>5,794</b></td>
+<td align="right"><b>5,793</b></td>
 <td align="right">849</td>
 <td>—</td>
 </tr>
@@ -556,7 +556,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/rmax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmax/scrapy-redis"><b>rmax/scrapy-redis</b></a><br><sub>Redis-based components for Scrapy.</sub></td>
-<td align="right"><b>5,652</b></td>
+<td align="right"><b>5,651</b></td>
 <td align="right">1,575</td>
 <td>Python</td>
 </tr>
@@ -570,7 +570,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/nhaarman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nhaarman/ListViewAnimations"><b>nhaarman/ListViewAnimations</b></a> <sub>archived</sub><br><sub>&#91;DEPRECATED&#93; An Android library which allows developers to easily add animations to ListView items</sub></td>
-<td align="right"><b>5,512</b></td>
+<td align="right"><b>5,511</b></td>
 <td align="right">1,611</td>
 <td>Java</td>
 </tr>
@@ -626,21 +626,21 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/bitsadmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitsadmin/wesng"><b>bitsadmin/wesng</b></a><br><sub>Windows Exploit Suggester - Next Generation</sub></td>
-<td align="right"><b>5,002</b></td>
+<td align="right"><b>5,003</b></td>
 <td align="right">614</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/opnsense.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opnsense/core"><b>opnsense/core</b></a><br><sub>OPNsense GUI, API and systems backend</sub></td>
-<td align="right"><b>4,900</b></td>
-<td align="right">1,053</td>
+<td align="right"><b>4,901</b></td>
+<td align="right">1,055</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/M66B.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M66B/FairEmail"><b>M66B/FairEmail</b></a><br><sub>Fully featured, open source, privacy friendly email app for Android</sub></td>
-<td align="right"><b>4,878</b></td>
+<td align="right"><b>4,879</b></td>
 <td align="right">718</td>
 <td>Java</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4,427 stars; 150 attributed candidates are tracked.
-- 119 multi-repository owners are queued for expansion.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

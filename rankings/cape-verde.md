@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/CV.json">JSON</a> |
 
-> **Not yet re-verified.** 61 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 53 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -249,84 +249,84 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/kriol-lang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kriol-lang/kriol"><b>kriol-lang/kriol</b></a><br><sub>A complete programming language based on the Cape Verdian Creole.</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">3</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/faxi-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faxi-online/sisp-php"><b>faxi-online/sisp-php</b></a><br><sub>Implementation of a library to process SISP vinti4 payment in a easy way.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/Steravy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Steravy/airbnb-clone"><b>Steravy/airbnb-clone</b></a><br><sub>Full Stack Airbnb clone built with Next.js, a React.JS framework. This project aims to replicate the core functionality…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/Sengeki1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sengeki1/tourism-management-API"><b>Sengeki1/tourism-management-API</b></a><br><sub>A small tourism management system</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/thisisleobro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thisisleobro/markview"><b>thisisleobro/markview</b></a><br><sub>A fast, less than 5 MB, markdown viewer</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/Jorgegabrielsantos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jorgegabrielsantos/Jorgegabrielsantos"><b>Jorgegabrielsantos/Jorgegabrielsantos</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/DanildoSilva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanildoSilva/music-event-website"><b>DanildoSilva/music-event-website</b></a><br><sub>This is a project of a Music Festival Website that sell tickets for upcoming events and also post news about the events.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
+<td><img src="https://github.com/Siqsuruq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Siqsuruq/Tcl-VSCode"><b>Siqsuruq/Tcl-VSCode</b></a><br><sub>Modern Tcl language support for VS Code</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/Smithmayowa20.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smithmayowa20/phobiadeflector"><b>Smithmayowa20/phobiadeflector</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">40</td>
-<td><img src="https://github.com/roberto-centeio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roberto-centeio/bigNode"><b>roberto-centeio/bigNode</b></a></td>
+<td align="right">42</td>
+<td><img src="https://github.com/roberto-centeio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roberto-centeio/bigNode"><b>roberto-centeio/bigNode</b></a><br><sub>This is the Framework node.js and aims to be framework for large modular project building.</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">2</td>
+<td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
-<td><img src="https://github.com/kriol-lang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kriol-lang/kriol"><b>kriol-lang/kriol</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/Siqsuruq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Siqsuruq/Tcl-VSCode"><b>Siqsuruq/Tcl-VSCode</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">43</td>
-<td><img src="https://github.com/Dnuns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dnuns/katxupi-react"><b>Dnuns/katxupi-react</b></a></td>
+<td><img src="https://github.com/Dnuns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dnuns/katxupi-react"><b>Dnuns/katxupi-react</b></a><br><sub>#44&#95;Kotxiposix quote generator</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/IMarcelF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IMarcelF/payment_acquirer_sisp"><b>IMarcelF/payment&#95;acquirer&#95;sisp</b></a></td>
+<td><img src="https://github.com/IMarcelF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IMarcelF/payment_acquirer_sisp"><b>IMarcelF/payment&#95;acquirer&#95;sisp</b></a><br><sub>SISP Payment Acquirer module for Odoo. (The Cape-verdean Payment Gateway Integration)</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 148 attributed candidates are tracked.
-- 61 entries were carried over from the previous dataset and are pending revalidation.
+- 53 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

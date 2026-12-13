@@ -214,15 +214,6 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/carlosal1015"><img src="https://avatars.githubusercontent.com/u/21283014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosal1015"><b>Oromion</b></a><br><sub>&#64;carlosal1015 · 438 followers</sub></td>
-<td align="right"><b>762</b></td>
-<td align="right">719</td>
-<td align="right">7</td>
-<td align="right">3</td>
-<td align="right">18</td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/jgcamiloaga"><img src="https://avatars.githubusercontent.com/u/99489785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgcamiloaga"><b>Johann Camiloaga</b></a><br><sub>&#64;jgcamiloaga · 131 followers</sub></td>
 <td align="right"><b>762</b></td>
 <td align="right">670</td>
@@ -231,13 +222,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/avallecam"><img src="https://avatars.githubusercontent.com/u/21230390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avallecam"><b>Andree Valle Campos</b></a><br><sub>&#64;avallecam · 71 followers</sub></td>
 <td align="right"><b>733</b></td>
 <td align="right">505</td>
 <td align="right">98</td>
 <td align="right">27</td>
 <td align="right">85</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/carlosal1015"><img src="https://avatars.githubusercontent.com/u/21283014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosal1015"><b>Oromion</b></a><br><sub>&#64;carlosal1015 · 437 followers</sub></td>
+<td align="right"><b>725</b></td>
+<td align="right">680</td>
+<td align="right">7</td>
+<td align="right">4</td>
+<td align="right">18</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -871,7 +871,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/angelchavez19"><img src="https://avatars.githubusercontent.com/u/131715442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelchavez19"><b>Angel Chávez</b></a><br><sub>&#64;angelchavez19 · 119 followers</sub></td>
+<td><a href="https://github.com/angelchavez19"><img src="https://avatars.githubusercontent.com/u/131715442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelchavez19"><b>Angel Chávez</b></a><br><sub>&#64;angelchavez19 · 120 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">20</td>
 <td align="right">2</td>
@@ -1078,7 +1078,7 @@
 </tr>
 <tr>
 <td align="right">118</td>
-<td><a href="https://github.com/diegomc365"><img src="https://avatars.githubusercontent.com/u/31108731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegomc365"><b>Diego Matienzo</b></a><br><sub>&#64;diegomc365 · 119 followers</sub></td>
+<td><a href="https://github.com/diegomc365"><img src="https://avatars.githubusercontent.com/u/31108731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegomc365"><b>Diego Matienzo</b></a><br><sub>&#64;diegomc365 · 121 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td align="right">0</td>
@@ -1168,7 +1168,7 @@
 </tr>
 <tr>
 <td align="right">128</td>
-<td><a href="https://github.com/Xpktro"><img src="https://avatars.githubusercontent.com/u/1197235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xpktro"><b>Moisés Cachay Tello</b></a><br><sub>&#64;Xpktro · 114 followers</sub></td>
+<td><a href="https://github.com/Xpktro"><img src="https://avatars.githubusercontent.com/u/1197235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xpktro"><b>Moisés Cachay Tello</b></a><br><sub>&#64;Xpktro · 115 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -1227,7 +1227,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 160 of 858 discovered developers (698 awaiting measurement).
+- **Measured:** 160 of 860 discovered developers (700 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 118 in round 1.

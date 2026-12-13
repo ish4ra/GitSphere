@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 12 Dec 2026 | <a href="../data/SR.json">JSON</a> |
 
-> **Not yet re-verified.** 85 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 80 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -130,42 +130,42 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/Arnvvch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arnvvch/HTMLSourceProtector"><b>Arnvvch/HTMLSourceProtector</b></a></td>
-<td align="right"><b>5</b></td>
+<td><img src="https://github.com/Arnvvch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arnvvch/HTMLSourceProtector"><b>Arnvvch/HTMLSourceProtector</b></a><br><sub>A way to protect your website&#39;s source code from being stolen.</sub></td>
+<td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/eSaniello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eSaniello/MT4-Batch-Backtester"><b>eSaniello/MT4-Batch-Backtester</b></a></td>
+<td><img src="https://github.com/eSaniello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eSaniello/MT4-Batch-Backtester"><b>eSaniello/MT4-Batch-Backtester</b></a><br><sub>A simple script that backtests an EA on the pairs that I specified in one go.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>VBScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/m23ck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m23ck/opin1on8"><b>m23ck/opin1on8</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Vue</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><img src="https://github.com/N3RDCLASH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/N3RDCLASH/mail-drive-sync"><b>N3RDCLASH/mail-drive-sync</b></a></td>
+<td><img src="https://github.com/N3RDCLASH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/N3RDCLASH/mail-drive-sync"><b>N3RDCLASH/mail-drive-sync</b></a><br><sub>A Node app that listens to incoming mail from my school and auto uploads the attachments to google drive.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">20</td>
-<td><img src="https://github.com/timmy1420.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timmy1420/linux_scripts"><b>timmy1420/linux&#95;scripts</b></a></td>
+<td align="right">19</td>
+<td><img src="https://github.com/timmy1420.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timmy1420/linux_scripts"><b>timmy1420/linux&#95;scripts</b></a><br><sub>This is a collection of my scripts made in bash for my daily/weekly tasks.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><img src="https://github.com/divergentvisiontechnologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divergentvisiontechnologies/swarv"><b>divergentvisiontechnologies/swarv</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Vue</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/m23ck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m23ck/opin1on8"><b>m23ck/opin1on8</b></a><br><sub>A mini hackathon project done with bits-please</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Vue</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 85 entries were carried over from the previous dataset and are pending revalidation.
+- 80 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

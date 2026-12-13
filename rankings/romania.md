@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/alin23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alin23/Lunar"><b>alin23/Lunar</b></a><br><sub>Intelligent adaptive brightness for your external monitors</sub></td>
-<td align="right"><b>5,747</b></td>
+<td align="right"><b>5,748</b></td>
 <td align="right">151</td>
 <td>Swift</td>
 </tr>
@@ -437,7 +437,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/danburzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danburzo/culori"><b>danburzo/culori</b></a><br><sub>A comprehensive color library for JavaScript.</sub></td>
-<td align="right"><b>1,269</b></td>
+<td align="right"><b>1,270</b></td>
 <td align="right">44</td>
 <td>JavaScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 782 stars; 150 attributed candidates are tracked.
-- 143 multi-repository owners are queued for expansion.
+- 140 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

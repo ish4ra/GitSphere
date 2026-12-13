@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/mleyvaz"><img src="https://avatars.githubusercontent.com/u/7613816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mleyvaz"><b>Maikel Leyva</b></a><br><sub>&#64;mleyvaz</sub></td>
 <td align="right"><b>464</b></td>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><sub>Guayaquil</sub></td>
 </tr>
 <tr>
@@ -179,7 +179,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/Bryan-Herrera-DEV"><img src="https://avatars.githubusercontent.com/u/50712646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bryan-Herrera-DEV"><b>Bryan Herrera ~ ርᚱ1ናተᛰ ᚻህᚥተპᚱ</b></a><br><sub>&#64;Bryan-Herrera-DEV</sub></td>
 <td align="right"><b>118</b></td>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>

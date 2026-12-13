@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/ydah"><img src="https://avatars.githubusercontent.com/u/13041216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ydah"><b>Yudai Takada</b></a><br><sub>&#64;ydah · 120 followers</sub></td>
+<td><a href="https://github.com/ydah"><img src="https://avatars.githubusercontent.com/u/13041216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ydah"><b>Yudai Takada</b></a><br><sub>&#64;ydah · 122 followers</sub></td>
 <td align="right"><b>17,365</b></td>
 <td align="right">15,392</td>
 <td align="right">869</td>
@@ -322,21 +322,21 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/azu"><img src="https://avatars.githubusercontent.com/u/19714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azu"><b>azu</b></a><br><sub>&#64;azu · 2,850 followers</sub></td>
+<td align="right"><b>6,419</b></td>
+<td align="right">5,269</td>
+<td align="right">859</td>
+<td align="right">169</td>
+<td align="right">76</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/kojix2"><img src="https://avatars.githubusercontent.com/u/5798442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kojix2"><b>kojix2</b></a><br><sub>&#64;kojix2 · 156 followers</sub></td>
 <td align="right"><b>6,399</b></td>
 <td align="right">5,997</td>
 <td align="right">98</td>
 <td align="right">174</td>
 <td align="right">43</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/azu"><img src="https://avatars.githubusercontent.com/u/19714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azu"><b>azu</b></a><br><sub>&#64;azu · 2,850 followers</sub></td>
-<td align="right"><b>6,261</b></td>
-<td align="right">5,217</td>
-<td align="right">762</td>
-<td align="right">159</td>
-<td align="right">77</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -547,7 +547,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/yusukebe"><img src="https://avatars.githubusercontent.com/u/10682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusukebe"><b>Yusuke Wada</b></a><br><sub>&#64;yusukebe · 4,201 followers</sub></td>
+<td><a href="https://github.com/yusukebe"><img src="https://avatars.githubusercontent.com/u/10682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusukebe"><b>Yusuke Wada</b></a><br><sub>&#64;yusukebe · 4,134 followers</sub></td>
 <td align="right"><b>2,736</b></td>
 <td align="right">1,288</td>
 <td align="right">568</td>
@@ -835,15 +835,6 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/syohex"><img src="https://avatars.githubusercontent.com/u/554281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syohex"><b>Shohei YOSHIDA</b></a><br><sub>&#64;syohex · 799 followers</sub></td>
-<td align="right"><b>1,334</b></td>
-<td align="right">1,164</td>
-<td align="right">150</td>
-<td align="right">3</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><a href="https://github.com/noppefoxwolf"><img src="https://avatars.githubusercontent.com/u/2066707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noppefoxwolf"><b>noppe</b></a><br><sub>&#64;noppefoxwolf · 334 followers</sub></td>
 <td align="right"><b>1,284</b></td>
 <td align="right">1,083</td>
@@ -852,7 +843,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/champierre"><img src="https://avatars.githubusercontent.com/u/10215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/champierre"><b>Junya Ishihara</b></a><br><sub>&#64;champierre · 222 followers</sub></td>
 <td align="right"><b>1,262</b></td>
 <td align="right">948</td>
@@ -861,7 +852,7 @@
 <td align="right">15</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/daitomanabe"><img src="https://avatars.githubusercontent.com/u/72069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daitomanabe"><b>Daito Manabe</b></a><br><sub>&#64;daitomanabe · 619 followers</sub></td>
 <td align="right"><b>1,255</b></td>
 <td align="right">1,226</td>
@@ -870,13 +861,22 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/willnet"><img src="https://avatars.githubusercontent.com/u/82371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willnet"><b>Shinichi Maeshima</b></a><br><sub>&#64;willnet · 286 followers</sub></td>
 <td align="right"><b>1,224</b></td>
 <td align="right">836</td>
 <td align="right">262</td>
 <td align="right">57</td>
 <td align="right">24</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/syohex"><img src="https://avatars.githubusercontent.com/u/554281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syohex"><b>Shohei YOSHIDA</b></a><br><sub>&#64;syohex · 799 followers</sub></td>
+<td align="right"><b>1,175</b></td>
+<td align="right">1,043</td>
+<td align="right">119</td>
+<td align="right">3</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -1150,7 +1150,7 @@
 </tr>
 <tr>
 <td align="right">126</td>
-<td><a href="https://github.com/windymelt"><img src="https://avatars.githubusercontent.com/u/1113940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/windymelt"><b>Windymelt</b></a><br><sub>&#64;windymelt · 115 followers</sub></td>
+<td><a href="https://github.com/windymelt"><img src="https://avatars.githubusercontent.com/u/1113940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/windymelt"><b>Windymelt</b></a><br><sub>&#64;windymelt · 116 followers</sub></td>
 <td align="right"><b>659</b></td>
 <td align="right">493</td>
 <td align="right">112</td>

@@ -35,11 +35,11 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/ykro"><img src="https://avatars.githubusercontent.com/u/398169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ykro"><b>Adrián Catalán</b></a><br><sub>&#64;ykro · 437 followers</sub></td>
-<td align="right"><b>1,726</b></td>
-<td align="right">1,616</td>
+<td align="right"><b>1,719</b></td>
+<td align="right">1,611</td>
 <td align="right">13</td>
 <td align="right">0</td>
-<td align="right">36</td>
+<td align="right">39</td>
 </tr>
 <tr>
 <td align="right">3</td>
@@ -107,9 +107,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/dougbutner"><img src="https://avatars.githubusercontent.com/u/1251232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dougbutner"><b>Douglas Butner 🜛 Gudasol</b></a><br><sub>&#64;dougbutner · 77 followers</sub></td>
-<td align="right"><b>553</b></td>
-<td align="right">492</td>
-<td align="right">12</td>
+<td align="right"><b>586</b></td>
+<td align="right">518</td>
+<td align="right">17</td>
 <td align="right">0</td>
 <td align="right">6</td>
 </tr>
@@ -313,7 +313,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/bryan967132"><img src="https://avatars.githubusercontent.com/u/81400332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryan967132"><b>Bryan Tejaxún</b></a><br><sub>&#64;bryan967132 · 270 followers</sub></td>
+<td><a href="https://github.com/bryan967132"><img src="https://avatars.githubusercontent.com/u/81400332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryan967132"><b>Bryan Tejaxún</b></a><br><sub>&#64;bryan967132 · 273 followers</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">48</td>
 <td align="right">13</td>

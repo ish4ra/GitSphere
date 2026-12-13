@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/SC.json">JSON</a> |
 
-> **Not yet re-verified.** 88 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 86 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -109,14 +109,14 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/DigitexOfficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DigitexOfficial/digitex_api_doc"><b>DigitexOfficial/digitex&#95;api&#95;doc</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/DigitexOfficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DigitexOfficial/digitex_api_doc"><b>DigitexOfficial/digitex&#95;api&#95;doc</b></a> <sub>archived</sub><br><sub>Official public REST&amp;WS API for DIGITEX Futures Exchange</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/ndexvictoria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndexvictoria/Qexpeatio"><b>ndexvictoria/Qexpeatio</b></a></td>
+<td><img src="https://github.com/ndexvictoria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndexvictoria/Qexpeatio"><b>ndexvictoria/Qexpeatio</b></a><br><sub>Peatio customized version for QuantaEx Development</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 88 entries were carried over from the previous dataset and are pending revalidation.
+- 86 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 22 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -88,7 +88,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/prelude"><b>bbatsov/prelude</b></a><br><sub>Prelude is an enhanced Emacs 29.1+ distribution that should make your experience with Emacs both more pleasant and more…</sub></td>
 <td align="right"><b>5,349</b></td>
-<td align="right">1,859</td>
+<td align="right">1,858</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/nakov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nakov/Practical-Cryptography-for-Developers-Book"><b>nakov/Practical-Cryptography-for-Developers-Book</b></a><br><sub>Practical Cryptography for Developers: Hashes, MAC, Key Derivation, DHKE, Symmetric and Asymmetric Ciphers, Public Key…</sub></td>
-<td align="right"><b>3,858</b></td>
+<td align="right"><b>3,859</b></td>
 <td align="right">472</td>
 <td>CSS</td>
 </tr>
@@ -515,7 +515,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/crux"><b>bbatsov/crux</b></a><br><sub>A Collection of Ridiculously Useful eXtensions for Emacs</sub></td>
 <td align="right"><b>1,049</b></td>
-<td align="right">52</td>
+<td align="right">51</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
@@ -577,7 +577,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/dvmarinoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvmarinoff/Auuki"><b>dvmarinoff/Auuki</b></a><br><sub>Indoor Cycling App for Structured Training</sub></td>
-<td align="right"><b>935</b></td>
+<td align="right"><b>938</b></td>
 <td align="right">180</td>
 <td>JavaScript</td>
 </tr>
@@ -598,7 +598,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/solarized-emacs"><b>bbatsov/solarized-emacs</b></a><br><sub>The Solarized colour theme, ported to Emacs.</sub></td>
-<td align="right"><b>862</b></td>
+<td align="right"><b>863</b></td>
 <td align="right">175</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 691 stars; 150 attributed candidates are tracked.
-- 143 multi-repository owners are queued for expansion.
+- 136 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

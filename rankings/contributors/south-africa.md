@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/rvdende"><img src="https://avatars.githubusercontent.com/u/3116694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rvdende"><b>Rouan van der Ende</b></a><br><sub>&#64;rvdende · 74 followers</sub></td>
+<td><a href="https://github.com/rvdende"><img src="https://avatars.githubusercontent.com/u/3116694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rvdende"><b>Rouan van der Ende</b></a><br><sub>&#64;rvdende · 79 followers</sub></td>
 <td align="right"><b>3,976</b></td>
 <td align="right">3,468</td>
 <td align="right">412</td>
@@ -160,7 +160,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/fluffynuts"><img src="https://avatars.githubusercontent.com/u/4669340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fluffynuts"><b>Davyd McColl</b></a><br><sub>&#64;fluffynuts · 68 followers</sub></td>
+<td><a href="https://github.com/fluffynuts"><img src="https://avatars.githubusercontent.com/u/4669340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fluffynuts"><b>Davyd McColl</b></a><br><sub>&#64;fluffynuts · 67 followers</sub></td>
 <td align="right"><b>2,066</b></td>
 <td align="right">1,917</td>
 <td align="right">74</td>
@@ -412,7 +412,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/markbirss"><img src="https://avatars.githubusercontent.com/u/22388007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markbirss"><b>Mark Trevor Birss</b></a><br><sub>&#64;markbirss · 91 followers</sub></td>
+<td><a href="https://github.com/markbirss"><img src="https://avatars.githubusercontent.com/u/22388007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markbirss"><b>Mark Trevor Birss</b></a><br><sub>&#64;markbirss · 90 followers</sub></td>
 <td align="right"><b>558</b></td>
 <td align="right">450</td>
 <td align="right">3</td>
@@ -601,7 +601,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/Simacoder"><img src="https://avatars.githubusercontent.com/u/15520259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Simacoder"><b>Simanga Mchunu</b></a><br><sub>&#64;Simacoder · 115 followers</sub></td>
+<td><a href="https://github.com/Simacoder"><img src="https://avatars.githubusercontent.com/u/15520259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Simacoder"><b>Simanga Mchunu</b></a><br><sub>&#64;Simacoder · 113 followers</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">177</td>
 <td align="right">9</td>
@@ -898,8 +898,8 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/morristech"><img src="https://avatars.githubusercontent.com/u/619183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morristech"><b>Wade</b></a><br><sub>&#64;morristech · 536 followers</sub></td>
-<td align="right"><b>50</b></td>
+<td><a href="https://github.com/morristech"><img src="https://avatars.githubusercontent.com/u/619183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morristech"><b>Wade</b></a><br><sub>&#64;morristech · 535 followers</sub></td>
+<td align="right"><b>49</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1254,7 +1254,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 155 of 774 discovered developers (619 awaiting measurement).
+- **Measured:** 155 of 1,000 discovered developers (845 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

@@ -214,7 +214,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/WhoIsFishie"><img src="https://avatars.githubusercontent.com/u/83373559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WhoIsFishie"><b>fISHIE</b></a><br><sub>&#64;WhoIsFishie · 24 followers</sub></td>
+<td><a href="https://github.com/WhoIsFishie"><img src="https://avatars.githubusercontent.com/u/83373559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WhoIsFishie"><b>fISHIE</b></a><br><sub>&#64;WhoIsFishie · 26 followers</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">196</td>
 <td align="right">5</td>

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **94** | 10 Dec 2026 | <a href="../data/GG.json">JSON</a> |
 
-> **Not yet re-verified.** 83 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 79 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -102,28 +102,28 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/tomupson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomupson/fortnite-replay-repairer"><b>tomupson/fortnite-replay-repairer</b></a></td>
+<td><img src="https://github.com/tomupson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomupson/fortnite-replay-repairer"><b>tomupson/fortnite-replay-repairer</b></a><br><sub>A small tool to repair corrupted replays in Fortnite BR</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/laked0601.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laked0601/CompaniesHouseGPT-Public"><b>laked0601/CompaniesHouseGPT-Public</b></a></td>
+<td><img src="https://github.com/laked0601.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laked0601/CompaniesHouseGPT-Public"><b>laked0601/CompaniesHouseGPT-Public</b></a><br><sub>A research project for analysing the data held in the public domain at the UK Companies House register. Uses a combinat…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/wooki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wooki/nuisancevalue"><b>wooki/nuisancevalue</b></a></td>
+<td><img src="https://github.com/wooki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wooki/nuisancevalue"><b>wooki/nuisancevalue</b></a><br><sub>Multiplayer bridge-sim game using lance.gg and pixi.js</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/YuriGuernsey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YuriGuernsey/godot-launchpad"><b>YuriGuernsey/godot-launchpad</b></a></td>
+<td><img src="https://github.com/YuriGuernsey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YuriGuernsey/godot-launchpad"><b>YuriGuernsey/godot-launchpad</b></a><br><sub>Desktop Godot version manager and launcher</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
@@ -690,7 +690,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 94 attributed candidates are tracked.
-- 83 entries were carried over from the previous dataset and are pending revalidation.
+- 79 entries were carried over from the previous dataset and are pending revalidation.
 - 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

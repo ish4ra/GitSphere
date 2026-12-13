@@ -102,7 +102,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/lordsayur"><img src="https://avatars.githubusercontent.com/u/38073753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordsayur"><b>Omar</b></a><br><sub>&#64;lordsayur</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>

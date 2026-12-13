@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/PA.json">JSON</a> |
 
-> **Not yet re-verified.** 10 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -480,122 +478,122 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/MantisWare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MantisWare/crunchyroll-downloader"><b>MantisWare/crunchyroll-downloader</b></a><br><sub>crunchyroll downloader</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">2</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/devCluna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devCluna/strapi-plugin-form-builder-cms"><b>devCluna/strapi-plugin-form-builder-cms</b></a><br><sub>Visual drag-and-drop form builder plugin for Strapi 5. Create, publish and embed forms on any website.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/moisnx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moisnx/flux"><b>moisnx/flux</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/atomikigai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atomikigai/calculator-rust-react"><b>atomikigai/calculator-rust-react</b></a><br><sub>Calculadora que realiza las funciones basicas aritmeticas, estas funciones se ejecutan por medio de RUST y la UI esta c…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/jasoncai0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasoncai0/textbook-courseware"><b>jasoncai0/textbook-courseware</b></a><br><sub>课本插件：小学至初中统编版语文 HTML 互动课件（AI 配图 + 动画演示，纯静态）</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/ozonechainofficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ozonechainofficial/ozone_explorer"><b>ozonechainofficial/ozone&#95;explorer</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Yusuf007R.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yusuf007R/booru-pocket-react-native"><b>Yusuf007R/booru-pocket-react-native</b></a><br><sub>BooruPocket is a Danbooru client in react native(android)</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/lexsanchez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lexsanchez/VideoOrSocialPostEmbed"><b>lexsanchez/VideoOrSocialPostEmbed</b></a><br><sub>Video or Social Post Embed</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/gluneau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gluneau/vue-hivesigner"><b>gluneau/vue-hivesigner</b></a><br><sub>A HiveSigner plugin for Vue.js</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/vtisnado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vtisnado/lerniGame"><b>vtisnado/lerniGame</b></a><br><sub>(Godot) A puzzle game base for toddlers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/gerardoluisbv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerardoluisbv/cards-responsive-grid"><b>gerardoluisbv/cards-responsive-grid</b></a><br><sub>cards responsive css grid</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/hgatasagun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hgatasagun/AB_Testing_Facebook_Biddings"><b>hgatasagun/AB&#95;Testing&#95;Facebook&#95;Biddings</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/JoseMG-ux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoseMG-ux/TwitterBot"><b>JoseMG-ux/TwitterBot</b></a><br><sub>Bot that you can use to send tweets to your profile (JavaScript,Nodejs)</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Mandres07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mandres07/Animated-Steps-Carousel"><b>Mandres07/Animated-Steps-Carousel</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/NaguiHW.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NaguiHW/try-lexus"><b>NaguiHW/try-lexus</b></a><br><sub>Final capstone project for Microverse curriculum. Login implemented.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/christhoval06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/christhoval06/fullstack-engineer-roadmap"><b>christhoval06/fullstack-engineer-roadmap</b></a><br><sub>FullStack Engineer Roadmap</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
-<td><img src="https://github.com/lfamorim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lfamorim/rebreaker"><b>lfamorim/rebreaker</b></a> <sub>archived</sub></td>
+<td align="right">82</td>
+<td><img src="https://github.com/lfamorim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lfamorim/rebreaker"><b>lfamorim/rebreaker</b></a> <sub>archived</sub><br><sub>re-captcha break</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/MantisWare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MantisWare/crunchyroll-downloader"><b>MantisWare/crunchyroll-downloader</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -606,7 +604,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/hooperits.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hooperits/LegalDocs-Manager"><b>hooperits/LegalDocs-Manager</b></a></td>
+<td><img src="https://github.com/hooperits.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hooperits/LegalDocs-Manager"><b>hooperits/LegalDocs-Manager</b></a><br><sub>Sistema de gestión de documentos legales - Django 5.x + PostgreSQL + DRF</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -620,14 +618,14 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/pangoro24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pangoro24/awsdaypa2025-sec"><b>pangoro24/awsdaypa2025-sec</b></a></td>
+<td><img src="https://github.com/pangoro24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pangoro24/awsdaypa2025-sec"><b>pangoro24/awsdaypa2025-sec</b></a><br><sub>Repositorio público relacionado a la sesión CloudFormation Hooks: Validación Proactiva para una Nube Segura</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">87</td>
-<td><img src="https://github.com/ibarria0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibarria0/ceduladump"><b>ibarria0/ceduladump</b></a></td>
+<td><img src="https://github.com/ibarria0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibarria0/ceduladump"><b>ibarria0/ceduladump</b></a><br><sub>Wrapper de verificate.pa</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Python</td>
@@ -648,16 +646,16 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/Ogzapatah1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ogzapatah1/statistical-analysis-skill-for-excel"><b>Ogzapatah1/statistical-analysis-skill-for-excel</b></a></td>
+<td><img src="https://github.com/Ogzapatah1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ogzapatah1/statistical-analysis-skill-for-excel"><b>Ogzapatah1/statistical-analysis-skill-for-excel</b></a><br><sub>This is a Statistical Skill for ChatGPT in Excel. the goal is to answer real business questions using statistics, Autom…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/frank0971.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frank0971/nds4ios"><b>frank0971/nds4ios</b></a></td>
+<td><img src="https://github.com/frank0971.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frank0971/nds4ios"><b>frank0971/nds4ios</b></a><br><sub>Port of the Nintendo DS emulator, nds4droid to iOS.</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">21</td>
+<td align="right">19</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -676,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/a3rxander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a3rxander/laravel10_sanctum_token"><b>a3rxander/laravel10&#95;sanctum&#95;token</b></a></td>
+<td><img src="https://github.com/a3rxander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a3rxander/laravel10_sanctum_token"><b>a3rxander/laravel10&#95;sanctum&#95;token</b></a><br><sub>Laravel 10 Sanctum Token Mobile</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
@@ -704,7 +702,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/egmsystems.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egmsystems/yii2-asset-choices"><b>egmsystems/yii2-asset-choices</b></a></td>
+<td><img src="https://github.com/egmsystems.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egmsystems/yii2-asset-choices"><b>egmsystems/yii2-asset-choices</b></a><br><sub>yii2 asset to https://github.com/Choices-js/Choices</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
@@ -732,7 +730,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 10 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

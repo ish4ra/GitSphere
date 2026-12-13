@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/APKnation"><img src="https://avatars.githubusercontent.com/u/189861655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/APKnation"><b>apknation</b></a><br><sub>&#64;APKnation · 117 followers</sub></td>
+<td><a href="https://github.com/APKnation"><img src="https://avatars.githubusercontent.com/u/189861655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/APKnation"><b>apknation</b></a><br><sub>&#64;APKnation · 119 followers</sub></td>
 <td align="right"><b>3,195</b></td>
 <td align="right">3,148</td>
 <td align="right">3</td>
@@ -79,7 +79,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/dadyutenga"><img src="https://avatars.githubusercontent.com/u/107155249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dadyutenga"><b>Dadi Nasser Utenga</b></a><br><sub>&#64;dadyutenga · 119 followers</sub></td>
+<td><a href="https://github.com/dadyutenga"><img src="https://avatars.githubusercontent.com/u/107155249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dadyutenga"><b>Dadi Nasser Utenga</b></a><br><sub>&#64;dadyutenga · 120 followers</sub></td>
 <td align="right"><b>1,293</b></td>
 <td align="right">1,193</td>
 <td align="right">66</td>
@@ -215,9 +215,9 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/tarxemo"><img src="https://avatars.githubusercontent.com/u/183597077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tarxemo"><b>TarXemo</b></a><br><sub>&#64;tarxemo · 456 followers</sub></td>
-<td align="right"><b>254</b></td>
-<td align="right">232</td>
-<td align="right">3</td>
+<td align="right"><b>249</b></td>
+<td align="right">230</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -394,7 +394,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/shamiraty"><img src="https://avatars.githubusercontent.com/u/129072179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shamiraty"><b>shamiraty</b></a><br><sub>&#64;shamiraty · 120 followers</sub></td>
+<td><a href="https://github.com/shamiraty"><img src="https://avatars.githubusercontent.com/u/129072179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shamiraty"><b>shamiraty</b></a><br><sub>&#64;shamiraty · 121 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">46</td>
 <td align="right">0</td>
@@ -984,7 +984,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 469 discovered developers (316 awaiting measurement).
+- **Measured:** 153 of 684 discovered developers (531 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 145 in round 1.

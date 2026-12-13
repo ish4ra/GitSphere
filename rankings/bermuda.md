@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/BM.json">JSON</a> |
 
-> **Not yet re-verified.** 61 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 52 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -151,210 +151,210 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/Pear1y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pear1y/CVE-2022-0540-RCE"><b>Pear1y/CVE-2022-0540-RCE</b></a><br><sub>Atlassian Jira Seraph Authentication Bypass RCE（CVE-2022-0540）</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">14</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/DukeWF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DukeWF/TJUT_CS_Helper"><b>DukeWF/TJUT&#95;CS&#95;Helper</b></a><br><sub>天津理工大学计算机专业 课程资料共享库</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">10</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/colinbate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/colinbate/svelte-ts-tailwind-template"><b>colinbate/svelte-ts-tailwind-template</b></a><br><sub>Svelte (v4) app template with TypeScript and TailwindCSS.</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">5</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/wuwenrufeng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wuwenrufeng/amap"><b>wuwenrufeng/amap</b></a><br><sub>行政区域查询，根据经纬度快速地查找特定的行政区域信息、省市区信息、中国省市区数据。Administrative region query: to quickly find specific administrative region in…</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">17</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/gabriel-jones.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabriel-jones/iOS-Animated-Waveform-in-Swift"><b>gabriel-jones/iOS-Animated-Waveform-in-Swift</b></a><br><sub>A waveform that animates to an AVAudioPlayer.</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">6</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/PirateTok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PirateTok/ttytok"><b>PirateTok/ttytok</b></a><br><sub>TikTok Live in your terminal. tmux + fzf + pure shell.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/mfielding92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mfielding92/ClawedBack"><b>mfielding92/ClawedBack</b></a><br><sub>🦀 A port of OpenClaw to Claude Code — personal AI assistant built with skills + minimal Python</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/HamiltonInsurance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HamiltonInsurance/outlook_msg"><b>HamiltonInsurance/outlook&#95;msg</b></a><br><sub>Read contents, metadata and attachments from Outlook Message files</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/littleblack111.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/littleblack111/dotfiles"><b>littleblack111/dotfiles</b></a><br><sub>My arch(btw) dotfiles</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>GLSL</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/uhasan1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uhasan1/Quantum-Machine-Learning"><b>uhasan1/Quantum-Machine-Learning</b></a><br><sub>Here you can get all the Quantum Machine learning Basics, Algorithms ,Study Materials ,Projects and the descriptions of…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">6</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/reddy-eimann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reddy-eimann/pocketoption-python-auto-trading-bot"><b>reddy-eimann/pocketoption-python-auto-trading-bot</b></a><br><sub>pocketoption python automated trading bot</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/damionw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damionw/webserve"><b>damionw/webserve</b></a><br><sub>Bash webservice framework</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/AddinX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AddinX/AddinX.Ribbon"><b>AddinX/AddinX.Ribbon</b></a><br><sub>Fluent ribbon builder for add-ins</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/DaedalusLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DaedalusLabs/Fuente"><b>DaedalusLabs/Fuente</b></a><br><sub>The Source for Everything</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/ttrpgtools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ttrpgtools/nimblesheet"><b>ttrpgtools/nimblesheet</b></a><br><sub>A character sheet / lightweight encounter manager for Nimble 2 TTRPG.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/amypeniston.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amypeniston/game-of-life"><b>amypeniston/game-of-life</b></a><br><sub>A command line interface to generate universes. Based on Conway&#39;s Game of Life and implemented in Python.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/brianerdelyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianerdelyi/ChessPGN"><b>brianerdelyi/ChessPGN</b></a><br><sub>Collection of select chess games in PGN format</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/resolutionlife.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/resolutionlife/terraform-provider-looker"><b>resolutionlife/terraform-provider-looker</b></a><br><sub>Terraform Provider for Looker</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/2048li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2048li/AboutTrustZone"><b>2048li/AboutTrustZone</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
+<td><img src="https://github.com/djrarky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djrarky/netbird-unifi"><b>djrarky/netbird-unifi</b></a><br><sub>Run NetBird on your UniFi OS device</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/aryrk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aryrk/Project-Diva-X-vita-60-FPS-Patch"><b>aryrk/Project-Diva-X-vita-60-FPS-Patch</b></a><br><sub>Patching Hatsune Miku: Project Diva X from PSVita to 60fps</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">40</td>
 <td><img src="https://github.com/DiamondGo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiamondGo/chloe"><b>DiamondGo/chloe</b></a><br><sub>A telegram chatbot backended by ChatGPT. Build your personal assistant easily.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">41</td>
 <td><img src="https://github.com/Vaibhav-S-Gowda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vaibhav-S-Gowda/Serpent-Stack"><b>Vaibhav-S-Gowda/Serpent-Stack</b></a><br><sub>(snake = Python, stack = full learning stack) -&gt; FastAPI &amp; Machine Learning — a complete learning journey.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">42</td>
 <td><img src="https://github.com/biosstation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/biosstation/shiplog"><b>biosstation/shiplog</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">41</td>
-<td><img src="https://github.com/atheop1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atheop1337/aiorum"><b>atheop1337/aiorum</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/Dauriel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dauriel/MackeyGlass"><b>Dauriel/MackeyGlass</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">43</td>
-<td><img src="https://github.com/PyBermuda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PyBermuda/pybermuda-challenges"><b>PyBermuda/pybermuda-challenges</b></a></td>
+<td><img src="https://github.com/Dauriel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dauriel/MackeyGlass"><b>Dauriel/MackeyGlass</b></a><br><sub>Python - MackeyGlass and simple regression model</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/PyBermuda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PyBermuda/pybermuda-challenges"><b>PyBermuda/pybermuda-challenges</b></a><br><sub>A repo containing challenges created for PyBermuda meetups</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><img src="https://github.com/cj13579.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cj13579/wedding-site"><b>cj13579/wedding-site</b></a></td>
+<td align="right">45</td>
+<td><img src="https://github.com/cj13579.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cj13579/wedding-site"><b>cj13579/wedding-site</b></a><br><sub>Chris and Katie&#39;s Wedding Website. Hosted using GitHub pages.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
-<td><img src="https://github.com/GO-p-max.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GO-p-max/Digital-Library-Project-"><b>GO-p-max/Digital-Library-Project-</b></a></td>
+<td align="right">46</td>
+<td><img src="https://github.com/GO-p-max.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GO-p-max/Digital-Library-Project-"><b>GO-p-max/Digital-Library-Project-</b></a><br><sub>⚜An app that provides everything related to your university experience, featuring artificial intelligence to assist you…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/lbrgriffith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lbrgriffith/MyScheduler"><b>lbrgriffith/MyScheduler</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">47</td>
-<td><img src="https://github.com/djrarky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djrarky/netbird-unifi"><b>djrarky/netbird-unifi</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">48</td>
-<td><img src="https://github.com/kolvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kolvin/kubernetes-homelab"><b>kolvin/kubernetes-homelab</b></a></td>
+<td><img src="https://github.com/kolvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kolvin/kubernetes-homelab"><b>kolvin/kubernetes-homelab</b></a><br><sub>Kubernetes Configuration managment for my home cluster</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Smarty</td>
@@ -731,8 +731,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 61 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 1 stars; 149 attributed candidates are tracked.
+- 52 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

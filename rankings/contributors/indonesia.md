@@ -61,6 +61,15 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/samsonasik"><img src="https://avatars.githubusercontent.com/u/459648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samsonasik"><b>Abdul Malik Ikhsan</b></a><br><sub>&#64;samsonasik · 760 followers</sub></td>
+<td align="right"><b>7,065</b></td>
+<td align="right">4,761</td>
+<td align="right">1,821</td>
+<td align="right">333</td>
+<td align="right">54</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/sobri3195"><img src="https://avatars.githubusercontent.com/u/15849080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sobri3195"><b>Muhammad Sobri Maulana</b></a><br><sub>&#64;sobri3195 · 323 followers</sub></td>
 <td align="right"><b>6,617</b></td>
 <td align="right">4,960</td>
@@ -69,31 +78,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">6</td>
-<td><a href="https://github.com/samsonasik"><img src="https://avatars.githubusercontent.com/u/459648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samsonasik"><b>Abdul Malik Ikhsan</b></a><br><sub>&#64;samsonasik · 760 followers</sub></td>
-<td align="right"><b>6,572</b></td>
-<td align="right">4,393</td>
-<td align="right">1,709</td>
-<td align="right">328</td>
-<td align="right">50</td>
-</tr>
-<tr>
 <td align="right">7</td>
-<td><a href="https://github.com/zakirkun"><img src="https://avatars.githubusercontent.com/u/61570975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakirkun"><b>Muhammad Zakir Ramadhan</b></a><br><sub>&#64;zakirkun · 1,194 followers</sub></td>
-<td align="right"><b>5,717</b></td>
-<td align="right">5,607</td>
-<td align="right">42</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/goFrendiAsgard"><img src="https://avatars.githubusercontent.com/u/883662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goFrendiAsgard"><b>Go Frendi Gunawan</b></a><br><sub>&#64;goFrendiAsgard · 501 followers</sub></td>
 <td align="right"><b>5,670</b></td>
 <td align="right">4,639</td>
 <td align="right">1,021</td>
 <td align="right">1</td>
 <td align="right">7</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/zakirkun"><img src="https://avatars.githubusercontent.com/u/61570975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakirkun"><b>Muhammad Zakir Ramadhan</b></a><br><sub>&#64;zakirkun · 1,194 followers</sub></td>
+<td align="right"><b>5,346</b></td>
+<td align="right">5,241</td>
+<td align="right">42</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -187,7 +187,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/maulanasdqn"><img src="https://avatars.githubusercontent.com/u/53475078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maulanasdqn"><b>Maulana Sodiqin</b></a><br><sub>&#64;maulanasdqn · 119 followers</sub></td>
+<td><a href="https://github.com/maulanasdqn"><img src="https://avatars.githubusercontent.com/u/53475078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maulanasdqn"><b>Maulana Sodiqin</b></a><br><sub>&#64;maulanasdqn · 120 followers</sub></td>
 <td align="right"><b>2,808</b></td>
 <td align="right">2,620</td>
 <td align="right">82</td>

@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/olexale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olexale/flutter_roadmap"><b>olexale/flutter&#95;roadmap</b></a><br><sub>Highly Subjective Roadmap to Flutter Development</sub></td>
-<td align="right"><b>5,935</b></td>
+<td align="right"><b>5,936</b></td>
 <td align="right">774</td>
 <td>—</td>
 </tr>
@@ -361,7 +361,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/web-padawan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/web-padawan/awesome-web-components"><b>web-padawan/awesome-web-components</b></a><br><sub>A curated list of awesome Web Components resources.</sub></td>
 <td align="right"><b>3,639</b></td>
-<td align="right">232</td>
+<td align="right">233</td>
 <td>—</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2,144 stars; 150 attributed candidates are tracked.
-- 139 multi-repository owners are queued for expansion.
+- 136 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

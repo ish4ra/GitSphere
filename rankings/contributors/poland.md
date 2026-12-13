@@ -448,7 +448,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/oleksiyp"><img src="https://avatars.githubusercontent.com/u/5249932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oleksiyp"><b>Oleksiy Pylypenko</b></a><br><sub>&#64;oleksiyp · 117 followers</sub></td>
+<td><a href="https://github.com/oleksiyp"><img src="https://avatars.githubusercontent.com/u/5249932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oleksiyp"><b>Oleksiy Pylypenko</b></a><br><sub>&#64;oleksiyp · 118 followers</sub></td>
 <td align="right"><b>1,073</b></td>
 <td align="right">863</td>
 <td align="right">180</td>
@@ -628,15 +628,6 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/pplonski"><img src="https://avatars.githubusercontent.com/u/6959032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pplonski"><b>Piotr</b></a><br><sub>&#64;pplonski · 540 followers</sub></td>
-<td align="right"><b>708</b></td>
-<td align="right">594</td>
-<td align="right">0</td>
-<td align="right">8</td>
-<td align="right">96</td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/aerosol"><img src="https://avatars.githubusercontent.com/u/173738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aerosol"><b>Adam</b></a><br><sub>&#64;aerosol · 198 followers</sub></td>
 <td align="right"><b>699</b></td>
 <td align="right">344</td>
@@ -645,13 +636,22 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/tranzystorekk"><img src="https://avatars.githubusercontent.com/u/5671049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tranzystorekk"><b>tranzystorekk</b></a><br><sub>&#64;tranzystorekk · 112 followers</sub></td>
 <td align="right"><b>684</b></td>
 <td align="right">350</td>
 <td align="right">295</td>
 <td align="right">16</td>
 <td align="right">11</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/pplonski"><img src="https://avatars.githubusercontent.com/u/6959032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pplonski"><b>Piotr</b></a><br><sub>&#64;pplonski · 540 followers</sub></td>
+<td align="right"><b>681</b></td>
+<td align="right">570</td>
+<td align="right">0</td>
+<td align="right">5</td>
+<td align="right">95</td>
 </tr>
 <tr>
 <td align="right">71</td>

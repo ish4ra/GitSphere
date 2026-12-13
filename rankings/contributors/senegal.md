@@ -349,7 +349,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/gaye-lamine"><img src="https://avatars.githubusercontent.com/u/159743488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaye-lamine"><b>Lamine Gaye</b></a><br><sub>&#64;gaye-lamine · 11 followers</sub></td>
+<td><a href="https://github.com/gaye-lamine"><img src="https://avatars.githubusercontent.com/u/159743488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaye-lamine"><b>Lamine Gaye</b></a><br><sub>&#64;gaye-lamine · 10 followers</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">21</td>
 <td align="right">54</td>

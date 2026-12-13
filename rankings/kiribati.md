@@ -14,9 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | — | <a href="../data/KI.json">JSON</a> |
+| 🟡 Provisional | **24** | 13 Dec 2026 | <a href="../data/KI.json">JSON</a> |
 
-> **Not yet re-verified.** 24 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 23 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><img src="https://github.com/PAJO-egg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PAJO-egg/ancient_defense"><b>PAJO-egg/ancient&#95;defense</b></a></td>
+<td><img src="https://github.com/PAJO-egg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PAJO-egg/ancient_defense"><b>PAJO-egg/ancient&#95;defense</b></a><br><sub>A strategic tower defense game where players must build, upgrade, and defend against waves of enemies.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C#</td>
@@ -200,7 +200,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 24 attributed candidates are tracked.
-- 24 entries were carried over from the previous dataset and are pending revalidation.
+- 23 entries were carried over from the previous dataset and are pending revalidation.
 - 29 multi-repository owners are queued for expansion.
 - **Location discovery:** term 24 of 30 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

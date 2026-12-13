@@ -35,9 +35,9 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/xgueret"><img src="https://avatars.githubusercontent.com/u/4532413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xgueret"><b>GUERET Xavier(HIX)</b></a><br><sub>&#64;xgueret · 11 followers</sub></td>
-<td align="right"><b>2,789</b></td>
-<td align="right">2,284</td>
-<td align="right">435</td>
+<td align="right"><b>3,186</b></td>
+<td align="right">2,624</td>
+<td align="right">493</td>
 <td align="right">15</td>
 <td align="right">48</td>
 </tr>
@@ -125,8 +125,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/shaneal972"><img src="https://avatars.githubusercontent.com/u/4418061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaneal972"><b>David JACQUA</b></a><br><sub>&#64;shaneal972 · 0 followers</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">126</td>
+<td align="right"><b>133</b></td>
+<td align="right">131</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

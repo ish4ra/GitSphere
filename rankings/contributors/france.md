@@ -691,21 +691,21 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/stof"><img src="https://avatars.githubusercontent.com/u/439401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stof"><b>Christophe Coevoet</b></a><br><sub>&#64;stof · 2,142 followers</sub></td>
-<td align="right"><b>1,574</b></td>
-<td align="right">313</td>
-<td align="right">134</td>
-<td align="right">972</td>
-<td align="right">131</td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/kylekatarnls"><img src="https://avatars.githubusercontent.com/u/5966783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kylekatarnls"><b>Kyle</b></a><br><sub>&#64;kylekatarnls · 397 followers</sub></td>
 <td align="right"><b>1,518</b></td>
 <td align="right">1,153</td>
 <td align="right">93</td>
 <td align="right">264</td>
 <td align="right">4</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/stof"><img src="https://avatars.githubusercontent.com/u/439401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stof"><b>Christophe Coevoet</b></a><br><sub>&#64;stof · 2,143 followers</sub></td>
+<td align="right"><b>1,473</b></td>
+<td align="right">276</td>
+<td align="right">108</td>
+<td align="right">940</td>
+<td align="right">126</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -763,21 +763,21 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/Haroenv"><img src="https://avatars.githubusercontent.com/u/6270048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Haroenv"><b>Haroen Viaene</b></a><br><sub>&#64;Haroenv · 632 followers</sub></td>
+<td align="right"><b>1,189</b></td>
+<td align="right">623</td>
+<td align="right">192</td>
+<td align="right">363</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/kelu124"><img src="https://avatars.githubusercontent.com/u/2452634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kelu124"><b>K. Ghosh</b></a><br><sub>&#64;kelu124 · 435 followers</sub></td>
 <td align="right"><b>1,179</b></td>
 <td align="right">1,131</td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">8</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/Haroenv"><img src="https://avatars.githubusercontent.com/u/6270048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Haroenv"><b>Haroen Viaene</b></a><br><sub>&#64;Haroenv · 632 followers</sub></td>
-<td align="right"><b>1,163</b></td>
-<td align="right">629</td>
-<td align="right">177</td>
-<td align="right">347</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -1551,7 +1551,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 177 of 1,746 discovered developers (1,569 awaiting measurement).
+- **Measured:** 177 of 1,749 discovered developers (1,572 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 195 in round 1.

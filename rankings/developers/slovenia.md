@@ -352,17 +352,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/sunderee"><img src="https://avatars.githubusercontent.com/u/67547990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunderee"><b>Peter Aleksander Bizjak</b></a><br><sub>&#64;sunderee</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">7</td>
+<td><sub>Piran, Slovenia</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/sbelak"><img src="https://avatars.githubusercontent.com/u/178038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sbelak"><b>Simon Belak</b></a><br><sub>&#64;sbelak</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">25</td>
 <td><sub>Ljubljana, Slovenia</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/sunderee"><img src="https://avatars.githubusercontent.com/u/67547990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunderee"><b>Peter Aleksander Bizjak</b></a><br><sub>&#64;sunderee</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">7</td>
-<td><sub>Piran, Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>

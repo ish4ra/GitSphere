@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/SZ.json">JSON</a> |
 
-> **Not yet re-verified.** 82 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 77 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -53,35 +53,35 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/patiesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patiesoft/Law-Of-Contract"><b>patiesoft/Law-Of-Contract</b></a></td>
+<td><img src="https://github.com/Addis-AI-Org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Addis-AI-Org/addis-ai-docs"><b>Addis-AI-Org/addis-ai-docs</b></a></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>MDX</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><img src="https://github.com/patiesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patiesoft/Law-Of-Contract"><b>patiesoft/Law-Of-Contract</b></a><br><sub>FrontEnd development for a Law module named Law Of Contract II from the University of Eswatini.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">6</td>
-<td><img src="https://github.com/Addis-AI-Org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Addis-AI-Org/addis-ai-docs"><b>Addis-AI-Org/addis-ai-docs</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>MDX</td>
-</tr>
-<tr>
 <td align="right">7</td>
-<td><img src="https://github.com/Mtsetfosisekelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mtsetfosisekelo/Variance-Gamma-Model-Calibration"><b>Mtsetfosisekelo/Variance-Gamma-Model-Calibration</b></a></td>
+<td><img src="https://github.com/Mtsetfosisekelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mtsetfosisekelo/Variance-Gamma-Model-Calibration"><b>Mtsetfosisekelo/Variance-Gamma-Model-Calibration</b></a><br><sub>Calibration of the VG model using neural networks. Calibration is the process of finding the optimal model parameters t…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/nigeljohnson73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nigeljohnson73/gStation"><b>nigeljohnson73/gStation</b></a></td>
+<td><img src="https://github.com/nigeljohnson73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nigeljohnson73/gStation"><b>nigeljohnson73/gStation</b></a><br><sub>Originally designed to control the heat and light for a germination and grow station for my succulents mimicing the sea…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/phume03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phume03/Level-Up-Python"><b>phume03/Level-Up-Python</b></a></td>
+<td><img src="https://github.com/phume03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phume03/Level-Up-Python"><b>phume03/Level-Up-Python</b></a><br><sub>These concise challenges let you stretch your brain and test your talents.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 82 entries were carried over from the previous dataset and are pending revalidation.
+- 77 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 19 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

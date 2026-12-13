@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **157** | 22 Nov 2026 | <a href="../../data/contributors/CN.json">JSON</a> |
+| 🟡 Provisional | **157** | 23 Nov 2026 | <a href="../../data/contributors/CN.json">JSON</a> |
 
 </div>
 
@@ -134,9 +134,9 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/DavidAlphaFox"><img src="https://avatars.githubusercontent.com/u/1024948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidAlphaFox"><b>David.Gao</b></a><br><sub>&#64;DavidAlphaFox · 430 followers</sub></td>
-<td align="right"><b>3,643</b></td>
-<td align="right">3,543</td>
-<td align="right">1</td>
+<td align="right"><b>3,779</b></td>
+<td align="right">3,677</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -151,7 +151,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/chenxingqiang"><img src="https://avatars.githubusercontent.com/u/12387235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chenxingqiang"><b>Johnson.Chen</b></a><br><sub>&#64;chenxingqiang · 121 followers</sub></td>
+<td><a href="https://github.com/chenxingqiang"><img src="https://avatars.githubusercontent.com/u/12387235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chenxingqiang"><b>Johnson.Chen</b></a><br><sub>&#64;chenxingqiang · 120 followers</sub></td>
 <td align="right"><b>3,044</b></td>
 <td align="right">2,213</td>
 <td align="right">791</td>
@@ -322,6 +322,15 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/LinuxSuRen"><img src="https://avatars.githubusercontent.com/u/1450685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LinuxSuRen"><b>Rick</b></a><br><sub>&#64;LinuxSuRen · 980 followers</sub></td>
+<td align="right"><b>1,562</b></td>
+<td align="right">926</td>
+<td align="right">283</td>
+<td align="right">176</td>
+<td align="right">106</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/yhyu13"><img src="https://avatars.githubusercontent.com/u/19365678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yhyu13"><b>俞航</b></a><br><sub>&#64;yhyu13 · 104 followers</sub></td>
 <td align="right"><b>1,537</b></td>
 <td align="right">1,165</td>
@@ -330,7 +339,7 @@
 <td align="right">49</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/LubyRuffy"><img src="https://avatars.githubusercontent.com/u/6939101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LubyRuffy"><b>Luby Ruffy</b></a><br><sub>&#64;LubyRuffy · 495 followers</sub></td>
 <td align="right"><b>1,504</b></td>
 <td align="right">1,236</td>
@@ -339,22 +348,13 @@
 <td align="right">190</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/WeihanLi"><img src="https://avatars.githubusercontent.com/u/7604648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WeihanLi"><b>Weihan Li</b></a><br><sub>&#64;WeihanLi · 609 followers</sub></td>
 <td align="right"><b>1,496</b></td>
 <td align="right">1,239</td>
 <td align="right">71</td>
 <td align="right">62</td>
 <td align="right">53</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/LinuxSuRen"><img src="https://avatars.githubusercontent.com/u/1450685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LinuxSuRen"><b>Rick</b></a><br><sub>&#64;LinuxSuRen · 980 followers</sub></td>
-<td align="right"><b>1,454</b></td>
-<td align="right">869</td>
-<td align="right">242</td>
-<td align="right">173</td>
-<td align="right">104</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -1078,7 +1078,7 @@
 </tr>
 <tr>
 <td align="right">118</td>
-<td><a href="https://github.com/msnh2012"><img src="https://avatars.githubusercontent.com/u/17841334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msnh2012"><b>msnh2012</b></a><br><sub>&#64;msnh2012 · 1,245 followers</sub></td>
+<td><a href="https://github.com/msnh2012"><img src="https://avatars.githubusercontent.com/u/17841334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msnh2012"><b>msnh2012</b></a><br><sub>&#64;msnh2012 · 1,247 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1443,7 +1443,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 2,166 discovered developers (1,981 awaiting measurement).
+- **Measured:** 185 of 2,167 discovered developers (1,982 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 195 in round 1.

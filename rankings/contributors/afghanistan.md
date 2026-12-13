@@ -241,7 +241,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/emadrasooli"><img src="https://avatars.githubusercontent.com/u/155413103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emadrasooli"><b>Emad Rasooli</b></a><br><sub>&#64;emadrasooli · 71 followers</sub></td>
+<td><a href="https://github.com/emadrasooli"><img src="https://avatars.githubusercontent.com/u/155413103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emadrasooli"><b>Emad Rasooli</b></a><br><sub>&#64;emadrasooli · 72 followers</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">121</td>
 <td align="right">36</td>
@@ -709,7 +709,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/MasihMuhammadi"><img src="https://avatars.githubusercontent.com/u/92782741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MasihMuhammadi"><b>MasihullahMuhammadi</b></a><br><sub>&#64;MasihMuhammadi · 240 followers</sub></td>
+<td><a href="https://github.com/MasihMuhammadi"><img src="https://avatars.githubusercontent.com/u/92782741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MasihMuhammadi"><b>MasihullahMuhammadi</b></a><br><sub>&#64;MasihMuhammadi · 241 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">21</td>
 <td align="right">0</td>
@@ -943,7 +943,7 @@
 </tr>
 <tr>
 <td align="right">103</td>
-<td><a href="https://github.com/pamzak"><img src="https://avatars.githubusercontent.com/u/145165779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pamzak"><b>Ahmad Pamir</b></a><br><sub>&#64;pamzak · 74 followers</sub></td>
+<td><a href="https://github.com/pamzak"><img src="https://avatars.githubusercontent.com/u/145165779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pamzak"><b>Ahmad Pamir</b></a><br><sub>&#64;pamzak · 72 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -952,7 +952,7 @@
 </tr>
 <tr>
 <td align="right">104</td>
-<td><a href="https://github.com/Mosavi87"><img src="https://avatars.githubusercontent.com/u/39488910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mosavi87"><b>Sayed Mahdi Mosavi</b></a><br><sub>&#64;Mosavi87 · 67 followers</sub></td>
+<td><a href="https://github.com/Mosavi87"><img src="https://avatars.githubusercontent.com/u/39488910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mosavi87"><b>Sayed Mahdi Mosavi</b></a><br><sub>&#64;Mosavi87 · 68 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">9</td>
 <td align="right">0</td>
@@ -1245,7 +1245,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 191 of 535 discovered developers (344 awaiting measurement).
+- **Measured:** 191 of 764 discovered developers (573 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 171 in round 1.

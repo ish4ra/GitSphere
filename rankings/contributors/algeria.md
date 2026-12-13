@@ -511,7 +511,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/yassermessahli"><img src="https://avatars.githubusercontent.com/u/100447585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yassermessahli"><b>Yasser Messahli</b></a><br><sub>&#64;yassermessahli · 119 followers</sub></td>
+<td><a href="https://github.com/yassermessahli"><img src="https://avatars.githubusercontent.com/u/100447585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yassermessahli"><b>Yasser Messahli</b></a><br><sub>&#64;yassermessahli · 120 followers</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">68</td>
 <td align="right">13</td>
@@ -565,15 +565,6 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/z-sohaib"><img src="https://avatars.githubusercontent.com/u/58574326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z-sohaib"><b>Zouambia Sohaib</b></a><br><sub>&#64;z-sohaib · 636 followers</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">53</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/djoudi"><img src="https://avatars.githubusercontent.com/u/152725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djoudi"><b>Abdelouahab Djoudi</b></a><br><sub>&#64;djoudi · 105 followers</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">46</td>
@@ -582,10 +573,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/0xHadyy"><img src="https://avatars.githubusercontent.com/u/109419767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xHadyy"><b>hadyy</b></a><br><sub>&#64;0xHadyy · 291 followers</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">63</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><a href="https://github.com/z-sohaib"><img src="https://avatars.githubusercontent.com/u/58574326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z-sohaib"><b>Zouambia Sohaib</b></a><br><sub>&#64;z-sohaib · 637 followers</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">51</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1105,7 +1105,7 @@
 </tr>
 <tr>
 <td align="right">121</td>
-<td><a href="https://github.com/akramex-dz"><img src="https://avatars.githubusercontent.com/u/81989548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akramex-dz"><b>Bennacer Mohamed Akram</b></a><br><sub>&#64;akramex-dz · 119 followers</sub></td>
+<td><a href="https://github.com/akramex-dz"><img src="https://avatars.githubusercontent.com/u/81989548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akramex-dz"><b>Bennacer Mohamed Akram</b></a><br><sub>&#64;akramex-dz · 120 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
@@ -1222,15 +1222,6 @@
 </tr>
 <tr>
 <td align="right">134</td>
-<td><a href="https://github.com/hocinebouarara"><img src="https://avatars.githubusercontent.com/u/47678189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hocinebouarara"><b>hocine bouarara</b></a><br><sub>&#64;hocinebouarara · 1,488 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">2</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">135</td>
 <td><a href="https://github.com/Younes-Charfaoui"><img src="https://avatars.githubusercontent.com/u/31278093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Younes-Charfaoui"><b>Younes Charfaoui</b></a><br><sub>&#64;Younes-Charfaoui · 1,029 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
@@ -1239,7 +1230,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">136</td>
+<td align="right">135</td>
 <td><a href="https://github.com/rx0f"><img src="https://avatars.githubusercontent.com/u/67788980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rx0f"><b>Abderaouf Louggani</b></a><br><sub>&#64;rx0f · 141 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -1248,10 +1239,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">137</td>
+<td align="right">136</td>
 <td><a href="https://github.com/mezdourcheima"><img src="https://avatars.githubusercontent.com/u/74424575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mezdourcheima"><b>Cheima Mezdour</b></a><br><sub>&#64;mezdourcheima · 99 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">137</td>
+<td><a href="https://github.com/hocinebouarara"><img src="https://avatars.githubusercontent.com/u/47678189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hocinebouarara"><b>hocine bouarara</b></a><br><sub>&#64;hocinebouarara · 1,484 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1380,7 +1380,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 189 of 773 discovered developers (584 awaiting measurement).
+- **Measured:** 189 of 775 discovered developers (586 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

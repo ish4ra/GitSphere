@@ -412,21 +412,21 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/raboof"><img src="https://avatars.githubusercontent.com/u/131856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raboof"><b>Arnout Engelen</b></a><br><sub>&#64;raboof · 475 followers</sub></td>
-<td align="right"><b>1,985</b></td>
-<td align="right">604</td>
-<td align="right">367</td>
-<td align="right">786</td>
-<td align="right">174</td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/barryvdh"><img src="https://avatars.githubusercontent.com/u/973269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barryvdh"><b>Barry vd. Heuvel</b></a><br><sub>&#64;barryvdh · 6,939 followers</sub></td>
 <td align="right"><b>1,947</b></td>
 <td align="right">1,286</td>
 <td align="right">607</td>
 <td align="right">15</td>
 <td align="right">14</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/raboof"><img src="https://avatars.githubusercontent.com/u/131856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raboof"><b>Arnout Engelen</b></a><br><sub>&#64;raboof · 475 followers</sub></td>
+<td align="right"><b>1,867</b></td>
+<td align="right">579</td>
+<td align="right">329</td>
+<td align="right">747</td>
+<td align="right">164</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -637,7 +637,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/timneutkens"><img src="https://avatars.githubusercontent.com/u/6324199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timneutkens"><b>Tim Neutkens</b></a><br><sub>&#64;timneutkens · 6,238 followers</sub></td>
+<td><a href="https://github.com/timneutkens"><img src="https://avatars.githubusercontent.com/u/6324199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timneutkens"><b>Tim Neutkens</b></a><br><sub>&#64;timneutkens · 6,176 followers</sub></td>
 <td align="right"><b>995</b></td>
 <td align="right">265</td>
 <td align="right">350</td>
@@ -1204,7 +1204,7 @@
 </tr>
 <tr>
 <td align="right">132</td>
-<td><a href="https://github.com/jlengrand"><img src="https://avatars.githubusercontent.com/u/921666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlengrand"><b>julien Lengrand-Lambert</b></a><br><sub>&#64;jlengrand · 117 followers</sub></td>
+<td><a href="https://github.com/jlengrand"><img src="https://avatars.githubusercontent.com/u/921666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlengrand"><b>julien Lengrand-Lambert</b></a><br><sub>&#64;jlengrand · 118 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">49</td>
 <td align="right">8</td>

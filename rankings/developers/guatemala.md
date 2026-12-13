@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><a href="https://github.com/ykro"><img src="https://avatars.githubusercontent.com/u/398169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ykro"><b>Adrián Catalán</b></a><br><sub>&#64;ykro</sub></td>
 <td align="right"><b>437</b></td>
-<td align="right">194</td>
+<td align="right">198</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/bryan967132"><img src="https://avatars.githubusercontent.com/u/81400332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryan967132"><b>Bryan Tejaxún</b></a><br><sub>&#64;bryan967132</sub></td>
-<td align="right"><b>270</b></td>
+<td align="right"><b>273</b></td>
 <td align="right">72</td>
 <td><sub>Guatemala</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <td align="right">35</td>
 <td><a href="https://github.com/dougbutner"><img src="https://avatars.githubusercontent.com/u/1251232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dougbutner"><b>Douglas Butner 🜛 Gudasol</b></a><br><sub>&#64;dougbutner</sub></td>
 <td align="right"><b>77</b></td>
-<td align="right">177</td>
+<td align="right">179</td>
 <td><sub>Maryland -&gt; Medellín / Guatemala</sub></td>
 </tr>
 <tr>

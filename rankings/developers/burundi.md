@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/JovinMtl"><img src="https://avatars.githubusercontent.com/u/57398530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JovinMtl"><b>Nsanzumukiza Thierry</b></a><br><sub>&#64;JovinMtl</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>373</b></td>
 <td align="right">34</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
@@ -779,7 +779,7 @@
 </tr>
 <tr>
 <td align="right">109</td>
-<td><a href="https://github.com/Le-seul-1"><img src="https://avatars.githubusercontent.com/u/209015416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Le-seul-1"><b>Bonheur Chris S. ISHIMWE</b></a><br><sub>&#64;Le-seul-1</sub></td>
+<td><a href="https://github.com/Leseul0-1"><img src="https://avatars.githubusercontent.com/u/209015416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leseul0-1"><b>Bonheur Chris S. ISHIMWE</b></a><br><sub>&#64;Leseul0-1</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">38</td>
 <td><sub>bujumbura</sub></td>

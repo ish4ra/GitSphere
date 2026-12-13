@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Moataz-Elmesmary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Moataz-Elmesmary/Data-Science-Roadmap"><b>Moataz-Elmesmary/Data-Science-Roadmap</b></a><br><sub>Data Science Roadmap from A to Z</sub></td>
-<td align="right"><b>4,447</b></td>
+<td align="right"><b>4,446</b></td>
 <td align="right">637</td>
 <td>—</td>
 </tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/mbadry1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbadry1/Top-Deep-Learning"><b>mbadry1/Top-Deep-Learning</b></a><br><sub>Top 200 deep learning Github repositories sorted by the number of stars.</sub></td>
-<td align="right"><b>1,778</b></td>
+<td align="right"><b>1,777</b></td>
 <td align="right">437</td>
 <td>Python</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 578 stars; 150 attributed candidates are tracked.
-- 146 multi-repository owners are queued for expansion.
+- 144 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

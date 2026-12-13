@@ -14,9 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **19** | — | <a href="../data/MP.json">JSON</a> |
+| 🟡 Provisional | **19** | 13 Dec 2026 | <a href="../data/MP.json">JSON</a> |
 
-> **Not yet re-verified.** 19 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 17 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -32,7 +32,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><img src="https://github.com/mhscc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhscc/mhs-sh"><b>mhscc/mhs-sh</b></a></td>
+<td><img src="https://github.com/mhscc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhscc/mhs-sh"><b>mhscc/mhs-sh</b></a><br><sub>MHS&#39; link shortener</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C#</td>
@@ -165,7 +165,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 19 attributed candidates are tracked.
-- 19 entries were carried over from the previous dataset and are pending revalidation.
+- 17 entries were carried over from the previous dataset and are pending revalidation.
 - 19 multi-repository owners are queued for expansion.
 - **Location discovery:** term 24 of 26 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

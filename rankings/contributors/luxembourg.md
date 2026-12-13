@@ -18,7 +18,7 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>23 Nov 2025</b> to <b>23 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,11 +26,11 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/b-rodrigues"><img src="https://avatars.githubusercontent.com/u/2998834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b-rodrigues"><b>Bruno Rodrigues</b></a><br><sub>&#64;b-rodrigues · 472 followers</sub></td>
-<td align="right"><b>7,269</b></td>
-<td align="right">6,620</td>
-<td align="right">541</td>
-<td align="right">25</td>
-<td align="right">44</td>
+<td align="right"><b>7,212</b></td>
+<td align="right">6,543</td>
+<td align="right">567</td>
+<td align="right">23</td>
+<td align="right">40</td>
 </tr>
 <tr>
 <td align="right">2</td>
@@ -214,7 +214,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/Sitraka17"><img src="https://avatars.githubusercontent.com/u/49253764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sitraka17"><b>Sitraka Forler</b></a><br><sub>&#64;Sitraka17 · 114 followers</sub></td>
+<td><a href="https://github.com/Sitraka17"><img src="https://avatars.githubusercontent.com/u/49253764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sitraka17"><b>Sitraka Forler</b></a><br><sub>&#64;Sitraka17 · 118 followers</sub></td>
 <td align="right"><b>583</b></td>
 <td align="right">513</td>
 <td align="right">33</td>
@@ -1110,7 +1110,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 165 of 641 discovered developers (476 awaiting measurement).
+- **Measured:** 165 of 643 discovered developers (478 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

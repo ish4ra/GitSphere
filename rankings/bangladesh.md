@@ -59,8 +59,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/wasi-master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasi-master/13ft"><b>wasi-master/13ft</b></a><br><sub>My own custom 12ft.io replacement</sub></td>
-<td align="right"><b>4,783</b></td>
-<td align="right">262</td>
+<td align="right"><b>4,784</b></td>
+<td align="right">261</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -282,17 +282,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/wasi-master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasi-master/wmkeyboard"><b>wasi-master/wmkeyboard</b></a><br><sub>A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem.</sub></td>
+<td align="right"><b>1,279</b></td>
+<td align="right">90</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/themeum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/themeum/kirki"><b>themeum/kirki</b></a><br><sub>Extending the customizer</sub></td>
 <td align="right"><b>1,270</b></td>
 <td align="right">318</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/wasi-master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasi-master/wmkeyboard"><b>wasi-master/wmkeyboard</b></a><br><sub>A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem.</sub></td>
-<td align="right"><b>1,262</b></td>
-<td align="right">86</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 576 stars; 150 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- 145 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 172 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

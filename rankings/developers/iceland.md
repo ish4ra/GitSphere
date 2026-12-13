@@ -198,17 +198,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/HaoZeke"><img src="https://avatars.githubusercontent.com/u/4336207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaoZeke"><b>Rohit Goswami</b></a><br><sub>&#64;HaoZeke</sub></td>
-<td align="right"><b>296</b></td>
-<td align="right">471</td>
-<td><sub>University of Iceland</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/versatilefloof"><img src="https://avatars.githubusercontent.com/u/176768758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/versatilefloof"><b>Holly /versatilefloof</b></a><br><sub>&#64;versatilefloof</sub></td>
 <td align="right"><b>296</b></td>
 <td align="right">3</td>
 <td><sub>Thunderclan camp / Wublin Island (SOMEWHERE nea…</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/HaoZeke"><img src="https://avatars.githubusercontent.com/u/4336207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaoZeke"><b>Rohit Goswami</b></a><br><sub>&#64;HaoZeke</sub></td>
+<td align="right"><b>295</b></td>
+<td align="right">473</td>
+<td><sub>University of Iceland</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -597,31 +597,31 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/YexuanXiao"><img src="https://avatars.githubusercontent.com/u/20025591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YexuanXiao"><b>Yexuan Xiao</b></a><br><sub>&#64;YexuanXiao</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">89</td>
+<td><sub>Nykz Island</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/linenoise"><img src="https://avatars.githubusercontent.com/u/18333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linenoise"><b>Danne Stayskal</b></a><br><sub>&#64;linenoise</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">44</td>
 <td><sub>Orcas Island, WA</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><a href="https://github.com/ttempestinateacup"><img src="https://avatars.githubusercontent.com/u/154295982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ttempestinateacup"><b>VINNIE / MAL ⦻</b></a><br><sub>&#64;ttempestinateacup</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">1</td>
-<td><sub>mostly with friends at docks / in rp / at islan…</sub></td>
-</tr>
-<tr>
 <td align="right">85</td>
-<td><a href="https://github.com/YexuanXiao"><img src="https://avatars.githubusercontent.com/u/20025591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YexuanXiao"><b>Yexuan Xiao</b></a><br><sub>&#64;YexuanXiao</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">89</td>
-<td><sub>Nykz Island</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/oversleptt"><img src="https://avatars.githubusercontent.com/u/220172959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oversleptt"><b>slept / grox . . ^w°</b></a><br><sub>&#64;oversleptt</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">1</td>
 <td><sub>&#42; . island, docks, dw, mcyt, sikayd area, club</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/ttempestinateacup"><img src="https://avatars.githubusercontent.com/u/154295982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ttempestinateacup"><b>VINNIE / MAL ⦻</b></a><br><sub>&#64;ttempestinateacup</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">1</td>
+<td><sub>mostly with friends at docks / in rp / at islan…</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -3322,7 +3322,7 @@
 <td align="right">472</td>
 <td><a href="https://github.com/ArnthorDadi"><img src="https://avatars.githubusercontent.com/u/50755297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnthorDadi"><b>Arnþór Daði Jónasson</b></a><br><sub>&#64;ArnthorDadi</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><sub>Iceland</sub></td>
 </tr>
 <tr>
@@ -3747,21 +3747,21 @@
 </tr>
 <tr>
 <td align="right">533</td>
+<td><a href="https://github.com/kristinnthor"><img src="https://avatars.githubusercontent.com/u/8902416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristinnthor"><b>Kristinn Thor Sigurjonsson</b></a><br><sub>&#64;kristinnthor</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">23</td>
+<td><sub>Iceland</sub></td>
+</tr>
+<tr>
+<td align="right">534</td>
 <td><a href="https://github.com/mfz"><img src="https://avatars.githubusercontent.com/u/4185526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfz"><b>mfz</b></a><br><sub>&#64;mfz</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">23</td>
 <td><sub>Reykjavik, Iceland</sub></td>
 </tr>
 <tr>
-<td align="right">534</td>
-<td><a href="https://github.com/kristinnk"><img src="https://avatars.githubusercontent.com/u/2454535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristinnk"><b>Kristinn Esmar Kristmundsson</b></a><br><sub>&#64;kristinnk</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">22</td>
-<td><sub>Iceland</sub></td>
-</tr>
-<tr>
 <td align="right">535</td>
-<td><a href="https://github.com/kristinnthor"><img src="https://avatars.githubusercontent.com/u/8902416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristinnthor"><b>Kristinn Thor Sigurjonsson</b></a><br><sub>&#64;kristinnthor</sub></td>
+<td><a href="https://github.com/kristinnk"><img src="https://avatars.githubusercontent.com/u/2454535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristinnk"><b>Kristinn Esmar Kristmundsson</b></a><br><sub>&#64;kristinnk</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">22</td>
 <td><sub>Iceland</sub></td>
@@ -4239,7 +4239,7 @@
 <td align="right">603</td>
 <td><a href="https://github.com/k0sf"><img src="https://avatars.githubusercontent.com/u/13890845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k0sf"><b>k0sf</b></a><br><sub>&#64;k0sf</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">114</td>
+<td align="right">116</td>
 <td><sub>Iceland</sub></td>
 </tr>
 <tr>

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GP.json">JSON</a> |
 
-> **Not yet re-verified.** 91 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 87 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -88,14 +88,14 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/sguyader.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sguyader/FilmSim"><b>sguyader/FilmSim</b></a></td>
-<td align="right"><b>4</b></td>
+<td><img src="https://github.com/sguyader.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sguyader/FilmSim"><b>sguyader/FilmSim</b></a><br><sub>Presets for Film Simulation (pp3, HaldCLUT)</sub></td>
+<td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/owatte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owatte/docker-openscad-gui"><b>owatte/docker-openscad-gui</b></a></td>
+<td><img src="https://github.com/owatte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owatte/docker-openscad-gui"><b>owatte/docker-openscad-gui</b></a><br><sub>Docker to provide a ready to use openscad full environment with GUI + renderer and access to the host filesystem.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Shell</td>
@@ -109,7 +109,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/numera11y-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/numera11y-org/a11y"><b>numera11y-org/a11y</b></a></td>
+<td><img src="https://github.com/numera11y-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/numera11y-org/a11y"><b>numera11y-org/a11y</b></a><br><sub>Documentation sur les bonnes pratiques pour l’accessibilité web en HTML.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 91 entries were carried over from the previous dataset and are pending revalidation.
+- 87 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 25 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LR.json">JSON</a> |
 
-> **Not yet re-verified.** 87 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 84 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -116,21 +116,21 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/Last-Mile-Health.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Last-Mile-Health/Palm-Kiosk"><b>Last-Mile-Health/Palm-Kiosk</b></a></td>
+<td><img src="https://github.com/Last-Mile-Health.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Last-Mile-Health/Palm-Kiosk"><b>Last-Mile-Health/Palm-Kiosk</b></a><br><sub>Kiosk program for restricting Android users to a configurable set of applications.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/Kwagei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kwagei/week-1-portfolio-website-Mark1993Monger"><b>Kwagei/week-1-portfolio-website-Mark1993Monger</b></a></td>
+<td><img src="https://github.com/Kwagei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kwagei/week-1-portfolio-website-Mark1993Monger"><b>Kwagei/week-1-portfolio-website-Mark1993Monger</b></a><br><sub>week-1-portfolio-website-Mark1993Monger created by GitHub Classroom</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/R-cloud-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/R-cloud-git/ai-craft"><b>R-cloud-git/ai-craft</b></a></td>
+<td><img src="https://github.com/R-cloud-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/R-cloud-git/ai-craft"><b>R-cloud-git/ai-craft</b></a><br><sub>🐙 AI Craft delivers structured workflow prompts for software development across AI platforms, with Claude AI workflows…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 87 entries were carried over from the previous dataset and are pending revalidation.
+- 84 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 42 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GN.json">JSON</a> |
 
-> **Not yet re-verified.** 91 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 80 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -88,49 +88,49 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/nimbasms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nimbasms/nimbasms-java"><b>nimbasms/nimbasms-java</b></a></td>
+<td><img src="https://github.com/nimbasms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nimbasms/nimbasms-java"><b>nimbasms/nimbasms-java</b></a><br><sub>A Java module for communicating with Nimba SMS API.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/GnakryDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GnakryDev/gnakrydev.github.io"><b>GnakryDev/gnakrydev.github.io</b></a></td>
+<td><img src="https://github.com/GnakryDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GnakryDev/gnakrydev.github.io"><b>GnakryDev/gnakrydev.github.io</b></a><br><sub>GnakryDev Website</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/Zakui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zakui/ChatGem"><b>Zakui/ChatGem</b></a></td>
+<td><img src="https://github.com/Zakui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zakui/ChatGem"><b>Zakui/ChatGem</b></a><br><sub>rails realtime chat gem</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/baldehalfa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baldehalfa/DS-ML-DL-NLP-G3_IASN-2026"><b>baldehalfa/DS-ML-DL-NLP-G3&#95;IASN-2026</b></a></td>
+<td><img src="https://github.com/baldehalfa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baldehalfa/DS-ML-DL-NLP-G3_IASN-2026"><b>baldehalfa/DS-ML-DL-NLP-G3&#95;IASN-2026</b></a><br><sub>This course is designed for Centrale Lille Engineering students</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/massazoum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/massazoum/Portfolio-setup-and-mobile-first"><b>massazoum/Portfolio-setup-and-mobile-first</b></a></td>
+<td><img src="https://github.com/massazoum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/massazoum/Portfolio-setup-and-mobile-first"><b>massazoum/Portfolio-setup-and-mobile-first</b></a><br><sub>My portfolio to demonstrate my specialization in designing visually beautiful and responsive websites utilizing HTML, C…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/Nimba-Algo-Trading.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nimba-Algo-Trading/SOLANA-CROSS-DEX-SDK"><b>Nimba-Algo-Trading/SOLANA-CROSS-DEX-SDK</b></a></td>
+<td><img src="https://github.com/Nimba-Algo-Trading.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nimba-Algo-Trading/SOLANA-CROSS-DEX-SDK"><b>Nimba-Algo-Trading/SOLANA-CROSS-DEX-SDK</b></a><br><sub>Solana Cross-Dex SDK Un SDK en développement pour interagir avec plusieurs DEX sur Solana (Raydium, Jupiter, Meteora).…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/EORBAH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EORBAH/JavaScript-Tutorial"><b>EORBAH/JavaScript-Tutorial</b></a></td>
+<td><img src="https://github.com/EORBAH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EORBAH/JavaScript-Tutorial"><b>EORBAH/JavaScript-Tutorial</b></a><br><sub>A comprehensive guide to learning JavaScript, from basics to advanced concepts, including practical projects.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
@@ -158,7 +158,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/TheRealBerete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheRealBerete/psvita-stream-bridge"><b>TheRealBerete/psvita-stream-bridge</b></a></td>
+<td><img src="https://github.com/TheRealBerete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheRealBerete/psvita-stream-bridge"><b>TheRealBerete/psvita-stream-bridge</b></a><br><sub>Stream live TV on a PS Vita via NetStream — a small HTTP bridge with health-checked channels, country/category browsing…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 91 entries were carried over from the previous dataset and are pending revalidation.
+- 80 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 76 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

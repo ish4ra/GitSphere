@@ -402,15 +402,15 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/Azgaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azgaar/Fantasy-Map-Generator"><b>Azgaar/Fantasy-Map-Generator</b></a><br><sub>Web application generating interactive and highly customizable maps</sub></td>
-<td align="right"><b>6,279</b></td>
-<td align="right">1,092</td>
+<td align="right"><b>6,286</b></td>
+<td align="right">1,091</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/nesbox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nesbox/TIC-80"><b>nesbox/TIC-80</b></a><br><sub>TIC-80 is a fantasy computer for making, playing and sharing tiny games.</sub></td>
-<td align="right"><b>6,245</b></td>
-<td align="right">672</td>
+<td align="right"><b>6,243</b></td>
+<td align="right">674</td>
 <td>C</td>
 </tr>
 <tr>
@@ -465,7 +465,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/elceef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elceef/dnstwist"><b>elceef/dnstwist</b></a><br><sub>Domain name permutation engine for detecting homograph phishing attacks, typo squatting, and brand impersonation</sub></td>
-<td align="right"><b>5,809</b></td>
+<td align="right"><b>5,812</b></td>
 <td align="right">852</td>
 <td>Python</td>
 </tr>
@@ -521,7 +521,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/PiotrMachowski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PiotrMachowski/Xiaomi-cloud-tokens-extractor"><b>PiotrMachowski/Xiaomi-cloud-tokens-extractor</b></a><br><sub>This tool retrieves tokens for all devices connected to Xiaomi cloud and encryption keys for BLE devices.</sub></td>
-<td align="right"><b>5,055</b></td>
+<td align="right"><b>5,057</b></td>
 <td align="right">465</td>
 <td>Python</td>
 </tr>
@@ -536,7 +536,7 @@
 <td align="right">74</td>
 <td><img src="https://github.com/JohnSundell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnSundell/Publish"><b>JohnSundell/Publish</b></a><br><sub>A static site generator for Swift developers</sub></td>
 <td align="right"><b>4,968</b></td>
-<td align="right">356</td>
+<td align="right">355</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -591,7 +591,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/hasherezade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasherezade/pe-sieve"><b>hasherezade/pe-sieve</b></a><br><sub>Scans a given process. Recognizes and dumps a variety of potentially malicious implants (replaced/injected PEs, shellco…</sub></td>
-<td align="right"><b>3,974</b></td>
+<td align="right"><b>3,975</b></td>
 <td align="right">494</td>
 <td>C++</td>
 </tr>
@@ -675,7 +675,7 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/krzjoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krzjoa/awesome-python-data-science"><b>krzjoa/awesome-python-data-science</b></a><br><sub>Probably the best curated list of data science software in Python.</sub></td>
-<td align="right"><b>3,674</b></td>
+<td align="right"><b>3,675</b></td>
 <td align="right">478</td>
 <td>—</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3,533 stars; 150 attributed candidates are tracked.
-- 127 multi-repository owners are queued for expansion.
+- 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

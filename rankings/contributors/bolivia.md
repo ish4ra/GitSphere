@@ -89,10 +89,10 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/mariocesar"><img src="https://avatars.githubusercontent.com/u/25034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariocesar"><b>Mario-César</b></a><br><sub>&#64;mariocesar · 177 followers</sub></td>
-<td align="right"><b>927</b></td>
-<td align="right">887</td>
+<td align="right"><b>942</b></td>
+<td align="right">903</td>
 <td align="right">14</td>
-<td align="right">5</td>
+<td align="right">4</td>
 <td align="right">15</td>
 </tr>
 <tr>
@@ -295,7 +295,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Nicolas-Pedernera"><img src="https://avatars.githubusercontent.com/u/300781681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nicolas-Pedernera"><b>Nicolas Pedernera</b></a><br><sub>&#64;Nicolas-Pedernera · 221 followers</sub></td>
+<td><a href="https://github.com/Nicolas-Pedernera"><img src="https://avatars.githubusercontent.com/u/300781681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nicolas-Pedernera"><b>Nicolas Pedernera</b></a><br><sub>&#64;Nicolas-Pedernera · 219 followers</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">143</td>
 <td align="right">1</td>
@@ -304,15 +304,6 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/lizarragadev"><img src="https://avatars.githubusercontent.com/u/1924390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lizarragadev"><b>Gustavo Lizárraga</b></a><br><sub>&#64;lizarragadev · 428 followers</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">147</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/OmarRMC"><img src="https://avatars.githubusercontent.com/u/76457439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarRMC"><b>Omar R Mamani</b></a><br><sub>&#64;OmarRMC · 69 followers</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">125</td>
@@ -321,7 +312,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Feliverse"><img src="https://avatars.githubusercontent.com/u/114632980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Feliverse"><b>Felipe Haybar Valenzuela</b></a><br><sub>&#64;Feliverse · 88 followers</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">138</td>
@@ -330,7 +321,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/AndreeAng"><img src="https://avatars.githubusercontent.com/u/58123107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndreeAng"><b>Andree Angulo</b></a><br><sub>&#64;AndreeAng · 0 followers</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">131</td>
@@ -339,10 +330,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/Dani3184"><img src="https://avatars.githubusercontent.com/u/178623702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dani3184"><b>Dani&#95;318</b></a><br><sub>&#64;Dani3184 · 0 followers</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">144</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/lizarragadev"><img src="https://avatars.githubusercontent.com/u/1924390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lizarragadev"><b>Gustavo Lizárraga</b></a><br><sub>&#64;lizarragadev · 428 followers</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">134</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1024,7 +1024,7 @@
 </tr>
 <tr>
 <td align="right">112</td>
-<td><a href="https://github.com/QuantumCode2000"><img src="https://avatars.githubusercontent.com/u/64666591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QuantumCode2000"><b>Jorge Luis Tancara Nina</b></a><br><sub>&#64;QuantumCode2000 · 81 followers</sub></td>
+<td><a href="https://github.com/QuantumCode2000"><img src="https://avatars.githubusercontent.com/u/64666591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QuantumCode2000"><b>Jorge Luis Tancara Nina</b></a><br><sub>&#64;QuantumCode2000 · 82 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td align="right">0</td>
@@ -1137,7 +1137,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 595 discovered developers (410 awaiting measurement).
+- **Measured:** 185 of 596 discovered developers (411 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 125 in round 1.

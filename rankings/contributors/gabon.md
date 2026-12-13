@@ -88,9 +88,9 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/jealife"><img src="https://avatars.githubusercontent.com/u/83034287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jealife"><b>JEaLiFe</b></a><br><sub>&#64;jealife · 7 followers</sub></td>
-<td align="right"><b>472</b></td>
-<td align="right">461</td>
+<td><a href="https://github.com/jealife"><img src="https://avatars.githubusercontent.com/u/83034287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jealife"><b>JEaLiFe</b></a><br><sub>&#64;jealife · 8 followers</sub></td>
+<td align="right"><b>466</b></td>
+<td align="right">455</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -160,10 +160,10 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yusufibin"><b>Youssouf ⚜️</b></a><br><sub>&#64;Yusufibin · 17 followers</sub></td>
-<td align="right"><b>231</b></td>
-<td align="right">188</td>
-<td align="right">26</td>
+<td><a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yusufibin"><b>Youssouf ⚜️</b></a><br><sub>&#64;Yusufibin · 19 followers</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">193</td>
+<td align="right">30</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>

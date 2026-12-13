@@ -1069,7 +1069,7 @@
 <td><a href="https://github.com/kjlinux"><img src="https://avatars.githubusercontent.com/u/61022838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kjlinux"><b>Ghost</b></a><br><sub>&#64;kjlinux</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">45</td>
-<td><sub>Yamoussoukro, Côte d&#39;Ivoire</sub></td>
+<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">151</td>

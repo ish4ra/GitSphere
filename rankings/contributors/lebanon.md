@@ -304,15 +304,6 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/FouadRaheb"><img src="https://avatars.githubusercontent.com/u/6962327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FouadRaheb"><b>Fouad Raheb</b></a><br><sub>&#64;FouadRaheb · 1,588 followers</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">94</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/AmerAbb"><img src="https://avatars.githubusercontent.com/u/31899206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmerAbb"><b>AmerAbb</b></a><br><sub>&#64;AmerAbb · 0 followers</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">86</td>
@@ -321,22 +312,31 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
-<td><a href="https://github.com/anasty17"><img src="https://avatars.githubusercontent.com/u/77075674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anasty17"><b>Anas Tayyar</b></a><br><sub>&#64;anasty17 · 687 followers</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">84</td>
+<td align="right">33</td>
+<td><a href="https://github.com/FouadRaheb"><img src="https://avatars.githubusercontent.com/u/6962327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FouadRaheb"><b>Fouad Raheb</b></a><br><sub>&#64;FouadRaheb · 1,588 followers</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">89</td>
 <td align="right">0</td>
-<td align="right">1</td>
-<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/hadiidbouk"><img src="https://avatars.githubusercontent.com/u/19314956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hadiidbouk"><b>Hadi Dbouk</b></a><br><sub>&#64;hadiidbouk · 102 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">49</td>
 <td align="right">20</td>
 <td align="right">1</td>
 <td align="right">5</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/anasty17"><img src="https://avatars.githubusercontent.com/u/77075674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anasty17"><b>Anas Tayyar</b></a><br><sub>&#64;anasty17 · 687 followers</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">72</td>
+<td align="right">0</td>
+<td align="right">1</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -993,7 +993,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 167 of 577 discovered developers (410 awaiting measurement).
+- **Measured:** 167 of 578 discovered developers (411 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 61 in round 1.

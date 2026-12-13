@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/VG.json">JSON</a> |
 
-> **Not yet re-verified.** 72 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 65 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -221,42 +221,42 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/top-developers-group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/top-developers-group/words"><b>top-developers-group/words</b></a></td>
+<td><img src="https://github.com/top-developers-group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/top-developers-group/words"><b>top-developers-group/words</b></a><br><sub>Commit a file but the file name is a word that exists somewhere probably.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/Tokens404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tokens404/Guilded-Joiner"><b>Tokens404/Guilded-Joiner</b></a></td>
+<td><img src="https://github.com/Tokens404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tokens404/Guilded-Joiner"><b>Tokens404/Guilded-Joiner</b></a><br><sub>🤖 &#124; The Best And Fastest Guilded Joiner</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/appbrewingcompany.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appbrewingcompany/kanjiverse"><b>appbrewingcompany/kanjiverse</b></a></td>
+<td><img src="https://github.com/appbrewco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appbrewco/kanjiverse"><b>appbrewco/kanjiverse</b></a> <sub>archived</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/Liquidity-Party.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Liquidity-Party/lmsr-amm"><b>Liquidity-Party/lmsr-amm</b></a></td>
+<td><img src="https://github.com/Liquidity-Party.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Liquidity-Party/lmsr-amm"><b>Liquidity-Party/lmsr-amm</b></a><br><sub>Liquidity Party&#39;s multi-asset automated market maker based on the logarithmic market scoring rule</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/novovm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/novovm/supervm"><b>novovm/supervm</b></a></td>
+<td><img src="https://github.com/novovm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/novovm/supervm"><b>novovm/supervm</b></a><br><sub>A Decentralized Infrastructure Operator for the Web3 Era</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/SCNPay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SCNPay/Swiscoin-Master"><b>SCNPay/Swiscoin-Master</b></a></td>
+<td><img src="https://github.com/SCNPay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SCNPay/Swiscoin-Master"><b>SCNPay/Swiscoin-Master</b></a><br><sub>MSCN to replace SCN. Swap SCN to MSCN on www.swiswallet.com</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C++</td>
@@ -732,9 +732,9 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 114 attributed candidates are tracked.
-- 72 entries were carried over from the previous dataset and are pending revalidation.
+- 65 entries were carried over from the previous dataset and are pending revalidation.
 - 112 multi-repository owners are queued for expansion.
-- **Location discovery:** term 18 of 19 in round 1.
+- **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

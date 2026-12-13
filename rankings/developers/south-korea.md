@@ -1606,7 +1606,7 @@
 <tr>
 <td align="right">227</td>
 <td><a href="https://github.com/lifthrasiir"><img src="https://avatars.githubusercontent.com/u/323836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lifthrasiir"><b>Kang Seonghoon</b></a><br><sub>&#64;lifthrasiir</sub></td>
-<td align="right"><b>376</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">112</td>
 <td><sub>Republic of Korea</sub></td>
 </tr>
@@ -2816,24 +2816,24 @@
 </tr>
 <tr>
 <td align="right">400</td>
+<td><a href="https://github.com/tmdgusya"><img src="https://avatars.githubusercontent.com/u/57784077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmdgusya"><b>roach</b></a><br><sub>&#64;tmdgusya</sub></td>
+<td align="right"><b>257</b></td>
+<td align="right">565</td>
+<td><sub>Seoul</sub></td>
+</tr>
+<tr>
+<td align="right">401</td>
 <td><a href="https://github.com/bepyan"><img src="https://avatars.githubusercontent.com/u/65283190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bepyan"><b>Edward Kim</b></a><br><sub>&#64;bepyan</sub></td>
 <td align="right"><b>257</b></td>
 <td align="right">63</td>
 <td><sub>Seoul</sub></td>
 </tr>
 <tr>
-<td align="right">401</td>
+<td align="right">402</td>
 <td><a href="https://github.com/GunhoChoi"><img src="https://avatars.githubusercontent.com/u/17610397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GunhoChoi"><b>Choi Gunho</b></a><br><sub>&#64;GunhoChoi</sub></td>
 <td align="right"><b>257</b></td>
 <td align="right">36</td>
 <td><sub>Seoul, Republic of Korea</sub></td>
-</tr>
-<tr>
-<td align="right">402</td>
-<td><a href="https://github.com/tmdgusya"><img src="https://avatars.githubusercontent.com/u/57784077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmdgusya"><b>roach</b></a><br><sub>&#64;tmdgusya</sub></td>
-<td align="right"><b>256</b></td>
-<td align="right">565</td>
-<td><sub>Seoul</sub></td>
 </tr>
 <tr>
 <td align="right">403</td>
@@ -7029,7 +7029,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,584 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 1,587 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

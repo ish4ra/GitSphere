@@ -160,15 +160,6 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/chrisaugu"><img src="https://avatars.githubusercontent.com/u/30349879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisaugu"><b>Christian Augustyn</b></a><br><sub>&#64;chrisaugu · 28 followers</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">127</td>
-<td align="right">12</td>
-<td align="right">5</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/jangap411"><img src="https://avatars.githubusercontent.com/u/77943305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jangap411"><b>JANGAP411</b></a><br><sub>&#64;jangap411 · 7 followers</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">143</td>
@@ -177,7 +168,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/Amargoni240569"><img src="https://avatars.githubusercontent.com/u/261065215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amargoni240569"><b>Abel Margoni</b></a><br><sub>&#64;Amargoni240569 · 0 followers</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">130</td>
@@ -186,7 +177,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/BraenovaITSolutionsPNG"><img src="https://avatars.githubusercontent.com/u/326767529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BraenovaITSolutionsPNG"><b>Joel Namuri</b></a><br><sub>&#64;BraenovaITSolutionsPNG · 0 followers</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">129</td>
@@ -195,7 +186,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/Danny-Sombe"><img src="https://avatars.githubusercontent.com/u/205555462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danny-Sombe"><b>Danny Sombe</b></a><br><sub>&#64;Danny-Sombe · 0 followers</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">128</td>
@@ -204,13 +195,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/onechrisjones"><img src="https://avatars.githubusercontent.com/u/4848043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onechrisjones"><b>Christopher Jones</b></a><br><sub>&#64;onechrisjones · 6 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">139</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/chrisaugu"><img src="https://avatars.githubusercontent.com/u/30349879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisaugu"><b>Christian Augustyn</b></a><br><sub>&#64;chrisaugu · 28 followers</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">117</td>
+<td align="right">11</td>
+<td align="right">1</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">22</td>

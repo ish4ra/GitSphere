@@ -123,7 +123,7 @@
 <td align="right">15</td>
 <td><a href="https://github.com/deldesir"><img src="https://avatars.githubusercontent.com/u/16546989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deldesir"><b>Blondel Mondesir</b></a><br><sub>&#64;deldesir</sub></td>
 <td align="right"><b>48</b></td>
-<td align="right">134</td>
+<td align="right">137</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>

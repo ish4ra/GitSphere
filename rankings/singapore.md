@@ -710,8 +710,8 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/mebjas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mebjas/html5-qrcode"><b>mebjas/html5-qrcode</b></a><br><sub>A cross platform HTML5 QR code reader. See end to end implementation at: https://scanapp.org</sub></td>
-<td align="right"><b>6,258</b></td>
-<td align="right">1,151</td>
+<td align="right"><b>6,259</b></td>
+<td align="right">1,152</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 6,248 stars; 150 attributed candidates are tracked.
-- 110 multi-repository owners are queued for expansion.
+- 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

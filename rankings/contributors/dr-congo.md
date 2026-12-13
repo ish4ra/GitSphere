@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **157** | 22 Nov 2026 | <a href="../../data/contributors/CD.json">JSON</a> |
+| 🟡 Provisional | **157** | 23 Nov 2026 | <a href="../../data/contributors/CD.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/fordimalanda"><img src="https://avatars.githubusercontent.com/u/131183274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fordimalanda"><b>Fordi Malanda</b></a><br><sub>&#64;fordimalanda · 266 followers</sub></td>
+<td><a href="https://github.com/fordimalanda"><img src="https://avatars.githubusercontent.com/u/131183274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fordimalanda"><b>Fordi Malanda</b></a><br><sub>&#64;fordimalanda · 269 followers</sub></td>
 <td align="right"><b>2,422</b></td>
 <td align="right">2,089</td>
 <td align="right">276</td>
@@ -178,7 +178,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/AntaresMugisho"><img src="https://avatars.githubusercontent.com/u/95776501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AntaresMugisho"><b>Antares</b></a><br><sub>&#64;AntaresMugisho · 17 followers</sub></td>
+<td><a href="https://github.com/AntaresMugisho"><img src="https://avatars.githubusercontent.com/u/95776501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AntaresMugisho"><b>Antares</b></a><br><sub>&#64;AntaresMugisho · 18 followers</sub></td>
 <td align="right"><b>422</b></td>
 <td align="right">417</td>
 <td align="right">0</td>
@@ -223,19 +223,19 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/DestinBir"><img src="https://avatars.githubusercontent.com/u/113047575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DestinBir"><b>Biringanine Destin</b></a><br><sub>&#64;DestinBir · 32 followers</sub></td>
-<td align="right"><b>334</b></td>
-<td align="right">329</td>
-<td align="right">1</td>
+<td><a href="https://github.com/SKB-TECH"><img src="https://avatars.githubusercontent.com/u/107865172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SKB-TECH"><b>SKB-TECH</b></a><br><sub>&#64;SKB-TECH · 194 followers</sub></td>
+<td align="right"><b>346</b></td>
+<td align="right">300</td>
+<td align="right">31</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/SKB-TECH"><img src="https://avatars.githubusercontent.com/u/107865172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SKB-TECH"><b>SKB-TECH</b></a><br><sub>&#64;SKB-TECH · 194 followers</sub></td>
-<td align="right"><b>331</b></td>
-<td align="right">285</td>
-<td align="right">31</td>
+<td><a href="https://github.com/DestinBir"><img src="https://avatars.githubusercontent.com/u/113047575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DestinBir"><b>Biringanine Destin</b></a><br><sub>&#64;DestinBir · 32 followers</sub></td>
+<td align="right"><b>334</b></td>
+<td align="right">329</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -277,7 +277,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/BirushaNdegeya"><img src="https://avatars.githubusercontent.com/u/142086785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BirushaNdegeya"><b>Birusha Ndegeya</b></a><br><sub>&#64;BirushaNdegeya · 66 followers</sub></td>
+<td><a href="https://github.com/BirushaNdegeya"><img src="https://avatars.githubusercontent.com/u/142086785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BirushaNdegeya"><b>Birusha Ndegeya</b></a><br><sub>&#64;BirushaNdegeya · 67 followers</sub></td>
 <td align="right"><b>265</b></td>
 <td align="right">215</td>
 <td align="right">9</td>
@@ -376,7 +376,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/felicienmukamba"><img src="https://avatars.githubusercontent.com/u/114309233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felicienmukamba"><b>felicien mukamba</b></a><br><sub>&#64;felicienmukamba · 13 followers</sub></td>
+<td><a href="https://github.com/felicienmukamba"><img src="https://avatars.githubusercontent.com/u/114309233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felicienmukamba"><b>felicien mukamba</b></a><br><sub>&#64;felicienmukamba · 14 followers</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">145</td>
 <td align="right">0</td>
@@ -476,7 +476,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/Fatakimuibu"><img src="https://avatars.githubusercontent.com/u/88602506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fatakimuibu"><b>focalOne</b></a><br><sub>&#64;Fatakimuibu · 2 followers</sub></td>
-<td align="right"><b>131</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">39</td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -1015,7 +1015,7 @@
 </tr>
 <tr>
 <td align="right">111</td>
-<td><a href="https://github.com/kasongo-mavetya-emmanuel"><img src="https://avatars.githubusercontent.com/u/56942977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasongo-mavetya-emmanuel"><b>Kasongo Mavetya Emmanuel</b></a><br><sub>&#64;kasongo-mavetya-emmanuel · 42 followers</sub></td>
+<td><a href="https://github.com/kasongo-mavetya-emmanuel"><img src="https://avatars.githubusercontent.com/u/56942977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasongo-mavetya-emmanuel"><b>Kasongo Mavetya Emmanuel</b></a><br><sub>&#64;kasongo-mavetya-emmanuel · 43 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">13</td>
 <td align="right">1</td>
@@ -1443,7 +1443,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 182 of 1,085 discovered developers (903 awaiting measurement).
+- **Measured:** 182 of 1,087 discovered developers (905 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 7 of 112 in round 1.

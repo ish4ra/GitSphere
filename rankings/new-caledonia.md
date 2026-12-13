@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/NC.json">JSON</a> |
 
-> **Not yet re-verified.** 78 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 72 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -186,21 +186,21 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/HakumenNC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HakumenNC/docker-schemacrawler-reporting"><b>HakumenNC/docker-schemacrawler-reporting</b></a></td>
+<td><img src="https://github.com/HakumenNC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HakumenNC/docker-schemacrawler-reporting"><b>HakumenNC/docker-schemacrawler-reporting</b></a><br><sub>Use schemacrawler on docker environment</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/120dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/120dev/ElasticSearch-postgres"><b>120dev/ElasticSearch-postgres</b></a></td>
+<td><img src="https://github.com/120dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/120dev/ElasticSearch-postgres"><b>120dev/ElasticSearch-postgres</b></a><br><sub>PostGres To ElasticSearch in Go</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/PLStenger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PLStenger/Pearl_Oyster_Colour_BS_Seq"><b>PLStenger/Pearl&#95;Oyster&#95;Colour&#95;BS&#95;Seq</b></a></td>
+<td><img src="https://github.com/PLStenger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PLStenger/Pearl_Oyster_Colour_BS_Seq"><b>PLStenger/Pearl&#95;Oyster&#95;Colour&#95;BS&#95;Seq</b></a><br><sub>Pipeline for Bifulfite-Sequencing</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>R</td>
@@ -214,7 +214,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/xfouloux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xfouloux/docker-jackett"><b>xfouloux/docker-jackett</b></a></td>
+<td><img src="https://github.com/xfouloux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xfouloux/docker-jackett"><b>xfouloux/docker-jackett</b></a><br><sub>Fork from linuxserver.io to permit pre-release and autoupdate</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dockerfile</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 78 entries were carried over from the previous dataset and are pending revalidation.
+- 72 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

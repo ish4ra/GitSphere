@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **82** | 22 Nov 2026 | <a href="../../data/contributors/BN.json">JSON</a> |
+| 🟡 Provisional | **82** | 23 Nov 2026 | <a href="../../data/contributors/BN.json">JSON</a> |
 
 </div>
 
@@ -152,8 +152,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/syahnur197"><img src="https://avatars.githubusercontent.com/u/18722385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syahnur197"><b>Syahnur Nizam</b></a><br><sub>&#64;syahnur197 · 16 followers</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">89</td>
+<td align="right"><b>111</b></td>
+<td align="right">90</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -196,6 +196,15 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/lordsayur"><img src="https://avatars.githubusercontent.com/u/38073753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordsayur"><b>Omar</b></a><br><sub>&#64;lordsayur · 18 followers</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">78</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/yajragit06"><img src="https://avatars.githubusercontent.com/u/5855858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yajragit06"><b>Arjay Bernardo</b></a><br><sub>&#64;yajragit06 · 2 followers</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">57</td>
@@ -204,7 +213,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/thewheat"><img src="https://avatars.githubusercontent.com/u/892961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thewheat"><b>Timothy Lim</b></a><br><sub>&#64;thewheat · 47 followers</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">34</td>
@@ -213,7 +222,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/jailanihar"><img src="https://avatars.githubusercontent.com/u/16147064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jailanihar"><b>Jailani Abdul Rahman</b></a><br><sub>&#64;jailanihar · 25 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">68</td>
@@ -222,7 +231,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/nathanielcwm"><img src="https://avatars.githubusercontent.com/u/22572406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nathanielcwm"><b>Nathaniel</b></a><br><sub>&#64;nathanielcwm · 12 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">64</td>
@@ -231,7 +240,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/waznahHMS"><img src="https://avatars.githubusercontent.com/u/202608717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waznahHMS"><b>Key</b></a><br><sub>&#64;waznahHMS · 1 followers</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">58</td>
@@ -240,7 +249,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/zam-hs"><img src="https://avatars.githubusercontent.com/u/230079124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zam-hs"><b>Zam HS</b></a><br><sub>&#64;zam-hs · 0 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">53</td>
@@ -249,22 +258,13 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/ChiE-71"><img src="https://avatars.githubusercontent.com/u/229587890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChiE-71"><b>Chua Qi Yi</b></a><br><sub>&#64;ChiE-71 · 0 followers</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">59</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/lordsayur"><img src="https://avatars.githubusercontent.com/u/38073753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordsayur"><b>Omar</b></a><br><sub>&#64;lordsayur · 18 followers</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">58</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">28</td>

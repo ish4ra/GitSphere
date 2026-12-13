@@ -14,9 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | — | <a href="../data/ER.json">JSON</a> |
+| 🟡 Provisional | **21** | 13 Dec 2026 | <a href="../data/ER.json">JSON</a> |
 
-> **Not yet re-verified.** 21 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 20 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><img src="https://github.com/ituknown.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ituknown/GitBook"><b>ituknown/GitBook</b></a></td>
+<td><img src="https://github.com/ituknown.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ituknown/GitBook"><b>ituknown/GitBook</b></a><br><sub>:orange&#95;book: GitBook 的安装与使用</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>CSS</td>
@@ -179,7 +179,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 21 attributed candidates are tracked.
-- 21 entries were carried over from the previous dataset and are pending revalidation.
+- 20 entries were carried over from the previous dataset and are pending revalidation.
 - 24 multi-repository owners are queued for expansion.
 - **Location discovery:** term 24 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

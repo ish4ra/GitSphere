@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/GA.json">JSON</a> |
 
-> **Not yet re-verified.** 92 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 89 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -81,21 +81,21 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/abdoulayedong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdoulayedong/Netflix"><b>abdoulayedong/Netflix</b></a></td>
+<td><img src="https://github.com/itzune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itzune/futo-basque"><b>itzune/futo-basque</b></a><br><sub>Basque (euskara) transformer language model for FUTO Keyboard&#39;s Transformer LM system</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/abdoulayedong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdoulayedong/Netflix"><b>abdoulayedong/Netflix</b></a><br><sub>Un clone de Netflix servant de support pour apprendre le développement d&#39;applications mobile cross plateform avec Xamar…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">10</td>
-<td><img src="https://github.com/itzune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itzune/futo-basque"><b>itzune/futo-basque</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">11</td>
-<td><img src="https://github.com/Wazestudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wazestudio/vps-control"><b>Wazestudio/vps-control</b></a></td>
+<td><img src="https://github.com/Wazestudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wazestudio/vps-control"><b>Wazestudio/vps-control</b></a><br><sub>Powered by Waze Studio.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 92 entries were carried over from the previous dataset and are pending revalidation.
+- 89 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 45 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

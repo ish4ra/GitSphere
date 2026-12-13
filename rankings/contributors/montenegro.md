@@ -214,6 +214,15 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/1v4n4"><img src="https://avatars.githubusercontent.com/u/65791349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1v4n4"><b>1v4n4</b></a><br><sub>&#64;1v4n4 · 504 followers</sub></td>
+<td align="right"><b>529</b></td>
+<td align="right">460</td>
+<td align="right">38</td>
+<td align="right">8</td>
+<td align="right">22</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/djordjen"><img src="https://avatars.githubusercontent.com/u/7022681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djordjen"><b>Djordje Najdanovic</b></a><br><sub>&#64;djordjen · 15 followers</sub></td>
 <td align="right"><b>526</b></td>
 <td align="right">476</td>
@@ -222,22 +231,13 @@
 <td align="right">46</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/vzhn"><img src="https://avatars.githubusercontent.com/u/38166552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vzhn"><b>Vladimir Zhilin</b></a><br><sub>&#64;vzhn · 23 followers</sub></td>
 <td align="right"><b>515</b></td>
 <td align="right">76</td>
 <td align="right">272</td>
 <td align="right">0</td>
 <td align="right">153</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/1v4n4"><img src="https://avatars.githubusercontent.com/u/65791349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1v4n4"><b>1v4n4</b></a><br><sub>&#64;1v4n4 · 504 followers</sub></td>
-<td align="right"><b>487</b></td>
-<td align="right">425</td>
-<td align="right">35</td>
-<td align="right">7</td>
-<td align="right">19</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -575,11 +575,11 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/dchest"><img src="https://avatars.githubusercontent.com/u/52677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dchest"><b>Dmitry Chestnykh</b></a><br><sub>&#64;dchest · 554 followers</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">69</td>
+<td align="right"><b>82</b></td>
+<td align="right">71</td>
 <td align="right">2</td>
 <td align="right">0</td>
-<td align="right">5</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">63</td>

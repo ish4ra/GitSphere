@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **52** | 23 Nov 2026 | <a href="../../data/contributors/AW.json">JSON</a> |
+| 🟢 Published | **52** | 24 Nov 2026 | <a href="../../data/contributors/AW.json">JSON</a> |
 
 </div>
 
@@ -313,6 +313,15 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/ITSMKalpa"><img src="https://avatars.githubusercontent.com/u/84850734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ITSMKalpa"><b>BigDH75</b></a><br><sub>&#64;ITSMKalpa · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/giacomo-petrocthi"><img src="https://avatars.githubusercontent.com/u/84254014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giacomo-petrocthi"><b>Giacomo</b></a><br><sub>&#64;giacomo-petrocthi · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -321,7 +330,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/aarends"><img src="https://avatars.githubusercontent.com/u/19356060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aarends"><b>Alan A.</b></a><br><sub>&#64;aarends · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -330,7 +339,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/piedraplat"><img src="https://avatars.githubusercontent.com/u/45322316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/piedraplat"><b>piedraplat</b></a><br><sub>&#64;piedraplat · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -339,7 +348,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/EldiwinLopez07"><img src="https://avatars.githubusercontent.com/u/247183360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EldiwinLopez07"><b>Eldwin.Lopez</b></a><br><sub>&#64;EldiwinLopez07 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -348,22 +357,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/f3sa"><img src="https://avatars.githubusercontent.com/u/20438424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f3sa"><b>f3sa</b></a><br><sub>&#64;f3sa · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/ITSMKalpa"><img src="https://avatars.githubusercontent.com/u/84850734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ITSMKalpa"><b>BigDH75</b></a><br><sub>&#64;ITSMKalpa · 0 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">39</td>

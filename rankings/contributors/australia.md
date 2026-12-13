@@ -43,21 +43,21 @@
 </tr>
 <tr>
 <td align="right">3</td>
+<td><a href="https://github.com/mithro"><img src="https://avatars.githubusercontent.com/u/21212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mithro"><b>Tim &#39;mithro&#39; Ansell</b></a><br><sub>&#64;mithro · 1,014 followers</sub></td>
+<td align="right"><b>29,995</b></td>
+<td align="right">26,362</td>
+<td align="right">2,409</td>
+<td align="right">37</td>
+<td align="right">1,101</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/XertroV"><img src="https://avatars.githubusercontent.com/u/1046448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XertroV"><b>Max Kaye</b></a><br><sub>&#64;XertroV · 119 followers</sub></td>
 <td align="right"><b>26,677</b></td>
 <td align="right">26,053</td>
 <td align="right">313</td>
 <td align="right">17</td>
 <td align="right">271</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/mithro"><img src="https://avatars.githubusercontent.com/u/21212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mithro"><b>Tim &#39;mithro&#39; Ansell</b></a><br><sub>&#64;mithro · 1,014 followers</sub></td>
-<td align="right"><b>24,143</b></td>
-<td align="right">21,041</td>
-<td align="right">1,995</td>
-<td align="right">34</td>
-<td align="right">985</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -268,15 +268,6 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/jbampton"><img src="https://avatars.githubusercontent.com/u/418747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbampton"><b>John Bampton</b></a><br><sub>&#64;jbampton · 446 followers</sub></td>
-<td align="right"><b>3,413</b></td>
-<td align="right">1,642</td>
-<td align="right">1,025</td>
-<td align="right">363</td>
-<td align="right">354</td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/DonJayamanne"><img src="https://avatars.githubusercontent.com/u/1948812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DonJayamanne"><b>Don Jayamanne</b></a><br><sub>&#64;DonJayamanne · 2,161 followers</sub></td>
 <td align="right"><b>3,314</b></td>
 <td align="right">987</td>
@@ -285,13 +276,22 @@
 <td align="right">334</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/gloveboxes"><img src="https://avatars.githubusercontent.com/u/9853509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gloveboxes"><b>Dave Glover</b></a><br><sub>&#64;gloveboxes · 390 followers</sub></td>
 <td align="right"><b>3,241</b></td>
 <td align="right">2,796</td>
 <td align="right">339</td>
 <td align="right">0</td>
 <td align="right">83</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/jbampton"><img src="https://avatars.githubusercontent.com/u/418747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbampton"><b>John Bampton</b></a><br><sub>&#64;jbampton · 447 followers</sub></td>
+<td align="right"><b>3,225</b></td>
+<td align="right">1,561</td>
+<td align="right">956</td>
+<td align="right">354</td>
+<td align="right">324</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -772,7 +772,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/phocks"><img src="https://avatars.githubusercontent.com/u/437566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phocks"><b>Joshua Byrd</b></a><br><sub>&#64;phocks · 165 followers</sub></td>
+<td><a href="https://github.com/phocks"><img src="https://avatars.githubusercontent.com/u/437566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phocks"><b>Joshua Byrd</b></a><br><sub>&#64;phocks · 166 followers</sub></td>
 <td align="right"><b>812</b></td>
 <td align="right">684</td>
 <td align="right">36</td>
@@ -1195,7 +1195,7 @@
 </tr>
 <tr>
 <td align="right">131</td>
-<td><a href="https://github.com/huntc"><img src="https://avatars.githubusercontent.com/u/694893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huntc"><b>Christopher Hunt</b></a><br><sub>&#64;huntc · 180 followers</sub></td>
+<td><a href="https://github.com/huntc"><img src="https://avatars.githubusercontent.com/u/694893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huntc"><b>Christopher Hunt</b></a><br><sub>&#64;huntc · 179 followers</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">72</td>
 <td align="right">16</td>
@@ -1713,7 +1713,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 190 of 1,482 discovered developers (1,292 awaiting measurement).
+- **Measured:** 190 of 1,483 discovered developers (1,293 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 124 in round 1.

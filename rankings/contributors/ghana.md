@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/sedegah"><img src="https://avatars.githubusercontent.com/u/171694895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sedegah"><b>Kimathi Sedegah</b></a><br><sub>&#64;sedegah · 305 followers</sub></td>
+<td><a href="https://github.com/sedegah"><img src="https://avatars.githubusercontent.com/u/171694895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sedegah"><b>Kimathi Sedegah</b></a><br><sub>&#64;sedegah · 317 followers</sub></td>
 <td align="right"><b>20,658</b></td>
 <td align="right">20,565</td>
 <td align="right">48</td>
@@ -331,7 +331,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/kangah-codes"><img src="https://avatars.githubusercontent.com/u/47978604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kangah-codes"><b>Joshua Akangah</b></a><br><sub>&#64;kangah-codes · 118 followers</sub></td>
+<td><a href="https://github.com/kangah-codes"><img src="https://avatars.githubusercontent.com/u/47978604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kangah-codes"><b>Joshua Akangah</b></a><br><sub>&#64;kangah-codes · 119 followers</sub></td>
 <td align="right"><b>409</b></td>
 <td align="right">402</td>
 <td align="right">3</td>
@@ -376,6 +376,15 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/iamEtornam"><img src="https://avatars.githubusercontent.com/u/19475061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamEtornam"><b>Bright Etornam Sunu</b></a><br><sub>&#64;iamEtornam · 626 followers</sub></td>
+<td align="right"><b>350</b></td>
+<td align="right">270</td>
+<td align="right">47</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/db-keli"><img src="https://avatars.githubusercontent.com/u/128291450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/db-keli"><b>kekeli</b></a><br><sub>&#64;db-keli · 126 followers</sub></td>
 <td align="right"><b>337</b></td>
 <td align="right">299</td>
@@ -384,22 +393,13 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/arkhurst"><img src="https://avatars.githubusercontent.com/u/42737537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arkhurst"><b>Fiifi Foh Arkhurst Jr.</b></a><br><sub>&#64;arkhurst · 181 followers</sub></td>
 <td align="right"><b>337</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">334</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/iamEtornam"><img src="https://avatars.githubusercontent.com/u/19475061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamEtornam"><b>Bright Etornam Sunu</b></a><br><sub>&#64;iamEtornam · 627 followers</sub></td>
-<td align="right"><b>336</b></td>
-<td align="right">259</td>
-<td align="right">46</td>
-<td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -583,7 +583,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/Sami64"><img src="https://avatars.githubusercontent.com/u/18492770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sami64"><b>Samuel Kow Paintsil</b></a><br><sub>&#64;Sami64 · 189 followers</sub></td>
+<td><a href="https://github.com/Sami64"><img src="https://avatars.githubusercontent.com/u/18492770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sami64"><b>Samuel Kow Paintsil</b></a><br><sub>&#64;Sami64 · 188 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">109</td>
 <td align="right">1</td>
@@ -871,7 +871,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/Kriss-Kross33"><img src="https://avatars.githubusercontent.com/u/44390350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kriss-Kross33"><b>Kwame Adusei Fosu</b></a><br><sub>&#64;Kriss-Kross33 · 118 followers</sub></td>
+<td><a href="https://github.com/Kriss-Kross33"><img src="https://avatars.githubusercontent.com/u/44390350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kriss-Kross33"><b>Kwame Adusei Fosu</b></a><br><sub>&#64;Kriss-Kross33 · 120 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">30</td>
 <td align="right">0</td>
@@ -1132,7 +1132,7 @@
 </tr>
 <tr>
 <td align="right">124</td>
-<td><a href="https://github.com/Adamtey-Oliver"><img src="https://avatars.githubusercontent.com/u/85382553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adamtey-Oliver"><b>Lezcano Tech </b></a><br><sub>&#64;Adamtey-Oliver · 115 followers</sub></td>
+<td><a href="https://github.com/Adamtey-Oliver"><img src="https://avatars.githubusercontent.com/u/85382553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adamtey-Oliver"><b>Lezcano Tech </b></a><br><sub>&#64;Adamtey-Oliver · 116 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">9</td>
 <td align="right">0</td>

@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-File-Manager"><b>SimpleMobileTools/Simple-File-Manager</b></a><br><sub>Easy app for managing your files without ads, respecting your privacy &amp; security</sub></td>
-<td align="right"><b>1,582</b></td>
+<td align="right"><b>1,583</b></td>
 <td align="right">389</td>
 <td>Kotlin</td>
 </tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Music-Player"><b>SimpleMobileTools/Simple-Music-Player</b></a><br><sub>A clean music player with a customizable widget, stylish interface and no ads.</sub></td>
-<td align="right"><b>1,408</b></td>
+<td align="right"><b>1,409</b></td>
 <td align="right">425</td>
 <td>Kotlin</td>
 </tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Notes"><b>SimpleMobileTools/Simple-Notes</b></a><br><sub>A simple textfield for adding quick notes without ads.</sub></td>
-<td align="right"><b>872</b></td>
+<td align="right"><b>873</b></td>
 <td align="right">283</td>
 <td>Kotlin</td>
 </tr>
@@ -248,14 +248,14 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Contacts"><b>SimpleMobileTools/Simple-Contacts</b></a><br><sub>Easy and quick contact management with no ads, handles groups and favorites too.</sub></td>
-<td align="right"><b>826</b></td>
+<td align="right"><b>827</b></td>
 <td align="right">258</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Camera"><b>SimpleMobileTools/Simple-Camera</b></a><br><sub>Quick photo and video camera with a flash, customizable aspect ratio.</sub></td>
-<td align="right"><b>805</b></td>
+<td align="right"><b>806</b></td>
 <td align="right">286</td>
 <td>Kotlin</td>
 </tr>
@@ -297,7 +297,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Dialer"><b>SimpleMobileTools/Simple-Dialer</b></a><br><sub>A handy phone call manager with phonebook, number blocking and multi-SIM support</sub></td>
-<td align="right"><b>699</b></td>
+<td align="right"><b>700</b></td>
 <td align="right">276</td>
 <td>Kotlin</td>
 </tr>
@@ -311,8 +311,8 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-SMS-Messenger"><b>SimpleMobileTools/Simple-SMS-Messenger</b></a><br><sub>An easy and quick way of managing SMS and MMS messages without ads.</sub></td>
-<td align="right"><b>671</b></td>
-<td align="right">231</td>
+<td align="right"><b>672</b></td>
+<td align="right">229</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Clock"><b>SimpleMobileTools/Simple-Clock</b></a><br><sub>Combination of a beautiful clock with widget, alarm, stopwatch &amp; timer, no ads</sub></td>
-<td align="right"><b>626</b></td>
+<td align="right"><b>627</b></td>
 <td align="right">227</td>
 <td>Kotlin</td>
 </tr>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Calculator"><b>SimpleMobileTools/Simple-Calculator</b></a><br><sub>A calculator for quick simple calculations with a nice user interface and no ads</sub></td>
-<td align="right"><b>592</b></td>
+<td align="right"><b>593</b></td>
 <td align="right">408</td>
 <td>Kotlin</td>
 </tr>
@@ -401,22 +401,22 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Voice-Recorder"><b>SimpleMobileTools/Simple-Voice-Recorder</b></a><br><sub>An easy way of recording any discussion or sounds without ads or internet access</sub></td>
+<td align="right"><b>535</b></td>
+<td align="right">153</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/JAndrassy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JAndrassy/ArduinoOTA"><b>JAndrassy/ArduinoOTA</b></a><br><sub>Arduino library to upload sketch over network to Arduino board with WiFi or Ethernet libraries</sub></td>
 <td align="right"><b>535</b></td>
 <td align="right">96</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">56</td>
-<td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Voice-Recorder"><b>SimpleMobileTools/Simple-Voice-Recorder</b></a><br><sub>An easy way of recording any discussion or sounds without ads or internet access</sub></td>
-<td align="right"><b>534</b></td>
-<td align="right">153</td>
-<td>Kotlin</td>
-</tr>
-<tr>
 <td align="right">57</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Draw"><b>SimpleMobileTools/Simple-Draw</b></a><br><sub>A canvas you can draw on with different colors.</sub></td>
-<td align="right"><b>533</b></td>
+<td align="right"><b>534</b></td>
 <td align="right">182</td>
 <td>Kotlin</td>
 </tr>
@@ -640,7 +640,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Commons"><b>SimpleMobileTools/Simple-Commons</b></a><br><sub>Some helper functions and shared resources to be used only by the simple apps suite.</sub></td>
-<td align="right"><b>375</b></td>
+<td align="right"><b>376</b></td>
 <td align="right">365</td>
 <td>Kotlin</td>
 </tr>
@@ -653,17 +653,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Flashlight"><b>SimpleMobileTools/Simple-Flashlight</b></a><br><sub>A simple modern flashlight with SOS, stroboscope &amp; bright display, has no ads.</sub></td>
+<td align="right"><b>373</b></td>
+<td align="right">177</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/Burgyn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Burgyn/MMLib.SwaggerForOcelot"><b>Burgyn/MMLib.SwaggerForOcelot</b></a><br><sub>This repo contains swagger extension for ocelot.</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">98</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Flashlight"><b>SimpleMobileTools/Simple-Flashlight</b></a><br><sub>A simple modern flashlight with SOS, stroboscope &amp; bright display, has no ads.</sub></td>
-<td align="right"><b>372</b></td>
-<td align="right">177</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -682,7 +682,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Keyboard"><b>SimpleMobileTools/Simple-Keyboard</b></a><br><sub>Easy keyboard for inserting all kinds of texts, special characters and numbers.</sub></td>
-<td align="right"><b>358</b></td>
+<td align="right"><b>359</b></td>
 <td align="right">123</td>
 <td>Kotlin</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 349 stars; 150 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- 142 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

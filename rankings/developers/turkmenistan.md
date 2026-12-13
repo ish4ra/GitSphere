@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **623** | 05 Dec 2026 | <a href="../../data/developers/TM.json">JSON</a> |
+| 🟡 Provisional | **623** | 06 Dec 2026 | <a href="../../data/developers/TM.json">JSON</a> |
 
 </div>
 
@@ -123,7 +123,7 @@
 <td align="right">15</td>
 <td><a href="https://github.com/realmeylisdev"><img src="https://avatars.githubusercontent.com/u/53417906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/realmeylisdev"><b>Meylis</b></a><br><sub>&#64;realmeylisdev</sub></td>
 <td align="right"><b>71</b></td>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><sub>Ashgabat</sub></td>
 </tr>
 <tr>
@@ -268,17 +268,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/nurali0709"><img src="https://avatars.githubusercontent.com/u/119835683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nurali0709"><b>Nurali Hudayarow</b></a><br><sub>&#64;nurali0709</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">15</td>
+<td><sub>Ashgabat, Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/eziz"><img src="https://avatars.githubusercontent.com/u/7975383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eziz"><b>Eziz Soyunov</b></a><br><sub>&#64;eziz</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">22</td>
 <td><sub>Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/nurali0709"><img src="https://avatars.githubusercontent.com/u/119835683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nurali0709"><b>Nurali Hudayarow</b></a><br><sub>&#64;nurali0709</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">15</td>
-<td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>

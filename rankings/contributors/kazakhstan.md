@@ -358,7 +358,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/chillqoder"><img src="https://avatars.githubusercontent.com/u/256945164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chillqoder"><b>Constantine</b></a><br><sub>&#64;chillqoder · 113 followers</sub></td>
+<td><a href="https://github.com/chillqoder"><img src="https://avatars.githubusercontent.com/u/256945164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chillqoder"><b>Constantine</b></a><br><sub>&#64;chillqoder · 116 followers</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">114</td>
 <td align="right">0</td>
@@ -674,9 +674,9 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/korolr"><img src="https://avatars.githubusercontent.com/u/11715165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/korolr"><b>Alexsey Ramzaev</b></a><br><sub>&#64;korolr · 429 followers</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">12</td>
-<td align="right">1</td>
+<td align="right"><b>19</b></td>
+<td align="right">13</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -709,15 +709,6 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/Beisenbek"><img src="https://avatars.githubusercontent.com/u/1098041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Beisenbek"><b>Beisenbek Baisakov</b></a><br><sub>&#64;Beisenbek · 370 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/alimbekovKZ"><img src="https://avatars.githubusercontent.com/u/2087546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alimbekovKZ"><b>Renat Alimbekov</b></a><br><sub>&#64;alimbekovKZ · 133 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
@@ -726,7 +717,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/4supreme"><img src="https://avatars.githubusercontent.com/u/39864770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4supreme"><b>Supreme</b></a><br><sub>&#64;4supreme · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
@@ -735,7 +726,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/adexizur"><img src="https://avatars.githubusercontent.com/u/74697591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adexizur"><b>adexizur&#95;</b></a><br><sub>&#64;adexizur · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
@@ -744,7 +735,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/olzhas"><img src="https://avatars.githubusercontent.com/u/1056991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olzhas"><b>Olzhas ADIYATOV</b></a><br><sub>&#64;olzhas · 60 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
@@ -753,9 +744,18 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/Bakaizhamgyrchiev"><img src="https://avatars.githubusercontent.com/u/28688110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bakaizhamgyrchiev"><b>Bakai Zhamgyrchiev</b></a><br><sub>&#64;Bakaizhamgyrchiev · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/Beisenbek"><img src="https://avatars.githubusercontent.com/u/1098041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Beisenbek"><b>Beisenbek Baisakov</b></a><br><sub>&#64;Beisenbek · 370 followers</sub></td>
+<td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -894,7 +894,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 167 of 541 discovered developers (374 awaiting measurement).
+- **Measured:** 167 of 543 discovered developers (376 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 2.

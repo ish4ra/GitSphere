@@ -313,6 +313,15 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/maxvint"><img src="https://avatars.githubusercontent.com/u/1715211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxvint"><b>Max</b></a><br><sub>&#64;maxvint · 743 followers</sub></td>
+<td align="right"><b>1,226</b></td>
+<td align="right">716</td>
+<td align="right">412</td>
+<td align="right">1</td>
+<td align="right">92</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiann"><b>weishu</b></a><br><sub>&#64;tiann · 9,826 followers</sub></td>
 <td align="right"><b>1,219</b></td>
 <td align="right">1,122</td>
@@ -321,7 +330,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/leokwsw"><img src="https://avatars.githubusercontent.com/u/9302503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leokwsw"><b>Leo Wu</b></a><br><sub>&#64;leokwsw · 114 followers</sub></td>
 <td align="right"><b>1,179</b></td>
 <td align="right">1,142</td>
@@ -330,7 +339,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/stevefan1999-personal"><img src="https://avatars.githubusercontent.com/u/29133953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevefan1999-personal"><b>Steve Fan</b></a><br><sub>&#64;stevefan1999-personal · 146 followers</sub></td>
 <td align="right"><b>1,170</b></td>
 <td align="right">1,015</td>
@@ -339,7 +348,7 @@
 <td align="right">30</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Neopallium"><img src="https://avatars.githubusercontent.com/u/68307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Neopallium"><b>Robert Gabriel Jakabosky</b></a><br><sub>&#64;Neopallium · 297 followers</sub></td>
 <td align="right"><b>1,166</b></td>
 <td align="right">934</td>
@@ -348,7 +357,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/yookoala"><img src="https://avatars.githubusercontent.com/u/91274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yookoala"><b>Koala Yeung</b></a><br><sub>&#64;yookoala · 80 followers</sub></td>
 <td align="right"><b>1,152</b></td>
 <td align="right">1,105</td>
@@ -357,22 +366,13 @@
 <td align="right">15</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/myl7"><img src="https://avatars.githubusercontent.com/u/49339031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/myl7"><b>Yulong Ming</b></a><br><sub>&#64;myl7 · 215 followers</sub></td>
 <td align="right"><b>1,128</b></td>
 <td align="right">1,033</td>
 <td align="right">58</td>
 <td align="right">0</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/maxvint"><img src="https://avatars.githubusercontent.com/u/1715211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxvint"><b>Max</b></a><br><sub>&#64;maxvint · 743 followers</sub></td>
-<td align="right"><b>1,068</b></td>
-<td align="right">649</td>
-<td align="right">336</td>
-<td align="right">1</td>
-<td align="right">78</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -610,21 +610,21 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/ssghost"><img src="https://avatars.githubusercontent.com/u/6882971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ssghost"><b>Stardustclub</b></a><br><sub>&#64;ssghost · 479 followers</sub></td>
-<td align="right"><b>379</b></td>
-<td align="right">272</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/joequant"><img src="https://avatars.githubusercontent.com/u/2908185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joequant"><b>Joseph Wang</b></a><br><sub>&#64;joequant · 246 followers</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">291</td>
 <td align="right">35</td>
 <td align="right">0</td>
 <td align="right">36</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/ssghost"><img src="https://avatars.githubusercontent.com/u/6882971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ssghost"><b>Stardustclub</b></a><br><sub>&#64;ssghost · 490 followers</sub></td>
+<td align="right"><b>359</b></td>
+<td align="right">250</td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -1443,7 +1443,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 171 of 1,352 discovered developers (1,181 awaiting measurement).
+- **Measured:** 171 of 1,350 discovered developers (1,179 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

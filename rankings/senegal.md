@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/SN.json">JSON</a> |
 
-> **Not yet re-verified.** 22 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -480,52 +478,52 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/gaye-lamine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gaye-lamine/waslpay-sdk"><b>gaye-lamine/waslpay-sdk</b></a></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/jmndao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmndao/mongoose-ai"><b>jmndao/mongoose-ai</b></a><br><sub>AI-powered Mongoose plugin for intelligent document processing</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/AmatCire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmatCire/APACGAMONDE-BANK-Card"><b>AmatCire/APACGAMONDE-BANK-Card</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/katakeynii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/katakeynii/activerepository"><b>katakeynii/activerepository</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><img src="https://github.com/alioukahere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alioukahere/symfony-tailwind-sass-starter"><b>alioukahere/symfony-tailwind-sass-starter</b></a></td>
+<td align="right">70</td>
+<td><img src="https://github.com/alioukahere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alioukahere/symfony-tailwind-sass-starter"><b>alioukahere/symfony-tailwind-sass-starter</b></a><br><sub>A starter for Symfony projects with Tailwind and Sass pre-configured.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/BambaSpoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BambaSpoid/Web-Scraping-Python"><b>BambaSpoid/Web-Scraping-Python</b></a><br><sub>Scrape and explore the weather forecast for the week, and display the result as a dataframe with Pandas.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Danyspb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Danyspb/Funanime"><b>Danyspb/Funanime</b></a> <sub>archived</sub><br><sub>An app made with react native and Consumet GogoAnime Api for watching anime Sub and Dub</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/gaye-lamine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gaye-lamine/waslpay-sdk"><b>gaye-lamine/waslpay-sdk</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -536,87 +534,87 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/aloundoye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aloundoye/codingbuddy"><b>aloundoye/codingbuddy</b></a><br><sub>CodingBuddy is a terminal-native coding agent written in Rust. It combines chat, planning, tool execution, patch workfl…</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/dabrahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dabrahim/ibraloop.dev"><b>dabrahim/ibraloop.dev</b></a><br><sub>My personal blog</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
-<td><img src="https://github.com/GasanaElysee12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GasanaElysee12/Physics-Informed-Neural-Networks-PINN-"><b>GasanaElysee12/Physics-Informed-Neural-Networks-PINN-</b></a></td>
+<td align="right">76</td>
+<td><img src="https://github.com/GasanaElysee12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GasanaElysee12/Physics-Informed-Neural-Networks-PINN-"><b>GasanaElysee12/Physics-Informed-Neural-Networks-PINN-</b></a><br><sub>In these notebooks we will see how we can use physics laws and small amounts of data to solve partial differential equa…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/ManuSquall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ManuSquall/manusquall_azure"><b>ManuSquall/manusquall&#95;azure</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><img src="https://github.com/ridwanediallo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ridwanediallo/Awesome-Book-With-Es6"><b>ridwanediallo/Awesome-Book-With-Es6</b></a></td>
+<td align="right">78</td>
+<td><img src="https://github.com/ridwanediallo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ridwanediallo/Awesome-Book-With-Es6"><b>ridwanediallo/Awesome-Book-With-Es6</b></a><br><sub>Awesome Book is a single page application. It allows the user to add their collection of books. And the user can delete…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/syibrahima31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syibrahima31/Linear-Progamming-"><b>syibrahima31/Linear-Progamming-</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/bassbiteye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bassbiteye/cours-devops-e-commerce"><b>bassbiteye/cours-devops-e-commerce</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/diina-gh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diina-gh/react-blog"><b>diina-gh/react-blog</b></a><br><sub>A simple blog project built with React.js, Redux, RTK Query, React Router, and Tailwind CSS. The project uses JSON Serv…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Mmf45.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mmf45/banking_system"><b>Mmf45/banking&#95;system</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/petitsarr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/petitsarr/Back_end-Ecommerce"><b>petitsarr/Back&#95;end-Ecommerce</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
-<td><img src="https://github.com/Jukoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jukoo/CovidWidget"><b>Jukoo/CovidWidget</b></a></td>
+<td align="right">84</td>
+<td><img src="https://github.com/Jukoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jukoo/CovidWidget"><b>Jukoo/CovidWidget</b></a><br><sub>minimalistic COVID-19 information tracker utility</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/Kepsondiaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kepsondiaz/dexchange-php"><b>Kepsondiaz/dexchange-php</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/mamadousy92i.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mamadousy92i/SMS_PLATFORM"><b>mamadousy92i/SMS&#95;PLATFORM</b></a></td>
+<td><img src="https://github.com/Kepsondiaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kepsondiaz/dexchange-php"><b>Kepsondiaz/dexchange-php</b></a><br><sub>simple sdk interact with Dexchange api platform</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
-<td>Python</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -655,7 +653,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/49maodo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/49maodo/wis"><b>49maodo/wis</b></a></td>
+<td><img src="https://github.com/49maodo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/49maodo/wis"><b>49maodo/wis</b></a><br><sub>Plateforme Web de Recrutement – Sénégal Plateforme dédiée à la mise en relation entre professionnels et employeurs séné…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
@@ -669,59 +667,59 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/aloundoye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aloundoye/codingbuddy"><b>aloundoye/codingbuddy</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><img src="https://github.com/ByFallCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ByFallCode/byfall-crud"><b>ByFallCode/byfall-crud</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/EdgarEmmanuel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdgarEmmanuel/PHP_FRAMEWORK"><b>EdgarEmmanuel/PHP&#95;FRAMEWORK</b></a></td>
+<td align="right">94</td>
+<td><img src="https://github.com/EdgarEmmanuel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdgarEmmanuel/PHP_FRAMEWORK"><b>EdgarEmmanuel/PHP&#95;FRAMEWORK</b></a><br><sub>PHP FRAMEWORK TO LEARN THE CORE OF PHP</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/Firex14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Firex14/Djamo_clone"><b>Firex14/Djamo&#95;clone</b></a></td>
+<td align="right">95</td>
+<td><img src="https://github.com/Firex14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Firex14/Djamo_clone"><b>Firex14/Djamo&#95;clone</b></a><br><sub>Clonage de l&#39;application djamo avec flutter</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/j2B237.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/j2B237/Programmer_En_C"><b>j2B237/Programmer&#95;En&#95;C</b></a></td>
+<td align="right">96</td>
+<td><img src="https://github.com/j2B237.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/j2B237/Programmer_En_C"><b>j2B237/Programmer&#95;En&#95;C</b></a><br><sub>Série d&#39;exercices pratiques pour apprendre à programmer en C</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/lmtlibass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lmtlibass/gestion_patients"><b>lmtlibass/gestion&#95;patients</b></a><br><sub>Ce projet est réalisé dans le cadre du cour de technologie web, enseigné par monsieur faty à l&#39;université assane seck d…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/pape-medoune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pape-medoune/wareef"><b>pape-medoune/wareef</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Ritchy1Flyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ritchy1Flyer/Tontines_project"><b>Ritchy1Flyer/Tontines&#95;project</b></a></td>
+<td align="right">99</td>
+<td><img src="https://github.com/thatsbass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatsbass/findmy-bridge"><b>thatsbass/findmy-bridge</b></a><br><sub>Python service to poll the Apple Find My network, decrypt BLE tag reports, and forward locations to a backend.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
-<td>PHP</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/thatsbass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatsbass/Harvard-project"><b>thatsbass/Harvard-project</b></a><br><sub>Cloning of Google pages</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>CSS</td>
 </tr>
 </tbody>
 </table>
@@ -731,8 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
-- 22 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 4 stars; 149 attributed candidates are tracked.
 - 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

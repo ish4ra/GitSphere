@@ -304,6 +304,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/akx"><img src="https://avatars.githubusercontent.com/u/58669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akx"><b>Aarni Koskela</b></a><br><sub>&#64;akx · 540 followers</sub></td>
+<td align="right"><b>1,703</b></td>
+<td align="right">885</td>
+<td align="right">483</td>
+<td align="right">236</td>
+<td align="right">29</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/mluukkai"><img src="https://avatars.githubusercontent.com/u/523235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mluukkai"><b>Matti Luukkainen</b></a><br><sub>&#64;mluukkai · 3,036 followers</sub></td>
 <td align="right"><b>1,672</b></td>
 <td align="right">1,317</td>
@@ -312,22 +321,13 @@
 <td align="right">148</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Kaltsoon"><img src="https://avatars.githubusercontent.com/u/3078411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaltsoon"><b>Kalle Ilves</b></a><br><sub>&#64;Kaltsoon · 433 followers</sub></td>
 <td align="right"><b>1,629</b></td>
 <td align="right">1,593</td>
 <td align="right">5</td>
 <td align="right">7</td>
 <td align="right">20</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/akx"><img src="https://avatars.githubusercontent.com/u/58669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akx"><b>Aarni Koskela</b></a><br><sub>&#64;akx · 539 followers</sub></td>
-<td align="right"><b>1,593</b></td>
-<td align="right">806</td>
-<td align="right">456</td>
-<td align="right">226</td>
-<td align="right">30</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -611,10 +611,10 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/phadej"><img src="https://avatars.githubusercontent.com/u/51087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phadej"><b>Oleg Grenrus</b></a><br><sub>&#64;phadej · 601 followers</sub></td>
-<td align="right"><b>594</b></td>
-<td align="right">346</td>
-<td align="right">162</td>
-<td align="right">22</td>
+<td align="right"><b>599</b></td>
+<td align="right">347</td>
+<td align="right">167</td>
+<td align="right">21</td>
 <td align="right">59</td>
 </tr>
 <tr>
@@ -1596,7 +1596,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 177 of 1,322 discovered developers (1,145 awaiting measurement).
+- **Measured:** 177 of 1,332 discovered developers (1,155 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 176 in round 1.

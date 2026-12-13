@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **37** | 11 Dec 2026 | <a href="../data/CG.json">JSON</a> |
 
-> **Not yet re-verified.** 33 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 31 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -55,7 +55,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/BenCodeurr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenCodeurr/login_buttons"><b>BenCodeurr/login&#95;buttons</b></a></td>
 <td align="right"><b>4</b></td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 37 attributed candidates are tracked.
-- 33 entries were carried over from the previous dataset and are pending revalidation.
+- 31 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 2 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -44,10 +44,10 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lohanidamodar"><b>Damodar Lohani</b></a><br><sub>&#64;lohanidamodar · 2,096 followers</sub></td>
-<td align="right"><b>7,940</b></td>
-<td align="right">7,432</td>
-<td align="right">379</td>
-<td align="right">103</td>
+<td align="right"><b>7,749</b></td>
+<td align="right">7,238</td>
+<td align="right">391</td>
+<td align="right">95</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -106,7 +106,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/Manish-Tamang"><img src="https://avatars.githubusercontent.com/u/126256480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manish-Tamang"><b>Manish Tamang</b></a><br><sub>&#64;Manish-Tamang · 115 followers</sub></td>
+<td><a href="https://github.com/Manish-Tamang"><img src="https://avatars.githubusercontent.com/u/126256480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manish-Tamang"><b>Manish Tamang</b></a><br><sub>&#64;Manish-Tamang · 116 followers</sub></td>
 <td align="right"><b>2,918</b></td>
 <td align="right">2,865</td>
 <td align="right">35</td>
@@ -295,9 +295,9 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/devsargam"><img src="https://avatars.githubusercontent.com/u/76874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devsargam"><b>Sargam</b></a><br><sub>&#64;devsargam · 2,017 followers</sub></td>
-<td align="right"><b>569</b></td>
-<td align="right">530</td>
+<td><a href="https://github.com/devsargam"><img src="https://avatars.githubusercontent.com/u/76874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devsargam"><b>Sargam</b></a><br><sub>&#64;devsargam · 2,020 followers</sub></td>
+<td align="right"><b>564</b></td>
+<td align="right">524</td>
 <td align="right">18</td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -718,7 +718,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/bibhuticoder"><img src="https://avatars.githubusercontent.com/u/8759270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bibhuticoder"><b>Bibhuti Poudyal</b></a><br><sub>&#64;bibhuticoder · 113 followers</sub></td>
+<td><a href="https://github.com/bibhuticoder"><img src="https://avatars.githubusercontent.com/u/8759270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bibhuticoder"><b>Bibhuti Poudyal</b></a><br><sub>&#64;bibhuticoder · 112 followers</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">96</td>
 <td align="right">0</td>

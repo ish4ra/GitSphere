@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 22 Nov 2026 | <a href="../../data/contributors/EC.json">JSON</a> |
+| 🟡 Provisional | **100** | 23 Nov 2026 | <a href="../../data/contributors/EC.json">JSON</a> |
 
 </div>
 
@@ -71,11 +71,11 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/mikehardy"><img src="https://avatars.githubusercontent.com/u/782704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikehardy"><b>Mike Hardy</b></a><br><sub>&#64;mikehardy · 1,278 followers</sub></td>
-<td align="right"><b>2,676</b></td>
-<td align="right">1,370</td>
-<td align="right">307</td>
-<td align="right">962</td>
-<td align="right">22</td>
+<td align="right"><b>2,695</b></td>
+<td align="right">1,379</td>
+<td align="right">323</td>
+<td align="right">957</td>
+<td align="right">19</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -152,11 +152,11 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/stsewd"><img src="https://avatars.githubusercontent.com/u/4975310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stsewd"><b>Santos Gallegos</b></a><br><sub>&#64;stsewd · 538 followers</sub></td>
-<td align="right"><b>796</b></td>
-<td align="right">280</td>
-<td align="right">212</td>
-<td align="right">255</td>
-<td align="right">43</td>
+<td align="right"><b>801</b></td>
+<td align="right">282</td>
+<td align="right">218</td>
+<td align="right">254</td>
+<td align="right">42</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -305,8 +305,8 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/mleyvaz"><img src="https://avatars.githubusercontent.com/u/7613816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mleyvaz"><b>Maikel Leyva</b></a><br><sub>&#64;mleyvaz · 464 followers</sub></td>
-<td align="right"><b>210</b></td>
-<td align="right">158</td>
+<td align="right"><b>220</b></td>
+<td align="right">167</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>

@@ -198,80 +198,80 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/LIHITAB"><img src="https://avatars.githubusercontent.com/u/126348873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LIHITAB"><b>Like and Code on GitHub</b></a><br><sub>&#64;LIHITAB</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">20</td>
-<td><sub>Guernsey, CI</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/tomupson"><img src="https://avatars.githubusercontent.com/u/30987275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomupson"><b>Tom Upson</b></a><br><sub>&#64;tomupson</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">13</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/ZiwKerman"><img src="https://avatars.githubusercontent.com/u/11242352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZiwKerman"><b>Stepan Andreev</b></a><br><sub>&#64;ZiwKerman</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">10</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/theModrzew"><img src="https://avatars.githubusercontent.com/u/22216645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theModrzew"><b>Patryk</b></a><br><sub>&#64;theModrzew</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/admassey"><img src="https://avatars.githubusercontent.com/u/24720407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admassey"><b>Adrian Massey</b></a><br><sub>&#64;admassey</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/davidgoy"><img src="https://avatars.githubusercontent.com/u/48857727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidgoy"><b>David Goy</b></a><br><sub>&#64;davidgoy</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Guernsey, Channel Islands</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/kerryguard"><img src="https://avatars.githubusercontent.com/u/5779379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kerryguard"><b>Kerry</b></a><br><sub>&#64;kerryguard</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/dridley191"><img src="https://avatars.githubusercontent.com/u/2380056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dridley191"><b>Daniel Ridley</b></a><br><sub>&#64;dridley191</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/PeteHaK"><img src="https://avatars.githubusercontent.com/u/40563986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeteHaK"><b>Pete Johnson</b></a><br><sub>&#64;PeteHaK</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Guernsey/London</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/IanGSY"><img src="https://avatars.githubusercontent.com/u/8972687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IanGSY"><b>IanGSY</b></a><br><sub>&#64;IanGSY</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Guernsey</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/SamHam"><img src="https://avatars.githubusercontent.com/u/316020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamHam"><b>Sam Hamperl</b></a><br><sub>&#64;SamHam</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Guernsey</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/LIHITAB"><img src="https://avatars.githubusercontent.com/u/126348873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LIHITAB"><b>Like and Code on GitHub</b></a><br><sub>&#64;LIHITAB</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">20</td>
+<td><sub>Guernsey, CI</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>

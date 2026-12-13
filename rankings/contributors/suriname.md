@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **73** | 23 Nov 2026 | <a href="../../data/contributors/SR.json">JSON</a> |
+| 🟡 Provisional | **73** | 24 Nov 2026 | <a href="../../data/contributors/SR.json">JSON</a> |
 
 </div>
 
@@ -160,7 +160,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Sh1vZ"><img src="https://avatars.githubusercontent.com/u/38445188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sh1vZ"><b>Shivam</b></a><br><sub>&#64;Sh1vZ · 34 followers</sub></td>
+<td><a href="https://github.com/Sh1vZ"><img src="https://avatars.githubusercontent.com/u/38445188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sh1vZ"><b>Shivam</b></a><br><sub>&#64;Sh1vZ · 35 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">108</td>
 <td align="right">2</td>

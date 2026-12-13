@@ -354,7 +354,7 @@
 <td align="right">48</td>
 <td><a href="https://github.com/lenuswalker"><img src="https://avatars.githubusercontent.com/u/30915168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lenuswalker"><b>Lenus Walker</b></a><br><sub>&#64;lenuswalker</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><sub>Grenada</sub></td>
 </tr>
 <tr>

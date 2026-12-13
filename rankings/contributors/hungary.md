@@ -18,19 +18,19 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>23 Nov 2025</b> to <b>23 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/zkochan"><img src="https://avatars.githubusercontent.com/u/1927579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zkochan"><b>Zoltan Kochan</b></a><br><sub>&#64;zkochan · 2,286 followers</sub></td>
-<td align="right"><b>12,124</b></td>
-<td align="right">5,221</td>
-<td align="right">4,282</td>
-<td align="right">1,844</td>
-<td align="right">711</td>
+<td><a href="https://github.com/zkochan"><img src="https://avatars.githubusercontent.com/u/1927579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zkochan"><b>Zoltan Kochan</b></a><br><sub>&#64;zkochan · 2,285 followers</sub></td>
+<td align="right"><b>12,792</b></td>
+<td align="right">5,503</td>
+<td align="right">4,612</td>
+<td align="right">1,884</td>
+<td align="right">709</td>
 </tr>
 <tr>
 <td align="right">2</td>
@@ -151,7 +151,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/tevelee"><img src="https://avatars.githubusercontent.com/u/443078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tevelee"><b>Laszlo Teveli</b></a><br><sub>&#64;tevelee · 159 followers</sub></td>
+<td><a href="https://github.com/tevelee"><img src="https://avatars.githubusercontent.com/u/443078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tevelee"><b>Laszlo Teveli</b></a><br><sub>&#64;tevelee · 158 followers</sub></td>
 <td align="right"><b>1,517</b></td>
 <td align="right">1,494</td>
 <td align="right">13</td>
@@ -862,9 +862,9 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/Csaba79-coder"><img src="https://avatars.githubusercontent.com/u/77699103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Csaba79-coder"><b>Csaba Vadász MSc</b></a><br><sub>&#64;Csaba79-coder · 769 followers</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">87</td>
+<td><a href="https://github.com/Csaba79-coder"><img src="https://avatars.githubusercontent.com/u/77699103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Csaba79-coder"><b>Csaba Vadász MSc</b></a><br><sub>&#64;Csaba79-coder · 775 followers</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">85</td>
 <td align="right">3</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -1087,7 +1087,7 @@
 </tr>
 <tr>
 <td align="right">119</td>
-<td><a href="https://github.com/gaborvecsei"><img src="https://avatars.githubusercontent.com/u/18753533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaborvecsei"><b>Gábor Vecsei</b></a><br><sub>&#64;gaborvecsei · 113 followers</sub></td>
+<td><a href="https://github.com/gaborvecsei"><img src="https://avatars.githubusercontent.com/u/18753533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaborvecsei"><b>Gábor Vecsei</b></a><br><sub>&#64;gaborvecsei · 112 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">31</td>
 <td align="right">0</td>
@@ -1434,7 +1434,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 926 discovered developers (756 awaiting measurement).
+- **Measured:** 170 of 932 discovered developers (762 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

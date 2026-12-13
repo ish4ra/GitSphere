@@ -527,199 +527,199 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><img src="https://github.com/sgermosen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgermosen/PocketDex"><b>sgermosen/PocketDex</b></a><br><sub>This is a demo Project of a sample of a pokedex, on this sample, you have: &#42;Backend: Where you create your pokemons, up…</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">43</td>
+<td>Assembly</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/JossyDevers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JossyDevers/cron-expression-input"><b>JossyDevers/cron-expression-input</b></a><br><sub>Cron UI: Input component to generate cron expressions easily and intuitively</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">26</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/luismts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luismts/ValidationRulesPlugin"><b>luismts/ValidationRulesPlugin</b></a><br><sub>Create and validate property rules for all your Xamarin and Windows apps and improve the quality of your data.</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">25</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Jadhielv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jadhielv/ITL"><b>Jadhielv/ITL</b></a><br><sub>Sample Web API implementation with .NET Core and DDD using Clean Architecture.</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">15</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/ricardo-rod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ricardo-rod/sdd-engram-plugin"><b>ricardo-rod/sdd-engram-plugin</b></a><br><sub>Interactive SDD model selection and profile management for opencode</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/itsalb3rt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsalb3rt/savycart-app"><b>itsalb3rt/savycart-app</b></a><br><sub>Track personal purchases, No more paper and pencil to go to the supermarket 🏬</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">14</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/DannyFeliz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DannyFeliz/Datos-Rep-Dom"><b>DannyFeliz/Datos-Rep-Dom</b></a><br><sub>Provincias, Municipios y Sectores de República Dominicana en formato JSON y SQL</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/GlitchyPSIX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GlitchyPSIX/VEGASRPC"><b>GlitchyPSIX/VEGASRPC</b></a><br><sub>Discord Rich Presence for VEGAS Pro</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/robertlluberes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlluberes/SisVentas"><b>robertlluberes/SisVentas</b></a><br><sub>Learning project: C# Windows Forms sales and inventory system using layered architecture, ADO.NET and SQL Server.</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">27</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/eduardoejp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eduardoejp/clj-orient"><b>eduardoejp/clj-orient</b></a><br><sub>Wrapper for the OrientDB Native APIs. It supports version 1.1 of the APIs.</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">14</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/xenomuta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenomuta/caraweb"><b>xenomuta/caraweb</b></a><br><sub>Face Detection With HTML5&#39;s WebSockets, WebRTC&#39;s getUserMedia() and OpenCV on Node.js</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">27</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/wm3ndez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wm3ndez/realestate"><b>wm3ndez/realestate</b></a><br><sub>Very basic realestate app, built on Django</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">22</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/jesusantguerrero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesusantguerrero/sunday"><b>jesusantguerrero/sunday</b></a><br><sub>monday clone with laravel 8, jetstream, inertia and vue</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">16</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/LeomarisReyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeomarisReyes/FoodAppSample"><b>LeomarisReyes/FoodAppSample</b></a></td>
 <td align="right"><b>41</b></td>
 <td align="right">18</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/adonyssantos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adonyssantos/dotsync"><b>adonyssantos/dotsync</b></a><br><sub>⚙️ Sync your git &amp; shell dotfiles across machines with a Git repo + symlinks. Zero dependencies.</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">39</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/RaptorX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaptorX/SQLite"><b>RaptorX/SQLite</b></a><br><sub>SQLite wrapper library for Autohotkey v2</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">6</td>
 <td>AutoHotkey</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/fraineralex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fraineralex/tracky"><b>fraineralex/tracky</b></a><br><sub>💥 AI-powered fitness tracking app for logging meals and exercises.</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/JLAcostaEC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JLAcostaEC/svgtosvelte"><b>JLAcostaEC/svgtosvelte</b></a><br><sub>The Best Way to Convert SVG to Svelte 5 Components</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/chrisvasqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisvasqm/csharp-beginners"><b>chrisvasqm/csharp-beginners</b></a><br><sub>Sample code for all the exercises from the C# Basics for Beginners course made by Mosh Hamedani on Udemy.</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">18</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/EliezerB03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliezerB03/Battery-GURU-Optimizer"><b>EliezerB03/Battery-GURU-Optimizer</b></a><br><sub>Application to improve battery efficiency on Samsung devices running One UI software and DS-ACK/Apollo-based kernels (E…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/xeno097.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeno097/yaeth-cli"><b>xeno097/yaeth-cli</b></a><br><sub>CLI wrapper around ethers-rs to query the ethereum blockchain from the terminal</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Rudxain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rudxain/RGB-digital-rain"><b>Rudxain/RGB-digital-rain</b></a><br><sub>The Matrix &quot;falling code/letter rain&quot; animation but RGB. No more monochromatic green!</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/RaymondCoplin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaymondCoplin/ngx-forms-builder"><b>RaymondCoplin/ngx-forms-builder</b></a><br><sub>A small library that adds validation with decorators and build angular forms. 🅰📝</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/wilburhimself.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wilburhimself/gem_guard"><b>wilburhimself/gem&#95;guard</b></a><br><sub>A Ruby dependency security scanner and SBOM generator. GemGuard checks your Gemfile.lock against five vulnerability sou…</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/josuegrullon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuegrullon/phalcon-eloquent"><b>josuegrullon/phalcon-eloquent</b></a><br><sub>Integration of eloquent in phalcon</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/euricsanti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/euricsanti/insurance-crm"><b>euricsanti/insurance-crm</b></a><br><sub>This a CRM with the Laravel framework, it has appliances to manage an Insurance company administration, there are so fe…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">12</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ericsoto-exe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericsoto-exe/ContactInfoScraper"><b>ericsoto-exe/ContactInfoScraper</b></a><br><sub>ContactInfoScraper is a Python-based web scraping tool designed to automate the extraction of contact information (emai…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/eatskolnikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eatskolnikov/streamelopers"><b>eatskolnikov/streamelopers</b></a><br><sub>Streamelopers is a project made to support the Dominican software development community by providing access to talks an…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/johansitoweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johansitoweb/johansitoweb"><b>johansitoweb/johansitoweb</b></a></td>
-<td align="right"><b>13</b></td>
-<td align="right">1</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/jeasoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeasoft/provinces_geojson"><b>jeasoft/provinces&#95;geojson</b></a><br><sub>Dominican Republic Provinces in GeoJSON</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">10</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 12 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 13 stars; 150 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

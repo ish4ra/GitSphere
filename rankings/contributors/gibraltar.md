@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **65** | 23 Nov 2026 | <a href="../../data/contributors/GI.json">JSON</a> |
+| 🟡 Provisional | **65** | 24 Nov 2026 | <a href="../../data/contributors/GI.json">JSON</a> |
 
 </div>
 
@@ -35,11 +35,11 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/Industrial"><img src="https://avatars.githubusercontent.com/u/3317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Industrial"><b>Tom Wieland</b></a><br><sub>&#64;Industrial · 70 followers</sub></td>
-<td align="right"><b>2,924</b></td>
-<td align="right">2,585</td>
-<td align="right">240</td>
+<td align="right"><b>4,341</b></td>
+<td align="right">2,914</td>
+<td align="right">743</td>
 <td align="right">1</td>
-<td align="right">86</td>
+<td align="right">670</td>
 </tr>
 <tr>
 <td align="right">3</td>
@@ -106,18 +106,18 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/mortyflex"><img src="https://avatars.githubusercontent.com/u/30834015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mortyflex"><b>Mohamed A</b></a><br><sub>&#64;mortyflex · 1 followers</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">192</td>
+<td><a href="https://github.com/unigib"><img src="https://avatars.githubusercontent.com/u/229180236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unigib"><b>University of Gibraltar</b></a><br><sub>&#64;unigib · 5 followers</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">161</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/unigib"><img src="https://avatars.githubusercontent.com/u/229180236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unigib"><b>University of Gibraltar</b></a><br><sub>&#64;unigib · 5 followers</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">111</td>
+<td><a href="https://github.com/mortyflex"><img src="https://avatars.githubusercontent.com/u/30834015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mortyflex"><b>Mohamed A</b></a><br><sub>&#64;mortyflex · 1 followers</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">192</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

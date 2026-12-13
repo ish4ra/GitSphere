@@ -606,14 +606,14 @@
 <td align="right">84</td>
 <td><img src="https://github.com/antfu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antfu/eslint-config"><b>antfu/eslint-config</b></a><br><sub>Anthony&#39;s ESLint config preset</sub></td>
 <td align="right"><b>6,284</b></td>
-<td align="right">579</td>
+<td align="right">578</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/TsudaKageyu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TsudaKageyu/minhook"><b>TsudaKageyu/minhook</b></a><br><sub>The Minimalistic x86/x64 API Hooking Library for Windows</sub></td>
-<td align="right"><b>6,174</b></td>
-<td align="right">1,112</td>
+<td align="right"><b>6,175</b></td>
+<td align="right">1,113</td>
 <td>C</td>
 </tr>
 <tr>
@@ -626,23 +626,23 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/antfu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antfu/skills"><b>antfu/skills</b></a><br><sub>Anthony Fu&#39;s curated collection of agent skills.</sub></td>
-<td align="right"><b>6,142</b></td>
-<td align="right">346</td>
+<td align="right"><b>6,144</b></td>
+<td align="right">345</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/shimat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shimat/opencvsharp"><b>shimat/opencvsharp</b></a><br><sub>OpenCV wrapper for .NET</sub></td>
+<td align="right"><b>6,142</b></td>
+<td align="right">1,244</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/ynqa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ynqa/jnv"><b>ynqa/jnv</b></a><br><sub>Interactive JSON filter using jq</sub></td>
 <td align="right"><b>6,142</b></td>
 <td align="right">81</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/shimat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shimat/opencvsharp"><b>shimat/opencvsharp</b></a><br><sub>OpenCV wrapper for .NET</sub></td>
-<td align="right"><b>6,139</b></td>
-<td align="right">1,244</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -682,8 +682,8 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/drakeet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drakeet/MultiType"><b>drakeet/MultiType</b></a><br><sub>Flexible multiple types for Android RecyclerView.</sub></td>
-<td align="right"><b>5,742</b></td>
-<td align="right">742</td>
+<td align="right"><b>5,741</b></td>
+<td align="right">743</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5,590 stars; 150 attributed candidates are tracked.
-- 111 multi-repository owners are queued for expansion.
+- 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

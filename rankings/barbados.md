@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/BB.json">JSON</a> |
 
-> **Not yet re-verified.** 83 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 75 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -144,28 +144,28 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><img src="https://github.com/d-alleyne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d-alleyne/ashby-job-scraper"><b>d-alleyne/ashby-job-scraper</b></a><br><sub>Fast and reliable Ashby job board scraper for Apify</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/ShamarKellman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ShamarKellman/omnipay-first-atlantic-commerce"><b>ShamarKellman/omnipay-first-atlantic-commerce</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">19</td>
-<td><img src="https://github.com/d-alleyne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d-alleyne/ashby-job-scraper"><b>d-alleyne/ashby-job-scraper</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">20</td>
-<td><img src="https://github.com/sramharack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sramharack/ScaledRelativeGraphs.jl"><b>sramharack/ScaledRelativeGraphs.jl</b></a></td>
+<td><img src="https://github.com/sramharack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sramharack/ScaledRelativeGraphs.jl"><b>sramharack/ScaledRelativeGraphs.jl</b></a><br><sub>ScaledRelativeGraphs.jl — Computable SRG-based stability certificates for engineering practice. Bridges theory and appl…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TeX</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/starsden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/starsden/AuthAPI"><b>starsden/AuthAPI</b></a></td>
+<td><img src="https://github.com/starsden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/starsden/AuthAPI"><b>starsden/AuthAPI</b></a><br><sub>Simple authentication on FastAPI with JWT and ready templates</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -174,26 +174,26 @@
 <td align="right">22</td>
 <td><img src="https://github.com/shaquillehinds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shaquillehinds/ffmpeg"><b>shaquillehinds/ffmpeg</b></a></td>
 <td align="right"><b>3</b></td>
-<td align="right">11</td>
+<td align="right">10</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/chalsall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chalsall/colab_reverse_ssh"><b>chalsall/colab&#95;reverse&#95;ssh</b></a></td>
+<td><img src="https://github.com/chalsall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chalsall/colab_reverse_ssh"><b>chalsall/colab&#95;reverse&#95;ssh</b></a><br><sub>A relatively simple Notebook which enables remote SSH bash shell access into Colaboratory instances.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/kernrocke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kernrocke/Caribbean-Cancer-Mortality"><b>kernrocke/Caribbean-Cancer-Mortality</b></a></td>
+<td><img src="https://github.com/kernrocke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kernrocke/Caribbean-Cancer-Mortality"><b>kernrocke/Caribbean-Cancer-Mortality</b></a><br><sub>Caribbean Cancer Mortality Study using WHO mortality database</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Stata</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/ronaldwalcott.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronaldwalcott/AspNetCoreAuthorizationTest1"><b>ronaldwalcott/AspNetCoreAuthorizationTest1</b></a></td>
+<td><img src="https://github.com/ronaldwalcott.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronaldwalcott/AspNetCoreAuthorizationTest1"><b>ronaldwalcott/AspNetCoreAuthorizationTest1</b></a><br><sub>Examining how to create a flexible authorization system in ASP.NET Core 2.0 where the creation of new privileges or acc…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C#</td>
@@ -732,9 +732,9 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 83 entries were carried over from the previous dataset and are pending revalidation.
+- 75 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
-- **Location discovery:** term 20 of 20 in round 1.
+- **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

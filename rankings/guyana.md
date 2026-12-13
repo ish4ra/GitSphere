@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GY.json">JSON</a> |
 
-> **Not yet re-verified.** 83 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 77 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -144,42 +144,42 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/Kalpa-Services.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalpa-Services/mmg-wp-plugin"><b>Kalpa-Services/mmg-wp-plugin</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">3</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><img src="https://github.com/codedbychavez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codedbychavez/react-docker-live-reload"><b>codedbychavez/react-docker-live-reload</b></a></td>
+<td><img src="https://github.com/codedbychavez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codedbychavez/react-docker-live-reload"><b>codedbychavez/react-docker-live-reload</b></a><br><sub>To show students how to make live reload work in a react docker setup</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
+<td align="right">19</td>
+<td><img src="https://github.com/Kalpa-Services.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalpa-Services/mmg-wp-plugin"><b>Kalpa-Services/mmg-wp-plugin</b></a><br><sub>WooCommerce Gateway that uses the MMG Checkout API to process payments</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">3</td>
+<td>PHP</td>
+</tr>
+<tr>
 <td align="right">20</td>
-<td><img src="https://github.com/racMart00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/racMart00/patch_d2lod_1-14d"><b>racMart00/patch&#95;d2lod&#95;1-14d</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/racMart00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/racMart00/patch_d2lod_1-14d"><b>racMart00/patch&#95;d2lod&#95;1-14d</b></a> <sub>archived</sub><br><sub>This unofficial Diablo 2 LOD 1.14d patch introduces fresh modifications that let you experiment with your character bui…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/ClintonYounge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClintonYounge/To-Do-List-Project"><b>ClintonYounge/To-Do-List-Project</b></a></td>
+<td><img src="https://github.com/ClintonYounge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClintonYounge/To-Do-List-Project"><b>ClintonYounge/To-Do-List-Project</b></a><br><sub>To-Do List Project is a project where I set up a basic to-do list web application utilizing webpack configurations and…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/Ddenobrega.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ddenobrega/Ddenobrega"><b>Ddenobrega/Ddenobrega</b></a></td>
+<td><img src="https://github.com/Ddenobrega.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ddenobrega/Ddenobrega"><b>Ddenobrega/Ddenobrega</b></a><br><sub>github index</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/V75inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V75inc/Guyana-News-Dataset"><b>V75inc/Guyana-News-Dataset</b></a></td>
+<td><img src="https://github.com/V75inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V75inc/Guyana-News-Dataset"><b>V75inc/Guyana-News-Dataset</b></a><br><sub>A public repository of the Guyana News content processed and formatted for digital use.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 83 entries were carried over from the previous dataset and are pending revalidation.
+- 77 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

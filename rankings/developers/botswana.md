@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/mulaxprime"><img src="https://avatars.githubusercontent.com/u/161124347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mulaxprime"><b>Mulax Prime</b></a><br><sub>&#64;mulaxprime</sub></td>
-<td align="right"><b>57</b></td>
+<td align="right"><b>60</b></td>
 <td align="right">59</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
@@ -842,17 +842,17 @@
 </tr>
 <tr>
 <td align="right">118</td>
-<td><a href="https://github.com/AllenGMeti"><img src="https://avatars.githubusercontent.com/u/261495749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AllenGMeti"><b>Allen G Meti</b></a><br><sub>&#64;AllenGMeti</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">10</td>
-<td><sub>Palapye, Botswana</sub></td>
-</tr>
-<tr>
-<td align="right">119</td>
 <td><a href="https://github.com/NjabuloJf"><img src="https://avatars.githubusercontent.com/u/244965870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NjabuloJf"><b>Njabulo Jb</b></a><br><sub>&#64;NjabuloJf</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">9</td>
 <td><sub>Botswana</sub></td>
+</tr>
+<tr>
+<td align="right">119</td>
+<td><a href="https://github.com/AllenGMeti"><img src="https://avatars.githubusercontent.com/u/261495749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AllenGMeti"><b>Allen G Meti</b></a><br><sub>&#64;AllenGMeti</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">8</td>
+<td><sub>Palapye, Botswana</sub></td>
 </tr>
 <tr>
 <td align="right">120</td>
@@ -1481,7 +1481,7 @@
 <td align="right">209</td>
 <td><a href="https://github.com/arnold1990-cell"><img src="https://avatars.githubusercontent.com/u/194373956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnold1990-cell"><b>Arnold Tyvern Madamombe</b></a><br><sub>&#64;arnold1990-cell</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><sub>Gaborone Botswana</sub></td>
 </tr>
 <tr>

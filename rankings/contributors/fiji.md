@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **117** | 22 Nov 2026 | <a href="../../data/contributors/FJ.json">JSON</a> |
+| 🟡 Provisional | **117** | 23 Nov 2026 | <a href="../../data/contributors/FJ.json">JSON</a> |
 
 </div>
 
@@ -161,7 +161,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/heyyyss"><img src="https://avatars.githubusercontent.com/u/29031715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heyyyss"><b>heyyy</b></a><br><sub>&#64;heyyyss · 9 followers</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -279,7 +279,7 @@
 <td align="right">29</td>
 <td><a href="https://github.com/Iapa"><img src="https://avatars.githubusercontent.com/u/15715584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iapa"><b>Ava Niu</b></a><br><sub>&#64;Iapa · 39 followers</sub></td>
 <td align="right"><b>48</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>

@@ -493,7 +493,7 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/Jon2G"><img src="https://avatars.githubusercontent.com/u/24820069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jon2G"><b>Jonathan Eduardo García García</b></a><br><sub>&#64;Jon2G · 155 followers</sub></td>
+<td><a href="https://github.com/Jon2G"><img src="https://avatars.githubusercontent.com/u/24820069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jon2G"><b>Jonathan Eduardo García García</b></a><br><sub>&#64;Jon2G · 154 followers</sub></td>
 <td align="right"><b>294</b></td>
 <td align="right">260</td>
 <td align="right">4</td>
@@ -637,7 +637,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/misaelnieto"><img src="https://avatars.githubusercontent.com/u/146899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/misaelnieto"><b>Noe Nieto</b></a><br><sub>&#64;misaelnieto · 110 followers</sub></td>
+<td><a href="https://github.com/misaelnieto"><img src="https://avatars.githubusercontent.com/u/146899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/misaelnieto"><b>Noe Nieto</b></a><br><sub>&#64;misaelnieto · 121 followers</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">133</td>
 <td align="right">1</td>
@@ -727,12 +727,12 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/coderdiaz"><img src="https://avatars.githubusercontent.com/u/1901273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coderdiaz"><b>Javier Diaz</b></a><br><sub>&#64;coderdiaz · 452 followers</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">80</td>
+<td><a href="https://github.com/coderdiaz"><img src="https://avatars.githubusercontent.com/u/1901273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coderdiaz"><b>Javier Diaz</b></a><br><sub>&#64;coderdiaz · 453 followers</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">82</td>
 <td align="right">11</td>
-<td align="right">12</td>
-<td align="right">5</td>
+<td align="right">13</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -754,7 +754,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/Carlos8510"><img src="https://avatars.githubusercontent.com/u/130818676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carlos8510"><b>Carlos Trejo</b></a><br><sub>&#64;Carlos8510 · 118 followers</sub></td>
+<td><a href="https://github.com/Carlos8510"><img src="https://avatars.githubusercontent.com/u/130818676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carlos8510"><b>Carlos Trejo</b></a><br><sub>&#64;Carlos8510 · 119 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">5</td>
 <td align="right">1</td>
@@ -1249,7 +1249,7 @@
 </tr>
 <tr>
 <td align="right">137</td>
-<td><a href="https://github.com/FernandoTorresL"><img src="https://avatars.githubusercontent.com/u/13697644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FernandoTorresL"><b>Fer Torres</b></a><br><sub>&#64;FernandoTorresL · 114 followers</sub></td>
+<td><a href="https://github.com/FernandoTorresL"><img src="https://avatars.githubusercontent.com/u/13697644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FernandoTorresL"><b>Fer Torres</b></a><br><sub>&#64;FernandoTorresL · 116 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
@@ -1362,7 +1362,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 1,233 discovered developers (1,069 awaiting measurement).
+- **Measured:** 164 of 1,238 discovered developers (1,074 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

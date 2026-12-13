@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 12 Dec 2026 | <a href="../data/AW.json">JSON</a> |
 
-> **Not yet re-verified.** 90 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 86 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -95,28 +95,28 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/orson1282.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orson1282/arubabank_api"><b>orson1282/arubabank&#95;api</b></a></td>
+<td><img src="https://github.com/orson1282.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orson1282/arubabank_api"><b>orson1282/arubabank&#95;api</b></a><br><sub>This is a simple Python script that logs in to your Aruba Bank account and retrieves your data.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/blonkm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blonkm/schoology-improved"><b>blonkm/schoology-improved</b></a></td>
+<td><img src="https://github.com/blonkm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blonkm/schoology-improved"><b>blonkm/schoology-improved</b></a><br><sub>Using the Schoology API to do things you can&#39;t using the web version</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/JunTechPC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JunTechPC/juntechpc.github.io"><b>JunTechPC/juntechpc.github.io</b></a></td>
+<td><img src="https://github.com/JunTechPC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JunTechPC/juntechpc.github.io"><b>JunTechPC/juntechpc.github.io</b></a><br><sub>Website Design &amp; SEO Services in Oranjestad, Aruba</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/osoarubatours.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osoarubatours/osoarubatours.github.io"><b>osoarubatours/osoarubatours.github.io</b></a></td>
+<td><img src="https://github.com/osoarubatours.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osoarubatours/osoarubatours.github.io"><b>osoarubatours/osoarubatours.github.io</b></a><br><sub>OSO ARUBA JEEP TOURS</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>CSS</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 100 attributed candidates are tracked.
-- 90 entries were carried over from the previous dataset and are pending revalidation.
+- 86 entries were carried over from the previous dataset and are pending revalidation.
 - 103 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 11 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

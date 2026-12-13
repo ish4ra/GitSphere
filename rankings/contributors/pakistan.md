@@ -142,6 +142,15 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/mubaidr"><img src="https://avatars.githubusercontent.com/u/2222702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mubaidr"><b>Muhammad Ubaid Raza</b></a><br><sub>&#64;mubaidr · 496 followers</sub></td>
+<td align="right"><b>1,591</b></td>
+<td align="right">1,476</td>
+<td align="right">51</td>
+<td align="right">0</td>
+<td align="right">51</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/osamaayub"><img src="https://avatars.githubusercontent.com/u/77015981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osamaayub"><b>Osama Ayub</b></a><br><sub>&#64;osamaayub · 855 followers</sub></td>
 <td align="right"><b>1,591</b></td>
 <td align="right">1,379</td>
@@ -150,7 +159,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/codewithEshaYoutube"><img src="https://avatars.githubusercontent.com/u/157880759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codewithEshaYoutube"><b>Eesha Tariq</b></a><br><sub>&#64;codewithEshaYoutube · 118 followers</sub></td>
 <td align="right"><b>1,567</b></td>
 <td align="right">1,540</td>
@@ -159,22 +168,13 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/Gulshid"><img src="https://avatars.githubusercontent.com/u/168548952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gulshid"><b>Gulshid Zada</b></a><br><sub>&#64;Gulshid · 482 followers</sub></td>
 <td align="right"><b>1,562</b></td>
 <td align="right">1,500</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/mubaidr"><img src="https://avatars.githubusercontent.com/u/2222702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mubaidr"><b>Muhammad Ubaid Raza</b></a><br><sub>&#64;mubaidr · 496 followers</sub></td>
-<td align="right"><b>1,541</b></td>
-<td align="right">1,429</td>
-<td align="right">49</td>
-<td align="right">0</td>
-<td align="right">51</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -853,7 +853,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/Ashrib"><img src="https://avatars.githubusercontent.com/u/96954816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ashrib"><b>Asharib Ali</b></a><br><sub>&#64;Ashrib · 118 followers</sub></td>
+<td><a href="https://github.com/Ashrib"><img src="https://avatars.githubusercontent.com/u/96954816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ashrib"><b>Asharib Ali</b></a><br><sub>&#64;Ashrib · 119 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">85</td>
 <td align="right">0</td>
@@ -862,7 +862,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/MuhammadHananAsghar"><img src="https://avatars.githubusercontent.com/u/44013285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuhammadHananAsghar"><b>Muhammad Hanan Asghar</b></a><br><sub>&#64;MuhammadHananAsghar · 27 followers</sub></td>
+<td><a href="https://github.com/MuhammadHananAsghar"><img src="https://avatars.githubusercontent.com/u/44013285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuhammadHananAsghar"><b>Muhammad Hanan Asghar</b></a><br><sub>&#64;MuhammadHananAsghar · 28 followers</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">67</td>
 <td align="right">4</td>
@@ -1326,7 +1326,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 1,258 discovered developers (1,099 awaiting measurement).
+- **Measured:** 159 of 1,263 discovered developers (1,104 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 147 in round 2.

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GI.json">JSON</a> |
 
-> **Not yet re-verified.** 49 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 43 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -382,42 +382,42 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/0xfullStack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xfullStack/lake-sync"><b>0xfullStack/lake-sync</b></a></td>
+<td><img src="https://github.com/0xfullStack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xfullStack/lake-sync"><b>0xfullStack/lake-sync</b></a><br><sub>Polling and subscribe LP info from EVM compatible</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/lpkripton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lpkripton/ICO"><b>lpkripton/ICO</b></a></td>
+<td><img src="https://github.com/lpkripton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lpkripton/ICO"><b>lpkripton/ICO</b></a><br><sub>ICO smart contracts and other files</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/vizcosity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vizcosity/reCord.io"><b>vizcosity/reCord.io</b></a></td>
+<td><img src="https://github.com/vizcosity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vizcosity/reCord.io"><b>vizcosity/reCord.io</b></a><br><sub>A Discord bot that actually listens</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/ernestojpg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ernestojpg/varnish-docker"><b>ernestojpg/varnish-docker</b></a></td>
+<td><img src="https://github.com/ernestojpg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ernestojpg/varnish-docker"><b>ernestojpg/varnish-docker</b></a><br><sub>A lightweight Varnish Docker image with some of the most popular Varnish modules (VMODS)</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/Fenicio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fenicio/padawan"><b>Fenicio/padawan</b></a></td>
+<td><img src="https://github.com/Fenicio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fenicio/padawan"><b>Fenicio/padawan</b></a><br><sub>Stack overflow clone in meteor for academia</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/fernandoqueiroz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fernandoqueiroz/authentic"><b>fernandoqueiroz/authentic</b></a></td>
+<td><img src="https://github.com/fernandoqueiroz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fernandoqueiroz/authentic"><b>fernandoqueiroz/authentic</b></a><br><sub>Spring Boot OAuth 2.0 Microservice</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Java</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 49 entries were carried over from the previous dataset and are pending revalidation.
+- 43 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 09 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

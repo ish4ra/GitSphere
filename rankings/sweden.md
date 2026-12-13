@@ -486,15 +486,15 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/marmelroy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marmelroy/PhoneNumberKit"><b>marmelroy/PhoneNumberKit</b></a><br><sub>A Swift framework for parsing, formatting and validating international phone numbers. Inspired by Google&#39;s libphonenumb…</sub></td>
-<td align="right"><b>5,402</b></td>
-<td align="right">849</td>
+<td align="right"><b>5,404</b></td>
+<td align="right">848</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/heyman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyman/heynote"><b>heyman/heynote</b></a><br><sub>A dedicated scratchpad for power users</sub></td>
-<td align="right"><b>5,401</b></td>
-<td align="right">301</td>
+<td align="right"><b>5,402</b></td>
+<td align="right">302</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -675,7 +675,7 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/raiyanyahya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raiyanyahya/how-to-train-your-gpt"><b>raiyanyahya/how-to-train-your-gpt</b></a><br><sub>Build a modern LLM from scratch. Every line commented. Explained like we are five.</sub></td>
-<td align="right"><b>4,300</b></td>
+<td align="right"><b>4,303</b></td>
 <td align="right">519</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3,997 stars; 150 attributed candidates are tracked.
-- 126 multi-repository owners are queued for expansion.
+- 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

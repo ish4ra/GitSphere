@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **162** | 22 Nov 2026 | <a href="../../data/contributors/BF.json">JSON</a> |
+| 🟡 Provisional | **162** | 23 Nov 2026 | <a href="../../data/contributors/BF.json">JSON</a> |
 
 </div>
 
@@ -71,8 +71,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/sokevinjonas"><img src="https://avatars.githubusercontent.com/u/142751744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sokevinjonas"><b>SO Kevin Jonas Gningnabe</b></a><br><sub>&#64;sokevinjonas · 40 followers</sub></td>
-<td align="right"><b>1,429</b></td>
-<td align="right">1,382</td>
+<td align="right"><b>1,420</b></td>
+<td align="right">1,374</td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">13</td>
@@ -629,8 +629,8 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/Will-create"><img src="https://avatars.githubusercontent.com/u/58294883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Will-create"><b>Louis Bertson</b></a><br><sub>&#64;Will-create · 177 followers</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">65</td>
+<td align="right"><b>76</b></td>
+<td align="right">66</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1060,6 +1060,15 @@
 </tr>
 <tr>
 <td align="right">116</td>
+<td><a href="https://github.com/Dimanchecfa"><img src="https://avatars.githubusercontent.com/u/98207062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dimanchecfa"><b>Namountougou Dimanche</b></a><br><sub>&#64;Dimanchecfa · 26 followers</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">18</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">117</td>
 <td><a href="https://github.com/Shazam72"><img src="https://avatars.githubusercontent.com/u/49822437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shazam72"><b>Jean-Francois Zouba</b></a><br><sub>&#64;Shazam72 · 2 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">10</td>
@@ -1068,20 +1077,11 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">117</td>
+<td align="right">118</td>
 <td><a href="https://github.com/bsrodrigue"><img src="https://avatars.githubusercontent.com/u/50233108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bsrodrigue"><b>Badini Rachid Rodrigue</b></a><br><sub>&#64;bsrodrigue · 97 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">6</td>
 <td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/Dimanchecfa"><img src="https://avatars.githubusercontent.com/u/98207062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dimanchecfa"><b>Namountougou Dimanche</b></a><br><sub>&#64;Dimanchecfa · 26 followers</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">17</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1488,10 +1488,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 712 discovered developers (527 awaiting measurement).
+- **Measured:** 185 of 713 discovered developers (528 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 16 of 115 in round 1.
+- **Location discovery:** term 19 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

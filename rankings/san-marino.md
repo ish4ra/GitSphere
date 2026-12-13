@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/SM.json">JSON</a> |
 
-> **Not yet re-verified.** 87 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 85 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/damiandominella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damiandominella/ecgjs"><b>damiandominella/ecgjs</b></a></td>
+<td><img src="https://github.com/damiandominella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damiandominella/ecgjs"><b>damiandominella/ecgjs</b></a><br><sub>A simple js library to create ECG Graphs</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 103 attributed candidates are tracked.
-- 87 entries were carried over from the previous dataset and are pending revalidation.
+- 85 entries were carried over from the previous dataset and are pending revalidation.
 - 105 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

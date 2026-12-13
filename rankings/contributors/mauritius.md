@@ -331,7 +331,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/alx-m24"><img src="https://avatars.githubusercontent.com/u/156537084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alx-m24"><b>Alexandre Mohamudally</b></a><br><sub>&#64;alx-m24 · 5 followers</sub></td>
+<td><a href="https://github.com/alx-m24"><img src="https://avatars.githubusercontent.com/u/156537084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alx-m24"><b>Alexandre Mohamudally</b></a><br><sub>&#64;alx-m24 · 6 followers</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">224</td>
 <td align="right">7</td>
@@ -557,8 +557,8 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/thatstraw"><img src="https://avatars.githubusercontent.com/u/61482810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thatstraw"><b>Traw</b></a><br><sub>&#64;thatstraw · 589 followers</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">58</td>
+<td align="right"><b>78</b></td>
+<td align="right">56</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -592,15 +592,6 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/marclamberti"><img src="https://avatars.githubusercontent.com/u/6460539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marclamberti"><b>Marc Lamberti</b></a><br><sub>&#64;marclamberti · 632 followers</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">68</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/legenie1"><img src="https://avatars.githubusercontent.com/u/72471055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/legenie1"><b>Moffo Sergeo</b></a><br><sub>&#64;legenie1 · 22 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">58</td>
@@ -609,13 +600,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/kavishgr"><img src="https://avatars.githubusercontent.com/u/45298829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kavishgr"><b>Kavish Gour</b></a><br><sub>&#64;kavishgr · 48 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">55</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">5</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/marclamberti"><img src="https://avatars.githubusercontent.com/u/6460539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marclamberti"><b>Marc Lamberti</b></a><br><sub>&#64;marclamberti · 632 followers</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">65</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -1060,7 +1060,7 @@
 </tr>
 <tr>
 <td align="right">116</td>
-<td><a href="https://github.com/shaha-nah"><img src="https://avatars.githubusercontent.com/u/34187197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaha-nah"><b>Shahanah</b></a><br><sub>&#64;shaha-nah · 91 followers</sub></td>
+<td><a href="https://github.com/shaha-nah"><img src="https://avatars.githubusercontent.com/u/34187197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaha-nah"><b>Shahanah</b></a><br><sub>&#64;shaha-nah · 92 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td align="right">0</td>

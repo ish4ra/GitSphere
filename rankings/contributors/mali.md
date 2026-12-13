@@ -62,9 +62,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Abbv75"><img src="https://avatars.githubusercontent.com/u/69138625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abbv75"><b>Younouss Boré</b></a><br><sub>&#64;Abbv75 · 12 followers</sub></td>
-<td align="right"><b>558</b></td>
-<td align="right">469</td>
-<td align="right">74</td>
+<td align="right"><b>513</b></td>
+<td align="right">442</td>
+<td align="right">59</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -421,20 +421,20 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/abdelkane-dev"><img src="https://avatars.githubusercontent.com/u/231492417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelkane-dev"><b>Aken</b></a><br><sub>&#64;abdelkane-dev · 3 followers</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">56</td>
+<td align="right">1</td>
+<td align="right">3</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/Aboubacar-tech"><img src="https://avatars.githubusercontent.com/u/210151086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aboubacar-tech"><b>Bakary Camara</b></a><br><sub>&#64;Aboubacar-tech · 1 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">62</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/abdelkane-dev"><img src="https://avatars.githubusercontent.com/u/231492417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelkane-dev"><b>Aken</b></a><br><sub>&#64;abdelkane-dev · 3 followers</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">55</td>
-<td align="right">1</td>
-<td align="right">3</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -484,7 +484,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/Lex-corp-crypto"><img src="https://avatars.githubusercontent.com/u/201295366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lex-corp-crypto"><b>Amadou H TRAORE</b></a><br><sub>&#64;Lex-corp-crypto · 58 followers</sub></td>
+<td><a href="https://github.com/Lex-corp-crypto"><img src="https://avatars.githubusercontent.com/u/201295366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lex-corp-crypto"><b>Amadou H TRAORE</b></a><br><sub>&#64;Lex-corp-crypto · 59 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">39</td>
 <td align="right">1</td>

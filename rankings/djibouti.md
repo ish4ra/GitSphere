@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/DJ.json">JSON</a> |
 
-> **Not yet re-verified.** 97 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 94 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -62,7 +62,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/waafipay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waafipay/sdk-php"><b>waafipay/sdk-php</b></a></td>
 <td align="right"><b>3</b></td>
-<td align="right">7</td>
+<td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 97 entries were carried over from the previous dataset and are pending revalidation.
+- 94 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 22 of 37 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

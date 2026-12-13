@@ -170,8 +170,8 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Musbi8788"><img src="https://avatars.githubusercontent.com/u/187058040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Musbi8788"><b>Musa Jawo</b></a><br><sub>&#64;Musbi8788 · 41 followers</sub></td>
-<td align="right"><b>212</b></td>
-<td align="right">162</td>
+<td align="right"><b>210</b></td>
+<td align="right">161</td>
 <td align="right">32</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -233,9 +233,9 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/harunaabaldeh"><img src="https://avatars.githubusercontent.com/u/49987952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harunaabaldeh"><b>Haruna A Baldeh</b></a><br><sub>&#64;harunaabaldeh · 23 followers</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">102</td>
-<td align="right">23</td>
+<td align="right"><b>136</b></td>
+<td align="right">104</td>
+<td align="right">24</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/zahidchoudhury"><img src="https://avatars.githubusercontent.com/u/29434392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zahidchoudhury"><b>M Zahid Choudhury</b></a><br><sub>&#64;zahidchoudhury</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>155</b></td>
 <td align="right">13</td>
 <td><sub>Qatar</sub></td>
 </tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/ethanmorrot"><img src="https://avatars.githubusercontent.com/u/319941151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ethanmorrot"><b>Ahmed</b></a><br><sub>&#64;ethanmorrot</sub></td>
-<td align="right"><b>114</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">2</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/thm-msror"><img src="https://avatars.githubusercontent.com/u/91428847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thm-msror"><b>Tehreem Masroor</b></a><br><sub>&#64;thm-msror</sub></td>
-<td align="right"><b>103</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">25</td>
 <td><sub>Al-Rayyan, Qatar</sub></td>
 </tr>

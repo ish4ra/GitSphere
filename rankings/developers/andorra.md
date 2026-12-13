@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **498** | 05 Dec 2026 | <a href="../../data/developers/AD.json">JSON</a> |
+| 🟡 Provisional | **500** | 05 Dec 2026 | <a href="../../data/developers/AD.json">JSON</a> |
 
 </div>
 
@@ -3306,202 +3306,216 @@
 </tr>
 <tr>
 <td align="right">470</td>
+<td><a href="https://github.com/Oriol20051"><img src="https://avatars.githubusercontent.com/u/106106675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oriol20051"><b>Oriol Balestra Roman</b></a><br><sub>&#64;Oriol20051</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Pas de la Casa</sub></td>
+</tr>
+<tr>
+<td align="right">471</td>
 <td><a href="https://github.com/paniaguadrian"><img src="https://avatars.githubusercontent.com/u/80681965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paniaguadrian"><b>Adrian Paniagua</b></a><br><sub>&#64;paniaguadrian</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorre</sub></td>
 </tr>
 <tr>
-<td align="right">471</td>
+<td align="right">472</td>
 <td><a href="https://github.com/Prospef"><img src="https://avatars.githubusercontent.com/u/151372131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prospef"><b>Owen Kellogg</b></a><br><sub>&#64;Prospef</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">472</td>
+<td align="right">473</td>
 <td><a href="https://github.com/putogithub"><img src="https://avatars.githubusercontent.com/u/22996462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/putogithub"><b>Ninguna</b></a><br><sub>&#64;putogithub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">473</td>
+<td align="right">474</td>
 <td><a href="https://github.com/rbausili-intecom"><img src="https://avatars.githubusercontent.com/u/227799419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rbausili-intecom"><b>Ricard</b></a><br><sub>&#64;rbausili-intecom</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">474</td>
+<td align="right">475</td>
 <td><a href="https://github.com/RealSrYisuS"><img src="https://avatars.githubusercontent.com/u/76258234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RealSrYisuS"><b>Yisus.</b></a><br><sub>&#64;RealSrYisuS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">475</td>
+<td align="right">476</td>
 <td><a href="https://github.com/remintuu"><img src="https://avatars.githubusercontent.com/u/220876011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/remintuu"><b>remintuu</b></a><br><sub>&#64;remintuu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra, Carrer dels Barrers, 40, Санта Колома,…</sub></td>
 </tr>
 <tr>
-<td align="right">476</td>
+<td align="right">477</td>
 <td><a href="https://github.com/rl-soadco"><img src="https://avatars.githubusercontent.com/u/75838107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rl-soadco"><b>rl-soadco</b></a><br><sub>&#64;rl-soadco</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">477</td>
+<td align="right">478</td>
+<td><a href="https://github.com/roverve"><img src="https://avatars.githubusercontent.com/u/167072435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roverve"><b>RoberVe</b></a><br><sub>&#64;roverve</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Arinsal</sub></td>
+</tr>
+<tr>
+<td align="right">479</td>
 <td><a href="https://github.com/SamuelPimenta1988"><img src="https://avatars.githubusercontent.com/u/86826495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamuelPimenta1988"><b>Samuel Pimenta</b></a><br><sub>&#64;SamuelPimenta1988</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">478</td>
+<td align="right">480</td>
 <td><a href="https://github.com/santeloi-gerardsentis"><img src="https://avatars.githubusercontent.com/u/260630301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/santeloi-gerardsentis"><b>Gerard Sentís</b></a><br><sub>&#64;santeloi-gerardsentis</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">479</td>
+<td align="right">481</td>
 <td><a href="https://github.com/ShiroMakoo"><img src="https://avatars.githubusercontent.com/u/159023169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShiroMakoo"><b>Shiro Makoo</b></a><br><sub>&#64;ShiroMakoo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">480</td>
+<td align="right">482</td>
 <td><a href="https://github.com/soadco-developers"><img src="https://avatars.githubusercontent.com/u/80386152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soadco-developers"><b>SOADCO S.L.</b></a><br><sub>&#64;soadco-developers</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">481</td>
+<td align="right">483</td>
 <td><a href="https://github.com/spbm"><img src="https://avatars.githubusercontent.com/u/75979892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spbm"><b>Stanislav B.</b></a><br><sub>&#64;spbm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra la Vella</sub></td>
 </tr>
 <tr>
-<td align="right">482</td>
+<td align="right">484</td>
 <td><a href="https://github.com/suprimeeccc"><img src="https://avatars.githubusercontent.com/u/328159457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suprimeeccc"><b>Gabriel Hernandez</b></a><br><sub>&#64;suprimeeccc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">483</td>
+<td align="right">485</td>
 <td><a href="https://github.com/tabmagroup"><img src="https://avatars.githubusercontent.com/u/286360550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tabmagroup"><b>TABMA, S.A.</b></a><br><sub>&#64;tabmagroup</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">484</td>
+<td align="right">486</td>
 <td><a href="https://github.com/TeoriaDiagonal"><img src="https://avatars.githubusercontent.com/u/58988671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TeoriaDiagonal"><b>Teoria Diagonal</b></a><br><sub>&#64;TeoriaDiagonal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">485</td>
+<td align="right">487</td>
 <td><a href="https://github.com/the-segler"><img src="https://avatars.githubusercontent.com/u/28461708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-segler"><b>Michael Freitag</b></a><br><sub>&#64;the-segler</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">486</td>
+<td align="right">488</td>
 <td><a href="https://github.com/Ticand-dev"><img src="https://avatars.githubusercontent.com/u/122706406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ticand-dev"><b>Ticand</b></a><br><sub>&#64;Ticand-dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">487</td>
+<td align="right">489</td>
 <td><a href="https://github.com/TortillaVoladora"><img src="https://avatars.githubusercontent.com/u/338577126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TortillaVoladora"><b>TortillaVoladora</b></a><br><sub>&#64;TortillaVoladora</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">488</td>
+<td align="right">490</td>
 <td><a href="https://github.com/ValeriYukka"><img src="https://avatars.githubusercontent.com/u/134014333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ValeriYukka"><b>Valeri</b></a><br><sub>&#64;ValeriYukka</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">489</td>
+<td align="right">491</td>
 <td><a href="https://github.com/vicente-nieto"><img src="https://avatars.githubusercontent.com/u/132224827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vicente-nieto"><b>Vicente Nieto</b></a><br><sub>&#64;vicente-nieto</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">490</td>
+<td align="right">492</td>
 <td><a href="https://github.com/vicente86nr"><img src="https://avatars.githubusercontent.com/u/40067161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vicente86nr"><b>Vicente Nieto</b></a><br><sub>&#64;vicente86nr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">491</td>
+<td align="right">493</td>
 <td><a href="https://github.com/Viro-Major"><img src="https://avatars.githubusercontent.com/u/70526084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Viro-Major"><b>Viro Major</b></a><br><sub>&#64;Viro-Major</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>La Massana, Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">492</td>
+<td align="right">494</td>
 <td><a href="https://github.com/wisesam323"><img src="https://avatars.githubusercontent.com/u/121028997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wisesam323"><b>wisesam323</b></a><br><sub>&#64;wisesam323</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">493</td>
+<td align="right">495</td>
 <td><a href="https://github.com/Wouter-Montandor"><img src="https://avatars.githubusercontent.com/u/212529332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wouter-Montandor"><b>Wouter Meijboom</b></a><br><sub>&#64;Wouter-Montandor</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">494</td>
+<td align="right">496</td>
 <td><a href="https://github.com/wSycro"><img src="https://avatars.githubusercontent.com/u/178681752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wSycro"><b>Simon Sidorov</b></a><br><sub>&#64;wSycro</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra la Vella</sub></td>
 </tr>
 <tr>
-<td align="right">495</td>
+<td align="right">497</td>
 <td><a href="https://github.com/xboya1"><img src="https://avatars.githubusercontent.com/u/110185236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xboya1"><b>Xus Boya</b></a><br><sub>&#64;xboya1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">496</td>
+<td align="right">498</td>
 <td><a href="https://github.com/yanisitax"><img src="https://avatars.githubusercontent.com/u/233624697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yanisitax"><b>Yani</b></a><br><sub>&#64;yanisitax</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">497</td>
+<td align="right">499</td>
 <td><a href="https://github.com/ZennyFuuko"><img src="https://avatars.githubusercontent.com/u/150452301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZennyFuuko"><b>PowerIsEdible</b></a><br><sub>&#64;ZennyFuuko</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Andorra La Vella</sub></td>
 </tr>
 <tr>
-<td align="right">498</td>
+<td align="right">500</td>
 <td><a href="https://github.com/Zerodevpro"><img src="https://avatars.githubusercontent.com/u/82226897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zerodevpro"><b>Zero</b></a><br><sub>&#64;Zerodevpro</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -3515,8 +3529,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 498 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 17 of 23 in round 1.
+- Organizations are excluded. 500 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 20 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

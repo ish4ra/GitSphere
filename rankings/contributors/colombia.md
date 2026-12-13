@@ -14,23 +14,23 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **163** | 22 Nov 2026 | <a href="../../data/contributors/CO.json">JSON</a> |
+| 🟡 Provisional | **163** | 23 Nov 2026 | <a href="../../data/contributors/CO.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>23 Nov 2025</b> to <b>23 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/goanpeca"><img src="https://avatars.githubusercontent.com/u/3627835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goanpeca"><b>Gonzalo Peña-Castellanos</b></a><br><sub>&#64;goanpeca · 537 followers</sub></td>
-<td align="right"><b>4,900</b></td>
-<td align="right">2,290</td>
-<td align="right">1,325</td>
-<td align="right">73</td>
-<td align="right">1,110</td>
+<td><a href="https://github.com/goanpeca"><img src="https://avatars.githubusercontent.com/u/3627835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goanpeca"><b>Gonzalo Peña-Castellanos</b></a><br><sub>&#64;goanpeca · 536 followers</sub></td>
+<td align="right"><b>5,351</b></td>
+<td align="right">2,493</td>
+<td align="right">1,538</td>
+<td align="right">113</td>
+<td align="right">1,105</td>
 </tr>
 <tr>
 <td align="right">2</td>
@@ -241,9 +241,9 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/vanessamarely"><img src="https://avatars.githubusercontent.com/u/4331491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vanessamarely"><b>Vanessa Aristizabal</b></a><br><sub>&#64;vanessamarely · 770 followers</sub></td>
-<td align="right"><b>620</b></td>
-<td align="right">591</td>
+<td><a href="https://github.com/vanessamarely"><img src="https://avatars.githubusercontent.com/u/4331491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vanessamarely"><b>Vanessa Aristizabal</b></a><br><sub>&#64;vanessamarely · 769 followers</sub></td>
+<td align="right"><b>626</b></td>
+<td align="right">597</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -412,6 +412,15 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/forero"><img src="https://avatars.githubusercontent.com/u/1848618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/forero"><b>Jaime Forero-Romero</b></a><br><sub>&#64;forero · 466 followers</sub></td>
+<td align="right"><b>392</b></td>
+<td align="right">357</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/frayosorio"><img src="https://avatars.githubusercontent.com/u/67879242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frayosorio"><b>Fray Leon Osorio Rivera</b></a><br><sub>&#64;frayosorio · 103 followers</sub></td>
 <td align="right"><b>382</b></td>
 <td align="right">303</td>
@@ -420,8 +429,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
-<td><a href="https://github.com/jestrade"><img src="https://avatars.githubusercontent.com/u/84158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jestrade"><b>Jesus Estrada</b></a><br><sub>&#64;jestrade · 121 followers</sub></td>
+<td align="right">46</td>
+<td><a href="https://github.com/jestrade"><img src="https://avatars.githubusercontent.com/u/84158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jestrade"><b>Jesus Estrada</b></a><br><sub>&#64;jestrade · 122 followers</sub></td>
 <td align="right"><b>375</b></td>
 <td align="right">352</td>
 <td align="right">5</td>
@@ -429,22 +438,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/paladinescamila"><img src="https://avatars.githubusercontent.com/u/38636399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paladinescamila"><b>Camila Paladines</b></a><br><sub>&#64;paladinescamila · 412 followers</sub></td>
 <td align="right"><b>368</b></td>
 <td align="right">352</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/forero"><img src="https://avatars.githubusercontent.com/u/1848618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/forero"><b>Jaime Forero-Romero</b></a><br><sub>&#64;forero · 466 followers</sub></td>
-<td align="right"><b>366</b></td>
-<td align="right">334</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -601,7 +601,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/talcual"><img src="https://avatars.githubusercontent.com/u/1000677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/talcual"><b>Luis Toscano</b></a><br><sub>&#64;talcual · 111 followers</sub></td>
+<td><a href="https://github.com/talcual"><img src="https://avatars.githubusercontent.com/u/1000677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/talcual"><b>Luis Toscano</b></a><br><sub>&#64;talcual · 121 followers</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">177</td>
 <td align="right">3</td>
@@ -1497,7 +1497,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 184 of 978 discovered developers (794 awaiting measurement).
+- **Measured:** 184 of 986 discovered developers (802 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 119 in round 1.

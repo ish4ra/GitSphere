@@ -51,24 +51,24 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/RunPiBoss"><img src="https://avatars.githubusercontent.com/u/118056818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RunPiBoss"><b>RunPi老板🤴📈🚀🌕</b></a><br><sub>&#64;RunPiBoss</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">44</td>
+<td><sub>Dili, Timor-Leste</sub></td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/sergiojosevalente"><img src="https://avatars.githubusercontent.com/u/74915846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiojosevalente"><b>Sergio Jose Valente Da Cruz</b></a><br><sub>&#64;sergiojosevalente</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">31</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/codeferrel"><img src="https://avatars.githubusercontent.com/u/206855415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeferrel"><b>Noe Ferreira</b></a><br><sub>&#64;codeferrel</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">4</td>
 <td><sub>Timor-Leste</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/RunPiBoss"><img src="https://avatars.githubusercontent.com/u/118056818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RunPiBoss"><b>RunPi老板🤴📈🚀🌕</b></a><br><sub>&#64;RunPiBoss</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">44</td>
-<td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -751,73 +751,73 @@
 </tr>
 <tr>
 <td align="right">105</td>
+<td><a href="https://github.com/Rival130"><img src="https://avatars.githubusercontent.com/u/135525011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rival130"><b>Rivaldo Pedro Assis de Deus</b></a><br><sub>&#64;Rival130</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Timor-Leste, Dili, Dom-Aleixo, Delta III</sub></td>
+</tr>
+<tr>
+<td align="right">106</td>
 <td><a href="https://github.com/Samthreemakerek"><img src="https://avatars.githubusercontent.com/u/88631208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samthreemakerek"><b>Makerek</b></a><br><sub>&#64;Samthreemakerek</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>East Timor</sub></td>
 </tr>
 <tr>
-<td align="right">106</td>
+<td align="right">107</td>
 <td><a href="https://github.com/abraog"><img src="https://avatars.githubusercontent.com/u/166021912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abraog"><b>Abrao Glorito DC</b></a><br><sub>&#64;abraog</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><a href="https://github.com/AdrianoBlog038"><img src="https://avatars.githubusercontent.com/u/208500292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdrianoBlog038"><b>Adriano Elu</b></a><br><sub>&#64;AdrianoBlog038</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Dili,Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">108</td>
+<td align="right">109</td>
 <td><a href="https://github.com/antoniosarmento093-rgb"><img src="https://avatars.githubusercontent.com/u/270278293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antoniosarmento093-rgb"><b>Antonio Sarmento</b></a><br><sub>&#64;antoniosarmento093-rgb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Dili Timor Leste</sub></td>
 </tr>
 <tr>
-<td align="right">109</td>
+<td align="right">110</td>
 <td><a href="https://github.com/davidgomesdearaujo25"><img src="https://avatars.githubusercontent.com/u/43227963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidgomesdearaujo25"><b>David Gomes de Araujo</b></a><br><sub>&#64;davidgomesdearaujo25</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">110</td>
+<td align="right">111</td>
 <td><a href="https://github.com/giobelo"><img src="https://avatars.githubusercontent.com/u/40188923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giobelo"><b>Gio</b></a><br><sub>&#64;giobelo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><a href="https://github.com/horacioabilio"><img src="https://avatars.githubusercontent.com/u/24480349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/horacioabilio"><b>Horacio Abilio</b></a><br><sub>&#64;horacioabilio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><a href="https://github.com/joaocf87510"><img src="https://avatars.githubusercontent.com/u/115070649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joaocf87510"><b>Joao Correia Freitas</b></a><br><sub>&#64;joaocf87510</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><a href="https://github.com/mundosbarreto"><img src="https://avatars.githubusercontent.com/u/139066995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mundosbarreto"><b>mundosbarreto</b></a><br><sub>&#64;mundosbarreto</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Timor-Leste</sub></td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/Rival130"><img src="https://avatars.githubusercontent.com/u/135525011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rival130"><b>Rivaldo Pedro Assis de Deus</b></a><br><sub>&#64;Rival130</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Timor-Leste, Dili, Dom-Aleixo, Delta III</sub></td>
 </tr>
 <tr>
 <td align="right">115</td>

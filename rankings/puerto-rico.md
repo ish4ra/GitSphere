@@ -527,199 +527,199 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><img src="https://github.com/WalterInSH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WalterInSH/negotiation-skills"><b>WalterInSH/negotiation-skills</b></a><br><sub>谈判技巧 - 我的谈判学习笔记</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">22</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/ajy0127.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajy0127/grc_portfolio"><b>ajy0127/grc&#95;portfolio</b></a><br><sub>This GRC Portfolio Hub is my initiative to empower GRC professionals in showcasing their practical AWS GRC engineering…</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">39</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/abw333.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abw333/dominoes"><b>abw333/dominoes</b></a><br><sub>A Python library for the game of dominoes, with an accompanying CLI and AI players.</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">31</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/danysantiago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danysantiago/hilt-install-binding"><b>danysantiago/hilt-install-binding</b></a></td>
 <td align="right"><b>58</b></td>
 <td align="right">5</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/scar"><b>EsotericSoftware/scar</b></a><br><sub>Java-based utilities for building and packaging Java applications</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">6</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/rebelinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebelinux/Veeam.Diagrammer"><b>rebelinux/Veeam.Diagrammer</b></a> <sub>archived</sub><br><sub>Veeam Diagrammer: A #powershell module to automatically generate Veeam Backup &amp; Replication resource topology diagrams…</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">7</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/mattvv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattvv/angular-optimizely"><b>mattvv/angular-optimizely</b></a><br><sub>A/B Testing in Angular with Optmizely</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/doqmeat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doqmeat/doqmeat.com"><b>doqmeat/doqmeat.com</b></a><br><sub>repository of my personal website</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/oliuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliuz/teamwork"><b>oliuz/teamwork</b></a><br><sub>User to Team associations with invitation system for the Laravel Framework</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">10</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/powermate"><b>EsotericSoftware/powermate</b></a><br><sub>Control Windows volume using a Griffin PowerMate</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Jaxelr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jaxelr/VueSimpleTemplate"><b>Jaxelr/VueSimpleTemplate</b></a> <sub>archived</sub><br><sub>A minimal dotnet template for Vuejs 3.X using Single File Component.</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">6</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/spine-editor"><b>EsotericSoftware/spine-editor</b></a><br><sub>Issue tracking for the Spine editor.</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/spine-workshop"><b>EsotericSoftware/spine-workshop</b></a><br><sub>Files from a very, very old Spine coding workshop.</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">13</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/ChristianPerez34.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChristianPerez34/lifeline_crypto_tbot"><b>ChristianPerez34/lifeline&#95;crypto&#95;tbot</b></a><br><sub>Telegram crypto bot.</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/EnderOksam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EnderOksam/GSGW-Reader"><b>EnderOksam/GSGW-Reader</b></a><br><sub>Passion project for hosting and reading GSGW translations</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">28</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/emily883.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emily883/crafting-interpreter-es"><b>emily883/crafting-interpreter-es</b></a><br><sub>Libro Crafting Interpreter de Robert Nystrom traducido al español</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/rnegron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rnegron/dino-gb"><b>rnegron/dino-gb</b></a><br><sub>Game Boy port of Google Chrome&#39;s Dino browser game</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/oauth"><b>EsotericSoftware/oauth</b></a><br><sub>Making OAuth in Java dead simple</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/tcpserver"><b>EsotericSoftware/tcpserver</b></a><br><sub>Simple Java-based TCP server and client for passing strings</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">8</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/panchi64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panchi64/auto-ytdlp"><b>panchi64/auto-ytdlp</b></a><br><sub>Use yt-dlp to download videos from a list of URLs. It features a user-friendly TUI, multithreading capabilities, and va…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/DannyDesert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DannyDesert/XReal-Ultrawide"><b>DannyDesert/XReal-Ultrawide</b></a><br><sub>Free, open-source macOS menu bar app that creates a virtual ultrawide display for XReal Air AR glasses. No head trackin…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">6</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/demiban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/demiban/pulumi-localstack-lambda-example"><b>demiban/pulumi-localstack-lambda-example</b></a><br><sub>Example project for deploying aws serverless lambda to localstack with pulumi.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
+<td><img src="https://github.com/josean-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josean-dev/zmk-config"><b>josean-dev/zmk-config</b></a></td>
+<td align="right"><b>21</b></td>
+<td align="right">141</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/jonahoffline.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonahoffline/filepreviews-ruby"><b>jonahoffline/filepreviews-ruby</b></a><br><sub>Ruby gem and Command-Line App for Filepreviews.io</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">9</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/ElDominio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElDominio/CANforVAGME75"><b>ElDominio/CANforVAGME75</b></a><br><sub>CANBUS implementation for ME7.5 with Arduino Nano and MCP2515</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">7</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
+<td><img src="https://github.com/josean-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josean-dev/sveltekit-blog"><b>josean-dev/sveltekit-blog</b></a></td>
+<td align="right"><b>21</b></td>
+<td align="right">7</td>
+<td>Svelte</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/bombillazo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bombillazo/python-lambda-monorepo"><b>bombillazo/python-lambda-monorepo</b></a><br><sub>A microservice monorepo example project using AWS Lambdas and Python</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/fluorine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fluorine/ConlangWordGenerator"><b>fluorine/ConlangWordGenerator</b></a><br><sub>A statistical random words generator for constructed languages.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/dnsmadeeasy"><b>EsotericSoftware/dnsmadeeasy</b></a><br><sub>Dynamic DNS updater for DnsMadeEasy</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">7</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/agmm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agmm/standalone-rpi"><b>agmm/standalone-rpi</b></a><br><sub>Standard Notes standalone infrastructure for the Raspberry Pi</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">3</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/Nateclipse"><b>EsotericSoftware/Nateclipse</b></a><br><sub>Eclipse plugin for coding agents and other improvements</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">1</td>
-<td>Java</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 20 stars; 150 attributed candidates are tracked.
-- 149 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 21 stars; 150 attributed candidates are tracked.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

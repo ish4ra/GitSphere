@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/KP.json">JSON</a> |
 
-> **Not yet re-verified.** 70 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 62 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -228,21 +228,21 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/The-Red-Serpent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/The-Red-Serpent/Restricted-Shell-Escape-Cheatsheet"><b>The-Red-Serpent/Restricted-Shell-Escape-Cheatsheet</b></a><br><sub>Just a restricted-shell-escape-cheatsheet</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">3</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/aMiscreant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aMiscreant/OrangePi-Zero-3"><b>aMiscreant/OrangePi-Zero-3</b></a><br><sub>Orange Pi Zero 3, including peripherals like TFT screens, sensors, and other essential hardware. It provides a collecti…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">31</td>
-<td><img src="https://github.com/The-Red-Serpent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/The-Red-Serpent/Restricted-Shell-Escape-Cheatsheet"><b>The-Red-Serpent/Restricted-Shell-Escape-Cheatsheet</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">3</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">32</td>
-<td><img src="https://github.com/LessThread.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LessThread/tju-tcp"><b>LessThread/tju-tcp</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/LessThread.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LessThread/tju-tcp"><b>LessThread/tju-tcp</b></a> <sub>archived</sub><br><sub>天津大学计算机网络实践</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>C</td>
@@ -256,21 +256,21 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/4beep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4beep/MalwareDatabase"><b>4beep/MalwareDatabase</b></a></td>
+<td><img src="https://github.com/4beep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4beep/MalwareDatabase"><b>4beep/MalwareDatabase</b></a><br><sub>Made for Testing Purposes, Execute by your own risk!</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/flizarrq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flizarrq/troyan"><b>flizarrq/troyan</b></a></td>
+<td><img src="https://github.com/flizarrq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flizarrq/troyan"><b>flizarrq/troyan</b></a><br><sub>троян для шк</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/harhahrahrahr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harhahrahrahr/walter-client"><b>harhahrahrahr/walter-client</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/harhahrahrahr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harhahrahrahr/walter-client"><b>harhahrahrahr/walter-client</b></a> <sub>archived</sub><br><sub>A Discord client made ground-up using HTML, CSS, and the magic of JS.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -284,7 +284,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/mche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mche/Mojolicious-Plugin-RoutesAuthDBI"><b>mche/Mojolicious-Plugin-RoutesAuthDBI</b></a></td>
+<td><img src="https://github.com/mche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mche/Mojolicious-Plugin-RoutesAuthDBI"><b>mche/Mojolicious-Plugin-RoutesAuthDBI</b></a><br><sub>From DBI tables does generate app routes, make authentication and make restrict access (authorization) with roles/profi…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Perl</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 70 entries were carried over from the previous dataset and are pending revalidation.
+- 62 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

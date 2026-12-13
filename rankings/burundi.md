@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/BI.json">JSON</a> |
 
-> **Not yet re-verified.** 82 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 56 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -151,28 +151,28 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/unicefburundi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unicefburundi/ureport-project"><b>unicefburundi/ureport-project</b></a></td>
+<td><img src="https://github.com/unicefburundi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unicefburundi/ureport-project"><b>unicefburundi/ureport-project</b></a><br><sub>new ureport based on the latest rapidsms 0.15.0</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/XPTOOLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XPTOOLS/clawcode"><b>XPTOOLS/clawcode</b></a></td>
+<td><img src="https://github.com/XPTOOLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XPTOOLS/clawcode"><b>XPTOOLS/clawcode</b></a><br><sub>This is a clean-room rewrite of the leaked &quot;Claw Code&quot; for studying &quot;harness engineering&quot; — how AI coding assistants st…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/kubwacu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kubwacu/shule-student-app"><b>kubwacu/shule-student-app</b></a></td>
+<td><img src="https://github.com/kubwacu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kubwacu/shule-student-app"><b>kubwacu/shule-student-app</b></a><br><sub>A mobile application for university students to manage their academic life: view schedules, access course details and g…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/low-quality-pasta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/low-quality-pasta/neutron-nation-has-scammed-gaby"><b>low-quality-pasta/neutron-nation-has-scammed-gaby</b></a></td>
+<td><img src="https://github.com/low-quality-pasta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/low-quality-pasta/neutron-nation-has-scammed-gaby"><b>low-quality-pasta/neutron-nation-has-scammed-gaby</b></a><br><sub>Leak of neutron.gg pasted shit. Nation scam my friend Gaby for a menu since he cant code one himself. stupid paster</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>C++</td>
@@ -193,7 +193,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/IGICOCORO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IGICOCORO/Gestion-des-immobiliers"><b>IGICOCORO/Gestion-des-immobiliers</b></a></td>
+<td><img src="https://github.com/IGICOCORO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IGICOCORO/Gestion-des-immobiliers"><b>IGICOCORO/Gestion-des-immobiliers</b></a><br><sub>Gestion des Loyers des Bureaux dans un immeuble est une application servant à gérer les locations des Bureaux au sein d…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -228,49 +228,49 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/Advaxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Advaxe/bitdevsgtga2026"><b>Advaxe/bitdevsgtga2026</b></a></td>
+<td><img src="https://github.com/Advaxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Advaxe/bitdevsgtga2026"><b>Advaxe/bitdevsgtga2026</b></a><br><sub>This repo is for bitdevs gitega 2026 test codes</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/hakichris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hakichris/Space-Travelers-hub-Group-project"><b>hakichris/Space-Travelers-hub-Group-project</b></a></td>
+<td><img src="https://github.com/hakichris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hakichris/Space-Travelers-hub-Group-project"><b>hakichris/Space-Travelers-hub-Group-project</b></a><br><sub>In this project, we are building a space Travellers&#39;hub website build with react-redux. Users can manage rocket&#39;s reser…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/tertcoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tertcoder/tertcoder"><b>tertcoder/tertcoder</b></a></td>
+<td><img src="https://github.com/tertcoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tertcoder/tertcoder"><b>tertcoder/tertcoder</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/UbuhingaVizion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UbuhingaVizion/turabe_fluter"><b>UbuhingaVizion/turabe&#95;fluter</b></a></td>
+<td><img src="https://github.com/UbuhingaVizion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UbuhingaVizion/turabe_fluter"><b>UbuhingaVizion/turabe&#95;fluter</b></a><br><sub>Learning to develop flutter apps</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/allyelvis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allyelvis/AenzbiStudio"><b>allyelvis/AenzbiStudio</b></a></td>
+<td><img src="https://github.com/allyelvis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allyelvis/AenzbiStudio"><b>allyelvis/AenzbiStudio</b></a><br><sub>A powerful Cross platform IDE for Android,windows,and cloud platforms</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/angelokezimana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angelokezimana/spring-boot-angular-starter-kit"><b>angelokezimana/spring-boot-angular-starter-kit</b></a></td>
+<td><img src="https://github.com/angelokezimana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angelokezimana/spring-boot-angular-starter-kit"><b>angelokezimana/spring-boot-angular-starter-kit</b></a><br><sub>This repository provides a full-stack starter template for building modern web applications using Spring Boot (backend)…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/GDG-Bujumbura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GDG-Bujumbura/resources"><b>GDG-Bujumbura/resources</b></a></td>
+<td><img src="https://github.com/GDG-Bujumbura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GDG-Bujumbura/resources"><b>GDG-Bujumbura/resources</b></a><br><sub>Tech Resources</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -284,7 +284,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/JOSUEBYAMUNGU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JOSUEBYAMUNGU/school-project"><b>JOSUEBYAMUNGU/school-project</b></a></td>
+<td><img src="https://github.com/JOSUEBYAMUNGU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JOSUEBYAMUNGU/school-project"><b>JOSUEBYAMUNGU/school-project</b></a><br><sub>This projets is concern our school project</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -298,14 +298,14 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/Le-seul-1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Le-seul-1/GuardAI"><b>Le-seul-1/GuardAI</b></a></td>
+<td><img src="https://github.com/Leseul0-1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Leseul0-1/GuardAI"><b>Leseul0-1/GuardAI</b></a><br><sub>🛡️ AI-powered security analyzer for GitHub repos. Detects vulnerabilities using Groq AI. Django + Python. Get instant…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/MuhireMax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MuhireMax/tungana"><b>MuhireMax/tungana</b></a></td>
+<td><img src="https://github.com/MuhireMax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MuhireMax/tungana"><b>MuhireMax/tungana</b></a><br><sub>système intelligent pour la gestion légale et communautaire des plaintes locales</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
@@ -319,14 +319,14 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/SI-tech-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SI-tech-bit/SI-tech-bit"><b>SI-tech-bit/SI-tech-bit</b></a></td>
+<td><img src="https://github.com/SI-tech-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SI-tech-bit/SI-tech-bit"><b>SI-tech-bit/SI-tech-bit</b></a><br><sub>WISFLOSUniVerse&#95;Dev&#95;Team is the Products images repos of WISFLOSUniVerse a first hybrid platform and University in the…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/tnvk222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tnvk222/E-commerce-Java-Application"><b>tnvk222/E-commerce-Java-Application</b></a></td>
+<td><img src="https://github.com/tnvk222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tnvk222/E-commerce-Java-Application"><b>tnvk222/E-commerce-Java-Application</b></a><br><sub>It&#39;s an honor to introduce my first Java project, The console-based E-commerce application demonstrates core OOP princi…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 82 entries were carried over from the previous dataset and are pending revalidation.
+- 56 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

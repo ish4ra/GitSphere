@@ -88,21 +88,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/Kikobeats"><img src="https://avatars.githubusercontent.com/u/2096101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kikobeats"><b>Jose Francisco &#39;Kiko&#39; Verdú Gambín</b></a><br><sub>&#64;Kikobeats · 1,752 followers</sub></td>
+<td align="right"><b>8,605</b></td>
+<td align="right">6,367</td>
+<td align="right">2,104</td>
+<td align="right">33</td>
+<td align="right">82</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/vfarcic"><img src="https://avatars.githubusercontent.com/u/5716227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vfarcic"><b>Viktor Farcic</b></a><br><sub>&#64;vfarcic · 3,314 followers</sub></td>
 <td align="right"><b>8,332</b></td>
 <td align="right">5,589</td>
 <td align="right">1,379</td>
 <td align="right">157</td>
 <td align="right">1,174</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/Kikobeats"><img src="https://avatars.githubusercontent.com/u/2096101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kikobeats"><b>Jose Francisco &#39;Kiko&#39; Verdú Gambín</b></a><br><sub>&#64;Kikobeats · 1,752 followers</sub></td>
-<td align="right"><b>7,310</b></td>
-<td align="right">5,648</td>
-<td align="right">1,606</td>
-<td align="right">21</td>
-<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -1105,7 +1105,7 @@
 </tr>
 <tr>
 <td align="right">121</td>
-<td><a href="https://github.com/Serabe"><img src="https://avatars.githubusercontent.com/u/36221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Serabe"><b>Sergio Arbeo</b></a><br><sub>&#64;Serabe · 117 followers</sub></td>
+<td><a href="https://github.com/Serabe"><img src="https://avatars.githubusercontent.com/u/36221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Serabe"><b>Sergio Arbeo</b></a><br><sub>&#64;Serabe · 118 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">12</td>
 <td align="right">12</td>

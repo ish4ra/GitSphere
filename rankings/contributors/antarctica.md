@@ -106,21 +106,21 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/nvk"><img src="https://avatars.githubusercontent.com/u/797193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvk"><b>nvk</b></a><br><sub>&#64;nvk · 532 followers</sub></td>
-<td align="right"><b>1,096</b></td>
-<td align="right">961</td>
-<td align="right">85</td>
-<td align="right">14</td>
-<td align="right">7</td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/antedotee"><img src="https://avatars.githubusercontent.com/u/151192805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antedotee"><b>ky505</b></a><br><sub>&#64;antedotee · 17 followers</sub></td>
 <td align="right"><b>1,095</b></td>
 <td align="right">683</td>
 <td align="right">171</td>
 <td align="right">1</td>
 <td align="right">180</td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/nvk"><img src="https://avatars.githubusercontent.com/u/797193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvk"><b>nvk</b></a><br><sub>&#64;nvk · 532 followers</sub></td>
+<td align="right"><b>985</b></td>
+<td align="right">871</td>
+<td align="right">64</td>
+<td align="right">14</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -1371,7 +1371,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 188 of 420 discovered developers (232 awaiting measurement).
+- **Measured:** 188 of 556 discovered developers (368 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 14 in round 1.

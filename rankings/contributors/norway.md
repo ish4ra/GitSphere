@@ -1123,7 +1123,7 @@
 </tr>
 <tr>
 <td align="right">123</td>
-<td><a href="https://github.com/comradekingu"><img src="https://avatars.githubusercontent.com/u/13802408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/comradekingu"><b>Allan Nordhøy</b></a><br><sub>&#64;comradekingu · 431 followers</sub></td>
+<td><a href="https://github.com/comradekingu"><img src="https://avatars.githubusercontent.com/u/13802408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/comradekingu"><b>Allan Nordhøy</b></a><br><sub>&#64;comradekingu · 433 followers</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">64</td>
 <td align="right">0</td>

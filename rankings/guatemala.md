@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GT.json">JSON</a> |
 
-> **Not yet re-verified.** 48 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 42 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -389,21 +389,21 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/NeurAlch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NeurAlch/playground"><b>NeurAlch/playground</b></a></td>
+<td><img src="https://github.com/NeurAlch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NeurAlch/playground"><b>NeurAlch/playground</b></a><br><sub>Playground for data-structures, typescript, algorithms and more</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/mayracmg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mayracmg/HackerRank"><b>mayracmg/HackerRank</b></a></td>
+<td><img src="https://github.com/mayracmg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mayracmg/HackerRank"><b>mayracmg/HackerRank</b></a><br><sub>Mi solución a retos de HackerRank</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/SanchezCris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SanchezCris/SDR-Automatic-Speech-Recognition"><b>SanchezCris/SDR-Automatic-Speech-Recognition</b></a></td>
+<td><img src="https://github.com/SanchezCris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SanchezCris/SDR-Automatic-Speech-Recognition"><b>SanchezCris/SDR-Automatic-Speech-Recognition</b></a><br><sub>FM signal capturing system and voice recognition for the assistance of individuals with hearing impairments.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -417,14 +417,14 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/bryan967132.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryan967132/LFPA_1S2025_EjemplosDeClase"><b>bryan967132/LFPA&#95;1S2025&#95;EjemplosDeClase</b></a></td>
+<td><img src="https://github.com/bryan967132.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryan967132/LFPA_1S2025_EjemplosDeClase"><b>bryan967132/LFPA&#95;1S2025&#95;EjemplosDeClase</b></a><br><sub>Repositorio para los ejemplos prácticos del curso de Lenguajes Formales y de Programación del Primer Semestre 2025 de l…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/curindev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curindev/Cattus"><b>curindev/Cattus</b></a></td>
+<td><img src="https://github.com/curindev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curindev/Cattus"><b>curindev/Cattus</b></a><br><sub>Small sqlite3 visualizer</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 48 entries were carried over from the previous dataset and are pending revalidation.
+- 42 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

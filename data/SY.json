@@ -5,7 +5,7 @@
 "country": {"code":"SY","name":"Syria","slug":"syria"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":6,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":136,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":6,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":149,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":136,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOPz62BQ","name":"Agentic-Design-Patterns","nameWithOwner":"evoiz/Agentic-Design-Patterns","url":"https://github.com/evoiz/Agentic-Design-Patterns","description":null,"stars":4252,"forks":655,"primaryLanguage":"Jupyter Notebook","license":null,"createdAt":"2025-09-21T07:22:50Z","pushedAt":"2026-07-24T14:23:04Z","archived":false,"owner":{"login":"evoiz","name":"Elias Al-bittar","type":"User","url":"https://github.com/evoiz","location":"Homs, Syria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNjE3NTA1MDg=","name":"mkv-muxing-batch-gui","nameWithOwner":"yaser01/mkv-muxing-batch-gui","url":"https://github.com/yaser01/mkv-muxing-batch-gui","description":"App to muxing videos with audios/subtitles with so many options!","stars":667,"forks":46,"primaryLanguage":"Python","license":{"spdxId":"GPL-2.0"},"createdAt":"2021-04-26T12:57:26Z","pushedAt":"2024-01-17T09:20:10Z","archived":false,"owner":{"login":"yaser01","name":"Yasser Milato","type":"User","url":"https://github.com/yaser01","location":"Syria","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOMio4oQ","name":"book_store","nameWithOwner":"simabilony/book_store","url":"https://github.com/simabilony/book_store","description":null,"stars":7,"forks":0,"primaryLanguage":"PHP","license":null,"createdAt":"2024-08-12T19:38:55Z","pushedAt":"2024-09-13T16:44:01Z","archived":false,"owner":{"login":"simabilony","name":"Sima Bilony","type":"User","url":"https://github.com/simabilony","location":"Syria/Aleppo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyMDA0MjE1MTA=","name":"tafkit","nameWithOwner":"zaher/tafkit","url":"https://github.com/zaher/tafkit","description":"Tafkit, Arabic number to text, with good grammer apply","stars":6,"forks":1,"primaryLanguage":"Pascal","license":null,"createdAt":"2019-08-03T21:14:09Z","pushedAt":"2021-07-17T18:39:51Z","archived":false,"owner":{"login":"zaher","name":"Zaher Dirkey","type":"User","url":"https://github.com/zaher","location":"Damascus, Syria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "655dd68a5879d3e4",
-"updatedAt": "2026-12-13T05:12:14.652Z",
+"contentHash": "d27b5fb02e5cb7e7",
+"updatedAt": "2026-12-13T05:55:23.527Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T05:12:14.652Z"
+"generatedAt": "2026-12-13T05:55:23.527Z"
 }

@@ -212,24 +212,24 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/buyaka"><img src="https://avatars.githubusercontent.com/u/36476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buyaka"><b>buyaka</b></a><br><sub>&#64;buyaka</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">1,310</td>
+<td><sub>Mongolia</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/zolzaya"><img src="https://avatars.githubusercontent.com/u/115309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zolzaya"><b>Zolzaya Erdenebaatar</b></a><br><sub>&#64;zolzaya</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">45</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/suumiizxc"><img src="https://avatars.githubusercontent.com/u/26677566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suumiizxc"><b>Sumiyadorj Chinzorig</b></a><br><sub>&#64;suumiizxc</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">47</td>
 <td><sub>Ulaanbaatar Mongolia</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/buyaka"><img src="https://avatars.githubusercontent.com/u/36476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buyaka"><b>buyaka</b></a><br><sub>&#64;buyaka</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">1,310</td>
-<td><sub>Mongolia</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>

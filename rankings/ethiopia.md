@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/ET.json">JSON</a> |
 
-> **Not yet re-verified.** 13 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -445,283 +443,283 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/awesome-ethiopian-startup-guide"><b>frectonz/awesome-ethiopian-startup-guide</b></a> <sub>archived</sub><br><sub>Information for ethiopian startups</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">15</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/abela12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abela12/made-in-ethiopia"><b>abela12/made-in-ethiopia</b></a><br><sub>A collection of awesome projects created by Ethiopians that are accessible to everyone worldwide.</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">11</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/yonasleykun27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yonasleykun27/printf"><b>yonasleykun27/printf</b></a><br><sub>team project printf</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">68</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/TheSecondChance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheSecondChance/freeflow-llm"><b>TheSecondChance/freeflow-llm</b></a></td>
 <td align="right"><b>47</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/pg-when"><b>frectonz/pg-when</b></a><br><sub>Just say when.</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">2</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/rep.et"><b>frectonz/rep.et</b></a><br><sub>Know who your representative in HoPR is.</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/yeabnoah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yeabnoah/Linksy"><b>yeabnoah/Linksy</b></a><br><sub>Linksy : is an open-source bookmark and link manager that enables users to organize and manage their social media posts…</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">68</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/mek-ut-er-ya"><b>frectonz/mek-ut-er-ya</b></a><br><sub>A simple program for handling Ethiopian calendar dates.</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/electionwatch.et"><b>frectonz/electionwatch.et</b></a><br><sub>Data on Ethiopia’s 7th General Election.</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">1</td>
+<td>Astro</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/yonana-sahile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yonana-sahile/digital-camera"><b>yonana-sahile/digital-camera</b></a><br><sub>A full-stack web camera application built with React and Django. Features live video streaming, real-time image process…</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">71</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/audit.et"><b>frectonz/audit.et</b></a><br><sub>An independent civic project visualizing audit reports from Ethiopian state-owned enterprises.</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">2</td>
+<td>Astro</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/Dagic-zewdu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dagic-zewdu/random-string"><b>Dagic-zewdu/random-string</b></a><br><sub>This package will give random string based on the options provide</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">7</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Yonatankinfe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonatankinfe/ChatGPT2"><b>Yonatankinfe/ChatGPT2</b></a><br><sub>Welcome to our this repository showcasing the power of ChatGPT-2! In this project, we utilize the API access from Huggi…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">74</td>
 <td><img src="https://github.com/brookmg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brookmg/prisma2keystone"><b>brookmg/prisma2keystone</b></a><br><sub>A simple CLI to generate a starter schema for keystone-6 from a pre-existing prisma schema.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">75</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/parenv"><b>frectonz/parenv</b></a><br><sub>Environment variable parser with a clap style derive macro and elm style error reporting.</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/jabroni"><b>frectonz/jabroni</b></a><br><sub>Query your SQLite DB over WebSockets</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/fayda"><b>frectonz/fayda</b></a><br><sub>Better Auth plugin for Fayda.</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/telegram-export-analyzer"><b>frectonz/telegram-export-analyzer</b></a><br><sub>An analysis tool that shows you different analytics from data exported from telegram groups.</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/yordanos-bogale5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yordanos-bogale5/HealthHub-Backend"><b>yordanos-bogale5/HealthHub-Backend</b></a><br><sub>HealthHub connects patients with doctors, enabling online consultations, appointment scheduling, and access to medical…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Nathanage3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nathanage3/alx-low_level_programming"><b>Nathanage3/alx-low&#95;level&#95;programming</b></a><br><sub>basic for software engineers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">81</td>
 <td><img src="https://github.com/yofabr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yofabr/nocta"><b>yofabr/nocta</b></a><br><sub>A Go-based Unix GUI app for effortless local network management on your device.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">82</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/better-auth-fayda"><b>frectonz/better-auth-fayda</b></a> <sub>archived</sub><br><sub>Demo showing how to use better auth with Fayda.</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/Micky373.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Micky373/My_portfolio"><b>Micky373/My&#95;portfolio</b></a><br><sub>This is my portfolio website you can get all the information and my works from here.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">84</td>
 <td><img src="https://github.com/zacktam12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zacktam12/zacktam12"><b>zacktam12/zacktam12</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">85</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/better-go"><b>frectonz/better-go</b></a><br><sub>It&#39;s go but with try</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">0</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/lc3"><b>frectonz/lc3</b></a><br><sub>Observable LC3 Virtual Machine</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">0</td>
+<td>OCaml</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/kirubel-web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kirubel-web/alx-low_level_programming"><b>kirubel-web/alx-low&#95;level&#95;programming</b></a></td>
 <td align="right"><b>12</b></td>
 <td align="right">20</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">88</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/ordo"><b>frectonz/ordo</b></a><br><sub>Effortlessly set up and conduct ranked choice voting</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/kimem"><b>frectonz/kimem</b></a><br><sub>Safaricom Kimem MIFI Router CLI.</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/birr-forex-bot"><b>frectonz/birr-forex-bot</b></a><br><sub>A telegram bot that sends the current day&#39;s foreign exchange rates to its subscribers</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/DemisoDaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DemisoDaba/DemisoDaba.github.ioo"><b>DemisoDaba/DemisoDaba.github.ioo</b></a><br><sub>My Portfolio - Personal Website : This repository contains a version of SE Foundations portfolio, requested by Alx-Afri…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">92</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/stego"><b>frectonz/stego</b></a><br><sub>An implementation of a Steganography technique using LLMs.</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/Natnael-Yigzaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Natnael-Yigzaw/Todo-List"><b>Natnael-Yigzaw/Todo-List</b></a><br><sub>This is a simple to-do list application built with Flutter. It allows users to create tasks, set due dates, mark tasks…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">94</td>
 <td><img src="https://github.com/melaku2402.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melaku2402/Food-delivery-mern"><b>melaku2402/Food-delivery-mern</b></a><br><sub>A responsive full-stack (MERN) food delivery web application with user ordering, real-time cart handling, and an admini…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">95</td>
 <td><img src="https://github.com/bayisagit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bayisagit/bayisagit"><b>bayisagit/bayisagit</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">96</td>
 <td><img src="https://github.com/eyobiabebe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyobiabebe/new-portfolio"><b>eyobiabebe/new-portfolio</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">97</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/super-tic-tac-toe"><b>frectonz/super-tic-tac-toe</b></a><br><sub>Super Tic-Tac-Toe implemented in Elm</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">0</td>
+<td>Elm</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/watchbox"><b>frectonz/watchbox</b></a><br><sub>My personal program for watching movies and shows.</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">0</td>
+<td>OCaml</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/ezadin2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ezadin2/Group_19_cyber_Project"><b>ezadin2/Group&#95;19&#95;cyber&#95;Project</b></a><br><sub>🔐 Data Privacy Compliance Checker– AI-Powered Data Privacy Compliance Suite A modular cybersecurity toolkit by Group 1…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
-<td><img src="https://github.com/banadawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/banadawit/Family-Memories-Hub"><b>banadawit/Family-Memories-Hub</b></a><br><sub>A private online space to store, organize, and relive your family’s favorite moments.</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/nafargi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nafargi/Car-game"><b>nafargi/Car-game</b></a><br><sub>An interactive 3D car racing game built with the Three.js library. Features smooth controls, realistic animations, and…</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/TadesseAsrie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TadesseAsrie/student-register-telegram-bot"><b>TadesseAsrie/student-register-telegram-bot</b></a><br><sub>Student Registration Telegram Bot System is a modern full-stack application that enables students to register through T…</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/YosephSE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YosephSE/share-prompt"><b>YosephSE/share-prompt</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/tsi1221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsi1221/Fitihaber-Ethiopia_Law_Care"><b>tsi1221/Fitihaber-Ethiopia&#95;Law&#95;Care</b></a><br><sub>🔥 INSA Summer Camp 2025 - Group 9 Welcome to Group 9’s official repository for the INSA Summer Camp 2025! We’re a team…</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/Yidnekachew-cmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yidnekachew-cmd/Awesome-Books-With-ES6"><b>Yidnekachew-cmd/Awesome-Books-With-ES6</b></a><br><sub>📚 In the project, I build a basic HTML page with use of Javascript objects and arrays. I used event listeners and dyna…</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/gelftheshot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gelftheshot/inventory-management-app"><b>gelftheshot/inventory-management-app</b></a><br><sub>Photo-based inventory entry, AI-assisted categorization, and stock organization.</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/etabebe1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etabebe1/Smart-Contracts-for-Industries"><b>etabebe1/Smart-Contracts-for-Industries</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>Solidity</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/Olyadtemesgen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Olyadtemesgen/Automated_Attendance_System"><b>Olyadtemesgen/Automated&#95;Attendance&#95;System</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/codekarmainme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codekarmainme/KegebetaFoodDelivery"><b>codekarmainme/KegebetaFoodDelivery</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/eendale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eendale/React-weather-app"><b>eendale/React-weather-app</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/mohamedabdiahmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamedabdiahmed/HelloWorldApp"><b>mohamedabdiahmed/HelloWorldApp</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/lealemb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lealemb/30-Days-of-Code"><b>lealemb/30-Days-of-Code</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/BinaDev29.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BinaDev29/Student_course_feedBack"><b>BinaDev29/Student&#95;course&#95;feedBack</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/biruk1122.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/biruk1122/alx-higher_level_programming"><b>biruk1122/alx-higher&#95;level&#95;programming</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/Dreambig2015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dreambig2015/nigussie-elka"><b>Dreambig2015/nigussie-elka</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/getahunabr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/getahunabr/AI-Powered-personal-education-platform"><b>getahunabr/AI-Powered-personal-education-platform</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/ssolidarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssolidarity/solidarity"><b>ssolidarity/solidarity</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/abduadem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abduadem/alx-system_engineering-devops"><b>abduadem/alx-system&#95;engineering-devops</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/b0y-hunt403.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/b0y-hunt403/Habesha-AntiVirus-Software-"><b>b0y-hunt403/Habesha-AntiVirus-Software-</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Visual Basic .NET</td>
+<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/prime-portraits"><b>frectonz/prime-portraits</b></a><br><sub>A program that turns images into prime numbers.</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">1</td>
+<td>Rust</td>
 </tr>
 </tbody>
 </table>
@@ -731,9 +729,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 13 entries were carried over from the previous dataset and are pending revalidation.
-- 150 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

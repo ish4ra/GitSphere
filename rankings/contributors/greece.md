@@ -124,7 +124,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/sdroege"><img src="https://avatars.githubusercontent.com/u/301846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdroege"><b>Sebastian Dröge</b></a><br><sub>&#64;sdroege · 473 followers</sub></td>
+<td><a href="https://github.com/sdroege"><img src="https://avatars.githubusercontent.com/u/301846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdroege"><b>Sebastian Dröge</b></a><br><sub>&#64;sdroege · 474 followers</sub></td>
 <td align="right"><b>3,617</b></td>
 <td align="right">3,090</td>
 <td align="right">188</td>
@@ -187,21 +187,21 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/mandarini"><img src="https://avatars.githubusercontent.com/u/6603745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandarini"><b>Katerina Skroumpelou</b></a><br><sub>&#64;mandarini · 550 followers</sub></td>
-<td align="right"><b>2,377</b></td>
-<td align="right">950</td>
-<td align="right">574</td>
-<td align="right">821</td>
-<td align="right">5</td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/annakrystalli"><img src="https://avatars.githubusercontent.com/u/5583057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annakrystalli"><b>Anna Krystalli</b></a><br><sub>&#64;annakrystalli · 294 followers</sub></td>
 <td align="right"><b>2,343</b></td>
 <td align="right">1,477</td>
 <td align="right">346</td>
 <td align="right">142</td>
 <td align="right">368</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/mandarini"><img src="https://avatars.githubusercontent.com/u/6603745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandarini"><b>Katerina Skroumpelou</b></a><br><sub>&#64;mandarini · 549 followers</sub></td>
+<td align="right"><b>2,204</b></td>
+<td align="right">838</td>
+<td align="right">547</td>
+<td align="right">792</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -304,7 +304,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/ArjixWasTaken"><img src="https://avatars.githubusercontent.com/u/53124886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArjixWasTaken"><b>Angelos Bouklis</b></a><br><sub>&#64;ArjixWasTaken · 221 followers</sub></td>
+<td><a href="https://github.com/ArjixWasTaken"><img src="https://avatars.githubusercontent.com/u/53124886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArjixWasTaken"><b>Angelos Bouklis</b></a><br><sub>&#64;ArjixWasTaken · 220 followers</sub></td>
 <td align="right"><b>1,442</b></td>
 <td align="right">1,358</td>
 <td align="right">33</td>
@@ -997,21 +997,21 @@
 </tr>
 <tr>
 <td align="right">109</td>
-<td><a href="https://github.com/tsadimas"><img src="https://avatars.githubusercontent.com/u/5065982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsadimas"><b>Anargyros Tsadimas</b></a><br><sub>&#64;tsadimas · 118 followers</sub></td>
+<td><a href="https://github.com/EleftheriaBatsou"><img src="https://avatars.githubusercontent.com/u/17240273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EleftheriaBatsou"><b>Eleftheria Batsou</b></a><br><sub>&#64;EleftheriaBatsou · 816 followers</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">55</td>
+<td align="right">28</td>
+<td align="right">1</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">110</td>
+<td><a href="https://github.com/tsadimas"><img src="https://avatars.githubusercontent.com/u/5065982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsadimas"><b>Anargyros Tsadimas</b></a><br><sub>&#64;tsadimas · 117 followers</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">110</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/EleftheriaBatsou"><img src="https://avatars.githubusercontent.com/u/17240273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EleftheriaBatsou"><b>Eleftheria Batsou</b></a><br><sub>&#64;EleftheriaBatsou · 804 followers</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">53</td>
-<td align="right">26</td>
-<td align="right">1</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">111</td>
@@ -1461,7 +1461,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 173 of 1,002 discovered developers (829 awaiting measurement).
+- **Measured:** 173 of 1,006 discovered developers (833 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 149 in round 1.

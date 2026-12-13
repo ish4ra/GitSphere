@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/ML.json">JSON</a> |
 
-> **Not yet re-verified.** 89 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 62 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -95,189 +95,189 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/MFOF7310.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MFOF7310/archon-bot"><b>MFOF7310/archon-bot</b></a><br><sub>Feature-rich Discord bot from Bamako, Mali. 85+ commands, AI chat, economy, music, automod &amp; Telegram bridge. Built fro…</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/diarisdiakite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diarisdiakite/To-do-list"><b>diarisdiakite/To-do-list</b></a><br><sub>The To-do-list is a Single Page App that allows users to create lists of tasks in an online application to help them or…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/esch3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/esch3r/Matlab-Proj"><b>esch3r/Matlab-Proj</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">13</td>
-<td><img src="https://github.com/munjata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munjata/nqo-keyboard"><b>munjata/nqo-keyboard</b></a></td>
+<td align="right">14</td>
+<td><img src="https://github.com/munjata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munjata/nqo-keyboard"><b>munjata/nqo-keyboard</b></a><br><sub>NKO (nqo) Keyboard for Linux (Ubuntu)</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/Lex-corp-crypto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lex-corp-crypto/bambara-pos-tagging"><b>Lex-corp-crypto/bambara-pos-tagging</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/Sidaty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sidaty/mda_atelier_01"><b>Sidaty/mda&#95;atelier&#95;01</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">16</td>
-<td><img src="https://github.com/user0000111222sey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/user0000111222sey/Morse_translator-TERMUX"><b>user0000111222sey/Morse&#95;translator-TERMUX</b></a></td>
+<td align="right">17</td>
+<td><img src="https://github.com/user0000111222sey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/user0000111222sey/Morse_translator-TERMUX"><b>user0000111222sey/Morse&#95;translator-TERMUX</b></a><br><sub>Translate message into morse code and output via flashlight</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><img src="https://github.com/0xInDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xInDev/OpenASK"><b>0xInDev/OpenASK</b></a></td>
+<td align="right">18</td>
+<td><img src="https://github.com/0xInDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xInDev/OpenASK"><b>0xInDev/OpenASK</b></a><br><sub>OpenASK est une solution open-source pour créer et gérer des sondages, évaluations et enquêtes avec un backend solide e…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/BalloIbrahima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BalloIbrahima/tikODC"><b>BalloIbrahima/tikODC</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/Abbv75.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abbv75/younouss"><b>Abbv75/younouss</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/Barou93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Barou93/OumarMAURET_3_14032021"><b>Barou93/OumarMAURET&#95;3&#95;14032021</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><img src="https://github.com/Lonytech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lonytech/kounafoni-app"><b>Lonytech/kounafoni-app</b></a></td>
+<td align="right">22</td>
+<td><img src="https://github.com/Lonytech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lonytech/kounafoni-app"><b>Lonytech/kounafoni-app</b></a><br><sub>Mali local news summary web app</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">22</td>
-<td><img src="https://github.com/mohdiop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohdiop/finkup-rest-api"><b>mohdiop/finkup-rest-api</b></a></td>
+<td align="right">23</td>
+<td><img src="https://github.com/mohdiop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohdiop/finkup-rest-api"><b>mohdiop/finkup-rest-api</b></a><br><sub>FinkUp (RESTful API)</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">23</td>
-<td><img src="https://github.com/stidiovip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stidiovip/ng-contacts"><b>stidiovip/ng-contacts</b></a></td>
+<td align="right">24</td>
+<td><img src="https://github.com/SEPTA-DEV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEPTA-DEV/FlashForge"><b>SEPTA-DEV/FlashForge</b></a><br><sub>FlashForge is a fast, cross-platform desktop utility designed to flash ISO images, manage partitions, and download Linu…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">24</td>
-<td><img src="https://github.com/MFOF7310.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MFOF7310/archon-bot"><b>MFOF7310/archon-bot</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
+<td align="right">25</td>
+<td><img src="https://github.com/stidiovip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stidiovip/ng-contacts"><b>stidiovip/ng-contacts</b></a><br><sub>A simple contacts manager with Angular 2</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/MrSakine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrSakine/sorting_algorithms"><b>MrSakine/sorting&#95;algorithms</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">26</td>
-<td><img src="https://github.com/rgaudin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rgaudin/django-orangeapisms"><b>rgaudin/django-orangeapisms</b></a></td>
+<td align="right">27</td>
+<td><img src="https://github.com/rgaudin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rgaudin/django-orangeapisms"><b>rgaudin/django-orangeapisms</b></a><br><sub>Dead-easy Orange SMS API Interface for Django</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">27</td>
-<td><img src="https://github.com/aboubacarbane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aboubacarbane/Gestion_Ecole"><b>aboubacarbane/Gestion&#95;Ecole</b></a></td>
+<td align="right">28</td>
+<td><img src="https://github.com/aboubacarbane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aboubacarbane/Gestion_Ecole"><b>aboubacarbane/Gestion&#95;Ecole</b></a><br><sub>Ceci est une simple application de gestion d&#39;étudiants avec le système CRUD avec Laravel 10</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">28</td>
-<td><img src="https://github.com/alkaou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alkaou/localization_phone_with_python"><b>alkaou/localization&#95;phone&#95;with&#95;python</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">29</td>
-<td><img src="https://github.com/BinaryMaoGenius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BinaryMaoGenius/Bamatech"><b>BinaryMaoGenius/Bamatech</b></a></td>
+<td><img src="https://github.com/alkaou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alkaou/localization_phone_with_python"><b>alkaou/localization&#95;phone&#95;with&#95;python</b></a><br><sub>Localize a phone with phone number and python in earth.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/BinaryMaoGenius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BinaryMaoGenius/Bamatech"><b>BinaryMaoGenius/Bamatech</b></a><br><sub>un site au service du numerique malien</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/geekdjenika.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geekdjenika/infradashbord"><b>geekdjenika/infradashbord</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/kdiawara96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kdiawara96/gateWay"><b>kdiawara96/gateWay</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/lynn-eRP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lynn-eRP/cockpit_client"><b>lynn-eRP/cockpit&#95;client</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/Malamine-Diabira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Malamine-Diabira/bambaravoice2image"><b>Malamine-Diabira/bambaravoice2image</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">34</td>
-<td><img src="https://github.com/mosclang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mosclang/mosc"><b>mosclang/mosc</b></a></td>
+<td align="right">35</td>
+<td><img src="https://github.com/mosclang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mosclang/mosc"><b>mosclang/mosc</b></a><br><sub>Mosc is tiny programming language writen in C for bambara lang speakers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">35</td>
-<td><img src="https://github.com/SEPTA-DEV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEPTA-DEV/FlashForge"><b>SEPTA-DEV/FlashForge</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">36</td>
-<td><img src="https://github.com/sic-sic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sic-sic/spring-boot-rest-oracle"><b>sic-sic/spring-boot-rest-oracle</b></a></td>
+<td><img src="https://github.com/sic-sic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sic-sic/spring-boot-rest-oracle"><b>sic-sic/spring-boot-rest-oracle</b></a><br><sub>a Spring boot project with Oracle database</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/thltechnologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thltechnologies/cid-documentation"><b>thltechnologies/cid-documentation</b></a></td>
+<td><img src="https://github.com/thltechnologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thltechnologies/cid-documentation"><b>thltechnologies/cid-documentation</b></a><br><sub>Documentation de CID Core Banking</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 89 entries were carried over from the previous dataset and are pending revalidation.
+- 62 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 12 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

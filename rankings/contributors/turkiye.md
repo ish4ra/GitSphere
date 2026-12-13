@@ -169,7 +169,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/KHALEDNOAMAN"><img src="https://avatars.githubusercontent.com/u/81718367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KHALEDNOAMAN"><b>Khaled Noaman</b></a><br><sub>&#64;KHALEDNOAMAN · 115 followers</sub></td>
+<td><a href="https://github.com/KHALEDNOAMAN"><img src="https://avatars.githubusercontent.com/u/81718367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KHALEDNOAMAN"><b>Khaled Noaman</b></a><br><sub>&#64;KHALEDNOAMAN · 116 followers</sub></td>
 <td align="right"><b>2,108</b></td>
 <td align="right">1,806</td>
 <td align="right">182</td>
@@ -340,7 +340,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/90-008"><img src="https://avatars.githubusercontent.com/u/19897088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/90-008"><b>dawn</b></a><br><sub>&#64;90-008 · 118 followers</sub></td>
+<td><a href="https://github.com/90-008"><img src="https://avatars.githubusercontent.com/u/19897088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/90-008"><b>dawn</b></a><br><sub>&#64;90-008 · 120 followers</sub></td>
 <td align="right"><b>889</b></td>
 <td align="right">871</td>
 <td align="right">3</td>
@@ -349,7 +349,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/murataslan1"><img src="https://avatars.githubusercontent.com/u/78961478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/murataslan1"><b>Murat Aslan</b></a><br><sub>&#64;murataslan1 · 115 followers</sub></td>
+<td><a href="https://github.com/murataslan1"><img src="https://avatars.githubusercontent.com/u/78961478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/murataslan1"><b>Murat Aslan</b></a><br><sub>&#64;murataslan1 · 116 followers</sub></td>
 <td align="right"><b>803</b></td>
 <td align="right">520</td>
 <td align="right">189</td>
@@ -718,21 +718,21 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/onuratakan"><img src="https://avatars.githubusercontent.com/u/41792982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onuratakan"><b>Onur ULUSOY</b></a><br><sub>&#64;onuratakan · 467 followers</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">149</td>
-<td align="right">19</td>
-<td align="right">1</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/malibayram"><img src="https://avatars.githubusercontent.com/u/18294669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malibayram"><b>M. Ali Bayram</b></a><br><sub>&#64;malibayram · 698 followers</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">113</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">29</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><a href="https://github.com/onuratakan"><img src="https://avatars.githubusercontent.com/u/41792982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onuratakan"><b>Onur ULUSOY</b></a><br><sub>&#64;onuratakan · 467 followers</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">140</td>
+<td align="right">18</td>
+<td align="right">1</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1069,7 +1069,7 @@
 </tr>
 <tr>
 <td align="right">117</td>
-<td><a href="https://github.com/mjmk3"><img src="https://avatars.githubusercontent.com/u/117062638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjmk3"><b>Mohamad J. Makki</b></a><br><sub>&#64;mjmk3 · 121 followers</sub></td>
+<td><a href="https://github.com/mjmk3"><img src="https://avatars.githubusercontent.com/u/117062638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjmk3"><b>Mohamad J. Makki</b></a><br><sub>&#64;mjmk3 · 119 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1236,7 +1236,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 149 of 1,657 discovered developers (1,508 awaiting measurement).
+- **Measured:** 149 of 1,660 discovered developers (1,511 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 169 in round 2.

@@ -688,38 +688,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/xiaocong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiaocong/android-uiautomator-jsonrpcserver"><b>xiaocong/android-uiautomator-jsonrpcserver</b></a></td>
+<td align="right"><b>72</b></td>
+<td align="right">55</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/sasamil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sasamil/Quartic"><b>sasamil/Quartic</b></a><br><sub>Solving algebric equation of 4th order. Fast and efficient. C++ implementation.</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">12</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/colinvella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/colinvella/phaser-tilemap-plus"><b>colinvella/phaser-tilemap-plus</b></a><br><sub>Tilemap animations, physics, events and custom property enhancements for Tiled JSON map files</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/dfroberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dfroberg/cluster"><b>dfroberg/cluster</b></a><br><sub>Lab Cluster - Kubernetes (k3s) cluster managed by GitOps (Flux). Built on Proxmox using Terraform amd Ansible.</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">13</td>
 <td>HCL</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/drmenguin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drmenguin/minilang-interpreter"><b>drmenguin/minilang-interpreter</b></a><br><sub>Interpreter and Read-Eval-Print-Loop for a simple programming language called &quot;MiniLang&quot;, written in C++</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">12</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/novatechflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/novatechflow/bacnet-mqtt-gateway"><b>novatechflow/bacnet-mqtt-gateway</b></a><br><sub>Production-ready BACnet to MQTT gateway with REST API, web UI, bounded polling, writes, and observability.</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">33</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/xontab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xontab/chrome-virtual-keyboard"><b>xontab/chrome-virtual-keyboard</b></a><br><sub>Touch-friendly Virtual Keyboard for Chrome browser</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">69</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 65 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 67 stars; 150 attributed candidates are tracked.
 - 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

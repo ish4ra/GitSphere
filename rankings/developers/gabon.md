@@ -149,17 +149,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yusufibin"><b>Youssouf ⚜️</b></a><br><sub>&#64;Yusufibin</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">109</td>
+<td><sub>Gabon, Libreville</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/lmlouis"><img src="https://avatars.githubusercontent.com/u/80777092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmlouis"><b>WORA SOUAMY Louis Martin</b></a><br><sub>&#64;lmlouis</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">25</td>
 <td><sub>Libreville, Gabon</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yusufibin"><b>Youssouf ⚜️</b></a><br><sub>&#64;Yusufibin</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">109</td>
-<td><sub>Gabon, Libreville</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -282,38 +282,38 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/jealife"><img src="https://avatars.githubusercontent.com/u/83034287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jealife"><b>JEaLiFe</b></a><br><sub>&#64;jealife</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">105</td>
+<td><sub>Gabon</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/NGOUBADJAMBO-Richard"><img src="https://avatars.githubusercontent.com/u/158032337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NGOUBADJAMBO-Richard"><b>NGOUBADJAMBO Richard</b></a><br><sub>&#64;NGOUBADJAMBO-Richard</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">76</td>
 <td><sub>Gabon - Libreville</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/glennNTM"><img src="https://avatars.githubusercontent.com/u/183907649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glennNTM"><b>Glenn Ntoutoume</b></a><br><sub>&#64;glennNTM</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">32</td>
 <td><sub>Libreville - Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Coulon-H"><img src="https://avatars.githubusercontent.com/u/66695585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coulon-H"><b>ThyHost</b></a><br><sub>&#64;Coulon-H</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">25</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/laurelYama"><img src="https://avatars.githubusercontent.com/u/161228377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurelYama"><b>Laurel YAMA</b></a><br><sub>&#64;laurelYama</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">21</td>
 <td><sub>Libreville Gabon</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/jealife"><img src="https://avatars.githubusercontent.com/u/83034287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jealife"><b>JEaLiFe</b></a><br><sub>&#64;jealife</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">105</td>
-<td><sub>Gabon</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>

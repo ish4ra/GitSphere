@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **59** | 12 Dec 2026 | <a href="../data/VA.json">JSON</a> |
 
-> **Not yet re-verified.** 52 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 50 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -60,31 +60,31 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><img src="https://github.com/Ventexx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ventexx/vael"><b>Ventexx/vael</b></a><br><sub>A minimal set of applications for different single-purpose use cases.</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><img src="https://github.com/meereuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meereuk/NMConverter"><b>meereuk/NMConverter</b></a><br><sub>Normal Map Converter for Unity 5.xx</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><img src="https://github.com/0xSums.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xSums/SVB"><b>0xSums/SVB</b></a><br><sub>⚙️ Silverbullet Configs</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">8</td>
-<td><img src="https://github.com/canonlaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/canonlaw/what-year-is-it"><b>canonlaw/what-year-is-it</b></a></td>
-<td align="right"><b>4</b></td>
+<td align="right">9</td>
+<td><img src="https://github.com/canonlaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/canonlaw/what-year-is-it"><b>canonlaw/what-year-is-it</b></a><br><sub>Determines and displays the current Roman Catholic liturgical year on whatyear.is/it</sub></td>
+<td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><img src="https://github.com/Ventexx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ventexx/vael"><b>Ventexx/vael</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -445,7 +445,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 59 attributed candidates are tracked.
-- 52 entries were carried over from the previous dataset and are pending revalidation.
+- 50 entries were carried over from the previous dataset and are pending revalidation.
 - 74 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 10 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

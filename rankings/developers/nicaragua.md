@@ -93,17 +93,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/linuxmel27"><img src="https://avatars.githubusercontent.com/u/186744180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxmel27"><b>Melvin Pineda</b></a><br><sub>&#64;linuxmel27</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">0</td>
+<td><sub>Leon, Nicaragua</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/KICKFURY"><img src="https://avatars.githubusercontent.com/u/92235575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KICKFURY"><b>Byron José Guzmán Duarte</b></a><br><sub>&#64;KICKFURY</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">15</td>
 <td><sub>Matagalpa - Nicaragua</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/linuxmel27"><img src="https://avatars.githubusercontent.com/u/186744180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxmel27"><b>Melvin Pineda</b></a><br><sub>&#64;linuxmel27</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">0</td>
-<td><sub>Leon, Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/alexxandraSalazar"><img src="https://avatars.githubusercontent.com/u/138623509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexxandraSalazar"><b>Alexandra Salazar</b></a><br><sub>&#64;alexxandraSalazar</sub></td>
-<td align="right"><b>75</b></td>
+<td align="right"><b>76</b></td>
 <td align="right">27</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
@@ -1537,14 +1537,14 @@
 <td align="right">217</td>
 <td><a href="https://github.com/MaycollJaramillo01"><img src="https://avatars.githubusercontent.com/u/92221110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaycollJaramillo01"><b>Maycoll Jaramillo</b></a><br><sub>&#64;MaycollJaramillo01</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">117</td>
+<td align="right">121</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">218</td>
 <td><a href="https://github.com/hespinoza01"><img src="https://avatars.githubusercontent.com/u/24770635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hespinoza01"><b>Harold Espinoza</b></a><br><sub>&#64;hespinoza01</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">109</td>
+<td align="right">110</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
@@ -2032,14 +2032,14 @@
 </tr>
 <tr>
 <td align="right">288</td>
-<td><a href="https://github.com/KDCar15"><img src="https://avatars.githubusercontent.com/u/204416760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KDCar15"><b>Charly Aguirre</b></a><br><sub>&#64;KDCar15</sub></td>
+<td><a href="https://github.com/MathiusZamora"><img src="https://avatars.githubusercontent.com/u/135191420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MathiusZamora"><b>MathiusZamora</b></a><br><sub>&#64;MathiusZamora</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><sub>Managua - Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">289</td>
-<td><a href="https://github.com/MathiusZamora"><img src="https://avatars.githubusercontent.com/u/135191420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MathiusZamora"><b>MathiusZamora</b></a><br><sub>&#64;MathiusZamora</sub></td>
+<td><a href="https://github.com/KDCar15"><img src="https://avatars.githubusercontent.com/u/204416760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KDCar15"><b>Charly Aguirre</b></a><br><sub>&#64;KDCar15</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">30</td>
 <td><sub>Managua - Nicaragua</sub></td>

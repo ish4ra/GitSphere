@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **140** | 23 Nov 2026 | <a href="../../data/contributors/GB.json">JSON</a> |
+| 🟡 Provisional | **140** | 24 Nov 2026 | <a href="../../data/contributors/GB.json">JSON</a> |
 
 </div>
 
@@ -367,7 +367,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/domdomegg"><img src="https://avatars.githubusercontent.com/u/4953590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domdomegg"><b>adam jones</b></a><br><sub>&#64;domdomegg · 822 followers</sub></td>
+<td><a href="https://github.com/domdomegg"><img src="https://avatars.githubusercontent.com/u/4953590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domdomegg"><b>adam jones</b></a><br><sub>&#64;domdomegg · 824 followers</sub></td>
 <td align="right"><b>2,531</b></td>
 <td align="right">1,341</td>
 <td align="right">663</td>
@@ -781,7 +781,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/ianmiell"><img src="https://avatars.githubusercontent.com/u/7003341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianmiell"><b>Ian Miell</b></a><br><sub>&#64;ianmiell · 637 followers</sub></td>
+<td><a href="https://github.com/ianmiell"><img src="https://avatars.githubusercontent.com/u/7003341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianmiell"><b>Ian Miell</b></a><br><sub>&#64;ianmiell · 638 followers</sub></td>
 <td align="right"><b>475</b></td>
 <td align="right">284</td>
 <td align="right">66</td>
@@ -979,12 +979,12 @@
 </tr>
 <tr>
 <td align="right">107</td>
-<td><a href="https://github.com/EdwardBetts"><img src="https://avatars.githubusercontent.com/u/3818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdwardBetts"><b>Edward Betts</b></a><br><sub>&#64;EdwardBetts · 427 followers</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">89</td>
-<td align="right">21</td>
+<td><a href="https://github.com/EdwardBetts"><img src="https://avatars.githubusercontent.com/u/3818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdwardBetts"><b>Edward Betts</b></a><br><sub>&#64;EdwardBetts · 428 followers</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">85</td>
+<td align="right">16</td>
 <td align="right">0</td>
-<td align="right">11</td>
+<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">108</td>
@@ -1069,7 +1069,7 @@
 </tr>
 <tr>
 <td align="right">117</td>
-<td><a href="https://github.com/johnnwanosike1"><img src="https://avatars.githubusercontent.com/u/6184722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnnwanosike1"><b>John Ifeanyi Nwanosike</b></a><br><sub>&#64;johnnwanosike1 · 117 followers</sub></td>
+<td><a href="https://github.com/johnnwanosike1"><img src="https://avatars.githubusercontent.com/u/6184722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnnwanosike1"><b>John Ifeanyi Nwanosike</b></a><br><sub>&#64;johnnwanosike1 · 119 followers</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">32</td>
 <td align="right">0</td>
@@ -1290,7 +1290,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 1,929 discovered developers (1,784 awaiting measurement).
+- **Measured:** 145 of 1,932 discovered developers (1,787 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 192 in round 1.

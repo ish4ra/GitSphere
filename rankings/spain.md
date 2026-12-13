@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/antoniolg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antoniolg/androidmvp"><b>antoniolg/androidmvp</b></a> <sub>archived</sub><br><sub>MVP Android Example</sub></td>
-<td align="right"><b>5,887</b></td>
+<td align="right"><b>5,886</b></td>
 <td align="right">1,546</td>
 <td>Java</td>
 </tr>
@@ -382,7 +382,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/gibsjose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gibsjose/cpp-cheat-sheet"><b>gibsjose/cpp-cheat-sheet</b></a><br><sub>C++ Syntax, Data Structures, and Algorithms Cheat Sheet</sub></td>
 <td align="right"><b>5,310</b></td>
-<td align="right">1,456</td>
+<td align="right">1,455</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -395,14 +395,14 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/davidarroyo1234.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidarroyo1234/InstagramUnfollowers"><b>davidarroyo1234/InstagramUnfollowers</b></a><br><sub>Check if people follows you back on Instagram.</sub></td>
-<td align="right"><b>5,123</b></td>
+<td align="right"><b>5,124</b></td>
 <td align="right">463</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/gusmanb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gusmanb/logicanalyzer"><b>gusmanb/logicanalyzer</b></a><br><sub>24 channel, 100Msps logic analyzer hardware and software</sub></td>
-<td align="right"><b>5,113</b></td>
+<td align="right"><b>5,114</b></td>
 <td align="right">564</td>
 <td>Python</td>
 </tr>
@@ -584,7 +584,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/wesammustafa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wesammustafa/Claude-Code-Quest"><b>wesammustafa/Claude-Code-Quest</b></a><br><sub>Claude Code guide in three levels, Beginner to Advanced: hands-on lessons with checked exercises, every volatile fact c…</sub></td>
-<td align="right"><b>3,774</b></td>
+<td align="right"><b>3,775</b></td>
 <td align="right">424</td>
 <td>JavaScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3,201 stars; 150 attributed candidates are tracked.
-- 129 multi-repository owners are queued for expansion.
+- 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

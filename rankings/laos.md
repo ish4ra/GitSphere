@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LA.json">JSON</a> |
 
-> **Not yet re-verified.** 86 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 80 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -123,28 +123,28 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/Dan16ssd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dan16ssd/deployguard"><b>Dan16ssd/deployguard</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><img src="https://github.com/frankxayachack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frankxayachack/strapi-mysql-docker"><b>frankxayachack/strapi-mysql-docker</b></a></td>
+<td><img src="https://github.com/frankxayachack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frankxayachack/strapi-mysql-docker"><b>frankxayachack/strapi-mysql-docker</b></a><br><sub>Strapi+MySQL+PhpMyAdmin Container</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><img src="https://github.com/BounkhongDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BounkhongDev/go-generator"><b>BounkhongDev/go-generator</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
+<td align="right">17</td>
+<td><img src="https://github.com/Dan16ssd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dan16ssd/deployguard"><b>Dan16ssd/deployguard</b></a><br><sub>🛡️ Multi-agent CI/CD security gate — five specialist AI agents review every PR together and block vulnerable code befo…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">18</td>
-<td><img src="https://github.com/drquackky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drquackky/global-amr-burden-analysis"><b>drquackky/global-amr-burden-analysis</b></a></td>
+<td><img src="https://github.com/drquackky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drquackky/global-amr-burden-analysis"><b>drquackky/global-amr-burden-analysis</b></a><br><sub>Analysis of global antimicrobial resistance burden using WHO priority pathogens and Global Burden of Disease data acros…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>R</td>
@@ -158,7 +158,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/PitiDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PitiDev/lek-det"><b>PitiDev/lek-det</b></a></td>
+<td><img src="https://github.com/PitiDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PitiDev/lek-det"><b>PitiDev/lek-det</b></a><br><sub>Mobile App Lek-det</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 86 entries were carried over from the previous dataset and are pending revalidation.
+- 80 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

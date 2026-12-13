@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LY.json">JSON</a> |
 
-> **Not yet re-verified.** 4 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -669,7 +667,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/Omar25Muhammad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Omar25Muhammad/frappe_omar_utils"><b>Omar25Muhammad/frappe&#95;omar&#95;utils</b></a></td>
+<td><img src="https://github.com/Omar25Muhammad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Omar25Muhammad/frappe_omar_utils"><b>Omar25Muhammad/frappe&#95;omar&#95;utils</b></a><br><sub>Scripts to speed, automate, and ease working with Frappe/ERPNext</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
@@ -683,45 +681,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/ZerroDevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZerroDevs/AgentsHub"><b>ZerroDevs/AgentsHub</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><img src="https://github.com/Abdullah-Arab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdullah-Arab/flutter_starter"><b>Abdullah-Arab/flutter&#95;starter</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/AlgeRiany01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlgeRiany01/libyan-guard"><b>AlgeRiany01/libyan-guard</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Benjaber-98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Benjaber-98/laravel-https"><b>Benjaber-98/laravel-https</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/boomeradhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boomeradhd/Dropdowns"><b>boomeradhd/Dropdowns</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ebrahimmansur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ebrahimmansur/contribution-design-pattern"><b>ebrahimmansur/contribution-design-pattern</b></a><br><sub>A design solution to deal with decoupling features from entry-points component like app-bar, sidebar and bottom-navigat…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C++</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/elforgaani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elforgaani/wallet_app_flutter_ui"><b>elforgaani/wallet&#95;app&#95;flutter&#95;ui</b></a><br><sub>Wallet App UI built using Flutter</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>Dart</td>
 </tr>
 </tbody>
 </table>
@@ -731,8 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
-- 4 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 4 stars; 148 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

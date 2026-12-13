@@ -178,6 +178,15 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/Jiiks"><img src="https://avatars.githubusercontent.com/u/1470024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jiiks"><b>Alexei Stukov</b></a><br><sub>&#64;Jiiks · 295 followers</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">41</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/grottski"><img src="https://avatars.githubusercontent.com/u/198843879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grottski"><b>grottski</b></a><br><sub>&#64;grottski · 0 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">36</td>
@@ -186,7 +195,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/FurosImage"><img src="https://avatars.githubusercontent.com/u/200148835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FurosImage"><b>Marc Fussing Rosbach</b></a><br><sub>&#64;FurosImage · 0 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">31</td>
@@ -195,7 +204,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/larpSTATGL"><img src="https://avatars.githubusercontent.com/u/14994906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larpSTATGL"><b>Lars Pedersen</b></a><br><sub>&#64;larpSTATGL · 12 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">19</td>
@@ -204,7 +213,7 @@
 <td align="right">14</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/MiniScoob"><img src="https://avatars.githubusercontent.com/u/55055972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiniScoob"><b>Brede Jørgensen</b></a><br><sub>&#64;MiniScoob · 0 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">15</td>
@@ -213,7 +222,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/Lamtipul"><img src="https://avatars.githubusercontent.com/u/196826531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lamtipul"><b>Lâm</b></a><br><sub>&#64;Lamtipul · 1 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">26</td>
@@ -222,7 +231,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/AllanFinnich"><img src="https://avatars.githubusercontent.com/u/10040553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AllanFinnich"><b>Allan Finnich</b></a><br><sub>&#64;AllanFinnich · 2 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">20</td>
@@ -231,7 +240,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/johandavidsen"><img src="https://avatars.githubusercontent.com/u/3659677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johandavidsen"><b>Jóhan Dam-Davidsen</b></a><br><sub>&#64;johandavidsen · 24 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">17</td>
@@ -240,7 +249,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/dumbestdevalive"><img src="https://avatars.githubusercontent.com/u/261345936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dumbestdevalive"><b>Dumb Dumb</b></a><br><sub>&#64;dumbestdevalive · 0 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">12</td>
@@ -249,20 +258,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/lupiic"><img src="https://avatars.githubusercontent.com/u/113922521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lupiic"><b>Takayuki Horikawa</b></a><br><sub>&#64;lupiic · 1 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/Jiiks"><img src="https://avatars.githubusercontent.com/u/1470024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jiiks"><b>Alexei Stukov</b></a><br><sub>&#64;Jiiks · 295 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">5</td>
-<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

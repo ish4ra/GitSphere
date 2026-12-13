@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/IM.json">JSON</a> |
 
-> **Not yet re-verified.** 59 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 43 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -291,112 +291,112 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/umicom-foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umicom-foundation/Bits2Banking"><b>umicom-foundation/Bits2Banking</b></a><br><sub>An open book project teaching computing from bits to banking — operating systems, programming, databases, networking, s…</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">2</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/shaneom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shaneom/sln-opener"><b>shaneom/sln-opener</b></a><br><sub>A simple command line tool for opening visual studio solutions.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">40</td>
-<td><img src="https://github.com/craigiswayne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craigiswayne/prototype"><b>craigiswayne/prototype</b></a></td>
+<td align="right">41</td>
+<td><img src="https://github.com/craigiswayne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craigiswayne/prototype"><b>craigiswayne/prototype</b></a><br><sub>real time front end tool</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
-<td><img src="https://github.com/umicom-foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umicom-foundation/Bits2Banking"><b>umicom-foundation/Bits2Banking</b></a></td>
+<td align="right">42</td>
+<td><img src="https://github.com/coylemichael.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coylemichael/drift"><b>coylemichael/drift</b></a><br><sub>Drift is a lightweight context engineering system for maintaining continuity across agent sessions.</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td>Python</td>
+<td align="right">0</td>
+<td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/jonnyirwin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonnyirwin/zmk-config"><b>jonnyirwin/zmk-config</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">43</td>
-<td><img src="https://github.com/Manx-forge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manx-forge/manx-forge.github.io"><b>Manx-forge/manx-forge.github.io</b></a></td>
+<td align="right">44</td>
+<td><img src="https://github.com/Manx-forge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manx-forge/manx-forge.github.io"><b>Manx-forge/manx-forge.github.io</b></a><br><sub>A collection of computer-readable digital resources for the Manx language.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><img src="https://github.com/lukawarren.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukawarren/Lorien-Legacies"><b>lukawarren/Lorien-Legacies</b></a> <sub>archived</sub></td>
+<td align="right">45</td>
+<td><img src="https://github.com/lukawarren.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukawarren/Lorien-Legacies"><b>lukawarren/Lorien-Legacies</b></a> <sub>archived</sub><br><sub>A Minecraft mod that seeks to recreate Lorien Legacies</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">45</td>
-<td><img src="https://github.com/NiallMKelly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NiallMKelly/URL-Shortener-Laravel4"><b>NiallMKelly/URL-Shortener-Laravel4</b></a></td>
+<td align="right">46</td>
+<td><img src="https://github.com/NiallMKelly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NiallMKelly/URL-Shortener-Laravel4"><b>NiallMKelly/URL-Shortener-Laravel4</b></a><br><sub>Basic URL Shortener built with Laravel 4</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/recone83.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/recone83/BloodMuUI"><b>recone83/BloodMuUI</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/andykwoods.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andykwoods/FragmentUtil"><b>andykwoods/FragmentUtil</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">48</td>
-<td><img src="https://github.com/antcooper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antcooper/nl2li"><b>antcooper/nl2li</b></a></td>
+<td align="right">49</td>
+<td><img src="https://github.com/antcooper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antcooper/nl2li"><b>antcooper/nl2li</b></a><br><sub>Craft CMS Twig filter for newline to list item</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/baroflix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baroflix/baroflix.github.io"><b>baroflix/baroflix.github.io</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
-<td><img src="https://github.com/Cam-Wheeler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cam-Wheeler/K8s_Tutorial"><b>Cam-Wheeler/K8s&#95;Tutorial</b></a></td>
+<td align="right">51</td>
+<td><img src="https://github.com/Cam-Wheeler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cam-Wheeler/K8s_Tutorial"><b>Cam-Wheeler/K8s&#95;Tutorial</b></a><br><sub>Guide for AI4BI CDT running ML jobs on EIDF</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/casinocoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casinocoin/assets"><b>casinocoin/assets</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
-<td><img src="https://github.com/coylemichael.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coylemichael/drift"><b>coylemichael/drift</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">53</td>
-<td><img src="https://github.com/dominichubble.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dominichubble/investor-sentiment-dashboard"><b>dominichubble/investor-sentiment-dashboard</b></a></td>
+<td><img src="https://github.com/dominichubble.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dominichubble/investor-sentiment-dashboard"><b>dominichubble/investor-sentiment-dashboard</b></a><br><sub>A Final Year Project using NLP and time-series analysis to collect data from Reddit, Twitter/X, and financial news. App…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/Gwiilo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gwiilo/CrocodilesSuck"><b>Gwiilo/CrocodilesSuck</b></a></td>
+<td><img src="https://github.com/Gwiilo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gwiilo/CrocodilesSuck"><b>Gwiilo/CrocodilesSuck</b></a><br><sub>CROCODILES SUCK</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>CSS</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 59 entries were carried over from the previous dataset and are pending revalidation.
+- 43 entries were carried over from the previous dataset and are pending revalidation.
 - 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

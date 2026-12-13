@@ -331,16 +331,16 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/nainglinaung"><img src="https://avatars.githubusercontent.com/u/914416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nainglinaung"><b>Naing Lin Aung</b></a><br><sub>&#64;nainglinaung</sub></td>
+<td><a href="https://github.com/BrillianceOsprey"><img src="https://avatars.githubusercontent.com/u/56672040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrillianceOsprey"><b>Brilliance Osprey(MyatSoe)</b></a><br><sub>&#64;BrillianceOsprey</sub></td>
 <td align="right"><b>120</b></td>
-<td align="right">74</td>
+<td align="right">116</td>
 <td><sub>Yangon</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/BrillianceOsprey"><img src="https://avatars.githubusercontent.com/u/56672040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrillianceOsprey"><b>Brilliance Osprey(MyatSoe)</b></a><br><sub>&#64;BrillianceOsprey</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">116</td>
+<td><a href="https://github.com/nainglinaung"><img src="https://avatars.githubusercontent.com/u/914416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nainglinaung"><b>Naing Lin Aung</b></a><br><sub>&#64;nainglinaung</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">74</td>
 <td><sub>Yangon</sub></td>
 </tr>
 <tr>

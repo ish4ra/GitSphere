@@ -70,7 +70,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/shiliaiwei"><img src="https://avatars.githubusercontent.com/u/70220432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shiliaiwei"><b>史力爱卫</b></a><br><sub>&#64;shiliaiwei · 58 followers</sub></td>
+<td><a href="https://github.com/shiliaiwei"><img src="https://avatars.githubusercontent.com/u/70220432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shiliaiwei"><b>史力爱卫</b></a><br><sub>&#64;shiliaiwei · 60 followers</sub></td>
 <td align="right"><b>2,133</b></td>
 <td align="right">2,064</td>
 <td align="right">35</td>
@@ -97,7 +97,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/RaksaOC"><img src="https://avatars.githubusercontent.com/u/123465277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaksaOC"><b>Chanraksa Ory</b></a><br><sub>&#64;RaksaOC · 58 followers</sub></td>
+<td><a href="https://github.com/RaksaOC"><img src="https://avatars.githubusercontent.com/u/123465277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaksaOC"><b>Chanraksa Ory</b></a><br><sub>&#64;RaksaOC · 59 followers</sub></td>
 <td align="right"><b>1,132</b></td>
 <td align="right">951</td>
 <td align="right">163</td>
@@ -197,11 +197,11 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/seanghay"><img src="https://avatars.githubusercontent.com/u/15277233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seanghay"><b>Seanghay Yath</b></a><br><sub>&#64;seanghay · 411 followers</sub></td>
-<td align="right"><b>515</b></td>
-<td align="right">475</td>
+<td align="right"><b>575</b></td>
+<td align="right">534</td>
 <td align="right">14</td>
 <td align="right">7</td>
-<td align="right">4</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -259,7 +259,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/petsereypanha"><img src="https://avatars.githubusercontent.com/u/104156851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petsereypanha"><b>SEREYPANHA</b></a><br><sub>&#64;petsereypanha · 62 followers</sub></td>
+<td><a href="https://github.com/petsereypanha"><img src="https://avatars.githubusercontent.com/u/104156851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petsereypanha"><b>SEREYPANHA</b></a><br><sub>&#64;petsereypanha · 63 followers</sub></td>
 <td align="right"><b>360</b></td>
 <td align="right">295</td>
 <td align="right">57</td>
@@ -1096,7 +1096,7 @@
 </tr>
 <tr>
 <td align="right">120</td>
-<td><a href="https://github.com/thavorac"><img src="https://avatars.githubusercontent.com/u/670387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thavorac"><b>Thavorac</b></a><br><sub>&#64;thavorac · 73 followers</sub></td>
+<td><a href="https://github.com/thavorac"><img src="https://avatars.githubusercontent.com/u/670387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thavorac"><b>Thavorac</b></a><br><sub>&#64;thavorac · 72 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
@@ -1326,7 +1326,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 435 discovered developers (250 awaiting measurement).
+- **Measured:** 185 of 436 discovered developers (251 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 174 in round 2.

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/SL.json">JSON</a> |
 
-> **Not yet re-verified.** 89 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 81 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -88,63 +88,63 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><img src="https://github.com/micheal-tucker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micheal-tucker/PROG-103_FINAL_PROJECT_PRINCIPLE-OF-STRUCTURED-PROGRAMMING"><b>micheal-tucker/PROG-103&#95;FINAL&#95;PROJECT&#95;PRINCIPLE-OF-STRUCTURED-PROGRAMMING</b></a></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><img src="https://github.com/mkk2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkk2026/agentreg"><b>mkk2026/agentreg</b></a><br><sub>DNS for AI agents: a self-hosted registry to register, discover, and health-check MCP agents. One Go binary.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/joestechs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joestechs/php.ai"><b>joestechs/php.ai</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">12</td>
-<td><img src="https://github.com/Alusp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alusp/World-Health-Assembly"><b>Alusp/World-Health-Assembly</b></a></td>
+<td align="right">13</td>
+<td><img src="https://github.com/Alusp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alusp/World-Health-Assembly"><b>Alusp/World-Health-Assembly</b></a><br><sub>The Seventy-fifth World Health Assembly is the decision-making body of WHO. It is attended by delegations from all WHO…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">13</td>
-<td><img src="https://github.com/Mevizcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mevizcode/Authentication-Authorization-Workflow-with-Spring-Boot"><b>Mevizcode/Authentication-Authorization-Workflow-with-Spring-Boot</b></a></td>
+<td align="right">14</td>
+<td><img src="https://github.com/Mevizcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mevizcode/Authentication-Authorization-Workflow-with-Spring-Boot"><b>Mevizcode/Authentication-Authorization-Workflow-with-Spring-Boot</b></a><br><sub>A springboot backend rest-api using JWT with spring and postgres-sql for authentication and authorization.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">14</td>
-<td><img src="https://github.com/Walon-Foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Walon-Foundation/blast"><b>Walon-Foundation/blast</b></a></td>
+<td align="right">15</td>
+<td><img src="https://github.com/Walon-Foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Walon-Foundation/blast"><b>Walon-Foundation/blast</b></a><br><sub>Blast is a fast, config-driven API load tester and traffic generator written in Rust.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">15</td>
-<td><img src="https://github.com/Data-Science-Salone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Data-Science-Salone/rdcsl"><b>Data-Science-Salone/rdcsl</b></a></td>
+<td align="right">16</td>
+<td><img src="https://github.com/Data-Science-Salone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Data-Science-Salone/rdcsl"><b>Data-Science-Salone/rdcsl</b></a><br><sub>Building application require location data to be used as basis for region, district and chiefdom in Sierra Leone.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">16</td>
-<td><img src="https://github.com/Judah40.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Judah40/Judah40"><b>Judah40/Judah40</b></a></td>
+<td align="right">17</td>
+<td><img src="https://github.com/Judah40.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Judah40/Judah40"><b>Judah40/Judah40</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><img src="https://github.com/micheal-tucker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micheal-tucker/PROG-103_FINAL_PROJECT_PRINCIPLE-OF-STRUCTURED-PROGRAMMING"><b>micheal-tucker/PROG-103&#95;FINAL&#95;PROJECT&#95;PRINCIPLE-OF-STRUCTURED-PROGRAMMING</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">18</td>
-<td><img src="https://github.com/Mustapha-Official.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mustapha-Official/www.mustapha.com"><b>Mustapha-Official/www.mustapha.com</b></a></td>
+<td><img src="https://github.com/Mustapha-Official.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mustapha-Official/www.mustapha.com"><b>Mustapha-Official/www.mustapha.com</b></a><br><sub>My portfolio website to showcasin&#39; my skills and briefly &#39;bout me.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 89 entries were carried over from the previous dataset and are pending revalidation.
+- 81 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

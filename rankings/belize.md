@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/BZ.json">JSON</a> |
 
-> **Not yet re-verified.** 87 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 80 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -116,49 +116,49 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/essentialjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/essentialjs/EssentialJS"><b>essentialjs/EssentialJS</b></a></td>
+<td><img src="https://github.com/essentialjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/essentialjs/EssentialJS"><b>essentialjs/EssentialJS</b></a><br><sub>Essential JavaScript</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/Hiddence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hiddence/ProxyScraperChecker"><b>Hiddence/ProxyScraperChecker</b></a></td>
+<td><img src="https://github.com/Hiddence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hiddence/ProxyScraperChecker"><b>Hiddence/ProxyScraperChecker</b></a><br><sub>🚀 Fast proxy scraper &amp; checker in Go. Supports HTTP/SOCKS5, real-time progress, strict checking, and Docker</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/PLGuerraDesigns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PLGuerraDesigns/isa681_blokus"><b>PLGuerraDesigns/isa681&#95;blokus</b></a></td>
+<td><img src="https://github.com/andreshungbz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreshungbz/nixconfig"><b>andreshungbz/nixconfig</b></a><br><sub>Dendritic Nix configurations for NixOS, nix-darwin, and home-manager</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>Nix</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/PLGuerraDesigns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PLGuerraDesigns/isa681_blokus"><b>PLGuerraDesigns/isa681&#95;blokus</b></a><br><sub>A real-time Blokus game built with Flutter, Flame and Supabase for the GMU SWE 681 course.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><img src="https://github.com/andreshungbz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreshungbz/nixconfig"><b>andreshungbz/nixconfig</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Nix</td>
-</tr>
-<tr>
 <td align="right">18</td>
-<td><img src="https://github.com/BenjaminBenitez-cmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenjaminBenitez-cmd/deliverypro"><b>BenjaminBenitez-cmd/deliverypro</b></a></td>
+<td><img src="https://github.com/BenjaminBenitez-cmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenjaminBenitez-cmd/deliverypro"><b>BenjaminBenitez-cmd/deliverypro</b></a><br><sub>A dashboard built to track local deliveries. It features planning deliveries, tracking, and much more.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/dsolutiontech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsolutiontech/MD5_Decrypt"><b>dsolutiontech/MD5&#95;Decrypt</b></a></td>
+<td><img src="https://github.com/dsolutiontech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsolutiontech/MD5_Decrypt"><b>dsolutiontech/MD5&#95;Decrypt</b></a><br><sub>This script is designed to crack MD5 hashes using a wordlist of potential passwords. It sends notifications about the c…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/NMS-Belize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NMS-Belize/surface-cdms"><b>NMS-Belize/surface-cdms</b></a></td>
+<td><img src="https://github.com/NMS-Belize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NMS-Belize/surface-cdms"><b>NMS-Belize/surface-cdms</b></a><br><sub>System for Unified Real-time monitoring and Forecasting of Atmospheric and Climatic Events</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 87 entries were carried over from the previous dataset and are pending revalidation.
+- 80 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 48 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

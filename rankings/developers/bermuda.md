@@ -25,7 +25,7 @@
 <td align="right">1</td>
 <td><a href="https://github.com/raggi"><img src="https://avatars.githubusercontent.com/u/348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raggi"><b>James Tucker</b></a><br><sub>&#64;raggi</sub></td>
 <td align="right"><b>912</b></td>
-<td align="right">206</td>
+<td align="right">207</td>
 <td><sub>California or Bermuda</sub></td>
 </tr>
 <tr>

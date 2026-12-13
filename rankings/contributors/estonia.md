@@ -14,23 +14,23 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **149** | 22 Nov 2026 | <a href="../../data/contributors/EE.json">JSON</a> |
+| 🟡 Provisional | **149** | 23 Nov 2026 | <a href="../../data/contributors/EE.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>23 Nov 2025</b> to <b>23 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc · 1,186 followers</sub></td>
-<td align="right"><b>41,986</b></td>
-<td align="right">38,001</td>
-<td align="right">3,586</td>
-<td align="right">149</td>
-<td align="right">173</td>
+<td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc · 1,193 followers</sub></td>
+<td align="right"><b>51,453</b></td>
+<td align="right">46,556</td>
+<td align="right">4,285</td>
+<td align="right">317</td>
+<td align="right">219</td>
 </tr>
 <tr>
 <td align="right">2</td>
@@ -205,7 +205,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/sim642"><img src="https://avatars.githubusercontent.com/u/378740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sim642"><b>Simmo Saan</b></a><br><sub>&#64;sim642 · 119 followers</sub></td>
+<td><a href="https://github.com/sim642"><img src="https://avatars.githubusercontent.com/u/378740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sim642"><b>Simmo Saan</b></a><br><sub>&#64;sim642 · 120 followers</sub></td>
 <td align="right"><b>2,109</b></td>
 <td align="right">1,574</td>
 <td align="right">250</td>
@@ -475,15 +475,6 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/Zverik"><img src="https://avatars.githubusercontent.com/u/766031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zverik"><b>Ilya Zverev</b></a><br><sub>&#64;Zverik · 261 followers</sub></td>
-<td align="right"><b>412</b></td>
-<td align="right">329</td>
-<td align="right">25</td>
-<td align="right">12</td>
-<td align="right">24</td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/alvarlaigna"><img src="https://avatars.githubusercontent.com/u/216535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarlaigna"><b>Alvar Laigna</b></a><br><sub>&#64;alvarlaigna · 118 followers</sub></td>
 <td align="right"><b>403</b></td>
 <td align="right">254</td>
@@ -492,7 +483,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/erengy"><img src="https://avatars.githubusercontent.com/u/1078430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erengy"><b>Eren Okka</b></a><br><sub>&#64;erengy · 216 followers</sub></td>
 <td align="right"><b>397</b></td>
 <td align="right">393</td>
@@ -501,7 +492,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/dennwc"><img src="https://avatars.githubusercontent.com/u/676724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dennwc"><b>Denys Smirnov</b></a><br><sub>&#64;dennwc · 206 followers</sub></td>
 <td align="right"><b>396</b></td>
 <td align="right">137</td>
@@ -510,7 +501,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/mikroskeem"><img src="https://avatars.githubusercontent.com/u/3490861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikroskeem"><b>Mark Vainomaa</b></a><br><sub>&#64;mikroskeem · 144 followers</sub></td>
 <td align="right"><b>395</b></td>
 <td align="right">361</td>
@@ -519,13 +510,22 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/rinigus"><img src="https://avatars.githubusercontent.com/u/15706605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rinigus"><b>rinigus</b></a><br><sub>&#64;rinigus · 80 followers</sub></td>
 <td align="right"><b>382</b></td>
 <td align="right">349</td>
 <td align="right">16</td>
 <td align="right">4</td>
 <td align="right">11</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/Zverik"><img src="https://avatars.githubusercontent.com/u/766031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zverik"><b>Ilya Zverev</b></a><br><sub>&#64;Zverik · 261 followers</sub></td>
+<td align="right"><b>369</b></td>
+<td align="right">299</td>
+<td align="right">25</td>
+<td align="right">12</td>
+<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -1079,7 +1079,7 @@
 <tr>
 <td align="right">118</td>
 <td><a href="https://github.com/Dew25"><img src="https://avatars.githubusercontent.com/u/14212728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dew25"><b>Dew25</b></a><br><sub>&#64;Dew25 · 160 followers</sub></td>
-<td align="right"><b>22</b></td>
+<td align="right"><b>21</b></td>
 <td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1105,7 +1105,7 @@
 </tr>
 <tr>
 <td align="right">121</td>
-<td><a href="https://github.com/faust93"><img src="https://avatars.githubusercontent.com/u/4245918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faust93"><b>Vlad</b></a><br><sub>&#64;faust93 · 114 followers</sub></td>
+<td><a href="https://github.com/faust93"><img src="https://avatars.githubusercontent.com/u/4245918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faust93"><b>Vlad</b></a><br><sub>&#64;faust93 · 113 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">11</td>
 <td align="right">0</td>
@@ -1371,7 +1371,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 179 of 768 discovered developers (589 awaiting measurement).
+- **Measured:** 179 of 770 discovered developers (591 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

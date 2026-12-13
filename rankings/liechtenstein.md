@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LI.json">JSON</a> |
 
-> **Not yet re-verified.** 55 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 43 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -340,21 +340,21 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/marsop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marsop/ephemeral"><b>marsop/ephemeral</b></a></td>
+<td><img src="https://github.com/marsop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marsop/ephemeral"><b>marsop/ephemeral</b></a><br><sub>C# Library to handle time intervals</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/Equinox-Software.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Equinox-Software/ptb-realme"><b>Equinox-Software/ptb-realme</b></a></td>
+<td><img src="https://github.com/Equinox-Software.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Equinox-Software/ptb-realme"><b>Equinox-Software/ptb-realme</b></a><br><sub>unofficial community support bot 🤖</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/AHaldner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHaldner/bun-guard"><b>AHaldner/bun-guard</b></a></td>
+<td><img src="https://github.com/AHaldner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHaldner/bun-guard"><b>AHaldner/bun-guard</b></a><br><sub>🛡️ OSV‑Powered Security Scanner for Bun</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
@@ -375,52 +375,52 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/itcc-li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itcc-li/Lieventure-Android"><b>itcc-li/Lieventure-Android</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">8</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><img src="https://github.com/FurryMAO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FurryMAO/uav_data_harvesting-DDPG-ontesting"><b>FurryMAO/uav&#95;data&#95;harvesting-DDPG-ontesting</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">53</td>
-<td><img src="https://github.com/ColinFL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColinFL/flexbraid"><b>ColinFL/flexbraid</b></a></td>
+<td align="right">52</td>
+<td><img src="https://github.com/ColinFL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColinFL/flexbraid"><b>ColinFL/flexbraid</b></a><br><sub>Seamless multi-WAN bonding tunnel with adaptive FEC</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">54</td>
-<td><img src="https://github.com/intellisoftalpin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/intellisoftalpin/iwcore"><b>intellisoftalpin/iwcore</b></a></td>
+<td align="right">53</td>
+<td><img src="https://github.com/intellisoftalpin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/intellisoftalpin/iwcore"><b>intellisoftalpin/iwcore</b></a><br><sub>Rust core for IntelliWallet</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">55</td>
-<td><img src="https://github.com/melvin-v-w.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melvin-v-w/go-apachetizer"><b>melvin-v-w/go-apachetizer</b></a></td>
+<td align="right">54</td>
+<td><img src="https://github.com/melvin-v-w.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melvin-v-w/go-apachetizer"><b>melvin-v-w/go-apachetizer</b></a><br><sub>Simple and lightweight Apache2 Config Detector and Parser</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">56</td>
-<td><img src="https://github.com/tagion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tagion/alpha-one"><b>tagion/alpha-one</b></a></td>
+<td align="right">55</td>
+<td><img src="https://github.com/tagion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tagion/alpha-one"><b>tagion/alpha-one</b></a><br><sub>Tagion AlphaOne Release. Use the Tagion Wallet CLI to send and receive Tagions.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">57</td>
-<td><img src="https://github.com/xenok69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenok69/terminal-setup"><b>xenok69/terminal-setup</b></a></td>
+<td align="right">56</td>
+<td><img src="https://github.com/xenok69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenok69/terminal-setup"><b>xenok69/terminal-setup</b></a><br><sub>My custom terminal setup; windows</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/itcc-li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itcc-li/Lieventure-Android"><b>itcc-li/Lieventure-Android</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">7</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 55 entries were carried over from the previous dataset and are pending revalidation.
+- 43 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

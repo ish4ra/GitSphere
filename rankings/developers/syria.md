@@ -171,14 +171,14 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/Sedraalsabagh"><img src="https://avatars.githubusercontent.com/u/153249469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sedraalsabagh"><b>sedra sbg</b></a><br><sub>&#64;Sedraalsabagh</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">14</td>
 <td><sub>Damascus... Syria</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/arafajs"><img src="https://avatars.githubusercontent.com/u/24510344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arafajs"><b>AbdulR. Arafa</b></a><br><sub>&#64;arafajs</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">32</td>
 <td><sub>Hama District</sub></td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/ZinWesamAslan"><img src="https://avatars.githubusercontent.com/u/215281237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZinWesamAslan"><b>Zin Wesam Aslan</b></a><br><sub>&#64;ZinWesamAslan</sub></td>
-<td align="right"><b>75</b></td>
+<td align="right"><b>76</b></td>
 <td align="right">14</td>
 <td><sub>Syria</sub></td>
 </tr>
