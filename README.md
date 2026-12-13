@@ -11,6 +11,10 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 
 <a href="https://github.com/ish4ra/GitSphere/actions/workflows/pipeline.yml"><img src="https://github.com/ish4ra/GitSphere/actions/workflows/pipeline.yml/badge.svg" alt="Pipeline status"></a>
 
+<a href="https://ish4ra.github.io/GitSphere/"><b>Open the interactive GitSphere Explorer →</b></a>
+<br>
+<sub>Search every country, repository and developer · sort any ranking · browse A–Z or by region</sub>
+
 </div>
 
 <br>

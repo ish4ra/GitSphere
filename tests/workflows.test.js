@@ -31,13 +31,29 @@ test('CI is read-only', () => {
 
 test('only the new workflows exist and only they run on a schedule', () => {
   const names = readdirSync(new URL('../.github/workflows/', import.meta.url)).sort();
-  assert.deepEqual(names, ['ci.yml', 'pipeline.yml', 'sync-geography.yml'], 'obsolete crawler workflows are removed');
+  assert.deepEqual(names, ['ci.yml', 'pages.yml', 'pipeline.yml', 'sync-geography.yml'], 'obsolete crawler workflows are removed');
   const scheduled = names.filter((name) => /^\s*schedule:/m.test(read(name)));
-  assert.deepEqual(scheduled, ['pipeline.yml', 'sync-geography.yml']);
+  assert.deepEqual(scheduled, ['pages.yml', 'pipeline.yml', 'sync-geography.yml']);
+});
+
+test('the explorer deploy is read-only and follows every data run', () => {
+  const text = read('pages.yml');
+  assert.match(text, /^permissions:\n\s+contents: read$/m, 'workflow-level token is read-only');
+  assert.doesNotMatch(text, /contents: write|actions: write/);
+  // Pages and OIDC permissions only on the deploy job.
+  assert.match(text, /deploy:[\s\S]*permissions:\n\s+pages: write\n\s+id-token: write/);
+  // Data commits are pushed with GITHUB_TOKEN, which never triggers `push`
+  // workflows, so the deploy must follow the data workflows' runs instead.
+  assert.match(text, /workflow_run:\n\s+workflows: \['GitSphere pipeline', 'Sync geography'\]\n\s+types: \[completed\]\n\s+branches: \[main\]/);
+  assert.match(read('pipeline.yml'), /^name: GitSphere pipeline$/m);
+  assert.match(read('sync-geography.yml'), /^name: Sync geography$/m);
+  assert.match(text, /ref: main/);
+  assert.match(text, /scan-secrets\.js _site/);
+  assert.doesNotMatch(text, /group: gitsphere-data-/, 'never holds the data-writer lock');
 });
 
 test('the pipeline needs only the built-in GITHUB_TOKEN', () => {
-  for (const name of ['pipeline.yml', 'ci.yml', 'sync-geography.yml']) {
+  for (const name of ['pipeline.yml', 'ci.yml', 'sync-geography.yml', 'pages.yml']) {
     const secrets = [...read(name).matchAll(/\$\{\{\s*secrets\.(\w+)/g)].map((match) => match[1]);
     assert.ok(secrets.every((secret) => secret === 'GITHUB_TOKEN'), `${name} uses ${secrets.join(', ')}`);
   }

@@ -1,7 +1,7 @@
 // Root README: the GitSphere landing page. Generated on every pipeline run;
 // edit this template rather than README.md.
 
-import { PROJECT_DESCRIPTION, PROJECT_TAGLINE, REPOSITORY_URL } from '../core/identity.js';
+import { EXPLORER_URL, PROJECT_DESCRIPTION, PROJECT_TAGLINE, REPOSITORY_URL } from '../core/identity.js';
 import { COUNTRIES } from '../countries.js';
 import { formatDate, formatNumber, MODE_META, STATUS_LABELS } from './format.js';
 
@@ -68,6 +68,10 @@ export function renderRootReadme(summary) {
     PROJECT_DESCRIPTION,
     '',
     `<a href="${REPOSITORY_URL}/actions/workflows/pipeline.yml"><img src="${REPOSITORY_URL}/actions/workflows/pipeline.yml/badge.svg" alt="Pipeline status"></a>`,
+    '',
+    `<a href="${EXPLORER_URL}"><b>Open the interactive GitSphere Explorer →</b></a>`,
+    '<br>',
+    '<sub>Search every country, repository and developer · sort any ranking · browse A–Z or by region</sub>',
     '',
     '</div>',
     '',

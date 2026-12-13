@@ -31,6 +31,35 @@ jobs:
       - name: Secret scan of generated data
         run: node scripts/scan-secrets.js data state rankings README.md
 
+  site:
+    # Builds the GitSphere Explorer and drives it in a real browser. Playwright
+    # is installed only for this job (never in the data pipeline).
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    needs: test
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Build site
+        run: npm run site:build
+
+      - name: Secret scan of the built site
+        run: node scripts/scan-secrets.js _site
+
+      - name: Install Playwright (Chromium)
+        run: |
+          npm install --no-save --no-package-lock playwright@1.63.0
+          npx playwright install --with-deps chromium
+
+      - name: Browser smoke test (desktop and phone)
+        run: npm run site:smoke
+
   live:
     # Read-only checks against the real GitHub API with the workflow token.
     runs-on: ubuntu-24.04
