@@ -66,9 +66,11 @@
 
 ## 📋 Compare countries
 
-Every country of Antarctica side by side. Select a count to open that ranking; the dot is its status. Countries are sorted by the combined stars of each country’s top 100 repositories.
+Every country of Antarctica side by side. Select a count to open that ranking; the dot is its status. Countries are sorted by the sum of stars across each country’s 100 highest-ranked repositories (all of them, if fewer are listed).
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+<sub>ℹ️ Counts are list sizes, not national totals: each country lists at most its top 100 repositories, 1,000 developers and 1,000 contributors, so a full list shows the cap.</sub>
+
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇦🇶 <a href="../antarctica.md">Antarctica</a> | 🟢 <a href="../antarctica.md">100</a> | 93k | 🟡 <a href="../developers/antarctica.md">556</a> | 🟡 <a href="../contributors/antarctica.md">149</a> |
 | 🇬🇸 <a href="../south-georgia-south-sandwich-islands.md">South Georgia &amp; South Sandwich Islands</a> | 🟡 <a href="../south-georgia-south-sandwich-islands.md">5</a> | 928 | 🟢 <a href="../developers/south-georgia-south-sandwich-islands.md">15</a> | 🟢 <a href="../contributors/south-georgia-south-sandwich-islands.md">3</a> |

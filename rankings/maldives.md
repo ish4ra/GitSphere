@@ -13,7 +13,9 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;17k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories&nbsp;listed</sub>&nbsp;<b>100</b>&nbsp;<sub>of&nbsp;max&nbsp;100</sub> &nbsp;·&nbsp; <sub>Stars&nbsp;of&nbsp;listed</sub>&nbsp;★&nbsp;17k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MV.json">JSON</a>
+
+<sub>ℹ️ This list stops at the top 100 repositories; repositories ranked lower are not shown or counted. It is not the country’s total on GitHub.</sub>
 
 </div>
 

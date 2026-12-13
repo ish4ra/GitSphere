@@ -15,9 +15,11 @@
 
 </div>
 
-Every country compared on the combined metric of its top 100 entries in each ranking, sorted by **followers** — the combined followers of each country’s top 100 developers. Country links open that ranking.
+Sorted by **followers** — the sum of followers across each country’s 100 highest-ranked developers (all of them, if fewer are listed). Country links open that ranking.
 
-| # | Country | | ★ Stars | 👥 Followers | 🔥 Contributions |
+<sub>ℹ️ Every column is a top-100 sum: only each country’s 100 highest-ranked repositories, developers or contributors are added up; everyone outside them is not counted. Use these figures to compare countries’ top tiers, not as national totals.</sub>
+
+| # | Country | | ★ Stars<br><sub>top-100 sum</sub> | 👥 Followers<br><sub>top-100 sum</sub> | 🔥 Contributions<br><sub>top-100 sum</sub> |
 | --: | :-- | :-- | --: | --: | --: |
 | 🥇 | 🇺🇸 <a href="../developers/united-states.md">United States</a> | ████████ | 12M | **2.4M** | 433k |
 | 🥈 | 🇨🇳 <a href="../developers/china.md">China</a> | ████▏ | 5.3M | **1.2M** | 397k |

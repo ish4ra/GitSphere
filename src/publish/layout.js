@@ -6,6 +6,7 @@
 
 import { REPOSITORY_URL } from '../core/identity.js';
 import { COUNTRIES } from '../countries.js';
+import { MODES as RANKING_MODES } from '../rankings/build.js';
 import {
   avatarUrl,
   escapeHtml,
@@ -51,6 +52,42 @@ export const METRICS = Object.freeze({
  * favoured merely for having more rows.
  */
 export const SCORE_DEPTH = 100;
+
+/**
+ * The most entries a country list holds per mode (top 100 repositories, top
+ * 1,000 developers or contributors). A count equal to the cap means the list
+ * is full — it is never a country's total population on GitHub.
+ */
+export const LIST_CAP = Object.freeze(Object.fromEntries(MODES.map((mode) => [mode, RANKING_MODES[mode].limit])));
+
+/** Column header for a country's listed-entry count, e.g. "Listed / max 1,000". */
+export function listedHeader(mode, label = 'Listed') {
+  return `${label}<br><sub>max ${formatNumber(LIST_CAP[mode])}</sub>`;
+}
+
+/** Column header for a country score, e.g. "Followers / top-100 sum". */
+export function scoreHeader(mode, { emoji = false } = {}) {
+  return `${emoji ? `${METRICS[mode].emoji} ` : ''}${METRICS[mode].label}<br><sub>top-${SCORE_DEPTH} sum</sub>`;
+}
+
+/** Plain-language definition of a country score. */
+export function scoreExplanation(mode) {
+  return `sum of ${METRICS[mode].unit} across each country’s ${SCORE_DEPTH} highest-ranked ${MODE_META[mode].noun} (all of them, if fewer are listed)`;
+}
+
+/**
+ * One short note that defines the "Listed" count and the top-100 sum, so
+ * neither is mistaken for a national total.
+ */
+export function capNote(mode, { listed = true } = {}) {
+  const cap = formatNumber(LIST_CAP[mode]);
+  const noun = MODE_META[mode].noun;
+  const parts = [];
+  if (listed) parts.push(`<b>Listed</b> is how many ${noun} a country’s page ranks, capped at the top ${cap} — not the country’s total ${noun} on GitHub. A full list shows ${cap}.`);
+  const beyond = LIST_CAP[mode] > SCORE_DEPTH ? `, and listed ${noun} ranked below #${SCORE_DEPTH},` : '';
+  parts.push(`<b>${METRICS[mode].label} (top-${SCORE_DEPTH} sum)</b> adds up the ${METRICS[mode].unit} of only the ${SCORE_DEPTH} highest-ranked ${noun} per country; ${noun} outside the list${beyond} are not counted. It compares countries’ top tiers, not national totals.`);
+  return `<sub>ℹ️ ${parts.join(' ')}</sub>`;
+}
 
 export function countryScore(mode, ranking) {
   let total = 0;

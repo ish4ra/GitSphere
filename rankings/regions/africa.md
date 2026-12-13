@@ -66,11 +66,13 @@
 
 ## 📋 Compare countries
 
-Every country of Africa side by side. Select a count to open that ranking; the dot is its status. Countries are sorted by the combined stars of each country’s top 100 repositories.
+Every country of Africa side by side. Select a count to open that ranking; the dot is its status. Countries are sorted by the sum of stars across each country’s 100 highest-ranked repositories (all of them, if fewer are listed).
+
+<sub>ℹ️ Counts are list sizes, not national totals: each country lists at most its top 100 repositories, 1,000 developers and 1,000 contributors, so a full list shows the cap.</sub>
 
 ### Northern Africa
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇪🇬 <a href="../egypt.md">Egypt</a> | 🟢 <a href="../egypt.md">100</a> | 281k | 🟡 <a href="../developers/egypt.md">1,000</a> | 🟡 <a href="../contributors/egypt.md">167</a> |
 | 🇲🇦 <a href="../morocco.md">Morocco</a> | 🟢 <a href="../morocco.md">100</a> | 115k | 🟡 <a href="../developers/morocco.md">1,000</a> | 🟡 <a href="../contributors/morocco.md">140</a> |
@@ -82,7 +84,7 @@ Every country of Africa side by side. Select a count to open that ranking; the d
 
 ### Western Africa
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇳🇬 <a href="../nigeria.md">Nigeria</a> | 🟢 <a href="../nigeria.md">100</a> | 134k | 🟡 <a href="../developers/nigeria.md">1,000</a> | 🟡 <a href="../contributors/nigeria.md">150</a> |
 | 🇸🇳 <a href="../senegal.md">Senegal</a> | 🟡 <a href="../senegal.md">100</a> | 15k | 🟡 <a href="../developers/senegal.md">448</a> | 🟡 <a href="../contributors/senegal.md">134</a> |
@@ -104,7 +106,7 @@ Every country of Africa side by side. Select a count to open that ranking; the d
 
 ### Middle Africa
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇨🇲 <a href="../cameroon.md">Cameroon</a> | 🟡 <a href="../cameroon.md">100</a> | 17k | 🟡 <a href="../developers/cameroon.md">759</a> | 🟡 <a href="../contributors/cameroon.md">158</a> |
 | 🇦🇴 <a href="../angola.md">Angola</a> | 🟡 <a href="../angola.md">100</a> | 7.1k | 🟡 <a href="../developers/angola.md">856</a> | 🟡 <a href="../contributors/angola.md">126</a> |
@@ -118,7 +120,7 @@ Every country of Africa side by side. Select a count to open that ranking; the d
 
 ### Eastern Africa
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇰🇪 <a href="../kenya.md">Kenya</a> | 🟢 <a href="../kenya.md">100</a> | 71k | 🟡 <a href="../developers/kenya.md">1,000</a> | 🟡 <a href="../contributors/kenya.md">149</a> |
 | 🇹🇿 <a href="../tanzania.md">Tanzania</a> | 🟡 <a href="../tanzania.md">100</a> | 23k | 🟡 <a href="../developers/tanzania.md">685</a> | 🟡 <a href="../contributors/tanzania.md">106</a> |
@@ -144,7 +146,7 @@ Every country of Africa side by side. Select a count to open that ranking; the d
 
 ### Southern Africa
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇿🇦 <a href="../south-africa.md">South Africa</a> | 🟢 <a href="../south-africa.md">100</a> | 124k | 🟡 <a href="../developers/south-africa.md">1,000</a> | 🟡 <a href="../contributors/south-africa.md">136</a> |
 | 🇳🇦 <a href="../namibia.md">Namibia</a> | 🟡 <a href="../namibia.md">100</a> | 3.3k | 🟡 <a href="../developers/namibia.md">429</a> | 🟡 <a href="../contributors/namibia.md">117</a> |

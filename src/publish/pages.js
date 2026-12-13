@@ -20,16 +20,20 @@ import {
   anchor,
   backToTop,
   bar,
+  capNote,
   countryLink,
   countryScore,
   dot,
   GLOBAL,
+  LIST_CAP,
+  listedHeader,
   medal,
   METRICS,
   modeTabs,
   pageFooter,
   pageHeader,
-  SCORE_DEPTH,
+  scoreExplanation,
+  scoreHeader,
   siteNav,
 } from './layout.js';
 import { REGION_INDEX, REGIONS, regionOf } from './regions.js';
@@ -78,10 +82,12 @@ function summaryTable(ranking, published) {
   const meta = MODE_META[ranking.mode];
   const metric = METRICS[ranking.mode];
   const total = ranking.entries.reduce((sum, entry) => sum + metric.of(entry), 0);
+  const cap = LIST_CAP[ranking.mode];
+  const full = ranking.entries.length >= cap;
   const columns = [
     ['Status', statusText(ranking.status)],
-    [capitalize(meta.noun), `<b>${formatNumber(ranking.entries.length)}</b>`],
-    [`Total ${metric.label.toLowerCase()}`, ranking.entries.length ? `${ranking.mode === 'repositories' ? '★ ' : ''}${compactNumber(total)}` : '—'],
+    [`${capitalize(meta.noun)} listed`, `<b>${formatNumber(ranking.entries.length)}</b>&nbsp;<sub>of&nbsp;max&nbsp;${formatNumber(cap)}</sub>`],
+    [`${metric.label} of listed`, ranking.entries.length ? `${ranking.mode === 'repositories' ? '★ ' : ''}${compactNumber(total)}` : '—'],
     ...(ranking.mode === 'repositories' ? [['Top language', escapeHtml(topLanguage(ranking.entries) || '—')]] : []),
     ['Oldest verification', published.verifiedOn ? formatDate(published.verifiedOn) : '—'],
     ['Data', `<a href="${published.dataLink}">JSON</a>`],
@@ -93,6 +99,7 @@ function summaryTable(ranking, published) {
     '',
     columns.map(([label, value]) => `<sub>${label.replace(/ /g, '&nbsp;')}</sub>&nbsp;${value.includes('<') ? value : value.replace(/ /g, '&nbsp;')}`).join(' &nbsp;·&nbsp; '),
     '',
+    ...(full ? [`<sub>ℹ️ This list stops at the top ${formatNumber(cap)} ${meta.noun}; ${meta.noun} ranked lower are not shown or counted. It is not the country’s total on GitHub.</sub>`, ''] : []),
     ...(ranking.coverage.legacyEntriesPendingRevalidation
       ? [`> **Not yet re-verified.** ${formatNumber(ranking.coverage.legacyEntriesPendingRevalidation)} of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.`, '']
       : []),
@@ -431,14 +438,6 @@ function statusSummary(rankings, countries) {
   return STATUSES.filter((status) => counts[status]).map((status) => `${STATUS_LABELS[status].dot} ${formatNumber(counts[status])} ${STATUS_LABELS[status].label.toLowerCase()}`).join(' · ');
 }
 
-export function scoreLabel(mode) {
-  return { repositories: 'Combined ★', developers: 'Combined followers', contributors: 'Combined contributions' }[mode];
-}
-
-export function scoreExplanation(mode) {
-  return `combined ${METRICS[mode].unit} of each country’s top ${SCORE_DEPTH} ${MODE_META[mode].noun}`;
-}
-
 export function renderDirectory(mode, rankings) {
   const meta = MODE_META[mode];
   const file = meta.directory;
@@ -461,7 +460,9 @@ export function renderDirectory(mode, rankings) {
       below: [
         ...modeTabs(file, mode, (item) => MODE_META[item].directory),
         '',
-        `**${formatNumber(COUNTRIES.length)}** countries and territories · **${formatNumber(total)}** ${meta.noun} ranked`,
+        `**${formatNumber(COUNTRIES.length)}** countries and territories · **${formatNumber(total)}** ${meta.noun} listed`,
+        '',
+        `<sub>Each country lists at most its top ${formatNumber(LIST_CAP[mode])} ${meta.noun} — counts are list sizes, not national totals.</sub>`,
         '',
         `<sub>${statusSummary(rankings, COUNTRIES)}</sub>`,
         '',
@@ -484,7 +485,7 @@ export function renderDirectory(mode, rankings) {
   );
   if (leaders.length) {
     lines.push(
-      `| # | Country | ${scoreLabel(mode)} | | Leader |`,
+      `| # | Country | ${scoreHeader(mode)} | | Leader |`,
       '| --: | :-- | --: | :-- | :-- |',
       ...leaders.map((item, index) => `| ${medal(index + 1)} | ${countryLink(file, mode, item.country)} | **${compactNumber(item.score)}** | ${bar(item.score, max)} | ${leaderCell(mode, item.ranking)} |`),
       '',
@@ -499,6 +500,8 @@ export function renderDirectory(mode, rankings) {
     '',
     `Countries are grouped by region and sorted by the ${scoreExplanation(mode)}. The dot before each count is the ranking status.`,
     '',
+    capNote(mode),
+    '',
   );
   for (const region of REGIONS) {
     const items = rankCountries(mode, rankings, region.countries);
@@ -508,7 +511,7 @@ export function renderDirectory(mode, rankings) {
       '',
       `<sub>${formatNumber(region.countries.length)} countries and territories · ${formatNumber(withResults)} with results · ${statusSummary(rankings, region.countries)} · <a href="${relative(file, region.page)}">Region overview →</a> · ${backToTop().replace(/^<sub>|<\/sub>$/g, '')}</sub>`,
       '',
-      `| # | Country | ${capitalize(meta.noun)} | ${scoreLabel(mode)} | Leader |`,
+      `| # | Country | ${listedHeader(mode)} | ${scoreHeader(mode)} | Leader |`,
       '| --: | :-- | --: | --: | :-- |',
     );
     let rank = 0;

@@ -66,9 +66,11 @@
 
 ## 📋 Compare countries
 
-Every country of South America side by side. Select a count to open that ranking; the dot is its status. Countries are sorted by the combined stars of each country’s top 100 repositories.
+Every country of South America side by side. Select a count to open that ranking; the dot is its status. Countries are sorted by the sum of stars across each country’s 100 highest-ranked repositories (all of them, if fewer are listed).
 
-| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
+<sub>ℹ️ Counts are list sizes, not national totals: each country lists at most its top 100 repositories, 1,000 developers and 1,000 contributors, so a full list shows the cap.</sub>
+
+| Country | ⭐ Repositories<br><sub>max 100</sub> | ★ Stars<br><sub>top-100 sum</sub> | 👥 Developers<br><sub>max 1,000</sub> | 🔥 Contributors<br><sub>max 1,000</sub> |
 | :-- | --: | --: | --: | --: |
 | 🇧🇷 <a href="../brazil.md">Brazil</a> | 🟢 <a href="../brazil.md">100</a> | 1.2M | 🟢 <a href="../developers/brazil.md">1,000</a> | 🟡 <a href="../contributors/brazil.md">174</a> |
 | 🇦🇷 <a href="../argentina.md">Argentina</a> | 🟢 <a href="../argentina.md">100</a> | 266k | 🟡 <a href="../developers/argentina.md">1,000</a> | 🟡 <a href="../contributors/argentina.md">173</a> |

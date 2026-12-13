@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>8</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;0 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;— &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;— &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/WF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories&nbsp;listed</sub>&nbsp;<b>8</b>&nbsp;<sub>of&nbsp;max&nbsp;100</sub> &nbsp;·&nbsp; <sub>Stars&nbsp;of&nbsp;listed</sub>&nbsp;★&nbsp;0 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;— &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;— &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/WF.json">JSON</a>
 
 > **Not yet re-verified.** 8 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 

@@ -9,7 +9,9 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **137,058** developers ranked
+**250** countries and territories · **137,058** developers listed
+
+<sub>Each country lists at most its top 1,000 developers — counts are list sizes, not national totals.</sub>
 
 <sub>🟢 50 published · 🟡 200 provisional</sub>
 
@@ -21,9 +23,9 @@ Discover GitHub users ranked by followers.
 
 ## 🏆 Leading countries
 
-Ranked by the combined followers of each country’s top 100 developers. <a href="../global/countries-by-followers.md">Full scoreboard →</a> &nbsp;·&nbsp; <a href="../global/developers.md">Top 100 worldwide →</a>
+Ranked by the sum of followers across each country’s 100 highest-ranked developers (all of them, if fewer are listed). <a href="../global/countries-by-followers.md">Full scoreboard →</a> &nbsp;·&nbsp; <a href="../global/developers.md">Top 100 worldwide →</a>
 
-| # | Country | Combined followers | | Leader |
+| # | Country | Followers<br><sub>top-100 sum</sub> | | Leader |
 | --: | :-- | --: | :-- | :-- |
 | 🥇 | 🇺🇸 <a href="./united-states.md">United States</a> | **2.4M** | ██████████ | <sub>&#64;torvalds · 335k</sub> |
 | 🥈 | 🇨🇳 <a href="./china.md">China</a> | **1.2M** | █████▎ | <sub>&#64;ruanyf · 88k</sub> |
@@ -43,13 +45,15 @@ Ranked by the combined followers of each country’s top 100 developers. <a href
 
 ## 🌐 Browse by region
 
-Countries are grouped by region and sorted by the combined followers of each country’s top 100 developers. The dot before each count is the ranking status.
+Countries are grouped by region and sorted by the sum of followers across each country’s 100 highest-ranked developers (all of them, if fewer are listed). The dot before each count is the ranking status.
+
+<sub>ℹ️ <b>Listed</b> is how many developers a country’s page ranks, capped at the top 1,000 — not the country’s total developers on GitHub. A full list shows 1,000. <b>Followers (top-100 sum)</b> adds up the followers of only the 100 highest-ranked developers per country; developers outside the list, and listed developers ranked below #100, are not counted. It compares countries’ top tiers, not national totals.</sub>
 
 ### 🌍 Africa
 
 <sub>59 countries and territories · 59 with results · 🟢 2 published · 🟡 57 provisional · <a href="../regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Developers | Combined followers | Leader |
+| # | Country | Listed<br><sub>max 1,000</sub> | Followers<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇰🇪 [Kenya](./kenya.md) | 🟡 1,000 | 156k | <sub>&#64;JohnMwendwa · 46k</sub> |
 | 2 | 🇪🇬 [Egypt](./egypt.md) | 🟡 1,000 | 103k | <sub>&#64;AbdeenM · 8.4k</sub> |
@@ -115,7 +119,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 <sub>51 countries and territories · 51 with results · 🟢 7 published · 🟡 44 provisional · <a href="../regions/asia.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Developers | Combined followers | Leader |
+| # | Country | Listed<br><sub>max 1,000</sub> | Followers<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇨🇳 [China](./china.md) | 🟢 1,000 | 1.2M | <sub>&#64;ruanyf · 88k</sub> |
 | 2 | 🇮🇳 [India](./india.md) | 🟢 1,000 | 600k | <sub>&#64;hiteshchoudhary · 62k</sub> |
@@ -173,7 +177,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 <sub>52 countries and territories · 52 with results · 🟢 9 published · 🟡 43 provisional · <a href="../regions/europe.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Developers | Combined followers | Leader |
+| # | Country | Listed<br><sub>max 1,000</sub> | Followers<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇬🇧 [United Kingdom](./united-kingdom.md) | 🟢 1,000 | 671k | <sub>&#64;mattpocock · 60k</sub> |
 | 2 | 🇩🇪 [Germany](./germany.md) | 🟢 1,000 | 435k | <sub>&#64;schacon · 14k</sub> |
@@ -232,7 +236,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 <sub>41 countries and territories · 41 with results · 🟢 16 published · 🟡 25 provisional · <a href="../regions/north-america.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Developers | Combined followers | Leader |
+| # | Country | Listed<br><sub>max 1,000</sub> | Followers<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇺🇸 [United States](./united-states.md) | 🟢 1,000 | 2.4M | <sub>&#64;torvalds · 335k</sub> |
 | 2 | 🇨🇦 [Canada](./canada.md) | 🟢 1,000 | 456k | <sub>&#64;wesbos · 37k</sub> |
@@ -280,7 +284,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 <sub>14 countries and territories · 14 with results · 🟢 2 published · 🟡 12 provisional · <a href="../regions/south-america.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Developers | Combined followers | Leader |
+| # | Country | Listed<br><sub>max 1,000</sub> | Followers<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇧🇷 [Brazil](./brazil.md) | 🟢 1,000 | 732k | <sub>&#64;gustavoguanabara · 119k</sub> |
 | 2 | 🇦🇷 [Argentina](./argentina.md) | 🟡 1,000 | 83k | <sub>&#64;goncy · 5.1k</sub> |
@@ -301,7 +305,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 <sub>28 countries and territories · 28 with results · 🟢 11 published · 🟡 17 provisional · <a href="../regions/oceania.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Developers | Combined followers | Leader |
+| # | Country | Listed<br><sub>max 1,000</sub> | Followers<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇦🇺 [Australia](./australia.md) | 🟢 1,000 | 255k | <sub>&#64;nicknochnack · 13k</sub> |
 | 2 | 🇳🇿 [New Zealand](./new-zealand.md) | 🟡 1,000 | 96k | <sub>&#64;ageron · 18k</sub> |
@@ -336,7 +340,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 <sub>5 countries and territories · 5 with results · 🟢 3 published · 🟡 2 provisional · <a href="../regions/antarctica.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Developers | Combined followers | Leader |
+| # | Country | Listed<br><sub>max 1,000</sub> | Followers<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇦🇶 [Antarctica](./antarctica.md) | 🟡 556 | 6.5k | <sub>&#64;Washi1337 · 623</sub> |
 | 2 | 🇧🇻 [Bouvet Island](./bouvet-island.md) | 🟢 18 | 57 | <sub>&#64;KirarinSnow · 26</sub> |

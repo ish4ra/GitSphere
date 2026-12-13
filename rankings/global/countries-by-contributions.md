@@ -15,9 +15,11 @@
 
 </div>
 
-Every country compared on the combined metric of its top 100 entries in each ranking, sorted by **contributions** — the combined public contributions of each country’s top 100 contributors. Country links open that ranking.
+Sorted by **contributions** — the sum of public contributions across each country’s 100 highest-ranked contributors (all of them, if fewer are listed). Country links open that ranking.
 
-| # | Country | | ★ Stars | 👥 Followers | 🔥 Contributions |
+<sub>ℹ️ Every column is a top-100 sum: only each country’s 100 highest-ranked repositories, developers or contributors are added up; everyone outside them is not counted. Use these figures to compare countries’ top tiers, not as national totals.</sub>
+
+| # | Country | | ★ Stars<br><sub>top-100 sum</sub> | 👥 Followers<br><sub>top-100 sum</sub> | 🔥 Contributions<br><sub>top-100 sum</sub> |
 | --: | :-- | :-- | --: | --: | --: |
 | 🥇 | 🇵🇰 <a href="../contributors/pakistan.md">Pakistan</a> | ████████ | 387k | 117k | **1.3M** |
 | 🥈 | 🇨🇦 <a href="../contributors/canada.md">Canada</a> | ███▉ | 2.1M | 456k | **605k** |

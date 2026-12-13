@@ -21,6 +21,7 @@ import {
   dot,
   GLOBAL,
   leaderboard,
+  LIST_CAP,
   medal,
   METRICS,
   MODES,
@@ -28,11 +29,13 @@ import {
   pageHeader,
   pooled,
   SCORE_DEPTH,
+  scoreExplanation,
+  scoreHeader,
   siteNav,
   tabs,
   top,
 } from './layout.js';
-import { rankCountries, scoreExplanation } from './pages.js';
+import { rankCountries } from './pages.js';
 import { REGION_INDEX, REGIONS } from './regions.js';
 
 const LEADERBOARD_SIZE = 100;
@@ -133,11 +136,13 @@ export function renderRegionPage(region, rankings) {
     '',
     `Every country of ${region.name} side by side. Select a count to open that ranking; the dot is its status. Countries are sorted by the ${scoreExplanation('repositories')}.`,
     '',
+    `<sub>ℹ️ Counts are list sizes, not national totals: each country lists at most its top ${formatNumber(LIST_CAP.repositories)} repositories, ${formatNumber(LIST_CAP.developers)} developers and ${formatNumber(LIST_CAP.contributors)} contributors, so a full list shows the cap.</sub>`,
+    '',
   );
   for (const subregion of region.subregions) {
     if (region.subregions.length > 1) lines.push(`### ${escapeHtml(subregion.name)}`, '');
     lines.push(
-      '| Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |',
+      `| Country | ⭐ Repositories<br><sub>max ${formatNumber(LIST_CAP.repositories)}</sub> | ${scoreHeader('repositories', { emoji: true })} | 👥 Developers<br><sub>max ${formatNumber(LIST_CAP.developers)}</sub> | 🔥 Contributors<br><sub>max ${formatNumber(LIST_CAP.contributors)}</sub> |`,
       '| :-- | --: | --: | --: | --: |',
       ...rankCountries('repositories', rankings.repositories, subregion.countries).map(({ country, score }) => `| ${countryLink(file, 'repositories', country)} | ${compareCell(file, 'repositories', rankings.repositories.get(country.code), country)} | ${score ? compactNumber(score) : '—'} | ${compareCell(file, 'developers', rankings.developers.get(country.code), country)} | ${compareCell(file, 'contributors', rankings.contributors.get(country.code), country)} |`),
       '',
@@ -291,9 +296,11 @@ function countryScoreboard(sortMode, rankings) {
   const max = ranked[0]?.scores[sortMode] || 0;
   const cell = (row, mode) => (row.scores[mode] ? (mode === sortMode ? `**${compactNumber(row.scores[mode])}**` : compactNumber(row.scores[mode])) : '—');
   const body = [
-    `Every country compared on the combined metric of its top ${SCORE_DEPTH} entries in each ranking, sorted by **${METRICS[sortMode].label.toLowerCase()}** — the ${scoreExplanation(sortMode)}. Country links open that ranking.`,
+    `Sorted by **${METRICS[sortMode].label.toLowerCase()}** — the ${scoreExplanation(sortMode)}. Country links open that ranking.`,
     '',
-    `| # | Country | | ★ Stars | 👥 Followers | 🔥 Contributions |`,
+    `<sub>ℹ️ Every column is a top-${SCORE_DEPTH} sum: only each country’s ${SCORE_DEPTH} highest-ranked repositories, developers or contributors are added up; everyone outside them is not counted. Use these figures to compare countries’ top tiers, not as national totals.</sub>`,
+    '',
+    `| # | Country | | ${MODES.map((mode) => scoreHeader(mode, { emoji: true })).join(' | ')} |`,
     '| --: | :-- | :-- | --: | --: | --: |',
     ...ranked.map((row, index) => `| ${medal(index + 1)} | ${countryLink(file, sortMode, row.country)} | ${bar(row.scores[sortMode], max, 8)} | ${cell(row, 'repositories')} | ${cell(row, 'developers')} | ${cell(row, 'contributors')} |`),
     '',

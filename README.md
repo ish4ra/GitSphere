@@ -29,7 +29,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>20,980 repositories ranked · 250 countries with results</sub>
+<sub>20,980 repositories ranked (top 100 per country max) · 250 countries with results</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="./rankings/developers/README.md">
@@ -41,7 +41,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/developers/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>137,058 developers ranked · 250 countries with results</sub>
+<sub>137,058 developers ranked (top 1,000 per country max) · 250 countries with results</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="./rankings/contributors/README.md">
@@ -53,7 +53,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/contributors/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>24,761 contributors ranked · 250 countries with results</sub>
+<sub>24,761 contributors ranked (top 1,000 per country max) · 250 countries with results</sub>
 </td>
 </tr>
 </table>
@@ -142,9 +142,9 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 
 ### 🌐 Leading countries
 
-<sub>Combined metric of each country’s top 100 entries per ranking. Sort the full scoreboard by <a href="./rankings/global/countries-by-stars.md">★ stars</a>, <a href="./rankings/global/countries-by-followers.md">👥 followers</a> or <a href="./rankings/global/countries-by-contributions.md">🔥 contributions</a>.</sub>
+<sub>Each figure is a top-100 sum: the stars, followers or contributions of only a country’s 100 highest-ranked repositories, developers or contributors — not a national total. Sort the full scoreboard by <a href="./rankings/global/countries-by-stars.md">★ stars</a>, <a href="./rankings/global/countries-by-followers.md">👥 followers</a> or <a href="./rankings/global/countries-by-contributions.md">🔥 contributions</a>.</sub>
 
-| # | Country | ★ Stars | 👥 Followers | 🔥 Contributions |
+| # | Country | ★ Stars<br><sub>top-100 sum</sub> | 👥 Followers<br><sub>top-100 sum</sub> | 🔥 Contributions<br><sub>top-100 sum</sub> |
 | --: | :-- | --: | --: | --: |
 | 🥇 | 🇺🇸 <a href="./rankings/united-states.md">United States</a> | **12M** | 2.4M | 433k |
 | 🥈 | 🇨🇳 <a href="./rankings/china.md">China</a> | **5.3M** | 1.2M | 397k |
@@ -172,6 +172,7 @@ Every country has exactly one status per ranking. **Published** means coverage w
 - **Country attribution** comes from the public GitHub profile location — of the repository owner or of the developer — resolved by one shared, population-aware gazetteer of 250 countries and territories, 5,800+ subdivisions and 700,000+ places with native and alternate names. Ambiguous locations such as `Portland` or `Georgia` are never forced into a country.
 - **Repositories** are discovered by a continuous global scan of public non-fork repositories in descending star order, recursively partitioned by stars and creation time to work within GitHub’s 1,000-result search window, plus per-country location discovery for smaller ecosystems.
 - **Developers** are ranked by public follower count. Organizations are excluded.
+- **List caps:** each country lists at most its top 100 repositories, 1,000 developers and 1,000 contributors. A count at the cap means the list is full, not that the country has only that many. Country comparisons add up each country’s top 100 entries only.
 - **Contributors** are ranked by public contributions over a rolling 12-month window (contribution-calendar total minus restricted private contributions), measured independently of follower rankings.
 - Every candidate is re-verified by stable GitHub node ID before publication, so renamed, transferred, deleted and relocated repositories and accounts are handled.
 

@@ -9,7 +9,9 @@ Discover the most-starred GitHub repositories by country.
 | ⭐<br><sub><b>Repositories</b></sub> | <a href="./developers/README.md">👥<br><sub>Developers</sub></a> | <a href="./contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **20,980** repositories ranked
+**250** countries and territories · **20,980** repositories listed
+
+<sub>Each country lists at most its top 100 repositories — counts are list sizes, not national totals.</sub>
 
 <sub>🟢 83 published · 🟡 167 provisional</sub>
 
@@ -21,9 +23,9 @@ Discover the most-starred GitHub repositories by country.
 
 ## 🏆 Leading countries
 
-Ranked by the combined stars of each country’s top 100 repositories. <a href="./global/countries-by-stars.md">Full scoreboard →</a> &nbsp;·&nbsp; <a href="./global/repositories.md">Top 100 worldwide →</a>
+Ranked by the sum of stars across each country’s 100 highest-ranked repositories (all of them, if fewer are listed). <a href="./global/countries-by-stars.md">Full scoreboard →</a> &nbsp;·&nbsp; <a href="./global/repositories.md">Top 100 worldwide →</a>
 
-| # | Country | Combined ★ | | Leader |
+| # | Country | Stars<br><sub>top-100 sum</sub> | | Leader |
 | --: | :-- | --: | :-- | :-- |
 | 🥇 | 🇺🇸 <a href="./united-states.md">United States</a> | **12M** | ██████████ | <sub>codecrafters-io/build-your-own-x · ★ 569k</sub> |
 | 🥈 | 🇨🇳 <a href="./china.md">China</a> | **5.3M** | ████▌ | <sub>521xueweihan/HelloGitHub · ★ 195k</sub> |
@@ -43,13 +45,15 @@ Ranked by the combined stars of each country’s top 100 repositories. <a href="
 
 ## 🌐 Browse by region
 
-Countries are grouped by region and sorted by the combined stars of each country’s top 100 repositories. The dot before each count is the ranking status.
+Countries are grouped by region and sorted by the sum of stars across each country’s 100 highest-ranked repositories (all of them, if fewer are listed). The dot before each count is the ranking status.
+
+<sub>ℹ️ <b>Listed</b> is how many repositories a country’s page ranks, capped at the top 100 — not the country’s total repositories on GitHub. A full list shows 100. <b>Stars (top-100 sum)</b> adds up the stars of only the 100 highest-ranked repositories per country; repositories outside the list are not counted. It compares countries’ top tiers, not national totals.</sub>
 
 ### 🌍 Africa
 
 <sub>59 countries and territories · 59 with results · 🟢 7 published · 🟡 52 provisional · <a href="./regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Repositories | Combined ★ | Leader |
+| # | Country | Listed<br><sub>max 100</sub> | Stars<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇪🇬 [Egypt](./egypt.md) | 🟢 100 | 281k | <sub>D4Vinci/Scrapling · ★ 109k</sub> |
 | 2 | 🇳🇬 [Nigeria](./nigeria.md) | 🟢 100 | 134k | <sub>abiosoft/colima · ★ 32k</sub> |
@@ -115,7 +119,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 
 <sub>51 countries and territories · 51 with results · 🟢 26 published · 🟡 25 provisional · <a href="./regions/asia.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Repositories | Combined ★ | Leader |
+| # | Country | Listed<br><sub>max 100</sub> | Stars<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇨🇳 [China](./china.md) | 🟢 100 | 5.3M | <sub>521xueweihan/HelloGitHub · ★ 195k</sub> |
 | 2 | 🇮🇳 [India](./india.md) | 🟢 100 | 2.3M | <sub>TheAlgorithms/Python · ★ 227k</sub> |
@@ -173,7 +177,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 
 <sub>52 countries and territories · 52 with results · 🟢 35 published · 🟡 17 provisional · <a href="./regions/europe.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Repositories | Combined ★ | Leader |
+| # | Country | Listed<br><sub>max 100</sub> | Stars<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇬🇧 [United Kingdom](./united-kingdom.md) | 🟢 100 | 3.1M | <sub>nilbuild/developer-roadmap · ★ 374k</sub> |
 | 2 | 🇩🇪 [Germany](./germany.md) | 🟢 100 | 2.9M | <sub>n8n-io/n8n · ★ 214k</sub> |
@@ -232,7 +236,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 
 <sub>41 countries and territories · 41 with results · 🟢 5 published · 🟡 36 provisional · <a href="./regions/north-america.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Repositories | Combined ★ | Leader |
+| # | Country | Listed<br><sub>max 100</sub> | Stars<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇺🇸 [United States](./united-states.md) | 🟢 100 | 12M | <sub>codecrafters-io/build-your-own-x · ★ 569k</sub> |
 | 2 | 🇨🇦 [Canada](./canada.md) | 🟢 100 | 2.1M | <sub>ultraworkers/claw-code · ★ 195k</sub> |
@@ -280,7 +284,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 
 <sub>14 countries and territories · 14 with results · 🟢 7 published · 🟡 7 provisional · <a href="./regions/south-america.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Repositories | Combined ★ | Leader |
+| # | Country | Listed<br><sub>max 100</sub> | Stars<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇧🇷 [Brazil](./brazil.md) | 🟢 100 | 1.2M | <sub>avelino/awesome-go · ★ 199k</sub> |
 | 2 | 🇦🇷 [Argentina](./argentina.md) | 🟢 100 | 266k | <sub>aseprite/aseprite · ★ 42k</sub> |
@@ -301,7 +305,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 
 <sub>28 countries and territories · 28 with results · 🟢 2 published · 🟡 26 provisional · <a href="./regions/oceania.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Repositories | Combined ★ | Leader |
+| # | Country | Listed<br><sub>max 100</sub> | Stars<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇦🇺 [Australia](./australia.md) | 🟢 100 | 1.4M | <sub>jesseduffield/lazygit · ★ 84k</sub> |
 | 2 | 🇳🇿 [New Zealand](./new-zealand.md) | 🟢 100 | 389k | <sub>portainer/portainer · ★ 39k</sub> |
@@ -336,7 +340,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 
 <sub>5 countries and territories · 5 with results · 🟢 1 published · 🟡 4 provisional · <a href="./regions/antarctica.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
-| # | Country | Repositories | Combined ★ | Leader |
+| # | Country | Listed<br><sub>max 100</sub> | Stars<br><sub>top-100 sum</sub> | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇦🇶 [Antarctica](./antarctica.md) | 🟢 100 | 93k | <sub>MarlinFirmware/Marlin · ★ 18k</sub> |
 | 2 | 🇬🇸 [South Georgia &amp; South Sandwich Islands](./south-georgia-south-sandwich-islands.md) | 🟡 5 | 928 | <sub>Autossh/autossh · ★ 635</sub> |
