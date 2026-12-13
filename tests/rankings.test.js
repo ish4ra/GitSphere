@@ -92,7 +92,7 @@ test('a run that spends nothing with budget available is a stall, not success', 
   assert.equal(assessProgress({ api: { requests: 9 }, steps: { repositories: { requests: 9, pages: 9 } }, failures: [], stopReason: null }, settings).ok, true);
 });
 
-test('idle steps and overdue cycles fail the run even when other steps progress', async () => {
+test('idle steps fail the run even when other steps progress; scan health is reported separately', async () => {
   const { evaluateHealth } = await import('../src/pipeline/health.js');
   const settings = { maxRequests: 900 };
   const base = { api: { requests: 50 }, failures: [], stopReason: null };
@@ -101,9 +101,11 @@ test('idle steps and overdue cycles fail the run even when other steps progress'
   assert.equal(assessProgress({ ...base, steps: { contributions: { requests: 0, backlog: 0 }, locations: { requests: 50, pages: 50 } } }, settings).ok, true);
   assert.equal(assessProgress({ ...base, steps: { repositories: { requests: 50, pages: 50 }, locations: { requests: 0, backlog: 0 } } }, settings).ok, true, 'all countries resting is not a stall');
   assert.equal(assessProgress({ ...base, steps: { repositories: { requests: 50, pages: 50 }, locations: { requests: 0, backlog: 12 } } }, settings).reason, 'idle-step:locations');
-  const overdue = evaluateHealth({ repositoryScan: { cycle: 3, cycleStartedAt: '2026-10-01T00:00:00Z', queue: [{}], completedCycles: [] }, followerScan: null, now });
+  // A long cycle past the hard backstop is unhealthy, but the run that
+  // advanced it still made progress: the two are never conflated.
+  const overdue = evaluateHealth({ repositoryScan: { cycle: 3, floor: 50, cycleStartedAt: '2026-10-01T00:00:00Z', queue: [{ metric: [60, 70] }], completedCycles: [] }, followerScan: null, now });
   assert.equal(overdue.ok, false);
-  assert.match(overdue.issues[0], /repositories-cycle-overdue/);
-  assert.match(assessProgress({ ...base, steps: { repositories: { requests: 50, pages: 50 } }, health: overdue }, settings).reason, /^health:repositories-cycle-overdue/);
-  assert.equal(evaluateHealth({ repositoryScan: { cycle: 1, cycleStartedAt: '2026-11-20T00:00:00Z', queue: [{}], completedCycles: [] }, now }).ok, true);
+  assert.match(overdue.issues[0], /repositories-cycle-backstop/);
+  assert.deepEqual(assessProgress({ ...base, steps: { repositories: { requests: 50, pages: 50 } }, health: overdue }, settings), { ok: true, reason: 'progress' });
+  assert.equal(evaluateHealth({ repositoryScan: { cycle: 1, floor: 50, cycleStartedAt: '2026-11-20T00:00:00Z', queue: [{ metric: [60, 70] }], completedCycles: [] }, now }).ok, true);
 });

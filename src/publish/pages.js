@@ -2,7 +2,7 @@
 
 import { COUNTRIES } from '../countries.js';
 import { REPOSITORY_URL } from '../core/identity.js';
-import { STATUSES } from '../rankings/build.js';
+import { STALE_AFTER_DAYS_BY_MODE, STATUSES } from '../rankings/build.js';
 import {
   avatarUrl,
   compactNumber,
@@ -220,7 +220,7 @@ function statusExplanation(ranking) {
     case 'provisional':
       return 'These are verified results found so far; deeper discovery is still running and the list may change.';
     case 'stale':
-      return 'Some entries have not been re-verified in the last 14 days.';
+      return `Some entries have not been re-verified in the last ${STALE_AFTER_DAYS_BY_MODE[ranking.mode]} days.`;
     default:
       return '';
   }
@@ -277,7 +277,7 @@ export function renderDirectory(mode, rankings, { summary }) {
     `- ${statusText('published')} — coverage established by the global scan cutoff or by complete location discovery.`,
     `- ${statusText('provisional')} — useful verified results; discovery is still running.`,
     `- ${statusText('building')} — no results yet; discovery in progress.`,
-    `- ${statusText('stale')} — results not re-verified within 14 days.`,
+    `- ${statusText('stale')} — results not re-verified within ${STALE_AFTER_DAYS_BY_MODE[mode]} days.`,
     `- ${statusText('empty')} — discovery finished without attributable results.`,
     `- ${statusText('blocked')} — discovery failing repeatedly.`,
     '',

@@ -204,14 +204,16 @@ export async function runPipeline({
   await registry.flush();
   await ownerCandidates.save();
   report.registryEvents = { ...registry.events };
-  // Progress is assessed before publication so that only a run that made
-  // real progress is ever labelled as a successful refresh.
+  // Progress and health are assessed before publication so that only a run
+  // that made real progress is ever labelled as a successful refresh, and an
+  // unhealthy scan is reported as such rather than as "no progress".
   report.health = evaluateHealth({
     repositoryScan: await readJson(path.join(stateDir, 'repositories', 'scan.json'), null),
     followerScan: await readJson(path.join(stateDir, 'users', 'scan.json'), null),
     now: now(),
   });
   report.progress = assessProgress(report, settings, skipApi);
+  report.ok = Boolean(report.progress.ok && report.health.ok);
   report.publication = await publishAll({ root, stateDir, registry, ownerCandidates, now, report });
   report.finishedAt = now();
   report.runtimeSeconds = Math.round((Date.now() - startedAtMs) / 1000);
@@ -245,7 +247,8 @@ export function assessProgress(report, settings, skipApi) {
       }
     }
   }
-  if (report.health && !report.health.ok) return { ok: false, reason: `health:${report.health.issues[0]}` };
+  // Scan health (health.js) is reported separately: a run that advanced the
+  // scans made progress even while a long-horizon health check fails.
   return { ok: true, reason: rateLimited ? 'rate-limited-after-progress' : 'progress' };
 }
 
