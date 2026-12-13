@@ -233,10 +233,10 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/appleboy"><b>Bo-Yi Wu</b></a><br><sub>&#64;appleboy · 7,588 followers</sub></td>
-<td align="right"><b>3,687</b></td>
-<td align="right">2,865</td>
-<td align="right">671</td>
-<td align="right">136</td>
+<td align="right"><b>3,429</b></td>
+<td align="right">2,591</td>
+<td align="right">702</td>
+<td align="right">121</td>
 <td align="right">6</td>
 </tr>
 <tr>
@@ -268,21 +268,21 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/PeterDaveHello"><img src="https://avatars.githubusercontent.com/u/3691490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeterDaveHello"><b>Peter Dave Hello</b></a><br><sub>&#64;PeterDaveHello · 1,901 followers</sub></td>
+<td align="right"><b>2,918</b></td>
+<td align="right">1,339</td>
+<td align="right">1,101</td>
+<td align="right">383</td>
+<td align="right">74</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/seadog007"><img src="https://avatars.githubusercontent.com/u/5138409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seadog007"><b>尤理衡 (Li-Heng Yu)</b></a><br><sub>&#64;seadog007 · 1,499 followers</sub></td>
 <td align="right"><b>2,733</b></td>
 <td align="right">2,709</td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/PeterDaveHello"><img src="https://avatars.githubusercontent.com/u/3691490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeterDaveHello"><b>Peter Dave Hello</b></a><br><sub>&#64;PeterDaveHello · 1,901 followers</sub></td>
-<td align="right"><b>2,733</b></td>
-<td align="right">1,258</td>
-<td align="right">1,009</td>
-<td align="right">371</td>
-<td align="right">75</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -305,11 +305,11 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/JacobLinCool"><img src="https://avatars.githubusercontent.com/u/28478594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JacobLinCool"><b>JacobLinCool</b></a><br><sub>&#64;JacobLinCool · 465 followers</sub></td>
-<td align="right"><b>2,395</b></td>
-<td align="right">1,931</td>
-<td align="right">227</td>
-<td align="right">11</td>
-<td align="right">156</td>
+<td align="right"><b>2,436</b></td>
+<td align="right">1,973</td>
+<td align="right">232</td>
+<td align="right">8</td>
+<td align="right">157</td>
 </tr>
 <tr>
 <td align="right">33</td>

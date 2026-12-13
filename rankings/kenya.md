@@ -87,8 +87,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ranjian0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ranjian0/building_tools"><b>ranjian0/building&#95;tools</b></a><br><sub>Building generation addon for blender</sub></td>
-<td align="right"><b>1,550</b></td>
-<td align="right">153</td>
+<td align="right"><b>1,553</b></td>
+<td align="right">154</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -137,7 +137,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/su-sid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/su-sid/Microsoft-Office-2021"><b>su-sid/Microsoft-Office-2021</b></a><br><sub>Download and Activate Microsoft Office 2021 (Latest) for free. (Legal)</sub></td>
 <td align="right"><b>723</b></td>
-<td align="right">414</td>
+<td align="right">413</td>
 <td>—</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 182 stars; 150 attributed candidates are tracked.
-- 147 multi-repository owners are queued for expansion.
+- 145 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

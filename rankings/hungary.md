@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Gargaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gargaj/Bonzomatic"><b>Gargaj/Bonzomatic</b></a><br><sub>Live shader coding tool and Shader Showdown workhorse</sub></td>
-<td align="right"><b>1,511</b></td>
+<td align="right"><b>1,513</b></td>
 <td align="right">122</td>
 <td>C++</td>
 </tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/NagyD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NagyD/SDLPoP"><b>NagyD/SDLPoP</b></a><br><sub>An open-source port of Prince of Persia, based on the disassembly of the DOS version.</sub></td>
-<td align="right"><b>1,331</b></td>
+<td align="right"><b>1,332</b></td>
 <td align="right">183</td>
 <td>C</td>
 </tr>
@@ -597,24 +597,24 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/xenophobentx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenophobentx/takedawn"><b>xenophobentx/takedawn</b></a><br><sub>Unofficial native PC/handheld port of Burnout 3: Takedown (static recompilation). Bring your own disc.</sub></td>
+<td align="right"><b>702</b></td>
+<td align="right">37</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/adamtheone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adamtheone/canDrive"><b>adamtheone/canDrive</b></a><br><sub>Tools for hacking your car</sub></td>
 <td align="right"><b>699</b></td>
 <td align="right">178</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/vbence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vbence/stream-m"><b>vbence/stream-m</b></a><br><sub>An HTML5-compatible live streaming server supporting the WebM and H.264 formats.</sub></td>
 <td align="right"><b>698</b></td>
 <td align="right">139</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/xenophobentx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenophobentx/takedawn"><b>xenophobentx/takedawn</b></a><br><sub>Unofficial native PC/handheld port of Burnout 3: Takedown (static recompilation). Bring your own disc.</sub></td>
-<td align="right"><b>698</b></td>
-<td align="right">36</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -660,17 +660,17 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/balintkissdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balintkissdev/awesome-dos"><b>balintkissdev/awesome-dos</b></a><br><sub>Curated list of references for development of DOS applications.</sub></td>
+<td align="right"><b>653</b></td>
+<td align="right">39</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/kovacsv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kovacsv/JSModeler"><b>kovacsv/JSModeler</b></a><br><sub>A JavaScript framework to create and visualize 3D models.</sub></td>
 <td align="right"><b>651</b></td>
 <td align="right">122</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/balintkissdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balintkissdev/awesome-dos"><b>balintkissdev/awesome-dos</b></a><br><sub>Curated list of references for development of DOS applications.</sub></td>
-<td align="right"><b>651</b></td>
-<td align="right">39</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 599 stars; 150 attributed candidates are tracked.
-- 141 multi-repository owners are queued for expansion.
+- 130 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

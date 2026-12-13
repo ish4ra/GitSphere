@@ -115,8 +115,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Sandakan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sandakan/Nora"><b>Sandakan/Nora</b></a><br><sub>An elegant music player built using Electron and React. Inspired from Oto Music for Android by Piyush Mamidwar.</sub></td>
-<td align="right"><b>1,269</b></td>
-<td align="right">64</td>
+<td align="right"><b>1,270</b></td>
+<td align="right">65</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 222 stars; 150 attributed candidates are tracked.
-- 141 multi-repository owners are queued for expansion.
+- 139 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

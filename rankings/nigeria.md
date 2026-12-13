@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/JayWebtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JayWebtech/autoshorts"><b>JayWebtech/autoshorts</b></a><br><sub>AutoShorts is a local-first desktop application for turning long-form video or audio recordings into high-impact, verti…</sub></td>
-<td align="right"><b>1,613</b></td>
+<td align="right"><b>1,614</b></td>
 <td align="right">287</td>
 <td>Rust</td>
 </tr>
@@ -450,17 +450,17 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/aeroplane"><b>xt42io/aeroplane</b></a><br><sub>Deploy apps and databases on your own server.</sub></td>
+<td align="right"><b>301</b></td>
+<td align="right">50</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><img src="https://github.com/4g3nt47.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4g3nt47/Striker"><b>4g3nt47/Striker</b></a><br><sub>A Command and Control (C2)</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">41</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/aeroplane"><b>xt42io/aeroplane</b></a><br><sub>Deploy apps and databases on your own server.</sub></td>
-<td align="right"><b>300</b></td>
-<td align="right">50</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 174 stars; 150 attributed candidates are tracked.
-- 143 multi-repository owners are queued for expansion.
+- 139 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

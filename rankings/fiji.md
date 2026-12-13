@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/FJ.json">JSON</a> |
 
-> **Not yet re-verified.** 14 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -536,192 +534,192 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/innocnet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/innocnet/codex-register-extension"><b>innocnet/codex-register-extension</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/justirycn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justirycn/ComfyUI_GLM4V"><b>justirycn/ComfyUI&#95;GLM4V</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/kikyo20.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kikyo20/Git-"><b>kikyo20/Git-</b></a><br><sub>Git笔记</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/LearnerHong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LearnerHong/Surprise-Final-Exams"><b>LearnerHong/Surprise-Final-Exams</b></a><br><sub>期末考试突击资料汇总（计算机学院）。</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/mengzhilan1197.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mengzhilan1197/AR_CoreML"><b>mengzhilan1197/AR&#95;CoreML</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/micahamd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micahamd/localllama"><b>micahamd/localllama</b></a><br><sub>LLM Chatbot with local and proprietary models with integrated tools</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/navneil-naicker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/navneil-naicker/acf-galerie-4"><b>navneil-naicker/acf-galerie-4</b></a><br><sub>Enhance your WordPress website with ACF Galerie 4, a powerful and customizable gallery plugin.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/panyy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panyy0/distributedLock"><b>panyy0/distributedLock</b></a><br><sub>简单的分布式锁</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/piaokongyu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piaokongyu/yapi-2"><b>piaokongyu/yapi-2</b></a><br><sub>基于Yapi-1.8.1，添加接口运行时的请求前、请求后处理脚本。</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/rvdeo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rvdeo/beb_morphotype_index"><b>rvdeo/beb&#95;morphotype&#95;index</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/senitiki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/senitiki/password-creator"><b>senitiki/password-creator</b></a><br><sub>A simple password generator - single or in bulk.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/VanTuZ0987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VanTuZ0987/DiscordWebhookSender"><b>VanTuZ0987/DiscordWebhookSender</b></a><br><sub>Simple C# library for Discord webhook messages with custom names and avatars</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/xiamulo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiamulo/sql_agent"><b>xiamulo/sql&#95;agent</b></a><br><sub>基于 MetaGPT 框架开发的智能体数据分析，专为物流行业数据分析而设计。该系统通过多角色协作的方式，将自然语言查询需求转换为精确的 SQL 查询语句，并提供智能化的数据分析结果。</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/zahnix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zahnix/unitmaid"><b>zahnix/unitmaid</b></a><br><sub>UnitMaid Project Landing Page</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Nshcn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nshcn/time-tracker-monster"><b>Nshcn/time-tracker-monster</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
-<td><img src="https://github.com/anuraag165.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anuraag165/Java-MultiThreading"><b>anuraag165/Java-MultiThreading</b></a></td>
+<td align="right">89</td>
+<td><img src="https://github.com/anuraag165.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anuraag165/Java-MultiThreading"><b>anuraag165/Java-MultiThreading</b></a><br><sub>Java-MultiThreading demonstrates basic concurrency in Java using threads. It shows how to create threads with Runnable,…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><img src="https://github.com/ECOLS-research-group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ECOLS-research-group/DDCL"><b>ECOLS-research-group/DDCL</b></a></td>
+<td align="right">90</td>
+<td><img src="https://github.com/ECOLS-research-group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ECOLS-research-group/DDCL"><b>ECOLS-research-group/DDCL</b></a><br><sub>Static DDCL and Dynamic DDCL are two approaches to Curriculum Learning and Self-Paced Learning respectively.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/lixiufei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lixiufei/my-addRoute"><b>lixiufei/my-addRoute</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
-<td><img src="https://github.com/13403644780.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/13403644780/vcdp"><b>13403644780/vcdp</b></a></td>
+<td align="right">92</td>
+<td><img src="https://github.com/13403644780.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/13403644780/vcdp"><b>13403644780/vcdp</b></a><br><sub>Quickly build WYSIWYG video editors</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/abc-abc-abxi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abc-abc-abxi/worldhelpprojectsever"><b>abc-abc-abxi/worldhelpprojectsever</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/changyiger123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/changyiger123/vue-music"><b>changyiger123/vue-music</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/codekevcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codekevcode/quiet-depths-19003"><b>codekevcode/quiet-depths-19003</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/HeartInTheDark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeartInTheDark/mybatis-3"><b>HeartInTheDark/mybatis-3</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>Java</td>
-</tr>
-<tr>
 <td align="right">96</td>
-<td><img src="https://github.com/Iapa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iapa/Practice"><b>Iapa/Practice</b></a></td>
+<td><img src="https://github.com/HeartInTheDark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeartInTheDark/mybatis-3"><b>HeartInTheDark/mybatis-3</b></a><br><sub>阅读mybatis源码，添加中文注释</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/iceyii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iceyii/electron-init"><b>iceyii/electron-init</b></a></td>
+<td><img src="https://github.com/Iapa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iapa/Practice"><b>Iapa/Practice</b></a><br><sub>this is a desc</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/iceyii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iceyii/electron-init"><b>iceyii/electron-init</b></a><br><sub>Electron + Vue3 + Vite + Element-Plus + IndexDb</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Neikumata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Neikumata/3d-resource-space"><b>Neikumata/3d-resource-space</b></a></td>
+<td align="right">99</td>
+<td><img src="https://github.com/Neikumata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Neikumata/3d-resource-space"><b>Neikumata/3d-resource-space</b></a><br><sub>3D resource space visualization with FastAPI + Three.js</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/PARISHAPPYTIME.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PARISHAPPYTIME/utils"><b>PARISHAPPYTIME/utils</b></a></td>
+<td align="right">100</td>
+<td><img src="https://github.com/PARISHAPPYTIME.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PARISHAPPYTIME/utils"><b>PARISHAPPYTIME/utils</b></a><br><sub>开发功能用来便捷平时项目开发</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Vue</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/sheltonliu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sheltonliu/WebRTC_demo"><b>sheltonliu/WebRTC&#95;demo</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>Java</td>
 </tr>
 </tbody>
 </table>
@@ -731,8 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1 stars; 149 attributed candidates are tracked.
-- 14 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

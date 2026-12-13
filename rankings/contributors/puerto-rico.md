@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/shawntabrizi"><img src="https://avatars.githubusercontent.com/u/1860335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shawntabrizi"><b>Shawn Tabrizi</b></a><br><sub>&#64;shawntabrizi · 1,110 followers</sub></td>
+<td><a href="https://github.com/shawntabrizi"><img src="https://avatars.githubusercontent.com/u/1860335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shawntabrizi"><b>Shawn Tabrizi</b></a><br><sub>&#64;shawntabrizi · 1,109 followers</sub></td>
 <td align="right"><b>3,041</b></td>
 <td align="right">2,826</td>
 <td align="right">116</td>
@@ -224,10 +224,10 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/NathanSweet"><img src="https://avatars.githubusercontent.com/u/434010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NathanSweet"><b>Nathan Sweet</b></a><br><sub>&#64;NathanSweet · 594 followers</sub></td>
-<td align="right"><b>335</b></td>
-<td align="right">293</td>
+<td align="right"><b>336</b></td>
+<td align="right">296</td>
 <td align="right">21</td>
-<td align="right">4</td>
+<td align="right">2</td>
 <td align="right">15</td>
 </tr>
 <tr>
@@ -277,15 +277,6 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/vermouth1992"><img src="https://avatars.githubusercontent.com/u/10685560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vermouth1992"><b>Chi Zhang</b></a><br><sub>&#64;vermouth1992 · 389 followers</sub></td>
-<td align="right"><b>294</b></td>
-<td align="right">53</td>
-<td align="right">56</td>
-<td align="right">180</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/adamb"><img src="https://avatars.githubusercontent.com/u/4441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamb"><b>Adam Beguelin</b></a><br><sub>&#64;adamb · 68 followers</sub></td>
 <td align="right"><b>281</b></td>
 <td align="right">176</td>
@@ -294,7 +285,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/kevgom018"><img src="https://avatars.githubusercontent.com/u/157429350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevgom018"><b>Kevin J. Gomez</b></a><br><sub>&#64;kevgom018 · 4 followers</sub></td>
 <td align="right"><b>265</b></td>
 <td align="right">181</td>
@@ -303,7 +294,7 @@
 <td align="right">19</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/gmena83"><img src="https://avatars.githubusercontent.com/u/206112483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmena83"><b>Gonzalo Mena - Menatech</b></a><br><sub>&#64;gmena83 · 0 followers</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">199</td>
@@ -312,7 +303,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/alexgqh"><img src="https://avatars.githubusercontent.com/u/33028977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexgqh"><b>Alex Amin</b></a><br><sub>&#64;alexgqh · 0 followers</sub></td>
 <td align="right"><b>250</b></td>
 <td align="right">239</td>
@@ -321,7 +312,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/sosaramosalexis"><img src="https://avatars.githubusercontent.com/u/234006201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sosaramosalexis"><b>Alexis Sosa Ramos</b></a><br><sub>&#64;sosaramosalexis · 0 followers</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">225</td>
@@ -330,7 +321,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/mattvv"><img src="https://avatars.githubusercontent.com/u/117194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattvv"><b>Matt Van</b></a><br><sub>&#64;mattvv · 68 followers</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">174</td>
@@ -339,13 +330,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/nemesis312"><img src="https://avatars.githubusercontent.com/u/3952112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nemesis312"><b>Lesther Ruiz</b></a><br><sub>&#64;nemesis312 · 4 followers</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">173</td>
 <td align="right">25</td>
 <td align="right">2</td>
 <td align="right">11</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/vermouth1992"><img src="https://avatars.githubusercontent.com/u/10685560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vermouth1992"><b>Chi Zhang</b></a><br><sub>&#64;vermouth1992 · 389 followers</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">36</td>
+<td align="right">38</td>
+<td align="right">147</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">37</td>

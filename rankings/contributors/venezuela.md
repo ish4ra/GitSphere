@@ -61,21 +61,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/danestves"><img src="https://avatars.githubusercontent.com/u/31737273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danestves"><b>Daniel Esteves</b></a><br><sub>&#64;danestves · 264 followers</sub></td>
+<td align="right"><b>3,911</b></td>
+<td align="right">2,551</td>
+<td align="right">1,323</td>
+<td align="right">3</td>
+<td align="right">24</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/jesusgraterol"><img src="https://avatars.githubusercontent.com/u/136823357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesusgraterol"><b>Jesus Graterol</b></a><br><sub>&#64;jesusgraterol · 109 followers</sub></td>
 <td align="right"><b>3,665</b></td>
 <td align="right">2,939</td>
 <td align="right">713</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/danestves"><img src="https://avatars.githubusercontent.com/u/31737273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danestves"><b>Daniel Esteves</b></a><br><sub>&#64;danestves · 264 followers</sub></td>
-<td align="right"><b>3,081</b></td>
-<td align="right">2,145</td>
-<td align="right">912</td>
-<td align="right">2</td>
-<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -142,9 +142,9 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/joakor89"><img src="https://avatars.githubusercontent.com/u/45221528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joakor89"><b>Joaco L.</b></a><br><sub>&#64;joakor89 · 285 followers</sub></td>
-<td align="right"><b>438</b></td>
-<td align="right">435</td>
+<td><a href="https://github.com/joakor89"><img src="https://avatars.githubusercontent.com/u/45221528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joakor89"><b>Joaco L.</b></a><br><sub>&#64;joakor89 · 284 followers</sub></td>
+<td align="right"><b>410</b></td>
+<td align="right">407</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -655,6 +655,15 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/jestevez"><img src="https://avatars.githubusercontent.com/u/775669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jestevez"><b>Jose Luis Estevez</b></a><br><sub>&#64;jestevez · 322 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/ch1nux"><img src="https://avatars.githubusercontent.com/u/8890124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ch1nux"><b>El Aguacate 🥑</b></a><br><sub>&#64;ch1nux · 124 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -663,19 +672,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/fcoagz"><img src="https://avatars.githubusercontent.com/u/103836660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fcoagz"><b>Francisco Griman</b></a><br><sub>&#64;fcoagz · 124 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/jestevez"><img src="https://avatars.githubusercontent.com/u/775669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jestevez"><b>Jose Luis Estevez</b></a><br><sub>&#64;jestevez · 322 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

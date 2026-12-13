@@ -220,15 +220,15 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/diptomondal007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diptomondal007/GoLangBooks"><b>diptomondal007/GoLangBooks</b></a><br><sub>A Curated Collection of Go Programming Books</sub></td>
-<td align="right"><b>1,470</b></td>
+<td align="right"><b>1,471</b></td>
 <td align="right">54</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/rng70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rng70/TryHackMe-Roadmap"><b>rng70/TryHackMe-Roadmap</b></a><br><sub>a list of 350+ Free TryHackMe rooms to start learning cybersecurity with THM</sub></td>
-<td align="right"><b>1,455</b></td>
-<td align="right">550</td>
+<td align="right"><b>1,456</b></td>
+<td align="right">551</td>
 <td>—</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 576 stars; 150 attributed candidates are tracked.
-- 138 multi-repository owners are queued for expansion.
+- 130 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 172 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

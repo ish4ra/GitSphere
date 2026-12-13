@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/DDos-Attack"><b>Ha3MrX/DDos-Attack</b></a><br><sub>DDos-Attack Is A Python script online Attack</sub></td>
-<td align="right"><b>1,845</b></td>
+<td align="right"><b>1,844</b></td>
 <td align="right">918</td>
 <td>Python</td>
 </tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/facebook-cracker"><b>Ha3MrX/facebook-cracker</b></a><br><sub>Facebook Cracker Version 1.0 can crack into Facebook Database 100% without Interruption By Facebook Firewall</sub></td>
-<td align="right"><b>782</b></td>
+<td align="right"><b>783</b></td>
 <td align="right">391</td>
 <td>Python</td>
 </tr>
@@ -359,367 +359,367 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/FinNLP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FinNLP/synonyms"><b>FinNLP/synonyms</b></a><br><sub>📦 JavaScript library to return the synonyms of the word ~ 27779 words</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">12</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/raf-4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raf-4/kali-Linux-android"><b>raf-4/kali-Linux-android</b></a></td>
+<td align="right"><b>67</b></td>
+<td align="right">24</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/IRAQ-hacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRAQ-hacker/hack-instagram"><b>IRAQ-hacker/hack-instagram</b></a><br><sub>thia tool hack instagram from attack password and fund password no block</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">8</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Ledear-Hacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ledear-Hacker/LEDEAR_HACKING"><b>Ledear-Hacker/LEDEAR&#95;HACKING</b></a></td>
 <td align="right"><b>63</b></td>
 <td align="right">33</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">53</td>
+<td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/routersploit"><b>Ha3MrX/routersploit</b></a><br><sub>A router Sploit is the core of anyone&#39;s internet experience, but sadly most people don&#39;t spend much time setting up thi…</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">19</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/sydney-ai"><b>PawanOsman/sydney-ai</b></a><br><sub>NodeJS Client for the new Bing AI ChatBot (Sydney GPT4)</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">55</td>
+<td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/HashCrack"><b>Ha3MrX/HashCrack</b></a><br><sub>hashcrack is a python script which uses online hash crackers to find cleartext of a hash in less than 3 seconds</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/PyGPT"><b>PawanOsman/PyGPT</b></a> <sub>archived</sub><br><sub>Python implementation of Unofficial ChatGPT Client</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">57</td>
 <td><img src="https://github.com/kurdi-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurdi-dev/fib-sdk"><b>kurdi-dev/fib-sdk</b></a><br><sub>A Node.js SDK for First Iraqi Bank&#39;s online payment.</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">58</td>
+<td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/Payload"><b>Ha3MrX/Payload</b></a><br><sub>Binaries Payloads Web Payloads Scripting Payloads Shellcode</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">9</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/somarkn99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somarkn99/laravel-telegram-gateway"><b>somarkn99/laravel-telegram-gateway</b></a><br><sub>A Laravel package to send verification codes via Telegram using the Telegram Gateway API. Easily integrate Telegram-bas…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">7</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">60</td>
+<td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/Top10REMOTEACCES"><b>Ha3MrX/Top10REMOTEACCES</b></a><br><sub>Top10REMOTEACCES FOR KALI LINUX 2018.1 Windows+Android</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">16</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/abdulbasit-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdulbasit-dev/laravel-windmill-dashboard"><b>abdulbasit-dev/laravel-windmill-dashboard</b></a><br><sub>Ready Laravel Admin Dashboard with Windmill Template</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">3</td>
 <td>Blade</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Aziz-AXG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aziz-AXG/Aziz-AXG"><b>Aziz-AXG/Aziz-AXG</b></a></td>
 <td align="right"><b>29</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">63</td>
 <td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/react-vue-turborepo-starter"><b>munafio/react-vue-turborepo-starter</b></a><br><sub>Turborepo starter with React (Next.js), Vue (Nuxt.js), tailwindCSS, and TypeScript</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">64</td>
 <td><img src="https://github.com/RawandDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RawandDev/simple-resume-builder"><b>RawandDev/simple-resume-builder</b></a><br><sub>Simple yet elegant resume builder.</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">65</td>
 <td><img src="https://github.com/sajjad-salam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sajjad-salam/auto-follow-github"><b>sajjad-salam/auto-follow-github</b></a><br><sub>script to automatically follow github accounts</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">66</td>
 <td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/CharPlay"><b>PawanOsman/CharPlay</b></a><br><sub>An AI character chat playground with a modern UI</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">67</td>
 <td><img src="https://github.com/TARQkop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TARQkop/Nova-Ai"><b>TARQkop/Nova-Ai</b></a><br><sub>AI-powered Windows desktop assistant with voice mode, Electron UI, local memory indexing, and system automation.</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Mohammadkrd1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohammadkrd1/Strong-Password-Generator"><b>Mohammadkrd1/Strong-Password-Generator</b></a><br><sub>This Python script generates a random 20-character password with a mix of letters, digits, and special characters, copy…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">69</td>
 <td><img src="https://github.com/ShahramShakiba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ShahramShakiba/ThreeJS-Portfolio"><b>ShahramShakiba/ThreeJS-Portfolio</b></a><br><sub>For this project, the focus is on creating an interactive experience where users can engage by moving an Avatar of my i…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Al-Taie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Al-Taie/quick-mailer"><b>Al-Taie/quick-mailer</b></a><br><sub>This Module help you to send fast Email And you can attach image, audio, and other files easily.🌸</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">71</td>
 <td><img src="https://github.com/dashty94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dashty94/mui-rhf-library"><b>dashty94/mui-rhf-library</b></a><br><sub>A set of configured Material UI form inputs configured with React Hook Form and Yup.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">72</td>
 <td><img src="https://github.com/sudadom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudadom/arabic-motion-graphics-skill"><b>sudadom/arabic-motion-graphics-skill</b></a><br><sub>Agent skill for Arabic RTL motion graphics — reels, explainers, logo reveals with Remotion</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">73</td>
 <td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/LangoTranslator"><b>PawanOsman/LangoTranslator</b></a><br><sub>Lango Translator is a free messenger bot for translation</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">74</td>
 <td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/Tunnel"><b>PawanOsman/Tunnel</b></a><br><sub>Make your local projects online</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">75</td>
 <td><img src="https://github.com/HassanFulaih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HassanFulaih/flutter-chat-app"><b>HassanFulaih/flutter-chat-app</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">76</td>
 <td><img src="https://github.com/makwanbarzan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/makwanbarzan/CoronaTracker"><b>makwanbarzan/CoronaTracker</b></a><br><sub>A Coronavirus (COVID-19) tracker app.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">5</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">77</td>
 <td><img src="https://github.com/codenashwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codenashwan/codenashwan"><b>codenashwan/codenashwan</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">78</td>
 <td><img src="https://github.com/rahman-O.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahman-O/Django-Vue-Challenge"><b>rahman-O/Django-Vue-Challenge</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">79</td>
 <td><img src="https://github.com/arikarim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arikarim/React-Rails-Back-End"><b>arikarim/React-Rails-Back-End</b></a><br><sub>This is prepared Rails authentication template, part of React-Rails authentication, Rails back-end and logic are built…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">80</td>
 <td><img src="https://github.com/ditkrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ditkrg/rabbit_carrots"><b>ditkrg/rabbit&#95;carrots</b></a><br><sub>A simple RabbitMQ consumer manager for Rails apps</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">81</td>
 <td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/cubetalk"><b>munafio/cubetalk</b></a><br><sub>Open source web application to send/receive anonymous feedback like (Sarahah/Sayat) built using Laravel PHP Framework</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">8</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">82</td>
 <td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/BotCrypt"><b>PawanOsman/BotCrypt</b></a><br><sub>Encrypt &amp; Decrypt Strings and Bytes with Password</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Gruce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gruce/laravel-starter-template"><b>Gruce/laravel-starter-template</b></a><br><sub>Laravel Starter Template</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">84</td>
 <td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/apiminer"><b>munafio/apiminer</b></a><br><sub>Automatically generate Postman collections from your frontend codebase.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">85</td>
 <td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/sirius-php-framework"><b>munafio/sirius-php-framework</b></a> <sub>archived</sub><br><sub>A Very Simple PHP Framework (MVC)</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">86</td>
 <td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/chatgpt-io-server"><b>PawanOsman/chatgpt-io-server</b></a><br><sub>A Socket server for chatgpt-io</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">87</td>
 <td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/laravel-granular-permissions"><b>munafio/laravel-granular-permissions</b></a><br><sub>Laravel Backend API for the tutorial (Granular permissions with Laravel APIs &amp; React frontend)</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">88</td>
 <td><img src="https://github.com/yousifnimah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yousifnimah/NumToWordsGo"><b>yousifnimah/NumToWordsGo</b></a><br><sub>A lightweight Go library that provides a simple function to convert numeric values into their corresponding word repres…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">89</td>
 <td><img src="https://github.com/falahgs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/falahgs/Brave-Gemini-Research-MCP-Server"><b>falahgs/Brave-Gemini-Research-MCP-Server</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Bakhtyar25.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bakhtyar25/Bakhtyar25"><b>Bakhtyar25/Bakhtyar25</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">91</td>
 <td><img src="https://github.com/rebaz36.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebaz36/M1Capstone"><b>rebaz36/M1Capstone</b></a><br><sub>The goal of this project is to build a simple multipage page responsive conference website which will be coming up late…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">92</td>
 <td><img src="https://github.com/ROOKA-IIIIIIIIIIIIIIIIIIIIIIIII.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ROOKA-IIIIIIIIIIIIIIIIIIIIIIIII/reWASD"><b>ROOKA-IIIIIIIIIIIIIIIIIIIIIIIII/reWASD</b></a><br><sub>reWASD Source Code &amp; Crack</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">93</td>
 <td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/oursms-laravel"><b>munafio/oursms-laravel</b></a><br><sub>Laravel OurSMS API Integration</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">94</td>
 <td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/Real-time-web-chatting-using-ratchet"><b>munafio/Real-time-web-chatting-using-ratchet</b></a><br><sub>simple web chat application built with ratchet php library with simple ui design</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">95</td>
 <td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/xForUp-simple-file-uploader-with-php"><b>munafio/xForUp-simple-file-uploader-with-php</b></a><br><sub>xForUp is a simple file uploader with php without need a user accounts .. more than 20 file types allowed and wonderful…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>Hack</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Azad77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azad77/Azad77"><b>Azad77/Azad77</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">97</td>
+<td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/Gophish-Templates-Pack"><b>Ha3MrX/Gophish-Templates-Pack</b></a><br><sub>A collection of high-quality, pixel-perfect Gophish templates for security awareness training and ethical hacking labs.…</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/react-github-user-stats"><b>munafio/react-github-user-stats</b></a><br><sub>Get Github user&#39;s stats using React Hooks.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">99</td>
 <td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/AndyStore-responsive-web-template-for-mobile-apps"><b>munafio/AndyStore-responsive-web-template-for-mobile-apps</b></a><br><sub>AndyStore &#124; Responsive web template for mobile apps with HTML CSS JS</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">6</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">100</td>
 <td><img src="https://github.com/FardinRastakhiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FardinRastakhiz/QuickCharNet"><b>FardinRastakhiz/QuickCharNet</b></a><br><sub>QuickCharNet is a deep learning project that leverages an efficient character-level Convolutional Neural Network (CNN)…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/vjlu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vjlu/aab-to-apk-by-vjlu"><b>vjlu/aab-to-apk-by-vjlu</b></a><br><sub>a tool written with vb.net based on bundletool.jar and java, very fast, very quick, 3 clicks only.</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>Visual Basic .NET</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/PawanOsman"><b>PawanOsman/PawanOsman</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">3</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/omarnasser199789.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarnasser199789/HiErbil-Mobile"><b>omarnasser199789/HiErbil-Mobile</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/programmerfemo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/programmerfemo/MetroModernUI-CSharp"><b>programmerfemo/MetroModernUI-CSharp</b></a><br><sub>Metro Modern UI in C# Application</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Asiasama710.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asiasama710/FlutterMoveApp"><b>Asiasama710/FlutterMoveApp</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/WebCoder-responsive-web-template-with-bootstrap"><b>munafio/WebCoder-responsive-web-template-with-bootstrap</b></a><br><sub>WebCoder responsive web template with HTML / CSS / JS / BOOTSTRAP .. It&#39;s personal website template for learning how to…</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/devfalah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devfalah/movie-app-flutter-riverpod-"><b>devfalah/movie-app-flutter-riverpod-</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Dart</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
+- 147 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

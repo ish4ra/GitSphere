@@ -125,11 +125,11 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/akalongman"><img src="https://avatars.githubusercontent.com/u/423050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akalongman"><b>Avtandil Kikabidze</b></a><br><sub>&#64;akalongman · 264 followers</sub></td>
-<td align="right"><b>1,279</b></td>
-<td align="right">1,206</td>
-<td align="right">31</td>
+<td align="right"><b>1,403</b></td>
+<td align="right">1,316</td>
+<td align="right">42</td>
 <td align="right">0</td>
-<td align="right">23</td>
+<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -178,7 +178,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/rakivo"><img src="https://avatars.githubusercontent.com/u/125209434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakivo"><b>Mark Tyrkba</b></a><br><sub>&#64;rakivo · 34 followers</sub></td>
+<td><a href="https://github.com/rakivo"><img src="https://avatars.githubusercontent.com/u/125209434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakivo"><b>Mark Tyrkba</b></a><br><sub>&#64;rakivo · 36 followers</sub></td>
 <td align="right"><b>745</b></td>
 <td align="right">685</td>
 <td align="right">3</td>
@@ -259,6 +259,15 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/7rulnik"><img src="https://avatars.githubusercontent.com/u/5969049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7rulnik"><b>Valentin Semirulnik</b></a><br><sub>&#64;7rulnik · 369 followers</sub></td>
+<td align="right"><b>291</b></td>
+<td align="right">126</td>
+<td align="right">116</td>
+<td align="right">1</td>
+<td align="right">23</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/ViktorUJ"><img src="https://avatars.githubusercontent.com/u/23632402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ViktorUJ"><b>VIKTAR MIKALAYEU</b></a><br><sub>&#64;ViktorUJ · 186 followers</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">160</td>
@@ -267,7 +276,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/otarza"><img src="https://avatars.githubusercontent.com/u/1330491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/otarza"><b>Otar Zakalashvili</b></a><br><sub>&#64;otarza · 206 followers</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">190</td>
@@ -276,7 +285,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/4RN1"><img src="https://avatars.githubusercontent.com/u/160133762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4RN1"><b>Anri Begeladze</b></a><br><sub>&#64;4RN1 · 124 followers</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">194</td>
@@ -285,7 +294,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/RuVerr"><img src="https://avatars.githubusercontent.com/u/161845079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RuVerr"><b>Rubo Vermishayn</b></a><br><sub>&#64;RuVerr · 2 followers</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">190</td>
@@ -294,7 +303,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/pridont"><img src="https://avatars.githubusercontent.com/u/82287873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pridont"><b>Pridon Tetradze</b></a><br><sub>&#64;pridont · 24 followers</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">145</td>
@@ -303,22 +312,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/catherineisonline"><img src="https://avatars.githubusercontent.com/u/63928803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/catherineisonline"><b>Ekaterine Mitagvaria</b></a><br><sub>&#64;catherineisonline · 2,306 followers</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">101</td>
 <td align="right">42</td>
 <td align="right">0</td>
 <td align="right">51</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/7rulnik"><img src="https://avatars.githubusercontent.com/u/5969049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7rulnik"><b>Valentin Semirulnik</b></a><br><sub>&#64;7rulnik · 369 followers</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">66</td>
-<td align="right">80</td>
-<td align="right">1</td>
-<td align="right">20</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -1002,10 +1002,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 173 of 495 discovered developers (322 awaiting measurement).
+- **Measured:** 173 of 499 discovered developers (326 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 3 of 166 in round 2.
+- **Location discovery:** term 6 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

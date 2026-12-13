@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **56** | 13 Dec 2026 | <a href="../data/VU.json">JSON</a> |
 
-> **Not yet re-verified.** 52 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 51 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/opalcoinnet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opalcoinnet/opalcoin"><b>opalcoinnet/opalcoin</b></a></td>
+<td><img src="https://github.com/opalcoinnet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opalcoinnet/opalcoin"><b>opalcoinnet/opalcoin</b></a><br><sub>Blockchain of OpalCoin</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td>C++</td>
@@ -424,7 +424,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 56 attributed candidates are tracked.
-- 52 entries were carried over from the previous dataset and are pending revalidation.
+- 51 entries were carried over from the previous dataset and are pending revalidation.
 - 57 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 22 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

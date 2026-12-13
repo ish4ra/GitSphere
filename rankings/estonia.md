@@ -228,7 +228,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/harrisiirak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harrisiirak/cron-parser"><b>harrisiirak/cron-parser</b></a><br><sub>Typescript library for parsing crontab instructions</sub></td>
 <td align="right"><b>1,502</b></td>
-<td align="right">190</td>
+<td align="right">192</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 487 stars; 150 attributed candidates are tracked.
-- 140 multi-repository owners are queued for expansion.
+- 133 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

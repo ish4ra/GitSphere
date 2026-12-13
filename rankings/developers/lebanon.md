@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/AmmarMohanna"><img src="https://avatars.githubusercontent.com/u/32446816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmmarMohanna"><b>Ammar Mohanna</b></a><br><sub>&#64;AmmarMohanna</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">19</td>
 <td><sub>Beirut, Lebanon</sub></td>
 </tr>

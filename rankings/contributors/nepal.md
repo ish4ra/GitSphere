@@ -187,7 +187,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/Darshan808"><img src="https://avatars.githubusercontent.com/u/127468609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darshan808"><b>Darshan Paudyal</b></a><br><sub>&#64;Darshan808 · 106 followers</sub></td>
+<td><a href="https://github.com/Darshan808"><img src="https://avatars.githubusercontent.com/u/127468609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darshan808"><b>Darshan Paudyal</b></a><br><sub>&#64;Darshan808 · 105 followers</sub></td>
 <td align="right"><b>1,046</b></td>
 <td align="right">503</td>
 <td align="right">219</td>
@@ -439,7 +439,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/thegauravgiri"><img src="https://avatars.githubusercontent.com/u/64427471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thegauravgiri"><b>Gaurav Giri</b></a><br><sub>&#64;thegauravgiri · 106 followers</sub></td>
+<td><a href="https://github.com/thegauravgiri"><img src="https://avatars.githubusercontent.com/u/64427471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thegauravgiri"><b>Gaurav Giri</b></a><br><sub>&#64;thegauravgiri · 108 followers</sub></td>
 <td align="right"><b>302</b></td>
 <td align="right">265</td>
 <td align="right">23</td>
@@ -520,6 +520,15 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/kzwkt"><img src="https://avatars.githubusercontent.com/u/9437935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kzwkt"><b>kzwkt</b></a><br><sub>&#64;kzwkt · 254 followers</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">151</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/ShoomanKhatri"><img src="https://avatars.githubusercontent.com/u/112597601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShoomanKhatri"><b>Shooman Khatri</b></a><br><sub>&#64;ShoomanKhatri · 98 followers</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">167</td>
@@ -528,22 +537,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/devsdenepal"><img src="https://avatars.githubusercontent.com/u/111997815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devsdenepal"><b>Dev Gautam Kumar (Nikhil Anand)</b></a><br><sub>&#64;devsdenepal · 141 followers</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">138</td>
 <td align="right">12</td>
 <td align="right">2</td>
 <td align="right">16</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><a href="https://github.com/kzwkt"><img src="https://avatars.githubusercontent.com/u/9437935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kzwkt"><b>kzwkt</b></a><br><sub>&#64;kzwkt · 254 followers</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">143</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -710,7 +710,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/jrohitofficial"><img src="https://avatars.githubusercontent.com/u/84499372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrohitofficial"><b>Rohit Jha</b></a><br><sub>&#64;jrohitofficial · 12,395 followers</sub></td>
-<td align="right"><b>103</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">60</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1344,7 +1344,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 161 of 863 discovered developers (702 awaiting measurement).
+- **Measured:** 161 of 865 discovered developers (704 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 69 in round 1.

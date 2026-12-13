@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Gnzikoune"><img src="https://avatars.githubusercontent.com/u/100915453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gnzikoune"><b>Gildas Nzikouné</b></a><br><sub>&#64;Gnzikoune · 1 followers</sub></td>
+<td><a href="https://github.com/Gnzikoune"><img src="https://avatars.githubusercontent.com/u/100915453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gnzikoune"><b>Gildas Nzikouné</b></a><br><sub>&#64;Gnzikoune · 2 followers</sub></td>
 <td align="right"><b>645</b></td>
 <td align="right">487</td>
 <td align="right">100</td>
@@ -115,7 +115,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/nnangassejb10"><img src="https://avatars.githubusercontent.com/u/142307384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nnangassejb10"><b>gloire jb nnang</b></a><br><sub>&#64;nnangassejb10 · 2 followers</sub></td>
+<td><a href="https://github.com/nnangassejb10"><img src="https://avatars.githubusercontent.com/u/142307384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nnangassejb10"><b>gloire jb nnang</b></a><br><sub>&#64;nnangassejb10 · 3 followers</sub></td>
 <td align="right"><b>303</b></td>
 <td align="right">261</td>
 <td align="right">0</td>
@@ -169,7 +169,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Mficius"><img src="https://avatars.githubusercontent.com/u/93815002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mficius"><b>Sigmund MAYITOUKOU</b></a><br><sub>&#64;Mficius · 1 followers</sub></td>
+<td><a href="https://github.com/Mficius"><img src="https://avatars.githubusercontent.com/u/93815002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mficius"><b>Sigmund MAYITOUKOU</b></a><br><sub>&#64;Mficius · 2 followers</sub></td>
 <td align="right"><b>230</b></td>
 <td align="right">213</td>
 <td align="right">8</td>
@@ -178,7 +178,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/Dylan245-droid"><img src="https://avatars.githubusercontent.com/u/67437542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dylan245-droid"><b>Dylan ONDO</b></a><br><sub>&#64;Dylan245-droid · 23 followers</sub></td>
+<td><a href="https://github.com/Dylan245-droid"><img src="https://avatars.githubusercontent.com/u/67437542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dylan245-droid"><b>Dylan ONDO</b></a><br><sub>&#64;Dylan245-droid · 22 followers</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">202</td>
 <td align="right">10</td>
@@ -259,15 +259,6 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/NGOUBADJAMBO-Richard"><img src="https://avatars.githubusercontent.com/u/158032337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NGOUBADJAMBO-Richard"><b>NGOUBADJAMBO Richard</b></a><br><sub>&#64;NGOUBADJAMBO-Richard · 8 followers</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">81</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/LeRoiSayn"><img src="https://avatars.githubusercontent.com/u/215677677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeRoiSayn"><b>MASSIV Saine</b></a><br><sub>&#64;LeRoiSayn · 0 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">107</td>
@@ -276,11 +267,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Ludovic-martinien"><img src="https://avatars.githubusercontent.com/u/151626356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ludovic-martinien"><b>Mr Dev&#95;Web&#95;&amp;&#95;Mobile</b></a><br><sub>&#64;Ludovic-martinien · 5 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">106</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/NGOUBADJAMBO-Richard"><img src="https://avatars.githubusercontent.com/u/158032337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NGOUBADJAMBO-Richard"><b>NGOUBADJAMBO Richard</b></a><br><sub>&#64;NGOUBADJAMBO-Richard · 8 followers</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">81</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1014,7 +1014,7 @@
 - **Measured:** 174 of 361 discovered developers (187 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 20 of 45 in round 1.
+- **Location discovery:** term 23 of 45 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

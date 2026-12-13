@@ -550,7 +550,7 @@
 <td align="right">76</td>
 <td><a href="https://github.com/pirazz12"><img src="https://avatars.githubusercontent.com/u/237986627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pirazz12"><b>pirazzz</b></a><br><sub>&#64;pirazz12</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">7</td>
+<td align="right">9</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>

@@ -160,21 +160,21 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/knqyf263"><img src="https://avatars.githubusercontent.com/u/2253692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knqyf263"><b>Teppei Fukuda</b></a><br><sub>&#64;knqyf263 · 1,008 followers</sub></td>
-<td align="right"><b>2,690</b></td>
-<td align="right">2,222</td>
-<td align="right">91</td>
-<td align="right">327</td>
-<td align="right">37</td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/mudrii"><img src="https://avatars.githubusercontent.com/u/220262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mudrii"><b>mudrii</b></a><br><sub>&#64;mudrii · 60 followers</sub></td>
 <td align="right"><b>2,662</b></td>
 <td align="right">2,496</td>
 <td align="right">98</td>
 <td align="right">11</td>
 <td align="right">29</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/knqyf263"><img src="https://avatars.githubusercontent.com/u/2253692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knqyf263"><b>Teppei Fukuda</b></a><br><sub>&#64;knqyf263 · 1,008 followers</sub></td>
+<td align="right"><b>2,514</b></td>
+<td align="right">2,047</td>
+<td align="right">85</td>
+<td align="right">337</td>
+<td align="right">32</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -484,21 +484,21 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/EslamKamel89"><img src="https://avatars.githubusercontent.com/u/157636887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EslamKamel89"><b>Eslam Kamel</b></a><br><sub>&#64;EslamKamel89 · 398 followers</sub></td>
+<td align="right"><b>397</b></td>
+<td align="right">312</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/prashanth-sams"><img src="https://avatars.githubusercontent.com/u/2948696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prashanth-sams"><b>Prashanth Sams</b></a><br><sub>&#64;prashanth-sams · 157 followers</sub></td>
 <td align="right"><b>387</b></td>
 <td align="right">315</td>
 <td align="right">35</td>
 <td align="right">2</td>
 <td align="right">23</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/EslamKamel89"><img src="https://avatars.githubusercontent.com/u/157636887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EslamKamel89"><b>Eslam Kamel</b></a><br><sub>&#64;EslamKamel89 · 397 followers</sub></td>
-<td align="right"><b>359</b></td>
-<td align="right">267</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -763,7 +763,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/techwithtim"><img src="https://avatars.githubusercontent.com/u/35348871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techwithtim"><b>Tim Ruscica</b></a><br><sub>&#64;techwithtim · 25,340 followers</sub></td>
+<td><a href="https://github.com/techwithtim"><img src="https://avatars.githubusercontent.com/u/35348871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techwithtim"><b>Tim Ruscica</b></a><br><sub>&#64;techwithtim · 25,341 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">43</td>
 <td align="right">1</td>

@@ -35,8 +35,8 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/SergioRibera"><img src="https://avatars.githubusercontent.com/u/56278796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SergioRibera"><b>Sergio Alejandro Ribera Costa</b></a><br><sub>&#64;SergioRibera · 262 followers</sub></td>
-<td align="right"><b>3,726</b></td>
-<td align="right">3,625</td>
+<td align="right"><b>4,963</b></td>
+<td align="right">4,861</td>
 <td align="right">24</td>
 <td align="right">47</td>
 <td align="right">1</td>
@@ -961,15 +961,6 @@
 </tr>
 <tr>
 <td align="right">105</td>
-<td><a href="https://github.com/cuevhv"><img src="https://avatars.githubusercontent.com/u/10300397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuevhv"><b>Hanz</b></a><br><sub>&#64;cuevhv · 10 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">106</td>
 <td><a href="https://github.com/nata-regue"><img src="https://avatars.githubusercontent.com/u/107584857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nata-regue"><b>Luz Reguerin</b></a><br><sub>&#64;nata-regue · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
@@ -978,7 +969,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">107</td>
+<td align="right">106</td>
 <td><a href="https://github.com/Alfredo-04"><img src="https://avatars.githubusercontent.com/u/169950145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alfredo-04"><b>Alfredo</b></a><br><sub>&#64;Alfredo-04 · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
@@ -987,13 +978,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">108</td>
+<td align="right">107</td>
 <td><a href="https://github.com/alebej"><img src="https://avatars.githubusercontent.com/u/125232347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alebej"><b>Alejandro Bejarano</b></a><br><sub>&#64;alebej · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">108</td>
+<td><a href="https://github.com/cuevhv"><img src="https://avatars.githubusercontent.com/u/10300397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuevhv"><b>Hanz</b></a><br><sub>&#64;cuevhv · 10 followers</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">109</td>

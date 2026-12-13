@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **63** | 13 Dec 2026 | <a href="../data/DM.json">JSON</a> |
 
-> **Not yet re-verified.** 54 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 45 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -88,66 +88,66 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/CodeAriCos28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeAriCos28/MCL_FINANZA"><b>CodeAriCos28/MCL&#95;FINANZA</b></a></td>
+<td><img src="https://github.com/theode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theode/kobotoolbox-basic-training"><b>theode/kobotoolbox-basic-training</b></a><br><sub>Aa basic training course I have prepared in KoboToolBox</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>HTML</td>
+<td align="right">1</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/DerejSoftt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DerejSoftt/derej-press"><b>DerejSoftt/derej-press</b></a></td>
+<td><img src="https://github.com/CodeAriCos28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeAriCos28/MCL_FINANZA"><b>CodeAriCos28/MCL&#95;FINANZA</b></a><br><sub>Esto es un proyecto de M D Carmen Lantigua para gestios y convertir (US a RD) y tener una mejor organizacion</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/EERR26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EERR26/windows-server-vmware-lab"><b>EERR26/windows-server-vmware-lab</b></a></td>
+<td><img src="https://github.com/DerejSoftt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DerejSoftt/derej-press"><b>DerejSoftt/derej-press</b></a><br><sub>El poryecto Derej Press es un sistema integral para la gestión de préstamos, cobranzas y control de clientes. Centraliz…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/EERR26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EERR26/windows-server-vmware-lab"><b>EERR26/windows-server-vmware-lab</b></a><br><sub>Laboratorio de infraestructura con VMware: instalación y configuración de Windows 10 y Windows Server, incluyendo regla…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">13</td>
-<td><img src="https://github.com/enegetest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enegetest/PSeInt-College"><b>enegetest/PSeInt-College</b></a></td>
+<td align="right">14</td>
+<td><img src="https://github.com/enegetest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enegetest/PSeInt-College"><b>enegetest/PSeInt-College</b></a><br><sub>PSeInt-College&quot; is my educational journey into the world of PSeInt programming for my second semester at PUCMM.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Papyrus</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/hunterdr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hunterdr/python_django_blog"><b>hunterdr/python&#95;django&#95;blog</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">15</td>
-<td><img src="https://github.com/kingDebo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kingDebo/chrisitian-wordle"><b>kingDebo/chrisitian-wordle</b></a></td>
+<td align="right">16</td>
+<td><img src="https://github.com/kingDebo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kingDebo/chrisitian-wordle"><b>kingDebo/chrisitian-wordle</b></a><br><sub>Christian-themed wordle clone</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">16</td>
-<td><img src="https://github.com/robinsonassc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robinsonassc/polycom"><b>robinsonassc/polycom</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">17</td>
-<td><img src="https://github.com/Robojohn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Robojohn/hellogit"><b>Robojohn/hellogit</b></a></td>
+<td><img src="https://github.com/robinsonassc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robinsonassc/polycom"><b>robinsonassc/polycom</b></a><br><sub>Polycom Auto Provision Server</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/theode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theode/kobotoolbox-basic-training"><b>theode/kobotoolbox-basic-training</b></a></td>
+<td><img src="https://github.com/Robojohn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Robojohn/hellogit"><b>Robojohn/hellogit</b></a><br><sub>learning git</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -473,7 +473,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 63 attributed candidates are tracked.
-- 54 entries were carried over from the previous dataset and are pending revalidation.
+- 45 entries were carried over from the previous dataset and are pending revalidation.
 - 64 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 08 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

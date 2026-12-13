@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **65** | 24 Nov 2026 | <a href="../../data/contributors/GI.json">JSON</a> |
+| 🟡 Provisional | **64** | 24 Nov 2026 | <a href="../../data/contributors/GI.json">JSON</a> |
 
 </div>
 
@@ -179,8 +179,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/PeterKottas"><img src="https://avatars.githubusercontent.com/u/10601911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeterKottas"><b>Peter Kottas</b></a><br><sub>&#64;PeterKottas · 86 followers</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">71</td>
+<td align="right"><b>76</b></td>
+<td align="right">75</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -466,7 +466,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/sTevoFort"><img src="https://avatars.githubusercontent.com/u/73440050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sTevoFort"><b>Stephen Fortunato</b></a><br><sub>&#64;sTevoFort · 8 followers</sub></td>
+<td><a href="https://github.com/sTevoFort"><img src="https://avatars.githubusercontent.com/u/73440050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sTevoFort"><b>Stephen Fortunato</b></a><br><sub>&#64;sTevoFort · 9 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td align="right">0</td>
@@ -565,15 +565,6 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/adrimus"><img src="https://avatars.githubusercontent.com/u/37830358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrimus"><b>adrimus</b></a><br><sub>&#64;adrimus · 3 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/padreputativo"><img src="https://avatars.githubusercontent.com/u/495093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/padreputativo"><b>Padre Putativo</b></a><br><sub>&#64;padreputativo · 3 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -582,7 +573,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/TomHowarth"><img src="https://avatars.githubusercontent.com/u/18209389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomHowarth"><b>Tom Howarth</b></a><br><sub>&#64;TomHowarth · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -591,7 +582,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/CSimpiFoN"><img src="https://avatars.githubusercontent.com/u/35144906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CSimpiFoN"><b>Tamas Juhasz</b></a><br><sub>&#64;CSimpiFoN · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -600,7 +591,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/juanluisbf"><img src="https://avatars.githubusercontent.com/u/99347930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanluisbf"><b>Juan Luis Ramirez Garcia</b></a><br><sub>&#64;juanluisbf · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

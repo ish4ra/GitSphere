@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **15** | 13 Dec 2026 | <a href="../data/FK.json">JSON</a> |
 
-> **Not yet re-verified.** 13 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 11 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -46,7 +46,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/toastershock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toastershock/PDF"><b>toastershock/PDF</b></a></td>
+<td><img src="https://github.com/toastershock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toastershock/PDF"><b>toastershock/PDF</b></a><br><sub>PDF creator app</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>R</td>
@@ -137,7 +137,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 15 attributed candidates are tracked.
-- 13 entries were carried over from the previous dataset and are pending revalidation.
+- 11 entries were carried over from the previous dataset and are pending revalidation.
 - 15 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 08 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

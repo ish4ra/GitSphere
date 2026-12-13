@@ -18,16 +18,16 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>24 Nov 2025</b> to <b>24 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/nuuuwan"><img src="https://avatars.githubusercontent.com/u/1114457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nuuuwan"><b>Nuwan I. Senaratna</b></a><br><sub>&#64;nuuuwan · 303 followers</sub></td>
-<td align="right"><b>134,026</b></td>
-<td align="right">133,925</td>
+<td><a href="https://github.com/nuuuwan"><img src="https://avatars.githubusercontent.com/u/1114457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nuuuwan"><b>Nuwan I. Senaratna</b></a><br><sub>&#64;nuuuwan · 302 followers</sub></td>
+<td align="right"><b>124,436</b></td>
+<td align="right">124,339</td>
 <td align="right">1</td>
 <td align="right">4</td>
 <td align="right">14</td>
@@ -853,7 +853,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/amoeher"><img src="https://avatars.githubusercontent.com/u/58817696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amoeher"><b>Amoeher</b></a><br><sub>&#64;amoeher · 107 followers</sub></td>
+<td><a href="https://github.com/amoeher"><img src="https://avatars.githubusercontent.com/u/58817696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amoeher"><b>Amoeher</b></a><br><sub>&#64;amoeher · 106 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">56</td>
 <td align="right">17</td>
@@ -1168,15 +1168,6 @@
 </tr>
 <tr>
 <td align="right">128</td>
-<td><a href="https://github.com/Nadeera3784"><img src="https://avatars.githubusercontent.com/u/22231476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nadeera3784"><b>Nadeera Sampath</b></a><br><sub>&#64;Nadeera3784 · 265 followers</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">7</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">129</td>
 <td><a href="https://github.com/dileepadev-old"><img src="https://avatars.githubusercontent.com/u/80202913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dileepadev-old"><b>Dileepa Bandara</b></a><br><sub>&#64;dileepadev-old · 105 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">15</td>
@@ -1185,7 +1176,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">130</td>
+<td align="right">129</td>
 <td><a href="https://github.com/chanakaudaya"><img src="https://avatars.githubusercontent.com/u/6091917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chanakaudaya"><b>Chanaka Fernando</b></a><br><sub>&#64;chanakaudaya · 227 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">11</td>
@@ -1194,13 +1185,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">131</td>
+<td align="right">130</td>
 <td><a href="https://github.com/Akshisriyan"><img src="https://avatars.githubusercontent.com/u/95065732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akshisriyan"><b>Akshitha Sriyanjith</b></a><br><sub>&#64;Akshisriyan · 146 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">131</td>
+<td><a href="https://github.com/Nadeera3784"><img src="https://avatars.githubusercontent.com/u/22231476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nadeera3784"><b>Nadeera Sampath</b></a><br><sub>&#64;Nadeera3784 · 266 followers</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">2</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">132</td>
@@ -1258,7 +1258,7 @@
 </tr>
 <tr>
 <td align="right">138</td>
-<td><a href="https://github.com/erandakarachchi"><img src="https://avatars.githubusercontent.com/u/60935597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erandakarachchi"><b>Eranda Kudalugodaarachchi</b></a><br><sub>&#64;erandakarachchi · 104 followers</sub></td>
+<td><a href="https://github.com/erandakarachchi"><img src="https://avatars.githubusercontent.com/u/60935597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erandakarachchi"><b>Eranda Kudalugodaarachchi</b></a><br><sub>&#64;erandakarachchi · 106 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td align="right">3</td>
@@ -1326,7 +1326,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 155 of 969 discovered developers (814 awaiting measurement).
+- **Measured:** 155 of 973 discovered developers (818 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 95 in round 1.

@@ -322,15 +322,6 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/4rchi-nv"><img src="https://avatars.githubusercontent.com/u/91261682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4rchi-nv"><b>Arslan</b></a><br><sub>&#64;4rchi-nv · 8 followers</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">72</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/Arduinonk"><img src="https://avatars.githubusercontent.com/u/66387419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arduinonk"><b>Turkmen</b></a><br><sub>&#64;Arduinonk · 2 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">75</td>
@@ -339,10 +330,19 @@
 <td align="right">2</td>
 </tr>
 <tr>
+<td align="right">35</td>
+<td><a href="https://github.com/4rchi-nv"><img src="https://avatars.githubusercontent.com/u/91261682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4rchi-nv"><b>Arslan</b></a><br><sub>&#64;4rchi-nv · 8 followers</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">68</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
 <td align="right">36</td>
 <td><a href="https://github.com/saggeldi"><img src="https://avatars.githubusercontent.com/u/64743718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saggeldi"><b>Shageldi Alyyew</b></a><br><sub>&#64;saggeldi · 143 followers</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">59</td>
+<td align="right"><b>81</b></td>
+<td align="right">65</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">1</td>

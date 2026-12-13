@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/Gblack98"><img src="https://avatars.githubusercontent.com/u/76962264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gblack98"><b>Ibrahima Gabar Diop</b></a><br><sub>&#64;Gblack98</sub></td>
-<td align="right"><b>89</b></td>
+<td align="right"><b>90</b></td>
 <td align="right">65</td>
 <td><sub>Thies, Senegal</sub></td>
 </tr>
@@ -2097,7 +2097,7 @@
 <td align="right">297</td>
 <td><a href="https://github.com/djirotechno"><img src="https://avatars.githubusercontent.com/u/13524804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djirotechno"><b>Moussa TAMBA</b></a><br><sub>&#64;djirotechno</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">198</td>
+<td align="right">199</td>
 <td><sub>Dakar Senegal</sub></td>
 </tr>
 <tr>

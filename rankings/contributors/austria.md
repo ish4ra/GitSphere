@@ -98,9 +98,9 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/ich777"><img src="https://avatars.githubusercontent.com/u/28066518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ich777"><b>Christoph</b></a><br><sub>&#64;ich777 · 325 followers</sub></td>
-<td align="right"><b>6,457</b></td>
-<td align="right">6,390</td>
-<td align="right">28</td>
+<td align="right"><b>6,399</b></td>
+<td align="right">6,329</td>
+<td align="right">31</td>
 <td align="right">1</td>
 <td align="right">8</td>
 </tr>
@@ -115,6 +115,15 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/simon04"><img src="https://avatars.githubusercontent.com/u/782446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simon04"><b>Simon Legner</b></a><br><sub>&#64;simon04 · 281 followers</sub></td>
+<td align="right"><b>5,873</b></td>
+<td align="right">5,688</td>
+<td align="right">93</td>
+<td align="right">54</td>
+<td align="right">17</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/akirk"><img src="https://avatars.githubusercontent.com/u/203408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akirk"><b>Alex Kirk</b></a><br><sub>&#64;akirk · 229 followers</sub></td>
 <td align="right"><b>5,866</b></td>
 <td align="right">4,046</td>
@@ -123,22 +132,13 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/lazka"><img src="https://avatars.githubusercontent.com/u/991986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazka"><b>Christoph Reiter</b></a><br><sub>&#64;lazka · 363 followers</sub></td>
 <td align="right"><b>5,794</b></td>
 <td align="right">4,438</td>
 <td align="right">1,229</td>
 <td align="right">53</td>
 <td align="right">60</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/simon04"><img src="https://avatars.githubusercontent.com/u/782446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simon04"><b>Simon Legner</b></a><br><sub>&#64;simon04 · 279 followers</sub></td>
-<td align="right"><b>5,483</b></td>
-<td align="right">5,294</td>
-<td align="right">95</td>
-<td align="right">56</td>
-<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -214,7 +214,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/trueberryless"><img src="https://avatars.githubusercontent.com/u/99918022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trueberryless"><b>Felix Schneider</b></a><br><sub>&#64;trueberryless · 103 followers</sub></td>
+<td><a href="https://github.com/trueberryless"><img src="https://avatars.githubusercontent.com/u/99918022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trueberryless"><b>Felix Schneider</b></a><br><sub>&#64;trueberryless · 107 followers</sub></td>
 <td align="right"><b>3,089</b></td>
 <td align="right">1,851</td>
 <td align="right">552</td>
@@ -349,6 +349,15 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/c-ehrlich"><img src="https://avatars.githubusercontent.com/u/8353666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c-ehrlich"><b>Christopher Ehrlich</b></a><br><sub>&#64;c-ehrlich · 364 followers</sub></td>
+<td align="right"><b>2,115</b></td>
+<td align="right">1,626</td>
+<td align="right">387</td>
+<td align="right">52</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/michael"><img src="https://avatars.githubusercontent.com/u/2931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michael"><b>Michael Aufreiter</b></a><br><sub>&#64;michael · 843 followers</sub></td>
 <td align="right"><b>2,108</b></td>
 <td align="right">1,764</td>
@@ -357,7 +366,7 @@
 <td align="right">162</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/alexander-schranz"><img src="https://avatars.githubusercontent.com/u/1698337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexander-schranz"><b>Alexander Schranz</b></a><br><sub>&#64;alexander-schranz · 258 followers</sub></td>
 <td align="right"><b>2,007</b></td>
 <td align="right">1,053</td>
@@ -366,7 +375,7 @@
 <td align="right">75</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/dni"><img src="https://avatars.githubusercontent.com/u/1743657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dni"><b>dni ⚡</b></a><br><sub>&#64;dni · 136 followers</sub></td>
 <td align="right"><b>1,974</b></td>
 <td align="right">1,121</td>
@@ -375,22 +384,13 @@
 <td align="right">14</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/thet"><img src="https://avatars.githubusercontent.com/u/170891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thet"><b>Johannes Raggam</b></a><br><sub>&#64;thet · 135 followers</sub></td>
 <td align="right"><b>1,972</b></td>
 <td align="right">1,542</td>
 <td align="right">264</td>
 <td align="right">133</td>
 <td align="right">27</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/c-ehrlich"><img src="https://avatars.githubusercontent.com/u/8353666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c-ehrlich"><b>Christopher Ehrlich</b></a><br><sub>&#64;c-ehrlich · 365 followers</sub></td>
-<td align="right"><b>1,970</b></td>
-<td align="right">1,520</td>
-<td align="right">340</td>
-<td align="right">61</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -1713,7 +1713,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 190 of 1,427 discovered developers (1,237 awaiting measurement).
+- **Measured:** 190 of 1,439 discovered developers (1,249 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 147 in round 2.

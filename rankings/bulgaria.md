@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/yyyar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yyyar/gobetween"><b>yyyar/gobetween</b></a><br><sub>:cloud: Modern &amp; minimalistic load balancer for the Сloud era</sub></td>
-<td align="right"><b>1,987</b></td>
+<td align="right"><b>1,988</b></td>
 <td align="right">226</td>
 <td>Go</td>
 </tr>
@@ -325,7 +325,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/kirilkirkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kirilkirkov/Ecommerce-CodeIgniter-Bootstrap"><b>kirilkirkov/Ecommerce-CodeIgniter-Bootstrap</b></a><br><sub>Responsive, Multi-Vendor, MultiLanguage Online Store Platform (shopping cart solution)</sub></td>
-<td align="right"><b>1,437</b></td>
+<td align="right"><b>1,438</b></td>
 <td align="right">969</td>
 <td>PHP</td>
 </tr>
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/uixmat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uixmat/onborda"><b>uixmat/onborda</b></a><br><sub>An onboarding wizard flow / product tour for Next.js animated by framer motion</sub></td>
-<td align="right"><b>1,417</b></td>
+<td align="right"><b>1,418</b></td>
 <td align="right">65</td>
 <td>TypeScript</td>
 </tr>
@@ -347,13 +347,13 @@
 <td align="right">47</td>
 <td><img src="https://github.com/dnaeon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dnaeon/go-vcr"><b>dnaeon/go-vcr</b></a><br><sub>Record and replay your HTTP interactions for fast, deterministic and accurate tests</sub></td>
 <td align="right"><b>1,401</b></td>
-<td align="right">86</td>
+<td align="right">85</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/mariostoev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariostoev/finviz"><b>mariostoev/finviz</b></a><br><sub>Unofficial API for finviz.com</sub></td>
-<td align="right"><b>1,378</b></td>
+<td align="right"><b>1,379</b></td>
 <td align="right">300</td>
 <td>Python</td>
 </tr>
@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/DimitarPetrov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimitarPetrov/stegify"><b>DimitarPetrov/stegify</b></a><br><sub>🔍 Go tool for LSB steganography, capable of hiding any file within an image.</sub></td>
-<td align="right"><b>1,269</b></td>
+<td align="right"><b>1,270</b></td>
 <td align="right">120</td>
 <td>Go</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 691 stars; 150 attributed candidates are tracked.
-- 127 multi-repository owners are queued for expansion.
+- 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -43,21 +43,21 @@
 </tr>
 <tr>
 <td align="right">3</td>
+<td><a href="https://github.com/ivbeg"><img src="https://avatars.githubusercontent.com/u/203209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivbeg"><b>Ivan Begtin</b></a><br><sub>&#64;ivbeg · 337 followers</sub></td>
+<td align="right"><b>4,866</b></td>
+<td align="right">3,681</td>
+<td align="right">989</td>
+<td align="right">2</td>
+<td align="right">186</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/i582"><img src="https://avatars.githubusercontent.com/u/51853996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i582"><b>Petr Makhnev</b></a><br><sub>&#64;i582 · 205 followers</sub></td>
 <td align="right"><b>4,530</b></td>
 <td align="right">3,193</td>
 <td align="right">441</td>
 <td align="right">424</td>
 <td align="right">451</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/ivbeg"><img src="https://avatars.githubusercontent.com/u/203209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivbeg"><b>Ivan Begtin</b></a><br><sub>&#64;ivbeg · 337 followers</sub></td>
-<td align="right"><b>4,524</b></td>
-<td align="right">3,469</td>
-<td align="right">861</td>
-<td align="right">0</td>
-<td align="right">187</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -142,10 +142,10 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/tavallaie"><img src="https://avatars.githubusercontent.com/u/10198108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tavallaie"><b>Ali Tavallaie</b></a><br><sub>&#64;tavallaie · 270 followers</sub></td>
-<td align="right"><b>934</b></td>
-<td align="right">532</td>
-<td align="right">186</td>
+<td><a href="https://github.com/tavallaie"><img src="https://avatars.githubusercontent.com/u/10198108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tavallaie"><b>Ali Tavallaie</b></a><br><sub>&#64;tavallaie · 272 followers</sub></td>
+<td align="right"><b>923</b></td>
+<td align="right">522</td>
+<td align="right">185</td>
 <td align="right">36</td>
 <td align="right">149</td>
 </tr>
@@ -241,21 +241,21 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/meanmail"><img src="https://avatars.githubusercontent.com/u/10301297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meanmail"><b>Alexander Petrov</b></a><br><sub>&#64;meanmail · 617 followers</sub></td>
-<td align="right"><b>437</b></td>
-<td align="right">303</td>
-<td align="right">92</td>
-<td align="right">24</td>
-<td align="right">15</td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/mahdis24"><img src="https://avatars.githubusercontent.com/u/17318665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahdis24"><b>Mahdi Salek</b></a><br><sub>&#64;mahdis24 · 171 followers</sub></td>
 <td align="right"><b>385</b></td>
 <td align="right">373</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/meanmail"><img src="https://avatars.githubusercontent.com/u/10301297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meanmail"><b>Alexander Petrov</b></a><br><sub>&#64;meanmail · 620 followers</sub></td>
+<td align="right"><b>377</b></td>
+<td align="right">236</td>
+<td align="right">99</td>
+<td align="right">24</td>
+<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -1281,7 +1281,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 189 of 935 discovered developers (746 awaiting measurement).
+- **Measured:** 189 of 936 discovered developers (747 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 135 in round 1.

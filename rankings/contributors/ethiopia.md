@@ -250,7 +250,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/ubeyidah"><img src="https://avatars.githubusercontent.com/u/159727076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ubeyidah"><b>Ubeyidah</b></a><br><sub>&#64;ubeyidah · 106 followers</sub></td>
+<td><a href="https://github.com/ubeyidah"><img src="https://avatars.githubusercontent.com/u/159727076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ubeyidah"><b>Ubeyidah</b></a><br><sub>&#64;ubeyidah · 107 followers</sub></td>
 <td align="right"><b>586</b></td>
 <td align="right">509</td>
 <td align="right">44</td>
@@ -376,7 +376,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/enochCodes"><img src="https://avatars.githubusercontent.com/u/112809816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enochCodes"><b>Henok Samson</b></a><br><sub>&#64;enochCodes · 103 followers</sub></td>
+<td><a href="https://github.com/enochCodes"><img src="https://avatars.githubusercontent.com/u/112809816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enochCodes"><b>Henok Samson</b></a><br><sub>&#64;enochCodes · 104 followers</sub></td>
 <td align="right"><b>339</b></td>
 <td align="right">320</td>
 <td align="right">5</td>
@@ -476,8 +476,8 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/DemisoDaba"><img src="https://avatars.githubusercontent.com/u/125874545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DemisoDaba"><b>Demiso Daba</b></a><br><sub>&#64;DemisoDaba · 238 followers</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">191</td>
+<td align="right"><b>197</b></td>
+<td align="right">189</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -601,19 +601,19 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/codekarmainme"><img src="https://avatars.githubusercontent.com/u/119623992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codekarmainme"><b>Miki Shibabaw</b></a><br><sub>&#64;codekarmainme · 296 followers</sub></td>
-<td align="right"><b>121</b></td>
+<td><a href="https://github.com/Abdesol"><img src="https://avatars.githubusercontent.com/u/69455299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdesol"><b>Abdella Solomon</b></a><br><sub>&#64;Abdesol · 117 followers</sub></td>
+<td align="right"><b>115</b></td>
 <td align="right">112</td>
-<td align="right">0</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/Abdesol"><img src="https://avatars.githubusercontent.com/u/69455299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdesol"><b>Abdella Solomon</b></a><br><sub>&#64;Abdesol · 117 followers</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">112</td>
-<td align="right">2</td>
+<td><a href="https://github.com/codekarmainme"><img src="https://avatars.githubusercontent.com/u/119623992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codekarmainme"><b>Miki Shibabaw</b></a><br><sub>&#64;codekarmainme · 296 followers</sub></td>
+<td align="right"><b>113</b></td>
+<td align="right">102</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -728,7 +728,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/TheSecondChance"><img src="https://avatars.githubusercontent.com/u/132612647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheSecondChance"><b>TheSecondChance</b></a><br><sub>&#64;TheSecondChance · 268 followers</sub></td>
-<td align="right"><b>70</b></td>
+<td align="right"><b>72</b></td>
 <td align="right">53</td>
 <td align="right">4</td>
 <td align="right">0</td>
@@ -1272,7 +1272,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 177 of 1,032 discovered developers (855 awaiting measurement).
+- **Measured:** 177 of 1,035 discovered developers (858 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

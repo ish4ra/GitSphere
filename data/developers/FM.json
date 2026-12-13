@@ -5,7 +5,7 @@
 "country": {"code":"FM","name":"Micronesia","slug":"micronesia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":27,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":24,"terms":59,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":27,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":27,"terms":59,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDODgxtQw","login":"MotherSphere","name":"MotherSphere","url":"https://github.com/MotherSphere","avatarUrl":"https://avatars.githubusercontent.com/u/235695427?s=80&v=4","followers":59,"publicRepos":74,"location":"Colony","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDQ6VXNlcjU5NTI3NzE=","login":"edper","name":"Edper","url":"https://github.com/edper","avatarUrl":"https://avatars.githubusercontent.com/u/5952771?s=80&v=4","followers":4,"publicRepos":92,"location":"Federated States of Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-07"},
@@ -23,7 +23,7 @@
   {"rank":14,"id":"U_kgDOCJKYPg","login":"jakebyurne","name":"jakeyboy","url":"https://github.com/jakebyurne","avatarUrl":"https://avatars.githubusercontent.com/u/143824958?s=80&v=4","followers":0,"publicRepos":8,"location":"micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08"},
   {"rank":15,"id":"U_kgDOCupg1Q","login":"aildelobitmap","name":null,"url":"https://github.com/aildelobitmap","avatarUrl":"https://avatars.githubusercontent.com/u/183132373?s=80&v=4","followers":0,"publicRepos":7,"location":"Micronesia (FM)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-06"},
   {"rank":16,"id":"MDQ6VXNlcjk4MTc5NjY=","login":"breakthroughs","name":"Nacanieli (Nat) Tuivavalagi","url":"https://github.com/breakthroughs","avatarUrl":"https://avatars.githubusercontent.com/u/9817966?s=80&v=4","followers":0,"publicRepos":3,"location":"Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
-  {"rank":17,"id":"U_kgDOCgT5Ng","login":"MossCrow7","name":"Mitchell","url":"https://github.com/MossCrow7","avatarUrl":"https://avatars.githubusercontent.com/u/168098102?s=80&v=4","followers":0,"publicRepos":2,"location":"Pohnpei","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-06"},
+  {"rank":17,"id":"U_kgDOCgT5Ng","login":"MossCrow7","name":"Mitchell","url":"https://github.com/MossCrow7","avatarUrl":"https://avatars.githubusercontent.com/u/168098102?s=80&v=4","followers":0,"publicRepos":2,"location":"Pohnpei","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
   {"rank":18,"id":"U_kgDOCG4LQA","login":"gh0stkilla4","name":"gabinho poggers :0","url":"https://github.com/gh0stkilla4","avatarUrl":"https://avatars.githubusercontent.com/u/141429568?s=80&v=4","followers":0,"publicRepos":1,"location":"micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":19,"id":"MDQ6VXNlcjI5NTU3NDEx","login":"RyanQuwan","name":"Ryan Quwan","url":"https://github.com/RyanQuwan","avatarUrl":"https://avatars.githubusercontent.com/u/29557411?s=80&v=4","followers":0,"publicRepos":1,"location":"Yap, Federated States Of Micronesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12"},
   {"rank":20,"id":"U_kgDODE2j-A","login":"soldebug","name":null,"url":"https://github.com/soldebug","avatarUrl":"https://avatars.githubusercontent.com/u/206414840?s=80&v=4","followers":0,"publicRepos":1,"location":"Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
@@ -35,8 +35,8 @@
   {"rank":26,"id":"U_kgDOCZWcag","login":"mhaney10","name":"Melanie Haney","url":"https://github.com/mhaney10","avatarUrl":"https://avatars.githubusercontent.com/u/160799850?s=80&v=4","followers":0,"publicRepos":0,"location":"Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":27,"id":"U_kgDODZys5A","login":"SadGirl2","name":"Alisa","url":"https://github.com/SadGirl2","avatarUrl":"https://avatars.githubusercontent.com/u/228371684?s=80&v=4","followers":0,"publicRepos":0,"location":"Nukan, Chuuk, FM","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-11"}
 ],
-"contentHash": "7eb452fddc878a50",
-"updatedAt": "2026-12-13T06:38:55.169Z",
+"contentHash": "0fec3353d3507a6b",
+"updatedAt": "2026-12-13T07:22:06.545Z",
 "verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-13T06:38:55.169Z"
+"generatedAt": "2026-12-13T07:22:06.545Z"
 }

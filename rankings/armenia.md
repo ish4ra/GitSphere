@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/m0n0x41d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m0n0x41d/haft"><b>m0n0x41d/haft</b></a><br><sub>Engineering decisions engine that know when they&#39;re stale. Frame, compare, decide — with evidence decay and parity enfo…</sub></td>
-<td align="right"><b>1,404</b></td>
+<td align="right"><b>1,405</b></td>
 <td align="right">103</td>
 <td>Go</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 228 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- 137 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

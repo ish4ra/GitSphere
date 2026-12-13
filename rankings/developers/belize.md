@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/TadeoBennett"><img src="https://avatars.githubusercontent.com/u/86265627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TadeoBennett"><b>TheTechieINTJ</b></a><br><sub>&#64;TadeoBennett</sub></td>
-<td align="right"><b>21</b></td>
+<td align="right"><b>22</b></td>
 <td align="right">34</td>
 <td><sub>Belize</sub></td>
 </tr>

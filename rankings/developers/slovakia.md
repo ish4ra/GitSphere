@@ -102,7 +102,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/lalinsky"><img src="https://avatars.githubusercontent.com/u/220839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lalinsky"><b>Lukáš Lalinský</b></a><br><sub>&#64;lalinsky</sub></td>
 <td align="right"><b>390</b></td>
-<td align="right">114</td>
+<td align="right">115</td>
 <td><sub>Trenčín, Slovakia</sub></td>
 </tr>
 <tr>
@@ -570,7 +570,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/mostypc123"><img src="https://avatars.githubusercontent.com/u/140317448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostypc123"><b>Juraj Kollár</b></a><br><sub>&#64;mostypc123</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">83</td>
 <td><sub>Slovakia</sub></td>
 </tr>

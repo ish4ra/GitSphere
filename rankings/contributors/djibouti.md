@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/Naeemalis"><img src="https://avatars.githubusercontent.com/u/43855018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naeemalis"><b>Naeemali</b></a><br><sub>&#64;Naeemalis · 9 followers</sub></td>
+<td><a href="https://github.com/Naeemalis"><img src="https://avatars.githubusercontent.com/u/43855018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naeemalis"><b>Naeemali</b></a><br><sub>&#64;Naeemalis · 10 followers</sub></td>
 <td align="right"><b>303</b></td>
 <td align="right">274</td>
 <td align="right">25</td>
@@ -52,15 +52,6 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Abdoul-Hakim101"><img src="https://avatars.githubusercontent.com/u/85031017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdoul-Hakim101"><b>Abdihakim Mohamed</b></a><br><sub>&#64;Abdoul-Hakim101 · 6 followers</sub></td>
-<td align="right"><b>269</b></td>
-<td align="right">253</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">5</td>
 <td><a href="https://github.com/Obelisk999"><img src="https://avatars.githubusercontent.com/u/127316981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Obelisk999"><b>Abdoulrazak</b></a><br><sub>&#64;Obelisk999 · 11 followers</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">149</td>
@@ -69,7 +60,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">5</td>
 <td><a href="https://github.com/kassimoussa"><img src="https://avatars.githubusercontent.com/u/65886600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kassimoussa"><b>Kassim Moussa Ali</b></a><br><sub>&#64;kassimoussa · 0 followers</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">142</td>
@@ -78,11 +69,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><a href="https://github.com/Filsan648"><img src="https://avatars.githubusercontent.com/u/180819728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Filsan648"><b>Filsan</b></a><br><sub>&#64;Filsan648 · 3 followers</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">132</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/Abdoul-Hakim101"><img src="https://avatars.githubusercontent.com/u/85031017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdoul-Hakim101"><b>Abdihakim Mohamed</b></a><br><sub>&#64;Abdoul-Hakim101 · 6 followers</sub></td>
+<td align="right"><b>126</b></td>
+<td align="right">115</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -124,7 +124,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Captain-iiro"><img src="https://avatars.githubusercontent.com/u/104092245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Captain-iiro"><b>Captain iiro (Abdourahman)</b></a><br><sub>&#64;Captain-iiro · 27 followers</sub></td>
+<td><a href="https://github.com/Captain-iiro"><img src="https://avatars.githubusercontent.com/u/104092245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Captain-iiro"><b>Captain iiro (Abdourahman)</b></a><br><sub>&#64;Captain-iiro · 26 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">39</td>
 <td align="right">1</td>

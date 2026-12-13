@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/oneHamidreza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oneHamidreza/MeowBottomNavigation"><b>oneHamidreza/MeowBottomNavigation</b></a><br><sub>Android Meow Bottm Navigation</sub></td>
-<td align="right"><b>1,439</b></td>
+<td align="right"><b>1,438</b></td>
 <td align="right">210</td>
 <td>Kotlin</td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ghost1372.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghost1372/HandyControls"><b>ghost1372/HandyControls</b></a><br><sub>Contains some simple and commonly used WPF controls based on HandyControl</sub></td>
-<td align="right"><b>1,317</b></td>
+<td align="right"><b>1,318</b></td>
 <td align="right">112</td>
 <td>C#</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 351 stars; 150 attributed candidates are tracked.
-- 146 multi-repository owners are queued for expansion.
+- 142 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

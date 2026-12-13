@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/SO.json">JSON</a> |
 
-> **Not yet re-verified.** 2 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -711,7 +709,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/Qoslaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Qoslaye/Flask-Students-Management-App"><b>Qoslaye/Flask-Students-Management-App</b></a></td>
+<td><img src="https://github.com/Qoslaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Qoslaye/Flask-Students-Management-App"><b>Qoslaye/Flask-Students-Management-App</b></a><br><sub>Flask Students Management App: A simple web application to manage student records with Flask, SQLAlchemy, and SQLite, f…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">10</td>
 <td>Python</td>
@@ -732,7 +730,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 147 attributed candidates are tracked.
-- 2 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 99 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/xcycx"><img src="https://avatars.githubusercontent.com/u/332356225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcycx"><b>xCy</b></a><br><sub>&#64;xcycx</sub></td>
-<td align="right"><b>11</b></td>
+<td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td><sub>Triadic Cres, Christmas Island</sub></td>
 </tr>

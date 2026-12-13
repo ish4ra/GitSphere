@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/marine-ecologist"><img src="https://avatars.githubusercontent.com/u/93563980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marine-ecologist"><b>George Roff</b></a><br><sub>&#64;marine-ecologist</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>

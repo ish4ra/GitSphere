@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 12 Dec 2026 | <a href="../data/TM.json">JSON</a> |
 
-> **Not yet re-verified.** 20 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -557,7 +555,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/cuscoboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cuscoboy/openvpn-xor"><b>cuscoboy/openvpn-xor</b></a></td>
+<td><img src="https://github.com/cuscoboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cuscoboy/openvpn-xor"><b>cuscoboy/openvpn-xor</b></a><br><sub>openvpn with xor patch applied</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td>—</td>
@@ -578,7 +576,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/AysheSammy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AysheSammy/sozEBay"><b>AysheSammy/sozEBay</b></a></td>
+<td><img src="https://github.com/AysheSammy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AysheSammy/sozEBay"><b>AysheSammy/sozEBay</b></a><br><sub>Sozluk</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Dart</td>
@@ -592,7 +590,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/realmeylisdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realmeylisdev/dart_nostr"><b>realmeylisdev/dart&#95;nostr</b></a></td>
+<td><img src="https://github.com/realmeylisdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realmeylisdev/dart_nostr"><b>realmeylisdev/dart&#95;nostr</b></a><br><sub>A comprehensive Dart library implementing 75+ Nostr protocol NIPs</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Dart</td>
@@ -606,21 +604,21 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/Annaberdiyew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Annaberdiyew/Annaberdiyew"><b>Annaberdiyew/Annaberdiyew</b></a></td>
+<td><img src="https://github.com/Annaberdiyew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Annaberdiyew/Annaberdiyew"><b>Annaberdiyew/Annaberdiyew</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/AtashkaMashadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AtashkaMashadov/Telegram-Bot-"><b>AtashkaMashadov/Telegram-Bot-</b></a></td>
+<td><img src="https://github.com/AtashkaMashadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AtashkaMashadov/Telegram-Bot-"><b>AtashkaMashadov/Telegram-Bot-</b></a><br><sub>This is a bot QSI-Ashgabat International School Telegram &#124;&#95;()&#124;&#95;</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/aylar23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aylar23/AndroidSvg"><b>aylar23/AndroidSvg</b></a></td>
+<td><img src="https://github.com/aylar23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aylar23/AndroidSvg"><b>aylar23/AndroidSvg</b></a><br><sub>A lightweight library for rendering and displaying SVGs in Android apps with high quality and performance.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
@@ -641,7 +639,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/Dayanch437.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dayanch437/Dayanch437"><b>Dayanch437/Dayanch437</b></a></td>
+<td><img src="https://github.com/Dayanch437.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dayanch437/Dayanch437"><b>Dayanch437/Dayanch437</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -662,7 +660,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/Hojagulyyev-old-account.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hojagulyyev-old-account/OwezdurdyPython"><b>Hojagulyyev-old-account/OwezdurdyPython</b></a></td>
+<td><img src="https://github.com/Hojagulyyev-old-account.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hojagulyyev-old-account/OwezdurdyPython"><b>Hojagulyyev-old-account/OwezdurdyPython</b></a><br><sub>My personal repository</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -718,7 +716,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Myrat204209.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Myrat204209/tailor-assistant"><b>Myrat204209/tailor-assistant</b></a></td>
+<td><img src="https://github.com/Myrat204209.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Myrat204209/tailor-assistant"><b>Myrat204209/tailor-assistant</b></a><br><sub>An assistant app for the brigadier of sewers and tailors to conclude the days&#39; contribution</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Dart</td>
@@ -732,7 +730,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 20 entries were carried over from the previous dataset and are pending revalidation.
 - 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

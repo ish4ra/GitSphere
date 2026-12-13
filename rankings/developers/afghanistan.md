@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/jaweid123"><img src="https://avatars.githubusercontent.com/u/203692190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaweid123"><b>Jaweid Moraadi</b></a><br><sub>&#64;jaweid123</sub></td>
-<td align="right"><b>280</b></td>
+<td align="right"><b>281</b></td>
 <td align="right">17</td>
 <td><sub>Kabul province</sub></td>
 </tr>

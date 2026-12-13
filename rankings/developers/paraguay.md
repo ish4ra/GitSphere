@@ -2391,7 +2391,7 @@
 <td align="right">339</td>
 <td><a href="https://github.com/Ro1984Bi"><img src="https://avatars.githubusercontent.com/u/70768075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ro1984Bi"><b>Ro1984Bi</b></a><br><sub>&#64;Ro1984Bi</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">139</td>
+<td align="right">140</td>
 <td><sub>Asuncion-Paraguay</sub></td>
 </tr>
 <tr>

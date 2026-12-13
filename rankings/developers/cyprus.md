@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/unsaldemircioglu"><img src="https://avatars.githubusercontent.com/u/142059934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unsaldemircioglu"><b>Ünsal Demircioğlu</b></a><br><sub>&#64;unsaldemircioglu</sub></td>
-<td align="right"><b>332</b></td>
+<td align="right"><b>334</b></td>
 <td align="right">125</td>
 <td><sub>Cyprus</sub></td>
 </tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/NicosNicolaou16"><img src="https://avatars.githubusercontent.com/u/59845938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NicosNicolaou16"><b>Nicos Nicolaou</b></a><br><sub>&#64;NicosNicolaou16</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>220</b></td>
 <td align="right">53</td>
 <td><sub>Nicosia, Cyprus</sub></td>
 </tr>
@@ -5595,80 +5595,80 @@
 </tr>
 <tr>
 <td align="right">797</td>
+<td><a href="https://github.com/oleg-ryzhov"><img src="https://avatars.githubusercontent.com/u/67859329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oleg-ryzhov"><b>Oleg Ryzhov</b></a><br><sub>&#64;oleg-ryzhov</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">16</td>
+<td><sub>Paphos, Cyprus</sub></td>
+</tr>
+<tr>
+<td align="right">798</td>
 <td><a href="https://github.com/p17papa5"><img src="https://avatars.githubusercontent.com/u/43928901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p17papa5"><b>Αθανάσης Παπαπέτρου</b></a><br><sub>&#64;p17papa5</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">798</td>
+<td align="right">799</td>
 <td><a href="https://github.com/YegorStolyarov"><img src="https://avatars.githubusercontent.com/u/8264131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YegorStolyarov"><b>YegorStolyarov</b></a><br><sub>&#64;YegorStolyarov</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Limassol, Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">799</td>
+<td align="right">800</td>
 <td><a href="https://github.com/alexkimio"><img src="https://avatars.githubusercontent.com/u/36776954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexkimio"><b>alexander kim</b></a><br><sub>&#64;alexkimio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Limassol, Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">800</td>
+<td align="right">801</td>
 <td><a href="https://github.com/Deathwalker9959"><img src="https://avatars.githubusercontent.com/u/15074391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Deathwalker9959"><b>Andreas Malathouras</b></a><br><sub>&#64;Deathwalker9959</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">801</td>
+<td align="right">802</td>
 <td><a href="https://github.com/iantutunaru"><img src="https://avatars.githubusercontent.com/u/129986472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iantutunaru"><b>Ianis Tutunaru</b></a><br><sub>&#64;iantutunaru</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Limassol, Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">802</td>
+<td align="right">803</td>
 <td><a href="https://github.com/Marat-Medvedev"><img src="https://avatars.githubusercontent.com/u/63113518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marat-Medvedev"><b>Marat Medvedev</b></a><br><sub>&#64;Marat-Medvedev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Nicosia, Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">803</td>
+<td align="right">804</td>
 <td><a href="https://github.com/robolabdev"><img src="https://avatars.githubusercontent.com/u/106123758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robolabdev"><b>Robolab School</b></a><br><sub>&#64;robolabdev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">804</td>
+<td align="right">805</td>
 <td><a href="https://github.com/egorklepikov"><img src="https://avatars.githubusercontent.com/u/34603633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egorklepikov"><b>egorklepikov</b></a><br><sub>&#64;egorklepikov</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">805</td>
+<td align="right">806</td>
 <td><a href="https://github.com/EmmanuelMagala"><img src="https://avatars.githubusercontent.com/u/150349910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmmanuelMagala"><b>EMMANUEL TREVOR MAGALA</b></a><br><sub>&#64;EmmanuelMagala</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Famgusta,Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">806</td>
+<td align="right">807</td>
 <td><a href="https://github.com/just4art"><img src="https://avatars.githubusercontent.com/u/17986531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/just4art"><b>Timur Abdi</b></a><br><sub>&#64;just4art</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Cyprus</sub></td>
-</tr>
-<tr>
-<td align="right">807</td>
-<td><a href="https://github.com/oleg-ryzhov"><img src="https://avatars.githubusercontent.com/u/67859329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oleg-ryzhov"><b>Oleg Ryzhov</b></a><br><sub>&#64;oleg-ryzhov</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">14</td>
-<td><sub>Paphos, Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">808</td>

@@ -35,11 +35,11 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/neoneye"><img src="https://avatars.githubusercontent.com/u/147971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neoneye"><b>Simon Strandgaard</b></a><br><sub>&#64;neoneye · 323 followers</sub></td>
-<td align="right"><b>10,499</b></td>
-<td align="right">9,889</td>
-<td align="right">462</td>
+<td align="right"><b>12,027</b></td>
+<td align="right">11,414</td>
+<td align="right">463</td>
 <td align="right">2</td>
-<td align="right">104</td>
+<td align="right">105</td>
 </tr>
 <tr>
 <td align="right">3</td>
@@ -781,21 +781,21 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/tyilo"><img src="https://avatars.githubusercontent.com/u/568036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyilo"><b>Asger Hautop Drewsen</b></a><br><sub>&#64;tyilo · 322 followers</sub></td>
-<td align="right"><b>413</b></td>
-<td align="right">273</td>
-<td align="right">34</td>
-<td align="right">2</td>
-<td align="right">76</td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/yosoyubik"><img src="https://avatars.githubusercontent.com/u/1033194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yosoyubik"><b>jose</b></a><br><sub>&#64;yosoyubik · 128 followers</sub></td>
 <td align="right"><b>409</b></td>
 <td align="right">357</td>
 <td align="right">51</td>
 <td align="right">1</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/tyilo"><img src="https://avatars.githubusercontent.com/u/568036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyilo"><b>Asger Hautop Drewsen</b></a><br><sub>&#64;tyilo · 322 followers</sub></td>
+<td align="right"><b>404</b></td>
+<td align="right">268</td>
+<td align="right">34</td>
+<td align="right">2</td>
+<td align="right">73</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -1614,7 +1614,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 183 of 1,316 discovered developers (1,133 awaiting measurement).
+- **Measured:** 183 of 1,321 discovered developers (1,138 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

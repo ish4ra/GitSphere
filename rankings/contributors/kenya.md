@@ -18,7 +18,7 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>24 Nov 2025</b> to <b>24 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,8 +26,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/mikeyhodl"><img src="https://avatars.githubusercontent.com/u/49108305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikeyhodl"><b>mikey</b></a><br><sub>&#64;mikeyhodl · 251 followers</sub></td>
-<td align="right"><b>16,163</b></td>
-<td align="right">16,161</td>
+<td align="right"><b>15,684</b></td>
+<td align="right">15,683</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -79,21 +79,21 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/jay-Anonymous"><img src="https://avatars.githubusercontent.com/u/51703924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jay-Anonymous"><b>GeraldNjakai</b></a><br><sub>&#64;jay-Anonymous · 310 followers</sub></td>
-<td align="right"><b>1,685</b></td>
-<td align="right">2</td>
-<td align="right">1,621</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/moshthepitt"><img src="https://avatars.githubusercontent.com/u/372073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moshthepitt"><b>Kelvin Jayanoris</b></a><br><sub>&#64;moshthepitt · 107 followers</sub></td>
 <td align="right"><b>1,580</b></td>
 <td align="right">1,400</td>
 <td align="right">94</td>
 <td align="right">5</td>
 <td align="right">63</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/jay-Anonymous"><img src="https://avatars.githubusercontent.com/u/51703924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jay-Anonymous"><b>GeraldNjakai</b></a><br><sub>&#64;jay-Anonymous · 321 followers</sub></td>
+<td align="right"><b>1,552</b></td>
+<td align="right">2</td>
+<td align="right">1,495</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -313,7 +313,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/BonfaceKilz"><img src="https://avatars.githubusercontent.com/u/11820306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BonfaceKilz"><b>BonfaceKilz</b></a><br><sub>&#64;BonfaceKilz · 97 followers</sub></td>
+<td><a href="https://github.com/BonfaceKilz"><img src="https://avatars.githubusercontent.com/u/11820306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BonfaceKilz"><b>BonfaceKilz</b></a><br><sub>&#64;BonfaceKilz · 96 followers</sub></td>
 <td align="right"><b>630</b></td>
 <td align="right">583</td>
 <td align="right">28</td>
@@ -619,7 +619,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/v1peridae"><img src="https://avatars.githubusercontent.com/u/82815171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v1peridae"><b>louisa</b></a><br><sub>&#64;v1peridae · 103 followers</sub></td>
+<td><a href="https://github.com/v1peridae"><img src="https://avatars.githubusercontent.com/u/82815171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v1peridae"><b>louisa</b></a><br><sub>&#64;v1peridae · 104 followers</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">125</td>
 <td align="right">23</td>
@@ -646,7 +646,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/shaddybett"><img src="https://avatars.githubusercontent.com/u/143873892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaddybett"><b>Shadrack Bett</b></a><br><sub>&#64;shaddybett · 105 followers</sub></td>
+<td><a href="https://github.com/shaddybett"><img src="https://avatars.githubusercontent.com/u/143873892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaddybett"><b>Shadrack Bett</b></a><br><sub>&#64;shaddybett · 104 followers</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">120</td>
 <td align="right">19</td>
@@ -1371,7 +1371,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 167 of 1,176 discovered developers (1,009 awaiting measurement).
+- **Measured:** 167 of 1,300 discovered developers (1,133 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

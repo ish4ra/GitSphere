@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/SaiUpadhyayula"><img src="https://avatars.githubusercontent.com/u/4116717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaiUpadhyayula"><b>Sai Subramanyam Upadhyayula</b></a><br><sub>&#64;SaiUpadhyayula</sub></td>
-<td align="right"><b>2,204</b></td>
+<td align="right"><b>2,205</b></td>
 <td align="right">91</td>
 <td><sub>Rotterdam, Netherlands</sub></td>
 </tr>
@@ -1059,24 +1059,24 @@
 </tr>
 <tr>
 <td align="right">149</td>
+<td><a href="https://github.com/ForNeVeR"><img src="https://avatars.githubusercontent.com/u/92793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ForNeVeR"><b>Friedrich von Never</b></a><br><sub>&#64;ForNeVeR</sub></td>
+<td align="right"><b>697</b></td>
+<td align="right">506</td>
+<td><sub>Netherlands</sub></td>
+</tr>
+<tr>
+<td align="right">150</td>
 <td><a href="https://github.com/aykevl"><img src="https://avatars.githubusercontent.com/u/729697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aykevl"><b>Ayke</b></a><br><sub>&#64;aykevl</sub></td>
 <td align="right"><b>697</b></td>
 <td align="right">147</td>
 <td><sub>Netherlands</sub></td>
 </tr>
 <tr>
-<td align="right">150</td>
+<td align="right">151</td>
 <td><a href="https://github.com/eshiota"><img src="https://avatars.githubusercontent.com/u/385636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eshiota"><b>Eduardo Shiota Yasuda</b></a><br><sub>&#64;eshiota</sub></td>
 <td align="right"><b>697</b></td>
 <td align="right">31</td>
 <td><sub>Amsterdam, The Netherlands</sub></td>
-</tr>
-<tr>
-<td align="right">151</td>
-<td><a href="https://github.com/ForNeVeR"><img src="https://avatars.githubusercontent.com/u/92793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ForNeVeR"><b>Friedrich von Never</b></a><br><sub>&#64;ForNeVeR</sub></td>
-<td align="right"><b>696</b></td>
-<td align="right">506</td>
-<td><sub>Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">152</td>
@@ -2039,17 +2039,17 @@
 </tr>
 <tr>
 <td align="right">289</td>
+<td><a href="https://github.com/Lakens"><img src="https://avatars.githubusercontent.com/u/6490081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lakens"><b>Daniel Lakens</b></a><br><sub>&#64;Lakens</sub></td>
+<td align="right"><b>382</b></td>
+<td align="right">83</td>
+<td><sub>Rotterdam, The Netherlands</sub></td>
+</tr>
+<tr>
+<td align="right">290</td>
 <td><a href="https://github.com/fahad19"><img src="https://avatars.githubusercontent.com/u/20046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fahad19"><b>Fahad Heylaal</b></a><br><sub>&#64;fahad19</sub></td>
 <td align="right"><b>380</b></td>
 <td align="right">101</td>
 <td><sub>Amsterdam, The Netherlands</sub></td>
-</tr>
-<tr>
-<td align="right">290</td>
-<td><a href="https://github.com/Lakens"><img src="https://avatars.githubusercontent.com/u/6490081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lakens"><b>Daniel Lakens</b></a><br><sub>&#64;Lakens</sub></td>
-<td align="right"><b>380</b></td>
-<td align="right">83</td>
-<td><sub>Rotterdam, The Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">291</td>
@@ -3586,17 +3586,17 @@
 </tr>
 <tr>
 <td align="right">510</td>
+<td><a href="https://github.com/Rud5G"><img src="https://avatars.githubusercontent.com/u/27158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rud5G"><b>Rudger</b></a><br><sub>&#64;Rud5G</sub></td>
+<td align="right"><b>254</b></td>
+<td align="right">550</td>
+<td><sub>Rotterdam, NL</sub></td>
+</tr>
+<tr>
+<td align="right">511</td>
 <td><a href="https://github.com/IonDen"><img src="https://avatars.githubusercontent.com/u/428365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IonDen"><b>Denis Ineshin</b></a><br><sub>&#64;IonDen</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">27</td>
 <td><sub>Amsterdam, Netherlands</sub></td>
-</tr>
-<tr>
-<td align="right">511</td>
-<td><a href="https://github.com/Rud5G"><img src="https://avatars.githubusercontent.com/u/27158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rud5G"><b>Rudger</b></a><br><sub>&#64;Rud5G</sub></td>
-<td align="right"><b>253</b></td>
-<td align="right">550</td>
-<td><sub>Rotterdam, NL</sub></td>
 </tr>
 <tr>
 <td align="right">512</td>
@@ -7029,7 +7029,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,395 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 1,397 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

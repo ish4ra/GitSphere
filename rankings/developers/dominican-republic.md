@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/KevRojo"><img src="https://avatars.githubusercontent.com/u/9065636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevRojo"><b>Kevin Rojo</b></a><br><sub>&#64;KevRojo</sub></td>
 <td align="right"><b>224</b></td>
-<td align="right">14</td>
+<td align="right">17</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/eduardotejeda"><img src="https://avatars.githubusercontent.com/u/30300333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eduardotejeda"><b>Eduardo Tejeda</b></a><br><sub>&#64;eduardotejeda</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">42</td>
 <td><sub>República Dominicana</sub></td>
 </tr>

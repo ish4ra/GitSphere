@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/izadoesdev"><img src="https://avatars.githubusercontent.com/u/59828082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izadoesdev"><b>iza</b></a><br><sub>&#64;izadoesdev</sub></td>
-<td align="right"><b>272</b></td>
+<td align="right"><b>273</b></td>
 <td align="right">86</td>
 <td><sub>Palestine</sub></td>
 </tr>

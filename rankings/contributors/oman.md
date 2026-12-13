@@ -18,7 +18,7 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>24 Nov 2025</b> to <b>24 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,11 +26,11 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Dippp10-ally"><img src="https://avatars.githubusercontent.com/u/276020288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dippp10-ally"><b>DIPIKA VAMAN KANTAPPA POOJARI</b></a><br><sub>&#64;Dippp10-ally · 7 followers</sub></td>
-<td align="right"><b>190,482</b></td>
-<td align="right">189,510</td>
-<td align="right">439</td>
-<td align="right">2</td>
-<td align="right">428</td>
+<td align="right"><b>228,742</b></td>
+<td align="right">227,785</td>
+<td align="right">430</td>
+<td align="right">1</td>
+<td align="right">423</td>
 </tr>
 <tr>
 <td align="right">2</td>

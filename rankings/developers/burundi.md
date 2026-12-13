@@ -823,7 +823,7 @@
 <td align="right">115</td>
 <td><a href="https://github.com/yvartpro"><img src="https://avatars.githubusercontent.com/u/176985172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvartpro"><b>Nshemezimana Yves</b></a><br><sub>&#64;yvartpro</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><sub>Bujumbura,Burundi</sub></td>
 </tr>
 <tr>
@@ -2641,7 +2641,7 @@
 </tr>
 <tr>
 <td align="right">375</td>
-<td><a href="https://github.com/gaudev-pro"><img src="https://avatars.githubusercontent.com/u/209756635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaudev-pro"><b>Gaudev</b></a><br><sub>&#64;gaudev-pro</sub></td>
+<td><a href="https://github.com/gaudev-pro"><img src="https://avatars.githubusercontent.com/u/209756635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaudev-pro"><b>gaudev</b></a><br><sub>&#64;gaudev-pro</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>bujumbura</sub></td>

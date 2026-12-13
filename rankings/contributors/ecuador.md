@@ -664,7 +664,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/Bribv2323"><img src="https://avatars.githubusercontent.com/u/98557111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bribv2323"><b>Matias Zavala</b></a><br><sub>&#64;Bribv2323 · 1 followers</sub></td>
+<td><a href="https://github.com/Bribv2323"><img src="https://avatars.githubusercontent.com/u/98557111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bribv2323"><b>Matias Zavala</b></a><br><sub>&#64;Bribv2323 · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td align="right">0</td>

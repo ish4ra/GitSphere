@@ -35,9 +35,9 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/Manzi-Elvis"><img src="https://avatars.githubusercontent.com/u/141098290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manzi-Elvis"><b>Elvis Manzi Rurangirwa</b></a><br><sub>&#64;Manzi-Elvis · 299 followers</sub></td>
-<td align="right"><b>6,086</b></td>
-<td align="right">5,974</td>
-<td align="right">36</td>
+<td align="right"><b>5,897</b></td>
+<td align="right">5,797</td>
+<td align="right">31</td>
 <td align="right">2</td>
 <td align="right">0</td>
 </tr>
@@ -152,8 +152,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/descholar-ceo"><img src="https://avatars.githubusercontent.com/u/56886064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/descholar-ceo"><b>Mugirase Emmanuel</b></a><br><sub>&#64;descholar-ceo · 331 followers</sub></td>
-<td align="right"><b>810</b></td>
-<td align="right">732</td>
+<td align="right"><b>826</b></td>
+<td align="right">748</td>
 <td align="right">70</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -421,15 +421,6 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/Timtech4u"><img src="https://avatars.githubusercontent.com/u/11256481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Timtech4u"><b>Timothy Olaleke</b></a><br><sub>&#64;Timtech4u · 251 followers</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">138</td>
-<td align="right">25</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/BreyeFoka"><img src="https://avatars.githubusercontent.com/u/69438102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BreyeFoka"><b>Breye Foka Lagloire</b></a><br><sub>&#64;BreyeFoka · 134 followers</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">134</td>
@@ -438,7 +429,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/hirwajeaneric"><img src="https://avatars.githubusercontent.com/u/59798231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hirwajeaneric"><b>HIRWA Jean Eric</b></a><br><sub>&#64;hirwajeaneric · 113 followers</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">140</td>
@@ -447,7 +438,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/u-lewis"><img src="https://avatars.githubusercontent.com/u/199815136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/u-lewis"><b>Uwacu&#95;lewis</b></a><br><sub>&#64;u-lewis · 0 followers</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">139</td>
@@ -456,7 +447,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Mathias-Kabango3"><img src="https://avatars.githubusercontent.com/u/155973706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathias-Kabango3"><b>Mathias Kabango</b></a><br><sub>&#64;Mathias-Kabango3 · 212 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">128</td>
@@ -465,7 +456,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Muhodari"><img src="https://avatars.githubusercontent.com/u/56129880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhodari"><b>Muhodari Sage</b></a><br><sub>&#64;Muhodari · 161 followers</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">118</td>
@@ -474,7 +465,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/gabayae"><img src="https://avatars.githubusercontent.com/u/18553208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabayae"><b>Yaé Ulrich Gaba</b></a><br><sub>&#64;gabayae · 133 followers</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">122</td>
@@ -483,7 +474,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/hirwablessing"><img src="https://avatars.githubusercontent.com/u/50826640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hirwablessing"><b>Hirwa Blessing</b></a><br><sub>&#64;hirwablessing · 126 followers</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">120</td>
@@ -492,7 +483,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/davidmunezero"><img src="https://avatars.githubusercontent.com/u/150202375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidmunezero"><b>David Munezero</b></a><br><sub>&#64;davidmunezero · 3 followers</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">116</td>
@@ -501,7 +492,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/ericmaniraguha"><img src="https://avatars.githubusercontent.com/u/44385819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericmaniraguha"><b>Eric Maniraguha</b></a><br><sub>&#64;ericmaniraguha · 128 followers</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">91</td>
@@ -510,7 +501,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/Jadoiconic"><img src="https://avatars.githubusercontent.com/u/86121130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jadoiconic"><b>NIZEYIMANA Jean de Dieu</b></a><br><sub>&#64;Jadoiconic · 224 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">104</td>
@@ -519,7 +510,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/musangamfure"><img src="https://avatars.githubusercontent.com/u/123179856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musangamfure"><b>Musangamfura Emmanuel</b></a><br><sub>&#64;musangamfure · 78 followers</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">79</td>
@@ -528,13 +519,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/jazzybruno"><img src="https://avatars.githubusercontent.com/u/95282931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jazzybruno"><b>Jazzy Bruno</b></a><br><sub>&#64;jazzybruno · 132 followers</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">81</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/Timtech4u"><img src="https://avatars.githubusercontent.com/u/11256481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Timtech4u"><b>Timothy Olaleke</b></a><br><sub>&#64;Timtech4u · 251 followers</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">57</td>
+<td align="right">27</td>
+<td align="right">0</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -1092,7 +1092,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 157 of 711 discovered developers (554 awaiting measurement).
+- **Measured:** 157 of 713 discovered developers (556 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 36 in round 1.

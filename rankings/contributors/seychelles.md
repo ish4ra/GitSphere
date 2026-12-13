@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **49** | 24 Nov 2026 | <a href="../../data/contributors/SC.json">JSON</a> |
+| 🟡 Provisional | **49** | 25 Nov 2026 | <a href="../../data/contributors/SC.json">JSON</a> |
 
 </div>
 
@@ -151,12 +151,12 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Azahir21"><img src="https://avatars.githubusercontent.com/u/89309407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azahir21"><b>Kei</b></a><br><sub>&#64;Azahir21 · 7 followers</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">55</td>
-<td align="right">2</td>
-<td align="right">2</td>
-<td align="right">3</td>
+<td><a href="https://github.com/bobnautic"><img src="https://avatars.githubusercontent.com/u/42992676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobnautic"><b>Spartan117</b></a><br><sub>&#64;bobnautic · 12 followers</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">22</td>
+<td align="right">20</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -169,12 +169,12 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/bobnautic"><img src="https://avatars.githubusercontent.com/u/42992676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobnautic"><b>Spartan117</b></a><br><sub>&#64;bobnautic · 12 followers</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">18</td>
-<td align="right">18</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Azahir21"><img src="https://avatars.githubusercontent.com/u/89309407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azahir21"><b>Kei</b></a><br><sub>&#64;Azahir21 · 7 followers</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">50</td>
+<td align="right">2</td>
+<td align="right">2</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">18</td>

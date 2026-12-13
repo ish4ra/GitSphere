@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/davidselorm"><img src="https://avatars.githubusercontent.com/u/225620596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidselorm"><b>David Selorm Walker</b></a><br><sub>&#64;davidselorm · 107 followers</sub></td>
+<td><a href="https://github.com/davidselorm"><img src="https://avatars.githubusercontent.com/u/225620596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidselorm"><b>David Selorm Walker</b></a><br><sub>&#64;davidselorm · 105 followers</sub></td>
 <td align="right"><b>49,982</b></td>
 <td align="right">49,197</td>
 <td align="right">231</td>
@@ -115,21 +115,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/Burkifa23"><img src="https://avatars.githubusercontent.com/u/97257798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Burkifa23"><b>Frank Kwizera</b></a><br><sub>&#64;Burkifa23 · 443 followers</sub></td>
+<td align="right"><b>1,216</b></td>
+<td align="right">1,093</td>
+<td align="right">62</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/Adjanour"><img src="https://avatars.githubusercontent.com/u/67477333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adjanour"><b>YOUNG KIRK</b></a><br><sub>&#64;Adjanour · 152 followers</sub></td>
 <td align="right"><b>1,208</b></td>
 <td align="right">1,047</td>
 <td align="right">29</td>
 <td align="right">3</td>
 <td align="right">109</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/Burkifa23"><img src="https://avatars.githubusercontent.com/u/97257798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Burkifa23"><b>Frank Kwizera</b></a><br><sub>&#64;Burkifa23 · 443 followers</sub></td>
-<td align="right"><b>1,192</b></td>
-<td align="right">1,066</td>
-<td align="right">60</td>
-<td align="right">1</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -331,20 +331,20 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/Cittykitten"><img src="https://avatars.githubusercontent.com/u/188477543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cittykitten"><b>Tegah Tiana</b></a><br><sub>&#64;Cittykitten · 399 followers</sub></td>
+<td align="right"><b>422</b></td>
+<td align="right">405</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/kangah-codes"><img src="https://avatars.githubusercontent.com/u/47978604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kangah-codes"><b>Joshua Akangah</b></a><br><sub>&#64;kangah-codes · 119 followers</sub></td>
 <td align="right"><b>409</b></td>
 <td align="right">402</td>
 <td align="right">3</td>
 <td align="right">2</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/Cittykitten"><img src="https://avatars.githubusercontent.com/u/188477543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cittykitten"><b>Tegah Tiana</b></a><br><sub>&#64;Cittykitten · 399 followers</sub></td>
-<td align="right"><b>409</b></td>
-<td align="right">393</td>
-<td align="right">0</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -358,7 +358,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/austinbediako"><img src="https://avatars.githubusercontent.com/u/75854997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/austinbediako"><b>Austin Bediako</b></a><br><sub>&#64;austinbediako · 107 followers</sub></td>
+<td><a href="https://github.com/austinbediako"><img src="https://avatars.githubusercontent.com/u/75854997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/austinbediako"><b>Austin Bediako</b></a><br><sub>&#64;austinbediako · 106 followers</sub></td>
 <td align="right"><b>367</b></td>
 <td align="right">295</td>
 <td align="right">45</td>
@@ -556,7 +556,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/Racheal777"><img src="https://avatars.githubusercontent.com/u/72145329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Racheal777"><b>Racheal Kuranchie</b></a><br><sub>&#64;Racheal777 · 107 followers</sub></td>
+<td><a href="https://github.com/Racheal777"><img src="https://avatars.githubusercontent.com/u/72145329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Racheal777"><b>Racheal Kuranchie</b></a><br><sub>&#64;Racheal777 · 106 followers</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">111</td>
 <td align="right">6</td>
@@ -593,7 +593,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/wycliffecomputerdoc"><img src="https://avatars.githubusercontent.com/u/171879088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wycliffecomputerdoc"><b>Wycliffe Kwame GYAMBIBI</b></a><br><sub>&#64;wycliffecomputerdoc · 609 followers</sub></td>
-<td align="right"><b>110</b></td>
+<td align="right"><b>112</b></td>
 <td align="right">39</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -916,7 +916,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/majestyjnr"><img src="https://avatars.githubusercontent.com/u/52694138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majestyjnr"><b>Developer Majesty</b></a><br><sub>&#64;majestyjnr · 106 followers</sub></td>
+<td><a href="https://github.com/majestyjnr"><img src="https://avatars.githubusercontent.com/u/52694138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majestyjnr"><b>Developer Majesty</b></a><br><sub>&#64;majestyjnr · 107 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">2</td>
 <td align="right">33</td>

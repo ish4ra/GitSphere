@@ -18,28 +18,28 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>24 Nov 2025</b> to <b>24 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>01 Dec 2025</b> to <b>01 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/0-vortex"><img src="https://avatars.githubusercontent.com/u/237133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0-vortex"><b>TED Vortex (Teodor-Eugen Duțulescu)</b></a><br><sub>&#64;0-vortex · 381 followers</sub></td>
-<td align="right"><b>18,655</b></td>
-<td align="right">18,613</td>
-<td align="right">38</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">2</td>
 <td><a href="https://github.com/eliandoran"><img src="https://avatars.githubusercontent.com/u/21236836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliandoran"><b>Elian Doran</b></a><br><sub>&#64;eliandoran · 177 followers</sub></td>
 <td align="right"><b>16,468</b></td>
 <td align="right">15,375</td>
 <td align="right">507</td>
 <td align="right">504</td>
 <td align="right">23</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td><a href="https://github.com/0-vortex"><img src="https://avatars.githubusercontent.com/u/237133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0-vortex"><b>TED Vortex (Teodor-Eugen Duțulescu)</b></a><br><sub>&#64;0-vortex · 381 followers</sub></td>
+<td align="right"><b>16,181</b></td>
+<td align="right">16,139</td>
+<td align="right">38</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">3</td>
@@ -97,21 +97,21 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/cleanunicorn"><img src="https://avatars.githubusercontent.com/u/547012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cleanunicorn"><b>Daniel Luca</b></a><br><sub>&#64;cleanunicorn · 559 followers</sub></td>
+<td align="right"><b>5,211</b></td>
+<td align="right">3,770</td>
+<td align="right">957</td>
+<td align="right">14</td>
+<td align="right">441</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/sebiboga"><img src="https://avatars.githubusercontent.com/u/41440889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebiboga"><b>Boga Sebastian Nicolae</b></a><br><sub>&#64;sebiboga · 56 followers</sub></td>
 <td align="right"><b>4,994</b></td>
 <td align="right">3,375</td>
 <td align="right">229</td>
 <td align="right">14</td>
 <td align="right">1,191</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/cleanunicorn"><img src="https://avatars.githubusercontent.com/u/547012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cleanunicorn"><b>Daniel Luca</b></a><br><sub>&#64;cleanunicorn · 559 followers</sub></td>
-<td align="right"><b>4,519</b></td>
-<td align="right">3,250</td>
-<td align="right">822</td>
-<td align="right">13</td>
-<td align="right">407</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1088,8 +1088,8 @@
 <tr>
 <td align="right">119</td>
 <td><a href="https://github.com/alessioalex"><img src="https://avatars.githubusercontent.com/u/332898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alessioalex"><b>Alexandru Vlăduţu</b></a><br><sub>&#64;alessioalex · 252 followers</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">13</td>
+<td align="right"><b>28</b></td>
+<td align="right">12</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -1380,7 +1380,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 158 of 1,079 discovered developers (921 awaiting measurement).
+- **Measured:** 158 of 1,088 discovered developers (930 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

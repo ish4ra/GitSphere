@@ -751,45 +751,45 @@
 </tr>
 <tr>
 <td align="right">105</td>
+<td><a href="https://github.com/weijiannan-Nikos"><img src="https://avatars.githubusercontent.com/u/45135313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weijiannan-Nikos"><b>Wei JianNan</b></a><br><sub>&#64;weijiannan-Nikos</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">29</td>
+<td><sub>Macau</sub></td>
+</tr>
+<tr>
+<td align="right">106</td>
 <td><a href="https://github.com/Nick-LCY"><img src="https://avatars.githubusercontent.com/u/46786312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nick-LCY"><b>Nick Lin</b></a><br><sub>&#64;Nick-LCY</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">12</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">106</td>
+<td align="right">107</td>
 <td><a href="https://github.com/FrayeY"><img src="https://avatars.githubusercontent.com/u/42213044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrayeY"><b>Franklin Yeung</b></a><br><sub>&#64;FrayeY</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">4</td>
 <td><sub>Macao SAR</sub></td>
 </tr>
 <tr>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><a href="https://github.com/UM-Tao"><img src="https://avatars.githubusercontent.com/u/140046119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UM-Tao"><b>TAO WEI</b></a><br><sub>&#64;UM-Tao</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">4</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">108</td>
+<td align="right">109</td>
 <td><a href="https://github.com/EthanGD"><img src="https://avatars.githubusercontent.com/u/18101314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EthanGD"><b>Ethan Chen</b></a><br><sub>&#64;EthanGD</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">67</td>
 <td><sub>Macao</sub></td>
 </tr>
 <tr>
-<td align="right">109</td>
+<td align="right">110</td>
 <td><a href="https://github.com/linfei-mise"><img src="https://avatars.githubusercontent.com/u/91515869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linfei-mise"><b>Free Lam</b></a><br><sub>&#64;linfei-mise</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">39</td>
 <td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/weijiannan-Nikos"><img src="https://avatars.githubusercontent.com/u/45135313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weijiannan-Nikos"><b>Wei JianNan</b></a><br><sub>&#64;weijiannan-Nikos</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">28</td>
-<td><sub>Macau</sub></td>
 </tr>
 <tr>
 <td align="right">111</td>

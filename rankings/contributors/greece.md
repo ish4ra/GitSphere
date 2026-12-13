@@ -367,6 +367,15 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/berkus"><img src="https://avatars.githubusercontent.com/u/80306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berkus"><b>Berkus Decker</b></a><br><sub>&#64;berkus · 293 followers</sub></td>
+<td align="right"><b>848</b></td>
+<td align="right">735</td>
+<td align="right">45</td>
+<td align="right">19</td>
+<td align="right">31</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/Kapendev"><img src="https://avatars.githubusercontent.com/u/53071962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kapendev"><b>Kapendev</b></a><br><sub>&#64;Kapendev · 74 followers</sub></td>
 <td align="right"><b>797</b></td>
 <td align="right">773</td>
@@ -375,7 +384,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/ppapadeas"><img src="https://avatars.githubusercontent.com/u/498592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ppapadeas"><b>Pierros Papadeas</b></a><br><sub>&#64;ppapadeas · 147 followers</sub></td>
 <td align="right"><b>793</b></td>
 <td align="right">736</td>
@@ -384,7 +393,7 @@
 <td align="right">32</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/thgreasi"><img src="https://avatars.githubusercontent.com/u/1295829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thgreasi"><b>Thodoris Greasidis</b></a><br><sub>&#64;thgreasi · 174 followers</sub></td>
 <td align="right"><b>783</b></td>
 <td align="right">271</td>
@@ -393,7 +402,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/kargig"><img src="https://avatars.githubusercontent.com/u/613783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kargig"><b>George Kargiotakis</b></a><br><sub>&#64;kargig · 116 followers</sub></td>
 <td align="right"><b>781</b></td>
 <td align="right">599</td>
@@ -402,7 +411,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/kmamal"><img src="https://avatars.githubusercontent.com/u/7921499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmamal"><b>Konstantin M</b></a><br><sub>&#64;kmamal · 24 followers</sub></td>
 <td align="right"><b>742</b></td>
 <td align="right">729</td>
@@ -411,22 +420,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/foo123"><img src="https://avatars.githubusercontent.com/u/1263582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foo123"><b>Nikos M.</b></a><br><sub>&#64;foo123 · 163 followers</sub></td>
 <td align="right"><b>740</b></td>
 <td align="right">675</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/berkus"><img src="https://avatars.githubusercontent.com/u/80306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berkus"><b>Berkus Decker</b></a><br><sub>&#64;berkus · 293 followers</sub></td>
-<td align="right"><b>712</b></td>
-<td align="right">593</td>
-<td align="right">43</td>
-<td align="right">21</td>
-<td align="right">38</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -691,7 +691,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/vissarion"><img src="https://avatars.githubusercontent.com/u/3660366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vissarion"><b>Vissarion Fisikopoulos</b></a><br><sub>&#64;vissarion · 105 followers</sub></td>
+<td><a href="https://github.com/vissarion"><img src="https://avatars.githubusercontent.com/u/3660366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vissarion"><b>Vissarion Fisikopoulos</b></a><br><sub>&#64;vissarion · 106 followers</sub></td>
 <td align="right"><b>257</b></td>
 <td align="right">158</td>
 <td align="right">30</td>
@@ -1141,20 +1141,20 @@
 </tr>
 <tr>
 <td align="right">125</td>
+<td><a href="https://github.com/admariner"><img src="https://avatars.githubusercontent.com/u/8210250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admariner"><b>Periklis Papanikolaou</b></a><br><sub>&#64;admariner · 260 followers</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">3</td>
+<td align="right">4</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">126</td>
 <td><a href="https://github.com/Chalarangelo"><img src="https://avatars.githubusercontent.com/u/8281875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chalarangelo"><b>Angelos Chalaris</b></a><br><sub>&#64;Chalarangelo · 3,374 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">44</td>
 <td align="right">1</td>
 <td align="right">10</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">126</td>
-<td><a href="https://github.com/admariner"><img src="https://avatars.githubusercontent.com/u/8210250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admariner"><b>Periklis Papanikolaou</b></a><br><sub>&#64;admariner · 257 followers</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">3</td>
-<td align="right">2</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1461,7 +1461,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 173 of 1,011 discovered developers (838 awaiting measurement).
+- **Measured:** 173 of 1,202 discovered developers (1,029 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 149 in round 1.

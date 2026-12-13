@@ -674,52 +674,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/tfarras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfarras/nestjs-firebase-auth"><b>tfarras/nestjs-firebase-auth</b></a><br><sub>Firebase Authentication Strategy for NestJS Passport Integration</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">25</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/go-treemux-realworld-example-app"><b>uptrace/go-treemux-realworld-example-app</b></a></td>
 <td align="right"><b>68</b></td>
 <td align="right">12</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/go-realworld-example-app"><b>uptrace/go-realworld-example-app</b></a><br><sub>Exemplary real world application built with Go, Gin, and go-pg</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">11</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
+<td><img src="https://github.com/yoda-digital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yoda-digital/mcp-gitlab-server"><b>yoda-digital/mcp-gitlab-server</b></a><br><sub>Production-grade GitLab MCP server with 86 tools — full GitLab control from any AI agent (Claude, Cursor, Zed).</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">24</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/egor-n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egor-n/gunnner"><b>egor-n/gunnner</b></a><br><sub>A handy Dribbble client for Android.</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">9</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
+<td><img src="https://github.com/CyberShadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberShadow/Digger"><b>CyberShadow/Digger</b></a><br><sub>A tool to build D and bisect old D versions</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">9</td>
+<td>D</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/lawmaxxing"><b>face-hh/lawmaxxing</b></a><br><sub>A maps website, that reports you to the police if detected speeding. (self-hosted, calls a number of your choice, a mem…</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">3</td>
 <td>Svelte</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Borutsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Borutsky/neumorphism-android"><b>Borutsky/neumorphism-android</b></a><br><sub>Neumorphic components for Android</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">11</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Aragas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aragas/Bannerlord.MBOptionScreen"><b>Aragas/Bannerlord.MBOptionScreen</b></a><br><sub>Mod Configuration Menu. A Module for easy Setting integration. Documentation available.</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">18</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/vmihailenco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vmihailenco/goblog"><b>vmihailenco/goblog</b></a><br><sub>Simple blog written in Golang and Gorilla Toolkit</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">2</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 42 stars; 150 attributed candidates are tracked.
-- 147 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 57 stars; 150 attributed candidates are tracked.
+- 145 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

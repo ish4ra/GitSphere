@@ -655,20 +655,20 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/carlosjaime"><img src="https://avatars.githubusercontent.com/u/5743626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosjaime"><b>Carlos Jaime López Martínez (JIMMY)</b></a><br><sub>&#64;carlosjaime · 486 followers</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">99</td>
+<td align="right">24</td>
+<td align="right">9</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/samusgray"><img src="https://avatars.githubusercontent.com/u/1110019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samusgray"><b>Samus Gray</b></a><br><sub>&#64;samusgray · 118 followers</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">161</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><a href="https://github.com/carlosjaime"><img src="https://avatars.githubusercontent.com/u/5743626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosjaime"><b>Carlos Jaime López Martínez (JIMMY)</b></a><br><sub>&#64;carlosjaime · 482 followers</sub></td>
-<td align="right"><b>160</b></td>
-<td align="right">89</td>
-<td align="right">24</td>
-<td align="right">9</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1276,7 +1276,7 @@
 </tr>
 <tr>
 <td align="right">140</td>
-<td><a href="https://github.com/LeonidasEsteban"><img src="https://avatars.githubusercontent.com/u/1150114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeonidasEsteban"><b>Leonidas Esteban</b></a><br><sub>&#64;LeonidasEsteban · 5,091 followers</sub></td>
+<td><a href="https://github.com/LeonidasEsteban"><img src="https://avatars.githubusercontent.com/u/1150114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeonidasEsteban"><b>Leonidas Esteban</b></a><br><sub>&#64;LeonidasEsteban · 5,092 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td align="right">0</td>
@@ -1362,7 +1362,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 1,247 discovered developers (1,083 awaiting measurement).
+- **Measured:** 164 of 1,253 discovered developers (1,089 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

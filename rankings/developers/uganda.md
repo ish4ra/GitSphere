@@ -93,22 +93,22 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/Fresh-Teacher"><img src="https://avatars.githubusercontent.com/u/98003374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fresh-Teacher"><b>Fresh Teacher</b></a><br><sub>&#64;Fresh-Teacher</sub></td>
+<td align="right"><b>326</b></td>
+<td align="right">633</td>
+<td><sub>Kampala</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/KubanjaElijahEldred"><img src="https://avatars.githubusercontent.com/u/185238919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KubanjaElijahEldred"><b>KUBANJA ELIJAH ELDRED</b></a><br><sub>&#64;KubanjaElijahEldred</sub></td>
 <td align="right"><b>323</b></td>
 <td align="right">126</td>
 <td><sub>UGANDA</sub></td>
 </tr>
 <tr>
-<td align="right">12</td>
-<td><a href="https://github.com/Fresh-Teacher"><img src="https://avatars.githubusercontent.com/u/98003374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fresh-Teacher"><b>Fresh Teacher</b></a><br><sub>&#64;Fresh-Teacher</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">630</td>
-<td><sub>Kampala</sub></td>
-</tr>
-<tr>
 <td align="right">13</td>
 <td><a href="https://github.com/MUKE-coder"><img src="https://avatars.githubusercontent.com/u/64189841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MUKE-coder"><b>MUKE JOHNBAPTIST</b></a><br><sub>&#64;MUKE-coder</sub></td>
-<td align="right"><b>319</b></td>
+<td align="right"><b>321</b></td>
 <td align="right">258</td>
 <td><sub>KAMPALA -UGANDA</sub></td>
 </tr>
@@ -443,80 +443,80 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/durandlucxn"><img src="https://avatars.githubusercontent.com/u/325112300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/durandlucxn"><b>Samuel K.</b></a><br><sub>&#64;durandlucxn</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">15</td>
+<td><sub>Kampala, Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/Debas-31"><img src="https://avatars.githubusercontent.com/u/65129228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Debas-31"><b>Debas Gebreslasie</b></a><br><sub>&#64;Debas-31</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">66</td>
 <td><sub>Kampala-Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/mtvbrianking"><img src="https://avatars.githubusercontent.com/u/5412360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtvbrianking"><b>Brian Matovu</b></a><br><sub>&#64;mtvbrianking</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">64</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/skapeyi"><img src="https://avatars.githubusercontent.com/u/3304659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skapeyi"><b>Samson Kapeyi</b></a><br><sub>&#64;skapeyi</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">33</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Kaweesi-Matia"><img src="https://avatars.githubusercontent.com/u/71219070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaweesi-Matia"><b>Kaweesi Matia</b></a><br><sub>&#64;Kaweesi-Matia</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">99</td>
 <td><sub>Kampala,Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/trekab"><img src="https://avatars.githubusercontent.com/u/8253667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trekab"><b>Treasure Kabareebe</b></a><br><sub>&#64;trekab</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">82</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/vanheaven-ui"><img src="https://avatars.githubusercontent.com/u/56204496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vanheaven-ui"><b>Mworekwa Ezekiel</b></a><br><sub>&#64;vanheaven-ui</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">92</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/BananaChristian"><img src="https://avatars.githubusercontent.com/u/91086239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BananaChristian"><b>Unforgivable</b></a><br><sub>&#64;BananaChristian</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">16</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/JUDEOTIM"><img src="https://avatars.githubusercontent.com/u/111330177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JUDEOTIM"><b>JUDE OTIM</b></a><br><sub>&#64;JUDEOTIM</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">35</td>
 <td><sub>Kampala Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/ace411"><img src="https://avatars.githubusercontent.com/u/11040337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ace411"><b>Lochemem Bruno Michael</b></a><br><sub>&#64;ace411</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">47</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/RockieRaheem"><img src="https://avatars.githubusercontent.com/u/134764730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RockieRaheem"><b>Kamwanga Raheem</b></a><br><sub>&#64;RockieRaheem</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">54</td>
 <td><sub>uganda</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/durandlucxn"><img src="https://avatars.githubusercontent.com/u/325112300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/durandlucxn"><b>Samuel K.</b></a><br><sub>&#64;durandlucxn</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">15</td>
-<td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>

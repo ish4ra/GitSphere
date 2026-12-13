@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/hendisantika"><img src="https://avatars.githubusercontent.com/u/3713580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hendisantika"><b>Hendi Santika</b></a><br><sub>&#64;hendisantika · 2,075 followers</sub></td>
+<td><a href="https://github.com/hendisantika"><img src="https://avatars.githubusercontent.com/u/3713580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hendisantika"><b>Hendi Santika</b></a><br><sub>&#64;hendisantika · 2,074 followers</sub></td>
 <td align="right"><b>38,253</b></td>
 <td align="right">36,628</td>
 <td align="right">57</td>
@@ -71,9 +71,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/sobri3195"><img src="https://avatars.githubusercontent.com/u/15849080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sobri3195"><b>Muhammad Sobri Maulana</b></a><br><sub>&#64;sobri3195 · 323 followers</sub></td>
-<td align="right"><b>6,617</b></td>
-<td align="right">4,960</td>
-<td align="right">1,594</td>
+<td align="right"><b>6,560</b></td>
+<td align="right">4,937</td>
+<td align="right">1,561</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -97,7 +97,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/ilramdhan"><img src="https://avatars.githubusercontent.com/u/80036757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilramdhan"><b>Ilham Ramadhan</b></a><br><sub>&#64;ilramdhan · 104 followers</sub></td>
+<td><a href="https://github.com/ilramdhan"><img src="https://avatars.githubusercontent.com/u/80036757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilramdhan"><b>Ilham Ramadhan</b></a><br><sub>&#64;ilramdhan · 105 followers</sub></td>
 <td align="right"><b>5,213</b></td>
 <td align="right">3,859</td>
 <td align="right">1,045</td>
@@ -601,21 +601,21 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/perlancar"><img src="https://avatars.githubusercontent.com/u/211084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/perlancar"><b>perlancar</b></a><br><sub>&#64;perlancar · 261 followers</sub></td>
-<td align="right"><b>435</b></td>
-<td align="right">391</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/hansputera"><img src="https://avatars.githubusercontent.com/u/47862061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hansputera"><b>Hanif Dwy Putra S</b></a><br><sub>&#64;hansputera · 316 followers</sub></td>
 <td align="right"><b>433</b></td>
 <td align="right">354</td>
 <td align="right">11</td>
 <td align="right">1</td>
 <td align="right">45</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/perlancar"><img src="https://avatars.githubusercontent.com/u/211084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/perlancar"><b>perlancar</b></a><br><sub>&#64;perlancar · 261 followers</sub></td>
+<td align="right"><b>429</b></td>
+<td align="right">386</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -1060,7 +1060,7 @@
 </tr>
 <tr>
 <td align="right">116</td>
-<td><a href="https://github.com/ubay887"><img src="https://avatars.githubusercontent.com/u/34920602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ubay887"><b>Muhmmad Ubaydillah</b></a><br><sub>&#64;ubay887 · 105 followers</sub></td>
+<td><a href="https://github.com/ubay887"><img src="https://avatars.githubusercontent.com/u/34920602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ubay887"><b>Muhmmad Ubaydillah</b></a><br><sub>&#64;ubay887 · 104 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">53</td>
 <td align="right">0</td>
@@ -1168,7 +1168,7 @@
 </tr>
 <tr>
 <td align="right">128</td>
-<td><a href="https://github.com/DarkSkull777"><img src="https://avatars.githubusercontent.com/u/59839225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarkSkull777"><b>Dimas a.k.a Dymles</b></a><br><sub>&#64;DarkSkull777 · 108 followers</sub></td>
+<td><a href="https://github.com/DarkSkull777"><img src="https://avatars.githubusercontent.com/u/59839225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarkSkull777"><b>Dimas a.k.a Dymles</b></a><br><sub>&#64;DarkSkull777 · 109 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">32</td>
 <td align="right">0</td>

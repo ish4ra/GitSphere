@@ -268,7 +268,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/elcharitas"><img src="https://avatars.githubusercontent.com/u/30146982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elcharitas"><b>Jonathan Irhodia</b></a><br><sub>&#64;elcharitas · 103 followers</sub></td>
+<td><a href="https://github.com/elcharitas"><img src="https://avatars.githubusercontent.com/u/30146982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elcharitas"><b>Jonathan Irhodia</b></a><br><sub>&#64;elcharitas · 104 followers</sub></td>
 <td align="right"><b>888</b></td>
 <td align="right">680</td>
 <td align="right">119</td>
@@ -907,6 +907,15 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><a href="https://github.com/andreyscott"><img src="https://avatars.githubusercontent.com/u/62455784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreyscott"><b>Andrew Irorere</b></a><br><sub>&#64;andreyscott · 364 followers</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">97</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><a href="https://github.com/ioedeveloper"><img src="https://avatars.githubusercontent.com/u/23282059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ioedeveloper"><b>David Disu</b></a><br><sub>&#64;ioedeveloper · 218 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">41</td>
@@ -915,7 +924,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/solomonmarvel97"><img src="https://avatars.githubusercontent.com/u/35879689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solomonmarvel97"><b>Marvelous Solomon</b></a><br><sub>&#64;solomonmarvel97 · 134 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">91</td>
@@ -924,20 +933,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><a href="https://github.com/vermilion4"><img src="https://avatars.githubusercontent.com/u/49479307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vermilion4"><b>Adaeze Ndupu</b></a><br><sub>&#64;vermilion4 · 239 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">89</td>
 <td align="right">11</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/andreyscott"><img src="https://avatars.githubusercontent.com/u/62455784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreyscott"><b>Andrew Irorere</b></a><br><sub>&#64;andreyscott · 364 followers</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">94</td>
-<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1168,7 +1168,7 @@
 </tr>
 <tr>
 <td align="right">128</td>
-<td><a href="https://github.com/Adeyinka-hub"><img src="https://avatars.githubusercontent.com/u/55559465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adeyinka-hub"><b>Adeyinka Michael Sotunde</b></a><br><sub>&#64;Adeyinka-hub · 349 followers</sub></td>
+<td><a href="https://github.com/Adeyinka-hub"><img src="https://avatars.githubusercontent.com/u/55559465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adeyinka-hub"><b>Adeyinka Michael Sotunde</b></a><br><sub>&#64;Adeyinka-hub · 351 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">23</td>
 <td align="right">0</td>

@@ -322,12 +322,12 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/zsmb13"><img src="https://avatars.githubusercontent.com/u/12054216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zsmb13"><b>Márton Braun</b></a><br><sub>&#64;zsmb13 · 1,031 followers</sub></td>
-<td align="right"><b>680</b></td>
-<td align="right">415</td>
-<td align="right">215</td>
-<td align="right">19</td>
+<td><a href="https://github.com/zsmb13"><img src="https://avatars.githubusercontent.com/u/12054216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zsmb13"><b>Márton Braun</b></a><br><sub>&#64;zsmb13 · 1,032 followers</sub></td>
+<td align="right"><b>647</b></td>
+<td align="right">399</td>
+<td align="right">202</td>
 <td align="right">17</td>
+<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -556,7 +556,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/kistasi"><img src="https://avatars.githubusercontent.com/u/1311945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kistasi"><b>Marton Tasnadi</b></a><br><sub>&#64;kistasi · 104 followers</sub></td>
+<td><a href="https://github.com/kistasi"><img src="https://avatars.githubusercontent.com/u/1311945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kistasi"><b>Marton Tasnadi</b></a><br><sub>&#64;kistasi · 106 followers</sub></td>
 <td align="right"><b>314</b></td>
 <td align="right">292</td>
 <td align="right">3</td>
@@ -1186,6 +1186,15 @@
 </tr>
 <tr>
 <td align="right">130</td>
+<td><a href="https://github.com/balinterdi"><img src="https://avatars.githubusercontent.com/u/5022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/balinterdi"><b>Balint Erdi</b></a><br><sub>&#64;balinterdi · 219 followers</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">8</td>
+<td align="right">12</td>
+<td align="right">2</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">131</td>
 <td><a href="https://github.com/Zhuinden"><img src="https://avatars.githubusercontent.com/u/11718392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zhuinden"><b>Gabor Varadi</b></a><br><sub>&#64;Zhuinden · 1,734 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">18</td>
@@ -1194,7 +1203,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">131</td>
+<td align="right">132</td>
 <td><a href="https://github.com/valamidev"><img src="https://avatars.githubusercontent.com/u/52665225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valamidev"><b>T</b></a><br><sub>&#64;valamidev · 103 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">16</td>
@@ -1203,7 +1212,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">132</td>
+<td align="right">133</td>
 <td><a href="https://github.com/mmartinjoo"><img src="https://avatars.githubusercontent.com/u/20523564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmartinjoo"><b>Martin Joo</b></a><br><sub>&#64;mmartinjoo · 102 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">6</td>
@@ -1212,22 +1221,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">133</td>
+<td align="right">134</td>
 <td><a href="https://github.com/molnarg"><img src="https://avatars.githubusercontent.com/u/894421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/molnarg"><b>Gábor Molnár</b></a><br><sub>&#64;molnarg · 132 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">134</td>
-<td><a href="https://github.com/balinterdi"><img src="https://avatars.githubusercontent.com/u/5022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/balinterdi"><b>Balint Erdi</b></a><br><sub>&#64;balinterdi · 219 followers</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">7</td>
-<td align="right">10</td>
-<td align="right">2</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">135</td>
@@ -1434,7 +1434,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 936 discovered developers (766 awaiting measurement).
+- **Measured:** 170 of 1,201 discovered developers (1,031 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

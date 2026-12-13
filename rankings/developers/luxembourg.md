@@ -95,7 +95,7 @@
 <td align="right">11</td>
 <td><a href="https://github.com/fmind"><img src="https://avatars.githubusercontent.com/u/3929438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmind"><b>Médéric Hurier (Fmind)</b></a><br><sub>&#64;fmind</sub></td>
 <td align="right"><b>315</b></td>
-<td align="right">173</td>
+<td align="right">174</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
@@ -3201,21 +3201,21 @@
 </tr>
 <tr>
 <td align="right">455</td>
-<td><a href="https://github.com/sameervb"><img src="https://avatars.githubusercontent.com/u/18654438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameervb"><b>Sameer Bhalerao</b></a><br><sub>&#64;sameervb</sub></td>
+<td><a href="https://github.com/RoyHolzem"><img src="https://avatars.githubusercontent.com/u/17780714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RoyHolzem"><b>Roy</b></a><br><sub>&#64;RoyHolzem</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
 <td align="right">456</td>
-<td><a href="https://github.com/ArthurChamb"><img src="https://avatars.githubusercontent.com/u/275941016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArthurChamb"><b>Arthur Chambost</b></a><br><sub>&#64;ArthurChamb</sub></td>
+<td><a href="https://github.com/sameervb"><img src="https://avatars.githubusercontent.com/u/18654438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameervb"><b>Sameer Bhalerao</b></a><br><sub>&#64;sameervb</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
 <td align="right">457</td>
-<td><a href="https://github.com/RoyHolzem"><img src="https://avatars.githubusercontent.com/u/17780714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RoyHolzem"><b>Roy</b></a><br><sub>&#64;RoyHolzem</sub></td>
+<td><a href="https://github.com/ArthurChamb"><img src="https://avatars.githubusercontent.com/u/275941016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArthurChamb"><b>Arthur Chambost</b></a><br><sub>&#64;ArthurChamb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Luxembourg</sub></td>

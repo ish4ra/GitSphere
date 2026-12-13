@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/Blair2004.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blair2004/NexoPOS"><b>Blair2004/NexoPOS</b></a><br><sub>Laravel-based web POS system with Vue.js, Tailwind CSS, inventory management, sales processing, customer records, repor…</sub></td>
-<td align="right"><b>1,312</b></td>
+<td align="right"><b>1,314</b></td>
 <td align="right">588</td>
 <td>PHP</td>
 </tr>
@@ -345,381 +345,381 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/Blair2004.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blair2004/tendoo-cms"><b>Blair2004/tendoo-cms</b></a> <sub>archived</sub><br><sub>This version of Tendoo CMS is not supported by Nexo Solutions. If you want to use Gastro, you need to have NexoPOS</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">46</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/mystroken.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mystroken/drag"><b>mystroken/drag</b></a><br><sub>:surfer: A lightweight JavaScript &quot;hold and drag&quot; utility. Vanilla JS - No dependencies.</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/RYANFRANKLIN237.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RYANFRANKLIN237/flutter-e-commerce-app"><b>RYANFRANKLIN237/flutter-e-commerce-app</b></a><br><sub>E-commerce-app built with flutter and firebase, designed to provide users with seamless shopping experience</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">7</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/osscameroon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osscameroon/website"><b>osscameroon/website</b></a><br><sub>The Website of OSS Cameroon.</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">35</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/iws3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iws3/Medical-AI-Assistant---Production-Ready-Healthcare-Application"><b>iws3/Medical-AI-Assistant---Production-Ready-Healthcare-Application</b></a><br><sub>Medical AI Assistant - Production-Ready Healthcare Application</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/rich1richard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rich1richard/StoryTeller-Engine"><b>rich1richard/StoryTeller-Engine</b></a><br><sub>A Godot plugin helping in building interactive fictions and dialog system</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">3</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/roster"><b>ln-dev7/roster</b></a><br><sub>Your coding agents just got an office.</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">4</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/miltonHenschel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miltonHenschel/ToDoList-App"><b>miltonHenschel/ToDoList-App</b></a><br><sub>A website which permits users to manage their todo list by creating, removing, updating and deleting a new task. You ca…</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">34</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/n05la3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n05la3/cmdtypist"><b>n05la3/cmdtypist</b></a> <sub>archived</sub><br><sub>Highly configurable command line typing tutor designed for linux distros written in C. It is fast and efficient and wit…</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">7</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/Kanjo-Elkamira-Ndi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kanjo-Elkamira-Ndi/Data-Science-Operations-Pipeline-Lab"><b>Kanjo-Elkamira-Ndi/Data-Science-Operations-Pipeline-Lab</b></a><br><sub>A complete, end-to-end data science pipeline applied to a survey dataset investigating mobile money scam prevalence, vi…</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/IgorGreenIGM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IgorGreenIGM/wakatime-wrapped"><b>IgorGreenIGM/wakatime-wrapped</b></a><br><sub>Your WakaTime year-in-review platform for developers 🚀!</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/next-shadcn-firebase-auth-boilerplate"><b>ln-dev7/next-shadcn-firebase-auth-boilerplate</b></a><br><sub>Next shadcn firebase auth boilerplate</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/elhmn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhmn/ckp"><b>elhmn/ckp</b></a><br><sub>Store and reuse your history and one liner scripts from anywhere, better than gists</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/djangocameroon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djangocameroon/djangonistas"><b>djangocameroon/djangonistas</b></a><br><sub>A lightweight Django + Tailwind (CDN) starter crafted for Hacktoberfest 2025 with the Django Cameroon community.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/AnonymousDesley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnonymousDesley/version-control-starter-guide"><b>AnonymousDesley/version-control-starter-guide</b></a><br><sub>A Beginner Friendly Guide i Created To Get Started With Version Control (Git/Github)</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/AssahBismarkabah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AssahBismarkabah/Snif"><b>AssahBismarkabah/Snif</b></a><br><sub>Open Source Code Review Agent for Context-Aware Large Repositories</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/Starland9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Starland9/OpenWhatsappBot"><b>Starland9/OpenWhatsappBot</b></a><br><sub>Feature-rich WhatsApp bot</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/abongsjoel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abongsjoel/afcon2022-cameroon"><b>abongsjoel/afcon2022-cameroon</b></a><br><sub>A 3-page website built using semantic HTML5 elements, Bootstrap4 as well as plain CSS3. The pages start with a header s…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/chess-game"><b>ln-dev7/chess-game</b></a></td>
 <td align="right"><b>16</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/mohamedelbachir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamedelbachir/my-portofolio"><b>mohamedelbachir/my-portofolio</b></a><br><sub>My v2 portfolio using Nextjs and tailwindcss</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/djonmaila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djonmaila/projet_de_fin_de_formation"><b>djonmaila/projet&#95;de&#95;fin&#95;de&#95;formation</b></a><br><sub>gestion d&#39;une pharmacie en utilisant le framework spring boot</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/tchope"><b>ln-dev7/tchope</b></a><br><sub>Cameroonian cuisine in your pocket - https://tchope.lndev.me/</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/the-french-tototte"><b>ln-dev7/the-french-tototte</b></a><br><sub>The FrenchTototte Website ( Not Official ) - Inspired by BastiUI video : https://www.youtube.com/watch?v=FVEqE47pOLw</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/yvesdylane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yvesdylane/flytify"><b>yvesdylane/flytify</b></a><br><sub>a starter packet for flytify intern&#39;s projects</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">49</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/zenith-noble01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zenith-noble01/youtube"><b>zenith-noble01/youtube</b></a><br><sub>the official repository for my YouTube channel.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/v0.lndev.me"><b>ln-dev7/v0.lndev.me</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/st9-8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/st9-8/njembe"><b>st9-8/njembe</b></a><br><sub>A simple tool to help us to document our strong command line processes</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/NOMO-Gabriel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NOMO-Gabriel/learn-laravel"><b>NOMO-Gabriel/learn-laravel</b></a><br><sub>petit tutoriel pour apprendre la technologie laravel 11 en s&#39;amusant autour d&#39;un projet</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/ln-dev7"><b>ln-dev7/ln-dev7</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/chestlyace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chestlyace/chestlyace"><b>chestlyace/chestlyace</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Ajuatah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ajuatah/Dart-Programming"><b>Ajuatah/Dart-Programming</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Newton-R.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Newton-R/AnimateX"><b>Newton-R/AnimateX</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/michaelnji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelnji/avecas"><b>michaelnji/avecas</b></a><br><sub>Personalized diary</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">3</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/sergyDwhiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergyDwhiz/Algos"><b>sergyDwhiz/Algos</b></a><br><sub>Basic C algorithms for every level of Expertise.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/valerycolong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valerycolong/vcard"><b>valerycolong/vcard</b></a><br><sub>A dart port of vCard JS by Eric J Nesser</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">23</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Daniel-TheProgrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Daniel-TheProgrammer/football-field"><b>Daniel-TheProgrammer/football-field</b></a><br><sub>This is a football field i made using just HTML</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">8</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/bansikah22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bansikah22/user-fullstack"><b>bansikah22/user-fullstack</b></a><br><sub>A simple full stack application with react and spring boot, performing CRUD functionality</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Tadjaur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tadjaur/Flutter-Flash-SMS"><b>Tadjaur/Flutter-Flash-SMS</b></a> <sub>archived</sub><br><sub>Simple SMS app Created with flutter</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/tem-ctrl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tem-ctrl/passport_ocr"><b>tem-ctrl/passport&#95;ocr</b></a><br><sub>Extract user data from a passport image</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/JOELNATHAN544.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JOELNATHAN544/JOELNATHAN544"><b>JOELNATHAN544/JOELNATHAN544</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/LNUI"><b>ln-dev7/LNUI</b></a><br><sub>Create beautiful websites with multiple components. Figma File : https://bit.ly/3RYwlJj</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Kemsty2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kemsty2/HtmlConverter"><b>Kemsty2/HtmlConverter</b></a><br><sub>Wkhtmltopdf/Wkhtmltoimage C# (Asp.Net Core 3.1) wrapper which convert html to Pdf or Image</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/emmanuellekamwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emmanuellekamwa/HTML-CSS-Capstone"><b>emmanuellekamwa/HTML-CSS-Capstone</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/dock-keep"><b>ln-dev7/dock-keep</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/MbeHenri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MbeHenri/detect_user_building"><b>MbeHenri/detect&#95;user&#95;building</b></a><br><sub>Détection automatique de la position d’un usager dans un bâtiment</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/thierryntoh24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thierryntoh24/jackblackr"><b>thierryntoh24/jackblackr</b></a><br><sub>A simple game of blackjack</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/epegase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epegase/6.824"><b>epegase/6.824</b></a><br><sub>🤹 MIT 6.824 Distributed Systems</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">45</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/camerenerve"><b>ln-dev7/camerenerve</b></a><br><sub>What annoys people in Cameroon</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/cotocowind"><b>ln-dev7/cotocowind</b></a><br><sub>Easily find the closest Tailwind CSS color to any hue.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/telegram-for-vision-pro"><b>ln-dev7/telegram-for-vision-pro</b></a><br><sub>telegram for vision pro ( example )</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/elroykanye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elroykanye/maayo"><b>elroykanye/maayo</b></a><br><sub>offline-first sync between a local device store and any backend</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/lemboupharel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lemboupharel/CrossCrypt"><b>lemboupharel/CrossCrypt</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/Dynamic-Action-Bar-Gsap"><b>ln-dev7/Dynamic-Action-Bar-Gsap</b></a><br><sub>Inspired by : https://x.com/henrikruscon/status/1800862855648129449</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/vercel-navbar"><b>ln-dev7/vercel-navbar</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/efbeka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/efbeka/node-openerp"><b>efbeka/node-openerp</b></a><br><sub>The Node.js client library for OpenERP</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">7</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 8 stars; 150 attributed candidates are tracked.
-- 149 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 9 stars; 150 attributed candidates are tracked.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

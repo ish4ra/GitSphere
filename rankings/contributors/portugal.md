@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **154** | 24 Nov 2026 | <a href="../../data/contributors/PT.json">JSON</a> |
+| 🟡 Provisional | **153** | 24 Nov 2026 | <a href="../../data/contributors/PT.json">JSON</a> |
 
 </div>
 
@@ -134,11 +134,11 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/rgl"><img src="https://avatars.githubusercontent.com/u/43356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rgl"><b>Rui Lopes</b></a><br><sub>&#64;rgl · 310 followers</sub></td>
-<td align="right"><b>4,526</b></td>
-<td align="right">4,371</td>
-<td align="right">10</td>
+<td align="right"><b>4,603</b></td>
+<td align="right">4,444</td>
+<td align="right">9</td>
 <td align="right">1</td>
-<td align="right">99</td>
+<td align="right">103</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -1366,24 +1366,15 @@
 </tr>
 <tr>
 <td align="right">150</td>
-<td><a href="https://github.com/malerey"><img src="https://avatars.githubusercontent.com/u/36973939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malerey"><b>Maria Rey</b></a><br><sub>&#64;malerey · 344 followers</sub></td>
+<td><a href="https://github.com/yields"><img src="https://avatars.githubusercontent.com/u/1661587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yields"><b>Amir Abushareb</b></a><br><sub>&#64;yields · 410 followers</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">1</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">151</td>
-<td><a href="https://github.com/yields"><img src="https://avatars.githubusercontent.com/u/1661587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yields"><b>Amir Abushareb</b></a><br><sub>&#64;yields · 411 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">152</td>
 <td><a href="https://github.com/cusspvz"><img src="https://avatars.githubusercontent.com/u/3604053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cusspvz"><b>José Moreira</b></a><br><sub>&#64;cusspvz · 8,349 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1392,7 +1383,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">153</td>
+<td align="right">152</td>
 <td><a href="https://github.com/enivaldoqueiroz"><img src="https://avatars.githubusercontent.com/u/22641157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enivaldoqueiroz"><b>Enivaldo Queiroz</b></a><br><sub>&#64;enivaldoqueiroz · 322 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1401,7 +1392,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">154</td>
+<td align="right">153</td>
 <td><a href="https://github.com/darlanmendonca"><img src="https://avatars.githubusercontent.com/u/876227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darlanmendonca"><b>Darlan Mendonça</b></a><br><sub>&#64;darlanmendonca · 156 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1416,7 +1407,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 1,285 discovered developers (1,126 awaiting measurement).
+- **Measured:** 159 of 1,294 discovered developers (1,135 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 108 in round 1.

@@ -32,7 +32,7 @@
 <td align="right">2</td>
 <td><a href="https://github.com/halavah"><img src="https://avatars.githubusercontent.com/u/55541070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halavah"><b>halavah</b></a><br><sub>&#64;halavah</sub></td>
 <td align="right"><b>36</b></td>
-<td align="right">63</td>
+<td align="right">69</td>
 <td><sub>Vatican</sub></td>
 </tr>
 <tr>
@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/Czuowuek-SOS"><img src="https://avatars.githubusercontent.com/u/91487506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Czuowuek-SOS"><b>amogus</b></a><br><sub>&#64;Czuowuek-SOS</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><sub>Vatican</sub></td>
 </tr>
 <tr>

@@ -53,8 +53,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/p4cm4n972"><img src="https://avatars.githubusercontent.com/u/22406456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p4cm4n972"><b>Manuel ADELE</b></a><br><sub>&#64;p4cm4n972 · 4 followers</sub></td>
-<td align="right"><b>642</b></td>
-<td align="right">635</td>
+<td align="right"><b>579</b></td>
+<td align="right">572</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -332,7 +332,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/tolobial"><img src="https://avatars.githubusercontent.com/u/2273317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tolobial"><b>Patrick PLACIDE</b></a><br><sub>&#64;tolobial · 2 followers</sub></td>
-<td align="right"><b>23</b></td>
+<td align="right"><b>22</b></td>
 <td align="right">2</td>
 <td align="right">2</td>
 <td align="right">0</td>

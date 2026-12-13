@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **24** | 11 Dec 2026 | <a href="../data/BF.json">JSON</a> |
 
-> **Not yet re-verified.** 16 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 14 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -81,7 +81,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/65257576.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/65257576/Site-web-Nexus-Maths"><b>65257576/Site-web-Nexus-Maths</b></a></td>
+<td><img src="https://github.com/65257576.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/65257576/Site-web-Nexus-Maths"><b>65257576/Site-web-Nexus-Maths</b></a><br><sub>Il s&#39;agit ici du code source (html, css et JS du site web officielle de Nexus Maths, ommunauté de jeunes passionés par…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
@@ -200,7 +200,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 24 attributed candidates are tracked.
-- 16 entries were carried over from the previous dataset and are pending revalidation.
+- 14 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 19 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

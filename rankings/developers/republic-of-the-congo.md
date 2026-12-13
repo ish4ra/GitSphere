@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **359** | 06 Dec 2026 | <a href="../../data/developers/CG.json">JSON</a> |
+| 🟡 Provisional | **360** | 06 Dec 2026 | <a href="../../data/developers/CG.json">JSON</a> |
 
 </div>
 
@@ -1563,45 +1563,45 @@
 </tr>
 <tr>
 <td align="right">221</td>
+<td><a href="https://github.com/WILFRID-kimbatsa"><img src="https://avatars.githubusercontent.com/u/206695764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WILFRID-kimbatsa"><b>Wilfrid Kimbatsa</b></a><br><sub>&#64;WILFRID-kimbatsa</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">10</td>
+<td><sub>Brazzaville, République du Congo</sub></td>
+</tr>
+<tr>
+<td align="right">222</td>
 <td><a href="https://github.com/chadrackitsia"><img src="https://avatars.githubusercontent.com/u/26639152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chadrackitsia"><b>Chadrack ITSIA</b></a><br><sub>&#64;chadrackitsia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Kinshasa, R.D Congo</sub></td>
 </tr>
 <tr>
-<td align="right">222</td>
+<td align="right">223</td>
 <td><a href="https://github.com/EDIBAKS"><img src="https://avatars.githubusercontent.com/u/116803889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EDIBAKS"><b>BAKALUBA EDWARD</b></a><br><sub>&#64;EDIBAKS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Congo Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">223</td>
+<td align="right">224</td>
 <td><a href="https://github.com/LFYMALE"><img src="https://avatars.githubusercontent.com/u/159907535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LFYMALE"><b>Yohanh SENGA</b></a><br><sub>&#64;LFYMALE</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Brazzaville/Congo</sub></td>
 </tr>
 <tr>
-<td align="right">224</td>
+<td align="right">225</td>
 <td><a href="https://github.com/nkwxdddd"><img src="https://avatars.githubusercontent.com/u/25117223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nkwxdddd"><b>christian nkayilu</b></a><br><sub>&#64;nkwxdddd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Kinshasa DR Congo</sub></td>
 </tr>
 <tr>
-<td align="right">225</td>
+<td align="right">226</td>
 <td><a href="https://github.com/vertex-strategy"><img src="https://avatars.githubusercontent.com/u/210231454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vertex-strategy"><b>Cabinet de conseil stratégique et technologique</b></a><br><sub>&#64;vertex-strategy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Congo (Brazzaville)</sub></td>
-</tr>
-<tr>
-<td align="right">226</td>
-<td><a href="https://github.com/WILFRID-kimbatsa"><img src="https://avatars.githubusercontent.com/u/206695764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WILFRID-kimbatsa"><b>Wilfrid Kimbatsa</b></a><br><sub>&#64;WILFRID-kimbatsa</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">9</td>
-<td><sub>Brazzaville, République du Congo</sub></td>
 </tr>
 <tr>
 <td align="right">227</td>
@@ -2534,6 +2534,13 @@
 <td align="right">0</td>
 <td><sub>Congo Brazzaville</sub></td>
 </tr>
+<tr>
+<td align="right">360</td>
+<td><a href="https://github.com/ZeoxCode"><img src="https://avatars.githubusercontent.com/u/177373557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZeoxCode"><b>Zeoxcode</b></a><br><sub>&#64;ZeoxCode</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Okasa</sub></td>
+</tr>
 </tbody>
 </table>
 
@@ -2542,7 +2549,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 359 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 360 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 2 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

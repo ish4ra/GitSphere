@@ -241,6 +241,15 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/onjsdnjs"><img src="https://avatars.githubusercontent.com/u/2585275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onjsdnjs"><b>Soowon Jung</b></a><br><sub>&#64;onjsdnjs · 335 followers</sub></td>
+<td align="right"><b>4,003</b></td>
+<td align="right">3,985</td>
+<td align="right">18</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/moreal"><img src="https://avatars.githubusercontent.com/u/26626194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moreal"><b>Lee Dogeon</b></a><br><sub>&#64;moreal · 244 followers</sub></td>
 <td align="right"><b>3,851</b></td>
 <td align="right">3,473</td>
@@ -249,7 +258,7 @@
 <td align="right">53</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/iolo"><img src="https://avatars.githubusercontent.com/u/77693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iolo"><b>Dongsu Jang</b></a><br><sub>&#64;iolo · 166 followers</sub></td>
 <td align="right"><b>3,594</b></td>
 <td align="right">3,531</td>
@@ -258,7 +267,7 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/YoungHaKim7"><img src="https://avatars.githubusercontent.com/u/67513038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YoungHaKim7"><b>Global Young</b></a><br><sub>&#64;YoungHaKim7 · 173 followers</sub></td>
 <td align="right"><b>3,426</b></td>
 <td align="right">3,359</td>
@@ -267,22 +276,13 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/progh2"><img src="https://avatars.githubusercontent.com/u/1307187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/progh2"><b>Gihun Ham</b></a><br><sub>&#64;progh2 · 263 followers</sub></td>
 <td align="right"><b>3,363</b></td>
 <td align="right">1,549</td>
 <td align="right">506</td>
 <td align="right">0</td>
 <td align="right">1,236</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/onjsdnjs"><img src="https://avatars.githubusercontent.com/u/2585275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onjsdnjs"><b>Soowon Jung</b></a><br><sub>&#64;onjsdnjs · 335 followers</sub></td>
-<td align="right"><b>3,249</b></td>
-<td align="right">3,231</td>
-<td align="right">18</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -1087,15 +1087,6 @@
 </tr>
 <tr>
 <td align="right">119</td>
-<td><a href="https://github.com/curieuxjy"><img src="https://avatars.githubusercontent.com/u/40867411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/curieuxjy"><b>Jung Yeon Lee</b></a><br><sub>&#64;curieuxjy · 309 followers</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">117</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">120</td>
 <td><a href="https://github.com/ianychoi"><img src="https://avatars.githubusercontent.com/u/6965982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianychoi"><b>Ian Y. Choi</b></a><br><sub>&#64;ianychoi · 128 followers</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">66</td>
@@ -1104,7 +1095,7 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">120</td>
 <td><a href="https://github.com/hskang9"><img src="https://avatars.githubusercontent.com/u/12888144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hskang9"><b>Hyungsuk Kang</b></a><br><sub>&#64;hskang9 · 131 followers</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">120</td>
@@ -1113,7 +1104,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">121</td>
 <td><a href="https://github.com/AppleCEO"><img src="https://avatars.githubusercontent.com/u/47517256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AppleCEO"><b>도미닉</b></a><br><sub>&#64;AppleCEO · 212 followers</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">118</td>
@@ -1122,13 +1113,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">123</td>
+<td align="right">122</td>
 <td><a href="https://github.com/smarthug"><img src="https://avatars.githubusercontent.com/u/22899943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smarthug"><b>Smarthug</b></a><br><sub>&#64;smarthug · 189 followers</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">94</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">123</td>
+<td><a href="https://github.com/curieuxjy"><img src="https://avatars.githubusercontent.com/u/40867411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/curieuxjy"><b>Jung Yeon Lee</b></a><br><sub>&#64;curieuxjy · 309 followers</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">93</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">124</td>
@@ -1241,7 +1241,7 @@
 <tr>
 <td align="right">136</td>
 <td><a href="https://github.com/rheehot"><img src="https://avatars.githubusercontent.com/u/7463532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rheehot"><b>Peter Lee Jong Woo</b></a><br><sub>&#64;rheehot · 271 followers</sub></td>
-<td align="right"><b>41</b></td>
+<td align="right"><b>39</b></td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1389,7 +1389,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 154 of 1,588 discovered developers (1,434 awaiting measurement).
+- **Measured:** 154 of 1,592 discovered developers (1,438 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 152 in round 1.

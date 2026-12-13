@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/Captain-iiro"><img src="https://avatars.githubusercontent.com/u/104092245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Captain-iiro"><b>Captain iiro (Abdourahman)</b></a><br><sub>&#64;Captain-iiro</sub></td>
-<td align="right"><b>27</b></td>
+<td align="right"><b>26</b></td>
 <td align="right">93</td>
 <td><sub>Djibouti</sub></td>
 </tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Naeemalis"><img src="https://avatars.githubusercontent.com/u/43855018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naeemalis"><b>Naeemali</b></a><br><sub>&#64;Naeemalis</sub></td>
-<td align="right"><b>9</b></td>
+<td align="right"><b>10</b></td>
 <td align="right">6</td>
 <td><sub>Djibouti</sub></td>
 </tr>

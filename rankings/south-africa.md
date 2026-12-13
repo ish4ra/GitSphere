@@ -136,14 +136,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/futurecoder"><b>alexmojaki/futurecoder</b></a><br><sub>100% free and interactive Python course for beginners</sub></td>
-<td align="right"><b>1,568</b></td>
+<td align="right"><b>1,570</b></td>
 <td align="right">192</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/snoop"><b>alexmojaki/snoop</b></a><br><sub>A powerful set of Python debugging tools, based on PySnooper</sub></td>
-<td align="right"><b>1,463</b></td>
+<td align="right"><b>1,462</b></td>
 <td align="right">43</td>
 <td>Python</td>
 </tr>
@@ -557,7 +557,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/sorcery"><b>alexmojaki/sorcery</b></a><br><sub>Dark magic delights in Python</sub></td>
 <td align="right"><b>430</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 338 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- 140 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

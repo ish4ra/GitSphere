@@ -177,16 +177,16 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/elitiumofficial"><img src="https://avatars.githubusercontent.com/u/46519799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elitiumofficial"><b>Elitium</b></a><br><sub>&#64;elitiumofficial</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">20</td>
+<td><a href="https://github.com/sTevoFort"><img src="https://avatars.githubusercontent.com/u/73440050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sTevoFort"><b>Stephen Fortunato</b></a><br><sub>&#64;sTevoFort</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">1</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/sTevoFort"><img src="https://avatars.githubusercontent.com/u/73440050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sTevoFort"><b>Stephen Fortunato</b></a><br><sub>&#64;sTevoFort</sub></td>
+<td><a href="https://github.com/elitiumofficial"><img src="https://avatars.githubusercontent.com/u/46519799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elitiumofficial"><b>Elitium</b></a><br><sub>&#64;elitiumofficial</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">1</td>
+<td align="right">20</td>
 <td><sub>Gibraltar</sub></td>
 </tr>
 <tr>

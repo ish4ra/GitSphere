@@ -169,9 +169,9 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/devops2626"><img src="https://avatars.githubusercontent.com/u/286506320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devops2626"><b>Barki Mustapha</b></a><br><sub>&#64;devops2626 · 277 followers</sub></td>
-<td align="right"><b>813</b></td>
-<td align="right">473</td>
+<td><a href="https://github.com/devops2626"><img src="https://avatars.githubusercontent.com/u/286506320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devops2626"><b>Barki Mustapha</b></a><br><sub>&#64;devops2626 · 288 followers</sub></td>
+<td align="right"><b>812</b></td>
+<td align="right">472</td>
 <td align="right">196</td>
 <td align="right">4</td>
 <td align="right">23</td>
@@ -1168,15 +1168,6 @@
 </tr>
 <tr>
 <td align="right">128</td>
-<td><a href="https://github.com/alma4rebi"><img src="https://avatars.githubusercontent.com/u/9637475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alma4rebi"><b>AlmaGrebi</b></a><br><sub>&#64;alma4rebi · 334 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">129</td>
 <td><a href="https://github.com/aymanesarrar"><img src="https://avatars.githubusercontent.com/u/13929166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aymanesarrar"><b>aymane</b></a><br><sub>&#64;aymanesarrar · 211 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -1185,7 +1176,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">130</td>
+<td align="right">129</td>
 <td><a href="https://github.com/AmineLAHRIM"><img src="https://avatars.githubusercontent.com/u/40002608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmineLAHRIM"><b>Amine LAHRIM</b></a><br><sub>&#64;AmineLAHRIM · 160 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -1194,7 +1185,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">131</td>
+<td align="right">130</td>
 <td><a href="https://github.com/ablaamim"><img src="https://avatars.githubusercontent.com/u/55363164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ablaamim"><b>Abdessamad Laamimi</b></a><br><sub>&#64;ablaamim · 1,154 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -1203,10 +1194,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">132</td>
+<td align="right">131</td>
 <td><a href="https://github.com/emohamedd"><img src="https://avatars.githubusercontent.com/u/102475281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emohamedd"><b>Mohamed Amine El gaouej</b></a><br><sub>&#64;emohamedd · 112 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">132</td>
+<td><a href="https://github.com/alma4rebi"><img src="https://avatars.githubusercontent.com/u/9637475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alma4rebi"><b>AlmaGrebi</b></a><br><sub>&#64;alma4rebi · 334 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1290,7 +1290,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 949 discovered developers (785 awaiting measurement).
+- **Measured:** 164 of 950 discovered developers (786 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 173 in round 1.

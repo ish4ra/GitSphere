@@ -160,10 +160,10 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/dangra"><img src="https://avatars.githubusercontent.com/u/37369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dangra"><b>Daniel Graña</b></a><br><sub>&#64;dangra · 398 followers</sub></td>
-<td align="right"><b>692</b></td>
-<td align="right">379</td>
-<td align="right">253</td>
+<td><a href="https://github.com/dangra"><img src="https://avatars.githubusercontent.com/u/37369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dangra"><b>Daniel Graña</b></a><br><sub>&#64;dangra · 399 followers</sub></td>
+<td align="right"><b>702</b></td>
+<td align="right">388</td>
+<td align="right">254</td>
 <td align="right">51</td>
 <td align="right">6</td>
 </tr>
@@ -188,8 +188,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/fedegonc"><img src="https://avatars.githubusercontent.com/u/97002761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fedegonc"><b>federico goncalvez</b></a><br><sub>&#64;fedegonc · 502 followers</sub></td>
-<td align="right"><b>613</b></td>
-<td align="right">598</td>
+<td align="right"><b>624</b></td>
+<td align="right">608</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -403,7 +403,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/baskeboler"><img src="https://avatars.githubusercontent.com/u/2041346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baskeboler"><b>Victor Gil</b></a><br><sub>&#64;baskeboler · 107 followers</sub></td>
+<td><a href="https://github.com/baskeboler"><img src="https://avatars.githubusercontent.com/u/2041346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baskeboler"><b>Victor Gil</b></a><br><sub>&#64;baskeboler · 109 followers</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">39</td>
 <td align="right">3</td>
@@ -804,7 +804,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 736 discovered developers (591 awaiting measurement).
+- **Measured:** 145 of 737 discovered developers (592 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 80 in round 1.

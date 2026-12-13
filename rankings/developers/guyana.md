@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/KJF-dev"><img src="https://avatars.githubusercontent.com/u/28689804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KJF-dev"><b>KJF</b></a><br><sub>&#64;KJF-dev</sub></td>
-<td align="right"><b>15</b></td>
+<td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td><sub>Georgetown, Guyana</sub></td>
 </tr>
@@ -571,7 +571,7 @@
 <td align="right">79</td>
 <td><a href="https://github.com/racMart00"><img src="https://avatars.githubusercontent.com/u/106419521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/racMart00"><b>Rafael A. Castillo Martínez</b></a><br><sub>&#64;racMart00</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><sub>Anna Regina, Pomeroon-Supenaam, Guyana</sub></td>
 </tr>
 <tr>
@@ -1997,7 +1997,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 281 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 21 of 36 in round 1.
+- **Location discovery:** term 24 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

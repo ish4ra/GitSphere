@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/n00bcodr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n00bcodr/Jellyfin-Enhanced"><b>n00bcodr/Jellyfin-Enhanced</b></a><br><sub>A comprehensive enhancement layer for the Jellyfin web UI with keyboard shortcuts, subtitle styling, TMDB and User revi…</sub></td>
-<td align="right"><b>2,136</b></td>
+<td align="right"><b>2,137</b></td>
 <td align="right">119</td>
 <td>JavaScript</td>
 </tr>
@@ -514,7 +514,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/jaksi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaksi/sshesame"><b>jaksi/sshesame</b></a><br><sub>An easy to set up and use SSH honeypot, a fake SSH server that lets anyone in and logs their activity</sub></td>
-<td align="right"><b>1,783</b></td>
+<td align="right"><b>1,784</b></td>
 <td align="right">112</td>
 <td>Go</td>
 </tr>
@@ -605,7 +605,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/mdibaiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mdibaiee/awesome-lite-websites"><b>mdibaiee/awesome-lite-websites</b></a><br><sub>A list of awesome lightweight websites without all the bloat</sub></td>
-<td align="right"><b>1,508</b></td>
+<td align="right"><b>1,509</b></td>
 <td align="right">52</td>
 <td>—</td>
 </tr>
@@ -618,22 +618,22 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/WeebLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WeebLabs/DSPi"><b>WeebLabs/DSPi</b></a><br><sub>A fully featured audio DSP firmware for the Raspberry Pi Pico (RP2040) and Pico 2 (RP2350). Official Discord: https://d…</sub></td>
+<td align="right"><b>1,470</b></td>
+<td align="right">109</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/eoinfogarty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eoinfogarty/Onboarding"><b>eoinfogarty/Onboarding</b></a><br><sub>A beautiful way to introduce users to your app</sub></td>
 <td align="right"><b>1,467</b></td>
 <td align="right">137</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">87</td>
-<td><img src="https://github.com/WeebLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WeebLabs/DSPi"><b>WeebLabs/DSPi</b></a><br><sub>A fully featured audio DSP firmware for the Raspberry Pi Pico (RP2040) and Pico 2 (RP2350). Official Discord: https://d…</sub></td>
-<td align="right"><b>1,466</b></td>
-<td align="right">108</td>
-<td>C</td>
-</tr>
-<tr>
 <td align="right">88</td>
 <td><img src="https://github.com/0xnobody.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xnobody/vmpdump"><b>0xnobody/vmpdump</b></a><br><sub>A dynamic VMP dumper and import fixer, powered by VTIL.</sub></td>
-<td align="right"><b>1,452</b></td>
+<td align="right"><b>1,454</b></td>
 <td align="right">233</td>
 <td>C++</td>
 </tr>
@@ -647,8 +647,8 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/fandreuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fandreuz/TUI-ConsoleLauncher"><b>fandreuz/TUI-ConsoleLauncher</b></a><br><sub>Linux CLI Launcher for Android</sub></td>
-<td align="right"><b>1,447</b></td>
-<td align="right">331</td>
+<td align="right"><b>1,446</b></td>
+<td align="right">332</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -703,15 +703,15 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/conorluddy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/conorluddy/ios-simulator-skill"><b>conorluddy/ios-simulator-skill</b></a><br><sub>XCode CLI &amp; Simulator Skill. Progressive disclosure of output. Minimises context &amp; token use. Lets AI agents build, run…</sub></td>
-<td align="right"><b>1,359</b></td>
-<td align="right">106</td>
+<td align="right"><b>1,361</b></td>
+<td align="right">107</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/Arnklit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arnklit/Waterways"><b>Arnklit/Waterways</b></a><br><sub>A tool to generate river meshes with flow and foam maps based on bezier curves.</sub></td>
-<td align="right"><b>1,358</b></td>
-<td align="right">94</td>
+<td align="right"><b>1,359</b></td>
+<td align="right">95</td>
 <td>GDScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,346 stars; 150 attributed candidates are tracked.
-- 121 multi-repository owners are queued for expansion.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

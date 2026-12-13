@@ -430,15 +430,6 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/HamaBarhamou"><img src="https://avatars.githubusercontent.com/u/77896711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HamaBarhamou"><b>HAMA Barhamou</b></a><br><sub>&#64;HamaBarhamou · 47 followers</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">33</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/userad254"><img src="https://avatars.githubusercontent.com/u/107753954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/userad254"><b>Adamou Soumana</b></a><br><sub>&#64;userad254 · 0 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">25</td>
@@ -447,7 +438,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/Astuces-ops"><img src="https://avatars.githubusercontent.com/u/99737810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Astuces-ops"><b>ISSA IBRAHIM Moubarak</b></a><br><sub>&#64;Astuces-ops · 1 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">32</td>
@@ -456,7 +447,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Abdoulaye-Ly"><img src="https://avatars.githubusercontent.com/u/60848186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdoulaye-Ly"><b>Abdoulaye Ousmane Ly</b></a><br><sub>&#64;Abdoulaye-Ly · 19 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">24</td>
@@ -465,7 +456,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/bkina1"><img src="https://avatars.githubusercontent.com/u/124517876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bkina1"><b>Boubacar Kina</b></a><br><sub>&#64;bkina1 · 27 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">23</td>
@@ -474,7 +465,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/dchaibou"><img src="https://avatars.githubusercontent.com/u/105089532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dchaibou"><b>Djibril CHAIBOU M. MADO</b></a><br><sub>&#64;dchaibou · 2 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">22</td>
@@ -483,7 +474,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/MellonScott"><img src="https://avatars.githubusercontent.com/u/159820250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MellonScott"><b>deepdeepson</b></a><br><sub>&#64;MellonScott · 0 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">18</td>
@@ -492,7 +483,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/MamanMourtala2025"><img src="https://avatars.githubusercontent.com/u/203439253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MamanMourtala2025"><b>Mato Habou Maman Mourtala</b></a><br><sub>&#64;MamanMourtala2025 · 0 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">18</td>
@@ -501,7 +492,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/nourimag39-dot"><img src="https://avatars.githubusercontent.com/u/329173620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nourimag39-dot"><b>nourimag39-dot</b></a><br><sub>&#64;nourimag39-dot · 0 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">13</td>
@@ -510,7 +501,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/garbamoustapha"><img src="https://avatars.githubusercontent.com/u/80469171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garbamoustapha"><b>Garba Moustapha</b></a><br><sub>&#64;garbamoustapha · 3 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">21</td>
@@ -519,7 +510,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/moulaye-omar"><img src="https://avatars.githubusercontent.com/u/210579559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moulaye-omar"><b>Moulaye Omar</b></a><br><sub>&#64;moulaye-omar · 0 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">16</td>
@@ -528,7 +519,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Aaziz14"><img src="https://avatars.githubusercontent.com/u/145233206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aaziz14"><b>Abdoul Aziz</b></a><br><sub>&#64;Aaziz14 · 0 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">18</td>
@@ -537,7 +528,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/lucnicod"><img src="https://avatars.githubusercontent.com/u/39966555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucnicod"><b>Luc Nicod</b></a><br><sub>&#64;lucnicod · 1 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">20</td>
@@ -546,7 +537,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Godisouleymane"><img src="https://avatars.githubusercontent.com/u/117613536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Godisouleymane"><b>Souleymane Sabiou</b></a><br><sub>&#64;Godisouleymane · 12 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">16</td>
@@ -555,7 +546,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Giganiggua23"><img src="https://avatars.githubusercontent.com/u/154700761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Giganiggua23"><b>GigaNiggua23</b></a><br><sub>&#64;Giganiggua23 · 0 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">10</td>
@@ -564,7 +555,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Potato347Potison"><img src="https://avatars.githubusercontent.com/u/327419100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Potato347Potison"><b>tomboy</b></a><br><sub>&#64;Potato347Potison · 0 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">13</td>
@@ -573,11 +564,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/abass-dev"><img src="https://avatars.githubusercontent.com/u/83253804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abass-dev"><b>Mr. Abass</b></a><br><sub>&#64;abass-dev · 67 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">15</td>
 <td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/HamaBarhamou"><img src="https://avatars.githubusercontent.com/u/77896711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HamaBarhamou"><b>HAMA Barhamou</b></a><br><sub>&#64;HamaBarhamou · 47 followers</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">14</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

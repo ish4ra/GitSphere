@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl</sub></td>
-<td align="right"><b>3,196</b></td>
+<td align="right"><b>3,199</b></td>
 <td align="right">96</td>
 <td><sub>Tunis</sub></td>
 </tr>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/machour"><img src="https://avatars.githubusercontent.com/u/304450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/machour"><b>Mehdi Achour</b></a><br><sub>&#64;machour</sub></td>
-<td align="right"><b>486</b></td>
+<td align="right"><b>487</b></td>
 <td align="right">160</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/not-lain"><img src="https://avatars.githubusercontent.com/u/70411813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/not-lain"><b>Not Lain</b></a><br><sub>&#64;not-lain</sub></td>
-<td align="right"><b>337</b></td>
+<td align="right"><b>336</b></td>
 <td align="right">128</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -954,23 +954,23 @@
 </tr>
 <tr>
 <td align="right">134</td>
+<td><a href="https://github.com/ibrahimelothmani"><img src="https://avatars.githubusercontent.com/u/141041774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimelothmani"><b>Ibrahim El Othmani</b></a><br><sub>&#64;ibrahimelothmani</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">25</td>
+<td><sub>Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">135</td>
 <td><a href="https://github.com/themamy"><img src="https://avatars.githubusercontent.com/u/61760659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themamy"><b>mamy</b></a><br><sub>&#64;themamy</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">8</td>
 <td><sub>Tataouine</sub></td>
 </tr>
 <tr>
-<td align="right">135</td>
+<td align="right">136</td>
 <td><a href="https://github.com/medchedli"><img src="https://avatars.githubusercontent.com/u/3912825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medchedli"><b>Chedli Ben Yaghlane</b></a><br><sub>&#64;medchedli</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">4</td>
-<td><sub>Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">136</td>
-<td><a href="https://github.com/ibrahimelothmani"><img src="https://avatars.githubusercontent.com/u/141041774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimelothmani"><b>Ibrahim El Othmani</b></a><br><sub>&#64;ibrahimelothmani</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">25</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>

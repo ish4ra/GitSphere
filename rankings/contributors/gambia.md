@@ -151,7 +151,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Juniorbarry26"><img src="https://avatars.githubusercontent.com/u/165874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juniorbarry26"><b>Alsainey Barry</b></a><br><sub>&#64;Juniorbarry26 · 8 followers</sub></td>
+<td><a href="https://github.com/Juniorbarry26"><img src="https://avatars.githubusercontent.com/u/165874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juniorbarry26"><b>Alsainey Barry</b></a><br><sub>&#64;Juniorbarry26 · 9 followers</sub></td>
 <td align="right"><b>228</b></td>
 <td align="right">170</td>
 <td align="right">47</td>
@@ -314,8 +314,8 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/Konteh"><img src="https://avatars.githubusercontent.com/u/60412669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Konteh"><b>konteh.gm</b></a><br><sub>&#64;Konteh · 2 followers</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">73</td>
+<td align="right"><b>77</b></td>
+<td align="right">69</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -358,7 +358,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/Karim-Mane"><img src="https://avatars.githubusercontent.com/u/84502011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karim-Mane"><b>Karim MANE</b></a><br><sub>&#64;Karim-Mane · 12 followers</sub></td>
+<td><a href="https://github.com/Karim-Mane"><img src="https://avatars.githubusercontent.com/u/84502011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karim-Mane"><b>Karim MANE</b></a><br><sub>&#64;Karim-Mane · 13 followers</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">52</td>
 <td align="right">4</td>
@@ -511,18 +511,18 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/sheriff-gaye"><img src="https://avatars.githubusercontent.com/u/72280294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sheriff-gaye"><b>Sheriff Gaye</b></a><br><sub>&#64;sheriff-gaye · 15 followers</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">33</td>
+<td><a href="https://github.com/kTron-beep"><img src="https://avatars.githubusercontent.com/u/244265345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kTron-beep"><b>Abubacarr Keita</b></a><br><sub>&#64;kTron-beep · 0 followers</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">35</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/kTron-beep"><img src="https://avatars.githubusercontent.com/u/244265345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kTron-beep"><b>Abubacarr Keita</b></a><br><sub>&#64;kTron-beep · 0 followers</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">35</td>
+<td><a href="https://github.com/sheriff-gaye"><img src="https://avatars.githubusercontent.com/u/72280294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sheriff-gaye"><b>Sheriff Gaye</b></a><br><sub>&#64;sheriff-gaye · 15 followers</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">30</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -808,7 +808,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/Baraski-jr"><img src="https://avatars.githubusercontent.com/u/78673626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baraski-jr"><b>Omar Barra</b></a><br><sub>&#64;Baraski-jr · 3 followers</sub></td>
+<td><a href="https://github.com/Baraski-jr"><img src="https://avatars.githubusercontent.com/u/78673626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baraski-jr"><b>Omar Barra</b></a><br><sub>&#64;Baraski-jr · 2 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td align="right">0</td>
@@ -1074,10 +1074,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 175 of 424 discovered developers (249 awaiting measurement).
+- **Measured:** 175 of 426 discovered developers (251 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 19 of 108 in round 1.
+- **Location discovery:** term 22 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

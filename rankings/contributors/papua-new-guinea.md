@@ -34,12 +34,12 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n30dyn4m1c"><b>Neo Malesa</b></a><br><sub>&#64;n30dyn4m1c · 24 followers</sub></td>
-<td align="right"><b>2,032</b></td>
-<td align="right">1,803</td>
-<td align="right">196</td>
+<td><a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n30dyn4m1c"><b>Neo Malesa</b></a><br><sub>&#64;n30dyn4m1c · 25 followers</sub></td>
+<td align="right"><b>2,174</b></td>
+<td align="right">1,884</td>
+<td align="right">255</td>
 <td align="right">0</td>
-<td align="right">11</td>
+<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">3</td>
@@ -98,8 +98,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Thafundraiser007"><img src="https://avatars.githubusercontent.com/u/164267146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thafundraiser007"><b>Jamill Naipao</b></a><br><sub>&#64;Thafundraiser007 · 1 followers</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">173</td>
+<td align="right"><b>229</b></td>
+<td align="right">176</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -858,7 +858,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 549 discovered developers (390 awaiting measurement).
+- **Measured:** 159 of 554 discovered developers (395 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 18 of 68 in round 1.

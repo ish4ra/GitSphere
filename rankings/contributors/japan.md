@@ -52,12 +52,12 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/yuiseki"><img src="https://avatars.githubusercontent.com/u/25507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuiseki"><b>yuiseki</b></a><br><sub>&#64;yuiseki · 749 followers</sub></td>
-<td align="right"><b>17,483</b></td>
-<td align="right">16,643</td>
-<td align="right">402</td>
-<td align="right">191</td>
-<td align="right">145</td>
+<td><a href="https://github.com/yuiseki"><img src="https://avatars.githubusercontent.com/u/25507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuiseki"><b>yuiseki</b></a><br><sub>&#64;yuiseki · 751 followers</sub></td>
+<td align="right"><b>20,062</b></td>
+<td align="right">19,023</td>
+<td align="right">550</td>
+<td align="right">199</td>
+<td align="right">184</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -79,6 +79,15 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/miyako"><img src="https://avatars.githubusercontent.com/u/1725068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miyako"><b>Keisuke Miyako</b></a><br><sub>&#64;miyako · 283 followers</sub></td>
+<td align="right"><b>14,100</b></td>
+<td align="right">12,041</td>
+<td align="right">1,625</td>
+<td align="right">0</td>
+<td align="right">333</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/bokuweb"><img src="https://avatars.githubusercontent.com/u/10220449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bokuweb"><b>bokuweb</b></a><br><sub>&#64;bokuweb · 1,007 followers</sub></td>
 <td align="right"><b>14,047</b></td>
 <td align="right">9,988</td>
@@ -87,22 +96,13 @@
 <td align="right">126</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/making"><img src="https://avatars.githubusercontent.com/u/106908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/making"><b>Toshiaki Maki</b></a><br><sub>&#64;making · 908 followers</sub></td>
 <td align="right"><b>13,789</b></td>
 <td align="right">13,474</td>
 <td align="right">230</td>
 <td align="right">4</td>
 <td align="right">53</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/miyako"><img src="https://avatars.githubusercontent.com/u/1725068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miyako"><b>Keisuke Miyako</b></a><br><sub>&#64;miyako · 283 followers</sub></td>
-<td align="right"><b>12,831</b></td>
-<td align="right">11,119</td>
-<td align="right">1,288</td>
-<td align="right">0</td>
-<td align="right">323</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -538,7 +538,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/eltociear"><img src="https://avatars.githubusercontent.com/u/22633385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eltociear"><b>Ikko Eltociear Ashimine</b></a><br><sub>&#64;eltociear · 1,927 followers</sub></td>
+<td><a href="https://github.com/eltociear"><img src="https://avatars.githubusercontent.com/u/22633385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eltociear"><b>Ikko Eltociear Ashimine</b></a><br><sub>&#64;eltociear · 1,933 followers</sub></td>
 <td align="right"><b>2,795</b></td>
 <td align="right">1,292</td>
 <td align="right">1,266</td>
@@ -1375,7 +1375,7 @@
 </tr>
 <tr>
 <td align="right">151</td>
-<td><a href="https://github.com/codeyu"><img src="https://avatars.githubusercontent.com/u/230674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeyu"><b>codeYu</b></a><br><sub>&#64;codeyu · 199 followers</sub></td>
+<td><a href="https://github.com/codeyu"><img src="https://avatars.githubusercontent.com/u/230674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeyu"><b>codeYu</b></a><br><sub>&#64;codeyu · 200 followers</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">31</td>
 <td align="right">2</td>
@@ -1533,7 +1533,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 1,757 discovered developers (1,587 awaiting measurement).
+- **Measured:** 170 of 1,761 discovered developers (1,591 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 162 in round 1.

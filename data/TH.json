@@ -5,7 +5,7 @@
 "country": {"code":"TH","name":"Thailand","slug":"thailand"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":547,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":135,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":185,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":547,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":128,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":185,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOIjgkyw","name":"elysia","nameWithOwner":"elysiajs/elysia","url":"https://github.com/elysiajs/elysia","description":"Ergonomic Framework for Humans","stars":19548,"forks":634,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2022-12-04T12:53:30Z","pushedAt":"2026-12-10T22:54:14Z","archived":false,"owner":{"login":"elysiajs","name":"elysia","type":"Organization","url":"https://github.com/elysiajs","location":"Thailand","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"R_kgDOLJyqEQ","name":"shadcn-admin","nameWithOwner":"satnaing/shadcn-admin","url":"https://github.com/satnaing/shadcn-admin","description":"Admin Dashboard UI built with Shadcn and Vite.","stars":17316,"forks":2587,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2024-01-26T02:46:42Z","pushedAt":"2026-12-04T01:45:55Z","archived":false,"owner":{"login":"satnaing","name":"Sat Naing","type":"User","url":"https://github.com/satnaing","location":"Bangkok, Thailand","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOPrZd9g","name":"Auditor","nameWithOwner":"TheAuditorTool/Auditor","url":"https://github.com/TheAuditorTool/Auditor","description":"Release channel for TheAuditor — see blog.theauditortool.com","stars":548,"forks":58,"primaryLanguage":null,"license":{"spdxId":"NOASSERTION"},"createdAt":"2025-09-07T13:41:01Z","pushedAt":"2026-07-23T20:33:43Z","archived":false,"owner":{"login":"TheAuditorTool","name":"Code Reality Labs","type":"User","url":"https://github.com/TheAuditorTool","location":"Thailand","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk0NzQ3NDA5","name":"BDDynamicGridViewController","nameWithOwner":"norsez/BDDynamicGridViewController","url":"https://github.com/norsez/BDDynamicGridViewController","description":"Data-aware view-controller that displays a UIView list in an automatically laid out grid","stars":547,"forks":110,"primaryLanguage":"Objective-C","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2012-06-22T04:00:50Z","pushedAt":"2016-02-11T08:08:11Z","archived":false,"owner":{"login":"norsez","name":"Norsez Orankijanan","type":"User","url":"https://github.com/norsez","location":"Bangkok, Thailand","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"}
 ],
-"contentHash": "f08c72ce171f1738",
-"updatedAt": "2026-12-13T06:38:55.169Z",
+"contentHash": "787d62a0d8f4c0f2",
+"updatedAt": "2026-12-13T07:22:06.545Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T06:38:55.169Z"
+"generatedAt": "2026-12-13T07:22:06.545Z"
 }

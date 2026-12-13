@@ -52,21 +52,21 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/ar2rsawseen"><img src="https://avatars.githubusercontent.com/u/399992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ar2rsawseen"><b>Arturs Sosins</b></a><br><sub>&#64;ar2rsawseen · 104 followers</sub></td>
+<td><a href="https://github.com/kasparsd"><img src="https://avatars.githubusercontent.com/u/169055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasparsd"><b>Kaspars Dambis</b></a><br><sub>&#64;kasparsd · 301 followers</sub></td>
+<td align="right"><b>3,192</b></td>
+<td align="right">2,695</td>
+<td align="right">378</td>
+<td align="right">70</td>
+<td align="right">35</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><a href="https://github.com/ar2rsawseen"><img src="https://avatars.githubusercontent.com/u/399992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ar2rsawseen"><b>Arturs Sosins</b></a><br><sub>&#64;ar2rsawseen · 105 followers</sub></td>
 <td align="right"><b>2,648</b></td>
 <td align="right">1,646</td>
 <td align="right">403</td>
 <td align="right">598</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/kasparsd"><img src="https://avatars.githubusercontent.com/u/169055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasparsd"><b>Kaspars Dambis</b></a><br><sub>&#64;kasparsd · 301 followers</sub></td>
-<td align="right"><b>2,515</b></td>
-<td align="right">2,040</td>
-<td align="right">350</td>
-<td align="right">78</td>
-<td align="right">31</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -476,8 +476,8 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/dbalabka"><img src="https://avatars.githubusercontent.com/u/1269372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbalabka"><b>Dmitry Balabka</b></a><br><sub>&#64;dbalabka · 141 followers</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">59</td>
+<td align="right"><b>80</b></td>
+<td align="right">57</td>
 <td align="right">6</td>
 <td align="right">1</td>
 <td align="right">6</td>
@@ -1074,7 +1074,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 167 of 661 discovered developers (494 awaiting measurement).
+- **Measured:** 167 of 662 discovered developers (495 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 136 in round 1.

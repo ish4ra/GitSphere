@@ -192,8 +192,8 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/vrtmrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vrtmrz/obsidian-livesync"><b>vrtmrz/obsidian-livesync</b></a></td>
-<td align="right"><b>13,196</b></td>
-<td align="right">533</td>
+<td align="right"><b>13,200</b></td>
+<td align="right">534</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -710,7 +710,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/yujiosaka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yujiosaka/headless-chrome-crawler"><b>yujiosaka/headless-chrome-crawler</b></a><br><sub>Distributed crawler powered by Headless Chrome</sub></td>
-<td align="right"><b>5,628</b></td>
+<td align="right"><b>5,627</b></td>
 <td align="right">404</td>
 <td>JavaScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5,590 stars; 150 attributed candidates are tracked.
-- 102 multi-repository owners are queued for expansion.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

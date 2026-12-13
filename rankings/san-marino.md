@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/SM.json">JSON</a> |
 
-> **Not yet re-verified.** 80 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 71 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -172,28 +172,28 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/Restoncomic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Restoncomic/Creating-apps-Public"><b>Restoncomic/Creating-apps-Public</b></a></td>
+<td><img src="https://github.com/Restoncomic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Restoncomic/Creating-apps-Public"><b>Restoncomic/Creating-apps-Public</b></a><br><sub>Creating apps for users</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/CastFX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CastFX/catch-next-bus-ATM"><b>CastFX/catch-next-bus-ATM</b></a></td>
+<td><img src="https://github.com/CastFX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CastFX/catch-next-bus-ATM"><b>CastFX/catch-next-bus-ATM</b></a><br><sub>When should I leave the house to catch the next bus? How fast do I run?</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/CometaSensitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CometaSensitiva/industrial-manual-ingestion"><b>CometaSensitiva/industrial-manual-ingestion</b></a></td>
+<td><img src="https://github.com/CometaSensitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CometaSensitiva/industrial-manual-ingestion"><b>CometaSensitiva/industrial-manual-ingestion</b></a><br><sub>Bachelor&#39;s thesis project: a Python pipeline that turns industrial PDF manuals into structured, traceable content for R…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/maximtchmil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maximtchmil/STIMA-CryptoValueStandard"><b>maximtchmil/STIMA-CryptoValueStandard</b></a></td>
+<td><img src="https://github.com/maximtchmil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maximtchmil/STIMA-CryptoValueStandard"><b>maximtchmil/STIMA-CryptoValueStandard</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
@@ -217,7 +217,7 @@
 <td><img src="https://github.com/salugea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salugea/salugea-open-knowledge"><b>salugea/salugea-open-knowledge</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 103 attributed candidates are tracked.
-- 80 entries were carried over from the previous dataset and are pending revalidation.
+- 71 entries were carried over from the previous dataset and are pending revalidation.
 - 105 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

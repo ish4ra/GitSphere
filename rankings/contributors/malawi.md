@@ -97,7 +97,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/darlingson"><img src="https://avatars.githubusercontent.com/u/62630338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darlingson"><b>Darlingson Makuwila</b></a><br><sub>&#64;darlingson · 104 followers</sub></td>
+<td><a href="https://github.com/darlingson"><img src="https://avatars.githubusercontent.com/u/62630338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darlingson"><b>Darlingson Makuwila</b></a><br><sub>&#64;darlingson · 105 followers</sub></td>
 <td align="right"><b>822</b></td>
 <td align="right">748</td>
 <td align="right">40</td>
@@ -143,10 +143,10 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/codaMW"><img src="https://avatars.githubusercontent.com/u/138704677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codaMW"><b>codaMW</b></a><br><sub>&#64;codaMW · 17 followers</sub></td>
-<td align="right"><b>485</b></td>
-<td align="right">356</td>
+<td align="right"><b>467</b></td>
+<td align="right">341</td>
 <td align="right">48</td>
-<td align="right">27</td>
+<td align="right">25</td>
 <td align="right">9</td>
 </tr>
 <tr>

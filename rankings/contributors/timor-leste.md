@@ -79,20 +79,20 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/marobo"><img src="https://avatars.githubusercontent.com/u/12780301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marobo"><b>Onorio de Jesus Afonso</b></a><br><sub>&#64;marobo · 1 followers</sub></td>
-<td align="right"><b>302</b></td>
-<td align="right">259</td>
-<td align="right">35</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/codeferrel"><img src="https://avatars.githubusercontent.com/u/206855415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeferrel"><b>Noe Ferreira</b></a><br><sub>&#64;codeferrel · 14 followers</sub></td>
 <td align="right"><b>294</b></td>
 <td align="right">287</td>
 <td align="right">2</td>
 <td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/marobo"><img src="https://avatars.githubusercontent.com/u/12780301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marobo"><b>Onorio de Jesus Afonso</b></a><br><sub>&#64;marobo · 1 followers</sub></td>
+<td align="right"><b>286</b></td>
+<td align="right">241</td>
+<td align="right">36</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>

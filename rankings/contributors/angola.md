@@ -71,9 +71,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Adyllsxn"><img src="https://avatars.githubusercontent.com/u/193728652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adyllsxn"><b>Domingos Nascimento</b></a><br><sub>&#64;Adyllsxn · 286 followers</sub></td>
-<td align="right"><b>580</b></td>
+<td align="right"><b>548</b></td>
 <td align="right">298</td>
-<td align="right">279</td>
+<td align="right">247</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

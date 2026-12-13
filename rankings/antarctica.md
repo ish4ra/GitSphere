@@ -95,7 +95,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/Amog-OS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Amog-OS/AmogOS"><b>Amog-OS/AmogOS</b></a><br><sub>ඞ Among-us themed OS.</sub></td>
 <td align="right"><b>1,828</b></td>
-<td align="right">79</td>
+<td align="right">78</td>
 <td>—</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 108 stars; 150 attributed candidates are tracked.
-- 143 multi-repository owners are queued for expansion.
+- 142 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

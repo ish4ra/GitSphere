@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/razvandimescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/razvandimescu/numa"><b>razvandimescu/numa</b></a><br><sub>Portable DNS resolver in Rust: .numa local domains, ad blocking, developer overrides, DoT/DoH/ODoH and DNSSEC</sub></td>
-<td align="right"><b>2,024</b></td>
+<td align="right"><b>2,027</b></td>
 <td align="right">151</td>
 <td>Rust</td>
 </tr>
@@ -409,7 +409,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/imgbot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imgbot/Imgbot"><b>imgbot/Imgbot</b></a><br><sub>An Azure Function solution to crawl through all of your image files in GitHub and losslessly compress them. This will m…</sub></td>
-<td align="right"><b>1,361</b></td>
+<td align="right"><b>1,363</b></td>
 <td align="right">289</td>
 <td>C#</td>
 </tr>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ionelmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionelmc/cookiecutter-pylibrary"><b>ionelmc/cookiecutter-pylibrary</b></a><br><sub>Enhanced cookiecutter template for Python libraries.</sub></td>
-<td align="right"><b>1,299</b></td>
+<td align="right"><b>1,298</b></td>
 <td align="right">206</td>
 <td>Python</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 782 stars; 150 attributed candidates are tracked.
-- 133 multi-repository owners are queued for expansion.
+- 122 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,9 +6,9 @@
 "terms": {"count":32,"fingerprint":"32:8f1379ee"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Fiji","kind":"users","queue":[{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:05:01.853Z","stats":{"splits":24,"leaves":24,"pages":24}},
+"active": {"term":"Fiji","kind":"users","queue":[{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:05:01.853Z","stats":{"splits":26,"leaves":26,"pages":28}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":48,"pages":24,"accounts":82},
+"stats": {"requests":54,"pages":28,"accounts":217},
 "updatedAt": "2026-11-22T22:05:01.853Z"
 }

@@ -35,11 +35,11 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/lalinsky"><img src="https://avatars.githubusercontent.com/u/220839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lalinsky"><b>Lukáš Lalinský</b></a><br><sub>&#64;lalinsky · 390 followers</sub></td>
-<td align="right"><b>4,140</b></td>
-<td align="right">2,798</td>
-<td align="right">1,016</td>
-<td align="right">29</td>
-<td align="right">269</td>
+<td align="right"><b>4,356</b></td>
+<td align="right">2,879</td>
+<td align="right">1,104</td>
+<td align="right">34</td>
+<td align="right">307</td>
 </tr>
 <tr>
 <td align="right">3</td>
@@ -115,7 +115,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/mostypc123"><img src="https://avatars.githubusercontent.com/u/140317448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostypc123"><b>Juraj Kollár</b></a><br><sub>&#64;mostypc123 · 106 followers</sub></td>
+<td><a href="https://github.com/mostypc123"><img src="https://avatars.githubusercontent.com/u/140317448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostypc123"><b>Juraj Kollár</b></a><br><sub>&#64;mostypc123 · 107 followers</sub></td>
 <td align="right"><b>1,501</b></td>
 <td align="right">1,340</td>
 <td align="right">87</td>
@@ -134,8 +134,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/ingbrzy"><img src="https://avatars.githubusercontent.com/u/1762519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ingbrzy"><b>ingbrzy</b></a><br><sub>&#64;ingbrzy · 349 followers</sub></td>
-<td align="right"><b>1,182</b></td>
-<td align="right">1,174</td>
+<td align="right"><b>1,103</b></td>
+<td align="right">1,095</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -421,6 +421,15 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/haad"><img src="https://avatars.githubusercontent.com/u/67790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haad"><b>Adam Hamsik</b></a><br><sub>&#64;haad · 260 followers</sub></td>
+<td align="right"><b>367</b></td>
+<td align="right">351</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/KriskoAdam"><img src="https://avatars.githubusercontent.com/u/120994035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KriskoAdam"><b>Adam Kriško</b></a><br><sub>&#64;KriskoAdam · 1 followers</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">343</td>
@@ -429,22 +438,13 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/tomaskovacik"><img src="https://avatars.githubusercontent.com/u/4346464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomaskovacik"><b>Tomáš Kováčik</b></a><br><sub>&#64;tomaskovacik · 118 followers</sub></td>
 <td align="right"><b>353</b></td>
 <td align="right">257</td>
 <td align="right">47</td>
 <td align="right">0</td>
 <td align="right">17</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/haad"><img src="https://avatars.githubusercontent.com/u/67790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haad"><b>Adam Hamsik</b></a><br><sub>&#64;haad · 260 followers</sub></td>
-<td align="right"><b>351</b></td>
-<td align="right">335</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">48</td>

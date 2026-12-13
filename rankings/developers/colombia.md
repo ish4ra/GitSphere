@@ -2013,7 +2013,7 @@
 <td align="right">285</td>
 <td><a href="https://github.com/fagonzalezo"><img src="https://avatars.githubusercontent.com/u/5608021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fagonzalezo"><b>Fabio A. González</b></a><br><sub>&#64;fagonzalezo</sub></td>
 <td align="right"><b>107</b></td>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><sub>Bogotá</sub></td>
 </tr>
 <tr>
@@ -2032,31 +2032,31 @@
 </tr>
 <tr>
 <td align="right">288</td>
+<td><a href="https://github.com/mario-andreschak"><img src="https://avatars.githubusercontent.com/u/196235471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mario-andreschak"><b>Mario Andreschak</b></a><br><sub>&#64;mario-andreschak</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">26</td>
+<td><sub>Medellin, Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">289</td>
 <td><a href="https://github.com/GeraldineE"><img src="https://avatars.githubusercontent.com/u/17073932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeraldineE"><b>Geraldine</b></a><br><sub>&#64;GeraldineE</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">251</td>
 <td><sub>Medellin, Antioquia, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">289</td>
+<td align="right">290</td>
 <td><a href="https://github.com/Carlos-Marrugo"><img src="https://avatars.githubusercontent.com/u/140767174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carlos-Marrugo"><b>Carlos Marrugo</b></a><br><sub>&#64;Carlos-Marrugo</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">103</td>
 <td><sub>Colombia, Cartagena</sub></td>
 </tr>
 <tr>
-<td align="right">290</td>
+<td align="right">291</td>
 <td><a href="https://github.com/Chuanming-Liu"><img src="https://avatars.githubusercontent.com/u/31079578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chuanming-Liu"><b>Chuanming Liu</b></a><br><sub>&#64;Chuanming-Liu</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">52</td>
 <td><sub>Columbia</sub></td>
-</tr>
-<tr>
-<td align="right">291</td>
-<td><a href="https://github.com/mario-andreschak"><img src="https://avatars.githubusercontent.com/u/196235471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mario-andreschak"><b>Mario Andreschak</b></a><br><sub>&#64;mario-andreschak</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">26</td>
-<td><sub>Medellin, Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">292</td>
@@ -2095,234 +2095,234 @@
 </tr>
 <tr>
 <td align="right">297</td>
+<td><a href="https://github.com/darwinovalle"><img src="https://avatars.githubusercontent.com/u/126737315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darwinovalle"><b>Darwin Ovalle</b></a><br><sub>&#64;darwinovalle</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">7</td>
+<td><sub>Bogota, Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">298</td>
 <td><a href="https://github.com/Dev-Diego"><img src="https://avatars.githubusercontent.com/u/151096440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dev-Diego"><b>DevDiego</b></a><br><sub>&#64;Dev-Diego</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">5</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">298</td>
+<td align="right">299</td>
 <td><a href="https://github.com/frayosorio"><img src="https://avatars.githubusercontent.com/u/67879242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frayosorio"><b>Fray Leon Osorio Rivera</b></a><br><sub>&#64;frayosorio</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">219</td>
 <td><sub>Medellín</sub></td>
 </tr>
 <tr>
-<td align="right">299</td>
+<td align="right">300</td>
 <td><a href="https://github.com/go-cristian"><img src="https://avatars.githubusercontent.com/u/4701682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/go-cristian"><b>Cristian Gómez</b></a><br><sub>&#64;go-cristian</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">78</td>
 <td><sub>Medellin</sub></td>
 </tr>
 <tr>
-<td align="right">300</td>
+<td align="right">301</td>
 <td><a href="https://github.com/fugazi"><img src="https://avatars.githubusercontent.com/u/403366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fugazi"><b>Douglas Fugazi</b></a><br><sub>&#64;fugazi</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">19</td>
 <td><sub>Medellin, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">301</td>
+<td align="right">302</td>
 <td><a href="https://github.com/dafevara"><img src="https://avatars.githubusercontent.com/u/38985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dafevara"><b>Daniel Valencia</b></a><br><sub>&#64;dafevara</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">14</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">302</td>
+<td align="right">303</td>
 <td><a href="https://github.com/arpagon"><img src="https://avatars.githubusercontent.com/u/824129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arpagon"><b>Sebastian Rojo</b></a><br><sub>&#64;arpagon</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">88</td>
 <td><sub>medellin, colombia</sub></td>
 </tr>
 <tr>
-<td align="right">303</td>
+<td align="right">304</td>
 <td><a href="https://github.com/DLozanoNavas"><img src="https://avatars.githubusercontent.com/u/25040921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DLozanoNavas"><b>Daniel Lozano Navas</b></a><br><sub>&#64;DLozanoNavas</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">38</td>
 <td><sub>Medellín, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">304</td>
+<td align="right">305</td>
 <td><a href="https://github.com/moicanbas"><img src="https://avatars.githubusercontent.com/u/109709947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moicanbas"><b>Moisés Cantillo</b></a><br><sub>&#64;moicanbas</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">35</td>
 <td><sub>Barranquilla</sub></td>
 </tr>
 <tr>
-<td align="right">305</td>
+<td align="right">306</td>
 <td><a href="https://github.com/camesenin"><img src="https://avatars.githubusercontent.com/u/569289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/camesenin"><b>Camesenin</b></a><br><sub>&#64;camesenin</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">22</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">306</td>
+<td align="right">307</td>
 <td><a href="https://github.com/PaoloManciniV"><img src="https://avatars.githubusercontent.com/u/87822214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaoloManciniV"><b>Paolo Mancini</b></a><br><sub>&#64;PaoloManciniV</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">18</td>
 <td><sub>Barranquilla</sub></td>
 </tr>
 <tr>
-<td align="right">307</td>
+<td align="right">308</td>
 <td><a href="https://github.com/RamirezAlex"><img src="https://avatars.githubusercontent.com/u/1482473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RamirezAlex"><b>Alex Ramirez</b></a><br><sub>&#64;RamirezAlex</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">78</td>
 <td><sub>Medellin, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">308</td>
+<td align="right">309</td>
 <td><a href="https://github.com/xfry"><img src="https://avatars.githubusercontent.com/u/410885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xfry"><b>Fredy Mena Andrade</b></a><br><sub>&#64;xfry</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">67</td>
 <td><sub>Quibdó-Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">309</td>
+<td align="right">310</td>
 <td><a href="https://github.com/armando555"><img src="https://avatars.githubusercontent.com/u/53227034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armando555"><b>Armando Ríos Gallego</b></a><br><sub>&#64;armando555</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">35</td>
 <td><sub>Medellín, CO</sub></td>
 </tr>
 <tr>
-<td align="right">310</td>
+<td align="right">311</td>
 <td><a href="https://github.com/david4tech"><img src="https://avatars.githubusercontent.com/u/61300552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david4tech"><b>David Arias Fuentes</b></a><br><sub>&#64;david4tech</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">17</td>
 <td><sub>Medellín</sub></td>
 </tr>
 <tr>
-<td align="right">311</td>
+<td align="right">312</td>
 <td><a href="https://github.com/johannpereze"><img src="https://avatars.githubusercontent.com/u/84161317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johannpereze"><b>Johann Perez E</b></a><br><sub>&#64;johannpereze</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">59</td>
 <td><sub>Medellín. Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">312</td>
+<td align="right">313</td>
 <td><a href="https://github.com/FBarreraP"><img src="https://avatars.githubusercontent.com/u/137205063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FBarreraP"><b>Fabián Barrera Prieto</b></a><br><sub>&#64;FBarreraP</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">21</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">313</td>
+<td align="right">314</td>
 <td><a href="https://github.com/ht1204"><img src="https://avatars.githubusercontent.com/u/15142761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ht1204"><b>Hector Triana</b></a><br><sub>&#64;ht1204</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">174</td>
 <td><sub>Cartagena de Indias, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">314</td>
+<td align="right">315</td>
 <td><a href="https://github.com/YanethM"><img src="https://avatars.githubusercontent.com/u/26027199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YanethM"><b>YanethMejiaRendon</b></a><br><sub>&#64;YanethM</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">72</td>
 <td><sub>Manizales, Caldas. Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">315</td>
+<td align="right">316</td>
 <td><a href="https://github.com/imagentleman"><img src="https://avatars.githubusercontent.com/u/2272928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imagentleman"><b>José Antonio Chio</b></a><br><sub>&#64;imagentleman</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">49</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">316</td>
+<td align="right">317</td>
 <td><a href="https://github.com/gomayonqui"><img src="https://avatars.githubusercontent.com/u/1708733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gomayonqui"><b>Jean Pierre</b></a><br><sub>&#64;gomayonqui</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">37</td>
 <td><sub>Medellin, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">317</td>
+<td align="right">318</td>
 <td><a href="https://github.com/Mgldvd"><img src="https://avatars.githubusercontent.com/u/2009698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mgldvd"><b>Mgldvd</b></a><br><sub>&#64;Mgldvd</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">27</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">318</td>
+<td align="right">319</td>
 <td><a href="https://github.com/miguelnietoa"><img src="https://avatars.githubusercontent.com/u/39246879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miguelnietoa"><b>Miguel Nieto</b></a><br><sub>&#64;miguelnietoa</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">87</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">319</td>
+<td align="right">320</td>
 <td><a href="https://github.com/jsgiraldoh"><img src="https://avatars.githubusercontent.com/u/8978140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsgiraldoh"><b>Johan Sebastian Giraldo Hurtado</b></a><br><sub>&#64;jsgiraldoh</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">76</td>
 <td><sub>Armenia, Quindío, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">320</td>
+<td align="right">321</td>
 <td><a href="https://github.com/botero-dev"><img src="https://avatars.githubusercontent.com/u/1028756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/botero-dev"><b>Andrés Botero</b></a><br><sub>&#64;botero-dev</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">75</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">321</td>
+<td align="right">322</td>
 <td><a href="https://github.com/cartovarc"><img src="https://avatars.githubusercontent.com/u/26529546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cartovarc"><b>Carlos Fernando Tovar Ceron</b></a><br><sub>&#64;cartovarc</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">68</td>
 <td><sub>Cali - Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">322</td>
+<td align="right">323</td>
 <td><a href="https://github.com/baristaGeek"><img src="https://avatars.githubusercontent.com/u/8325094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baristaGeek"><b>Esteban Vargas</b></a><br><sub>&#64;baristaGeek</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">64</td>
 <td><sub>Medellín, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">323</td>
+<td align="right">324</td>
 <td><a href="https://github.com/mnesarco"><img src="https://avatars.githubusercontent.com/u/1087317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mnesarco"><b>Frank David Martínez M</b></a><br><sub>&#64;mnesarco</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">64</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">324</td>
+<td align="right">325</td>
 <td><a href="https://github.com/mariasmoUN"><img src="https://avatars.githubusercontent.com/u/110046283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariasmoUN"><b>Mariana Arias</b></a><br><sub>&#64;mariasmoUN</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">9</td>
 <td><sub>Medellín - Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">325</td>
+<td align="right">326</td>
 <td><a href="https://github.com/SGarcia710"><img src="https://avatars.githubusercontent.com/u/36606545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SGarcia710"><b>Sebastian Garcia</b></a><br><sub>&#64;SGarcia710</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">162</td>
 <td><sub>Chía, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">326</td>
+<td align="right">327</td>
 <td><a href="https://github.com/JohnFTitor"><img src="https://avatars.githubusercontent.com/u/74314917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnFTitor"><b>Andrés Felipe Naranjo</b></a><br><sub>&#64;JohnFTitor</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">64</td>
 <td><sub>Manizales, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">327</td>
+<td align="right">328</td>
 <td><a href="https://github.com/02KellyV"><img src="https://avatars.githubusercontent.com/u/32434905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/02KellyV"><b>Kelly Villa</b></a><br><sub>&#64;02KellyV</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">49</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">328</td>
+<td align="right">329</td>
 <td><a href="https://github.com/DanielRestrepoGaleano"><img src="https://avatars.githubusercontent.com/u/95378480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielRestrepoGaleano"><b>Daniel</b></a><br><sub>&#64;DanielRestrepoGaleano</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">10</td>
 <td><sub>Medellín/Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">329</td>
-<td><a href="https://github.com/darwinovalle"><img src="https://avatars.githubusercontent.com/u/126737315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darwinovalle"><b>Darwin Ovalle</b></a><br><sub>&#64;darwinovalle</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">7</td>
-<td><sub>Bogota, Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">330</td>
@@ -5539,1484 +5539,1484 @@
 </tr>
 <tr>
 <td align="right">789</td>
+<td><a href="https://github.com/JorgeCapillo"><img src="https://avatars.githubusercontent.com/u/7957962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JorgeCapillo"><b>Jorge Toloza</b></a><br><sub>&#64;JorgeCapillo</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">0</td>
+<td><sub>Medellin, Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">790</td>
 <td><a href="https://github.com/mauriciosantos"><img src="https://avatars.githubusercontent.com/u/1291187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauriciosantos"><b>Mauricio Santos</b></a><br><sub>&#64;mauriciosantos</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">790</td>
+<td align="right">791</td>
 <td><a href="https://github.com/csotomon"><img src="https://avatars.githubusercontent.com/u/9087039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csotomon"><b>Camilo Soto Montoya</b></a><br><sub>&#64;csotomon</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">40</td>
 <td><sub>Medellin</sub></td>
 </tr>
 <tr>
-<td align="right">791</td>
+<td align="right">792</td>
 <td><a href="https://github.com/andresilvagomez"><img src="https://avatars.githubusercontent.com/u/2415015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresilvagomez"><b>Andres Silva</b></a><br><sub>&#64;andresilvagomez</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">792</td>
+<td align="right">793</td>
 <td><a href="https://github.com/marlonlom"><img src="https://avatars.githubusercontent.com/u/1868030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marlonlom"><b>Marlon López</b></a><br><sub>&#64;marlonlom</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">793</td>
+<td align="right">794</td>
 <td><a href="https://github.com/jamesmullenbach"><img src="https://avatars.githubusercontent.com/u/6721195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesmullenbach"><b>James Mullenbach</b></a><br><sub>&#64;jamesmullenbach</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td><sub>ATL</sub></td>
 </tr>
 <tr>
-<td align="right">794</td>
+<td align="right">795</td>
+<td><a href="https://github.com/sebastiandg7"><img src="https://avatars.githubusercontent.com/u/13395979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastiandg7"><b>Sebastian Duque Gutierrez</b></a><br><sub>&#64;sebastiandg7</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">0</td>
+<td><sub>Cali, Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">796</td>
 <td><a href="https://github.com/jeyfredc"><img src="https://avatars.githubusercontent.com/u/64388700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeyfredc"><b>Jeyfred Calderon Cortes</b></a><br><sub>&#64;jeyfredc</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">795</td>
+<td align="right">797</td>
 <td><a href="https://github.com/baldore"><img src="https://avatars.githubusercontent.com/u/3131037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baldore"><b>Camilo Orrego</b></a><br><sub>&#64;baldore</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">49</td>
 <td><sub>Medellín, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">796</td>
+<td align="right">798</td>
 <td><a href="https://github.com/colocohen"><img src="https://avatars.githubusercontent.com/u/223064636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colocohen"><b>Aviv Cohen</b></a><br><sub>&#64;colocohen</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">797</td>
+<td align="right">799</td>
 <td><a href="https://github.com/Glazzes"><img src="https://avatars.githubusercontent.com/u/52082794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Glazzes"><b>Santiago</b></a><br><sub>&#64;Glazzes</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">798</td>
+<td align="right">800</td>
 <td><a href="https://github.com/wfpaisa"><img src="https://avatars.githubusercontent.com/u/1735752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wfpaisa"><b>Felipe Uribe</b></a><br><sub>&#64;wfpaisa</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">799</td>
+<td align="right">801</td>
 <td><a href="https://github.com/lewyuburi"><img src="https://avatars.githubusercontent.com/u/2156790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lewyuburi"><b>Lewis Yuburi</b></a><br><sub>&#64;lewyuburi</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">15</td>
 <td><sub>Bogotá, CO</sub></td>
 </tr>
 <tr>
-<td align="right">800</td>
+<td align="right">802</td>
 <td><a href="https://github.com/diego0020"><img src="https://avatars.githubusercontent.com/u/7297450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diego0020"><b>diego0020</b></a><br><sub>&#64;diego0020</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td><sub>Bogotá</sub></td>
 </tr>
 <tr>
-<td align="right">801</td>
-<td><a href="https://github.com/jasalo"><img src="https://avatars.githubusercontent.com/u/2868502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasalo"><b>Javier Santiago Lozano</b></a><br><sub>&#64;jasalo</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">0</td>
-<td><sub>Bogotá, Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">802</td>
-<td><a href="https://github.com/nine7nine"><img src="https://avatars.githubusercontent.com/u/20159346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nine7nine"><b>jrdnjhnstn</b></a><br><sub>&#64;nine7nine</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">0</td>
-<td><sub>Bogotá, Colombia</sub></td>
-</tr>
-<tr>
 <td align="right">803</td>
-<td><a href="https://github.com/Nojipiz"><img src="https://avatars.githubusercontent.com/u/56136389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nojipiz"><b>Orlando Vargas</b></a><br><sub>&#64;Nojipiz</sub></td>
+<td><a href="https://github.com/jamflux"><img src="https://avatars.githubusercontent.com/u/17058685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamflux"><b>Jorge Andrés</b></a><br><sub>&#64;jamflux</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">804</td>
-<td><a href="https://github.com/stormtrooper96"><img src="https://avatars.githubusercontent.com/u/19985277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stormtrooper96"><b>Jonathan Andrés Pardo</b></a><br><sub>&#64;stormtrooper96</sub></td>
+<td><a href="https://github.com/jasalo"><img src="https://avatars.githubusercontent.com/u/2868502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasalo"><b>Javier Santiago Lozano</b></a><br><sub>&#64;jasalo</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">805</td>
+<td><a href="https://github.com/nine7nine"><img src="https://avatars.githubusercontent.com/u/20159346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nine7nine"><b>jrdnjhnstn</b></a><br><sub>&#64;nine7nine</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">0</td>
+<td><sub>Bogotá, Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">806</td>
+<td><a href="https://github.com/Nojipiz"><img src="https://avatars.githubusercontent.com/u/56136389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nojipiz"><b>Orlando Vargas</b></a><br><sub>&#64;Nojipiz</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">0</td>
+<td><sub>Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">807</td>
+<td><a href="https://github.com/stormtrooper96"><img src="https://avatars.githubusercontent.com/u/19985277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stormtrooper96"><b>Jonathan Andrés Pardo</b></a><br><sub>&#64;stormtrooper96</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">0</td>
+<td><sub>Bogotá, Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">808</td>
 <td><a href="https://github.com/xantiagoma"><img src="https://avatars.githubusercontent.com/u/1217807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xantiagoma"><b>Santiago Montoya A.</b></a><br><sub>&#64;xantiagoma</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td><sub>Medellín, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">806</td>
+<td align="right">809</td>
 <td><a href="https://github.com/FaberSanZ"><img src="https://avatars.githubusercontent.com/u/39819646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FaberSanZ"><b>Mr Faber SanZ</b></a><br><sub>&#64;FaberSanZ</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">807</td>
+<td align="right">810</td>
 <td><a href="https://github.com/francot514"><img src="https://avatars.githubusercontent.com/u/6117358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francot514"><b>Franco Franks</b></a><br><sub>&#64;francot514</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">808</td>
+<td align="right">811</td>
 <td><a href="https://github.com/suarezafelipe"><img src="https://avatars.githubusercontent.com/u/26448135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suarezafelipe"><b>Felipe Suárez</b></a><br><sub>&#64;suarezafelipe</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">22</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">809</td>
+<td align="right">812</td>
 <td><a href="https://github.com/shontauro-zz"><img src="https://avatars.githubusercontent.com/u/1233767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shontauro-zz"><b>Fabian Leon</b></a><br><sub>&#64;shontauro-zz</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">0</td>
 <td><sub>Bogota D.C</sub></td>
 </tr>
 <tr>
-<td align="right">810</td>
+<td align="right">813</td>
 <td><a href="https://github.com/ssoulless"><img src="https://avatars.githubusercontent.com/u/5223012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ssoulless"><b>Sebastian Velandia</b></a><br><sub>&#64;ssoulless</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">39</td>
 <td><sub>Armenia Quindío Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">811</td>
+<td align="right">814</td>
 <td><a href="https://github.com/jearistiz"><img src="https://avatars.githubusercontent.com/u/26658952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jearistiz"><b>Juan Esteban Aristizabal</b></a><br><sub>&#64;jearistiz</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td><sub>Medellín, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">812</td>
+<td align="right">815</td>
 <td><a href="https://github.com/jpulgarin"><img src="https://avatars.githubusercontent.com/u/201411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpulgarin"><b>Julian Pulgarín</b></a><br><sub>&#64;jpulgarin</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">10</td>
 <td><sub>Medellín, Antioquia</sub></td>
 </tr>
 <tr>
-<td align="right">813</td>
+<td align="right">816</td>
 <td><a href="https://github.com/adrianengine"><img src="https://avatars.githubusercontent.com/u/1206844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianengine"><b>Λdrian Q</b></a><br><sub>&#64;adrianengine</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">814</td>
+<td align="right">817</td>
 <td><a href="https://github.com/BOTOOM"><img src="https://avatars.githubusercontent.com/u/28914781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BOTOOM"><b>Edwar Diaz</b></a><br><sub>&#64;BOTOOM</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td><sub>Bogotá,Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">815</td>
+<td align="right">818</td>
 <td><a href="https://github.com/crisap94"><img src="https://avatars.githubusercontent.com/u/9030289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crisap94"><b>Cristian Arrieta</b></a><br><sub>&#64;crisap94</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td><sub>Medellin/Antioquia</sub></td>
 </tr>
 <tr>
-<td align="right">816</td>
+<td align="right">819</td>
 <td><a href="https://github.com/jm3s4"><img src="https://avatars.githubusercontent.com/u/64181348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jm3s4"><b>jm3s4</b></a><br><sub>&#64;jm3s4</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td><sub>Medellín - Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">817</td>
+<td align="right">820</td>
 <td><a href="https://github.com/shixzie"><img src="https://avatars.githubusercontent.com/u/21351290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shixzie"><b>Juan Alvarez</b></a><br><sub>&#64;shixzie</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">818</td>
+<td align="right">821</td>
 <td><a href="https://github.com/slydragonn"><img src="https://avatars.githubusercontent.com/u/86858494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slydragonn"><b>Alejo Londoño</b></a><br><sub>&#64;slydragonn</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td><sub>Medellín, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">819</td>
+<td align="right">822</td>
 <td><a href="https://github.com/theraot"><img src="https://avatars.githubusercontent.com/u/1212509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theraot"><b>Alfonso J. Ramos</b></a><br><sub>&#64;theraot</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">33</td>
 <td><sub>Barranquilla - Atlántico - Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">820</td>
+<td align="right">823</td>
 <td><a href="https://github.com/mondul"><img src="https://avatars.githubusercontent.com/u/1645338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mondul"><b>Armando G. Mondul</b></a><br><sub>&#64;mondul</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">22</td>
 <td><sub>Barranquilla, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">821</td>
+<td align="right">824</td>
 <td><a href="https://github.com/Jffrank"><img src="https://avatars.githubusercontent.com/u/40029458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jffrank"><b>Jhon Franklin Gonzalez</b></a><br><sub>&#64;Jffrank</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">8</td>
 <td><sub>Bogota</sub></td>
 </tr>
 <tr>
-<td align="right">822</td>
+<td align="right">825</td>
 <td><a href="https://github.com/copyhacker"><img src="https://avatars.githubusercontent.com/u/3436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/copyhacker"><b>Jonathan Vaught</b></a><br><sub>&#64;copyhacker</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td><sub>Columbia, SC 29209</sub></td>
 </tr>
 <tr>
-<td align="right">823</td>
+<td align="right">826</td>
 <td><a href="https://github.com/jonalxh"><img src="https://avatars.githubusercontent.com/u/12530606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonalxh"><b>Jonathan Arias</b></a><br><sub>&#64;jonalxh</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">824</td>
+<td align="right">827</td>
 <td><a href="https://github.com/IkerSaint"><img src="https://avatars.githubusercontent.com/u/18542097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IkerSaint"><b>IkerSaint</b></a><br><sub>&#64;IkerSaint</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">5</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">825</td>
+<td align="right">828</td>
 <td><a href="https://github.com/davidmirror-ops"><img src="https://avatars.githubusercontent.com/u/82604841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidmirror-ops"><b>David Espejo</b></a><br><sub>&#64;davidmirror-ops</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">826</td>
+<td align="right">829</td>
 <td><a href="https://github.com/felipecespedes"><img src="https://avatars.githubusercontent.com/u/11846311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felipecespedes"><b>Felipe Céspedes</b></a><br><sub>&#64;felipecespedes</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">827</td>
+<td align="right">830</td>
 <td><a href="https://github.com/jor3l"><img src="https://avatars.githubusercontent.com/u/312214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jor3l"><b>Jose Vera</b></a><br><sub>&#64;jor3l</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">828</td>
+<td align="right">831</td>
 <td><a href="https://github.com/lordnordic-debug"><img src="https://avatars.githubusercontent.com/u/293109340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordnordic-debug"><b>LordNordic</b></a><br><sub>&#64;lordnordic-debug</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">829</td>
+<td align="right">832</td>
 <td><a href="https://github.com/lfelipe1501"><img src="https://avatars.githubusercontent.com/u/7816653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lfelipe1501"><b>Luis Felipe Sanchez</b></a><br><sub>&#64;lfelipe1501</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td><sub>Cali, CO</sub></td>
 </tr>
 <tr>
-<td align="right">830</td>
+<td align="right">833</td>
 <td><a href="https://github.com/diegnghtmr"><img src="https://avatars.githubusercontent.com/u/124117944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegnghtmr"><b>Diego Alejandro Flores Quintero</b></a><br><sub>&#64;diegnghtmr</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">49</td>
 <td><sub>Armenia, Quindío, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">831</td>
+<td align="right">834</td>
 <td><a href="https://github.com/SkylakeOfficial"><img src="https://avatars.githubusercontent.com/u/60763730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SkylakeOfficial"><b>Skylake</b></a><br><sub>&#64;SkylakeOfficial</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td><sub>Columbia</sub></td>
 </tr>
 <tr>
-<td align="right">832</td>
+<td align="right">835</td>
 <td><a href="https://github.com/CindyPotes"><img src="https://avatars.githubusercontent.com/u/36973945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CindyPotes"><b>Cindy Hidalgo Potes</b></a><br><sub>&#64;CindyPotes</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">14</td>
 <td><sub>Armenia, Quindío, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">833</td>
+<td align="right">836</td>
 <td><a href="https://github.com/robertoardila"><img src="https://avatars.githubusercontent.com/u/7445201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertoardila"><b>José Roberto Ardila García</b></a><br><sub>&#64;robertoardila</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td><sub>Pereira - Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">834</td>
+<td align="right">837</td>
 <td><a href="https://github.com/Rooyca"><img src="https://avatars.githubusercontent.com/u/42101257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rooyca"><b>Ronald Cantillo</b></a><br><sub>&#64;Rooyca</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">112</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">835</td>
+<td align="right">838</td>
 <td><a href="https://github.com/josephmoresena"><img src="https://avatars.githubusercontent.com/u/44370115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josephmoresena"><b>Joseph Moreno</b></a><br><sub>&#64;josephmoresena</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">836</td>
+<td align="right">839</td>
 <td><a href="https://github.com/JuanSeBestia"><img src="https://avatars.githubusercontent.com/u/7362688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuanSeBestia"><b>Juan Sebastian Dussan Cubides</b></a><br><sub>&#64;JuanSeBestia</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">837</td>
+<td align="right">840</td>
 <td><a href="https://github.com/robregonm"><img src="https://avatars.githubusercontent.com/u/1051457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robregonm"><b>Rick O&#39;Brien</b></a><br><sub>&#64;robregonm</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">838</td>
+<td align="right">841</td>
 <td><a href="https://github.com/jmfajardod"><img src="https://avatars.githubusercontent.com/u/62193567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmfajardod"><b>Jose Fajardo</b></a><br><sub>&#64;jmfajardod</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">57</td>
 <td><sub>Bogota, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">839</td>
+<td align="right">842</td>
 <td><a href="https://github.com/hachesilva"><img src="https://avatars.githubusercontent.com/u/1099313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hachesilva"><b>Hernán Silva</b></a><br><sub>&#64;hachesilva</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">16</td>
 <td><sub>Medellín, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">840</td>
+<td align="right">843</td>
 <td><a href="https://github.com/Acercandr0"><img src="https://avatars.githubusercontent.com/u/146975422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Acercandr0"><b>Acercandr0</b></a><br><sub>&#64;Acercandr0</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">10</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">841</td>
+<td align="right">844</td>
 <td><a href="https://github.com/frankvalbuena"><img src="https://avatars.githubusercontent.com/u/24961832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frankvalbuena"><b>Frank Valbuena</b></a><br><sub>&#64;frankvalbuena</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td><sub>Colombia, Bogota</sub></td>
 </tr>
 <tr>
-<td align="right">842</td>
+<td align="right">845</td>
 <td><a href="https://github.com/jamesleeat"><img src="https://avatars.githubusercontent.com/u/3494685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesleeat"><b>James Archbold</b></a><br><sub>&#64;jamesleeat</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">843</td>
+<td align="right">846</td>
 <td><a href="https://github.com/jsmitar"><img src="https://avatars.githubusercontent.com/u/7884292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsmitar"><b>Smith AR</b></a><br><sub>&#64;jsmitar</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td><sub>Medellin, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">844</td>
+<td align="right">847</td>
 <td><a href="https://github.com/maoc06"><img src="https://avatars.githubusercontent.com/u/43500230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maoc06"><b>Miguel Orrego</b></a><br><sub>&#64;maoc06</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td><sub>Cali, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">845</td>
+<td align="right">848</td>
 <td><a href="https://github.com/Baronco"><img src="https://avatars.githubusercontent.com/u/52812459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baronco"><b>まる</b></a><br><sub>&#64;Baronco</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">846</td>
+<td align="right">849</td>
 <td><a href="https://github.com/henalbrod"><img src="https://avatars.githubusercontent.com/u/1284760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henalbrod"><b>Henry Alberto Rodriguez Rodriguez</b></a><br><sub>&#64;henalbrod</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td><sub>Barranquilla, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">847</td>
+<td align="right">850</td>
 <td><a href="https://github.com/jorgechacblogspot"><img src="https://avatars.githubusercontent.com/u/69887657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgechacblogspot"><b>JORGE ELIECER CHACON FLOREZ</b></a><br><sub>&#64;jorgechacblogspot</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td><sub>COLOMBIA</sub></td>
 </tr>
 <tr>
-<td align="right">848</td>
+<td align="right">851</td>
+<td><a href="https://github.com/oscardemoya"><img src="https://avatars.githubusercontent.com/u/67255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscardemoya"><b>Oscar De Moya</b></a><br><sub>&#64;oscardemoya</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">0</td>
+<td><sub>Barranquilla, Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">852</td>
 <td><a href="https://github.com/Seb0927"><img src="https://avatars.githubusercontent.com/u/83418390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seb0927"><b>Sebastian Idrobo</b></a><br><sub>&#64;Seb0927</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">849</td>
+<td align="right">853</td>
 <td><a href="https://github.com/vlaate"><img src="https://avatars.githubusercontent.com/u/7769473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vlaate"><b>Vladimir Atehortúa</b></a><br><sub>&#64;vlaate</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">850</td>
+<td align="right">854</td>
 <td><a href="https://github.com/Jsua3"><img src="https://avatars.githubusercontent.com/u/199632836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jsua3"><b>Juan José Sua Gómez</b></a><br><sub>&#64;Jsua3</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">38</td>
 <td><sub>Armenia, Quindío, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">851</td>
+<td align="right">855</td>
 <td><a href="https://github.com/and-rs"><img src="https://avatars.githubusercontent.com/u/90160941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/and-rs"><b>Andres</b></a><br><sub>&#64;and-rs</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td><sub>Bogota</sub></td>
 </tr>
 <tr>
-<td align="right">852</td>
+<td align="right">856</td>
 <td><a href="https://github.com/cclion"><img src="https://avatars.githubusercontent.com/u/19486219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cclion"><b>cclion</b></a><br><sub>&#64;cclion</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td><sub>Meta</sub></td>
 </tr>
 <tr>
-<td align="right">853</td>
+<td align="right">857</td>
+<td><a href="https://github.com/ingyesid"><img src="https://avatars.githubusercontent.com/u/1714607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ingyesid"><b>Yesid Lázaro Mayoriano</b></a><br><sub>&#64;ingyesid</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">0</td>
+<td><sub>Corozal - Sucre, Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">858</td>
 <td><a href="https://github.com/jairov4"><img src="https://avatars.githubusercontent.com/u/1904410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jairov4"><b>jairov4</b></a><br><sub>&#64;jairov4</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">854</td>
+<td align="right">859</td>
 <td><a href="https://github.com/macintoshpie"><img src="https://avatars.githubusercontent.com/u/18518728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macintoshpie"><b>Ted Summer</b></a><br><sub>&#64;macintoshpie</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">86</td>
 <td><sub>atl</sub></td>
 </tr>
 <tr>
-<td align="right">855</td>
+<td align="right">860</td>
 <td><a href="https://github.com/zuzumi-f"><img src="https://avatars.githubusercontent.com/u/79029257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zuzumi-f"><b>zuzumi</b></a><br><sub>&#64;zuzumi-f</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">7</td>
 <td><sub>Bogotá</sub></td>
 </tr>
 <tr>
-<td align="right">856</td>
+<td align="right">861</td>
 <td><a href="https://github.com/maximux13"><img src="https://avatars.githubusercontent.com/u/7751536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maximux13"><b>Andres Felipe Alarcon</b></a><br><sub>&#64;maximux13</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">857</td>
+<td align="right">862</td>
 <td><a href="https://github.com/AariazP"><img src="https://avatars.githubusercontent.com/u/112278828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AariazP"><b>Alejandro Arias</b></a><br><sub>&#64;AariazP</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">146</td>
 <td><sub>Armenia, Quindío, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">858</td>
+<td align="right">863</td>
 <td><a href="https://github.com/Saguirre9911"><img src="https://avatars.githubusercontent.com/u/57844338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saguirre9911"><b>Santiago Aguirre</b></a><br><sub>&#64;Saguirre9911</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">22</td>
 <td><sub>Bogotá Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">859</td>
+<td align="right">864</td>
 <td><a href="https://github.com/aFelipeSP"><img src="https://avatars.githubusercontent.com/u/21126423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aFelipeSP"><b>Andres Sierra</b></a><br><sub>&#64;aFelipeSP</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td><sub>Medellín, Antioquia, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">860</td>
+<td align="right">865</td>
 <td><a href="https://github.com/BeepBoop486"><img src="https://avatars.githubusercontent.com/u/53584109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeepBoop486"><b>BeepBoop486</b></a><br><sub>&#64;BeepBoop486</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">861</td>
+<td align="right">866</td>
 <td><a href="https://github.com/codebydant"><img src="https://avatars.githubusercontent.com/u/115469901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codebydant"><b>Daniel T</b></a><br><sub>&#64;codebydant</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">75</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">862</td>
+<td align="right">867</td>
 <td><a href="https://github.com/estebanz01"><img src="https://avatars.githubusercontent.com/u/2417465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/estebanz01"><b>Esteban Zapata Rojas</b></a><br><sub>&#64;estebanz01</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">40</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">863</td>
+<td align="right">868</td>
 <td><a href="https://github.com/yammadev"><img src="https://avatars.githubusercontent.com/u/12621550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yammadev"><b>Yammadev</b></a><br><sub>&#64;yammadev</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td><sub>Cartagena, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">864</td>
+<td align="right">869</td>
 <td><a href="https://github.com/Albonire"><img src="https://avatars.githubusercontent.com/u/86992498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Albonire"><b>Maria pava</b></a><br><sub>&#64;Albonire</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>Pamplona, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">865</td>
+<td align="right">870</td>
 <td><a href="https://github.com/bonllavier"><img src="https://avatars.githubusercontent.com/u/26979287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonllavier"><b>Javier Bonilla Mite</b></a><br><sub>&#64;bonllavier</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>Colombia, Bogota</sub></td>
 </tr>
 <tr>
-<td align="right">866</td>
+<td align="right">871</td>
 <td><a href="https://github.com/djdang3r"><img src="https://avatars.githubusercontent.com/u/18427855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djdang3r"><b>Wilfredo Perilla</b></a><br><sub>&#64;djdang3r</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">867</td>
+<td align="right">872</td>
 <td><a href="https://github.com/dvdcastro"><img src="https://avatars.githubusercontent.com/u/1523388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvdcastro"><b>David Castro</b></a><br><sub>&#64;dvdcastro</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">868</td>
+<td align="right">873</td>
 <td><a href="https://github.com/loduis"><img src="https://avatars.githubusercontent.com/u/451862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loduis"><b>Loduis Madariaga Barrios</b></a><br><sub>&#64;loduis</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">869</td>
+<td align="right">874</td>
 <td><a href="https://github.com/sharith45"><img src="https://avatars.githubusercontent.com/u/180607319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharith45"><b>sharith</b></a><br><sub>&#64;sharith45</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>SINCELEJO</sub></td>
 </tr>
 <tr>
-<td align="right">870</td>
+<td align="right">875</td>
 <td><a href="https://github.com/camilo1498"><img src="https://avatars.githubusercontent.com/u/38196513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/camilo1498"><b>camilo velandia</b></a><br><sub>&#64;camilo1498</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">45</td>
 <td><sub>Bogotá Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">871</td>
+<td align="right">876</td>
 <td><a href="https://github.com/djmv"><img src="https://avatars.githubusercontent.com/u/19581489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djmv"><b>djmv</b></a><br><sub>&#64;djmv</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">872</td>
+<td align="right">877</td>
 <td><a href="https://github.com/edraobdu"><img src="https://avatars.githubusercontent.com/u/31775663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edraobdu"><b>Edgardo Obregón</b></a><br><sub>&#64;edraobdu</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Medellín, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">873</td>
+<td align="right">878</td>
 <td><a href="https://github.com/jeangiraldoo"><img src="https://avatars.githubusercontent.com/u/103008008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeangiraldoo"><b>Jean Giraldo</b></a><br><sub>&#64;jeangiraldoo</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">874</td>
+<td align="right">879</td>
 <td><a href="https://github.com/jonacruz89"><img src="https://avatars.githubusercontent.com/u/19615776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonacruz89"><b>Jonathan Cruz</b></a><br><sub>&#64;jonacruz89</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">875</td>
+<td align="right">880</td>
 <td><a href="https://github.com/oscampo"><img src="https://avatars.githubusercontent.com/u/1184860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscampo"><b>Oscar Campo</b></a><br><sub>&#64;oscampo</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">102</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">876</td>
+<td align="right">881</td>
 <td><a href="https://github.com/gusavila92"><img src="https://avatars.githubusercontent.com/u/4813974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gusavila92"><b>Gustavo Avila</b></a><br><sub>&#64;gusavila92</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">877</td>
+<td align="right">882</td>
 <td><a href="https://github.com/jevalenciap"><img src="https://avatars.githubusercontent.com/u/6917066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jevalenciap"><b>jevalenciap</b></a><br><sub>&#64;jevalenciap</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">878</td>
+<td align="right">883</td>
 <td><a href="https://github.com/sinedie"><img src="https://avatars.githubusercontent.com/u/43920544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sinedie"><b>EAR</b></a><br><sub>&#64;sinedie</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">17</td>
 <td><sub>Antioquia, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">879</td>
+<td align="right">884</td>
 <td><a href="https://github.com/DavRack"><img src="https://avatars.githubusercontent.com/u/34141048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavRack"><b>David Londoño Montoya</b></a><br><sub>&#64;DavRack</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td><sub>El Carmen de Viboral, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">880</td>
+<td align="right">885</td>
 <td><a href="https://github.com/johmsalas"><img src="https://avatars.githubusercontent.com/u/6575405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johmsalas"><b>Johnny M. Salas</b></a><br><sub>&#64;johmsalas</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">881</td>
+<td align="right">886</td>
 <td><a href="https://github.com/Loc15"><img src="https://avatars.githubusercontent.com/u/51029385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Loc15"><b>Loc15</b></a><br><sub>&#64;Loc15</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">882</td>
+<td align="right">887</td>
 <td><a href="https://github.com/Carlosarturo28"><img src="https://avatars.githubusercontent.com/u/9136002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carlosarturo28"><b>Carlos Navarro</b></a><br><sub>&#64;Carlosarturo28</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">883</td>
+<td align="right">888</td>
 <td><a href="https://github.com/davidsierradz"><img src="https://avatars.githubusercontent.com/u/9190258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidsierradz"><b>David Sierra DiazGranados</b></a><br><sub>&#64;davidsierradz</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Medellín, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">884</td>
+<td align="right">889</td>
 <td><a href="https://github.com/edgarsuit"><img src="https://avatars.githubusercontent.com/u/6476670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edgarsuit"><b>Jason Rose</b></a><br><sub>&#64;edgarsuit</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>ATL</sub></td>
 </tr>
 <tr>
-<td align="right">885</td>
+<td align="right">890</td>
 <td><a href="https://github.com/JhojanGgarcia"><img src="https://avatars.githubusercontent.com/u/148188939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JhojanGgarcia"><b>Davdev&#95;</b></a><br><sub>&#64;JhojanGgarcia</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">886</td>
+<td align="right">891</td>
 <td><a href="https://github.com/RicardoRamirezR"><img src="https://avatars.githubusercontent.com/u/6526545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RicardoRamirezR"><b>Ricardo</b></a><br><sub>&#64;RicardoRamirezR</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">887</td>
+<td align="right">892</td>
 <td><a href="https://github.com/javiercf"><img src="https://avatars.githubusercontent.com/u/3386811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javiercf"><b>Javier Cubides Ferrans</b></a><br><sub>&#64;javiercf</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">30</td>
 <td><sub>Bogota, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">888</td>
+<td align="right">893</td>
 <td><a href="https://github.com/cguerrero1205"><img src="https://avatars.githubusercontent.com/u/9060184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cguerrero1205"><b>Carlos Guerrero</b></a><br><sub>&#64;cguerrero1205</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">889</td>
+<td align="right">894</td>
 <td><a href="https://github.com/nivandres"><img src="https://avatars.githubusercontent.com/u/52615140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nivandres"><b>Ivan Vargas</b></a><br><sub>&#64;nivandres</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">890</td>
+<td align="right">895</td>
 <td><a href="https://github.com/jobustamantedev"><img src="https://avatars.githubusercontent.com/u/74831269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jobustamantedev"><b>Jorge Bustamante</b></a><br><sub>&#64;jobustamantedev</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td><sub>Bogotá DC</sub></td>
 </tr>
 <tr>
-<td align="right">891</td>
+<td align="right">896</td>
 <td><a href="https://github.com/KarmaDevz"><img src="https://avatars.githubusercontent.com/u/130591136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarmaDevz"><b>Karma</b></a><br><sub>&#64;KarmaDevz</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">892</td>
+<td align="right">897</td>
 <td><a href="https://github.com/MarlonCajamarca"><img src="https://avatars.githubusercontent.com/u/29712145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarlonCajamarca"><b>Marlon Cajamarca</b></a><br><sub>&#64;MarlonCajamarca</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">10</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">893</td>
+<td align="right">898</td>
+<td><a href="https://github.com/Jose-cd"><img src="https://avatars.githubusercontent.com/u/71904320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jose-cd"><b>José</b></a><br><sub>&#64;Jose-cd</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td><sub>Bogotá Colombia.</sub></td>
+</tr>
+<tr>
+<td align="right">899</td>
 <td><a href="https://github.com/fmcarrero"><img src="https://avatars.githubusercontent.com/u/14128843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmcarrero"><b>Franklin Carrero</b></a><br><sub>&#64;fmcarrero</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">31</td>
 <td><sub>bogota dc</sub></td>
 </tr>
 <tr>
-<td align="right">894</td>
+<td align="right">900</td>
 <td><a href="https://github.com/atjos"><img src="https://avatars.githubusercontent.com/u/65507292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atjos"><b>Juan José Mendoza</b></a><br><sub>&#64;atjos</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">895</td>
+<td align="right">901</td>
 <td><a href="https://github.com/VictorMRojas"><img src="https://avatars.githubusercontent.com/u/100167749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VictorMRojas"><b>Victor Rojas</b></a><br><sub>&#64;VictorMRojas</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">896</td>
+<td align="right">902</td>
 <td><a href="https://github.com/santiagovalencia109"><img src="https://avatars.githubusercontent.com/u/14898979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/santiagovalencia109"><b>Santiago Valencia</b></a><br><sub>&#64;santiagovalencia109</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td><sub>Medellin, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">897</td>
+<td align="right">903</td>
 <td><a href="https://github.com/davidpc007"><img src="https://avatars.githubusercontent.com/u/154949500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidpc007"><b>Jose David Pinzon Coy</b></a><br><sub>&#64;davidpc007</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">19</td>
 <td><sub>Cali, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">898</td>
+<td align="right">904</td>
 <td><a href="https://github.com/sistemarte"><img src="https://avatars.githubusercontent.com/u/7551797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sistemarte"><b>Ferney Bermeo Ruiz</b></a><br><sub>&#64;sistemarte</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">16</td>
 <td><sub>Guadalupe, Huila, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">899</td>
+<td align="right">905</td>
 <td><a href="https://github.com/rdorta27"><img src="https://avatars.githubusercontent.com/u/3192674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rdorta27"><b>Rubén Dorta</b></a><br><sub>&#64;rdorta27</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">900</td>
+<td align="right">906</td>
 <td><a href="https://github.com/SlvJuan"><img src="https://avatars.githubusercontent.com/u/270968083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SlvJuan"><b>SlvRubiano</b></a><br><sub>&#64;SlvJuan</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Guadalupe - Huila - Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">901</td>
+<td align="right">907</td>
 <td><a href="https://github.com/alvinbaena"><img src="https://avatars.githubusercontent.com/u/1265575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvinbaena"><b>Alvin Baena</b></a><br><sub>&#64;alvinbaena</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Bogota, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">902</td>
+<td align="right">908</td>
 <td><a href="https://github.com/Alexander-Renteria-DevMl"><img src="https://avatars.githubusercontent.com/u/183791929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexander-Renteria-DevMl"><b>Daniel Alexander Renteria Pino</b></a><br><sub>&#64;Alexander-Renteria-DevMl</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">12</td>
 <td><sub>Medellin</sub></td>
 </tr>
 <tr>
-<td align="right">903</td>
+<td align="right">909</td>
 <td><a href="https://github.com/JHernandex"><img src="https://avatars.githubusercontent.com/u/270980288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JHernandex"><b>Nicolás Hernández</b></a><br><sub>&#64;JHernandex</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Guadalupe - Huila Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">904</td>
+<td align="right">910</td>
 <td><a href="https://github.com/ingsebastiansierra"><img src="https://avatars.githubusercontent.com/u/119625421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ingsebastiansierra"><b>Johann Sebastian Sierra Pineda</b></a><br><sub>&#64;ingsebastiansierra</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">27</td>
 <td><sub>Carrera 10 #3-27 barrio santa lucia, Samacá-Boy…</sub></td>
 </tr>
 <tr>
-<td align="right">905</td>
+<td align="right">911</td>
 <td><a href="https://github.com/andruxand"><img src="https://avatars.githubusercontent.com/u/22138218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andruxand"><b>Adrián Alejandro García Herrera</b></a><br><sub>&#64;andruxand</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">906</td>
+<td align="right">912</td>
+<td><a href="https://github.com/fsfbolivar"><img src="https://avatars.githubusercontent.com/u/4127239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fsfbolivar"><b>Felix Bolivar</b></a><br><sub>&#64;fsfbolivar</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">6</td>
+<td><sub>Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">913</td>
 <td><a href="https://github.com/MightyWolf117"><img src="https://avatars.githubusercontent.com/u/31295300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MightyWolf117"><b>JUAN RUIZ</b></a><br><sub>&#64;MightyWolf117</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">907</td>
+<td align="right">914</td>
 <td><a href="https://github.com/vichencho"><img src="https://avatars.githubusercontent.com/u/10328941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vichencho"><b>Vicente León</b></a><br><sub>&#64;vichencho</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">908</td>
-<td><a href="https://github.com/fsfbolivar"><img src="https://avatars.githubusercontent.com/u/4127239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fsfbolivar"><b>Felix Bolivar</b></a><br><sub>&#64;fsfbolivar</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">909</td>
+<td align="right">915</td>
 <td><a href="https://github.com/240692"><img src="https://avatars.githubusercontent.com/u/7842273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/240692"><b>240692</b></a><br><sub>&#64;240692</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>huila colombia</sub></td>
 </tr>
 <tr>
-<td align="right">910</td>
+<td align="right">916</td>
 <td><a href="https://github.com/aatencio"><img src="https://avatars.githubusercontent.com/u/20527676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aatencio"><b>Arnaldo Atencio</b></a><br><sub>&#64;aatencio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Barranquilla, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">911</td>
+<td align="right">917</td>
 <td><a href="https://github.com/achara0122"><img src="https://avatars.githubusercontent.com/u/15944727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/achara0122"><b>Andres Charry</b></a><br><sub>&#64;achara0122</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Medellín, Antioquia, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">912</td>
+<td align="right">918</td>
 <td><a href="https://github.com/adaniieel"><img src="https://avatars.githubusercontent.com/u/23020662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adaniieel"><b>Alexander Linares</b></a><br><sub>&#64;adaniieel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">913</td>
+<td align="right">919</td>
 <td><a href="https://github.com/Adrianagudelo46"><img src="https://avatars.githubusercontent.com/u/10526434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adrianagudelo46"><b>adrian agudelo</b></a><br><sub>&#64;Adrianagudelo46</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>colombia</sub></td>
 </tr>
 <tr>
-<td align="right">914</td>
+<td align="right">920</td>
 <td><a href="https://github.com/adummis"><img src="https://avatars.githubusercontent.com/u/4294582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adummis"><b>Alvaro Uribe</b></a><br><sub>&#64;adummis</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">915</td>
+<td align="right">921</td>
 <td><a href="https://github.com/aemorenodev"><img src="https://avatars.githubusercontent.com/u/31455168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aemorenodev"><b>aemorenodev</b></a><br><sub>&#64;aemorenodev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">916</td>
+<td align="right">922</td>
 <td><a href="https://github.com/afcruzb"><img src="https://avatars.githubusercontent.com/u/10950689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afcruzb"><b>Andres Cruz</b></a><br><sub>&#64;afcruzb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">917</td>
+<td align="right">923</td>
 <td><a href="https://github.com/afmappe"><img src="https://avatars.githubusercontent.com/u/20056968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afmappe"><b>Andrés Mappe</b></a><br><sub>&#64;afmappe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">918</td>
+<td align="right">924</td>
 <td><a href="https://github.com/agrock86"><img src="https://avatars.githubusercontent.com/u/20632413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agrock86"><b>Ricardo Patiño</b></a><br><sub>&#64;agrock86</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Medellín, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">919</td>
+<td align="right">925</td>
 <td><a href="https://github.com/alejandromerya"><img src="https://avatars.githubusercontent.com/u/21162791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alejandromerya"><b>Alejandro Mery Agudelo</b></a><br><sub>&#64;alejandromerya</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">920</td>
+<td align="right">926</td>
 <td><a href="https://github.com/alejo1002"><img src="https://avatars.githubusercontent.com/u/23705523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alejo1002"><b>Alejandro Arboleda</b></a><br><sub>&#64;alejo1002</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Medellín, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">921</td>
+<td align="right">927</td>
 <td><a href="https://github.com/AlexandraMateran"><img src="https://avatars.githubusercontent.com/u/19277266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexandraMateran"><b>Alexandra Materan</b></a><br><sub>&#64;AlexandraMateran</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Cali - Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">922</td>
+<td align="right">928</td>
 <td><a href="https://github.com/alzarac"><img src="https://avatars.githubusercontent.com/u/25273460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alzarac"><b>Juan Camilo Alcaraz C.</b></a><br><sub>&#64;alzarac</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">923</td>
+<td align="right">929</td>
 <td><a href="https://github.com/amunera"><img src="https://avatars.githubusercontent.com/u/16315265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amunera"><b>Carlos Andrés</b></a><br><sub>&#64;amunera</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>MEDELLÍN COLOMBIA</sub></td>
 </tr>
 <tr>
-<td align="right">924</td>
+<td align="right">930</td>
 <td><a href="https://github.com/Andres-004"><img src="https://avatars.githubusercontent.com/u/15218604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andres-004"><b>Green life</b></a><br><sub>&#64;Andres-004</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">925</td>
+<td align="right">931</td>
 <td><a href="https://github.com/andresanchez"><img src="https://avatars.githubusercontent.com/u/1992756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresanchez"><b>Andrés Felipe Sanchez</b></a><br><sub>&#64;andresanchez</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>colombia</sub></td>
 </tr>
 <tr>
-<td align="right">926</td>
+<td align="right">932</td>
 <td><a href="https://github.com/andresfacero"><img src="https://avatars.githubusercontent.com/u/4009955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresfacero"><b>Andrés Felipe Acero</b></a><br><sub>&#64;andresfacero</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">927</td>
+<td align="right">933</td>
 <td><a href="https://github.com/andresfelipelunac"><img src="https://avatars.githubusercontent.com/u/26527391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresfelipelunac"><b>Andrés Felipe Luna Camacho</b></a><br><sub>&#64;andresfelipelunac</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Bogotá D.C., Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">928</td>
+<td align="right">934</td>
 <td><a href="https://github.com/andyreal"><img src="https://avatars.githubusercontent.com/u/31579828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andyreal"><b>Andrés Real</b></a><br><sub>&#64;andyreal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">929</td>
+<td align="right">935</td>
 <td><a href="https://github.com/andyx00"><img src="https://avatars.githubusercontent.com/u/4711271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andyx00"><b>Andres Vasquez</b></a><br><sub>&#64;andyx00</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">930</td>
+<td align="right">936</td>
 <td><a href="https://github.com/angiegodoyr"><img src="https://avatars.githubusercontent.com/u/23202716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angiegodoyr"><b>Angie Godoy</b></a><br><sub>&#64;angiegodoyr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">931</td>
+<td align="right">937</td>
 <td><a href="https://github.com/anizado"><img src="https://avatars.githubusercontent.com/u/17515069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anizado"><b>Ancizar</b></a><br><sub>&#64;anizado</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Medellín, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">932</td>
+<td align="right">938</td>
 <td><a href="https://github.com/anjhergustavo"><img src="https://avatars.githubusercontent.com/u/31428665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anjhergustavo"><b>Anjher Gustavo</b></a><br><sub>&#64;anjhergustavo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">933</td>
+<td align="right">939</td>
 <td><a href="https://github.com/aospinarosero"><img src="https://avatars.githubusercontent.com/u/18272999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aospinarosero"><b>Alejandro Ospina</b></a><br><sub>&#64;aospinarosero</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">934</td>
+<td align="right">940</td>
 <td><a href="https://github.com/apoloduvalis"><img src="https://avatars.githubusercontent.com/u/4698684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apoloduvalis"><b>Andrés Meza Escallón</b></a><br><sub>&#64;apoloduvalis</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">935</td>
+<td align="right">941</td>
 <td><a href="https://github.com/aron20065"><img src="https://avatars.githubusercontent.com/u/1521289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aron20065"><b>Brayan Hamer Rodirguez Sanchez</b></a><br><sub>&#64;aron20065</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">936</td>
+<td align="right">942</td>
 <td><a href="https://github.com/azizadnan"><img src="https://avatars.githubusercontent.com/u/16059002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azizadnan"><b>jamal</b></a><br><sub>&#64;azizadnan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>colombia</sub></td>
 </tr>
 <tr>
-<td align="right">937</td>
+<td align="right">943</td>
 <td><a href="https://github.com/Bacogit2015"><img src="https://avatars.githubusercontent.com/u/13801084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bacogit2015"><b>Vladimir Hilarión</b></a><br><sub>&#64;Bacogit2015</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Bogotá - Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">938</td>
+<td align="right">944</td>
 <td><a href="https://github.com/bassmantonio"><img src="https://avatars.githubusercontent.com/u/17469062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bassmantonio"><b>bassmantonio</b></a><br><sub>&#64;bassmantonio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">939</td>
+<td align="right">945</td>
 <td><a href="https://github.com/bedoya"><img src="https://avatars.githubusercontent.com/u/7798411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bedoya"><b>Andrés Bedoya</b></a><br><sub>&#64;bedoya</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">940</td>
+<td align="right">946</td>
 <td><a href="https://github.com/betasanchez"><img src="https://avatars.githubusercontent.com/u/33628004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/betasanchez"><b>Beatriz Sanchez</b></a><br><sub>&#64;betasanchez</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">941</td>
+<td align="right">947</td>
 <td><a href="https://github.com/betocol"><img src="https://avatars.githubusercontent.com/u/4436198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/betocol"><b>Luis alberto Quintero</b></a><br><sub>&#64;betocol</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Neiva, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">942</td>
+<td align="right">948</td>
 <td><a href="https://github.com/blueballoonguy"><img src="https://avatars.githubusercontent.com/u/5074466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blueballoonguy"><b>Blue Balloon Guy</b></a><br><sub>&#64;blueballoonguy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Cartagena, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">943</td>
+<td align="right">949</td>
 <td><a href="https://github.com/Buirst"><img src="https://avatars.githubusercontent.com/u/30564594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Buirst"><b>Buirst</b></a><br><sub>&#64;Buirst</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">944</td>
+<td align="right">950</td>
 <td><a href="https://github.com/carlosrm21"><img src="https://avatars.githubusercontent.com/u/10780269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosrm21"><b>carlosrm06</b></a><br><sub>&#64;carlosrm21</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>colombia</sub></td>
 </tr>
 <tr>
-<td align="right">945</td>
+<td align="right">951</td>
 <td><a href="https://github.com/claudiacaro"><img src="https://avatars.githubusercontent.com/u/16038218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claudiacaro"><b>Claudia C</b></a><br><sub>&#64;claudiacaro</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">946</td>
+<td align="right">952</td>
 <td><a href="https://github.com/csingenieria"><img src="https://avatars.githubusercontent.com/u/9643251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csingenieria"><b>Diego Acuña</b></a><br><sub>&#64;csingenieria</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Cali, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">947</td>
+<td align="right">953</td>
 <td><a href="https://github.com/davidporras"><img src="https://avatars.githubusercontent.com/u/16154616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidporras"><b>David Porras</b></a><br><sub>&#64;davidporras</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia - Medellin</sub></td>
 </tr>
 <tr>
-<td align="right">948</td>
+<td align="right">954</td>
 <td><a href="https://github.com/eluseche"><img src="https://avatars.githubusercontent.com/u/1470149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eluseche"><b>Diego García</b></a><br><sub>&#64;eluseche</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">949</td>
+<td align="right">955</td>
 <td><a href="https://github.com/fernandezjavier480"><img src="https://avatars.githubusercontent.com/u/22123209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fernandezjavier480"><b>Javier Fernández</b></a><br><sub>&#64;fernandezjavier480</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">950</td>
+<td align="right">956</td>
 <td><a href="https://github.com/ginsjuan8912"><img src="https://avatars.githubusercontent.com/u/26974127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ginsjuan8912"><b>Juan Carlos Torres</b></a><br><sub>&#64;ginsjuan8912</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">951</td>
+<td align="right">957</td>
 <td><a href="https://github.com/jakalcuadrado"><img src="https://avatars.githubusercontent.com/u/7096044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jakalcuadrado"><b>German</b></a><br><sub>&#64;jakalcuadrado</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">952</td>
+<td align="right">958</td>
 <td><a href="https://github.com/Javier117"><img src="https://avatars.githubusercontent.com/u/19152219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Javier117"><b>Javier Hernández</b></a><br><sub>&#64;Javier117</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Bogotá-Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">953</td>
+<td align="right">959</td>
 <td><a href="https://github.com/johnyjflorezv"><img src="https://avatars.githubusercontent.com/u/2724259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnyjflorezv"><b>JOHNY JESUS FLOREZ VIÑAS</b></a><br><sub>&#64;johnyjflorezv</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>colombia</sub></td>
 </tr>
 <tr>
-<td align="right">954</td>
+<td align="right">960</td>
 <td><a href="https://github.com/jperezr13"><img src="https://avatars.githubusercontent.com/u/33725347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jperezr13"><b>Joan Pérez</b></a><br><sub>&#64;jperezr13</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia - Medellín</sub></td>
 </tr>
 <tr>
-<td align="right">955</td>
+<td align="right">961</td>
 <td><a href="https://github.com/jsnietom"><img src="https://avatars.githubusercontent.com/u/24277809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsnietom"><b>Juan Sebastián Nieto Moyano</b></a><br><sub>&#64;jsnietom</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Bogotá - Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">956</td>
+<td align="right">962</td>
 <td><a href="https://github.com/lagilmarce"><img src="https://avatars.githubusercontent.com/u/23368898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lagilmarce"><b>Marcela Gil</b></a><br><sub>&#64;lagilmarce</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Medellín, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">957</td>
+<td align="right">963</td>
 <td><a href="https://github.com/LexBel-co"><img src="https://avatars.githubusercontent.com/u/14348360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LexBel-co"><b>Lex Bel Code</b></a><br><sub>&#64;LexBel-co</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Barranquilla - Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">958</td>
+<td align="right">964</td>
 <td><a href="https://github.com/luisalbertoalvarado35"><img src="https://avatars.githubusercontent.com/u/13384328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisalbertoalvarado35"><b>Luis Alberto Alvarado Piracoca</b></a><br><sub>&#64;luisalbertoalvarado35</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">959</td>
+<td align="right">965</td>
 <td><a href="https://github.com/LuisYGM"><img src="https://avatars.githubusercontent.com/u/18391418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisYGM"><b>Luis Gamarra</b></a><br><sub>&#64;LuisYGM</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">960</td>
+<td align="right">966</td>
 <td><a href="https://github.com/nacholozano64"><img src="https://avatars.githubusercontent.com/u/33467824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nacholozano64"><b>Ignacio Lozano</b></a><br><sub>&#64;nacholozano64</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Bogota Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">961</td>
+<td align="right">967</td>
 <td><a href="https://github.com/nerio"><img src="https://avatars.githubusercontent.com/u/3704469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nerio"><b>nerio</b></a><br><sub>&#64;nerio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Yumbo-Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">962</td>
+<td align="right">968</td>
 <td><a href="https://github.com/qhero256"><img src="https://avatars.githubusercontent.com/u/25888804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qhero256"><b>Qhero</b></a><br><sub>&#64;qhero256</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Cali - Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">963</td>
+<td align="right">969</td>
 <td><a href="https://github.com/sirznok"><img src="https://avatars.githubusercontent.com/u/18033643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sirznok"><b>Juan David Vasquez Godoy</b></a><br><sub>&#64;sirznok</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia/ Bogotá</sub></td>
 </tr>
 <tr>
-<td align="right">964</td>
+<td align="right">970</td>
 <td><a href="https://github.com/The-Best-Joke"><img src="https://avatars.githubusercontent.com/u/9096850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/The-Best-Joke"><b>Alejandro Esteban Salazar</b></a><br><sub>&#64;The-Best-Joke</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">965</td>
+<td align="right">971</td>
 <td><a href="https://github.com/victormontoya1991"><img src="https://avatars.githubusercontent.com/u/12554816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victormontoya1991"><b>disvictormontoya</b></a><br><sub>&#64;victormontoya1991</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Bogota-Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">966</td>
+<td align="right">972</td>
 <td><a href="https://github.com/WilsonCervantes"><img src="https://avatars.githubusercontent.com/u/12683959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WilsonCervantes"><b>WILSON CERVANTES SIERRA</b></a><br><sub>&#64;WilsonCervantes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>COLOMBIA</sub></td>
 </tr>
 <tr>
-<td align="right">967</td>
+<td align="right">973</td>
 <td><a href="https://github.com/xoltic"><img src="https://avatars.githubusercontent.com/u/2781789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xoltic"><b>Jordy</b></a><br><sub>&#64;xoltic</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">968</td>
+<td align="right">974</td>
 <td><a href="https://github.com/yeshua0414"><img src="https://avatars.githubusercontent.com/u/12740273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeshua0414"><b>Jesús Guerra Hernández</b></a><br><sub>&#64;yeshua0414</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">969</td>
+<td align="right">975</td>
 <td><a href="https://github.com/yplata"><img src="https://avatars.githubusercontent.com/u/5041154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yplata"><b>YERSON YAIN PLATA PEREZ</b></a><br><sub>&#64;yplata</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>colombia</sub></td>
 </tr>
 <tr>
-<td align="right">970</td>
+<td align="right">976</td>
 <td><a href="https://github.com/zariguella"><img src="https://avatars.githubusercontent.com/u/18011281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zariguella"><b>Diego Alejandro Bermudez</b></a><br><sub>&#64;zariguella</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Calle 21A Nro 30-04 Carmen de Viboral- Antioqui…</sub></td>
 </tr>
 <tr>
-<td align="right">971</td>
+<td align="right">977</td>
 <td><a href="https://github.com/aalzatea"><img src="https://avatars.githubusercontent.com/u/2924579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aalzatea"><b>Andres Felipe Alzate Alvarez</b></a><br><sub>&#64;aalzatea</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Medellín, Antioquia, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">972</td>
+<td align="right">978</td>
 <td><a href="https://github.com/AFelipeRodriguezF93"><img src="https://avatars.githubusercontent.com/u/12485894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AFelipeRodriguezF93"><b>Andres Felipe Rodriguez Fuentes</b></a><br><sub>&#64;AFelipeRodriguezF93</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">973</td>
+<td align="right">979</td>
 <td><a href="https://github.com/afersuarez"><img src="https://avatars.githubusercontent.com/u/26694037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afersuarez"><b>Andrés Suárez</b></a><br><sub>&#64;afersuarez</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Pasto, Nariño, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">974</td>
+<td align="right">980</td>
 <td><a href="https://github.com/aifrediglesias"><img src="https://avatars.githubusercontent.com/u/16881767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aifrediglesias"><b>Aifred Iglesias</b></a><br><sub>&#64;aifrediglesias</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Barranquilla-Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">975</td>
+<td align="right">981</td>
 <td><a href="https://github.com/al3joreyes"><img src="https://avatars.githubusercontent.com/u/21127520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/al3joreyes"><b>Alejandro Reyes</b></a><br><sub>&#64;al3joreyes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">976</td>
+<td align="right">982</td>
 <td><a href="https://github.com/AlbertJDurango"><img src="https://avatars.githubusercontent.com/u/16806741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlbertJDurango"><b>Albert J.Durango</b></a><br><sub>&#64;AlbertJDurango</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Medellin, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">977</td>
+<td align="right">983</td>
 <td><a href="https://github.com/albertomontoyac"><img src="https://avatars.githubusercontent.com/u/12943541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albertomontoyac"><b>Alberto Montoya</b></a><br><sub>&#64;albertomontoyac</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">978</td>
+<td align="right">984</td>
 <td><a href="https://github.com/alejmuno"><img src="https://avatars.githubusercontent.com/u/11023569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alejmuno"><b>Alejandro Muñoz Otero</b></a><br><sub>&#64;alejmuno</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Medellin - Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">979</td>
+<td align="right">985</td>
 <td><a href="https://github.com/alexandercuestas"><img src="https://avatars.githubusercontent.com/u/18013836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexandercuestas"><b>Alexander Cuestas</b></a><br><sub>&#64;alexandercuestas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">980</td>
+<td align="right">986</td>
 <td><a href="https://github.com/alexflauterof"><img src="https://avatars.githubusercontent.com/u/12645073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexflauterof"><b>Diter Alex Flautero Fonseca</b></a><br><sub>&#64;alexflauterof</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">981</td>
+<td align="right">987</td>
 <td><a href="https://github.com/ALFADOSE"><img src="https://avatars.githubusercontent.com/u/12984030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALFADOSE"><b>Fabio</b></a><br><sub>&#64;ALFADOSE</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">982</td>
+<td align="right">988</td>
 <td><a href="https://github.com/alfredoarevalo69"><img src="https://avatars.githubusercontent.com/u/23223943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alfredoarevalo69"><b>VEYXARA CORE</b></a><br><sub>&#64;alfredoarevalo69</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">983</td>
+<td align="right">989</td>
 <td><a href="https://github.com/algicumo"><img src="https://avatars.githubusercontent.com/u/15333394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/algicumo"><b>Alex Giovanni Cubillos Moreno</b></a><br><sub>&#64;algicumo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Bogota - Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">984</td>
+<td align="right">990</td>
 <td><a href="https://github.com/alvasco"><img src="https://avatars.githubusercontent.com/u/3768666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvasco"><b>Alejandro López Vasco</b></a><br><sub>&#64;alvasco</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">985</td>
+<td align="right">991</td>
 <td><a href="https://github.com/amfalla"><img src="https://avatars.githubusercontent.com/u/12474244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amfalla"><b>Andres Falla</b></a><br><sub>&#64;amfalla</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Bogota, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">986</td>
+<td align="right">992</td>
 <td><a href="https://github.com/aminlugo"><img src="https://avatars.githubusercontent.com/u/5794776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aminlugo"><b>Alejandro Lugo Cruz</b></a><br><sub>&#64;aminlugo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">987</td>
+<td align="right">993</td>
 <td><a href="https://github.com/anamamoreno"><img src="https://avatars.githubusercontent.com/u/23271991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anamamoreno"><b>Ana Maria Moreno</b></a><br><sub>&#64;anamamoreno</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Bogota, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">988</td>
+<td align="right">994</td>
 <td><a href="https://github.com/anderson1432"><img src="https://avatars.githubusercontent.com/u/3519518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anderson1432"><b>Anderson Sanchez</b></a><br><sub>&#64;anderson1432</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">989</td>
+<td align="right">995</td>
 <td><a href="https://github.com/andreasamo"><img src="https://avatars.githubusercontent.com/u/18219951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreasamo"><b>Andrea Santos</b></a><br><sub>&#64;andreasamo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Bogota, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">990</td>
+<td align="right">996</td>
 <td><a href="https://github.com/AndresAcevedo86"><img src="https://avatars.githubusercontent.com/u/17851524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndresAcevedo86"><b>Andres Acevedo</b></a><br><sub>&#64;AndresAcevedo86</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">991</td>
+<td align="right">997</td>
 <td><a href="https://github.com/AndresFel37"><img src="https://avatars.githubusercontent.com/u/20730763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndresFel37"><b>Andrés Felipe Betancur</b></a><br><sub>&#64;AndresFel37</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Medellín-Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">992</td>
+<td align="right">998</td>
 <td><a href="https://github.com/andresfod"><img src="https://avatars.githubusercontent.com/u/7850886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresfod"><b>Andres Orozco</b></a><br><sub>&#64;andresfod</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Medellin, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">993</td>
+<td align="right">999</td>
 <td><a href="https://github.com/andresfpadilla"><img src="https://avatars.githubusercontent.com/u/31018435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresfpadilla"><b>Andrés Padilla</b></a><br><sub>&#64;andresfpadilla</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Medellín, Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">994</td>
-<td><a href="https://github.com/andresgprojas"><img src="https://avatars.githubusercontent.com/u/7429268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresgprojas"><b>Andrés G. P. Rojas</b></a><br><sub>&#64;andresgprojas</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">995</td>
-<td><a href="https://github.com/andresignaciob"><img src="https://avatars.githubusercontent.com/u/2288111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresignaciob"><b>Andres Ignacio Baez</b></a><br><sub>&#64;andresignaciob</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Bogota Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">996</td>
-<td><a href="https://github.com/androsoma"><img src="https://avatars.githubusercontent.com/u/5861562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/androsoma"><b>Yeison Osorio</b></a><br><sub>&#64;androsoma</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Manizales, Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">997</td>
-<td><a href="https://github.com/anmeur"><img src="https://avatars.githubusercontent.com/u/1116466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anmeur"><b>Andrés Medina</b></a><br><sub>&#64;anmeur</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Medellín - Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">998</td>
-<td><a href="https://github.com/anthony-revelo"><img src="https://avatars.githubusercontent.com/u/4960932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthony-revelo"><b>Anthony Revelo</b></a><br><sub>&#64;anthony-revelo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Mosquera, Cundinamarca, Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">999</td>
-<td><a href="https://github.com/APossoC"><img src="https://avatars.githubusercontent.com/u/11216709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/APossoC"><b>Alberto Posso Cardona</b></a><br><sub>&#64;APossoC</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Cartagena, Colombia</sub></td>
-</tr>
-<tr>
 <td align="right">1000</td>
-<td><a href="https://github.com/apotechnologies"><img src="https://avatars.githubusercontent.com/u/6393814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apotechnologies"><b>Luis Alfredo Pinzón Osorio</b></a><br><sub>&#64;apotechnologies</sub></td>
+<td><a href="https://github.com/andresgprojas"><img src="https://avatars.githubusercontent.com/u/7429268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresgprojas"><b>Andrés G. P. Rojas</b></a><br><sub>&#64;andresgprojas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Colombia</sub></td>
@@ -7029,7 +7029,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,257 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,263 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

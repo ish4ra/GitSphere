@@ -5,7 +5,7 @@
 "country": {"code":"TW","name":"Taiwan","slug":"taiwan"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":1824,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":110,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":57,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":1824,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":57,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMTI4OTExMA==","name":"awesome-python","nameWithOwner":"vinta/awesome-python","url":"https://github.com/vinta/awesome-python","description":"The definitive list that answers \"I want to do X in Python, which tool should I use?\"","stars":339729,"forks":29224,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2014-06-27T21:00:06Z","pushedAt":"2026-12-10T19:51:30Z","archived":false,"owner":{"login":"vinta","name":"Vinta Chen","type":"User","url":"https://github.com/vinta","location":"Taiwan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk2NzcwMjE4NA==","name":"Magisk","nameWithOwner":"topjohnwu/Magisk","url":"https://github.com/topjohnwu/Magisk","description":"The Magic Mask for Android","stars":64743,"forks":19796,"primaryLanguage":"Kotlin","license":{"spdxId":"GPL-3.0"},"createdAt":"2016-09-08T12:42:53Z","pushedAt":"2026-12-12T10:15:02Z","archived":false,"owner":{"login":"topjohnwu","name":"John Wu","type":"User","url":"https://github.com/topjohnwu","location":"US / Taiwan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk5NzgxMTY3NQ==","name":"obs-virtual-cam","nameWithOwner":"CatxFish/obs-virtual-cam","url":"https://github.com/CatxFish/obs-virtual-cam","description":"obs-studio plugin to simulate a directshow webcam","stars":1827,"forks":350,"primaryLanguage":"C++","license":{"spdxId":"GPL-2.0"},"createdAt":"2017-07-20T08:39:20Z","pushedAt":"2020-12-03T14:43:36Z","archived":true,"owner":{"login":"CatxFish","name":"Han-Tai Chen","type":"User","url":"https://github.com/CatxFish","location":"Taiwan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDONuwxjQ","name":"Dive","nameWithOwner":"OpenAgentPlatform/Dive","url":"https://github.com/OpenAgentPlatform/Dive","description":"Dive is an open-source MCP Host Desktop Application that seamlessly integrates with any LLMs supporting function calling capabilities. ✨","stars":1824,"forks":172,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2025-01-24T00:55:50Z","pushedAt":"2026-07-31T03:11:22Z","archived":false,"owner":{"login":"OpenAgentPlatform","name":"OpenAgentPlatform","type":"Organization","url":"https://github.com/OpenAgentPlatform","location":"Taiwan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "c96a2dd99b094f41",
-"updatedAt": "2026-12-13T06:38:55.169Z",
+"contentHash": "ece8981fc33b81c4",
+"updatedAt": "2026-12-13T07:22:06.545Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T06:38:55.169Z"
+"generatedAt": "2026-12-13T07:22:06.545Z"
 }

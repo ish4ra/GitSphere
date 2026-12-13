@@ -133,21 +133,21 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/tchx84"><img src="https://avatars.githubusercontent.com/u/481418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchx84"><b>Martin Abente Lahaye</b></a><br><sub>&#64;tchx84 · 266 followers</sub></td>
+<td align="right"><b>365</b></td>
+<td align="right">165</td>
+<td align="right">79</td>
+<td align="right">103</td>
+<td align="right">11</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/manucastelnovo"><img src="https://avatars.githubusercontent.com/u/103391400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manucastelnovo"><b>manucastelnovo</b></a><br><sub>&#64;manucastelnovo · 50 followers</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">185</td>
 <td align="right">44</td>
 <td align="right">0</td>
 <td align="right">100</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/tchx84"><img src="https://avatars.githubusercontent.com/u/481418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchx84"><b>Martin Abente Lahaye</b></a><br><sub>&#64;tchx84 · 266 followers</sub></td>
-<td align="right"><b>337</b></td>
-<td align="right">147</td>
-<td align="right">73</td>
-<td align="right">99</td>
-<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -196,15 +196,6 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/pwh-pwh"><img src="https://avatars.githubusercontent.com/u/56707259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pwh-pwh"><b>coderpwh</b></a><br><sub>&#64;pwh-pwh · 207 followers</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">183</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/todoescapeivan"><img src="https://avatars.githubusercontent.com/u/210538677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/todoescapeivan"><b>todoescapeivan</b></a><br><sub>&#64;todoescapeivan · 0 followers</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">202</td>
@@ -213,13 +204,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/elvus"><img src="https://avatars.githubusercontent.com/u/24416449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elvus"><b>Elvis Segovia</b></a><br><sub>&#64;elvus · 53 followers</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">186</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/pwh-pwh"><img src="https://avatars.githubusercontent.com/u/56707259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pwh-pwh"><b>coderpwh</b></a><br><sub>&#64;pwh-pwh · 207 followers</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">172</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">23</td>

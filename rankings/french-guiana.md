@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **70** | 10 Dec 2026 | <a href="../data/GF.json">JSON</a> |
 
-> **Not yet re-verified.** 53 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 40 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -151,14 +151,14 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/4657878.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4657878/-"><b>4657878/-</b></a></td>
+<td><img src="https://github.com/4657878.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4657878/-"><b>4657878/-</b></a><br><sub>‽</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/andrenajp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrenajp/flexx"><b>andrenajp/flexx</b></a></td>
+<td><img src="https://github.com/andrenajp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrenajp/flexx"><b>andrenajp/flexx</b></a><br><sub>application de barbeur/salon pour la Guyane</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -186,21 +186,21 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/Itz-Capy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Itz-Capy/minesweeper-gui-4-roblox"><b>Itz-Capy/minesweeper-gui-4-roblox</b></a></td>
+<td><img src="https://github.com/Itz-Capy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Itz-Capy/minesweeper-gui-4-roblox"><b>Itz-Capy/minesweeper-gui-4-roblox</b></a><br><sub>Full interactible minesweeper gui for roblox. Coded in LuaU. This code was principally made for learning but i felt lik…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/Malice0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Malice0/Optimisation_d_un_site"><b>Malice0/Optimisation&#95;d&#95;un&#95;site</b></a></td>
+<td><img src="https://github.com/Malice0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Malice0/Optimisation_d_un_site"><b>Malice0/Optimisation&#95;d&#95;un&#95;site</b></a><br><sub>Optimisation d&#39;un site</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/marioaranha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marioaranha/l2p01"><b>marioaranha/l2p01</b></a></td>
+<td><img src="https://github.com/marioaranha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marioaranha/l2p01"><b>marioaranha/l2p01</b></a><br><sub>projetwebmagasin</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
@@ -214,14 +214,14 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/S3F1RO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S3F1RO/Alerte-Rouge-au-CSG"><b>S3F1RO/Alerte-Rouge-au-CSG</b></a></td>
+<td><img src="https://github.com/S3F1RO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S3F1RO/Alerte-Rouge-au-CSG"><b>S3F1RO/Alerte-Rouge-au-CSG</b></a><br><sub>Dans le cadre de notre SAE, nous avons du mettre en place un escape game avec le thème de choix. Dans notre cas, étant…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/ymlambert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ymlambert/malakitr"><b>ymlambert/malakitr</b></a></td>
+<td><img src="https://github.com/ymlambert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ymlambert/malakitr"><b>ymlambert/malakitr</b></a><br><sub>MalakitR package</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>R</td>
@@ -522,9 +522,9 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 70 attributed candidates are tracked.
-- 53 entries were carried over from the previous dataset and are pending revalidation.
+- 40 entries were carried over from the previous dataset and are pending revalidation.
 - 68 multi-repository owners are queued for expansion.
-- **Location discovery:** term 23 of 35 in round 1.
+- **Location discovery:** term 26 of 35 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/BI.json">JSON</a> |
 
-> **Not yet re-verified.** 25 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -550,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/dukizwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dukizwe/darcyDev"><b>dukizwe/darcyDev</b></a></td>
+<td><img src="https://github.com/dukizwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dukizwe/darcyDev"><b>dukizwe/darcyDev</b></a><br><sub>My portfolio</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>SCSS</td>
@@ -564,49 +562,49 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/ngchrbn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ngchrbn/Dates-Detection"><b>ngchrbn/Dates-Detection</b></a></td>
+<td><img src="https://github.com/ngchrbn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ngchrbn/Dates-Detection"><b>ngchrbn/Dates-Detection</b></a><br><sub>A program that uses regex to detect dates from a file and validate if the dates are legit(ex: February can have 28 days…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/RundiDevCommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RundiDevCommunity/ibisokozo-app"><b>RundiDevCommunity/ibisokozo-app</b></a></td>
+<td><img src="https://github.com/RundiDevCommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RundiDevCommunity/ibisokozo-app"><b>RundiDevCommunity/ibisokozo-app</b></a><br><sub>The application of a kirundi game called ibisokozo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/Toussaint-Coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Toussaint-Coder/bujamovies"><b>Toussaint-Coder/bujamovies</b></a></td>
+<td><img src="https://github.com/Toussaint-Coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Toussaint-Coder/bujamovies"><b>Toussaint-Coder/bujamovies</b></a><br><sub>movies web app</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/Yuliyusi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yuliyusi/challenge"><b>Yuliyusi/challenge</b></a></td>
+<td><img src="https://github.com/Yuliyusi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yuliyusi/challenge"><b>Yuliyusi/challenge</b></a><br><sub>All change</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/132737li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/132737li/Ltn"><b>132737li/Ltn</b></a></td>
+<td><img src="https://github.com/132737li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/132737li/Ltn"><b>132737li/Ltn</b></a><br><sub>Mini-site de salutation romantique</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/4thanase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4thanase/RPG-Game"><b>4thanase/RPG-Game</b></a></td>
+<td><img src="https://github.com/4thanase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4thanase/RPG-Game"><b>4thanase/RPG-Game</b></a><br><sub>Javascript RPG Game</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/67788804.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/67788804/67788804"><b>67788804/67788804</b></a></td>
+<td><img src="https://github.com/67788804.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/67788804/67788804"><b>67788804/67788804</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -620,7 +618,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/A-Prudence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/A-Prudence/Projet1"><b>A-Prudence/Projet1</b></a></td>
+<td><img src="https://github.com/A-Prudence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/A-Prudence/Projet1"><b>A-Prudence/Projet1</b></a><br><sub>Projet1 is a project using bootstrap.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -641,7 +639,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/ahishakiyeyv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahishakiyeyv/PlannApp"><b>ahishakiyeyv/PlannApp</b></a></td>
+<td><img src="https://github.com/ahishakiyeyv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahishakiyeyv/PlannApp"><b>ahishakiyeyv/PlannApp</b></a><br><sub>This is a static flutter app that helps student to See today’s classes, View weekly schedule, See assignment list, View…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Dart</td>
@@ -662,35 +660,35 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/Alimasi-severin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alimasi-severin/Alimasi-severin"><b>Alimasi-severin/Alimasi-severin</b></a></td>
+<td><img src="https://github.com/Alimasi-severin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alimasi-severin/Alimasi-severin"><b>Alimasi-severin/Alimasi-severin</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/amazedarc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amazedarc/tgms"><b>amazedarc/tgms</b></a></td>
+<td><img src="https://github.com/amazedarc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amazedarc/tgms"><b>amazedarc/tgms</b></a><br><sub>Tour-Guide management system Restful API</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/AngeFlower.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngeFlower/gestion-enseignants"><b>AngeFlower/gestion-enseignants</b></a></td>
+<td><img src="https://github.com/AngeFlower.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngeFlower/gestion-enseignants"><b>AngeFlower/gestion-enseignants</b></a><br><sub>C#,ASP.net</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/aouss01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aouss01/vantrosa-demo"><b>aouss01/vantrosa-demo</b></a></td>
+<td><img src="https://github.com/aouss01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aouss01/vantrosa-demo"><b>aouss01/vantrosa-demo</b></a><br><sub>Sample projects and demo code showcasing VANTROSA architecture and design principles.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/Arnauld-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arnauld-dev/TaskLaravel"><b>Arnauld-dev/TaskLaravel</b></a></td>
+<td><img src="https://github.com/Arnauld-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arnauld-dev/TaskLaravel"><b>Arnauld-dev/TaskLaravel</b></a><br><sub>laravel skills my mind</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Blade</td>
@@ -711,14 +709,14 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/bemuc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bemuc/gestion"><b>bemuc/gestion</b></a></td>
+<td><img src="https://github.com/bemuc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bemuc/gestion"><b>bemuc/gestion</b></a><br><sub>internship app</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Ber30M.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ber30M/Hogi-academy"><b>Ber30M/Hogi-academy</b></a></td>
+<td><img src="https://github.com/Ber30M.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ber30M/Hogi-academy"><b>Ber30M/Hogi-academy</b></a><br><sub>Hogi&#64;FirstProject</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,7 +730,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 149 attributed candidates are tracked.
-- 25 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

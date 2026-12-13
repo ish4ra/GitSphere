@@ -151,19 +151,19 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Johno78"><img src="https://avatars.githubusercontent.com/u/305750201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johno78"><b>Gellings</b></a><br><sub>&#64;Johno78 · 0 followers</sub></td>
-<td align="right"><b>241</b></td>
-<td align="right">180</td>
+<td><a href="https://github.com/umicom-foundation"><img src="https://avatars.githubusercontent.com/u/97194982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umicom-foundation"><b>Umicom Foundation</b></a><br><sub>&#64;umicom-foundation · 67 followers</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">236</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/umicom-foundation"><img src="https://avatars.githubusercontent.com/u/97194982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umicom-foundation"><b>Umicom Foundation</b></a><br><sub>&#64;umicom-foundation · 67 followers</sub></td>
-<td align="right"><b>240</b></td>
-<td align="right">236</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Johno78"><img src="https://avatars.githubusercontent.com/u/305750201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johno78"><b>Gellings</b></a><br><sub>&#64;Johno78 · 0 followers</sub></td>
+<td align="right"><b>233</b></td>
+<td align="right">205</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -179,8 +179,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/jonnyirwin"><img src="https://avatars.githubusercontent.com/u/1726324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonnyirwin"><b>Jonny Irwin</b></a><br><sub>&#64;jonnyirwin · 7 followers</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">217</td>
+<td align="right"><b>221</b></td>
+<td align="right">212</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -888,7 +888,7 @@
 - **Measured:** 170 of 362 discovered developers (192 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 15 of 39 in round 1.
+- **Location discovery:** term 18 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

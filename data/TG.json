@@ -5,7 +5,7 @@
 "country": {"code":"TG","name":"Togo","slug":"togo"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":37,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":147,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":37,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNjM1MTk0MjI=","name":"is-Engine","nameWithOwner":"Is-Daouda/is-Engine","url":"https://github.com/Is-Daouda/is-Engine","description":"C++, SDL 2 and SFML game engine that allows to create games on Nintendo Switch, Web (HTML 5), Mobile and PC.","stars":236,"forks":22,"primaryLanguage":"C","license":{"spdxId":"Zlib"},"createdAt":"2018-12-29T15:01:27Z","pushedAt":"2026-09-14T16:48:45Z","archived":false,"owner":{"login":"Is-Daouda","name":"Is Daouda","type":"User","url":"https://github.com/Is-Daouda","location":"Lomé","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"R_kgDOJORo8w","name":"godot-third-person-camera","nameWithOwner":"JeanKouss/godot-third-person-camera","url":"https://github.com/JeanKouss/godot-third-person-camera","description":"A Third Person Camera for Godot Engine","stars":186,"forks":10,"primaryLanguage":"GDScript","license":{"spdxId":"MIT"},"createdAt":"2023-03-25T20:15:51Z","pushedAt":"2025-12-15T22:17:27Z","archived":false,"owner":{"login":"JeanKouss","name":"Ekoé Jean","type":"User","url":"https://github.com/JeanKouss","location":"Lomé,Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-10"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDORFtpAA","name":"mysql-realtime-server","nameWithOwner":"Andtit4/mysql-realtime-server","url":"https://github.com/Andtit4/mysql-realtime-server","description":null,"stars":3,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2026-01-31T19:09:36Z","pushedAt":"2026-02-02T15:27:08Z","archived":false,"owner":{"login":"Andtit4","name":"Roi_CodeUr","type":"User","url":"https://github.com/Andtit4","location":"Lomé, Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOHvaHUA","name":"SIMPLE-IMAGE-SHOWER","nameWithOwner":"arnaudskovich/SIMPLE-IMAGE-SHOWER","url":"https://github.com/arnaudskovich/SIMPLE-IMAGE-SHOWER","description":null,"stars":3,"forks":0,"primaryLanguage":"CSS","license":{"spdxId":"GPL-3.0"},"createdAt":"2022-07-30T09:25:56Z","pushedAt":"2022-08-07T11:11:05Z","archived":false,"owner":{"login":"arnaudskovich","name":"Houéssou Arnaud HOUNSINOU","type":"User","url":"https://github.com/arnaudskovich","location":"Lomé, Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "bcac26c5c314d113",
-"updatedAt": "2026-12-13T06:38:55.169Z",
+"contentHash": "8945f56c4f1683ac",
+"updatedAt": "2026-12-13T07:22:06.545Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T06:38:55.169Z"
+"generatedAt": "2026-12-13T07:22:06.545Z"
 }

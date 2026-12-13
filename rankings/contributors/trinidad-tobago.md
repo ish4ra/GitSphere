@@ -34,21 +34,21 @@
 </tr>
 <tr>
 <td align="right">2</td>
+<td><a href="https://github.com/triniwiz"><img src="https://avatars.githubusercontent.com/u/6695919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/triniwiz"><b>Osei Fortune</b></a><br><sub>&#64;triniwiz · 223 followers</sub></td>
+<td align="right"><b>3,186</b></td>
+<td align="right">2,557</td>
+<td align="right">553</td>
+<td align="right">38</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">3</td>
 <td><a href="https://github.com/rezarajan"><img src="https://avatars.githubusercontent.com/u/28660160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rezarajan"><b>Reza Rajan</b></a><br><sub>&#64;rezarajan · 13 followers</sub></td>
 <td align="right"><b>2,909</b></td>
 <td align="right">2,311</td>
 <td align="right">148</td>
 <td align="right">0</td>
 <td align="right">436</td>
-</tr>
-<tr>
-<td align="right">3</td>
-<td><a href="https://github.com/triniwiz"><img src="https://avatars.githubusercontent.com/u/6695919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/triniwiz"><b>Osei Fortune</b></a><br><sub>&#64;triniwiz · 223 followers</sub></td>
-<td align="right"><b>2,458</b></td>
-<td align="right">1,972</td>
-<td align="right">411</td>
-<td align="right">39</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -287,8 +287,8 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/inket"><img src="https://avatars.githubusercontent.com/u/679224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inket"><b>Mahdi Bchatnia</b></a><br><sub>&#64;inket · 341 followers</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">103</td>
+<td align="right"><b>124</b></td>
+<td align="right">104</td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -331,7 +331,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/Trasmonaut"><img src="https://avatars.githubusercontent.com/u/123189486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trasmonaut"><b>Trasmonaut</b></a><br><sub>&#64;Trasmonaut · 11 followers</sub></td>
+<td><a href="https://github.com/Trasmonaut"><img src="https://avatars.githubusercontent.com/u/123189486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trasmonaut"><b>Trasmonaut</b></a><br><sub>&#64;Trasmonaut · 10 followers</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">92</td>
 <td align="right">2</td>

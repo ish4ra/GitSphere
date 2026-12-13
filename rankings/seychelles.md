@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/SC.json">JSON</a> |
 
-> **Not yet re-verified.** 81 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 72 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -137,77 +137,77 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><img src="https://github.com/imprezahost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imprezahost/stealth-vps"><b>imprezahost/stealth-vps</b></a><br><sub>China-ready privacy VPS toolkit (VLESS-Reality + Hysteria2 + 3X-UI) — MIT-licensed Ansible role, cloud-init, Terraform…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/SeychellesDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeychellesDev/country-database-redux"><b>SeychellesDev/country-database-redux</b></a><br><sub>a database of countries</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/Attica-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Attica-oss/dax-rust"><b>Attica-oss/dax-rust</b></a><br><sub>Parse DAX in rust basic implementation</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/Red-Pill-Dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Red-Pill-Dev/chim-chain"><b>Red-Pill-Dev/chim-chain</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/Azahir21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azahir21/go-backend-boilerplate"><b>Azahir21/go-backend-boilerplate</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><img src="https://github.com/Cointopay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cointopay/Wordpress-WooCommerce"><b>Cointopay/Wordpress-WooCommerce</b></a></td>
+<td align="right">22</td>
+<td><img src="https://github.com/Cointopay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cointopay/Wordpress-WooCommerce"><b>Cointopay/Wordpress-WooCommerce</b></a><br><sub>Crypto currency payment plugin for Wordpress Woo Commerce plugin</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/libertylance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libertylance/Solidity-Contracts"><b>libertylance/Solidity-Contracts</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">23</td>
-<td><img src="https://github.com/imprezahost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imprezahost/stealth-vps"><b>imprezahost/stealth-vps</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">24</td>
-<td><img src="https://github.com/wajidahmad89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wajidahmad89/raspberry_pi-face_recognition-and-chatbot"><b>wajidahmad89/raspberry&#95;pi-face&#95;recognition-and-chatbot</b></a></td>
+<td><img src="https://github.com/wajidahmad89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wajidahmad89/raspberry_pi-face_recognition-and-chatbot"><b>wajidahmad89/raspberry&#95;pi-face&#95;recognition-and-chatbot</b></a><br><sub>face recognition + python chatbot</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/eoea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eoea/dotfiles"><b>eoea/dotfiles</b></a></td>
+<td><img src="https://github.com/eoea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eoea/dotfiles"><b>eoea/dotfiles</b></a><br><sub>&#91;DEPRECATED&#93; My dotfiles.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/opensequencer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opensequencer/sequencer"><b>opensequencer/sequencer</b></a></td>
+<td><img src="https://github.com/opensequencer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opensequencer/sequencer"><b>opensequencer/sequencer</b></a><br><sub>Sequencer library built on braft</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/PandaVPN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PandaVPN/PandaVPN"><b>PandaVPN/PandaVPN</b></a></td>
+<td><img src="https://github.com/PandaVPN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PandaVPN/PandaVPN"><b>PandaVPN/PandaVPN</b></a><br><sub>PandaVPN: A fast, private, and secure VPN service available worldwide. Please note, it is not supported for use in Main…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 81 entries were carried over from the previous dataset and are pending revalidation.
+- 72 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 22 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -179,7 +179,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/byteab"><img src="https://avatars.githubusercontent.com/u/46188784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/byteab"><b>Ehsan sarshar</b></a><br><sub>&#64;byteab</sub></td>
 <td align="right"><b>108</b></td>
-<td align="right">131</td>
+<td align="right">132</td>
 <td><sub>Muscat Oman</sub></td>
 </tr>
 <tr>
@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/xZAYEDx"><img src="https://avatars.githubusercontent.com/u/46198029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xZAYEDx"><b>ZAYED AL-GAWI</b></a><br><sub>&#64;xZAYEDx</sub></td>
-<td align="right"><b>103</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">19</td>
 <td><sub>Muscat,Oman</sub></td>
 </tr>
@@ -515,7 +515,7 @@
 <td align="right">71</td>
 <td><a href="https://github.com/Dippp10-ally"><img src="https://avatars.githubusercontent.com/u/276020288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dippp10-ally"><b>DIPIKA VAMAN KANTAPPA POOJARI</b></a><br><sub>&#64;Dippp10-ally</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">18,593</td>
+<td align="right">18,675</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>

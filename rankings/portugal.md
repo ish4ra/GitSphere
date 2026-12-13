@@ -591,7 +591,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/dvgodoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvgodoy/dl-visuals"><b>dvgodoy/dl-visuals</b></a><br><sub>Over 200 figures and diagrams of the most popular deep learning architectures and layers FREE TO USE in your blog posts…</sub></td>
-<td align="right"><b>1,567</b></td>
+<td align="right"><b>1,566</b></td>
 <td align="right">130</td>
 <td>—</td>
 </tr>
@@ -641,7 +641,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/dvgodoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvgodoy/PyTorchStepByStep"><b>dvgodoy/PyTorchStepByStep</b></a><br><sub>Official repository of my book: &quot;Deep Learning with PyTorch Step-by-Step: A Beginner&#39;s Guide&quot;</sub></td>
 <td align="right"><b>1,506</b></td>
-<td align="right">522</td>
+<td align="right">523</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,358 stars; 150 attributed candidates are tracked.
-- 117 multi-repository owners are queued for expansion.
+- 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **564** | 06 Dec 2026 | <a href="../../data/developers/NI.json">JSON</a> |
+| 🟡 Provisional | **565** | 06 Dec 2026 | <a href="../../data/developers/NI.json">JSON</a> |
 
 </div>
 
@@ -3922,48 +3922,55 @@
 </tr>
 <tr>
 <td align="right">558</td>
+<td><a href="https://github.com/chuchosanches207-hash"><img src="https://avatars.githubusercontent.com/u/342311244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chuchosanches207-hash"><b>Jexon Amador</b></a><br><sub>&#64;chuchosanches207-hash</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Nueva Guinea/Nicaragua</sub></td>
+</tr>
+<tr>
+<td align="right">559</td>
 <td><a href="https://github.com/DeanDominikCunningham"><img src="https://avatars.githubusercontent.com/u/198497029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeanDominikCunningham"><b>Dominik-Cunningham</b></a><br><sub>&#64;DeanDominikCunningham</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">559</td>
+<td align="right">560</td>
 <td><a href="https://github.com/EnderGB"><img src="https://avatars.githubusercontent.com/u/142290429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EnderGB"><b>Ender</b></a><br><sub>&#64;EnderGB</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">560</td>
+<td align="right">561</td>
 <td><a href="https://github.com/ioonit"><img src="https://avatars.githubusercontent.com/u/215758164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ioonit"><b>IOON-Solution</b></a><br><sub>&#64;ioonit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Managua/Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">561</td>
+<td align="right">562</td>
 <td><a href="https://github.com/jlshadowsking001-blip"><img src="https://avatars.githubusercontent.com/u/236246974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlshadowsking001-blip"><b>Leonidas Martinez</b></a><br><sub>&#64;jlshadowsking001-blip</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">562</td>
+<td align="right">563</td>
 <td><a href="https://github.com/Maria1Sarria"><img src="https://avatars.githubusercontent.com/u/1426738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maria1Sarria"><b>marisa</b></a><br><sub>&#64;Maria1Sarria</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">563</td>
+<td align="right">564</td>
 <td><a href="https://github.com/vmedina2014"><img src="https://avatars.githubusercontent.com/u/195966159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vmedina2014"><b>Valeria Medina</b></a><br><sub>&#64;vmedina2014</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>León - Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">564</td>
+<td align="right">565</td>
 <td><a href="https://github.com/Rudolf-UAM"><img src="https://avatars.githubusercontent.com/u/211569358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rudolf-UAM"><b>Rodolfo A. Collado</b></a><br><sub>&#64;Rudolf-UAM</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -3977,7 +3984,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 564 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 565 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

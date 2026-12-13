@@ -511,15 +511,6 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/TadeoBennett"><img src="https://avatars.githubusercontent.com/u/86265627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TadeoBennett"><b>TheTechieINTJ</b></a><br><sub>&#64;TadeoBennett · 21 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/jorgenordonez"><img src="https://avatars.githubusercontent.com/u/85005637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgenordonez"><b>Jorgen Ordonez</b></a><br><sub>&#64;jorgenordonez · 1 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
@@ -528,7 +519,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/myrr2k4"><img src="https://avatars.githubusercontent.com/u/2035757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/myrr2k4"><b>Musatov Roman</b></a><br><sub>&#64;myrr2k4 · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
@@ -537,7 +528,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/azielKu"><img src="https://avatars.githubusercontent.com/u/25937112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azielKu"><b>Aziel&#95;ku</b></a><br><sub>&#64;azielKu · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
@@ -546,7 +537,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/TheBlippo"><img src="https://avatars.githubusercontent.com/u/272056856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheBlippo"><b>Blippo Blippster</b></a><br><sub>&#64;TheBlippo · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
@@ -555,7 +546,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/jaesonnn"><img src="https://avatars.githubusercontent.com/u/73304756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaesonnn"><b>Floyd Ack</b></a><br><sub>&#64;jaesonnn · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
@@ -564,7 +555,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/GuilioM"><img src="https://avatars.githubusercontent.com/u/18596451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GuilioM"><b>Guilio Marin</b></a><br><sub>&#64;GuilioM · 9 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
@@ -573,7 +564,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/carlossit"><img src="https://avatars.githubusercontent.com/u/213656196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlossit"><b>Carlos Monterrosa</b></a><br><sub>&#64;carlossit · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
@@ -582,7 +573,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/sierrab1989"><img src="https://avatars.githubusercontent.com/u/21270779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sierrab1989"><b>Byron Amado Sierra</b></a><br><sub>&#64;sierrab1989 · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
@@ -591,7 +582,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/OtakuReaper"><img src="https://avatars.githubusercontent.com/u/48306541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OtakuReaper"><b>Michael Gomez</b></a><br><sub>&#64;OtakuReaper · 0 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
@@ -600,7 +591,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/cawich"><img src="https://avatars.githubusercontent.com/u/5796636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cawich"><b>France</b></a><br><sub>&#64;cawich · 2 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
@@ -609,7 +600,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/extjsdev"><img src="https://avatars.githubusercontent.com/u/4942067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/extjsdev"><b>EXT JS LIB</b></a><br><sub>&#64;extjsdev · 23 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
@@ -618,7 +609,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/amirihoare"><img src="https://avatars.githubusercontent.com/u/205456600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirihoare"><b>Amiri Hoare</b></a><br><sub>&#64;amirihoare · 3 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
@@ -627,10 +618,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/JavDevvv"><img src="https://avatars.githubusercontent.com/u/153046311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JavDevvv"><b>Javier Keme</b></a><br><sub>&#64;JavDevvv · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/TadeoBennett"><img src="https://avatars.githubusercontent.com/u/86265627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TadeoBennett"><b>TheTechieINTJ</b></a><br><sub>&#64;TadeoBennett · 22 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

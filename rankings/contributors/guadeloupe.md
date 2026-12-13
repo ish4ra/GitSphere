@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/liobrasil"><img src="https://avatars.githubusercontent.com/u/86023228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liobrasil"><b>Lionel LIMOL</b></a><br><sub>&#64;liobrasil · 75 followers</sub></td>
+<td><a href="https://github.com/liobrasil"><img src="https://avatars.githubusercontent.com/u/86023228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liobrasil"><b>Lionel LIMOL</b></a><br><sub>&#64;liobrasil · 74 followers</sub></td>
 <td align="right"><b>572</b></td>
 <td align="right">349</td>
 <td align="right">120</td>
@@ -304,15 +304,6 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/ntxsay"><img src="https://avatars.githubusercontent.com/u/39699697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntxsay"><b>Loïc Bastaraud</b></a><br><sub>&#64;ntxsay · 1 followers</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">22</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/khalil-tabbal"><img src="https://avatars.githubusercontent.com/u/417641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalil-tabbal"><b>Khalil TABBAL</b></a><br><sub>&#64;khalil-tabbal · 38 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">21</td>
@@ -321,7 +312,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/MrSKONK"><img src="https://avatars.githubusercontent.com/u/188411028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrSKONK"><b>Nathan CHAMPAGNE</b></a><br><sub>&#64;MrSKONK · 0 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">15</td>
@@ -330,13 +321,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Rangassamy"><img src="https://avatars.githubusercontent.com/u/162192480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rangassamy"><b>Rangassamy</b></a><br><sub>&#64;Rangassamy · 1 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">21</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/ntxsay"><img src="https://avatars.githubusercontent.com/u/39699697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntxsay"><b>Loïc Bastaraud</b></a><br><sub>&#64;ntxsay · 1 followers</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -654,7 +654,7 @@
 - **Measured:** 172 of 271 discovered developers (99 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 20 of 25 in round 1.
+- **Location discovery:** term 23 of 25 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

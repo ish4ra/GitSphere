@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/TJ.json">JSON</a> |
 
-> **Not yet re-verified.** 9 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -613,14 +611,14 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/pulatov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pulatov/ajax_codeigniter"><b>pulatov/ajax&#95;codeigniter</b></a></td>
+<td><img src="https://github.com/pulatov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pulatov/ajax_codeigniter"><b>pulatov/ajax&#95;codeigniter</b></a><br><sub>Ajax library for codeigniter</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/tr34x0r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tr34x0r/nt_framework"><b>tr34x0r/nt&#95;framework</b></a></td>
+<td><img src="https://github.com/tr34x0r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tr34x0r/nt_framework"><b>tr34x0r/nt&#95;framework</b></a><br><sub>Simple Network Testing framework</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>Python</td>
@@ -648,7 +646,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/brimmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brimmann/sketchycodeglyn"><b>brimmann/sketchycodeglyn</b></a></td>
+<td><img src="https://github.com/brimmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brimmann/sketchycodeglyn"><b>brimmann/sketchycodeglyn</b></a><br><sub>Save time and money by using this UI component library.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Vue</td>
@@ -662,66 +660,66 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/Isozoda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Isozoda/Isozoda"><b>Isozoda/Isozoda</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><img src="https://github.com/shakhzodniyozov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shakhzodniyozov/Tatargram"><b>shakhzodniyozov/Tatargram</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/AbduvokhidovRustamzhon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbduvokhidovRustamzhon/nps"><b>AbduvokhidovRustamzhon/nps</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
+<td align="right">94</td>
+<td><img src="https://github.com/afliyum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afliyum/afliyum"><b>afliyum/afliyum</b></a><br><sub>About Me</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">95</td>
-<td><img src="https://github.com/afliyum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afliyum/afliyum"><b>afliyum/afliyum</b></a></td>
+<td><img src="https://github.com/afniyum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afniyum/React-Project-01"><b>afniyum/React-Project-01</b></a><br><sub>Installing React / And About React</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/afniyum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afniyum/React-Project-01"><b>afniyum/React-Project-01</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/anvarjonhakimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarjonhakimov/English-Russian-vocabulary--front-end"><b>anvarjonhakimov/English-Russian-vocabulary--front-end</b></a></td>
+<td><img src="https://github.com/anvarjonhakimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarjonhakimov/English-Russian-vocabulary--front-end"><b>anvarjonhakimov/English-Russian-vocabulary--front-end</b></a><br><sub>The front-end side of English-Russian vocabulary</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/bahodurnazarov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bahodurnazarov/activity"><b>bahodurnazarov/activity</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/BahodurTursunov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BahodurTursunov/Csharp"><b>BahodurTursunov/Csharp</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/bekov0004.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekov0004/Muna"><b>bekov0004/Muna</b></a><br><sub>A Dynamic Island for GNOME Shell: music, calendar, clipboard, file tray and more in one capsule.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/chillakhon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chillakhon/lara_admin"><b>chillakhon/lara&#95;admin</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -731,8 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2 stars; 149 attributed candidates are tracked.
-- 9 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 2 stars; 146 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 97 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -286,15 +286,6 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/mrxdking"><img src="https://avatars.githubusercontent.com/u/206045384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrxdking"><b>Malvin King</b></a><br><sub>&#64;mrxdking · 257 followers</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">183</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/innotauzeni"><img src="https://avatars.githubusercontent.com/u/195961397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innotauzeni"><b>Innocent Tauzeni</b></a><br><sub>&#64;innotauzeni · 3 followers</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">119</td>
@@ -303,7 +294,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/98Devops"><img src="https://avatars.githubusercontent.com/u/146179856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/98Devops"><b>Tafara Rugara</b></a><br><sub>&#64;98Devops · 0 followers</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">152</td>
@@ -312,7 +303,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/nelsonnzou-crypt"><img src="https://avatars.githubusercontent.com/u/259183177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nelsonnzou-crypt"><b>Tapiwanashe Nelson Nzou</b></a><br><sub>&#64;nelsonnzou-crypt · 594 followers</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">113</td>
@@ -321,11 +312,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/ryanmusuka"><img src="https://avatars.githubusercontent.com/u/242240646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryanmusuka"><b>Ryan Musuka</b></a><br><sub>&#64;ryanmusuka · 0 followers</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">145</td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/mrxdking"><img src="https://avatars.githubusercontent.com/u/206045384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrxdking"><b>Malvin King</b></a><br><sub>&#64;mrxdking · 257 followers</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">128</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

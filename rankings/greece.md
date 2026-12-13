@@ -611,115 +611,115 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/ps5-mvfg"><b>Swordpdf/ps5-mvfg</b></a><br><sub>Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu</sub></td>
+<td align="right"><b>771</b></td>
+<td align="right">71</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/GeopJr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeopJr/Tuba"><b>GeopJr/Tuba</b></a><br><sub>Browse the Fediverse</sub></td>
 <td align="right"><b>767</b></td>
 <td align="right">74</td>
 <td>Vala</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/z4p5a9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/z4p5a9/blamer.nvim"><b>z4p5a9/blamer.nvim</b></a><br><sub>A git blame plugin for neovim inspired by VS Code&#39;s GitLens plugin</sub></td>
 <td align="right"><b>764</b></td>
 <td align="right">39</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/rewindui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rewindui/rewindui"><b>rewindui/rewindui</b></a><br><sub>A React component library for building modern web applications using Tailwind CSS.</sub></td>
 <td align="right"><b>761</b></td>
 <td align="right">41</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/d3vilh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d3vilh/openvpn-ui"><b>d3vilh/openvpn-ui</b></a><br><sub>Web User Interface for OpenVPN</sub></td>
 <td align="right"><b>758</b></td>
 <td align="right">167</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Lovely-Sim-Racing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lovely-Sim-Racing/lovely-dashboard"><b>Lovely-Sim-Racing/lovely-dashboard</b></a><br><sub>A multifunctional feature packed SimHub Dashboard (DDU) and a matching Stream Overlay.</sub></td>
 <td align="right"><b>757</b></td>
 <td align="right">52</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Ilias1988.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ilias1988/Hacking-Cheatsheets"><b>Ilias1988/Hacking-Cheatsheets</b></a><br><sub>A comprehensive collection of penetration testing cheatsheets, guides, and tools.</sub></td>
 <td align="right"><b>751</b></td>
 <td align="right">101</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/malwarepad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malwarepad/cavOS"><b>malwarepad/cavOS</b></a><br><sub>💾 Amd64 operating system in C. Trying to make a full OS, with a simple and readable codebase!</sub></td>
 <td align="right"><b>739</b></td>
 <td align="right">53</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/abatsakidis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abatsakidis/PDFDeSecure"><b>abatsakidis/PDFDeSecure</b></a><br><sub>An easy-to-use PDF Unlocker. Remove copy-protection from PDF files.</sub></td>
 <td align="right"><b>730</b></td>
 <td align="right">68</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/k4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4m4/onioff"><b>k4m4/onioff</b></a><br><sub>🌰 An onion url inspector for inspecting deep web links.</sub></td>
 <td align="right"><b>727</b></td>
 <td align="right">130</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/AmmarkoV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmmarkoV/SAM3DBody-cpp"><b>AmmarkoV/SAM3DBody-cpp</b></a><br><sub>Real-time 3D full-body reconstruction from a single camera, Multiperson BVH output, Pure C++ runtime, ONNX + ggml, 70-j…</sub></td>
 <td align="right"><b>727</b></td>
 <td align="right">102</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/OFFTKP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OFFTKP/felix86"><b>OFFTKP/felix86</b></a><br><sub>Run x86 and x86-64 games on RISC‑V Linux</sub></td>
 <td align="right"><b>723</b></td>
 <td align="right">39</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/iris-contrib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iris-contrib/examples"><b>iris-contrib/examples</b></a><br><sub>This repository contains small and practical examples for the Iris Web Framework.</sub></td>
 <td align="right"><b>712</b></td>
 <td align="right">169</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/3ct0s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3ct0s/dystopia-c2"><b>3ct0s/dystopia-c2</b></a><br><sub>Windows Remote Administration Tool that uses Discord, Telegram and GitHub as C2s</sub></td>
 <td align="right"><b>705</b></td>
 <td align="right">159</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/orfeasel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orfeasel/UE4-Cpp-Tutorials"><b>orfeasel/UE4-Cpp-Tutorials</b></a><br><sub>This repository contains all the code I&#39;ve written in my website tutorials regarding the implementation of Game Systems…</sub></td>
 <td align="right"><b>702</b></td>
 <td align="right">200</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/klipitkas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klipitkas/tunnl.gg"><b>klipitkas/tunnl.gg</b></a><br><sub>A minimal SSH tunneling service. Expose your local apps to the internet with a single command.</sub></td>
-<td align="right"><b>696</b></td>
+<td align="right"><b>697</b></td>
 <td align="right">52</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/makdosx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/makdosx/mip22"><b>makdosx/mip22</b></a><br><sub>:computer: :iphone: mip22 is a advanced phishing tool</sub></td>
-<td align="right"><b>695</b></td>
-<td align="right">141</td>
-<td>Shell</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 695 stars; 150 attributed candidates are tracked.
-- 129 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 697 stars; 150 attributed candidates are tracked.
+- 122 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

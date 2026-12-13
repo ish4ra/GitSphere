@@ -61,15 +61,6 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/ritchiemwewa"><img src="https://avatars.githubusercontent.com/u/74001397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritchiemwewa"><b>Ritchie Mwewa</b></a><br><sub>&#64;ritchiemwewa · 311 followers</sub></td>
-<td align="right"><b>865</b></td>
-<td align="right">812</td>
-<td align="right">38</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/214Toto"><img src="https://avatars.githubusercontent.com/u/162275277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/214Toto"><b>ToToZ Collection</b></a><br><sub>&#64;214Toto · 1 followers</sub></td>
 <td align="right"><b>850</b></td>
 <td align="right">837</td>
@@ -78,13 +69,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><a href="https://github.com/Isaac-Zimba-J"><img src="https://avatars.githubusercontent.com/u/74758329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Isaac-Zimba-J"><b>Isaac J Zimba</b></a><br><sub>&#64;Isaac-Zimba-J · 62 followers</sub></td>
 <td align="right"><b>787</b></td>
 <td align="right">647</td>
 <td align="right">128</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/ritchiemwewa"><img src="https://avatars.githubusercontent.com/u/74001397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritchiemwewa"><b>Ritchie Mwewa</b></a><br><sub>&#64;ritchiemwewa · 311 followers</sub></td>
+<td align="right"><b>786</b></td>
+<td align="right">735</td>
+<td align="right">36</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">8</td>

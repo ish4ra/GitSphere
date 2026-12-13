@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **146** | 24 Nov 2026 | <a href="../../data/contributors/BA.json">JSON</a> |
+| 🟡 Provisional | **146** | 25 Nov 2026 | <a href="../../data/contributors/BA.json">JSON</a> |
 
 </div>
 
@@ -215,8 +215,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/berbicanes"><img src="https://avatars.githubusercontent.com/u/259765224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berbicanes"><b>Anes Berbic</b></a><br><sub>&#64;berbicanes · 35 followers</sub></td>
-<td align="right"><b>536</b></td>
-<td align="right">520</td>
+<td align="right"><b>535</b></td>
+<td align="right">519</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1344,7 +1344,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 644 discovered developers (459 awaiting measurement).
+- **Measured:** 185 of 645 discovered developers (460 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 123 in round 1.

@@ -160,12 +160,12 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/salmanmkc"><img src="https://avatars.githubusercontent.com/u/32169182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salmanmkc"><b>Salman Muin Kayser Chishti</b></a><br><sub>&#64;salmanmkc · 736 followers</sub></td>
-<td align="right"><b>5,550</b></td>
-<td align="right">3,610</td>
-<td align="right">1,459</td>
-<td align="right">345</td>
-<td align="right">73</td>
+<td><a href="https://github.com/salmanmkc"><img src="https://avatars.githubusercontent.com/u/32169182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salmanmkc"><b>Salman Muin Kayser Chishti</b></a><br><sub>&#64;salmanmkc · 740 followers</sub></td>
+<td align="right"><b>5,540</b></td>
+<td align="right">3,616</td>
+<td align="right">1,453</td>
+<td align="right">336</td>
+<td align="right">74</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -439,7 +439,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/chigwell"><img src="https://avatars.githubusercontent.com/u/36392751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chigwell"><b>Eugene Evstafev</b></a><br><sub>&#64;chigwell · 158 followers</sub></td>
+<td><a href="https://github.com/chigwell"><img src="https://avatars.githubusercontent.com/u/36392751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chigwell"><b>Eugene Evstafev</b></a><br><sub>&#64;chigwell · 157 followers</sub></td>
 <td align="right"><b>2,070</b></td>
 <td align="right">1,712</td>
 <td align="right">48</td>
@@ -727,7 +727,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/mr-r3b00t"><img src="https://avatars.githubusercontent.com/u/14963690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mr-r3b00t"><b>Daniel Card</b></a><br><sub>&#64;mr-r3b00t · 620 followers</sub></td>
+<td><a href="https://github.com/mr-r3b00t"><img src="https://avatars.githubusercontent.com/u/14963690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mr-r3b00t"><b>Daniel Card</b></a><br><sub>&#64;mr-r3b00t · 622 followers</sub></td>
 <td align="right"><b>712</b></td>
 <td align="right">645</td>
 <td align="right">0</td>
@@ -988,7 +988,7 @@
 </tr>
 <tr>
 <td align="right">108</td>
-<td><a href="https://github.com/auspicie"><img src="https://avatars.githubusercontent.com/u/58310538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/auspicie"><b>Bankole Samsudeen</b></a><br><sub>&#64;auspicie · 368 followers</sub></td>
+<td><a href="https://github.com/auspicie"><img src="https://avatars.githubusercontent.com/u/58310538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/auspicie"><b>Bankole Samsudeen</b></a><br><sub>&#64;auspicie · 372 followers</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">27</td>
 <td align="right">0</td>
@@ -1159,7 +1159,7 @@
 </tr>
 <tr>
 <td align="right">127</td>
-<td><a href="https://github.com/win11bot"><img src="https://avatars.githubusercontent.com/u/89425992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/win11bot"><b>Win11 in React Bot</b></a><br><sub>&#64;win11bot · 108 followers</sub></td>
+<td><a href="https://github.com/win11bot"><img src="https://avatars.githubusercontent.com/u/89425992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/win11bot"><b>Win11 in React Bot</b></a><br><sub>&#64;win11bot · 107 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1168,7 +1168,7 @@
 </tr>
 <tr>
 <td align="right">128</td>
-<td><a href="https://github.com/passy"><img src="https://avatars.githubusercontent.com/u/9906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/passy"><b>Pascal Hartig</b></a><br><sub>&#64;passy · 2,299 followers</sub></td>
+<td><a href="https://github.com/passy"><img src="https://avatars.githubusercontent.com/u/9906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/passy"><b>Pascal Hartig</b></a><br><sub>&#64;passy · 2,298 followers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">34</td>
 <td align="right">0</td>
@@ -1241,9 +1241,9 @@
 <tr>
 <td align="right">136</td>
 <td><a href="https://github.com/jstrachan"><img src="https://avatars.githubusercontent.com/u/30140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jstrachan"><b>James Strachan</b></a><br><sub>&#64;jstrachan · 880 followers</sub></td>
-<td align="right"><b>10</b></td>
+<td align="right"><b>6</b></td>
 <td align="right">0</td>
-<td align="right">9</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

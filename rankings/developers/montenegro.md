@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/kostafey"><img src="https://avatars.githubusercontent.com/u/1282079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kostafey"><b>kostafey</b></a><br><sub>&#64;kostafey</sub></td>
 <td align="right"><b>67</b></td>
-<td align="right">238</td>
+<td align="right">237</td>
 <td><sub>Podgorica, Montenegro</sub></td>
 </tr>
 <tr>

@@ -18,19 +18,19 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>24 Nov 2025</b> to <b>24 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/nazt"><img src="https://avatars.githubusercontent.com/u/89108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazt"><b>Nat</b></a><br><sub>&#64;nazt · 327 followers</sub></td>
-<td align="right"><b>21,031</b></td>
-<td align="right">13,176</td>
-<td align="right">5,157</td>
+<td><a href="https://github.com/nazt"><img src="https://avatars.githubusercontent.com/u/89108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazt"><b>Nat</b></a><br><sub>&#64;nazt · 328 followers</sub></td>
+<td align="right"><b>22,131</b></td>
+<td align="right">14,114</td>
+<td align="right">5,332</td>
 <td align="right">92</td>
-<td align="right">2,481</td>
+<td align="right">2,469</td>
 </tr>
 <tr>
 <td align="right">2</td>
@@ -448,15 +448,6 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/zkan"><img src="https://avatars.githubusercontent.com/u/704794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zkan"><b>Kan Ouivirach</b></a><br><sub>&#64;zkan · 492 followers</sub></td>
-<td align="right"><b>677</b></td>
-<td align="right">593</td>
-<td align="right">36</td>
-<td align="right">5</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/kidchenko"><img src="https://avatars.githubusercontent.com/u/5432753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kidchenko"><b>Jose Barbosa</b></a><br><sub>&#64;kidchenko · 112 followers</sub></td>
 <td align="right"><b>664</b></td>
 <td align="right">561</td>
@@ -465,7 +456,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/akkaraponph"><img src="https://avatars.githubusercontent.com/u/78582854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akkaraponph"><b>Akkarapon Phikulsri</b></a><br><sub>&#64;akkaraponph · 117 followers</sub></td>
 <td align="right"><b>649</b></td>
 <td align="right">567</td>
@@ -474,13 +465,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/teerasej"><img src="https://avatars.githubusercontent.com/u/85179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teerasej"><b>Teerasej Jiraphatchandej</b></a><br><sub>&#64;teerasej · 203 followers</sub></td>
 <td align="right"><b>648</b></td>
 <td align="right">573</td>
 <td align="right">17</td>
 <td align="right">2</td>
 <td align="right">12</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/zkan"><img src="https://avatars.githubusercontent.com/u/704794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zkan"><b>Kan Ouivirach</b></a><br><sub>&#64;zkan · 491 followers</sub></td>
+<td align="right"><b>624</b></td>
+<td align="right">539</td>
+<td align="right">37</td>
+<td align="right">5</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -1087,7 +1087,7 @@
 </tr>
 <tr>
 <td align="right">119</td>
-<td><a href="https://github.com/Phonbopit"><img src="https://avatars.githubusercontent.com/u/1855019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phonbopit"><b>Chai Phonbopit</b></a><br><sub>&#64;Phonbopit · 479 followers</sub></td>
+<td><a href="https://github.com/Phonbopit"><img src="https://avatars.githubusercontent.com/u/1855019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phonbopit"><b>Chai Phonbopit</b></a><br><sub>&#64;Phonbopit · 480 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">15</td>
 <td align="right">5</td>
@@ -1290,7 +1290,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 1,012 discovered developers (859 awaiting measurement).
+- **Measured:** 153 of 1,023 discovered developers (870 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

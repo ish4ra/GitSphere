@@ -2501,17 +2501,17 @@
 </tr>
 <tr>
 <td align="right">355</td>
+<td><a href="https://github.com/kairat-genius"><img src="https://avatars.githubusercontent.com/u/112894056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kairat-genius"><b>kairat</b></a><br><sub>&#64;kairat-genius</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">26</td>
+<td><sub>Kyrgyzstan</sub></td>
+</tr>
+<tr>
+<td align="right">356</td>
 <td><a href="https://github.com/alexcustos"><img src="https://avatars.githubusercontent.com/u/6049175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexcustos"><b>Aleksandr Borisenko</b></a><br><sub>&#64;alexcustos</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">25</td>
 <td><sub>Kyrgyzstan, Tokmok</sub></td>
-</tr>
-<tr>
-<td align="right">356</td>
-<td><a href="https://github.com/kairat-genius"><img src="https://avatars.githubusercontent.com/u/112894056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kairat-genius"><b>kairat</b></a><br><sub>&#64;kairat-genius</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">25</td>
-<td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
 <td align="right">357</td>

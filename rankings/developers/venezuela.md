@@ -53,7 +53,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/jestevez"><img src="https://avatars.githubusercontent.com/u/775669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jestevez"><b>Jose Luis Estevez</b></a><br><sub>&#64;jestevez</sub></td>
 <td align="right"><b>322</b></td>
-<td align="right">166</td>
+<td align="right">167</td>
 <td><sub>Caracas - Venezuela</sub></td>
 </tr>
 <tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/joakor89"><img src="https://avatars.githubusercontent.com/u/45221528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joakor89"><b>Joaco L.</b></a><br><sub>&#64;joakor89</sub></td>
-<td align="right"><b>285</b></td>
+<td align="right"><b>284</b></td>
 <td align="right">70</td>
 <td><sub>Caracas</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/danestves"><img src="https://avatars.githubusercontent.com/u/31737273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danestves"><b>Daniel Esteves</b></a><br><sub>&#64;danestves</sub></td>
 <td align="right"><b>264</b></td>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
@@ -366,17 +366,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/gesifred"><img src="https://avatars.githubusercontent.com/u/6007031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gesifred"><b>Wilfred V</b></a><br><sub>&#64;gesifred</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">32</td>
+<td><sub>Maracay</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/kevin-dev71"><img src="https://avatars.githubusercontent.com/u/39138605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevin-dev71"><b>Kevin Dev</b></a><br><sub>&#64;kevin-dev71</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">85</td>
 <td><sub>Valencia, Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/gesifred"><img src="https://avatars.githubusercontent.com/u/6007031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gesifred"><b>Wilfred V</b></a><br><sub>&#64;gesifred</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">32</td>
-<td><sub>Maracay</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>

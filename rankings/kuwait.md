@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/arabcoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arabcoders/ytptube"><b>arabcoders/ytptube</b></a><br><sub>Media downloader, automation, and library manager for yt-dlp.</sub></td>
-<td align="right"><b>1,077</b></td>
-<td align="right">41</td>
+<td align="right"><b>1,079</b></td>
+<td align="right">42</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -632,94 +632,94 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/aesmail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aesmail/ecto_flex"><b>aesmail/ecto&#95;flex</b></a><br><sub>A flexible way to query your schemas</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">0</td>
+<td>Elixir</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/JoinCODED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoinCODED/django_advanced_03"><b>JoinCODED/django&#95;advanced&#95;03</b></a><br><sub>Customizing Admin Page / Page Not Found (404)</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">37</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/khaledalhashem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khaledalhashem/squid"><b>khaledalhashem/squid</b></a><br><sub>Bash script to auto install Squid Proxy on both Centos &amp; Ubuntu</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">15</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/resize_s3_images"><b>obytes/resize&#95;s3&#95;images</b></a> <sub>archived</sub><br><sub>AWS Lambda function to resize AWS s3 bucket images on the fly</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/superset-image"><b>obytes/superset-image</b></a> <sub>archived</sub><br><sub>A customised superset image</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">14</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Mubder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mubder/kazma"><b>Mubder/kazma</b></a><br><sub>Open-source, self-hosted AI agent that remembers you &amp; asks before it acts. English &amp; Arabic as equals. Any model. Web,…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/ilukezippo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilukezippo/Windows-App-Updater"><b>ilukezippo/Windows-App-Updater</b></a><br><sub>Keep every installed app up to date, in one click. A free, modern front end for Microsoft’s winget: see which apps have…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/terraform-aws-cloudflare-argo-tunnel-access"><b>obytes/terraform-aws-cloudflare-argo-tunnel-access</b></a><br><sub>Terraform module to set up Argo Tunnels + Access (an alternative to a VPN).</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td>HCL</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
+<td><img src="https://github.com/arabcoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arabcoders/emby-ytdlp-info-reader-plugin"><b>arabcoders/emby-ytdlp-info-reader-plugin</b></a><br><sub>yt-dlp info reader plugin for emby</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/AlahmadiQ8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlahmadiQ8/wunderlist-utilities"><b>AlahmadiQ8/wunderlist-utilities</b></a> <sub>archived</sub><br><sub>A tiny web app that adds some utilities for &#91;Wunderlist&#93;(https://www.wunderlist.com/) such as parse a bulk of text data…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
+<td><img src="https://github.com/aesmail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aesmail/kaffy-demo"><b>aesmail/kaffy-demo</b></a><br><sub>A demo for kaffy</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">3</td>
+<td>Elixir</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/gatsby-i18n-example"><b>obytes/gatsby-i18n-example</b></a> <sub>archived</sub><br><sub>gatsby-i18n-example</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/terraform-aws-ecs-boomi"><b>obytes/terraform-aws-ecs-boomi</b></a> <sub>archived</sub><br><sub>Boomi molecule on AWS ECS</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">4</td>
-<td>HCL</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/terraform-aws-sumu"><b>obytes/terraform-aws-sumu</b></a> <sub>archived</sub><br><sub>Reusable and Pluggable Websocket Stack that can be hooked to any application to make it interactive and provide realtim…</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">2</td>
-<td>HCL</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/lambda-fast-api"><b>obytes/lambda-fast-api</b></a> <sub>archived</sub><br><sub>AWS Lambda Fast API starter application</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/beebeh-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beebeh-dev/Beebots-androidbot"><b>beebeh-dev/Beebots-androidbot</b></a><br><sub>BeeBot is an Android threat that abuses Accessibility permissions for full device control. It enables screen access, cr…</sub></td>
-<td align="right"><b>7</b></td>
+<td><img src="https://github.com/arabcoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arabcoders/plex-ytdlp-info-reader-agent"><b>arabcoders/plex-ytdlp-info-reader-agent</b></a><br><sub>A Plex plugin to reader yt-dlp info files.</sub></td>
+<td align="right"><b>9</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 9 stars; 150 attributed candidates are tracked.
+- 146 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

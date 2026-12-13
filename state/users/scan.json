@@ -5,23 +5,24 @@
 "cycle": 3,
 "cycleStartedAt": "2026-12-06T19:36:23.668Z",
 "queue": [
-  {"metric":[109,109],"created":["2017-05-04T09:48:12Z","2026-12-06T19:36:23Z"],"cursor":"Y3Vyc29yOjQwMA==","page":5,"retrieved":400,"attempts":0},
-  {"metric":[109,109],"created":["2007-10-01T00:00:00Z","2017-05-04T09:48:11Z"],"cursor":null,"page":1},
-  {"metric":[100,108],"created":null,"cursor":null,"page":1}
+  {"metric":[103,103],"created":["2017-05-04T09:48:12Z","2026-12-06T19:36:23Z"],"cursor":"Y3Vyc29yOjIwMA==","page":3,"retrieved":200,"attempts":0},
+  {"metric":[103,103],"created":["2007-10-01T00:00:00Z","2017-05-04T09:48:11Z"],"cursor":null,"page":1},
+  {"metric":[100,102],"created":null,"cursor":null,"page":1}
 ],
 "unresolved": [],
-"stats": {"pages":4887,"splits":673,"leaves":673,"nodes":455437,"cyclePages":1722,"cycleNodes":140533},
+"stats": {"pages":4994,"splits":686,"leaves":686,"nodes":465270,"cyclePages":1842,"cycleNodes":150366},
 "completedCycles": [
   {"cycle":1,"floor":100,"verifiedFloor":100,"startedAt":"2026-11-22T10:54:23.376Z","completedAt":"2026-11-28T20:20:11.922Z","pages":1918,"nodes":157350,"unresolved":0,"unresolvedPartitions":[]},
   {"cycle":2,"floor":100,"verifiedFloor":100,"startedAt":"2026-11-28T20:20:11.922Z","completedAt":"2026-12-06T19:36:23.668Z","pages":1920,"nodes":157554,"unresolved":0,"unresolvedPartitions":[]}
 ],
 "createdAt": "2026-11-22T10:54:23.376Z",
-"updatedAt": "2026-12-13T06:26:19.589Z",
+"updatedAt": "2026-12-13T07:08:18.856Z",
 "nextFloor": 100,
 "frontierLog": [
   {"at":"2026-12-13T04:16:25.630Z","requests":111,"cycle":3,"verifiedFloor":131,"advanced":true},
   {"at":"2026-12-13T04:58:53.025Z","requests":118,"cycle":3,"verifiedFloor":123,"advanced":true},
   {"at":"2026-12-13T05:42:47.888Z","requests":102,"cycle":3,"verifiedFloor":117,"advanced":true},
-  {"at":"2026-12-13T06:26:19.589Z","requests":114,"cycle":3,"verifiedFloor":110,"advanced":true}
+  {"at":"2026-12-13T06:26:19.589Z","requests":114,"cycle":3,"verifiedFloor":110,"advanced":true},
+  {"at":"2026-12-13T07:08:18.856Z","requests":120,"cycle":3,"verifiedFloor":104,"advanced":true}
 ]
 }

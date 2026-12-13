@@ -250,15 +250,6 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/AmaduKamara"><img src="https://avatars.githubusercontent.com/u/50941074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmaduKamara"><b>Amadu Kamara</b></a><br><sub>&#64;AmaduKamara · 111 followers</sub></td>
-<td align="right"><b>252</b></td>
-<td align="right">216</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/kode-magic"><img src="https://avatars.githubusercontent.com/u/81019317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kode-magic"><b>Mohamed James Kamara</b></a><br><sub>&#64;kode-magic · 4 followers</sub></td>
 <td align="right"><b>247</b></td>
 <td align="right">246</td>
@@ -267,7 +258,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/Hadesalive"><img src="https://avatars.githubusercontent.com/u/198830848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hadesalive"><b>Alpha Amadu Bah</b></a><br><sub>&#64;Hadesalive · 5 followers</sub></td>
 <td align="right"><b>238</b></td>
 <td align="right">221</td>
@@ -276,11 +267,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/SaiduDev"><img src="https://avatars.githubusercontent.com/u/191396136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaiduDev"><b>Saidu Mohamed Koroma</b></a><br><sub>&#64;SaiduDev · 4 followers</sub></td>
 <td align="right"><b>219</b></td>
 <td align="right">184</td>
 <td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/AmaduKamara"><img src="https://avatars.githubusercontent.com/u/50941074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmaduKamara"><b>Amadu Kamara</b></a><br><sub>&#64;AmaduKamara · 111 followers</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">174</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -430,7 +430,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/Macpernamcfarna"><img src="https://avatars.githubusercontent.com/u/175408018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Macpernamcfarna"><b>Macperna Mcfarna</b></a><br><sub>&#64;Macpernamcfarna · 31 followers</sub></td>
+<td><a href="https://github.com/Macpernamcfarna"><img src="https://avatars.githubusercontent.com/u/175408018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Macpernamcfarna"><b>Macperna Mcfarna</b></a><br><sub>&#64;Macpernamcfarna · 29 followers</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">117</td>
 <td align="right">2</td>

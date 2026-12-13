@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/burnt-exe"><img src="https://avatars.githubusercontent.com/u/126121348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burnt-exe"><b>Raydo M</b></a><br><sub>&#64;burnt-exe · 107 followers</sub></td>
+<td><a href="https://github.com/burnt-exe"><img src="https://avatars.githubusercontent.com/u/126121348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burnt-exe"><b>Raydo M</b></a><br><sub>&#64;burnt-exe · 108 followers</sub></td>
 <td align="right"><b>8,723</b></td>
 <td align="right">7,191</td>
 <td align="right">1,388</td>
@@ -197,11 +197,11 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/abhi18av"><img src="https://avatars.githubusercontent.com/u/12799326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abhi18av"><b>Abhinav Sharma</b></a><br><sub>&#64;abhi18av · 310 followers</sub></td>
-<td align="right"><b>1,743</b></td>
-<td align="right">1,582</td>
+<td align="right"><b>1,729</b></td>
+<td align="right">1,567</td>
 <td align="right">141</td>
-<td align="right">8</td>
 <td align="right">7</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -268,21 +268,21 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/jonathanbossenger"><img src="https://avatars.githubusercontent.com/u/180629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathanbossenger"><b>Jonathan Bossenger</b></a><br><sub>&#64;jonathanbossenger · 298 followers</sub></td>
-<td align="right"><b>1,284</b></td>
-<td align="right">896</td>
-<td align="right">61</td>
-<td align="right">51</td>
-<td align="right">223</td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/cobusgreyling"><img src="https://avatars.githubusercontent.com/u/7868717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cobusgreyling"><b>Cobus Greyling</b></a><br><sub>&#64;cobusgreyling · 536 followers</sub></td>
 <td align="right"><b>1,262</b></td>
 <td align="right">743</td>
 <td align="right">166</td>
 <td align="right">115</td>
 <td align="right">116</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/jonathanbossenger"><img src="https://avatars.githubusercontent.com/u/180629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathanbossenger"><b>Jonathan Bossenger</b></a><br><sub>&#64;jonathanbossenger · 298 followers</sub></td>
+<td align="right"><b>1,234</b></td>
+<td align="right">862</td>
+<td align="right">60</td>
+<td align="right">50</td>
+<td align="right">212</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -358,21 +358,21 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/tiaanduplessis"><img src="https://avatars.githubusercontent.com/u/18066992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiaanduplessis"><b>Tiaan</b></a><br><sub>&#64;tiaanduplessis · 289 followers</sub></td>
+<td align="right"><b>865</b></td>
+<td align="right">564</td>
+<td align="right">284</td>
+<td align="right">1</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/dannykopping"><img src="https://avatars.githubusercontent.com/u/373762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dannykopping"><b>Danny Kopping</b></a><br><sub>&#64;dannykopping · 105 followers</sub></td>
 <td align="right"><b>845</b></td>
 <td align="right">164</td>
 <td align="right">214</td>
 <td align="right">410</td>
 <td align="right">54</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/tiaanduplessis"><img src="https://avatars.githubusercontent.com/u/18066992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiaanduplessis"><b>Tiaan</b></a><br><sub>&#64;tiaanduplessis · 289 followers</sub></td>
-<td align="right"><b>826</b></td>
-<td align="right">532</td>
-<td align="right">277</td>
-<td align="right">1</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -790,7 +790,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/LincolnX2"><img src="https://avatars.githubusercontent.com/u/111012731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LincolnX2"><b>Sabur Olamilekan Yinus</b></a><br><sub>&#64;LincolnX2 · 102 followers</sub></td>
+<td><a href="https://github.com/LincolnX2"><img src="https://avatars.githubusercontent.com/u/111012731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LincolnX2"><b>Sabur Olamilekan Yinus</b></a><br><sub>&#64;LincolnX2 · 103 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">80</td>
 <td align="right">1</td>
@@ -934,7 +934,7 @@
 </tr>
 <tr>
 <td align="right">102</td>
-<td><a href="https://github.com/LawrenceTheAnalyst"><img src="https://avatars.githubusercontent.com/u/144681425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LawrenceTheAnalyst"><b>Lawrence Rabasotho</b></a><br><sub>&#64;LawrenceTheAnalyst · 103 followers</sub></td>
+<td><a href="https://github.com/LawrenceTheAnalyst"><img src="https://avatars.githubusercontent.com/u/144681425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LawrenceTheAnalyst"><b>Lawrence Rabasotho</b></a><br><sub>&#64;LawrenceTheAnalyst · 104 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">14</td>
 <td align="right">0</td>
@@ -1254,7 +1254,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 155 of 1,004 discovered developers (849 awaiting measurement).
+- **Measured:** 155 of 1,008 discovered developers (853 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

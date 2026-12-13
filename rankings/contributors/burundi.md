@@ -35,8 +35,8 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/yvartpro"><img src="https://avatars.githubusercontent.com/u/176985172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvartpro"><b>Nshemezimana Yves</b></a><br><sub>&#64;yvartpro · 6 followers</sub></td>
-<td align="right"><b>1,656</b></td>
-<td align="right">1,610</td>
+<td align="right"><b>1,623</b></td>
+<td align="right">1,576</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -359,7 +359,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/ArtcalO"><img src="https://avatars.githubusercontent.com/u/44280172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArtcalO"><b>The Lone Wolf</b></a><br><sub>&#64;ArtcalO · 64 followers</sub></td>
-<td align="right"><b>85</b></td>
+<td align="right"><b>84</b></td>
 <td align="right">79</td>
 <td align="right">0</td>
 <td align="right">0</td>

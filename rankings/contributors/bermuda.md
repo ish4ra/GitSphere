@@ -62,9 +62,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/BermudaLocals"><img src="https://avatars.githubusercontent.com/u/31463815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BermudaLocals"><b>Dollar Double Empire</b></a><br><sub>&#64;BermudaLocals · 0 followers</sub></td>
-<td align="right"><b>697</b></td>
+<td align="right"><b>698</b></td>
 <td align="right">639</td>
-<td align="right">1</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -215,11 +215,11 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/404name"><img src="https://avatars.githubusercontent.com/u/56631419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/404name"><b>404name</b></a><br><sub>&#64;404name · 193 followers</sub></td>
-<td align="right"><b>63</b></td>
+<td align="right"><b>64</b></td>
 <td align="right">45</td>
 <td align="right">5</td>
 <td align="right">1</td>
-<td align="right">2</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -673,7 +673,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/Venderbad"><img src="https://avatars.githubusercontent.com/u/70248957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Venderbad"><b>Zed L</b></a><br><sub>&#64;Venderbad · 34 followers</sub></td>
+<td><a href="https://github.com/Venderbad"><img src="https://avatars.githubusercontent.com/u/70248957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Venderbad"><b>Zed L</b></a><br><sub>&#64;Venderbad · 35 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td align="right">1</td>

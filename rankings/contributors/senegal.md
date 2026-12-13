@@ -97,7 +97,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/Gblack98"><img src="https://avatars.githubusercontent.com/u/76962264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gblack98"><b>Ibrahima Gabar Diop</b></a><br><sub>&#64;Gblack98 · 89 followers</sub></td>
+<td><a href="https://github.com/Gblack98"><img src="https://avatars.githubusercontent.com/u/76962264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gblack98"><b>Ibrahima Gabar Diop</b></a><br><sub>&#64;Gblack98 · 90 followers</sub></td>
 <td align="right"><b>571</b></td>
 <td align="right">435</td>
 <td align="right">32</td>
@@ -268,20 +268,20 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/daoodaba975"><img src="https://avatars.githubusercontent.com/u/46088908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daoodaba975"><b>Daouda BA</b></a><br><sub>&#64;daoodaba975 · 286 followers</sub></td>
-<td align="right"><b>231</b></td>
-<td align="right">187</td>
-<td align="right">25</td>
-<td align="right">17</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/jnlandu"><img src="https://avatars.githubusercontent.com/u/160284820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jnlandu"><b>Jeremie Mabiala</b></a><br><sub>&#64;jnlandu · 10 followers</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">147</td>
 <td align="right">59</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/daoodaba975"><img src="https://avatars.githubusercontent.com/u/46088908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daoodaba975"><b>Daouda BA</b></a><br><sub>&#64;daoodaba975 · 286 followers</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">171</td>
+<td align="right">22</td>
+<td align="right">15</td>
 <td align="right">0</td>
 </tr>
 <tr>

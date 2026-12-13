@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 12 Dec 2026 | <a href="../data/SR.json">JSON</a> |
 
-> **Not yet re-verified.** 78 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 63 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -172,112 +172,112 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/MeABzZz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MeABzZz/FreeNet"><b>MeABzZz/FreeNet</b></a><br><sub>FreeNet is the new internet—sovereign, Bitcoin-native, and censorship-resistant. It unites identity, payments, and cont…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/viramdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viramdin/TicTacToe"><b>viramdin/TicTacToe</b></a><br><sub>Tic Tac Toe game built with Vanilla js</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">23</td>
-<td><img src="https://github.com/dwnity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwnity/dfuse"><b>dwnity/dfuse</b></a></td>
+<td align="right">24</td>
+<td><img src="https://github.com/dwnity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwnity/dfuse"><b>dwnity/dfuse</b></a><br><sub>dmenu commandline interface</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">24</td>
-<td><img src="https://github.com/mwirjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwirjo/SleepOutside-Team14-WDD330"><b>mwirjo/SleepOutside-Team14-WDD330</b></a></td>
+<td align="right">25</td>
+<td><img src="https://github.com/mwirjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwirjo/SleepOutside-Team14-WDD330"><b>mwirjo/SleepOutside-Team14-WDD330</b></a><br><sub>team repository for team 14 wdd 330</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/Alleyanto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alleyanto/VerkeersSimulatieUnasat"><b>Alleyanto/VerkeersSimulatieUnasat</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">26</td>
-<td><img src="https://github.com/Beefy-py.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beefy-py/local_covid_dara_sender_with_Twilio"><b>Beefy-py/local&#95;covid&#95;dara&#95;sender&#95;with&#95;Twilio</b></a></td>
+<td align="right">27</td>
+<td><img src="https://github.com/Beefy-py.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beefy-py/local_covid_dara_sender_with_Twilio"><b>Beefy-py/local&#95;covid&#95;dara&#95;sender&#95;with&#95;Twilio</b></a><br><sub>This program gets all the counters: the total cases, deaths and recovered from the country i live in, Suriname and send…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">27</td>
-<td><img src="https://github.com/flackokj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flackokj/helpme-git"><b>flackokj/helpme-git</b></a></td>
+<td align="right">28</td>
+<td><img src="https://github.com/flackokj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flackokj/helpme-git"><b>flackokj/helpme-git</b></a><br><sub>This repo contains nothing but a text file with helpfull little git command that could make your life easier. Nothing t…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">28</td>
-<td><img src="https://github.com/girish-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/girish-io/shuntingyard"><b>girish-io/shuntingyard</b></a></td>
+<td align="right">29</td>
+<td><img src="https://github.com/girish-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/girish-io/shuntingyard"><b>girish-io/shuntingyard</b></a><br><sub>An implementation of the shunting yard algorithm by Edsger Dijkstra and a postfix stack evaluator.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">29</td>
-<td><img src="https://github.com/JarEXE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JarEXE/anilookup"><b>JarEXE/anilookup</b></a></td>
+<td align="right">30</td>
+<td><img src="https://github.com/JarEXE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JarEXE/anilookup"><b>JarEXE/anilookup</b></a><br><sub>Anime and Manga lookup Web Application</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
-<td><img src="https://github.com/JovinF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JovinF/Lumen-api"><b>JovinF/Lumen-api</b></a></td>
+<td align="right">31</td>
+<td><img src="https://github.com/JovinF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JovinF/Lumen-api"><b>JovinF/Lumen-api</b></a><br><sub>Basic api in Laravel&#39;s micro-framework &quot;Lumen&quot;</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">31</td>
-<td><img src="https://github.com/kawiesh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kawiesh/kawiesh.github.io"><b>kawiesh/kawiesh.github.io</b></a></td>
+<td align="right">32</td>
+<td><img src="https://github.com/kawiesh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kawiesh/kawiesh.github.io"><b>kawiesh/kawiesh.github.io</b></a><br><sub>Just some mediocre web tools I made using HTML, CSS and Plain/Vanilla JavaScript !</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">32</td>
-<td><img src="https://github.com/KishanSital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KishanSital/authenticator"><b>KishanSital/authenticator</b></a></td>
+<td align="right">33</td>
+<td><img src="https://github.com/KishanSital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KishanSital/authenticator"><b>KishanSital/authenticator</b></a><br><sub>Library built in java 11, which can be used to simulate a login page</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">33</td>
-<td><img src="https://github.com/LimbatusDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LimbatusDev/threadly-api"><b>LimbatusDev/threadly-api</b></a> <sub>archived</sub></td>
+<td align="right">34</td>
+<td><img src="https://github.com/LimbatusDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LimbatusDev/threadly-api"><b>LimbatusDev/threadly-api</b></a> <sub>archived</sub><br><sub>Threadly API</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">34</td>
-<td><img src="https://github.com/MeABzZz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MeABzZz/FreeNet"><b>MeABzZz/FreeNet</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">35</td>
-<td><img src="https://github.com/nathaniel123x3rd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nathaniel123x3rd/shooting-stars"><b>nathaniel123x3rd/shooting-stars</b></a></td>
+<td><img src="https://github.com/nathaniel123x3rd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nathaniel123x3rd/shooting-stars"><b>nathaniel123x3rd/shooting-stars</b></a><br><sub>Simple shooting stars made with html/css.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/paisrtechnologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paisrtechnologies/pcb-openapi"><b>paisrtechnologies/pcb-openapi</b></a></td>
+<td><img src="https://github.com/paisrtechnologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paisrtechnologies/pcb-openapi"><b>paisrtechnologies/pcb-openapi</b></a><br><sub>OpenAPI specification for the Paisr API</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/TerenceH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TerenceH/gforms-edit-response-url"><b>TerenceH/gforms-edit-response-url</b></a></td>
+<td><img src="https://github.com/TerenceH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TerenceH/gforms-edit-response-url"><b>TerenceH/gforms-edit-response-url</b></a><br><sub>Sample script for writing the edit URL for Google Form responses to a Google spreadsheet</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 78 entries were carried over from the previous dataset and are pending revalidation.
+- 63 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -61,6 +61,15 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/KevRojo"><img src="https://avatars.githubusercontent.com/u/9065636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevRojo"><b>Kevin Rojo</b></a><br><sub>&#64;KevRojo · 224 followers</sub></td>
+<td align="right"><b>1,352</b></td>
+<td align="right">1,251</td>
+<td align="right">77</td>
+<td align="right">0</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/Kelvis123456"><img src="https://avatars.githubusercontent.com/u/93103633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kelvis123456"><b>Kelvis Guerrero</b></a><br><sub>&#64;Kelvis123456 · 0 followers</sub></td>
 <td align="right"><b>1,302</b></td>
 <td align="right">905</td>
@@ -69,22 +78,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/DiogenesPolanco"><img src="https://avatars.githubusercontent.com/u/2844235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiogenesPolanco"><b>Diógenes Polanco</b></a><br><sub>&#64;DiogenesPolanco · 56 followers</sub></td>
 <td align="right"><b>1,301</b></td>
 <td align="right">1,292</td>
 <td align="right">2</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/KevRojo"><img src="https://avatars.githubusercontent.com/u/9065636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevRojo"><b>Kevin Rojo</b></a><br><sub>&#64;KevRojo · 224 followers</sub></td>
-<td align="right"><b>1,281</b></td>
-<td align="right">1,208</td>
-<td align="right">56</td>
-<td align="right">0</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -475,7 +475,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/eduardotejeda"><img src="https://avatars.githubusercontent.com/u/30300333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eduardotejeda"><b>Eduardo Tejeda</b></a><br><sub>&#64;eduardotejeda · 102 followers</sub></td>
+<td><a href="https://github.com/eduardotejeda"><img src="https://avatars.githubusercontent.com/u/30300333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eduardotejeda"><b>Eduardo Tejeda</b></a><br><sub>&#64;eduardotejeda · 105 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">113</td>
 <td align="right">0</td>

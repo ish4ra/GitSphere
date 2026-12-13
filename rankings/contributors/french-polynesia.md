@@ -331,7 +331,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/bakayaro84"><img src="https://avatars.githubusercontent.com/u/210760101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bakayaro84"><b>Gustave Ruahe</b></a><br><sub>&#64;bakayaro84 · 5 followers</sub></td>
+<td><a href="https://github.com/bakayaro84"><img src="https://avatars.githubusercontent.com/u/210760101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bakayaro84"><b>Gustave Ruahe</b></a><br><sub>&#64;bakayaro84 · 4 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td align="right">0</td>

@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/darlingson"><img src="https://avatars.githubusercontent.com/u/62630338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darlingson"><b>Darlingson Makuwila</b></a><br><sub>&#64;darlingson</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">131</td>
 <td><sub>Chilomoni, Blantyre</sub></td>
 </tr>
@@ -3049,7 +3049,7 @@
 <td align="right">433</td>
 <td><a href="https://github.com/Stark-Expo-Tech-Exchange"><img src="https://avatars.githubusercontent.com/u/159521333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stark-Expo-Tech-Exchange"><b>SPARK WILSON SPINK</b></a><br><sub>&#64;Stark-Expo-Tech-Exchange</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><sub>LILONGWE, MALAWI AFRICA</sub></td>
 </tr>
 <tr>

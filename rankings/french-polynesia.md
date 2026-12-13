@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **88** | 10 Dec 2026 | <a href="../data/PF.json">JSON</a> |
 
-> **Not yet re-verified.** 63 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 53 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -207,28 +207,28 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/bakayaro84.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bakayaro84/Orbs-Ultra"><b>bakayaro84/Orbs-Ultra</b></a></td>
+<td><img src="https://github.com/bakayaro84.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bakayaro84/Orbs-Ultra"><b>bakayaro84/Orbs-Ultra</b></a><br><sub>Système de calculs orbitaux ultra-optimisé avec cache distribué, vectorisation NumPy et benchmarks intégrés. Production…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/ffolituu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ffolituu/laravel-crud-generator"><b>ffolituu/laravel-crud-generator</b></a></td>
+<td><img src="https://github.com/ffolituu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ffolituu/laravel-crud-generator"><b>ffolituu/laravel-crud-generator</b></a><br><sub>create a crud system quickly with laravel 7</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/glaziou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glaziou/steps2019"><b>glaziou/steps2019</b></a></td>
+<td><img src="https://github.com/glaziou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glaziou/steps2019"><b>glaziou/steps2019</b></a><br><sub>2019 STEPS survey in French Polynesia</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/IslandCodeTahiti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IslandCodeTahiti/LifeBeyondAI"><b>IslandCodeTahiti/LifeBeyondAI</b></a></td>
+<td><img src="https://github.com/IslandCodeTahiti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IslandCodeTahiti/LifeBeyondAI"><b>IslandCodeTahiti/LifeBeyondAI</b></a><br><sub>We&#39;re trying to search Life Beyond using AI</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
@@ -256,14 +256,14 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/tfabrice987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfabrice987/javascript-game-clock"><b>tfabrice987/javascript-game-clock</b></a></td>
+<td><img src="https://github.com/tfabrice987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfabrice987/javascript-game-clock"><b>tfabrice987/javascript-game-clock</b></a><br><sub>A simple clock on a wall</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/WinkieV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WinkieV/hangwoman"><b>WinkieV/hangwoman</b></a></td>
+<td><img src="https://github.com/WinkieV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WinkieV/hangwoman"><b>WinkieV/hangwoman</b></a><br><sub>An online word-guessing game</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -648,7 +648,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 88 attributed candidates are tracked.
-- 63 entries were carried over from the previous dataset and are pending revalidation.
+- 53 entries were carried over from the previous dataset and are pending revalidation.
 - 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 23 of 55 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

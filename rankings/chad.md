@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/TD.json">JSON</a> |
 
-> **Not yet re-verified.** 68 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 48 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -242,14 +242,14 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/bacharacherif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bacharacherif/tag-manag"><b>bacharacherif/tag-manag</b></a></td>
+<td><img src="https://github.com/bacharacherif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bacharacherif/tag-manag"><b>bacharacherif/tag-manag</b></a><br><sub>mon tag manage</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/bambuk-AG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bambuk-AG/cat_links"><b>bambuk-AG/cat&#95;links</b></a></td>
+<td><img src="https://github.com/bambuk-AG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bambuk-AG/cat_links"><b>bambuk-AG/cat&#95;links</b></a><br><sub>cat&#95;links</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -263,21 +263,21 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/Gagayo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gagayo/DemoSpringSecurity"><b>Gagayo/DemoSpringSecurity</b></a></td>
+<td><img src="https://github.com/Gagayo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gagayo/DemoSpringSecurity"><b>Gagayo/DemoSpringSecurity</b></a><br><sub>Projet demonstration sur spring security</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/hamidbong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hamidbong/devops-project"><b>hamidbong/devops-project</b></a></td>
+<td><img src="https://github.com/hamidbong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hamidbong/devops-project"><b>hamidbong/devops-project</b></a><br><sub>for my microservice app (my master project)</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/hissene.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hissene/memoire"><b>hissene/memoire</b></a></td>
+<td><img src="https://github.com/hissene.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hissene/memoire"><b>hissene/memoire</b></a><br><sub>Mémoire de fin d&#39;études en master d&#39;ingénieur des Télécoms option Sécurité des réseaux</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -291,63 +291,63 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/mahamat-ali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahamat-ali/my-first-repo"><b>mahamat-ali/my-first-repo</b></a></td>
+<td><img src="https://github.com/mahamat-ali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahamat-ali/my-first-repo"><b>mahamat-ali/my-first-repo</b></a><br><sub>A repo to learn Git and Github</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/math323n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/math323n/S4.SocialMediaAzure"><b>math323n/S4.SocialMediaAzure</b></a></td>
+<td><img src="https://github.com/math323n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/math323n/S4.SocialMediaAzure"><b>math323n/S4.SocialMediaAzure</b></a><br><sub>A social media website</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/mkadembabarde-source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkadembabarde-source/Calcul-de-la-distance"><b>mkadembabarde-source/Calcul-de-la-distance</b></a></td>
+<td><img src="https://github.com/mkadembabarde-source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkadembabarde-source/Calcul-de-la-distance"><b>mkadembabarde-source/Calcul-de-la-distance</b></a><br><sub>calcule de la distance avec ultrason</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/Muffinlavania.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muffinlavania/the-truth"><b>Muffinlavania/the-truth</b></a></td>
+<td><img src="https://github.com/Muffinlavania.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muffinlavania/the-truth"><b>Muffinlavania/the-truth</b></a><br><sub>My main oldest project! A python console game with no outside graphics, a story, a boss (and a secret one), and a true…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/oumarfarouknew-maker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oumarfarouknew-maker/epidata.solutions"><b>oumarfarouknew-maker/epidata.solutions</b></a></td>
+<td><img src="https://github.com/oumarfarouknew-maker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oumarfarouknew-maker/epidata.solutions"><b>oumarfarouknew-maker/epidata.solutions</b></a><br><sub>Professional portfolio website for Epidemiology and Health Data Analytics</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/phillipian413.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phillipian413/phillipian413"><b>phillipian413/phillipian413</b></a></td>
+<td><img src="https://github.com/phillipian413.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phillipian413/phillipian413"><b>phillipian413/phillipian413</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/pogchamps420.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pogchamps420/UNIT2Project"><b>pogchamps420/UNIT2Project</b></a></td>
+<td><img src="https://github.com/pogchamps420.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pogchamps420/UNIT2Project"><b>pogchamps420/UNIT2Project</b></a><br><sub>This is our project for the ELEC2645 Group Project.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/robloxcom-corporation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robloxcom-corporation/planez"><b>robloxcom-corporation/planez</b></a></td>
+<td><img src="https://github.com/robloxcom-corporation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robloxcom-corporation/planez"><b>robloxcom-corporation/planez</b></a><br><sub>javascript clicker game</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/Rosa-Demaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rosa-Demaye/uok-events-final"><b>Rosa-Demaye/uok-events-final</b></a></td>
+<td><img src="https://github.com/Rosa-Demaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rosa-Demaye/uok-events-final"><b>Rosa-Demaye/uok-events-final</b></a><br><sub>For my final year research project in Bachelor in Business Information Technology I build a mobile app for University o…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Dart</td>
@@ -361,14 +361,14 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/TelvanniChad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TelvanniChad/Medical-Exoskeleton-Simulator"><b>TelvanniChad/Medical-Exoskeleton-Simulator</b></a></td>
+<td><img src="https://github.com/TelvanniChad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TelvanniChad/Medical-Exoskeleton-Simulator"><b>TelvanniChad/Medical-Exoskeleton-Simulator</b></a><br><sub>Simulator of Medical Exoskeleton</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/TenoAbba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TenoAbba/Justory"><b>TenoAbba/Justory</b></a></td>
+<td><img src="https://github.com/TenoAbba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TenoAbba/Justory"><b>TenoAbba/Justory</b></a><br><sub>This is the Weather App :)</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 68 entries were carried over from the previous dataset and are pending revalidation.
+- 48 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 74 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/benildebonfim"><img src="https://avatars.githubusercontent.com/u/93544583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benildebonfim"><b>Benilde</b></a><br><sub>&#64;benildebonfim · 47 followers</sub></td>
+<td><a href="https://github.com/benildebonfim"><img src="https://avatars.githubusercontent.com/u/93544583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benildebonfim"><b>Benilde</b></a><br><sub>&#64;benildebonfim · 46 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td align="right">0</td>

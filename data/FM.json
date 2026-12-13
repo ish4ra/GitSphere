@@ -5,7 +5,7 @@
 "country": {"code":"FM","name":"Micronesia","slug":"micronesia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":17,"ownerExpansionBacklog":20,"candidates":20,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":24,"terms":59,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":17,"ownerExpansionBacklog":20,"candidates":20,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":27,"terms":59,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOVhzdWw","name":"NIKKE-Launcher-Check","nameWithOwner":"MotherSphere/NIKKE-Launcher-Check","url":"https://github.com/MotherSphere/NIKKE-Launcher-Check","description":"Read-only check for traces of the November 2026 NIKKE PC launcher compromise. Windows, Linux (Proton, Steam Deck) and macOS.","stars":119,"forks":4,"primaryLanguage":"Rust","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-11-03T19:19:24Z","pushedAt":"2026-11-09T18:00:56Z","archived":false,"owner":{"login":"MotherSphere","name":"MotherSphere","type":"User","url":"https://github.com/MotherSphere","location":"Colony","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTcyNzI5NA==","name":"rgraph","nameWithOwner":"heyesr/rgraph","url":"https://github.com/heyesr/rgraph","description":"RGraph is an Open Source JavaScript charts library for websites. Started in 2008, it supports over 60 responsive chart types across SVG and canvas, multiple da…","stars":59,"forks":11,"primaryLanguage":"JavaScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2013-07-28T23:17:33Z","pushedAt":"2026-12-11T13:48:06Z","archived":false,"owner":{"login":"heyesr","name":"Richard","type":"User","url":"https://github.com/heyesr","location":"Federated States of Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -28,8 +28,8 @@
   {"rank":19,"id":null,"name":"alldomainschecker","nameWithOwner":"soldebug/alldomainschecker","url":"https://github.com/soldebug/alldomainschecker","description":null,"stars":0,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2025-09-30T10:50:55Z","pushedAt":"2025-09-30T12:04:09Z","archived":false,"owner":{"login":"soldebug","name":null,"type":"User","url":"https://github.com/soldebug","location":"Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-02","pendingRevalidation":true},
   {"rank":20,"id":null,"name":".github","nameWithOwner":"sxup-tech/.github","url":"https://github.com/sxup-tech/.github","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2023-10-01T16:46:08Z","pushedAt":"2024-08-28T12:44:51Z","archived":false,"owner":{"login":"sxup-tech","name":"SXUP Technology","type":"Organization","url":"https://github.com/sxup-tech","location":"Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-02","pendingRevalidation":true}
 ],
-"contentHash": "e728eb66a8ee70c0",
-"updatedAt": "2026-12-13T06:38:55.169Z",
+"contentHash": "3ccfeb1b359cbed3",
+"updatedAt": "2026-12-13T07:22:06.545Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-13T06:38:55.169Z"
+"generatedAt": "2026-12-13T07:22:06.545Z"
 }

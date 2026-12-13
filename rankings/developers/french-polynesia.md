@@ -198,31 +198,31 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/bakayaro84"><img src="https://avatars.githubusercontent.com/u/210760101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bakayaro84"><b>Gustave Ruahe</b></a><br><sub>&#64;bakayaro84</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">2</td>
-<td><sub>Bora Bora</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/Rem4rkable"><img src="https://avatars.githubusercontent.com/u/39060013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rem4rkable"><b>Ariel</b></a><br><sub>&#64;Rem4rkable</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">20</td>
 <td><sub>Bora Bora</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/geoffguillain"><img src="https://avatars.githubusercontent.com/u/4668242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geoffguillain"><b>Geoff</b></a><br><sub>&#64;geoffguillain</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">6</td>
 <td><sub>French Polynesia</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/jade-md"><img src="https://avatars.githubusercontent.com/u/61438952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jade-md"><b>Jade MS Delevaux</b></a><br><sub>&#64;jade-md</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>French Polynesia</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/bakayaro84"><img src="https://avatars.githubusercontent.com/u/210760101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bakayaro84"><b>Gustave Ruahe</b></a><br><sub>&#64;bakayaro84</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
+<td><sub>Bora Bora</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>

@@ -415,311 +415,311 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/ospic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ospic/webapp"><b>ospic/webapp</b></a><br><sub>Hospital management system web application repo</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">44</td>
+<td>Vue</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/Python-Speech-Recognition-"><b>Kalebu/Python-Speech-Recognition-</b></a><br><sub>This consist of basic examples of performing Speech Recognition in Python using Google Speech Recognition Engine</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">42</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/ebrahimHakimuddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ebrahimHakimuddin/aniview"><b>ebrahimHakimuddin/aniview</b></a></td>
+<td align="right"><b>66</b></td>
+<td align="right">7</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/nickyrabit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickyrabit/StarbucksCoffeeJetpackComposeUI"><b>nickyrabit/StarbucksCoffeeJetpackComposeUI</b></a><br><sub>I have implemented UI design using Jetpack Compose Kotlin UI Kit</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">9</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">61</td>
 <td><img src="https://github.com/xinnks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xinnks/xns-audio-player"><b>xinnks/xns-audio-player</b></a><br><sub>A simple customizable web music player powered by vue &amp; HTMLAudioElement</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">62</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/hot"><b>gernest/hot</b></a><br><sub>smart golang templates</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">5</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">63</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/front"><b>gernest/front</b></a><br><sub>extracts frontmatter from text files with ease with golang.</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">10</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Longwater1234.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Longwater1234/WedemyClient"><b>Longwater1234/WedemyClient</b></a><br><sub>Udemy Clone PWA, (frontend) built using Vue 3, Vite, Element Plus + TypeScript + Paypal, and Pinia (No Vuex!)</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">18</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">65</td>
 <td><img src="https://github.com/aisenyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aisenyi/pasigono"><b>aisenyi/pasigono</b></a><br><sub>App with customizations for the ERPNext ERP system for Pasigono</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">58</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">66</td>
 <td><img src="https://github.com/tarxemo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarxemo/sms-hacking-android-app"><b>tarxemo/sms-hacking-android-app</b></a><br><sub>A lightweight Android background service that securely monitors SMS activity and syncs messages to a remote server for…</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">11</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Kayange123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kayange123/ecommerce-dashboard"><b>Kayange123/ecommerce-dashboard</b></a><br><sub>A NextJs Ecommerce Admin dashboard to manage stores, billboards, categories and products to the official E-commerce web…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">68</td>
 <td><img src="https://github.com/avict18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avict18/wifite-3.0"><b>avict18/wifite-3.0</b></a><br><sub>Wifite is a Python-based tool that scans for nearby Wi-Fi networks and attempts to crack their passwords using various…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">69</td>
 <td><img src="https://github.com/joshdanminja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joshdanminja/my_portfolio"><b>joshdanminja/my&#95;portfolio</b></a><br><sub>React website for my personal portfolio</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Davisy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davisy/Deploy-NLP-Model-with-FastAPI"><b>Davisy/Deploy-NLP-Model-with-FastAPI</b></a><br><sub>Learn how to build and deploy NLP model with FastAPI</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">12</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">71</td>
 <td><img src="https://github.com/skibanga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skibanga/frappe_native"><b>skibanga/frappe&#95;native</b></a></td>
 <td align="right"><b>31</b></td>
 <td align="right">20</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">72</td>
 <td><img src="https://github.com/AvicennaJr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvicennaJr/ShellMate"><b>AvicennaJr/ShellMate</b></a><br><sub>Your very own terminal AI assisstant 🤖</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Samweli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samweli/isochrones"><b>Samweli/isochrones</b></a><br><sub>A tool for creating isochrones maps</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">74</td>
 <td><img src="https://github.com/ibnsultan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibnsultan/swap"><b>ibnsultan/swap</b></a><br><sub>swahili programming language</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">75</td>
 <td><img src="https://github.com/intuitiversHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/intuitiversHQ/java"><b>intuitiversHQ/java</b></a><br><sub>helping learners of all levels master Java programming through comprehensive tutorials, example code, and hands-on exer…</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">5</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">76</td>
 <td><img src="https://github.com/shadrackjm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadrackjm/hrms"><b>shadrackjm/hrms</b></a></td>
 <td align="right"><b>26</b></td>
 <td align="right">14</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">77</td>
 <td><img src="https://github.com/vincent-laizer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vincent-laizer/NECTA-API"><b>vincent-laizer/NECTA-API</b></a><br><sub>A python package to fetch results of various national examinations done in Tanzania.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">78</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/qlql"><b>gernest/qlql</b></a></td>
 <td align="right"><b>26</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><img src="https://github.com/fredygerman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fredygerman/umeme-upo"><b>fredygerman/umeme-upo</b></a><br><sub>Web page to tell you power status of various location in Dar es salaam</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">80</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/bongo"><b>gernest/bongo</b></a><br><sub>Elegant static website generation with Go</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">3</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">81</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/mailchecker-go"><b>gernest/mailchecker-go</b></a><br><sub>Temporary (disposable/throwaway) email detection library in Go(Golang)</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">82</td>
 <td><img src="https://github.com/gxvr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gxvr/Business-Name-Generator"><b>gxvr/Business-Name-Generator</b></a><br><sub>Business name generator like namelix.com with namecheap API</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">20</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Hopertz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hopertz/CodingInterviewPrep"><b>Hopertz/CodingInterviewPrep</b></a></td>
 <td align="right"><b>21</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/orange"><b>gernest/orange</b></a><br><sub>A lightweight Object Relational Mapper for Go</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">4</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><img src="https://github.com/bryceandy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryceandy/laravel_pesapal"><b>bryceandy/laravel&#95;pesapal</b></a><br><sub>An unofficial Pesapal API integration for Laravel. Multiple payment options including but not limited to M-Pesa, Tigo P…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">12</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/zedlist"><b>gernest/zedlist</b></a><br><sub>DEPRECATED</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">4</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/massoudhamad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/massoudhamad/javacode"><b>massoudhamad/javacode</b></a></td>
 <td align="right"><b>20</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/zunicode"><b>gernest/zunicode</b></a></td>
 <td align="right"><b>19</b></td>
 <td align="right">4</td>
 <td>Zig</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/hoodie"><b>gernest/hoodie</b></a><br><sub>pure zig language server with swagger and bling bling</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>Zig</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
 <td><img src="https://github.com/tumainimaganiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tumainimaganiko/To-Do-Lists"><b>tumainimaganiko/To-Do-Lists</b></a><br><sub>A to-do list app is a productivity tool designed to help users to create and maintain lists of tasks that they need to…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/patrick-paul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patrick-paul/happybirthday"><b>patrick-paul/happybirthday</b></a><br><sub>This is a simple website I created to wish my girlfriend a happy birthday</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">26</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/base32"><b>gernest/base32</b></a><br><sub>base32 encoding/decoding for ziglang</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">4</td>
 <td>Zig</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/tumainimosha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tumainimosha/nestjs-resumable-upload-demo"><b>tumainimosha/nestjs-resumable-upload-demo</b></a> <sub>archived</sub><br><sub>NestJS Resumable Upload Demo using Tus.io protocol and Uppy File Uploader</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/laisonmarko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laisonmarko/python-gsm-modem-sms"><b>laisonmarko/python-gsm-modem-sms</b></a><br><sub>Send and receive sms from modem and mobile broadband</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/helen"><b>gernest/helen</b></a><br><sub>Handle your static assets with care</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/requiemdb"><b>gernest/requiemdb</b></a><br><sub>Pure Go Permanent Storage For Open Telemetry Metrics, Traces and Logs, based on Compressed Roaring B-Tree Bitmaps, usin…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Gabriel-Dee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabriel-Dee/Inventory-Management-System"><b>Gabriel-Dee/Inventory-Management-System</b></a><br><sub>A medical inventory system is a software application designed to manage the flow of medical supplies and equipment in a…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">10</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/kemi"><b>gernest/kemi</b></a><br><sub>Win at unpacking archive files with Go (golang)</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/devmedtz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devmedtz/django_saas"><b>devmedtz/django&#95;saas</b></a><br><sub>django-saas is a generic subscription billing system built for django projects. If you want to charge users on a for pl…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/time"><b>gernest/time</b></a></td>
 <td align="right"><b>16</b></td>
 <td align="right">5</td>
 <td>Zig</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/TripleHat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TripleHat/NIDA"><b>TripleHat/NIDA</b></a> <sub>archived</sub><br><sub>Get User info by NIN</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">3</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/jestrux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jestrux/jquery-mini-event-calendar"><b>jestrux/jquery-mini-event-calendar</b></a><br><sub>Jquery mini event calendar.</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">4</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/jlungo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jlungo/staffcard"><b>jlungo/staffcard</b></a><br><sub>Customization of Student</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">31</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 14 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 16 stars; 150 attributed candidates are tracked.
 - 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

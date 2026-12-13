@@ -178,15 +178,6 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/didierganthier"><img src="https://avatars.githubusercontent.com/u/45739963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/didierganthier"><b>Didier Peran Ganthier</b></a><br><sub>&#64;didierganthier · 264 followers</sub></td>
-<td align="right"><b>169</b></td>
-<td align="right">143</td>
-<td align="right">11</td>
-<td align="right">0</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/jsbeaudry"><img src="https://avatars.githubusercontent.com/u/44278705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsbeaudry"><b>Beaudry Jean Sauvenel</b></a><br><sub>&#64;jsbeaudry · 25 followers</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">106</td>
@@ -195,7 +186,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/clarensromeus"><img src="https://avatars.githubusercontent.com/u/108362048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clarensromeus"><b>Romeus Clarens</b></a><br><sub>&#64;clarensromeus · 10 followers</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">115</td>
@@ -204,7 +195,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/LlMrc"><img src="https://avatars.githubusercontent.com/u/90993312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LlMrc"><b>Louis Marc Leonard</b></a><br><sub>&#64;LlMrc · 3 followers</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">131</td>
@@ -213,7 +204,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/pdawens78-a11y"><img src="https://avatars.githubusercontent.com/u/230029412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pdawens78-a11y"><b>DAWENS HOLTZMAN PIERRE</b></a><br><sub>&#64;pdawens78-a11y · 2 followers</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">95</td>
@@ -222,7 +213,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/jkenley"><img src="https://avatars.githubusercontent.com/u/8725648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkenley"><b>Kenley Jean</b></a><br><sub>&#64;jkenley · 87 followers</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">133</td>
@@ -231,13 +222,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/roodjinocherilus"><img src="https://avatars.githubusercontent.com/u/24461671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roodjinocherilus"><b>Roodjino Cherilus</b></a><br><sub>&#64;roodjinocherilus · 14 followers</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">125</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/didierganthier"><img src="https://avatars.githubusercontent.com/u/45739963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/didierganthier"><b>Didier Peran Ganthier</b></a><br><sub>&#64;didierganthier · 264 followers</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">115</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -975,10 +975,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 733 discovered developers (563 awaiting measurement).
+- **Measured:** 170 of 737 discovered developers (567 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 15 of 92 in round 1.
+- **Location discovery:** term 18 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

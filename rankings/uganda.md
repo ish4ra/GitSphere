@@ -261,465 +261,465 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/YTTechiePress.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YTTechiePress/custom-woocommerce-payment-gateway"><b>YTTechiePress/custom-woocommerce-payment-gateway</b></a><br><sub>Youtube video code for Series on custom woocommerce payment gateway</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">85</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/HeisJeremiah1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeisJeremiah1/NeuzBlox-MultiRunner"><b>HeisJeremiah1/NeuzBlox-MultiRunner</b></a><br><sub>NeuzBlox Multi-Account Roblox Launcher 2026: Run Side-by-Side Instances Easily</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
+<td><img src="https://github.com/jokamjohn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jokamjohn/bucket_api_heroku"><b>jokamjohn/bucket&#95;api&#95;heroku</b></a></td>
+<td align="right"><b>67</b></td>
+<td align="right">66</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/afrog33k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afrog33k/SharpNative"><b>afrog33k/SharpNative</b></a><br><sub>A C# to Native Code (D, C++ etc...) Transpiler based on Microsoft Roslyn</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">12</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">39</td>
 <td><img src="https://github.com/Genza999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Genza999/SolanaArbitrageBot_Py"><b>Genza999/SolanaArbitrageBot&#95;Py</b></a><br><sub>Script to perform Triangular arbitrage on Solana using Python</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">18</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">40</td>
 <td><img src="https://github.com/PatrickCmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PatrickCmd/mlops-project"><b>PatrickCmd/mlops-project</b></a><br><sub>An end-to-end machine learning (mlops) project</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">28</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">41</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/scikit-misc"><b>has2k1/scikit-misc</b></a><br><sub>Miscellaneous tools for data analysis and scientific computing</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">11</td>
 <td>Fortran</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">42</td>
 <td><img src="https://github.com/Hussseinkizz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hussseinkizz/writter-desktop"><b>Hussseinkizz/writter-desktop</b></a><br><sub>The fully offline-first minimal desktop markdown editor for notes and thoughts!</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">43</td>
 <td><img src="https://github.com/KNehe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KNehe/liveup_web"><b>KNehe/liveup&#95;web</b></a><br><sub>A web application that enables doctors to track patient prescriptions, avoid redundancy and manual processes.</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">44</td>
 <td><img src="https://github.com/MartinKalema.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinKalema/horizontal-scaling-convex"><b>MartinKalema/horizontal-scaling-convex</b></a><br><sub>Experimental Convex backend fork aiming to scale Convex horizontally while preserving its core semantics: reactive subs…</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">5</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">45</td>
 <td><img src="https://github.com/NatumanyaGuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NatumanyaGuy/ug-locations"><b>NatumanyaGuy/ug-locations</b></a></td>
 <td align="right"><b>26</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Ronlin1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ronlin1/2026"><b>Ronlin1/2026</b></a><br><sub>2026 Opportunities</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">47</td>
 <td><img src="https://github.com/wkambale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wkambale/missingpersons"><b>wkambale/missingpersons</b></a><br><sub>This is a possible list of Ugandans who might get arrested, detained, kidnapped, or go missing following the planned #M…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">36</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">48</td>
 <td><img src="https://github.com/jim-junior.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jim-junior/reactjs-media"><b>jim-junior/reactjs-media</b></a><br><sub>Interactive media in React.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">49</td>
 <td><img src="https://github.com/ojaynico.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ojaynico/ojaynico-kotlin-react-native"><b>ojaynico/ojaynico-kotlin-react-native</b></a><br><sub>Kotlin Wrapper for React Native Components and APIs</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">4</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">50</td>
 <td><img src="https://github.com/Chemistry2i.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chemistry2i/agribuddy-uganda"><b>Chemistry2i/agribuddy-uganda</b></a><br><sub>Tired of juggling spreadsheets and paperwork? Agribuddy-Uganda simplifies the complexities of running a modern farm. Ou…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">51</td>
 <td><img src="https://github.com/FREDVUNI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FREDVUNI/tailwind-react-landing"><b>FREDVUNI/tailwind-react-landing</b></a><br><sub>A react tailwind landing page for an education site</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">52</td>
 <td><img src="https://github.com/MichaelKasingye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MichaelKasingye/Jumia-clone"><b>MichaelKasingye/Jumia-clone</b></a><br><sub>Online shop web application Jumia clone (Front-end React-context API)</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">53</td>
 <td><img src="https://github.com/isaacpitwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isaacpitwa/flutter_google_maps"><b>isaacpitwa/flutter&#95;google&#95;maps</b></a><br><sub>Flutter google maps Example</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">54</td>
 <td><img src="https://github.com/KubanjaElijahEldred.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KubanjaElijahEldred/student-management-application"><b>KubanjaElijahEldred/student-management-application</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">55</td>
 <td><img src="https://github.com/allannuwamanya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allannuwamanya/CS224N-Stanford-NLP-Study"><b>allannuwamanya/CS224N-Stanford-NLP-Study</b></a><br><sub>Stanford&#39;s CS224N: Natural Language Processing with Deep Learning (Winter/Spring 2024).</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">56</td>
 <td><img src="https://github.com/osckampala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osckampala/geonsanga"><b>osckampala/geonsanga</b></a><br><sub>A microservice to provide Ugandan based geolocation data</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">57</td>
 <td><img src="https://github.com/davidofug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidofug/Manual-Currency-Pricing-for-WooCommerce-Products-mcpwp"><b>davidofug/Manual-Currency-Pricing-for-WooCommerce-Products-mcpwp</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">58</td>
 <td><img src="https://github.com/ikoote1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoote1/Portfolio-Setup"><b>ikoote1/Portfolio-Setup</b></a><br><sub>I designed my portfolio website to help display my finished projects to customs. User can create a profile, save progre…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">59</td>
 <td><img src="https://github.com/jeslor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeslor/jeslor"><b>jeslor/jeslor</b></a><br><sub>my profile</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">60</td>
 <td><img src="https://github.com/kasimlyee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kasimlyee/dotenv-gad"><b>kasimlyee/dotenv-gad</b></a><br><sub>Environment variable validation and type safety for Node.js, Bun and modern JavaScript applications</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">61</td>
 <td><img src="https://github.com/Ashelycole1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ashelycole1/LAWBUDDY"><b>Ashelycole1/LAWBUDDY</b></a><br><sub>An intelligent AI based strictly on the Ugandan constitution to help citizens know their rights, law students easily ac…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">62</td>
 <td><img src="https://github.com/KabohaJeanMark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KabohaJeanMark/my-portfolio"><b>KabohaJeanMark/my-portfolio</b></a><br><sub>A repo for my professional portfolio website built with HTML5, CSS3, JavaScript, and SCSS.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">63</td>
 <td><img src="https://github.com/kakairesteven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kakairesteven/CMP2103-OOP-with-C-"><b>kakairesteven/CMP2103-OOP-with-C-</b></a><br><sub>Introductory class to Object Oriented Programming with C++</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">161</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">64</td>
 <td><img src="https://github.com/abiiranathan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiiranathan/go-template-lsp"><b>abiiranathan/go-template-lsp</b></a><br><sub>A powerful VSCode extension and CLI tool for validating Go templates. It ensures your templates are type-safe by analyz…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">65</td>
 <td><img src="https://github.com/gango-anan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gango-anan/crypto-scraper"><b>gango-anan/crypto-scraper</b></a><br><sub>CryptoScraper is a custom web scraper that extracts data from CoinMarketCap , and exports it to a spreadsheet for easy…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">66</td>
 <td><img src="https://github.com/OlukaDenis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OlukaDenis/Microverse-Projects"><b>OlukaDenis/Microverse-Projects</b></a><br><sub>The list of Projects completed during the 7-8 months of Microverse Software developer course</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">67</td>
 <td><img src="https://github.com/wizlif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wizlif/remove_markdown"><b>wizlif/remove&#95;markdown</b></a><br><sub>Remove Markdown is a flutter package to help with stripping markdown off a string.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">68</td>
 <td><img src="https://github.com/AlfredUg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlfredUg/QuasiFlow"><b>AlfredUg/QuasiFlow</b></a><br><sub>A Nextflow Pipeline for Analysis of NGS-based HIV Drug Resistance Data</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td>Nextflow</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Kaweesi-Matia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kaweesi-Matia/awesome_books-es6"><b>Kaweesi-Matia/awesome&#95;books-es6</b></a><br><sub>In this project, I restructured my Awesome books app code with the goal to make it more organized by using JavaScript m…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><img src="https://github.com/rmkasendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmkasendwa/rmk-react-mui"><b>rmkasendwa/rmk-react-mui</b></a><br><sub>RMK React MUI is a React UI library of utility components, hooks and contexts</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><img src="https://github.com/VakinduPhilliam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VakinduPhilliam/NodeJS_Clean_Architecture"><b>VakinduPhilliam/NodeJS&#95;Clean&#95;Architecture</b></a><br><sub>NodeJS Clean Architecture. Clean Architecture is an opinionated boilerplate for Node web APIs focused on separation of…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Victoria129.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Victoria129/Portfolio"><b>Victoria129/Portfolio</b></a><br><sub>This is a portfolio project which includes a home page ,an about page, and a contact page built with JavaScript, HTML,…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Dihfahsih1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dihfahsih1/church_financial_management_system"><b>Dihfahsih1/church&#95;financial&#95;management&#95;system</b></a><br><sub>This is a simple web application that helps the church manage it&#39;s finances i.e incomes, expenses and other financial t…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><img src="https://github.com/pirupius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pirupius/enyumba"><b>pirupius/enyumba</b></a><br><sub>:house: :family&#95;man&#95;girl&#95;boy: Laravel House Listings Real Estate - This a sample repo that has some functionality neede…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">7</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><img src="https://github.com/wayungi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wayungi/wayungi"><b>wayungi/wayungi</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/ceasor-elvis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ceasor-elvis/ceasor-elvis"><b>ceasor-elvis/ceasor-elvis</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/hakizimana-fred.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hakizimana-fred/reactnatively"><b>hakizimana-fred/reactnatively</b></a><br><sub>A Liquid Glass UI system for React Native &amp; Expo. 60+ components with native blur, depth, and glass effects — fully typ…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Koshao-sys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Koshao-sys/Awesome-Books-ES6"><b>Koshao-sys/Awesome-Books-ES6</b></a><br><sub>Awesome Books is a web application created with JavaScript with ES6, HTML, and CSS that allows users to easily add and…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/zielinskikrzysz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zielinskikrzysz/DecentroBridge"><b>zielinskikrzysz/DecentroBridge</b></a><br><sub>Adaptive Real-time Processing Hub facilitating Secure, Scalable Payment Transactions and Performance Insights Core.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/trekab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trekab/skilled-e-learning-landing-page"><b>trekab/skilled-e-learning-landing-page</b></a><br><sub>This responsive page was a perfect way of testing my understanding of the fundamentals of HTML &amp; CSS.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/kallyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kallyas/movieapp"><b>kallyas/movieapp</b></a><br><sub>React Movie Application</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/plotnine-skill"><b>has2k1/plotnine-skill</b></a><br><sub>AI Agent skill to create, refine and export data visualisations using plotnine</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/stuartelimu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stuartelimu/vaccination-centres"><b>stuartelimu/vaccination-centres</b></a><br><sub>A simple map application to show COVID-19 vaccination centres in Uganda</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/edengilbertus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edengilbertus/HTML-TO-DESIGN"><b>edengilbertus/HTML-TO-DESIGN</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/iciiwhite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iciiwhite/sandy-auto"><b>iciiwhite/sandy-auto</b></a><br><sub>Cross-platform automation framework that embeds AI agents directly into your devices. It gives Gemini, Mistral, Grok, o…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/banobepascal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/banobepascal/teamwork"><b>banobepascal/teamwork</b></a><br><sub>Teamwork is an internal social network for organizations’ employees</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/banzaman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/banzaman/glowing-octo-pancake.github.io"><b>banzaman/glowing-octo-pancake.github.io</b></a><br><sub>First portfolio website using HTML, CSS and javascript following the best practices.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/jeanbuhendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeanbuhendwa/capstone-project1"><b>jeanbuhendwa/capstone-project1</b></a><br><sub>The aim was to develop a website at the end of the module that will mainly use HTML, CSS and JavaScript as primary lang…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/ampaire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ampaire/Recipe-Catalogue"><b>ampaire/Recipe-Catalogue</b></a><br><sub>In this project, I created a food catalogue using HTML, CSS, React using TheMealDB API. The application allows for one…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/plotnine-workshop-pycon-ug-2025"><b>has2k1/plotnine-workshop-pycon-ug-2025</b></a><br><sub>Plotnine PyCon Uganda</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/marvins56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marvins56/Embeded_systems"><b>marvins56/Embeded&#95;systems</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/ekastimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ekastimo/digital-kyc"><b>ekastimo/digital-kyc</b></a><br><sub>A sample Vue/Vuetify App to demonstrate the OFAC API</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/kolynzb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kolynzb/rust-lang-simplified"><b>kolynzb/rust-lang-simplified</b></a><br><sub>Simplifying Rust programming for beginners. It contains easy-to-follow code examples and tutorials that cover everythin…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/1GORDON.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1GORDON/To-Do-List"><b>1GORDON/To-Do-List</b></a><br><sub>This project will use Web-pack to bundle JavaScript functionality. The user will also be able to mark task completion b…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/komoireashiraf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/komoireashiraf/CSS-Lessons"><b>komoireashiraf/CSS-Lessons</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/OdongAlican.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OdongAlican/responsive-design"><b>OdongAlican/responsive-design</b></a><br><sub>This site illutrates responsive design applied to a variety of screen sizes</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/iAthman83.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iAthman83/use-react-to-scroll-to-sections"><b>iAthman83/use-react-to-scroll-to-sections</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/makmot256.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/makmot256/makerereEventsSite"><b>makmot256/makerereEventsSite</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">7</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Shakiran-Nannyombi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shakiran-Nannyombi/Copilot-Hands-On-Session"><b>Shakiran-Nannyombi/Copilot-Hands-On-Session</b></a><br><sub>This repo is designed to help developers and learners explore GitHub Copilot’s agentic mode and Copilot CLI in a practi…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/plotnine-workshop-pycon-tz-2024"><b>has2k1/plotnine-workshop-pycon-tz-2024</b></a><br><sub>Plotnine workshop for Pycon Tanzania 2024</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Kasuletrevor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kasuletrevor/CMP1201_2025"><b>Kasuletrevor/CMP1201&#95;2025</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">2</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/louicoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/louicoder/Node-WebScrapper"><b>louicoder/Node-WebScrapper</b></a><br><sub>A web scrapper application that scraps websites performs a couple of automated tasks.</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">2</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>

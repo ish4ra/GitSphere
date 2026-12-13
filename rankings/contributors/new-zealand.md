@@ -35,11 +35,11 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/jwulf"><img src="https://avatars.githubusercontent.com/u/406975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jwulf"><b>Josh Wulf</b></a><br><sub>&#64;jwulf · 296 followers</sub></td>
-<td align="right"><b>13,458</b></td>
-<td align="right">6,797</td>
-<td align="right">3,420</td>
-<td align="right">933</td>
-<td align="right">2,287</td>
+<td align="right"><b>16,501</b></td>
+<td align="right">7,743</td>
+<td align="right">4,371</td>
+<td align="right">1,159</td>
+<td align="right">3,206</td>
 </tr>
 <tr>
 <td align="right">3</td>
@@ -1335,7 +1335,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 160 of 1,201 discovered developers (1,041 awaiting measurement).
+- **Measured:** 160 of 1,207 discovered developers (1,047 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 123 in round 1.

@@ -125,8 +125,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/John-Tongun"><img src="https://avatars.githubusercontent.com/u/99638425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/John-Tongun"><b>John Tongun Wani</b></a><br><sub>&#64;John-Tongun · 2 followers</sub></td>
-<td align="right"><b>333</b></td>
-<td align="right">260</td>
+<td align="right"><b>343</b></td>
+<td align="right">269</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -673,7 +673,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/Sapsfi"><img src="https://avatars.githubusercontent.com/u/159664792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sapsfi"><b>Sapsfi</b></a><br><sub>&#64;Sapsfi · 349 followers</sub></td>
+<td><a href="https://github.com/Sapsfi"><img src="https://avatars.githubusercontent.com/u/159664792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sapsfi"><b>Sapsfi</b></a><br><sub>&#64;Sapsfi · 352 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">10</td>
 <td align="right">4</td>

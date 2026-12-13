@@ -34,21 +34,21 @@
 </tr>
 <tr>
 <td align="right">2</td>
+<td><a href="https://github.com/fmind"><img src="https://avatars.githubusercontent.com/u/3929438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmind"><b>Médéric Hurier (Fmind)</b></a><br><sub>&#64;fmind · 315 followers</sub></td>
+<td align="right"><b>4,055</b></td>
+<td align="right">3,775</td>
+<td align="right">110</td>
+<td align="right">1</td>
+<td align="right">143</td>
+</tr>
+<tr>
+<td align="right">3</td>
 <td><a href="https://github.com/dbarzin"><img src="https://avatars.githubusercontent.com/u/43208232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbarzin"><b>Didier Barzin</b></a><br><sub>&#64;dbarzin · 148 followers</sub></td>
 <td align="right"><b>3,872</b></td>
 <td align="right">3,162</td>
 <td align="right">674</td>
 <td align="right">1</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">3</td>
-<td><a href="https://github.com/fmind"><img src="https://avatars.githubusercontent.com/u/3929438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmind"><b>Médéric Hurier (Fmind)</b></a><br><sub>&#64;fmind · 315 followers</sub></td>
-<td align="right"><b>3,842</b></td>
-<td align="right">3,564</td>
-<td align="right">110</td>
-<td align="right">1</td>
-<td align="right">143</td>
 </tr>
 <tr>
 <td align="right">4</td>

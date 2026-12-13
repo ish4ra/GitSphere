@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **60** | 10 Dec 2026 | <a href="../data/MH.json">JSON</a> |
+| 🟡 Provisional | **83** | 10 Dec 2026 | <a href="../data/MH.json">JSON</a> |
 
 > **Not yet re-verified.** 38 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
@@ -26,7 +26,7 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/awesome-codex-plugins"><b>hashgraph-online/awesome-codex-plugins</b></a><br><sub>A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace. See live plu…</sub></td>
-<td align="right"><b>1,670</b></td>
+<td align="right"><b>1,671</b></td>
 <td align="right">663</td>
 <td>Python</td>
 </tr>
@@ -40,15 +40,15 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/awesome-ai-plugins"><b>hashgraph-online/awesome-ai-plugins</b></a><br><sub>A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini,…</sub></td>
-<td align="right"><b>1,151</b></td>
-<td align="right">1,356</td>
+<td align="right"><b>1,166</b></td>
+<td align="right">1,407</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-guard"><b>hashgraph-online/hol-guard</b></a><br><sub>Open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious package…</sub></td>
-<td align="right"><b>1,144</b></td>
-<td align="right">318</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-guard"><b>hashgraph-online/hol-guard</b></a><br><sub>Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: b…</sub></td>
+<td align="right"><b>1,143</b></td>
+<td align="right">320</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -123,321 +123,482 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/codex-plugin-scanner"><b>hashgraph-online/codex-plugin-scanner</b></a> <sub>archived</sub><br><sub>⚠️ MOVED → hashgraph-online/ai-plugin-scanner — Security scanner for AI CLI plugins</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hashnet-mcp-js"><b>hashgraph-online/hashnet-mcp-js</b></a><br><sub>Universal MCP Server for finding + connecting to agents anywhere on the planet. https://hol.org/mcp</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">4</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/ai-plugin-scanner-action"><b>hashgraph-online/ai-plugin-scanner-action</b></a><br><sub>HOL AI Plugin Scanner GitHub Action</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-cigar"><b>hashgraph-online/hol-cigar</b></a><br><sub>Open-source context engineering protocol for AI agents: governed retrieval, bounded multi-agent handoffs, MCP, provenan…</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">3</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/ai-plugin-scanner"><b>hashgraph-online/ai-plugin-scanner</b></a><br><sub>Moved to hashgraph-online/hol-guard</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/desktop"><b>hashgraph-online/desktop</b></a><br><sub>HOL Desktop</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">4</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/standards-agent-kit"><b>hashgraph-online/standards-agent-kit</b></a><br><sub>AI Agent Kit for Hashgraph Online SDK</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-codex-plugin-scanner-action"><b>hashgraph-online/hol-codex-plugin-scanner-action</b></a><br><sub>Legacy compatibility GitHub Action slug for AI Plugin Scanner</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/MELKDAO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MELKDAO/docs"><b>MELKDAO/docs</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">24</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hashinal-wc"><b>hashgraph-online/hashinal-wc</b></a><br><sub>Implementation of wallet-connect that can be used with HCS-3 recursion.</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/standards-sdk-py"><b>hashgraph-online/standards-sdk-py</b></a><br><sub>The official HOL SDK for Python, implementing the Hiero Consensus Specifications (https://github.com/hiero-ledger/hiero…</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/jaSunny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaSunny/DynamicPricingModeling"><b>jaSunny/DynamicPricingModeling</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">27</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-guard-plugin"><b>hashgraph-online/hol-guard-plugin</b></a><br><sub>HOL Guard security integrations for AI harnesses, skills, MCP servers, agent frameworks, and plugin marketplaces</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/devopsthumb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devopsthumb/devopsthumb"><b>devopsthumb/devopsthumb</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">29</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/cryptographic-agent-execution-wg"><b>hashgraph-online/cryptographic-agent-execution-wg</b></a></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hcs-recursion-sdk"><b>hashgraph-online/hcs-recursion-sdk</b></a><br><sub>The official SDK for utilizing HCS-3 Recursion. The Recursion SDK is a powerful and flexible tool designed to simplify…</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/mtnCapital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mtnCapital/mtncapital.xyz"><b>mtnCapital/mtncapital.xyz</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">32</td>
 <td><img src="https://github.com/trinity-tech-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinity-tech-io/feeds-capsule"><b>trinity-tech-io/feeds-capsule</b></a><br><sub>(Deprecated) Feeds Capsule is a decentralized social platform application where users remain in full control of their o…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">33</td>
 <td><img src="https://github.com/FxDAO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxDAO/FxDAO-SC"><b>FxDAO/FxDAO-SC</b></a><br><sub>Smart Contracts for the https://fxdao.io protocol</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">34</td>
 <td><img src="https://github.com/hraqe-pro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hraqe-pro/TCPTutorial"><b>hraqe-pro/TCPTutorial</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">35</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/conversational-agent"><b>hashgraph-online/conversational-agent</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/djan-guy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djan-guy/Django-Tutorial"><b>djan-guy/Django-Tutorial</b></a><br><sub>Django Start to Finish</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">37</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-claude-skills"><b>hashgraph-online/hol-claude-skills</b></a><br><sub>Claude Code slash commands for Universal AI Agent Discovery - search 59,000+ agents, resolve UAIDs, chat with AI agents…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/Synbo-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Synbo-Tech/Data"><b>Synbo-Tech/Data</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">39</td>
 <td><img src="https://github.com/jkeliman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkeliman/kingdom-study-tools-for-obsidian"><b>jkeliman/kingdom-study-tools-for-obsidian</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">40</td>
 <td><img src="https://github.com/feedsnetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/feedsnetwork/FeedsDWebApp"><b>feedsnetwork/FeedsDWebApp</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">41</td>
 <td><img src="https://github.com/deltav-deltaverse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deltav-deltaverse/DeltaVerse"><b>deltav-deltaverse/DeltaVerse</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">42</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/ai-sdk-registry-broker"><b>hashgraph-online/ai-sdk-registry-broker</b></a><br><sub>Vercel AI SDK tools for Universal AI Agent Discovery - 59,000+ agents across NANDA, MCP, A2A, Virtuals &#124; https://hol.org</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/registry-broker-codex-plugin"><b>hashgraph-online/registry-broker-codex-plugin</b></a><br><sub>Codex plugin and MCP server for summoning Registry Broker specialists from inside OpenAI Codex.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/bonq-ch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bonq-ch/ui-sample"><b>bonq-ch/ui-sample</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Chemix-Eco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chemix-Eco/ChemixLaunch"><b>Chemix-Eco/ChemixLaunch</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">46</td>
 <td><img src="https://github.com/djan-goon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djan-goon/Fitness-thing"><b>djan-goon/Fitness-thing</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">47</td>
 <td><img src="https://github.com/GhostXByMcafee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GhostXByMcafee/ghostx-coin"><b>GhostXByMcafee/ghostx-coin</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">48</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/context-graph-benchmark"><b>hashgraph-online/context-graph-benchmark</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/cve-2026-142748-nemesiis-iis-rce"><b>hashgraph-online/cve-2026-142748-nemesiis-iis-rce</b></a><br><sub>Defensive notes for CVE-2026-142748 (NemesIIS, .NET Framework on IIS, exploited): patch KBs, machine key rotation, dete…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hcs-7-toolkit"><b>hashgraph-online/hcs-7-toolkit</b></a><br><sub>A TypeScript bridge for integrating WebAssembly modules with HCS-7 topics on the Hedera network. This package provides…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-claude-md"><b>hashgraph-online/hol-claude-md</b></a><br><sub>CLAUDE.md templates for Hashgraph Online development - Claude Code guidelines for AI agent projects &#124; https://hol.org</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-cursorrules"><b>hashgraph-online/hol-cursorrules</b></a><br><sub>Cursor AI rules for Hashgraph Online development - TypeScript SDK, Registry Broker, AI agents on Hedera &#124; https://hol.o…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/trust-adapter-layer-wg"><b>hashgraph-online/trust-adapter-layer-wg</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/TheErebusProject.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheErebusProject/ErebusMarketplaceScript"><b>TheErebusProject/ErebusMarketplaceScript</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Blade</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">55</td>
 <td><img src="https://github.com/usrlibzy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usrlibzy/w5100s-verilog"><b>usrlibzy/w5100s-verilog</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Verilog</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">56</td>
 <td><img src="https://github.com/IOTAContentCreatorDAO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IOTAContentCreatorDAO/discord-ultimate-price-bot"><b>IOTAContentCreatorDAO/discord-ultimate-price-bot</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">57</td>
 <td><img src="https://github.com/pythonkwaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pythonkwaj/python_basics_with_jupyter"><b>pythonkwaj/python&#95;basics&#95;with&#95;jupyter</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">58</td>
 <td><img src="https://github.com/tasdao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tasdao/digest"><b>tasdao/digest</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">59</td>
 <td><img src="https://github.com/AGON-Markets.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AGON-Markets/agon-markets.github.io"><b>AGON-Markets/agon-markets.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">60</td>
 <td><img src="https://github.com/AHALIA-COMPUTER-SOCIETY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHALIA-COMPUTER-SOCIETY/.github"><b>AHALIA-COMPUTER-SOCIETY/.github</b></a> <sub>archived</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">61</td>
 <td><img src="https://github.com/baolood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baolood/project-anchor"><b>baolood/project-anchor</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">62</td>
 <td><img src="https://github.com/bloodangelbourne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bloodangelbourne/bloodangelbourne"><b>bloodangelbourne/bloodangelbourne</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">63</td>
 <td><img src="https://github.com/broomredzilla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/broomredzilla/broomredzilla"><b>broomredzilla/broomredzilla</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">64</td>
 <td><img src="https://github.com/cakespolbatona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cakespolbatona/cakespolbatona"><b>cakespolbatona/cakespolbatona</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">65</td>
 <td><img src="https://github.com/casanovacoolboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casanovacoolboy/casanovacoolboy"><b>casanovacoolboy/casanovacoolboy</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">66</td>
 <td><img src="https://github.com/cryptortrust.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptortrust/WBIBToken"><b>cryptortrust/WBIBToken</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">67</td>
 <td><img src="https://github.com/CyberPunkIndia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberPunkIndia/Hackathon1.1"><b>CyberPunkIndia/Hackathon1.1</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Dark-Captcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Captcha/.github"><b>Dark-Captcha/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">69</td>
 <td><img src="https://github.com/disasterboyximik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disasterboyximik/disasterboyximik"><b>disasterboyximik/disasterboyximik</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">70</td>
 <td><img src="https://github.com/djan-girl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djan-girl/EduPortal"><b>djan-girl/EduPortal</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">71</td>
 <td><img src="https://github.com/djan-god.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djan-god/DJANGO-squared"><b>djan-god/DJANGO-squared</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">72</td>
 <td><img src="https://github.com/djan-guru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djan-guru/portal"><b>djan-guru/portal</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">73</td>
 <td><img src="https://github.com/EKSwitaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EKSwitaj/datasciencecoursera"><b>EKSwitaj/datasciencecoursera</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">74</td>
 <td><img src="https://github.com/harvardarrow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harvardarrow/harvardarrow"><b>harvardarrow/harvardarrow</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">75</td>
 <td><img src="https://github.com/joschbrennerfloor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joschbrennerfloor/node-bunyan"><b>joschbrennerfloor/node-bunyan</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Jotrandhawa86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jotrandhawa86/Jotrandhawa86"><b>Jotrandhawa86/Jotrandhawa86</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">77</td>
 <td><img src="https://github.com/laAnro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laAnro/laAnro"><b>laAnro/laAnro</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">78</td>
 <td><img src="https://github.com/luckyguykeep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luckyguykeep/luckyguykeep"><b>luckyguykeep/luckyguykeep</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">79</td>
 <td><img src="https://github.com/mecrmi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mecrmi/MS365CallFlowVisual"><b>mecrmi/MS365CallFlowVisual</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">80</td>
 <td><img src="https://github.com/ms-spring.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ms-spring/Springgame2"><b>ms-spring/Springgame2</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">81</td>
 <td><img src="https://github.com/onetwosfunnycraft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onetwosfunnycraft/onetwosfunnycraft"><b>onetwosfunnycraft/onetwosfunnycraft</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">82</td>
 <td><img src="https://github.com/The-Enhanced-Company.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/The-Enhanced-Company/.github"><b>The-Enhanced-Company/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">83</td>
 <td><img src="https://github.com/zettahash-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zettahash-dev/security-audit"><b>zettahash-dev/security-audit</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -451,9 +612,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 60 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 0 stars; 83 attributed candidates are tracked.
 - 38 entries were carried over from the previous dataset and are pending revalidation.
-- 57 multi-repository owners are queued for expansion.
+- 56 multi-repository owners are queued for expansion.
 - **Location discovery:** term 24 of 62 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

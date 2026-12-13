@@ -58,17 +58,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/abizarleman"><img src="https://avatars.githubusercontent.com/u/56353860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abizarleman"><b>Abizar Leman</b></a><br><sub>&#64;abizarleman</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">11</td>
+<td><sub>Brunei Darussalam</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/sk8teroy"><img src="https://avatars.githubusercontent.com/u/4666262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sk8teroy"><b>sk8teroy</b></a><br><sub>&#64;sk8teroy</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">16</td>
 <td><sub>Brunei</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/abizarleman"><img src="https://avatars.githubusercontent.com/u/56353860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abizarleman"><b>Abizar Leman</b></a><br><sub>&#64;abizarleman</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">11</td>
-<td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -205,45 +205,45 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/Zylioth"><img src="https://avatars.githubusercontent.com/u/180102364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zylioth"><b>Muhammad Amir Sabrin bin Mohamad Ali</b></a><br><sub>&#64;Zylioth</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">9</td>
-<td><sub>Brunei</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/MadHazz"><img src="https://avatars.githubusercontent.com/u/113887659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MadHazz"><b>Ahmad Ghazali Bin Haji Hanipah</b></a><br><sub>&#64;MadHazz</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td><sub>Bandar Seri Begawan, Brunei Muara District, Neg…</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/akasmirhan4"><img src="https://avatars.githubusercontent.com/u/38617768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akasmirhan4"><b>Amirrul Kasmirhan</b></a><br><sub>&#64;akasmirhan4</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">26</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Wollabebes"><img src="https://avatars.githubusercontent.com/u/58616952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wollabebes"><b>Wollabebes Chocolatefudge</b></a><br><sub>&#64;Wollabebes</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">21</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/kuroza"><img src="https://avatars.githubusercontent.com/u/24704618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kuroza"><b>Harith Sufri</b></a><br><sub>&#64;kuroza</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">10</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/ailabspace"><img src="https://avatars.githubusercontent.com/u/50574877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ailabspace"><b>AI Lab</b></a><br><sub>&#64;ailabspace</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">9</td>
 <td><sub>Robotic and Intelligent Systems Lab (ROBOLAB),…</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/Zylioth"><img src="https://avatars.githubusercontent.com/u/180102364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zylioth"><b>Muhammad Amir Sabrin bin Mohamad Ali</b></a><br><sub>&#64;Zylioth</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">9</td>
+<td><sub>Brunei</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/VG.json">JSON</a> |
 
-> **Not yet re-verified.** 53 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 46 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -361,7 +361,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/khaliidrahiim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khaliidrahiim/wgo"><b>khaliidrahiim/wgo</b></a></td>
+<td><img src="https://github.com/khaliidrahiim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khaliidrahiim/wgo"><b>khaliidrahiim/wgo</b></a><br><sub>Wa Goin&#39; On? Your start to what&#39;s happening in The Virgin Islands.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
@@ -375,14 +375,14 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/DeLenglobal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeLenglobal/Governance"><b>DeLenglobal/Governance</b></a></td>
+<td><img src="https://github.com/DeLenglobal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeLenglobal/Governance"><b>DeLenglobal/Governance</b></a><br><sub>DeLen Global governance repository for decentralized infrastructure, real-world asset tokenization, and financial syste…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/Domi261.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Domi261/Domi261"><b>Domi261/Domi261</b></a></td>
+<td><img src="https://github.com/Domi261.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Domi261/Domi261"><b>Domi261/Domi261</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 114 attributed candidates are tracked.
-- 53 entries were carried over from the previous dataset and are pending revalidation.
+- 46 entries were carried over from the previous dataset and are pending revalidation.
 - 112 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -74,7 +74,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/fauzaanu"><img src="https://avatars.githubusercontent.com/u/86226565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fauzaanu"><b>Fauzaan Gasim</b></a><br><sub>&#64;fauzaanu</sub></td>
 <td align="right"><b>83</b></td>
-<td align="right">248</td>
+<td align="right">230</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -506,37 +506,37 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/mohamed-aiman"><img src="https://avatars.githubusercontent.com/u/14019247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamed-aiman"><b>Mohamed Aiman</b></a><br><sub>&#64;mohamed-aiman</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">90</td>
+<td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/mnazaal"><img src="https://avatars.githubusercontent.com/u/18580527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mnazaal"><b>Nazaal</b></a><br><sub>&#64;mnazaal</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">26</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/nullptrz"><img src="https://avatars.githubusercontent.com/u/35647978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nullptrz"><b>Ali Ahsan Saeed</b></a><br><sub>&#64;nullptrz</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">10</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/infosecjunky"><img src="https://avatars.githubusercontent.com/u/909969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/infosecjunky"><b>farxad</b></a><br><sub>&#64;infosecjunky</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">9</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/ashrafmajdee"><img src="https://avatars.githubusercontent.com/u/3441250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashrafmajdee"><b>Ashraf</b></a><br><sub>&#64;ashrafmajdee</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">444</td>
-<td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/mohamed-aiman"><img src="https://avatars.githubusercontent.com/u/14019247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamed-aiman"><b>Mohamed Aiman</b></a><br><sub>&#64;mohamed-aiman</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">90</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -702,59 +702,59 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><a href="https://github.com/imadeous"><img src="https://avatars.githubusercontent.com/u/20029603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imadeous"><b>Mohamed Imad</b></a><br><sub>&#64;imadeous</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">18</td>
+<td><sub>Funadhoo</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/abbu"><img src="https://avatars.githubusercontent.com/u/878223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbu"><b>Abbu Ali</b></a><br><sub>&#64;abbu</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/NiyaliTravel"><img src="https://avatars.githubusercontent.com/u/225065969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NiyaliTravel"><b>Neo Transcend</b></a><br><sub>&#64;NiyaliTravel</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Male, Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/ibrahimhuycn"><img src="https://avatars.githubusercontent.com/u/25236192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimhuycn"><b>Ibrahim Hussain</b></a><br><sub>&#64;ibrahimhuycn</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">51</td>
 <td><sub>Male&#39;, Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><a href="https://github.com/mafuth"><img src="https://avatars.githubusercontent.com/u/57235839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mafuth"><b>Mohamed Mafaaz</b></a><br><sub>&#64;mafuth</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">50</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><a href="https://github.com/islandboymv"><img src="https://avatars.githubusercontent.com/u/90321630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/islandboymv"><b>Mifzaal Abdul Bari</b></a><br><sub>&#64;islandboymv</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">32</td>
 <td><sub>Malé, Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><a href="https://github.com/alinauf"><img src="https://avatars.githubusercontent.com/u/17229359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alinauf"><b>Nauf</b></a><br><sub>&#64;alinauf</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">23</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><a href="https://github.com/naufudge"><img src="https://avatars.githubusercontent.com/u/130215373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naufudge"><b>Nauf</b></a><br><sub>&#64;naufudge</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">22</td>
 <td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/imadeous"><img src="https://avatars.githubusercontent.com/u/20029603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imadeous"><b>Mohamed Imad</b></a><br><sub>&#64;imadeous</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">18</td>
-<td><sub>Funadhoo</sub></td>
 </tr>
 <tr>
 <td align="right">106</td>

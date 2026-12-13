@@ -326,14 +326,14 @@
 <td align="right">44</td>
 <td><a href="https://github.com/jxfernand"><img src="https://avatars.githubusercontent.com/u/19819607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jxfernand"><b>Justo Fernandes</b></a><br><sub>&#64;jxfernand</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/marobo"><img src="https://avatars.githubusercontent.com/u/12780301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marobo"><b>Onorio de Jesus Afonso</b></a><br><sub>&#64;marobo</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><sub>Dili, East Timor</sub></td>
 </tr>
 <tr>

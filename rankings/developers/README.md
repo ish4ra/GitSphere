@@ -29,11 +29,11 @@ Discover GitHub users ranked by followers.
 | 🇦🇶 [Antarctica](./antarctica.md) | 🟡 Provisional | 556 | <sub>&#64;Washi1337 · 623</sub> | 06 Dec 2026 |
 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟡 Provisional | 61 | <sub>&#64;iluvvamps · 150</sub> | 08 Dec 2026 |
 | 🇦🇷 [Argentina](./argentina.md) | 🟡 Provisional | 1,000 | <sub>&#64;goncy · 5.1k</sub> | 06 Dec 2026 |
-| 🇦🇲 [Armenia](./armenia.md) | 🟡 Provisional | 935 | <sub>&#64;Robi2810 · 1.8k</sub> | 06 Dec 2026 |
+| 🇦🇲 [Armenia](./armenia.md) | 🟡 Provisional | 936 | <sub>&#64;Robi2810 · 1.8k</sub> | 06 Dec 2026 |
 | 🇦🇼 [Aruba](./aruba.md) | 🟢 Published | 156 | <sub>&#64;EstherPlomp · 69</sub> | 06 Dec 2026 |
 | 🇦🇺 [Australia](./australia.md) | 🟢 Published | 1,000 | <sub>&#64;nicknochnack · 13k</sub> | 06 Dec 2026 |
 | 🇦🇹 [Austria](./austria.md) | 🟡 Provisional | 1,000 | <sub>&#64;mitsuhiko · 27k</sub> | 06 Dec 2026 |
-| 🇦🇿 [Azerbaijan](./azerbaijan.md) | 🟡 Provisional | 942 | <sub>&#64;martian56 · 2.1k</sub> | 06 Dec 2026 |
+| 🇦🇿 [Azerbaijan](./azerbaijan.md) | 🟡 Provisional | 943 | <sub>&#64;martian56 · 2.1k</sub> | 06 Dec 2026 |
 
 ### B
 
@@ -43,14 +43,14 @@ Discover GitHub users ranked by followers.
 | 🇧🇭 [Bahrain](./bahrain.md) | 🟡 Provisional | 515 | <sub>&#64;walidshaari · 722</sub> | 06 Dec 2026 |
 | 🇧🇩 [Bangladesh](./bangladesh.md) | 🟡 Provisional | 1,000 | <sub>&#64;htr-tech · 13k</sub> | 06 Dec 2026 |
 | 🇧🇧 [Barbados](./barbados.md) | 🟢 Published | 367 | <sub>&#64;daley-mottley · 543</sub> | 06 Dec 2026 |
-| 🇧🇾 [Belarus](./belarus.md) | 🟡 Provisional | 938 | <sub>&#64;BEPb · 29k</sub> | 06 Dec 2026 |
+| 🇧🇾 [Belarus](./belarus.md) | 🟡 Provisional | 937 | <sub>&#64;BEPb · 29k</sub> | 06 Dec 2026 |
 | 🇧🇪 [Belgium](./belgium.md) | 🟡 Provisional | 1,000 | <sub>&#64;folke · 11k</sub> | 06 Dec 2026 |
 | 🇧🇿 [Belize](./belize.md) | 🟡 Provisional | 374 | <sub>&#64;AlexDev404 · 114</sub> | 06 Dec 2026 |
 | 🇧🇯 [Benin](./benin.md) | 🟡 Provisional | 270 | <sub>&#64;JideGuru · 2.2k</sub> | 07 Dec 2026 |
 | 🇧🇲 [Bermuda](./bermuda.md) | 🟢 Published | 275 | <sub>&#64;raggi · 912</sub> | 06 Dec 2026 |
 | 🇧🇹 [Bhutan](./bhutan.md) | 🟡 Provisional | 765 | <sub>&#64;kinleyrabgay · 141</sub> | 06 Dec 2026 |
 | 🇧🇴 [Bolivia](./bolivia.md) | 🟡 Provisional | 800 | <sub>&#64;Frosmin · 2.5k</sub> | 06 Dec 2026 |
-| 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟡 Provisional | 644 | <sub>&#64;marjanovicbrane · 973</sub> | 06 Dec 2026 |
+| 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟡 Provisional | 645 | <sub>&#64;marjanovicbrane · 973</sub> | 06 Dec 2026 |
 | 🇧🇼 [Botswana](./botswana.md) | 🟡 Provisional | 539 | <sub>&#64;Fuzzworth · 244</sub> | 06 Dec 2026 |
 | 🇧🇻 [Bouvet Island](./bouvet-island.md) | 🟢 Published | 18 | <sub>&#64;KirarinSnow · 26</sub> | 07 Dec 2026 |
 | 🇧🇷 [Brazil](./brazil.md) | 🟢 Published | 1,000 | <sub>&#64;gustavoguanabara · 119k</sub> | 06 Dec 2026 |
@@ -66,7 +66,7 @@ Discover GitHub users ranked by followers.
 | Country | Status | Developers | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
 | 🇰🇭 [Cambodia](./cambodia.md) | 🟡 Provisional | 437 | <sub>&#64;DJ-Raven · 1.2k</sub> | 06 Dec 2026 |
-| 🇨🇲 [Cameroon](./cameroon.md) | 🟡 Provisional | 760 | <sub>&#64;JOELNATHAN544 · 1.4k</sub> | 06 Dec 2026 |
+| 🇨🇲 [Cameroon](./cameroon.md) | 🟡 Provisional | 759 | <sub>&#64;JOELNATHAN544 · 1.4k</sub> | 06 Dec 2026 |
 | 🇨🇦 [Canada](./canada.md) | 🟢 Published | 1,000 | <sub>&#64;wesbos · 37k</sub> | 06 Dec 2026 |
 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟡 Provisional | 438 | <sub>&#64;Shipow · 903</sub> | 06 Dec 2026 |
 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟢 Published | 48 | <sub>&#64;UncleJ4ck · 153</sub> | 07 Dec 2026 |
@@ -82,7 +82,7 @@ Discover GitHub users ranked by followers.
 | 🇨🇰 [Cook Islands](./cook-islands.md) | 🟡 Provisional | 34 | <sub>&#64;cacamelio · 17</sub> | 06 Dec 2026 |
 | 🇨🇷 [Costa Rica](./costa-rica.md) | 🟡 Provisional | 920 | <sub>&#64;Klerith · 16k</sub> | 06 Dec 2026 |
 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟡 Provisional | 470 | <sub>&#64;Langageneo · 406</sub> | 06 Dec 2026 |
-| 🇭🇷 [Croatia](./croatia.md) | 🟡 Provisional | 791 | <sub>&#64;adrianhajdin · 38k</sub> | 06 Dec 2026 |
+| 🇭🇷 [Croatia](./croatia.md) | 🟡 Provisional | 984 | <sub>&#64;adrianhajdin · 38k</sub> | 06 Dec 2026 |
 | 🇨🇺 [Cuba](./cuba.md) | 🟡 Provisional | 554 | <sub>&#64;apiad · 459</sub> | 06 Dec 2026 |
 | 🇨🇼 [Curaçao](./curacao.md) | 🟢 Published | 84 | <sub>&#64;BalusC · 448</sub> | 06 Dec 2026 |
 | 🇨🇾 [Cyprus](./cyprus.md) | 🟡 Provisional | 983 | <sub>&#64;zloirock · 7.5k</sub> | 06 Dec 2026 |
@@ -107,7 +107,7 @@ Discover GitHub users ranked by followers.
 | 🇸🇻 [El Salvador](./el-salvador.md) | 🟡 Provisional | 645 | <sub>&#64;binux · 2.8k</sub> | 06 Dec 2026 |
 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟡 Provisional | 88 | <sub>&#64;gracycode · 55</sub> | 06 Dec 2026 |
 | 🇪🇷 [Eritrea](./eritrea.md) | 🟡 Provisional | 27 | <sub>&#64;afatinong · 8</sub> | 06 Dec 2026 |
-| 🇪🇪 [Estonia](./estonia.md) | 🟡 Provisional | 957 | <sub>&#64;visualGravitySense · 3.9k</sub> | 06 Dec 2026 |
+| 🇪🇪 [Estonia](./estonia.md) | 🟡 Provisional | 958 | <sub>&#64;visualGravitySense · 3.9k</sub> | 06 Dec 2026 |
 | 🇸🇿 [Eswatini](./eswatini.md) | 🟡 Provisional | 363 | <sub>&#64;wandilemawelela · 198</sub> | 06 Dec 2026 |
 | 🇪🇹 [Ethiopia](./ethiopia.md) | 🟡 Provisional | 1,000 | <sub>&#64;Ambesawi · 3.6k</sub> | 06 Dec 2026 |
 
@@ -117,7 +117,7 @@ Discover GitHub users ranked by followers.
 | :-- | :-- | --: | :-- | :-- |
 | 🇫🇰 [Falkland Islands](./falkland-islands.md) | 🟢 Published | 18 | <sub>&#64;trrt54999 · 7</sub> | 07 Dec 2026 |
 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟡 Provisional | 120 | <sub>&#64;kruseio · 190</sub> | 06 Dec 2026 |
-| 🇫🇯 [Fiji](./fiji.md) | 🟡 Provisional | 423 | <sub>&#64;vikichand · 519</sub> | 06 Dec 2026 |
+| 🇫🇯 [Fiji](./fiji.md) | 🟡 Provisional | 478 | <sub>&#64;vikichand · 519</sub> | 06 Dec 2026 |
 | 🇫🇮 [Finland](./finland.md) | 🟡 Provisional | 1,000 | <sub>&#64;Asabeneh · 23k</sub> | 06 Dec 2026 |
 | 🇫🇷 [France](./france.md) | 🟢 Published | 1,000 | <sub>&#64;elder-plinius · 26k</sub> | 06 Dec 2026 |
 | 🇬🇫 [French Guiana](./french-guiana.md) | 🟡 Provisional | 81 | <sub>&#64;Equim-chan · 452</sub> | 06 Dec 2026 |
@@ -129,19 +129,19 @@ Discover GitHub users ranked by followers.
 | Country | Status | Developers | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
 | 🇬🇦 [Gabon](./gabon.md) | 🟡 Provisional | 361 | <sub>&#64;yvan-ngoahitsi · 125</sub> | 06 Dec 2026 |
-| 🇬🇲 [Gambia](./gambia.md) | 🟡 Provisional | 424 | <sub>&#64;tamsirdev · 79</sub> | 06 Dec 2026 |
-| 🇬🇪 [Georgia](./georgia.md) | 🟡 Provisional | 495 | <sub>&#64;thecodeholic · 3.8k</sub> | 06 Dec 2026 |
+| 🇬🇲 [Gambia](./gambia.md) | 🟡 Provisional | 426 | <sub>&#64;tamsirdev · 79</sub> | 06 Dec 2026 |
+| 🇬🇪 [Georgia](./georgia.md) | 🟡 Provisional | 499 | <sub>&#64;thecodeholic · 3.8k</sub> | 06 Dec 2026 |
 | 🇩🇪 [Germany](./germany.md) | 🟢 Published | 1,000 | <sub>&#64;schacon · 14k</sub> | 06 Dec 2026 |
 | 🇬🇭 [Ghana](./ghana.md) | 🟡 Provisional | 549 | <sub>&#64;ortonb110 · 1.6k</sub> | 06 Dec 2026 |
 | 🇬🇮 [Gibraltar](./gibraltar.md) | 🟢 Published | 272 | <sub>&#64;miohtama · 574</sub> | 06 Dec 2026 |
 | 🇬🇷 [Greece](./greece.md) | 🟡 Provisional | 1,000 | <sub>&#64;gakonst · 5.7k</sub> | 06 Dec 2026 |
-| 🇬🇱 [Greenland](./greenland.md) | 🟡 Provisional | 163 | <sub>&#64;aantoooon · 1.5k</sub> | 06 Dec 2026 |
-| 🇬🇩 [Grenada](./grenada.md) | 🟡 Provisional | 123 | <sub>&#64;bukosabino · 681</sub> | 06 Dec 2026 |
+| 🇬🇱 [Greenland](./greenland.md) | 🟡 Provisional | 172 | <sub>&#64;aantoooon · 1.5k</sub> | 06 Dec 2026 |
+| 🇬🇩 [Grenada](./grenada.md) | 🟡 Provisional | 217 | <sub>&#64;bukosabino · 681</sub> | 06 Dec 2026 |
 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟡 Provisional | 271 | <sub>&#64;iamcryptoki · 142</sub> | 06 Dec 2026 |
-| 🇬🇺 [Guam](./guam.md) | 🟡 Provisional | 181 | <sub>&#64;cshellz · 218</sub> | 06 Dec 2026 |
-| 🇬🇹 [Guatemala](./guatemala.md) | 🟡 Provisional | 564 | <sub>&#64;ykro · 437</sub> | 06 Dec 2026 |
+| 🇬🇺 [Guam](./guam.md) | 🟡 Provisional | 183 | <sub>&#64;cshellz · 218</sub> | 06 Dec 2026 |
+| 🇬🇹 [Guatemala](./guatemala.md) | 🟡 Provisional | 860 | <sub>&#64;ykro · 437</sub> | 06 Dec 2026 |
 | 🇬🇬 [Guernsey](./guernsey.md) | 🟡 Provisional | 149 | <sub>&#64;damieng · 779</sub> | 06 Dec 2026 |
-| 🇬🇳 [Guinea](./guinea.md) | 🟡 Provisional | 399 | <sub>&#64;SouleymaneSy7 · 458</sub> | 06 Dec 2026 |
+| 🇬🇳 [Guinea](./guinea.md) | 🟡 Provisional | 402 | <sub>&#64;SouleymaneSy7 · 458</sub> | 06 Dec 2026 |
 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟡 Provisional | 57 | <sub>&#64;snrpato · 103</sub> | 06 Dec 2026 |
 | 🇬🇾 [Guyana](./guyana.md) | 🟡 Provisional | 281 | <sub>&#64;Valmpyre · 524</sub> | 06 Dec 2026 |
 
@@ -149,21 +149,21 @@ Discover GitHub users ranked by followers.
 
 | Country | Status | Developers | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇭🇹 [Haiti](./haiti.md) | 🟡 Provisional | 733 | <sub>&#64;DEVPRIMIS · 315</sub> | 06 Dec 2026 |
+| 🇭🇹 [Haiti](./haiti.md) | 🟡 Provisional | 737 | <sub>&#64;DEVPRIMIS · 316</sub> | 06 Dec 2026 |
 | 🇭🇲 [Heard &amp; McDonald Islands](./heard-mcdonald-islands.md) | 🟢 Published | 13 | <sub>&#64;R-Pax · 5</sub> | 06 Dec 2026 |
-| 🇭🇳 [Honduras](./honduras.md) | 🟡 Provisional | 535 | <sub>&#64;Siumauricio · 627</sub> | 06 Dec 2026 |
+| 🇭🇳 [Honduras](./honduras.md) | 🟡 Provisional | 777 | <sub>&#64;Siumauricio · 627</sub> | 06 Dec 2026 |
 | 🇭🇰 [Hong Kong](./hong-kong.md) | 🟡 Provisional | 1,000 | <sub>&#64;tiann · 9.8k</sub> | 06 Dec 2026 |
-| 🇭🇺 [Hungary](./hungary.md) | 🟡 Provisional | 936 | <sub>&#64;Jones-6199 · 5.4k</sub> | 06 Dec 2026 |
+| 🇭🇺 [Hungary](./hungary.md) | 🟡 Provisional | 1,000 | <sub>&#64;Jones-6199 · 5.4k</sub> | 06 Dec 2026 |
 
 ### I
 
 | Country | Status | Developers | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇮🇸 [Iceland](./iceland.md) | 🟡 Provisional | 720 | <sub>&#64;COUNTRY-HUMANS · 6.3k</sub> | 06 Dec 2026 |
+| 🇮🇸 [Iceland](./iceland.md) | 🟡 Provisional | 962 | <sub>&#64;COUNTRY-HUMANS · 6.3k</sub> | 06 Dec 2026 |
 | 🇮🇳 [India](./india.md) | 🟢 Published | 1,000 | <sub>&#64;hiteshchoudhary · 62k</sub> | 06 Dec 2026 |
 | 🇮🇩 [Indonesia](./indonesia.md) | 🟢 Published | 1,000 | <sub>&#64;sandhikagalih · 19k</sub> | 06 Dec 2026 |
 | 🇮🇷 [Iran](./iran.md) | 🟢 Published | 1,000 | <sub>&#64;Ali-hey-0 · 14k</sub> | 06 Dec 2026 |
-| 🇮🇶 [Iraq](./iraq.md) | 🟡 Provisional | 465 | <sub>&#64;Aziz-AXG · 3.6k</sub> | 06 Dec 2026 |
+| 🇮🇶 [Iraq](./iraq.md) | 🟡 Provisional | 466 | <sub>&#64;Aziz-AXG · 3.6k</sub> | 06 Dec 2026 |
 | 🇮🇪 [Ireland](./ireland.md) | 🟡 Provisional | 1,000 | <sub>&#64;xcontcom · 13k</sub> | 06 Dec 2026 |
 | 🇮🇲 [Isle of Man](./isle-of-man.md) | 🟡 Provisional | 362 | <sub>&#64;jackmoore · 1.9k</sub> | 06 Dec 2026 |
 | 🇮🇱 [Israel](./israel.md) | 🟡 Provisional | 1,000 | <sub>&#64;goldbergyoni · 4.9k</sub> | 06 Dec 2026 |
@@ -173,10 +173,10 @@ Discover GitHub users ranked by followers.
 
 | Country | Status | Developers | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇯🇲 [Jamaica](./jamaica.md) | 🟡 Provisional | 439 | <sub>&#64;trevoirwilliams · 1.5k</sub> | 06 Dec 2026 |
+| 🇯🇲 [Jamaica](./jamaica.md) | 🟡 Provisional | 538 | <sub>&#64;trevoirwilliams · 1.5k</sub> | 06 Dec 2026 |
 | 🇯🇵 [Japan](./japan.md) | 🟢 Published | 1,000 | <sub>&#64;antfu · 41k</sub> | 06 Dec 2026 |
-| 🇯🇪 [Jersey](./jersey.md) | 🟡 Provisional | 80 | <sub>&#64;digitalbuddha · 792</sub> | 06 Dec 2026 |
-| 🇯🇴 [Jordan](./jordan.md) | 🟡 Provisional | 658 | <sub>&#64;waelodeh98 · 1.1k</sub> | 06 Dec 2026 |
+| 🇯🇪 [Jersey](./jersey.md) | 🟡 Provisional | 89 | <sub>&#64;digitalbuddha · 792</sub> | 06 Dec 2026 |
+| 🇯🇴 [Jordan](./jordan.md) | 🟡 Provisional | 871 | <sub>&#64;waelodeh98 · 1.1k</sub> | 06 Dec 2026 |
 
 ### K
 
@@ -194,13 +194,13 @@ Discover GitHub users ranked by followers.
 | Country | Status | Developers | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
 | 🇱🇦 [Laos](./laos.md) | 🟡 Provisional | 610 | <sub>&#64;esticrayon · 611</sub> | 06 Dec 2026 |
-| 🇱🇻 [Latvia](./latvia.md) | 🟡 Provisional | 661 | <sub>&#64;GrayMamoru · 5.2k</sub> | 06 Dec 2026 |
+| 🇱🇻 [Latvia](./latvia.md) | 🟡 Provisional | 662 | <sub>&#64;GrayMamoru · 5.2k</sub> | 06 Dec 2026 |
 | 🇱🇧 [Lebanon](./lebanon.md) | 🟡 Provisional | 578 | <sub>&#64;SaraSoueidan · 4.4k</sub> | 06 Dec 2026 |
 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 Provisional | 564 | <sub>&#64;KamoheloKoali · 245</sub> | 06 Dec 2026 |
 | 🇱🇷 [Liberia](./liberia.md) | 🟡 Provisional | 828 | <sub>&#64;mdsomah · 301</sub> | 06 Dec 2026 |
 | 🇱🇾 [Libya](./libya.md) | 🟡 Provisional | 441 | <sub>&#64;tahaelfitouri · 225</sub> | 06 Dec 2026 |
 | 🇱🇮 [Liechtenstein](./liechtenstein.md) | 🟡 Provisional | 286 | <sub>&#64;mrmotchy · 335</sub> | 06 Dec 2026 |
-| 🇱🇹 [Lithuania](./lithuania.md) | 🟡 Provisional | 772 | <sub>&#64;PovilasKorop · 2.8k</sub> | 06 Dec 2026 |
+| 🇱🇹 [Lithuania](./lithuania.md) | 🟡 Provisional | 774 | <sub>&#64;PovilasKorop · 2.8k</sub> | 06 Dec 2026 |
 | 🇱🇺 [Luxembourg](./luxembourg.md) | 🟡 Provisional | 645 | <sub>&#64;qdm12 · 860</sub> | 06 Dec 2026 |
 
 ### M
@@ -210,23 +210,23 @@ Discover GitHub users ranked by followers.
 | 🇲🇴 [Macao](./macao.md) | 🟡 Provisional | 534 | <sub>&#64;ken0225 · 428</sub> | 06 Dec 2026 |
 | 🇲🇬 [Madagascar](./madagascar.md) | 🟡 Provisional | 625 | <sub>&#64;Kenainy-aizen · 1.2k</sub> | 06 Dec 2026 |
 | 🇲🇼 [Malawi](./malawi.md) | 🟡 Provisional | 519 | <sub>&#64;Iankulani · 2.8k</sub> | 06 Dec 2026 |
-| 🇲🇾 [Malaysia](./malaysia.md) | 🟡 Provisional | 912 | <sub>&#64;huseinzol05 · 1.9k</sub> | 06 Dec 2026 |
+| 🇲🇾 [Malaysia](./malaysia.md) | 🟡 Provisional | 918 | <sub>&#64;huseinzol05 · 1.9k</sub> | 06 Dec 2026 |
 | 🇲🇻 [Maldives](./maldives.md) | 🟡 Provisional | 883 | <sub>&#64;CustomIcon · 209</sub> | 06 Dec 2026 |
 | 🇲🇱 [Mali](./mali.md) | 🟡 Provisional | 742 | <sub>&#64;ibrahimkelly · 204</sub> | 06 Dec 2026 |
 | 🇲🇹 [Malta](./malta.md) | 🟡 Provisional | 586 | <sub>&#64;ripienaar · 4.1k</sub> | 06 Dec 2026 |
-| 🇲🇭 [Marshall Islands](./marshall-islands.md) | 🟡 Provisional | 39 | <sub>&#64;Naville · 1.3k</sub> | 06 Dec 2026 |
+| 🇲🇭 [Marshall Islands](./marshall-islands.md) | 🟡 Provisional | 39 | <sub>&#64;Naville · 1.3k</sub> | 08 Dec 2026 |
 | 🇲🇶 [Martinique](./martinique.md) | 🟡 Provisional | 180 | <sub>&#64;diasjorge · 86</sub> | 06 Dec 2026 |
 | 🇲🇷 [Mauritania](./mauritania.md) | 🟡 Provisional | 365 | <sub>&#64;AymanMady · 157</sub> | 06 Dec 2026 |
 | 🇲🇺 [Mauritius](./mauritius.md) | 🟡 Provisional | 443 | <sub>&#64;Abdur-rahmaanJ · 725</sub> | 06 Dec 2026 |
 | 🇾🇹 [Mayotte](./mayotte.md) | 🟡 Provisional | 66 | <sub>&#64;beeraw · 34</sub> | 06 Dec 2026 |
 | 🇲🇽 [Mexico](./mexico.md) | 🟡 Provisional | 1,000 | <sub>&#64;LeonidasEsteban · 5.1k</sub> | 06 Dec 2026 |
 | 🇫🇲 [Micronesia](./micronesia.md) | 🟡 Provisional | 27 | <sub>&#64;MotherSphere · 59</sub> | 06 Dec 2026 |
-| 🇲🇩 [Moldova](./moldova.md) | 🟡 Provisional | 426 | <sub>&#64;face-hh · 2.3k</sub> | 06 Dec 2026 |
+| 🇲🇩 [Moldova](./moldova.md) | 🟡 Provisional | 427 | <sub>&#64;face-hh · 2.3k</sub> | 06 Dec 2026 |
 | 🇲🇨 [Monaco](./monaco.md) | 🟡 Provisional | 384 | <sub>&#64;brighteyekid · 183</sub> | 06 Dec 2026 |
 | 🇲🇳 [Mongolia](./mongolia.md) | 🟡 Provisional | 506 | <sub>&#64;tortuvshin · 1.7k</sub> | 06 Dec 2026 |
 | 🇲🇪 [Montenegro](./montenegro.md) | 🟡 Provisional | 428 | <sub>&#64;therustmonk · 797</sub> | 06 Dec 2026 |
 | 🇲🇸 [Montserrat](./montserrat.md) | 🟢 Published | 20 | <sub>&#64;m3f157O · 17</sub> | 13 Dec 2026 |
-| 🇲🇦 [Morocco](./morocco.md) | 🟡 Provisional | 949 | <sub>&#64;alaesic · 4.1k</sub> | 06 Dec 2026 |
+| 🇲🇦 [Morocco](./morocco.md) | 🟡 Provisional | 950 | <sub>&#64;alaesic · 4.1k</sub> | 06 Dec 2026 |
 | 🇲🇿 [Mozambique](./mozambique.md) | 🟡 Provisional | 458 | <sub>&#64;DandelionSprout · 455</sub> | 06 Dec 2026 |
 | 🇲🇲 [Myanmar (Burma)](./myanmar-burma.md) | 🟡 Provisional | 291 | <sub>&#64;eimg · 4.4k</sub> | 06 Dec 2026 |
 
@@ -236,17 +236,17 @@ Discover GitHub users ranked by followers.
 | :-- | :-- | --: | :-- | :-- |
 | 🇳🇦 [Namibia](./namibia.md) | 🟡 Provisional | 429 | <sub>&#64;dolotech · 185</sub> | 06 Dec 2026 |
 | 🇳🇷 [Nauru](./nauru.md) | 🟢 Published | 15 | <sub>&#64;Melonbwead · 115</sub> | 06 Dec 2026 |
-| 🇳🇵 [Nepal](./nepal.md) | 🟡 Provisional | 863 | <sub>&#64;OracleBrain · 16k</sub> | 06 Dec 2026 |
+| 🇳🇵 [Nepal](./nepal.md) | 🟡 Provisional | 865 | <sub>&#64;OracleBrain · 16k</sub> | 06 Dec 2026 |
 | 🇳🇱 [Netherlands](./netherlands.md) | 🟢 Published | 1,000 | <sub>&#64;lucasmontano · 9.7k</sub> | 06 Dec 2026 |
 | 🇳🇨 [New Caledonia](./new-caledonia.md) | 🟡 Provisional | 247 | <sub>&#64;AkiraLaine · 263</sub> | 06 Dec 2026 |
 | 🇳🇿 [New Zealand](./new-zealand.md) | 🟡 Provisional | 1,000 | <sub>&#64;ageron · 18k</sub> | 06 Dec 2026 |
-| 🇳🇮 [Nicaragua](./nicaragua.md) | 🟡 Provisional | 564 | <sub>&#64;CrisLottz · 2.1k</sub> | 06 Dec 2026 |
+| 🇳🇮 [Nicaragua](./nicaragua.md) | 🟡 Provisional | 565 | <sub>&#64;CrisLottz · 2.1k</sub> | 06 Dec 2026 |
 | 🇳🇪 [Niger](./niger.md) | 🟡 Provisional | 504 | <sub>&#64;petrozavodsky · 1.2k</sub> | 06 Dec 2026 |
 | 🇳🇬 [Nigeria](./nigeria.md) | 🟡 Provisional | 1,000 | <sub>&#64;OnyedikaBenjamin · 6.7k</sub> | 06 Dec 2026 |
 | 🇳🇺 [Niue](./niue.md) | 🟢 Published | 15 | <sub>&#64;Muchiachio · 131</sub> | 08 Dec 2026 |
 | 🇳🇫 [Norfolk Island](./norfolk-island.md) | 🟢 Published | 6 | <sub>&#64;mark-ssd · 5</sub> | 06 Dec 2026 |
 | 🇰🇵 [North Korea](./north-korea.md) | 🟡 Provisional | 443 | <sub>&#64;lijiaxing1997 · 218</sub> | 06 Dec 2026 |
-| 🇲🇰 [North Macedonia](./north-macedonia.md) | 🟡 Provisional | 948 | <sub>&#64;henryruhs · 649</sub> | 06 Dec 2026 |
+| 🇲🇰 [North Macedonia](./north-macedonia.md) | 🟡 Provisional | 949 | <sub>&#64;henryruhs · 649</sub> | 06 Dec 2026 |
 | 🇲🇵 [Northern Mariana Islands](./northern-mariana-islands.md) | 🟡 Provisional | 18 | <sub>&#64;donnaada · 27</sub> | 07 Dec 2026 |
 | 🇳🇴 [Norway](./norway.md) | 🟡 Provisional | 1,000 | <sub>&#64;jonhoo · 14k</sub> | 06 Dec 2026 |
 
@@ -264,11 +264,11 @@ Discover GitHub users ranked by followers.
 | 🇵🇼 [Palau](./palau.md) | 🟡 Provisional | 17 | <sub>&#64;nbaulesglobalsolutions · 23</sub> | 06 Dec 2026 |
 | 🇵🇸 [Palestine](./palestine.md) | 🟡 Provisional | 661 | <sub>&#64;shadeed · 1.9k</sub> | 06 Dec 2026 |
 | 🇵🇦 [Panama](./panama.md) | 🟡 Provisional | 522 | <sub>&#64;alebeta06 · 352</sub> | 06 Dec 2026 |
-| 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟡 Provisional | 549 | <sub>&#64;mohsinalimat · 651</sub> | 06 Dec 2026 |
+| 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟡 Provisional | 554 | <sub>&#64;mohsinalimat · 651</sub> | 06 Dec 2026 |
 | 🇵🇾 [Paraguay](./paraguay.md) | 🟡 Provisional | 584 | <sub>&#64;matiasinsaurralde · 2.1k</sub> | 06 Dec 2026 |
-| 🇵🇪 [Peru](./peru.md) | 🟡 Provisional | 861 | <sub>&#64;DanielArturoAlejoAlvarez · 2.8k</sub> | 06 Dec 2026 |
+| 🇵🇪 [Peru](./peru.md) | 🟡 Provisional | 862 | <sub>&#64;DanielArturoAlejoAlvarez · 2.8k</sub> | 06 Dec 2026 |
 | 🇵🇭 [Philippines](./philippines.md) | 🟡 Provisional | 1,000 | <sub>&#64;zshaian · 5.3k</sub> | 06 Dec 2026 |
-| 🇵🇳 [Pitcairn Islands](./pitcairn-islands.md) | 🟢 Published | 16 | <sub>&#64;ghost0x02 · 7</sub> | 06 Dec 2026 |
+| 🇵🇳 [Pitcairn Islands](./pitcairn-islands.md) | 🟢 Published | 16 | <sub>&#64;ghost0x02 · 7</sub> | 07 Dec 2026 |
 | 🇵🇱 [Poland](./poland.md) | 🟡 Provisional | 1,000 | <sub>&#64;josevalim · 16k</sub> | 06 Dec 2026 |
 | 🇵🇹 [Portugal](./portugal.md) | 🟡 Provisional | 1,000 | <sub>&#64;jonasschmedtmann · 29k</sub> | 06 Dec 2026 |
 | 🇵🇷 [Puerto Rico](./puerto-rico.md) | 🟡 Provisional | 579 | <sub>&#64;darkoperator · 2.2k</sub> | 06 Dec 2026 |
@@ -283,11 +283,11 @@ Discover GitHub users ranked by followers.
 
 | Country | Status | Developers | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟡 Provisional | 359 | <sub>&#64;chronoss09 · 218</sub> | 06 Dec 2026 |
+| 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟡 Provisional | 360 | <sub>&#64;chronoss09 · 218</sub> | 06 Dec 2026 |
 | 🇷🇪 [Réunion](./reunion.md) | 🟡 Provisional | 435 | <sub>&#64;pquentin · 191</sub> | 06 Dec 2026 |
 | 🇷🇴 [Romania](./romania.md) | 🟡 Provisional | 1,000 | <sub>&#64;florinpop17 · 16k</sub> | 06 Dec 2026 |
 | 🇷🇺 [Russia](./russia.md) | 🟡 Provisional | 1,000 | <sub>&#64;Kwynto · 14k</sub> | 06 Dec 2026 |
-| 🇷🇼 [Rwanda](./rwanda.md) | 🟡 Provisional | 711 | <sub>&#64;Edouard144 · 1.9k</sub> | 06 Dec 2026 |
+| 🇷🇼 [Rwanda](./rwanda.md) | 🟡 Provisional | 713 | <sub>&#64;Edouard144 · 1.9k</sub> | 06 Dec 2026 |
 
 ### S
 
@@ -295,27 +295,27 @@ Discover GitHub users ranked by followers.
 | :-- | :-- | --: | :-- | :-- |
 | 🇼🇸 [Samoa](./samoa.md) | 🟡 Provisional | 45 | <sub>&#64;Green-Ranger11 · 33</sub> | 06 Dec 2026 |
 | 🇸🇲 [San Marino](./san-marino.md) | 🟢 Published | 129 | <sub>&#64;agustingianni · 219</sub> | 06 Dec 2026 |
-| 🇸🇹 [São Tomé &amp; Príncipe](./sao-tome-principe.md) | 🟡 Provisional | 21 | <sub>&#64;benildebonfim · 47</sub> | 06 Dec 2026 |
-| 🇸🇦 [Saudi Arabia](./saudi-arabia.md) | 🟡 Provisional | 757 | <sub>&#64;Elbagoury · 1.5k</sub> | 06 Dec 2026 |
+| 🇸🇹 [São Tomé &amp; Príncipe](./sao-tome-principe.md) | 🟡 Provisional | 21 | <sub>&#64;benildebonfim · 46</sub> | 06 Dec 2026 |
+| 🇸🇦 [Saudi Arabia](./saudi-arabia.md) | 🟡 Provisional | 756 | <sub>&#64;Elbagoury · 1.5k</sub> | 06 Dec 2026 |
 | 🇸🇳 [Senegal](./senegal.md) | 🟡 Provisional | 447 | <sub>&#64;ManuSquall · 531</sub> | 06 Dec 2026 |
-| 🇷🇸 [Serbia](./serbia.md) | 🟡 Provisional | 398 | <sub>&#64;djvelimir · 11k</sub> | 06 Dec 2026 |
+| 🇷🇸 [Serbia](./serbia.md) | 🟡 Provisional | 402 | <sub>&#64;djvelimir · 11k</sub> | 06 Dec 2026 |
 | 🇸🇨 [Seychelles](./seychelles.md) | 🟡 Provisional | 195 | <sub>&#64;PandaVPN · 129</sub> | 06 Dec 2026 |
 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟡 Provisional | 821 | <sub>&#64;lshariprasad · 1.8k</sub> | 06 Dec 2026 |
 | 🇸🇬 [Singapore](./singapore.md) | 🟡 Provisional | 1,000 | <sub>&#64;yyx990803 · 112k</sub> | 06 Dec 2026 |
 | 🇸🇽 [Sint Maarten](./sint-maarten.md) | 🟢 Published | 27 | <sub>&#64;SxMAbel · 9</sub> | 07 Dec 2026 |
 | 🇸🇰 [Slovakia](./slovakia.md) | 🟡 Provisional | 800 | <sub>&#64;tibbi · 1.4k</sub> | 06 Dec 2026 |
-| 🇸🇮 [Slovenia](./slovenia.md) | 🟡 Provisional | 734 | <sub>&#64;zbejas · 3.0k</sub> | 06 Dec 2026 |
+| 🇸🇮 [Slovenia](./slovenia.md) | 🟡 Provisional | 736 | <sub>&#64;zbejas · 3.0k</sub> | 06 Dec 2026 |
 | 🇸🇧 [Solomon Islands](./solomon-islands.md) | 🟡 Provisional | 78 | <sub>&#64;anikwai · 33</sub> | 06 Dec 2026 |
-| 🇸🇴 [Somalia](./somalia.md) | 🟡 Provisional | 486 | <sub>&#64;CanoGel · 788</sub> | 06 Dec 2026 |
+| 🇸🇴 [Somalia](./somalia.md) | 🟡 Provisional | 486 | <sub>&#64;CanoGel · 787</sub> | 06 Dec 2026 |
 | 🇿🇦 [South Africa](./south-africa.md) | 🟡 Provisional | 1,000 | <sub>&#64;Carrington-dev · 3.8k</sub> | 06 Dec 2026 |
 | 🇬🇸 [South Georgia &amp; South Sandwich Islands](./south-georgia-south-sandwich-islands.md) | 🟢 Published | 15 | <sub>&#64;Voblit · 10</sub> | 06 Dec 2026 |
 | 🇰🇷 [South Korea](./south-korea.md) | 🟢 Published | 1,000 | <sub>&#64;jojoldu · 6.7k</sub> | 06 Dec 2026 |
 | 🇸🇸 [South Sudan](./south-sudan.md) | 🟡 Provisional | 373 | <sub>&#64;samccone · 2.3k</sub> | 06 Dec 2026 |
 | 🇪🇸 [Spain](./spain.md) | 🟢 Published | 1,000 | <sub>&#64;mouredev · 38k</sub> | 06 Dec 2026 |
-| 🇱🇰 [Sri Lanka](./sri-lanka.md) | 🟡 Provisional | 969 | <sub>&#64;Thizh · 4.0k</sub> | 06 Dec 2026 |
+| 🇱🇰 [Sri Lanka](./sri-lanka.md) | 🟡 Provisional | 973 | <sub>&#64;Thizh · 4.0k</sub> | 06 Dec 2026 |
 | 🇧🇱 [St. Barthélemy](./st-barthelemy.md) | 🟢 Published | 15 | <sub>&#64;cadiou · 7</sub> | 06 Dec 2026 |
 | 🇸🇭 [St. Helena](./st-helena.md) | 🟢 Published | 37 | <sub>&#64;Gabegi · 27</sub> | 07 Dec 2026 |
-| 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟡 Provisional | 58 | <sub>&#64;Allisterh · 66</sub> | 06 Dec 2026 |
+| 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟡 Provisional | 58 | <sub>&#64;Allisterh · 66</sub> | 10 Dec 2026 |
 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟡 Provisional | 206 | <sub>&#64;johnsBeharry · 142</sub> | 06 Dec 2026 |
 | 🇲🇫 [St. Martin](./st-martin.md) | 🟢 Published | 26 | <sub>&#64;Sandra97 · 21</sub> | 06 Dec 2026 |
 | 🇵🇲 [St. Pierre &amp; Miquelon](./st-pierre-miquelon.md) | 🟢 Published | 24 | <sub>&#64;Sduruty · 0</sub> | 13 Dec 2026 |
@@ -333,7 +333,7 @@ Discover GitHub users ranked by followers.
 | :-- | :-- | --: | :-- | :-- |
 | 🇹🇼 [Taiwan](./taiwan.md) | 🟡 Provisional | 1,000 | <sub>&#64;topjohnwu · 12k</sub> | 06 Dec 2026 |
 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟡 Provisional | 452 | <sub>&#64;abdullokhonz · 431</sub> | 06 Dec 2026 |
-| 🇹🇿 [Tanzania](./tanzania.md) | 🟡 Provisional | 684 | <sub>&#64;dexflare · 2.5k</sub> | 06 Dec 2026 |
+| 🇹🇿 [Tanzania](./tanzania.md) | 🟡 Provisional | 685 | <sub>&#64;dexflare · 2.5k</sub> | 06 Dec 2026 |
 | 🇹🇭 [Thailand](./thailand.md) | 🟡 Provisional | 1,000 | <sub>&#64;SaltyAom · 4.2k</sub> | 06 Dec 2026 |
 | 🇹🇱 [Timor-Leste](./timor-leste.md) | 🟡 Provisional | 216 | <sub>&#64;Akokonunes · 77</sub> | 06 Dec 2026 |
 | 🇹🇬 [Togo](./togo.md) | 🟡 Provisional | 412 | <sub>&#64;bekmarc · 381</sub> | 06 Dec 2026 |
@@ -343,22 +343,22 @@ Discover GitHub users ranked by followers.
 | 🇹🇳 [Tunisia](./tunisia.md) | 🟡 Provisional | 761 | <sub>&#64;chahe-dridi · 3.6k</sub> | 06 Dec 2026 |
 | 🇹🇷 [Türkiye](./turkiye.md) | 🟢 Published | 1,000 | <sub>&#64;metatimeofficial · 18k</sub> | 06 Dec 2026 |
 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟡 Provisional | 623 | <sub>&#64;Kemalstudio · 243</sub> | 07 Dec 2026 |
-| 🇹🇨 [Turks &amp; Caicos Islands](./turks-caicos-islands.md) | 🟡 Provisional | 35 | <sub>&#64;doobeh · 39</sub> | 06 Dec 2026 |
+| 🇹🇨 [Turks &amp; Caicos Islands](./turks-caicos-islands.md) | 🟡 Provisional | 35 | <sub>&#64;doobeh · 39</sub> | 08 Dec 2026 |
 | 🇹🇻 [Tuvalu](./tuvalu.md) | 🟢 Published | 25 | <sub>&#64;enaros · 20</sub> | 06 Dec 2026 |
 
 ### U
 
 | Country | Status | Developers | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇺🇲 [U.S. Outlying Islands](./u-s-outlying-islands.md) | 🟡 Provisional | 16 | <sub>&#64;IiDxmon · 90</sub> | 06 Dec 2026 |
+| 🇺🇲 [U.S. Outlying Islands](./u-s-outlying-islands.md) | 🟡 Provisional | 16 | <sub>&#64;IiDxmon · 90</sub> | 07 Dec 2026 |
 | 🇻🇮 [U.S. Virgin Islands](./u-s-virgin-islands.md) | 🟡 Provisional | 43 | <sub>&#64;Rotgarg · 14</sub> | 06 Dec 2026 |
 | 🇺🇬 [Uganda](./uganda.md) | 🟡 Provisional | 724 | <sub>&#64;Arison99 · 1.8k</sub> | 06 Dec 2026 |
 | 🇺🇦 [Ukraine](./ukraine.md) | 🟡 Provisional | 1,000 | <sub>&#64;dbunt1tled · 13k</sub> | 06 Dec 2026 |
 | 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟡 Provisional | 1,000 | <sub>&#64;techwithtim · 25k</sub> | 06 Dec 2026 |
 | 🇬🇧 [United Kingdom](./united-kingdom.md) | 🟢 Published | 1,000 | <sub>&#64;mattpocock · 60k</sub> | 06 Dec 2026 |
 | 🇺🇸 [United States](./united-states.md) | 🟢 Published | 1,000 | <sub>&#64;torvalds · 335k</sub> | 06 Dec 2026 |
-| 🇺🇾 [Uruguay](./uruguay.md) | 🟡 Provisional | 736 | <sub>&#64;diegomura · 1.8k</sub> | 06 Dec 2026 |
-| 🇺🇿 [Uzbekistan](./uzbekistan.md) | 🟡 Provisional | 757 | <sub>&#64;anvarnarz · 2.6k</sub> | 06 Dec 2026 |
+| 🇺🇾 [Uruguay](./uruguay.md) | 🟡 Provisional | 737 | <sub>&#64;diegomura · 1.8k</sub> | 06 Dec 2026 |
+| 🇺🇿 [Uzbekistan](./uzbekistan.md) | 🟡 Provisional | 758 | <sub>&#64;anvarnarz · 2.6k</sub> | 07 Dec 2026 |
 
 ### V
 

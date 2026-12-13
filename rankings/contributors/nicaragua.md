@@ -18,28 +18,28 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>04 Dec 2025</b> to <b>04 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
+<td><a href="https://github.com/paulomcnally"><img src="https://avatars.githubusercontent.com/u/181533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulomcnally"><b>Paulo McNally</b></a><br><sub>&#64;paulomcnally · 212 followers</sub></td>
+<td align="right"><b>2,761</b></td>
+<td align="right">2,443</td>
+<td align="right">37</td>
+<td align="right">0</td>
+<td align="right">262</td>
+</tr>
+<tr>
+<td align="right">2</td>
 <td><a href="https://github.com/D4nitrix13"><img src="https://avatars.githubusercontent.com/u/195322774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D4nitrix13"><b>Daniel Pérez Morales</b></a><br><sub>&#64;D4nitrix13 · 0 followers</sub></td>
 <td align="right"><b>2,748</b></td>
 <td align="right">2,583</td>
 <td align="right">150</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">2</td>
-<td><a href="https://github.com/paulomcnally"><img src="https://avatars.githubusercontent.com/u/181533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulomcnally"><b>Paulo McNally</b></a><br><sub>&#64;paulomcnally · 212 followers</sub></td>
-<td align="right"><b>2,416</b></td>
-<td align="right">2,136</td>
-<td align="right">37</td>
-<td align="right">0</td>
-<td align="right">224</td>
 </tr>
 <tr>
 <td align="right">3</td>
@@ -278,7 +278,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/Wendell-Jarquin"><img src="https://avatars.githubusercontent.com/u/142639861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wendell-Jarquin"><b>TECNOJAR</b></a><br><sub>&#64;Wendell-Jarquin · 1 followers</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>199</b></td>
 <td align="right">142</td>
 <td align="right">26</td>
 <td align="right">0</td>
@@ -1182,7 +1182,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 160 of 564 discovered developers (404 awaiting measurement).
+- **Measured:** 160 of 565 discovered developers (405 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 112 in round 1.

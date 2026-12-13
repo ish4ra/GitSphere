@@ -53,11 +53,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/elmarco"><img src="https://avatars.githubusercontent.com/u/9381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmarco"><b>Marc-André Lureau</b></a><br><sub>&#64;elmarco · 97 followers</sub></td>
-<td align="right"><b>1,203</b></td>
-<td align="right">1,092</td>
-<td align="right">68</td>
+<td align="right"><b>1,207</b></td>
+<td align="right">1,089</td>
+<td align="right">72</td>
 <td align="right">6</td>
-<td align="right">8</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -88,21 +88,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/pquentin"><img src="https://avatars.githubusercontent.com/u/42327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pquentin"><b>Quentin Pradet</b></a><br><sub>&#64;pquentin · 191 followers</sub></td>
-<td align="right"><b>729</b></td>
-<td align="right">169</td>
-<td align="right">233</td>
-<td align="right">314</td>
-<td align="right">8</td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/Ingeniir"><img src="https://avatars.githubusercontent.com/u/60319664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ingeniir"><b>Hoareau Cédric</b></a><br><sub>&#64;Ingeniir · 0 followers</sub></td>
 <td align="right"><b>726</b></td>
 <td align="right">603</td>
 <td align="right">106</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/pquentin"><img src="https://avatars.githubusercontent.com/u/42327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pquentin"><b>Quentin Pradet</b></a><br><sub>&#64;pquentin · 191 followers</sub></td>
+<td align="right"><b>624</b></td>
+<td align="right">153</td>
+<td align="right">188</td>
+<td align="right">272</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">10</td>

@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/shawntabrizi"><img src="https://avatars.githubusercontent.com/u/1860335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shawntabrizi"><b>Shawn Tabrizi</b></a><br><sub>&#64;shawntabrizi</sub></td>
-<td align="right"><b>1,110</b></td>
+<td align="right"><b>1,109</b></td>
 <td align="right">149</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/jgmdev"><img src="https://avatars.githubusercontent.com/u/1702572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgmdev"><b>Jefferson González</b></a><br><sub>&#64;jgmdev</sub></td>
 <td align="right"><b>105</b></td>
-<td align="right">72</td>
+<td align="right">75</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
@@ -2914,28 +2914,28 @@
 </tr>
 <tr>
 <td align="right">414</td>
+<td><a href="https://github.com/BannedPenta01"><img src="https://avatars.githubusercontent.com/u/205645260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BannedPenta01"><b>Jan Michael</b></a><br><sub>&#64;BannedPenta01</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">16</td>
+<td><sub>Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">415</td>
 <td><a href="https://github.com/cesarrac"><img src="https://avatars.githubusercontent.com/u/13001875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cesarrac"><b>Cesar R Castillo</b></a><br><sub>&#64;cesarrac</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>San Juan, Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">415</td>
+<td align="right">416</td>
 <td><a href="https://github.com/Jp293"><img src="https://avatars.githubusercontent.com/u/38391113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jp293"><b>Jean Pierre Encarnacion</b></a><br><sub>&#64;Jp293</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>San Juan, Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">416</td>
-<td><a href="https://github.com/Abimaelo"><img src="https://avatars.githubusercontent.com/u/30427751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abimaelo"><b>Abimaelo</b></a><br><sub>&#64;Abimaelo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">15</td>
-<td><sub>Puerto Rico</sub></td>
-</tr>
-<tr>
 <td align="right">417</td>
-<td><a href="https://github.com/BannedPenta01"><img src="https://avatars.githubusercontent.com/u/205645260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BannedPenta01"><b>Jan Michael</b></a><br><sub>&#64;BannedPenta01</sub></td>
+<td><a href="https://github.com/Abimaelo"><img src="https://avatars.githubusercontent.com/u/30427751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abimaelo"><b>Abimaelo</b></a><br><sub>&#64;Abimaelo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Puerto Rico</sub></td>

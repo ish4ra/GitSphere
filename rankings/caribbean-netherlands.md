@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **15** | 12 Dec 2026 | <a href="../data/BQ.json">JSON</a> |
 
-> **Not yet re-verified.** 11 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 9 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -60,7 +60,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/cwiswell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cwiswell/python_pluralsight_excercises"><b>cwiswell/python&#95;pluralsight&#95;excercises</b></a></td>
+<td><img src="https://github.com/cwiswell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cwiswell/python_pluralsight_excercises"><b>cwiswell/python&#95;pluralsight&#95;excercises</b></a><br><sub>Random code snippets from pluralsight lessons</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -137,7 +137,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 15 attributed candidates are tracked.
-- 11 entries were carried over from the previous dataset and are pending revalidation.
+- 9 entries were carried over from the previous dataset and are pending revalidation.
 - 29 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 08 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

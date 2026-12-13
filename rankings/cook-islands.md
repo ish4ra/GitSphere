@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **33** | 13 Dec 2026 | <a href="../data/CK.json">JSON</a> |
 
-> **Not yet re-verified.** 26 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 21 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -67,21 +67,21 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/Pirate-Treasure-Haunts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pirate-Treasure-Haunts/tarot"><b>Pirate-Treasure-Haunts/tarot</b></a></td>
+<td><img src="https://github.com/Pirate-Treasure-Haunts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pirate-Treasure-Haunts/tarot"><b>Pirate-Treasure-Haunts/tarot</b></a><br><sub>drawn from psychologists and philosophers etc., it&#39;s spookily useful</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/sunrise-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunrise-labs/cdad-consultant-skill"><b>sunrise-labs/cdad-consultant-skill</b></a></td>
+<td><img src="https://github.com/sunrise-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunrise-labs/cdad-consultant-skill"><b>sunrise-labs/cdad-consultant-skill</b></a><br><sub>Claude Code Skill: C-DAD (Contract-Driven AI Development) Consultant for Startup CEO/CTOs. Based on the C-DAD White Pap…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/System-of-Charety.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/System-of-Charety/hello-world"><b>System-of-Charety/hello-world</b></a></td>
+<td><img src="https://github.com/System-of-Charety.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/System-of-Charety/hello-world"><b>System-of-Charety/hello-world</b></a><br><sub>turbo-umbrella</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Go</td>
@@ -263,7 +263,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 33 attributed candidates are tracked.
-- 26 entries were carried over from the previous dataset and are pending revalidation.
+- 21 entries were carried over from the previous dataset and are pending revalidation.
 - 33 multi-repository owners are queued for expansion.
 - **Location discovery:** term 27 of 29 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

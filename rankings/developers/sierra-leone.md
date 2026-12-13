@@ -121,16 +121,16 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Macpernamcfarna"><img src="https://avatars.githubusercontent.com/u/175408018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Macpernamcfarna"><b>Macperna Mcfarna</b></a><br><sub>&#64;Macpernamcfarna</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">20</td>
+<td><a href="https://github.com/IshmaelKargbo"><img src="https://avatars.githubusercontent.com/u/68370070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IshmaelKargbo"><b>Ishmael Kargbo</b></a><br><sub>&#64;IshmaelKargbo</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">32</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/IshmaelKargbo"><img src="https://avatars.githubusercontent.com/u/68370070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IshmaelKargbo"><b>Ishmael Kargbo</b></a><br><sub>&#64;IshmaelKargbo</sub></td>
+<td><a href="https://github.com/Macpernamcfarna"><img src="https://avatars.githubusercontent.com/u/175408018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Macpernamcfarna"><b>Macperna Mcfarna</b></a><br><sub>&#64;Macpernamcfarna</sub></td>
 <td align="right"><b>29</b></td>
-<td align="right">32</td>
+<td align="right">20</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
@@ -2039,16 +2039,16 @@
 </tr>
 <tr>
 <td align="right">289</td>
-<td><a href="https://github.com/okomkamara001"><img src="https://avatars.githubusercontent.com/u/171949714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/okomkamara001"><b>OKOM KAMARA</b></a><br><sub>&#64;okomkamara001</sub></td>
+<td><a href="https://github.com/luckykargbo"><img src="https://avatars.githubusercontent.com/u/187236070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luckykargbo"><b>LUCKY</b></a><br><sub>&#64;luckykargbo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">22</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
 <td align="right">290</td>
-<td><a href="https://github.com/luckykargbo"><img src="https://avatars.githubusercontent.com/u/187236070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luckykargbo"><b>LUCKY</b></a><br><sub>&#64;luckykargbo</sub></td>
+<td><a href="https://github.com/okomkamara001"><img src="https://avatars.githubusercontent.com/u/171949714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/okomkamara001"><b>OKOM KAMARA</b></a><br><sub>&#64;okomkamara001</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>

@@ -134,11 +134,11 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/strdr4605"><img src="https://avatars.githubusercontent.com/u/16056918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/strdr4605"><b>Dragoș Străinu</b></a><br><sub>&#64;strdr4605 · 101 followers</sub></td>
-<td align="right"><b>651</b></td>
-<td align="right">532</td>
-<td align="right">73</td>
+<td align="right"><b>670</b></td>
+<td align="right">550</td>
+<td align="right">75</td>
 <td align="right">6</td>
-<td align="right">28</td>
+<td align="right">27</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -619,6 +619,15 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/AmanDjenner"><img src="https://avatars.githubusercontent.com/u/43551092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmanDjenner"><b>Djenner</b></a><br><sub>&#64;AmanDjenner · 0 followers</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">27</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/xonar21"><img src="https://avatars.githubusercontent.com/u/91277580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xonar21"><b>Jean</b></a><br><sub>&#64;xonar21 · 0 followers</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">40</td>
@@ -627,7 +636,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/nicubarbaros"><img src="https://avatars.githubusercontent.com/u/6587086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicubarbaros"><b>Nicu Barbaros</b></a><br><sub>&#64;nicubarbaros · 281 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">32</td>
@@ -636,7 +645,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/PlugaruT"><img src="https://avatars.githubusercontent.com/u/6437932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PlugaruT"><b>Tudor Plugaru</b></a><br><sub>&#64;PlugaruT · 49 followers</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">22</td>
@@ -645,7 +654,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/andrei-zgirvaci"><img src="https://avatars.githubusercontent.com/u/7466068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrei-zgirvaci"><b>Andrei Zgîrvaci</b></a><br><sub>&#64;andrei-zgirvaci · 122 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">32</td>
@@ -654,7 +663,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/codru"><img src="https://avatars.githubusercontent.com/u/2649246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codru"><b>Maxim Vasiliev</b></a><br><sub>&#64;codru · 2 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">0</td>
@@ -663,7 +672,7 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/aciudacov"><img src="https://avatars.githubusercontent.com/u/69679019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aciudacov"><b>Andrei Ciudacov</b></a><br><sub>&#64;aciudacov · 4 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">38</td>
@@ -672,7 +681,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/extenup"><img src="https://avatars.githubusercontent.com/u/5999363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/extenup"><b>Bogdan Levin</b></a><br><sub>&#64;extenup · 0 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">19</td>
@@ -681,20 +690,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/maxmasner"><img src="https://avatars.githubusercontent.com/u/9513679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxmasner"><b>Max</b></a><br><sub>&#64;maxmasner · 4 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">29</td>
 <td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/AmanDjenner"><img src="https://avatars.githubusercontent.com/u/43551092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmanDjenner"><b>Djenner</b></a><br><sub>&#64;AmanDjenner · 0 followers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1074,7 +1074,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 426 discovered developers (262 awaiting measurement).
+- **Measured:** 164 of 427 discovered developers (263 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 126 in round 2.

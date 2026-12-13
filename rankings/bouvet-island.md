@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **18** | 11 Dec 2026 | <a href="../data/BV.json">JSON</a> |
 
-> **Not yet re-verified.** 14 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 13 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/bijaybartaula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bijaybartaula/The-Optional-Disappointment"><b>bijaybartaula/The-Optional-Disappointment</b></a></td>
+<td><img src="https://github.com/bijaybartaula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bijaybartaula/The-Optional-Disappointment"><b>bijaybartaula/The-Optional-Disappointment</b></a><br><sub>A thoughtful repository capturing the elegance of ambition tempered by reality. An enduring testament to the subtle gra…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -158,7 +158,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 18 attributed candidates are tracked.
-- 14 entries were carried over from the previous dataset and are pending revalidation.
+- 13 entries were carried over from the previous dataset and are pending revalidation.
 - 19 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 08 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

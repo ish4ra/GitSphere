@@ -241,7 +241,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/pkindalov"><img src="https://avatars.githubusercontent.com/u/12204115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pkindalov"><b>Panayot Kindalov</b></a><br><sub>&#64;pkindalov · 109 followers</sub></td>
+<td><a href="https://github.com/pkindalov"><img src="https://avatars.githubusercontent.com/u/12204115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pkindalov"><b>Panayot Kindalov</b></a><br><sub>&#64;pkindalov · 108 followers</sub></td>
 <td align="right"><b>1,309</b></td>
 <td align="right">1,300</td>
 <td align="right">0</td>
@@ -358,9 +358,9 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/dvygolov"><img src="https://avatars.githubusercontent.com/u/9249545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvygolov"><b>Daniel Vygolov</b></a><br><sub>&#64;dvygolov · 424 followers</sub></td>
-<td align="right"><b>847</b></td>
-<td align="right">797</td>
+<td><a href="https://github.com/dvygolov"><img src="https://avatars.githubusercontent.com/u/9249545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvygolov"><b>Daniel Vygolov</b></a><br><sub>&#64;dvygolov · 425 followers</sub></td>
+<td align="right"><b>846</b></td>
+<td align="right">789</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -475,6 +475,15 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/fr3fou"><img src="https://avatars.githubusercontent.com/u/1344906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fr3fou"><b>Moni</b></a><br><sub>&#64;fr3fou · 328 followers</sub></td>
+<td align="right"><b>649</b></td>
+<td align="right">612</td>
+<td align="right">27</td>
+<td align="right">2</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/iboB"><img src="https://avatars.githubusercontent.com/u/84118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iboB"><b>Borislav Stanimirov</b></a><br><sub>&#64;iboB · 534 followers</sub></td>
 <td align="right"><b>618</b></td>
 <td align="right">573</td>
@@ -483,22 +492,13 @@
 <td align="right">31</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/simeonradivoev"><img src="https://avatars.githubusercontent.com/u/9950198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simeonradivoev"><b>Simeon Radivoev</b></a><br><sub>&#64;simeonradivoev · 160 followers</sub></td>
 <td align="right"><b>574</b></td>
 <td align="right">544</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">17</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/fr3fou"><img src="https://avatars.githubusercontent.com/u/1344906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fr3fou"><b>Moni</b></a><br><sub>&#64;fr3fou · 328 followers</sub></td>
-<td align="right"><b>555</b></td>
-<td align="right">526</td>
-<td align="right">20</td>
-<td align="right">1</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -763,21 +763,21 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/yshashi"><img src="https://avatars.githubusercontent.com/u/21971232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yshashi"><b>Sashikumar Yadav</b></a><br><sub>&#64;yshashi · 279 followers</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">143</td>
-<td align="right">14</td>
-<td align="right">2</td>
-<td align="right">7</td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/rayapetkova"><img src="https://avatars.githubusercontent.com/u/122923696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rayapetkova"><b>Raya Petkova</b></a><br><sub>&#64;rayapetkova · 238 followers</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">171</td>
 <td align="right">0</td>
 <td align="right">3</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/yshashi"><img src="https://avatars.githubusercontent.com/u/21971232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yshashi"><b>Sashikumar Yadav</b></a><br><sub>&#64;yshashi · 279 followers</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">140</td>
+<td align="right">14</td>
+<td align="right">2</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -1285,7 +1285,7 @@
 </tr>
 <tr>
 <td align="right">141</td>
-<td><a href="https://github.com/RadoslavPavlinchov"><img src="https://avatars.githubusercontent.com/u/46440360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RadoslavPavlinchov"><b>Radoslav Pavlinchov</b></a><br><sub>&#64;RadoslavPavlinchov · 107 followers</sub></td>
+<td><a href="https://github.com/RadoslavPavlinchov"><img src="https://avatars.githubusercontent.com/u/46440360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RadoslavPavlinchov"><b>Radoslav Pavlinchov</b></a><br><sub>&#64;RadoslavPavlinchov · 108 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">15</td>
 <td align="right">0</td>
@@ -1542,7 +1542,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 1,050 discovered developers (865 awaiting measurement).
+- **Measured:** 185 of 1,054 discovered developers (869 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 140 in round 1.

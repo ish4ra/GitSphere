@@ -79,6 +79,15 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/eznix86"><img src="https://avatars.githubusercontent.com/u/26553194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eznix86"><b>Bruno Bernard</b></a><br><sub>&#64;eznix86 · 155 followers</sub></td>
+<td align="right"><b>1,378</b></td>
+<td align="right">977</td>
+<td align="right">174</td>
+<td align="right">6</td>
+<td align="right">148</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/danielgithiomi"><img src="https://avatars.githubusercontent.com/u/29952575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielgithiomi"><b>Daniel Githiomi</b></a><br><sub>&#64;danielgithiomi · 3 followers</sub></td>
 <td align="right"><b>1,283</b></td>
 <td align="right">1,169</td>
@@ -87,22 +96,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/Abdul-Jalil1234"><img src="https://avatars.githubusercontent.com/u/265343747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdul-Jalil1234"><b>Abdul-Jalil Fuseini</b></a><br><sub>&#64;Abdul-Jalil1234 · 0 followers</sub></td>
 <td align="right"><b>1,254</b></td>
 <td align="right">1,208</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/eznix86"><img src="https://avatars.githubusercontent.com/u/26553194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eznix86"><b>Bruno Bernard</b></a><br><sub>&#64;eznix86 · 155 followers</sub></td>
-<td align="right"><b>1,246</b></td>
-<td align="right">928</td>
-<td align="right">135</td>
-<td align="right">5</td>
-<td align="right">106</td>
 </tr>
 <tr>
 <td align="right">10</td>

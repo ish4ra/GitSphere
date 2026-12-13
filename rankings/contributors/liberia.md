@@ -71,8 +71,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/timtjoe"><img src="https://avatars.githubusercontent.com/u/106974662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timtjoe"><b>Timothy</b></a><br><sub>&#64;timtjoe · 63 followers</sub></td>
-<td align="right"><b>602</b></td>
-<td align="right">558</td>
+<td align="right"><b>575</b></td>
+<td align="right">534</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>

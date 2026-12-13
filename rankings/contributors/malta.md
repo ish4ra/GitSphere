@@ -62,8 +62,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/terranc"><img src="https://avatars.githubusercontent.com/u/224353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/terranc"><b>Terran</b></a><br><sub>&#64;terranc · 62 followers</sub></td>
-<td align="right"><b>2,792</b></td>
-<td align="right">2,695</td>
+<td align="right"><b>2,835</b></td>
+<td align="right">2,740</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">57</td>
@@ -286,6 +286,15 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/Geod24"><img src="https://avatars.githubusercontent.com/u/2180215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geod24"><b>Mathias LANG</b></a><br><sub>&#64;Geod24 · 72 followers</sub></td>
+<td align="right"><b>204</b></td>
+<td align="right">96</td>
+<td align="right">79</td>
+<td align="right">7</td>
+<td align="right">17</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/Juliansv"><img src="https://avatars.githubusercontent.com/u/29905290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juliansv"><b>Julian Suarez Vivas</b></a><br><sub>&#64;Juliansv · 7 followers</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">151</td>
@@ -294,7 +303,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/KeithFarrugia"><img src="https://avatars.githubusercontent.com/u/148719589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KeithFarrugia"><b>Keith Farrugia</b></a><br><sub>&#64;KeithFarrugia · 4 followers</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">175</td>
@@ -303,22 +312,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Koshux"><img src="https://avatars.githubusercontent.com/u/21141573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Koshux"><b>James</b></a><br><sub>&#64;Koshux · 3 followers</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">113</td>
 <td align="right">38</td>
 <td align="right">12</td>
 <td align="right">23</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/Geod24"><img src="https://avatars.githubusercontent.com/u/2180215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geod24"><b>Mathias LANG</b></a><br><sub>&#64;Geod24 · 72 followers</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">76</td>
-<td align="right">64</td>
-<td align="right">7</td>
-<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">34</td>

@@ -97,7 +97,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/THIOYE97"><img src="https://avatars.githubusercontent.com/u/140411803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/THIOYE97"><b>Thy</b></a><br><sub>&#64;THIOYE97 · 34 followers</sub></td>
+<td><a href="https://github.com/THIOYE97"><img src="https://avatars.githubusercontent.com/u/140411803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/THIOYE97"><b>Thy</b></a><br><sub>&#64;THIOYE97 · 32 followers</sub></td>
 <td align="right"><b>315</b></td>
 <td align="right">291</td>
 <td align="right">10</td>
@@ -844,6 +844,15 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/amaduasko"><img src="https://avatars.githubusercontent.com/u/29061622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amaduasko"><b>Amadu Askofare</b></a><br><sub>&#64;amaduasko · 13 followers</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/ADIAWIAKOYE"><img src="https://avatars.githubusercontent.com/u/104629696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ADIAWIAKOYE"><b>ADIAWIAKOYE</b></a><br><sub>&#64;ADIAWIAKOYE · 12 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
@@ -852,7 +861,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/hellodiamalassana"><img src="https://avatars.githubusercontent.com/u/69864269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hellodiamalassana"><b>hellodiama</b></a><br><sub>&#64;hellodiamalassana · 18 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
@@ -861,7 +870,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/macktb"><img src="https://avatars.githubusercontent.com/u/42482243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macktb"><b>Mamadou Makadji DIARRA</b></a><br><sub>&#64;macktb · 7 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
@@ -870,7 +879,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/CoulibalySourouga"><img src="https://avatars.githubusercontent.com/u/92475565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CoulibalySourouga"><b>Sourouga Coulibaly</b></a><br><sub>&#64;CoulibalySourouga · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
@@ -879,7 +888,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Mamdy017"><img src="https://avatars.githubusercontent.com/u/107038833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mamdy017"><b>Mamdy017</b></a><br><sub>&#64;Mamdy017 · 15 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
@@ -888,7 +897,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/ZanCoulibaly"><img src="https://avatars.githubusercontent.com/u/58905348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZanCoulibaly"><b>Zan</b></a><br><sub>&#64;ZanCoulibaly · 1 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
@@ -897,7 +906,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Seinkou"><img src="https://avatars.githubusercontent.com/u/95884086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seinkou"><b>Seinkou</b></a><br><sub>&#64;Seinkou · 4 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
@@ -906,7 +915,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/FatouDev02"><img src="https://avatars.githubusercontent.com/u/104140386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FatouDev02"><b>FatouDev02</b></a><br><sub>&#64;FatouDev02 · 22 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
@@ -915,7 +924,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/sic-sic"><img src="https://avatars.githubusercontent.com/u/14206274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sic-sic"><b>sic-sic</b></a><br><sub>&#64;sic-sic · 5 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
@@ -924,7 +933,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><a href="https://github.com/adama-coulibaly"><img src="https://avatars.githubusercontent.com/u/81464680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adama-coulibaly"><b>adama-coulibaly</b></a><br><sub>&#64;adama-coulibaly · 16 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
@@ -933,7 +942,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><a href="https://github.com/diackbuaer"><img src="https://avatars.githubusercontent.com/u/66320391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diackbuaer"><b>DIAKARIDIA KANTE</b></a><br><sub>&#64;diackbuaer · 2 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
@@ -942,7 +951,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><a href="https://github.com/ddicko"><img src="https://avatars.githubusercontent.com/u/27320352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ddicko"><b>Ibrahim Bilaly Dicko</b></a><br><sub>&#64;ddicko · 3 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
@@ -951,7 +960,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><a href="https://github.com/fombasouleymane"><img src="https://avatars.githubusercontent.com/u/158289500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fombasouleymane"><b>Souleymane Fomba</b></a><br><sub>&#64;fombasouleymane · 2 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
@@ -960,7 +969,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">106</td>
 <td><a href="https://github.com/isacdiakit3"><img src="https://avatars.githubusercontent.com/u/140919620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isacdiakit3"><b>Isac Diakité</b></a><br><sub>&#64;isacdiakit3 · 2 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -969,7 +978,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">106</td>
+<td align="right">107</td>
 <td><a href="https://github.com/geekdjenika"><img src="https://avatars.githubusercontent.com/u/75429330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geekdjenika"><b>Aboubacar DJENIKA</b></a><br><sub>&#64;geekdjenika · 31 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -978,19 +987,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><a href="https://github.com/RootAba"><img src="https://avatars.githubusercontent.com/u/94965868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RootAba"><b>Abasse Maiga</b></a><br><sub>&#64;RootAba · 11 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/amaduasko"><img src="https://avatars.githubusercontent.com/u/29061622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amaduasko"><b>Amadu Askofare</b></a><br><sub>&#64;amaduasko · 13 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

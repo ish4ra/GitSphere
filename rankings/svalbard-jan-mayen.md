@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **33** | 10 Dec 2026 | <a href="../data/SJ.json">JSON</a> |
 
-> **Not yet re-verified.** 24 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 22 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -88,14 +88,14 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/slipeer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slipeer/synapse-ldap-password-provider"><b>slipeer/synapse-ldap-password-provider</b></a></td>
+<td><img src="https://github.com/slipeer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slipeer/synapse-ldap-password-provider"><b>slipeer/synapse-ldap-password-provider</b></a><br><sub>LDAP password provider for matrix-org/synapse server</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/ThawingLYR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThawingLYR/monitoring-portal"><b>ThawingLYR/monitoring-portal</b></a></td>
+<td><img src="https://github.com/ThawingLYR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThawingLYR/monitoring-portal"><b>ThawingLYR/monitoring-portal</b></a><br><sub>A Streamlit-based monitoring platform that integrates environmental, permafrost, and hazard data to support real-time c…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
@@ -263,7 +263,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 33 attributed candidates are tracked.
-- 24 entries were carried over from the previous dataset and are pending revalidation.
+- 22 entries were carried over from the previous dataset and are pending revalidation.
 - 53 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 05 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

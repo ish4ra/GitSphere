@@ -261,52 +261,52 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/HairanRins"><img src="https://avatars.githubusercontent.com/u/159486391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HairanRins"><b>H. Rino</b></a><br><sub>&#64;HairanRins</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">65</td>
+<td><sub>Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/yunisuthn"><img src="https://avatars.githubusercontent.com/u/47241138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunisuthn"><b>Onisoa Tahina</b></a><br><sub>&#64;yunisuthn</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">5</td>
+<td><sub>Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/andostronaut"><img src="https://avatars.githubusercontent.com/u/65276708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andostronaut"><b>Ando</b></a><br><sub>&#64;andostronaut</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">205</td>
 <td><sub>Antananarivo, MG</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">38</td>
 <td><a href="https://github.com/MarcHerilala"><img src="https://avatars.githubusercontent.com/u/127602616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcHerilala"><b>Marc RAZANAJATOVO</b></a><br><sub>&#64;MarcHerilala</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">70</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
-<td><a href="https://github.com/HairanRins"><img src="https://avatars.githubusercontent.com/u/159486391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HairanRins"><b>H. Rino</b></a><br><sub>&#64;HairanRins</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">65</td>
-<td><sub>Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/tokiniaina9"><img src="https://avatars.githubusercontent.com/u/49941500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tokiniaina9"><b>Toky</b></a><br><sub>&#64;tokiniaina9</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">23</td>
 <td><sub>Antananarivo</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Ydiboras04"><img src="https://avatars.githubusercontent.com/u/218462244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ydiboras04"><b>Nomeny Mitia ANDRIAMAHEVA</b></a><br><sub>&#64;Ydiboras04</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">20</td>
 <td><sub>Madagascar, Antananarivo</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Artniaina"><img src="https://avatars.githubusercontent.com/u/148842222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Artniaina"><b>Kanto Fitiavana</b></a><br><sub>&#64;Artniaina</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">10</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/yunisuthn"><img src="https://avatars.githubusercontent.com/u/47241138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunisuthn"><b>Onisoa Tahina</b></a><br><sub>&#64;yunisuthn</sub></td>
-<td align="right"><b>98</b></td>
-<td align="right">5</td>
-<td><sub>Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>

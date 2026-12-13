@@ -242,7 +242,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/noejunior299"><img src="https://avatars.githubusercontent.com/u/153394025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noejunior299"><b>Noé Idagi</b></a><br><sub>&#64;noejunior299</sub></td>
 <td align="right"><b>104</b></td>
-<td align="right">81</td>
+<td align="right">88</td>
 <td><sub>Angola/Luanda</sub></td>
 </tr>
 <tr>

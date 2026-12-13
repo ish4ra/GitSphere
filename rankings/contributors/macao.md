@@ -43,21 +43,21 @@
 </tr>
 <tr>
 <td align="right">3</td>
+<td><a href="https://github.com/RyanKung"><img src="https://avatars.githubusercontent.com/u/662346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyanKung"><b>Elder Ryan</b></a><br><sub>&#64;RyanKung · 200 followers</sub></td>
+<td align="right"><b>6,189</b></td>
+<td align="right">4,345</td>
+<td align="right">1,360</td>
+<td align="right">54</td>
+<td align="right">405</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/spiritLHLS"><img src="https://avatars.githubusercontent.com/u/103393591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spiritLHLS"><b>spiritlhl</b></a><br><sub>&#64;spiritLHLS · 406 followers</sub></td>
 <td align="right"><b>4,936</b></td>
 <td align="right">4,921</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/RyanKung"><img src="https://avatars.githubusercontent.com/u/662346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyanKung"><b>Elder Ryan</b></a><br><sub>&#64;RyanKung · 200 followers</sub></td>
-<td align="right"><b>4,850</b></td>
-<td align="right">3,271</td>
-<td align="right">1,180</td>
-<td align="right">53</td>
-<td align="right">323</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -889,7 +889,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/weijiannan-Nikos"><img src="https://avatars.githubusercontent.com/u/45135313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weijiannan-Nikos"><b>Wei JianNan</b></a><br><sub>&#64;weijiannan-Nikos · 11 followers</sub></td>
+<td><a href="https://github.com/weijiannan-Nikos"><img src="https://avatars.githubusercontent.com/u/45135313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weijiannan-Nikos"><b>Wei JianNan</b></a><br><sub>&#64;weijiannan-Nikos · 12 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">5</td>
 <td align="right">0</td>

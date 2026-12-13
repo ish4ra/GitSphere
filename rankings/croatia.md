@@ -389,7 +389,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/dgrubelic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dgrubelic/vue-authenticate"><b>dgrubelic/vue-authenticate</b></a><br><sub>Simple Vue.js authentication library</sub></td>
 <td align="right"><b>1,415</b></td>
-<td align="right">237</td>
+<td align="right">236</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -444,8 +444,8 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/jurkovic-nikola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jurkovic-nikola/OpenLinkHub"><b>jurkovic-nikola/OpenLinkHub</b></a><br><sub>Open source interface for iCUE LINK Hub and other Corsair AIOs, Hubs for Linux. Manage RGB lighting, fan speeds, system…</sub></td>
-<td align="right"><b>1,297</b></td>
-<td align="right">138</td>
+<td align="right"><b>1,296</b></td>
+<td align="right">139</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 759 stars; 150 attributed candidates are tracked.
-- 143 multi-repository owners are queued for expansion.
+- 134 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

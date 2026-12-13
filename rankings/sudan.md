@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/SD.json">JSON</a> |
 
-> **Not yet re-verified.** 10 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -648,63 +646,63 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/AhmedSalahAhmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedSalahAhmed/pharmacy"><b>AhmedSalahAhmed/pharmacy</b></a></td>
+<td><img src="https://github.com/AhmedSalahAhmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedSalahAhmed/pharmacy"><b>AhmedSalahAhmed/pharmacy</b></a><br><sub>This is a repository of Programming Team ...</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/SudaneseOpenSourceSociety.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SudaneseOpenSourceSociety/PHPMVCFramework-SudaneseDevelopers"><b>SudaneseOpenSourceSociety/PHPMVCFramework-SudaneseDevelopers</b></a></td>
+<td><img src="https://github.com/SudaneseOpenSourceSociety.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SudaneseOpenSourceSociety/PHPMVCFramework-SudaneseDevelopers"><b>SudaneseOpenSourceSociety/PHPMVCFramework-SudaneseDevelopers</b></a><br><sub>This is a PHP MVC Framework for Sudanese to Develop and use.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/almhdy24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/almhdy24/habrin-cms"><b>almhdy24/habrin-cms</b></a></td>
+<td><img src="https://github.com/almhdy24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/almhdy24/habrin-cms"><b>almhdy24/habrin-cms</b></a><br><sub>Publish without the clutter. A modern, lightweight, mobile-friendly flat-file CMS built with PHP 8.1+.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/Ana090.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ana090/medical-website"><b>Ana090/medical-website</b></a></td>
+<td><img src="https://github.com/Ana090.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ana090/medical-website"><b>Ana090/medical-website</b></a><br><sub>موقع طبي لطلب استشارة وعرض المنتجات وحجز موعد</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/hassan-alzubair.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hassan-alzubair/paydemo"><b>hassan-alzubair/paydemo</b></a></td>
+<td><img src="https://github.com/hassan-alzubair.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hassan-alzubair/paydemo"><b>hassan-alzubair/paydemo</b></a><br><sub>QR-Based Mobile Payment System</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/maroo09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maroo09/cash-flow-website"><b>maroo09/cash-flow-website</b></a></td>
+<td><img src="https://github.com/maroo09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maroo09/cash-flow-website"><b>maroo09/cash-flow-website</b></a><br><sub>A simple, user-friendly cash book application for tracking expenses, income, and managing personal finances.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/sadig41.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sadig41/WeShare"><b>sadig41/WeShare</b></a></td>
+<td><img src="https://github.com/sadig41.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sadig41/WeShare"><b>sadig41/WeShare</b></a><br><sub>Laravel E-Commerce framework</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/sudancovid19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudancovid19/sdncovid19"><b>sudancovid19/sdncovid19</b></a></td>
+<td><img src="https://github.com/sudancovid19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudancovid19/sdncovid19"><b>sudancovid19/sdncovid19</b></a><br><sub>All Sudan COVID 19 data related</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/123hawaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/123hawaa/ML-AdaptiveBeamforming-5G-MassiveMIMO"><b>123hawaa/ML-AdaptiveBeamforming-5G-MassiveMIMO</b></a></td>
+<td><img src="https://github.com/123hawaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/123hawaa/ML-AdaptiveBeamforming-5G-MassiveMIMO"><b>123hawaa/ML-AdaptiveBeamforming-5G-MassiveMIMO</b></a><br><sub>Intelligent Machine Learning Model for Adaptive Beamforming in 5G Massive MIMO Millimeter Wave Systems</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
@@ -718,7 +716,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/abdosaeedelhassan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdosaeedelhassan/laratickets"><b>abdosaeedelhassan/laratickets</b></a></td>
+<td><img src="https://github.com/abdosaeedelhassan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdosaeedelhassan/laratickets"><b>abdosaeedelhassan/laratickets</b></a><br><sub>real time tickets system for laravel framework</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -732,7 +730,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 10 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

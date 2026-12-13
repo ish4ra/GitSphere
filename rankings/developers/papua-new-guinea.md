@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **549** | 06 Dec 2026 | <a href="../../data/developers/PG.json">JSON</a> |
+| 🟡 Provisional | **554** | 06 Dec 2026 | <a href="../../data/developers/PG.json">JSON</a> |
 
 </div>
 
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n30dyn4m1c"><b>Neo Malesa</b></a><br><sub>&#64;n30dyn4m1c</sub></td>
-<td align="right"><b>24</b></td>
+<td align="right"><b>25</b></td>
 <td align="right">52</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
@@ -2606,1259 +2606,1294 @@
 </tr>
 <tr>
 <td align="right">370</td>
+<td><a href="https://github.com/AlbertKila2026"><img src="https://avatars.githubusercontent.com/u/342491981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlbertKila2026"><b>Albert Kilakwaipo</b></a><br><sub>&#64;AlbertKila2026</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">371</td>
 <td><a href="https://github.com/alphonseaguamichael13-wq"><img src="https://avatars.githubusercontent.com/u/246870134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alphonseaguamichael13-wq"><b>Alphonse Agua Michael</b></a><br><sub>&#64;alphonseaguamichael13-wq</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Lae, Morobe Province, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">371</td>
+<td align="right">372</td>
 <td><a href="https://github.com/barnallyesther-lang"><img src="https://avatars.githubusercontent.com/u/288331133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barnallyesther-lang"><b>Esther Barnally</b></a><br><sub>&#64;barnallyesther-lang</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">372</td>
+<td align="right">373</td>
 <td><a href="https://github.com/bninkama"><img src="https://avatars.githubusercontent.com/u/86213761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bninkama"><b>Ben Ninkama</b></a><br><sub>&#64;bninkama</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">373</td>
+<td align="right">374</td>
 <td><a href="https://github.com/Bobby06-07"><img src="https://avatars.githubusercontent.com/u/225866957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bobby06-07"><b>Bobby Ju</b></a><br><sub>&#64;Bobby06-07</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">374</td>
+<td align="right">375</td>
 <td><a href="https://github.com/BrKevin"><img src="https://avatars.githubusercontent.com/u/24284155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrKevin"><b>Kevin Kopiap</b></a><br><sub>&#64;BrKevin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Mendi, Southern Highlands Province, Papua New G…</sub></td>
 </tr>
 <tr>
-<td align="right">375</td>
+<td align="right">376</td>
 <td><a href="https://github.com/Chan020"><img src="https://avatars.githubusercontent.com/u/184452394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chan020"><b>Changol Chamilou</b></a><br><sub>&#64;Chan020</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Vanimo, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">376</td>
+<td align="right">377</td>
 <td><a href="https://github.com/ckaila"><img src="https://avatars.githubusercontent.com/u/112227934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ckaila"><b>Clyde Kaila</b></a><br><sub>&#64;ckaila</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">377</td>
+<td align="right">378</td>
 <td><a href="https://github.com/Cody-Waide"><img src="https://avatars.githubusercontent.com/u/210515332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cody-Waide"><b>Cody waide</b></a><br><sub>&#64;Cody-Waide</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea ,Port Moresby NCD</sub></td>
 </tr>
 <tr>
-<td align="right">378</td>
+<td align="right">379</td>
 <td><a href="https://github.com/darrenMPkila"><img src="https://avatars.githubusercontent.com/u/25917567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darrenMPkila"><b>Darren Michael Paura Kila</b></a><br><sub>&#64;darrenMPkila</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">379</td>
+<td align="right">380</td>
 <td><a href="https://github.com/DelinCodes2026"><img src="https://avatars.githubusercontent.com/u/260694099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DelinCodes2026"><b>Delin Derok</b></a><br><sub>&#64;DelinCodes2026</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New guinea, Sandaun, Telefomin</sub></td>
 </tr>
 <tr>
-<td align="right">380</td>
+<td align="right">381</td>
 <td><a href="https://github.com/dobzenh2021-collab"><img src="https://avatars.githubusercontent.com/u/328311175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dobzenh2021-collab"><b>Miki Harai</b></a><br><sub>&#64;dobzenh2021-collab</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">381</td>
+<td align="right">382</td>
 <td><a href="https://github.com/eastongej1b8"><img src="https://avatars.githubusercontent.com/u/331582445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eastongej1b8"><b>eastongej1b8</b></a><br><sub>&#64;eastongej1b8</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">382</td>
+<td align="right">383</td>
 <td><a href="https://github.com/eastonh7sv6n"><img src="https://avatars.githubusercontent.com/u/331617670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eastonh7sv6n"><b>Manuel Santos</b></a><br><sub>&#64;eastonh7sv6n</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">383</td>
+<td align="right">384</td>
 <td><a href="https://github.com/ebuidal"><img src="https://avatars.githubusercontent.com/u/91291617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebuidal"><b>Emerson Buidal</b></a><br><sub>&#64;ebuidal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">384</td>
+<td align="right">385</td>
 <td><a href="https://github.com/eduxbai-lab"><img src="https://avatars.githubusercontent.com/u/271695867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eduxbai-lab"><b>Eduxbai</b></a><br><sub>&#64;eduxbai-lab</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">385</td>
+<td align="right">386</td>
 <td><a href="https://github.com/elizatrk02-lgtm"><img src="https://avatars.githubusercontent.com/u/224416879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elizatrk02-lgtm"><b>Elizabeth Taureka</b></a><br><sub>&#64;elizatrk02-lgtm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">386</td>
+<td align="right">387</td>
 <td><a href="https://github.com/enochwimbera"><img src="https://avatars.githubusercontent.com/u/112908850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enochwimbera"><b>Enoch WIMBERA</b></a><br><sub>&#64;enochwimbera</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">387</td>
+<td align="right">388</td>
 <td><a href="https://github.com/ezra2025"><img src="https://avatars.githubusercontent.com/u/232199661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezra2025"><b>Aluwai</b></a><br><sub>&#64;ezra2025</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Lae, Papua new Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">388</td>
+<td align="right">389</td>
 <td><a href="https://github.com/frost18qth"><img src="https://avatars.githubusercontent.com/u/328804475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frost18qth"><b>Bella Whitaker</b></a><br><sub>&#64;frost18qth</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">389</td>
+<td align="right">390</td>
 <td><a href="https://github.com/frostq2hsd"><img src="https://avatars.githubusercontent.com/u/331235029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frostq2hsd"><b>Sanjiv Patel</b></a><br><sub>&#64;frostq2hsd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">390</td>
+<td align="right">391</td>
 <td><a href="https://github.com/geminifin"><img src="https://avatars.githubusercontent.com/u/221389961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geminifin"><b>Gemini Finance</b></a><br><sub>&#64;geminifin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">391</td>
+<td align="right">392</td>
 <td><a href="https://github.com/HansBohlmann"><img src="https://avatars.githubusercontent.com/u/241558840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HansBohlmann"><b>Hans Bohlmann Bohlmann</b></a><br><sub>&#64;HansBohlmann</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">392</td>
+<td align="right">393</td>
 <td><a href="https://github.com/heatypng"><img src="https://avatars.githubusercontent.com/u/232986296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heatypng"><b>HeatyTechnologies</b></a><br><sub>&#64;heatypng</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Lae, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">393</td>
+<td align="right">394</td>
 <td><a href="https://github.com/herry-luke"><img src="https://avatars.githubusercontent.com/u/218729546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/herry-luke"><b>Herry Luke</b></a><br><sub>&#64;herry-luke</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">394</td>
+<td align="right">395</td>
 <td><a href="https://github.com/ilaki912"><img src="https://avatars.githubusercontent.com/u/28853398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilaki912"><b>Ian Laki</b></a><br><sub>&#64;ilaki912</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">395</td>
+<td align="right">396</td>
 <td><a href="https://github.com/ishmaelm1"><img src="https://avatars.githubusercontent.com/u/86412029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ishmaelm1"><b>Ishmael Marshall</b></a><br><sub>&#64;ishmaelm1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>papua new guinea</sub></td>
 </tr>
 <tr>
-<td align="right">396</td>
+<td align="right">397</td>
 <td><a href="https://github.com/itvijaypng"><img src="https://avatars.githubusercontent.com/u/69655067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itvijaypng"><b>Vijayakumar Chellakkannu</b></a><br><sub>&#64;itvijaypng</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">397</td>
+<td align="right">398</td>
 <td><a href="https://github.com/jasperalluu"><img src="https://avatars.githubusercontent.com/u/331213465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasperalluu"><b>Bella Whitaker</b></a><br><sub>&#64;jasperalluu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">398</td>
+<td align="right">399</td>
+<td><a href="https://github.com/JohnMagun"><img src="https://avatars.githubusercontent.com/u/49699204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnMagun"><b>John Magun</b></a><br><sub>&#64;JohnMagun</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">400</td>
 <td><a href="https://github.com/joshuamkulasi"><img src="https://avatars.githubusercontent.com/u/204951783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshuamkulasi"><b>Joshua Marc Kulasi</b></a><br><sub>&#64;joshuamkulasi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">399</td>
+<td align="right">401</td>
 <td><a href="https://github.com/jubalhot"><img src="https://avatars.githubusercontent.com/u/39211298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jubalhot"><b>Thimeaus J Vevera</b></a><br><sub>&#64;jubalhot</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Lae, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">400</td>
+<td align="right">402</td>
 <td><a href="https://github.com/kaluwinn"><img src="https://avatars.githubusercontent.com/u/253394134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaluwinn"><b>McQueen Buai</b></a><br><sub>&#64;kaluwinn</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Madang, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">401</td>
+<td align="right">403</td>
 <td><a href="https://github.com/kanawekenneth"><img src="https://avatars.githubusercontent.com/u/223897338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kanawekenneth"><b>Kenneth Kanawe</b></a><br><sub>&#64;kanawekenneth</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Lae, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">402</td>
+<td align="right">404</td>
 <td><a href="https://github.com/kavesaohm9-cmd"><img src="https://avatars.githubusercontent.com/u/240237650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kavesaohm9-cmd"><b>Sandro Kave</b></a><br><sub>&#64;kavesaohm9-cmd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Mt Hagen , WHP, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">403</td>
+<td align="right">405</td>
 <td><a href="https://github.com/kemron-wai"><img src="https://avatars.githubusercontent.com/u/61566508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kemron-wai"><b>kemron</b></a><br><sub>&#64;kemron-wai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">404</td>
+<td align="right">406</td>
 <td><a href="https://github.com/keniasam"><img src="https://avatars.githubusercontent.com/u/141489543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keniasam"><b>Kenia Sam</b></a><br><sub>&#64;keniasam</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">405</td>
+<td align="right">407</td>
 <td><a href="https://github.com/kimgeita"><img src="https://avatars.githubusercontent.com/u/257240546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kimgeita"><b>Kimberly Geita</b></a><br><sub>&#64;kimgeita</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">406</td>
+<td align="right">408</td>
 <td><a href="https://github.com/kioleimale21-star"><img src="https://avatars.githubusercontent.com/u/230427186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kioleimale21-star"><b>Kiole IMALE</b></a><br><sub>&#64;kioleimale21-star</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Madang, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">407</td>
+<td align="right">409</td>
 <td><a href="https://github.com/knoxuduj5m"><img src="https://avatars.githubusercontent.com/u/328824916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knoxuduj5m"><b>Hina Tariq</b></a><br><sub>&#64;knoxuduj5m</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">408</td>
+<td align="right">410</td>
 <td><a href="https://github.com/KomKing"><img src="https://avatars.githubusercontent.com/u/183642713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KomKing"><b>Fernick Swizzy</b></a><br><sub>&#64;KomKing</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">409</td>
+<td align="right">411</td>
+<td><a href="https://github.com/kufuzixpress"><img src="https://avatars.githubusercontent.com/u/135585368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kufuzixpress"><b>Eulogia Bobeng</b></a><br><sub>&#64;kufuzixpress</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">412</td>
 <td><a href="https://github.com/Liondro"><img src="https://avatars.githubusercontent.com/u/50541823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Liondro"><b>3234137</b></a><br><sub>&#64;Liondro</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">410</td>
+<td align="right">413</td>
 <td><a href="https://github.com/luikaka09"><img src="https://avatars.githubusercontent.com/u/292890523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luikaka09"><b>Lui</b></a><br><sub>&#64;luikaka09</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">411</td>
+<td align="right">414</td>
 <td><a href="https://github.com/Mangbiang"><img src="https://avatars.githubusercontent.com/u/154095034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mangbiang"><b>Mangbiang Eide</b></a><br><sub>&#64;Mangbiang</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Lae, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">412</td>
+<td align="right">415</td>
 <td><a href="https://github.com/manu4real-ninjatech"><img src="https://avatars.githubusercontent.com/u/229715939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manu4real-ninjatech"><b>Emmanuel</b></a><br><sub>&#64;manu4real-ninjatech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">413</td>
+<td align="right">416</td>
 <td><a href="https://github.com/mollandsaluali"><img src="https://avatars.githubusercontent.com/u/254141473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mollandsaluali"><b>MOLLAND SALUALI</b></a><br><sub>&#64;mollandsaluali</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>PAPUA NEW GUINEA</sub></td>
 </tr>
 <tr>
-<td align="right">414</td>
+<td align="right">417</td>
 <td><a href="https://github.com/mroai"><img src="https://avatars.githubusercontent.com/u/20993396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mroai"><b>Michael Roai</b></a><br><sub>&#64;mroai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua new Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">415</td>
+<td align="right">418</td>
 <td><a href="https://github.com/Nate054"><img src="https://avatars.githubusercontent.com/u/174842089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nate054"><b>Nathan James</b></a><br><sub>&#64;Nate054</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">416</td>
+<td align="right">419</td>
 <td><a href="https://github.com/nickaroy681-cpu"><img src="https://avatars.githubusercontent.com/u/278923834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nickaroy681-cpu"><b>nickaroy681-cpu</b></a><br><sub>&#64;nickaroy681-cpu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua new Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">417</td>
+<td align="right">420</td>
 <td><a href="https://github.com/orion-atopng"><img src="https://avatars.githubusercontent.com/u/270140302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orion-atopng"><b>Orion Ailagav</b></a><br><sub>&#64;orion-atopng</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">418</td>
+<td align="right">421</td>
 <td><a href="https://github.com/Otee5"><img src="https://avatars.githubusercontent.com/u/183987273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Otee5"><b>Pete Darius</b></a><br><sub>&#64;Otee5</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">419</td>
+<td align="right">422</td>
 <td><a href="https://github.com/pari176"><img src="https://avatars.githubusercontent.com/u/292758142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pari176"><b>Parison Nupirir</b></a><br><sub>&#64;pari176</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Waigani, Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">420</td>
+<td align="right">423</td>
 <td><a href="https://github.com/pdicksonbilly-ai"><img src="https://avatars.githubusercontent.com/u/243677340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pdicksonbilly-ai"><b>Dickson Billy Kangui</b></a><br><sub>&#64;pdicksonbilly-ai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">421</td>
+<td align="right">424</td>
 <td><a href="https://github.com/PhysicistBanker"><img src="https://avatars.githubusercontent.com/u/107930948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhysicistBanker"><b>Samson Frank</b></a><br><sub>&#64;PhysicistBanker</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">422</td>
+<td align="right">425</td>
 <td><a href="https://github.com/png-dev2050"><img src="https://avatars.githubusercontent.com/u/181184164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/png-dev2050"><b>Hubert Wamugl</b></a><br><sub>&#64;png-dev2050</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">423</td>
+<td align="right">426</td>
 <td><a href="https://github.com/Raval2025"><img src="https://avatars.githubusercontent.com/u/220485094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raval2025"><b>RAVAL VOCATIONAL TRAINING CENTRE</b></a><br><sub>&#64;Raval2025</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>East New Britain</sub></td>
 </tr>
 <tr>
-<td align="right">424</td>
+<td align="right">427</td>
 <td><a href="https://github.com/ReneMelek"><img src="https://avatars.githubusercontent.com/u/22383674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReneMelek"><b>ReneMelek</b></a><br><sub>&#64;ReneMelek</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">425</td>
+<td align="right">428</td>
 <td><a href="https://github.com/richieizrael-beep"><img src="https://avatars.githubusercontent.com/u/281953689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richieizrael-beep"><b>Richie Ratsi</b></a><br><sub>&#64;richieizrael-beep</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Lae, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">426</td>
+<td align="right">429</td>
 <td><a href="https://github.com/rvara"><img src="https://avatars.githubusercontent.com/u/47377611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rvara"><b>Roland&#95;V</b></a><br><sub>&#64;rvara</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby,Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">427</td>
+<td align="right">430</td>
 <td><a href="https://github.com/RyannMabz"><img src="https://avatars.githubusercontent.com/u/89727180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyannMabz"><b>mary-annmaburau</b></a><br><sub>&#64;RyannMabz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Lae, Morobe Province, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">428</td>
+<td align="right">431</td>
 <td><a href="https://github.com/sirotunan-shop"><img src="https://avatars.githubusercontent.com/u/349295764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sirotunan-shop"><b>Jonah Enamira</b></a><br><sub>&#64;sirotunan-shop</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Lae, Morobe Province, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">429</td>
+<td align="right">432</td>
 <td><a href="https://github.com/syapeinudugeig58-coder"><img src="https://avatars.githubusercontent.com/u/348096692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syapeinudugeig58-coder"><b>Serah Yapein Udugeig</b></a><br><sub>&#64;syapeinudugeig58-coder</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Lae, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">430</td>
+<td align="right">433</td>
 <td><a href="https://github.com/tapistechsolutionsltd-ui"><img src="https://avatars.githubusercontent.com/u/283027210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tapistechsolutionsltd-ui"><b>TTSOLUTIONS LIMITED</b></a><br><sub>&#64;tapistechsolutionsltd-ui</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Gordons, Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">431</td>
+<td align="right">434</td>
 <td><a href="https://github.com/tbrenton286-bot"><img src="https://avatars.githubusercontent.com/u/330706752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tbrenton286-bot"><b>Brenton Taani</b></a><br><sub>&#64;tbrenton286-bot</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">432</td>
+<td align="right">435</td>
 <td><a href="https://github.com/ThirstforBattle"><img src="https://avatars.githubusercontent.com/u/169803354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThirstforBattle"><b>Elijah Dopeke</b></a><br><sub>&#64;ThirstforBattle</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">433</td>
+<td align="right">436</td>
 <td><a href="https://github.com/TokyX01"><img src="https://avatars.githubusercontent.com/u/137474037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TokyX01"><b>TEEH</b></a><br><sub>&#64;TokyX01</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea, NCD</sub></td>
 </tr>
 <tr>
-<td align="right">434</td>
+<td align="right">437</td>
 <td><a href="https://github.com/uogstd"><img src="https://avatars.githubusercontent.com/u/187145150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uogstd"><b>UOG Student</b></a><br><sub>&#64;uogstd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Goroka</sub></td>
 </tr>
 <tr>
-<td align="right">435</td>
+<td align="right">438</td>
 <td><a href="https://github.com/upngsris"><img src="https://avatars.githubusercontent.com/u/272078031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/upngsris"><b>UPNG Science Research &amp; Innovation Society</b></a><br><sub>&#64;upngsris</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>University of Papua New Guinea, Waigani Campus,…</sub></td>
 </tr>
 <tr>
-<td align="right">436</td>
+<td align="right">439</td>
 <td><a href="https://github.com/vash29-dev"><img src="https://avatars.githubusercontent.com/u/253384139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vash29-dev"><b>Vasthy Topo</b></a><br><sub>&#64;vash29-dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">437</td>
+<td align="right">440</td>
 <td><a href="https://github.com/Victorhopa9084"><img src="https://avatars.githubusercontent.com/u/121728341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Victorhopa9084"><b>Victor Hopa</b></a><br><sub>&#64;Victorhopa9084</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">438</td>
+<td align="right">441</td>
 <td><a href="https://github.com/vime-glitch"><img src="https://avatars.githubusercontent.com/u/224405919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vime-glitch"><b>Victoria Metta</b></a><br><sub>&#64;vime-glitch</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Lae, Morobe Province, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">439</td>
+<td align="right">442</td>
 <td><a href="https://github.com/VNP1611"><img src="https://avatars.githubusercontent.com/u/201512071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VNP1611"><b>Vincent Paul Na&#39;Le</b></a><br><sub>&#64;VNP1611</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">440</td>
+<td align="right">443</td>
 <td><a href="https://github.com/w1i2240"><img src="https://avatars.githubusercontent.com/u/195354519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/w1i2240"><b>Johnson wiwa</b></a><br><sub>&#64;w1i2240</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">441</td>
+<td align="right">444</td>
 <td><a href="https://github.com/wilsonchristopher190-lab"><img src="https://avatars.githubusercontent.com/u/227940282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilsonchristopher190-lab"><b>LewakanahhelpingPNGhelper</b></a><br><sub>&#64;wilsonchristopher190-lab</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>PAPUA New GUINEA</sub></td>
 </tr>
 <tr>
-<td align="right">442</td>
+<td align="right">445</td>
 <td><a href="https://github.com/YabboJay"><img src="https://avatars.githubusercontent.com/u/32253549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YabboJay"><b>Jonathan Yabbo</b></a><br><sub>&#64;YabboJay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">443</td>
+<td align="right">446</td>
 <td><a href="https://github.com/YopHulda-KondiRocksm"><img src="https://avatars.githubusercontent.com/u/233867595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YopHulda-KondiRocksm"><b>Yop Hulda</b></a><br><sub>&#64;YopHulda-KondiRocksm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Ialibu, Southern Highlands Province, Papua New…</sub></td>
 </tr>
 <tr>
-<td align="right">444</td>
+<td align="right">447</td>
 <td><a href="https://github.com/zephyrfo55111"><img src="https://avatars.githubusercontent.com/u/330325920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zephyrfo55111"><b>Ratu Tui</b></a><br><sub>&#64;zephyrfo55111</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">445</td>
+<td align="right">448</td>
 <td><a href="https://github.com/11230807"><img src="https://avatars.githubusercontent.com/u/37248481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/11230807"><b>toxique CooHMooL</b></a><br><sub>&#64;11230807</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">446</td>
+<td align="right">449</td>
 <td><a href="https://github.com/202412232-pixel"><img src="https://avatars.githubusercontent.com/u/271362427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/202412232-pixel"><b>Dahan Timinai</b></a><br><sub>&#64;202412232-pixel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>University of Goroka, P.O. Box 1078, Goroka 441…</sub></td>
 </tr>
 <tr>
-<td align="right">447</td>
+<td align="right">450</td>
 <td><a href="https://github.com/4mart7"><img src="https://avatars.githubusercontent.com/u/210221613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4mart7"><b>Peterson Kila</b></a><br><sub>&#64;4mart7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Taurama, Port Moresby, NCD, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">448</td>
+<td align="right">451</td>
 <td><a href="https://github.com/a1nn3"><img src="https://avatars.githubusercontent.com/u/216994704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a1nn3"><b>Warakum Stap long HAGEN</b></a><br><sub>&#64;a1nn3</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea &#124; Remote</sub></td>
 </tr>
 <tr>
-<td align="right">449</td>
+<td align="right">452</td>
 <td><a href="https://github.com/addekalu"><img src="https://avatars.githubusercontent.com/u/286516379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/addekalu"><b>Adde Kalu</b></a><br><sub>&#64;addekalu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">450</td>
+<td align="right">453</td>
 <td><a href="https://github.com/Adzguru-PNG"><img src="https://avatars.githubusercontent.com/u/203743270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adzguru-PNG"><b>Adzguru-PNG</b></a><br><sub>&#64;Adzguru-PNG</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">451</td>
+<td align="right">454</td>
 <td><a href="https://github.com/amongrim"><img src="https://avatars.githubusercontent.com/u/13555237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amongrim"><b>Clint Napo</b></a><br><sub>&#64;amongrim</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">452</td>
+<td align="right">455</td>
 <td><a href="https://github.com/andrew-arnold-omhl"><img src="https://avatars.githubusercontent.com/u/307578019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrew-arnold-omhl"><b>Andrew Arnold</b></a><br><sub>&#64;andrew-arnold-omhl</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">453</td>
+<td align="right">456</td>
 <td><a href="https://github.com/ashaenterprice"><img src="https://avatars.githubusercontent.com/u/239486505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashaenterprice"><b>ASHA.SUPER.MARKET#3</b></a><br><sub>&#64;ashaenterprice</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua new Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">454</td>
+<td align="right">457</td>
 <td><a href="https://github.com/asimongethelfinaka-collab"><img src="https://avatars.githubusercontent.com/u/227992232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asimongethelfinaka-collab"><b>asimong ethel FINAKA</b></a><br><sub>&#64;asimongethelfinaka-collab</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">455</td>
+<td align="right">458</td>
 <td><a href="https://github.com/AzariahPel"><img src="https://avatars.githubusercontent.com/u/268472947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzariahPel"><b>Aza</b></a><br><sub>&#64;AzariahPel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">456</td>
+<td align="right">459</td>
 <td><a href="https://github.com/CasieCD"><img src="https://avatars.githubusercontent.com/u/210664956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CasieCD"><b>Casper Damien</b></a><br><sub>&#64;CasieCD</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>PAPUA NEW GUINEA</sub></td>
 </tr>
 <tr>
-<td align="right">457</td>
+<td align="right">460</td>
 <td><a href="https://github.com/CGCPNG"><img src="https://avatars.githubusercontent.com/u/160980617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CGCPNG"><b>Wilson Wutga</b></a><br><sub>&#64;CGCPNG</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">458</td>
+<td align="right">461</td>
 <td><a href="https://github.com/d1326844-wq"><img src="https://avatars.githubusercontent.com/u/235075702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d1326844-wq"><b>Alfred Aru Demesi</b></a><br><sub>&#64;d1326844-wq</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">459</td>
+<td align="right">462</td>
 <td><a href="https://github.com/Dagg17"><img src="https://avatars.githubusercontent.com/u/228933307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dagg17"><b>David Vevao Ila</b></a><br><sub>&#64;Dagg17</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">460</td>
+<td align="right">463</td>
 <td><a href="https://github.com/dawiider365"><img src="https://avatars.githubusercontent.com/u/73323939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dawiider365"><b>Ares</b></a><br><sub>&#64;dawiider365</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">461</td>
+<td align="right">464</td>
 <td><a href="https://github.com/deheaty"><img src="https://avatars.githubusercontent.com/u/29562934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deheaty"><b>Heaty</b></a><br><sub>&#64;deheaty</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">462</td>
+<td align="right">465</td>
 <td><a href="https://github.com/DendenAI25"><img src="https://avatars.githubusercontent.com/u/216350438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DendenAI25"><b>DendenAI25</b></a><br><sub>&#64;DendenAI25</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea 🇵🇬</sub></td>
 </tr>
 <tr>
-<td align="right">463</td>
+<td align="right">466</td>
 <td><a href="https://github.com/DenleeKot-CodeHub"><img src="https://avatars.githubusercontent.com/u/196624783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DenleeKot-CodeHub"><b>Denlee Kot</b></a><br><sub>&#64;DenleeKot-CodeHub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">464</td>
+<td align="right">467</td>
 <td><a href="https://github.com/DeSheck02"><img src="https://avatars.githubusercontent.com/u/28518155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeSheck02"><b>Desmond Kaviagu</b></a><br><sub>&#64;DeSheck02</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">465</td>
+<td align="right">468</td>
 <td><a href="https://github.com/DicksonBen"><img src="https://avatars.githubusercontent.com/u/219051407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DicksonBen"><b>Dickson Ben</b></a><br><sub>&#64;DicksonBen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">466</td>
+<td align="right">469</td>
 <td><a href="https://github.com/dsam45"><img src="https://avatars.githubusercontent.com/u/42367314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dsam45"><b>Desmond Sam</b></a><br><sub>&#64;dsam45</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">467</td>
+<td align="right">470</td>
 <td><a href="https://github.com/dt19301089"><img src="https://avatars.githubusercontent.com/u/106167324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dt19301089"><b>Dien Thomas</b></a><br><sub>&#64;dt19301089</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">468</td>
+<td align="right">471</td>
 <td><a href="https://github.com/easytek675"><img src="https://avatars.githubusercontent.com/u/198585638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/easytek675"><b>EasyTek675 Service</b></a><br><sub>&#64;easytek675</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Madang, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">469</td>
+<td align="right">472</td>
 <td><a href="https://github.com/ebihotip"><img src="https://avatars.githubusercontent.com/u/208152919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebihotip"><b>Digital Ad Project</b></a><br><sub>&#64;ebihotip</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea 🇵🇬</sub></td>
 </tr>
 <tr>
-<td align="right">470</td>
+<td align="right">473</td>
 <td><a href="https://github.com/edwardsacobey"><img src="https://avatars.githubusercontent.com/u/234784677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwardsacobey"><b>Edward Mati</b></a><br><sub>&#64;edwardsacobey</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">471</td>
+<td align="right">474</td>
 <td><a href="https://github.com/eovuamc-prog"><img src="https://avatars.githubusercontent.com/u/238693792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eovuamc-prog"><b>Eovua Mc</b></a><br><sub>&#64;eovuamc-prog</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">472</td>
+<td align="right">475</td>
 <td><a href="https://github.com/ethelasimongfinaka-star"><img src="https://avatars.githubusercontent.com/u/250836398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ethelasimongfinaka-star"><b>Ethel Asimong Finaka</b></a><br><sub>&#64;ethelasimongfinaka-star</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">473</td>
+<td align="right">476</td>
 <td><a href="https://github.com/ezie396"><img src="https://avatars.githubusercontent.com/u/328055785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezie396"><b>Ezikel Wek</b></a><br><sub>&#64;ezie396</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">474</td>
+<td align="right">477</td>
 <td><a href="https://github.com/flashnb99-com"><img src="https://avatars.githubusercontent.com/u/355416868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flashnb99-com"><b>Flash9PNG</b></a><br><sub>&#64;flashnb99-com</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">475</td>
+<td align="right">478</td>
 <td><a href="https://github.com/Gaun-sv6"><img src="https://avatars.githubusercontent.com/u/204535135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gaun-sv6"><b>Gaun-Sv6</b></a><br><sub>&#64;Gaun-sv6</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>E.H.P, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">476</td>
+<td align="right">479</td>
 <td><a href="https://github.com/GEORG33004"><img src="https://avatars.githubusercontent.com/u/250534855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GEORG33004"><b>Mangii Matupit</b></a><br><sub>&#64;GEORG33004</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mt. Hagen, WHP, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">477</td>
+<td align="right">480</td>
 <td><a href="https://github.com/gjambert"><img src="https://avatars.githubusercontent.com/u/335834146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gjambert"><b>Gabriel Jambert</b></a><br><sub>&#64;gjambert</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">478</td>
+<td align="right">481</td>
 <td><a href="https://github.com/gkoipi"><img src="https://avatars.githubusercontent.com/u/215287617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gkoipi"><b>Gideon Koipi</b></a><br><sub>&#64;gkoipi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">479</td>
+<td align="right">482</td>
 <td><a href="https://github.com/Gonive"><img src="https://avatars.githubusercontent.com/u/212227890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gonive"><b>Mr.</b></a><br><sub>&#64;Gonive</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">480</td>
+<td align="right">483</td>
 <td><a href="https://github.com/gracetony"><img src="https://avatars.githubusercontent.com/u/125629302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gracetony"><b>Grace</b></a><br><sub>&#64;gracetony</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">481</td>
+<td align="right">484</td>
 <td><a href="https://github.com/Henry-Ahulo"><img src="https://avatars.githubusercontent.com/u/174606789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Henry-Ahulo"><b>Henry Ahulo</b></a><br><sub>&#64;Henry-Ahulo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">482</td>
+<td align="right">485</td>
 <td><a href="https://github.com/hkglobalharbour-source"><img src="https://avatars.githubusercontent.com/u/358521830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hkglobalharbour-source"><b>PNG Unlock Pro</b></a><br><sub>&#64;hkglobalharbour-source</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">483</td>
+<td align="right">486</td>
 <td><a href="https://github.com/HSilonamo"><img src="https://avatars.githubusercontent.com/u/220370028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HSilonamo"><b>Harold Silonamo</b></a><br><sub>&#64;HSilonamo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">484</td>
+<td align="right">487</td>
 <td><a href="https://github.com/htetshweyioo9999-debug"><img src="https://avatars.githubusercontent.com/u/263666778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/htetshweyioo9999-debug"><b>Htet Shwe Yi Oo</b></a><br><sub>&#64;htetshweyioo9999-debug</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">485</td>
+<td align="right">488</td>
 <td><a href="https://github.com/ian53k"><img src="https://avatars.githubusercontent.com/u/170638994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ian53k"><b>Eidryjan</b></a><br><sub>&#64;ian53k</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">486</td>
-<td><a href="https://github.com/irape628"><img src="https://avatars.githubusercontent.com/u/235053655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irape628"><b>Bernard Irape</b></a><br><sub>&#64;irape628</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Papua New Guinea</sub></td>
-</tr>
-<tr>
-<td align="right">487</td>
-<td><a href="https://github.com/Izzy449"><img src="https://avatars.githubusercontent.com/u/73143748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Izzy449"><b>Ezekiel Sei</b></a><br><sub>&#64;Izzy449</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Papua New Guinea, Port Moresby</sub></td>
-</tr>
-<tr>
-<td align="right">488</td>
-<td><a href="https://github.com/jc753652"><img src="https://avatars.githubusercontent.com/u/211751120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jc753652"><b>Rebecca Vinit</b></a><br><sub>&#64;jc753652</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Papua New Guinea</sub></td>
-</tr>
-<tr>
 <td align="right">489</td>
-<td><a href="https://github.com/jkama26"><img src="https://avatars.githubusercontent.com/u/254346979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkama26"><b>Justin Kama Kuadilu</b></a><br><sub>&#64;jkama26</sub></td>
+<td><a href="https://github.com/imainfjbutitsok"><img src="https://avatars.githubusercontent.com/u/312730060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imainfjbutitsok"><b>David Nasiling</b></a><br><sub>&#64;imainfjbutitsok</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">490</td>
-<td><a href="https://github.com/jkena115"><img src="https://avatars.githubusercontent.com/u/320820356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkena115"><b>Jonathan Kena</b></a><br><sub>&#64;jkena115</sub></td>
+<td><a href="https://github.com/irape628"><img src="https://avatars.githubusercontent.com/u/235053655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irape628"><b>Bernard Irape</b></a><br><sub>&#64;irape628</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td><sub>Abegini Village, Ward 22, Mikarew, Yawar LLG, B…</sub></td>
+<td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">491</td>
-<td><a href="https://github.com/jmoyor01-max"><img src="https://avatars.githubusercontent.com/u/266599387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmoyor01-max"><b>John Moyor</b></a><br><sub>&#64;jmoyor01-max</sub></td>
+<td><a href="https://github.com/Izzy449"><img src="https://avatars.githubusercontent.com/u/73143748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Izzy449"><b>Ezekiel Sei</b></a><br><sub>&#64;Izzy449</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td><sub>Ialibu, Southern Highlands, Papua New Guinea</sub></td>
+<td><sub>Papua New Guinea, Port Moresby</sub></td>
 </tr>
 <tr>
 <td align="right">492</td>
-<td><a href="https://github.com/johnmcqeen99-coder"><img src="https://avatars.githubusercontent.com/u/311834040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnmcqeen99-coder"><b>Max</b></a><br><sub>&#64;johnmcqeen99-coder</sub></td>
+<td><a href="https://github.com/jc753652"><img src="https://avatars.githubusercontent.com/u/211751120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jc753652"><b>Rebecca Vinit</b></a><br><sub>&#64;jc753652</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">493</td>
-<td><a href="https://github.com/jqmx"><img src="https://avatars.githubusercontent.com/u/43742056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jqmx"><b>Joe M Saumb</b></a><br><sub>&#64;jqmx</sub></td>
+<td><a href="https://github.com/jkama26"><img src="https://avatars.githubusercontent.com/u/254346979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkama26"><b>Justin Kama Kuadilu</b></a><br><sub>&#64;jkama26</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">494</td>
-<td><a href="https://github.com/judithfruitfrontier"><img src="https://avatars.githubusercontent.com/u/108240991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/judithfruitfrontier"><b>Judith &quot;Valve Index&quot; Mossman</b></a><br><sub>&#64;judithfruitfrontier</sub></td>
+<td><a href="https://github.com/jkena115"><img src="https://avatars.githubusercontent.com/u/320820356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkena115"><b>Jonathan Kena</b></a><br><sub>&#64;jkena115</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td><sub>Papua New Guinea</sub></td>
+<td><sub>Abegini Village, Ward 22, Mikarew, Yawar LLG, B…</sub></td>
 </tr>
 <tr>
 <td align="right">495</td>
-<td><a href="https://github.com/Kamesos"><img src="https://avatars.githubusercontent.com/u/290554256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kamesos"><b>Austin Polin</b></a><br><sub>&#64;Kamesos</sub></td>
+<td><a href="https://github.com/jmoyor01-max"><img src="https://avatars.githubusercontent.com/u/266599387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmoyor01-max"><b>John Moyor</b></a><br><sub>&#64;jmoyor01-max</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Ialibu, Southern Highlands, Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">496</td>
+<td><a href="https://github.com/johnmcqeen99-coder"><img src="https://avatars.githubusercontent.com/u/311834040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnmcqeen99-coder"><b>Max</b></a><br><sub>&#64;johnmcqeen99-coder</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">496</td>
-<td><a href="https://github.com/kauyapteeh02"><img src="https://avatars.githubusercontent.com/u/203919455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kauyapteeh02"><b>kauyapteeh02</b></a><br><sub>&#64;kauyapteeh02</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Papua New Guinea, NCD</sub></td>
-</tr>
-<tr>
 <td align="right">497</td>
-<td><a href="https://github.com/kaveroibc4960"><img src="https://avatars.githubusercontent.com/u/265860831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaveroibc4960"><b>Kaveroi Business Consulting</b></a><br><sub>&#64;kaveroibc4960</sub></td>
+<td><a href="https://github.com/joshjoku96-cmd"><img src="https://avatars.githubusercontent.com/u/334357787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshjoku96-cmd"><b>Josh</b></a><br><sub>&#64;joshjoku96-cmd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td><sub>Port Moresby, Papua New Guinea</sub></td>
+<td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">498</td>
-<td><a href="https://github.com/kendyhabe"><img src="https://avatars.githubusercontent.com/u/217983112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kendyhabe"><b>Haven Real Estate</b></a><br><sub>&#64;kendyhabe</sub></td>
+<td><a href="https://github.com/jqmx"><img src="https://avatars.githubusercontent.com/u/43742056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jqmx"><b>Joe M Saumb</b></a><br><sub>&#64;jqmx</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">499</td>
+<td><a href="https://github.com/judithfruitfrontier"><img src="https://avatars.githubusercontent.com/u/108240991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/judithfruitfrontier"><b>Judith &quot;Valve Index&quot; Mossman</b></a><br><sub>&#64;judithfruitfrontier</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">500</td>
+<td><a href="https://github.com/Kamesos"><img src="https://avatars.githubusercontent.com/u/290554256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kamesos"><b>Austin Polin</b></a><br><sub>&#64;Kamesos</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">501</td>
+<td><a href="https://github.com/kauyapteeh02"><img src="https://avatars.githubusercontent.com/u/203919455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kauyapteeh02"><b>kauyapteeh02</b></a><br><sub>&#64;kauyapteeh02</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Papua New Guinea, NCD</sub></td>
+</tr>
+<tr>
+<td align="right">502</td>
+<td><a href="https://github.com/kaveroibc4960"><img src="https://avatars.githubusercontent.com/u/265860831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaveroibc4960"><b>Kaveroi Business Consulting</b></a><br><sub>&#64;kaveroibc4960</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Port Moresby, Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">503</td>
+<td><a href="https://github.com/kendyhabe"><img src="https://avatars.githubusercontent.com/u/217983112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kendyhabe"><b>Haven Real Estate</b></a><br><sub>&#64;kendyhabe</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">504</td>
 <td><a href="https://github.com/kennethsalisac"><img src="https://avatars.githubusercontent.com/u/357628555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennethsalisac"><b>Kenneth C. Jr. Sali</b></a><br><sub>&#64;kennethsalisac</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kokopo, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">500</td>
+<td align="right">505</td>
 <td><a href="https://github.com/keyapetra"><img src="https://avatars.githubusercontent.com/u/110646759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keyapetra"><b>keyapetra</b></a><br><sub>&#64;keyapetra</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">501</td>
+<td align="right">506</td>
 <td><a href="https://github.com/KNaris39"><img src="https://avatars.githubusercontent.com/u/57385241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KNaris39"><b>KNaris39</b></a><br><sub>&#64;KNaris39</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">502</td>
+<td align="right">507</td>
 <td><a href="https://github.com/kwoshama2120"><img src="https://avatars.githubusercontent.com/u/112529206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kwoshama2120"><b>Kwoshama Asi</b></a><br><sub>&#64;kwoshama2120</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">503</td>
+<td align="right">508</td>
 <td><a href="https://github.com/LeithPomahun"><img src="https://avatars.githubusercontent.com/u/99311422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeithPomahun"><b>Leith Pomahun</b></a><br><sub>&#64;LeithPomahun</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">504</td>
+<td align="right">509</td>
 <td><a href="https://github.com/liamgee585"><img src="https://avatars.githubusercontent.com/u/207637618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liamgee585"><b>William Goma</b></a><br><sub>&#64;liamgee585</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">505</td>
+<td align="right">510</td>
 <td><a href="https://github.com/limpopo1400"><img src="https://avatars.githubusercontent.com/u/79037853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/limpopo1400"><b>SUIIAleoP</b></a><br><sub>&#64;limpopo1400</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua new guinea</sub></td>
 </tr>
 <tr>
-<td align="right">506</td>
+<td align="right">511</td>
 <td><a href="https://github.com/lordcenon"><img src="https://avatars.githubusercontent.com/u/19392153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordcenon"><b>Ferdinand V Cenon</b></a><br><sub>&#64;lordcenon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Lae, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">507</td>
+<td align="right">512</td>
 <td><a href="https://github.com/lorniajackson03-del"><img src="https://avatars.githubusercontent.com/u/228843841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lorniajackson03-del"><b>Lornia Jackson</b></a><br><sub>&#64;lorniajackson03-del</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Street -P.O. Box 2014, Karius Road. City - Gabu…</sub></td>
 </tr>
 <tr>
-<td align="right">508</td>
+<td align="right">513</td>
 <td><a href="https://github.com/malabun87"><img src="https://avatars.githubusercontent.com/u/201433725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malabun87"><b>Malabun</b></a><br><sub>&#64;malabun87</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea, Madang province</sub></td>
 </tr>
 <tr>
-<td align="right">509</td>
+<td align="right">514</td>
 <td><a href="https://github.com/masalae"><img src="https://avatars.githubusercontent.com/u/186196951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masalae"><b>MASALAE</b></a><br><sub>&#64;masalae</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">510</td>
+<td align="right">515</td>
 <td><a href="https://github.com/MaukaubaNibabe"><img src="https://avatars.githubusercontent.com/u/77880520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaukaubaNibabe"><b>Maukauba Nibabe</b></a><br><sub>&#64;MaukaubaNibabe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">511</td>
+<td align="right">516</td>
 <td><a href="https://github.com/maxtodol"><img src="https://avatars.githubusercontent.com/u/310001255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxtodol"><b>Maximillan TODOL</b></a><br><sub>&#64;maxtodol</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">512</td>
+<td align="right">517</td>
 <td><a href="https://github.com/mdgraniteincorporated-hub"><img src="https://avatars.githubusercontent.com/u/239895535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdgraniteincorporated-hub"><b>Granite Incorporated</b></a><br><sub>&#64;mdgraniteincorporated-hub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">513</td>
+<td align="right">518</td>
 <td><a href="https://github.com/Mega-Med76coder"><img src="https://avatars.githubusercontent.com/u/224803769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mega-Med76coder"><b>Raffy Med Kate</b></a><br><sub>&#64;Mega-Med76coder</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">514</td>
+<td align="right">519</td>
 <td><a href="https://github.com/mikeone308"><img src="https://avatars.githubusercontent.com/u/201124608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikeone308"><b>Michael Mcross</b></a><br><sub>&#64;mikeone308</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>PApua New Guinea 🇵🇬</sub></td>
 </tr>
 <tr>
-<td align="right">515</td>
+<td align="right">520</td>
 <td><a href="https://github.com/Miki-Bella"><img src="https://avatars.githubusercontent.com/u/70807274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miki-Bella"><b>Miki-Bella Saruva</b></a><br><sub>&#64;Miki-Bella</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">516</td>
+<td align="right">521</td>
 <td><a href="https://github.com/mk-yalo"><img src="https://avatars.githubusercontent.com/u/287109392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mk-yalo"><b>Malford Yalo Kandenge</b></a><br><sub>&#64;mk-yalo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea, National Capital District · N…</sub></td>
 </tr>
 <tr>
-<td align="right">517</td>
+<td align="right">522</td>
 <td><a href="https://github.com/munna785"><img src="https://avatars.githubusercontent.com/u/315759064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/munna785"><b>Mahmudul Karim</b></a><br><sub>&#64;munna785</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">518</td>
+<td align="right">523</td>
 <td><a href="https://github.com/nat-pomat"><img src="https://avatars.githubusercontent.com/u/20608428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nat-pomat"><b>Nathanael Petrus Pomat</b></a><br><sub>&#64;nat-pomat</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">519</td>
+<td align="right">524</td>
 <td><a href="https://github.com/NationalFinance01"><img src="https://avatars.githubusercontent.com/u/222756094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NationalFinance01"><b>National Finance</b></a><br><sub>&#64;NationalFinance01</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">520</td>
+<td align="right">525</td>
 <td><a href="https://github.com/Norma2296"><img src="https://avatars.githubusercontent.com/u/137841656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Norma2296"><b>Norma Kuriti</b></a><br><sub>&#64;Norma2296</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">521</td>
+<td align="right">526</td>
 <td><a href="https://github.com/numbamedia"><img src="https://avatars.githubusercontent.com/u/268811128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/numbamedia"><b>Ian Isamo</b></a><br><sub>&#64;numbamedia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">522</td>
+<td align="right">527</td>
 <td><a href="https://github.com/Odeela"><img src="https://avatars.githubusercontent.com/u/281830085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Odeela"><b>Odeela</b></a><br><sub>&#64;Odeela</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Waigani, Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">523</td>
+<td align="right">528</td>
 <td><a href="https://github.com/PalantirAgent1111"><img src="https://avatars.githubusercontent.com/u/232582678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PalantirAgent1111"><b>PalantirAgent1111</b></a><br><sub>&#64;PalantirAgent1111</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">524</td>
+<td align="right">529</td>
 <td><a href="https://github.com/Panda-Pyakape"><img src="https://avatars.githubusercontent.com/u/62914272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Panda-Pyakape"><b>Panda Pyakape</b></a><br><sub>&#64;Panda-Pyakape</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">525</td>
+<td align="right">530</td>
 <td><a href="https://github.com/Paulk47"><img src="https://avatars.githubusercontent.com/u/176397197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paulk47"><b>Paul Kombiye</b></a><br><sub>&#64;Paulk47</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">526</td>
+<td align="right">531</td>
 <td><a href="https://github.com/QuiStar25"><img src="https://avatars.githubusercontent.com/u/193384684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QuiStar25"><b>QuiStar Norths Technology</b></a><br><sub>&#64;QuiStar25</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Popondetta, Northern Province, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">527</td>
+<td align="right">532</td>
 <td><a href="https://github.com/reuel110907-source"><img src="https://avatars.githubusercontent.com/u/229678932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reuel110907-source"><b>Walo Wendy Bala</b></a><br><sub>&#64;reuel110907-source</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">528</td>
+<td align="right">533</td>
 <td><a href="https://github.com/Rich-Pee29"><img src="https://avatars.githubusercontent.com/u/146302451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rich-Pee29"><b>Richard Peni</b></a><br><sub>&#64;Rich-Pee29</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">529</td>
+<td align="right">534</td>
 <td><a href="https://github.com/rodneynanape-ui"><img src="https://avatars.githubusercontent.com/u/254356115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodneynanape-ui"><b>rodneynanape-ui</b></a><br><sub>&#64;rodneynanape-ui</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">530</td>
+<td align="right">535</td>
 <td><a href="https://github.com/salukalan"><img src="https://avatars.githubusercontent.com/u/169964683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salukalan"><b>Steward Alu Kalan</b></a><br><sub>&#64;salukalan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">531</td>
+<td align="right">536</td>
 <td><a href="https://github.com/SamuelDavid25"><img src="https://avatars.githubusercontent.com/u/199953365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamuelDavid25"><b>Samuel David</b></a><br><sub>&#64;SamuelDavid25</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea, South Pacific</sub></td>
 </tr>
 <tr>
-<td align="right">532</td>
+<td align="right">537</td>
 <td><a href="https://github.com/simonluke621-maker"><img src="https://avatars.githubusercontent.com/u/342313660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonluke621-maker"><b>SaiLee</b></a><br><sub>&#64;simonluke621-maker</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">533</td>
+<td align="right">538</td>
 <td><a href="https://github.com/sivasurai5071-rgb"><img src="https://avatars.githubusercontent.com/u/221121510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sivasurai5071-rgb"><b>Sivas Urai</b></a><br><sub>&#64;sivasurai5071-rgb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">534</td>
+<td align="right">539</td>
 <td><a href="https://github.com/sksmith990-cyber"><img src="https://avatars.githubusercontent.com/u/331914892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sksmith990-cyber"><b>Smith KULINA</b></a><br><sub>&#64;sksmith990-cyber</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua new guinea</sub></td>
 </tr>
 <tr>
-<td align="right">535</td>
+<td align="right">540</td>
 <td><a href="https://github.com/smolok21"><img src="https://avatars.githubusercontent.com/u/77366118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smolok21"><b>smolok21</b></a><br><sub>&#64;smolok21</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">536</td>
+<td align="right">541</td>
 <td><a href="https://github.com/snipermalakai-ux"><img src="https://avatars.githubusercontent.com/u/251209653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snipermalakai-ux"><b>ENDLESSAKI NATURE</b></a><br><sub>&#64;snipermalakai-ux</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>PAPUA NEW GUINEA</sub></td>
 </tr>
 <tr>
-<td align="right">537</td>
+<td align="right">542</td>
 <td><a href="https://github.com/sskalabus-tech"><img src="https://avatars.githubusercontent.com/u/274411185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sskalabus-tech"><b>Sherolyne Hinamwai Kalabus</b></a><br><sub>&#64;sskalabus-tech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">538</td>
+<td align="right">543</td>
 <td><a href="https://github.com/Tai1998"><img src="https://avatars.githubusercontent.com/u/52897795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tai1998"><b>Tai</b></a><br><sub>&#64;Tai1998</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">539</td>
+<td align="right">544</td>
 <td><a href="https://github.com/Trexmero"><img src="https://avatars.githubusercontent.com/u/217939795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trexmero"><b>Trexmero</b></a><br><sub>&#64;Trexmero</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">540</td>
+<td align="right">545</td>
 <td><a href="https://github.com/vannybrookyjacky1027"><img src="https://avatars.githubusercontent.com/u/226711555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vannybrookyjacky1027"><b>Lester</b></a><br><sub>&#64;vannybrookyjacky1027</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea Port Moresby</sub></td>
 </tr>
 <tr>
-<td align="right">541</td>
+<td align="right">546</td>
 <td><a href="https://github.com/vincentmala"><img src="https://avatars.githubusercontent.com/u/312713217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vincentmala"><b>Vincent Mala</b></a><br><sub>&#64;vincentmala</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">542</td>
+<td align="right">547</td>
 <td><a href="https://github.com/vodafonepng"><img src="https://avatars.githubusercontent.com/u/209403129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vodafonepng"><b>Vodafone PNG</b></a><br><sub>&#64;vodafonepng</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">543</td>
+<td align="right">548</td>
 <td><a href="https://github.com/wayakiloitiwe"><img src="https://avatars.githubusercontent.com/u/201853645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wayakiloitiwe"><b>Wayaki LOITIWE</b></a><br><sub>&#64;wayakiloitiwe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">544</td>
+<td align="right">549</td>
 <td><a href="https://github.com/wera447"><img src="https://avatars.githubusercontent.com/u/178957194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wera447"><b>Wera Dawa</b></a><br><sub>&#64;wera447</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">545</td>
+<td align="right">550</td>
 <td><a href="https://github.com/whiteshark18"><img src="https://avatars.githubusercontent.com/u/189415297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whiteshark18"><b>WhiteShark</b></a><br><sub>&#64;whiteshark18</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">546</td>
+<td align="right">551</td>
 <td><a href="https://github.com/wiipoland"><img src="https://avatars.githubusercontent.com/u/123136498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wiipoland"><b>Wii Polando</b></a><br><sub>&#64;wiipoland</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">547</td>
+<td align="right">552</td>
 <td><a href="https://github.com/wolhakai-ops"><img src="https://avatars.githubusercontent.com/u/352657213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wolhakai-ops"><b>WolHakai</b></a><br><sub>&#64;wolhakai-ops</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">548</td>
+<td align="right">553</td>
 <td><a href="https://github.com/zechariahpery53-a11y"><img src="https://avatars.githubusercontent.com/u/255119401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zechariahpery53-a11y"><b>ZP Creatives</b></a><br><sub>&#64;zechariahpery53-a11y</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">549</td>
+<td align="right">554</td>
 <td><a href="https://github.com/zeekay24over"><img src="https://avatars.githubusercontent.com/u/226637480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeekay24over"><b>Zebedee Kire</b></a><br><sub>&#64;zeekay24over</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -3872,7 +3907,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 549 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 554 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 18 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

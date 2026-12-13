@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/RE.json">JSON</a> |
 
-> **Not yet re-verified.** 59 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 50 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -284,56 +284,56 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/Popwers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Popwers/mini-bun"><b>Popwers/mini-bun</b></a><br><sub>A compressed Bun Docker running on Alpine</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/Arro38.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arro38/coding974avifoptimizer"><b>Arro38/coding974avifoptimizer</b></a><br><sub>PrestaShop 8.1+/9 module: faster, lighter product images with ImageMagick (AVIF/WebP, Lanczos), auto GD fallback. By Co…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/michaelwautier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelwautier/shoplocally"><b>michaelwautier/shoplocally</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/Strime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Strime/luckyblock"><b>Strime/luckyblock</b></a><br><sub>Open source app to see lblock value &amp; lottery pool :)</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/waavvv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waavvv/Spotify-Follow-Bot-Auto"><b>waavvv/Spotify-Follow-Bot-Auto</b></a><br><sub>The perfect spotify follow bot</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">42</td>
-<td><img src="https://github.com/Jlr97470.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jlr97470/DELTA_API"><b>Jlr97470/DELTA&#95;API</b></a></td>
+<td align="right">43</td>
+<td><img src="https://github.com/Jlr97470.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jlr97470/DELTA_API"><b>Jlr97470/DELTA&#95;API</b></a><br><sub>Librairie de fonctions pour les applications Visual Basic 6 Non terminée</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Visual Basic 6.0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/NotaSurgele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NotaSurgele/Bootstrap_CSFML"><b>NotaSurgele/Bootstrap&#95;CSFML</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><img src="https://github.com/Popwers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Popwers/mini-bun"><b>Popwers/mini-bun</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">45</td>
-<td><img src="https://github.com/etoilary974-ship-it.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etoilary974-ship-it/n8n-nodes-ttn"><b>etoilary974-ship-it/n8n-nodes-ttn</b></a></td>
+<td><img src="https://github.com/etoilary974-ship-it.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etoilary974-ship-it/n8n-nodes-ttn"><b>etoilary974-ship-it/n8n-nodes-ttn</b></a><br><sub>TTN node for n8n</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -347,28 +347,28 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/Laudial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laudial/NetworkAnalyzer-in-GoLang"><b>Laudial/NetworkAnalyzer-in-GoLang</b></a></td>
+<td><img src="https://github.com/Laudial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laudial/NetworkAnalyzer-in-GoLang"><b>Laudial/NetworkAnalyzer-in-GoLang</b></a><br><sub>Analyseur de réseau en GoLang</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/liouma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liouma/Modifications-on-Ewon-project"><b>liouma/Modifications-on-Ewon-project</b></a></td>
+<td><img src="https://github.com/liouma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liouma/Modifications-on-Ewon-project"><b>liouma/Modifications-on-Ewon-project</b></a><br><sub>Updates and modifications on Ewon project by sharathnaik. The original project is available at : https://www.instructab…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/pjsebastien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pjsebastien/invoiceapp"><b>pjsebastien/invoiceapp</b></a></td>
+<td><img src="https://github.com/pjsebastien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pjsebastien/invoiceapp"><b>pjsebastien/invoiceapp</b></a><br><sub>react native invoiceApp</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/Robin-Lune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Robin-Lune/Portfolio_dev"><b>Robin-Lune/Portfolio&#95;dev</b></a></td>
+<td><img src="https://github.com/Robin-Lune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Robin-Lune/Portfolio_dev"><b>Robin-Lune/Portfolio&#95;dev</b></a><br><sub>portfolio développeur</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>SCSS</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 59 entries were carried over from the previous dataset and are pending revalidation.
+- 50 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 19 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

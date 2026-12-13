@@ -14,9 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | — | <a href="../data/ST.json">JSON</a> |
+| 🟡 Provisional | **18** | 13 Dec 2026 | <a href="../data/ST.json">JSON</a> |
 
-> **Not yet re-verified.** 18 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 16 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -25,14 +25,14 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/Proj_Apresentacao"><b>benildebonfim/Proj&#95;Apresentacao</b></a></td>
+<td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/Proj_Apresentacao"><b>benildebonfim/Proj&#95;Apresentacao</b></a><br><sub>Projecto1</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">2</td>
-<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/consumidor-situacao-escolar"><b>denisquintasluiz/consumidor-situacao-escolar</b></a></td>
+<td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/consumidor-situacao-escolar"><b>denisquintasluiz/consumidor-situacao-escolar</b></a><br><sub>App Web que consome os serviços do meu WebService que tem o endereço eletronico: https://gestor-situacao-escolar-alunos…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -158,7 +158,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 18 attributed candidates are tracked.
-- 18 entries were carried over from the previous dataset and are pending revalidation.
+- 16 entries were carried over from the previous dataset and are pending revalidation.
 - 20 multi-repository owners are queued for expansion.
 - **Location discovery:** term 24 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

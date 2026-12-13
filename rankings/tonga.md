@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **44** | 11 Dec 2026 | <a href="../data/TO.json">JSON</a> |
 
-> **Not yet re-verified.** 39 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 38 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -60,7 +60,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/loan_management"><b>staumoepeau/loan&#95;management</b></a></td>
+<td><img src="https://github.com/staumoepeau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staumoepeau/loan_management"><b>staumoepeau/loan&#95;management</b></a><br><sub>Manage Customer Loan</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Python</td>
@@ -340,7 +340,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 44 attributed candidates are tracked.
-- 39 entries were carried over from the previous dataset and are pending revalidation.
+- 38 entries were carried over from the previous dataset and are pending revalidation.
 - 70 multi-repository owners are queued for expansion.
 - **Location discovery:** term 22 of 29 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

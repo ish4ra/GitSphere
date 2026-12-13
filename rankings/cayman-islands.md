@@ -261,465 +261,465 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/Manouchehri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manouchehri/bash-WSL-context-menu"><b>Manouchehri/bash-WSL-context-menu</b></a><br><sub>Adds a &quot;Bash&quot; context menu option in Windows Explorer.</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">11</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/InjectiveFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InjectiveFoundation/injective-core"><b>InjectiveFoundation/injective-core</b></a></td>
 <td align="right"><b>66</b></td>
 <td align="right">72</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/easy-retro-pgf"><b>gitcoinco/easy-retro-pgf</b></a><br><sub>Retroactive Public Goods Funding for everyone.</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">35</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/gitcoin_cadcad_model"><b>gitcoinco/gitcoin&#95;cadcad&#95;model</b></a> <sub>archived</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">17</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/browser-extension"><b>gitcoinco/browser-extension</b></a> <sub>archived</sub><br><sub>Grow Open Source</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">22</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/tensor-foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tensor-foundation/tensorswap-sdk"><b>tensor-foundation/tensorswap-sdk</b></a></td>
 <td align="right"><b>40</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">41</td>
 <td><img src="https://github.com/bitmartexchange.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitmartexchange/bitmart-python-sdk-api"><b>bitmartexchange/bitmart-python-sdk-api</b></a><br><sub>Python client for the BitMart API</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">42</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/BulkTransactions"><b>gitcoinco/BulkTransactions</b></a><br><sub>Smart contracts for Gitcoin grants bulk checkout functionality</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">20</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/andreogle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreogle/eslint-teamcity"><b>andreogle/eslint-teamcity</b></a> <sub>archived</sub><br><sub>A (now deprecated) ESLint formatter plugin for TeamCity. Use eslint-formatter-teamcity instead</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">44</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/grants-stack-indexer"><b>gitcoinco/grants-stack-indexer</b></a><br><sub>Grants Stack Indexer</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">26</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/dcimring.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dcimring/crypto-price-analysis"><b>dcimring/crypto-price-analysis</b></a><br><sub>Jupyter notebooks that analyse crypto price data</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">23</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">46</td>
 <td><img src="https://github.com/xxfoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xxfoundation/xxdk-wasm"><b>xxfoundation/xxdk-wasm</b></a><br><sub>This repo is a mirror of https://git.xx.network/elixxir/xxdk-wasm. WebAssembly bindings for xxDK.</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">4</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">47</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/community"><b>gitcoinco/community</b></a> <sub>archived</sub><br><sub>index of all the community stuff associated with gitcoin</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">13</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/Kudos721Contract"><b>gitcoinco/Kudos721Contract</b></a> <sub>archived</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">17</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/blockmason.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blockmason/credit-protocol"><b>blockmason/credit-protocol</b></a> <sub>archived</sub><br><sub>Smart Contracts for Credit Protocol (CP)</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">50</td>
 <td><img src="https://github.com/gonetwork-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gonetwork-project/gonetwork-framework"><b>gonetwork-project/gonetwork-framework</b></a></td>
 <td align="right"><b>26</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">51</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/governance-docs"><b>gitcoinco/governance-docs</b></a><br><sub>🌱 Welcome to the Gitcoin Community Governance documentation.</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">4</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><img src="https://github.com/autonomoussoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autonomoussoftware/fast-password-entropy"><b>autonomoussoftware/fast-password-entropy</b></a><br><sub>Calculate the entropy of a password string, but fast!</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">53</td>
 <td><img src="https://github.com/cpu-coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cpu-coin/CPUcoin"><b>cpu-coin/CPUcoin</b></a><br><sub>The ERC-20 token for the CPUcoin ecosystem, including fully-featured token vesting support.</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">18</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">54</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/ios"><b>gitcoinco/ios</b></a> <sub>archived</sub><br><sub>Push Open Source Forward</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">10</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/noders-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noders-team/go-daml"><b>noders-team/go-daml</b></a><br><sub>This is Canton golang SDK</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">10</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">56</td>
 <td><img src="https://github.com/TreasureProject.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TreasureProject/treasure-project-contracts"><b>TreasureProject/treasure-project-contracts</b></a> <sub>archived</sub><br><sub>Treasure Project</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">57</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/python-api-client"><b>gitcoinco/python-api-client</b></a> <sub>archived</sub><br><sub>Python API Client</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/0xaander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xaander/iphone-usb-reverse-tethering-windows"><b>0xaander/iphone-usb-reverse-tethering-windows</b></a><br><sub>Share your Windows PC&#39;s internet with an iPhone over a USB cable (reverse tethering). No hotspot, no extra hardware: th…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">2</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">59</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/quadratictrust"><b>gitcoinco/quadratictrust</b></a> <sub>archived</sub><br><sub>QF where you fund with your clout - not your $$$</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">7</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/grant-hub"><b>gitcoinco/grant-hub</b></a> <sub>archived</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">8</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/pop_api"><b>gitcoinco/pop&#95;api</b></a> <sub>archived</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">7</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/GetDala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GetDala/dala-smart-contracts"><b>GetDala/dala-smart-contracts</b></a><br><sub>Smart contracts for the Dala token sale and ERC20 token</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">22</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">63</td>
 <td><img src="https://github.com/dolomite-exchange.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dolomite-exchange/dolomite-margin-modules"><b>dolomite-exchange/dolomite-margin-modules</b></a><br><sub>Live testing against the DolomiteMargin instance on all deployed networks for adding new modules.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">64</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/matching_contracts"><b>gitcoinco/matching&#95;contracts</b></a></td>
+<td align="right"><b>17</b></td>
+<td align="right">7</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/islanddog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/islanddog/htb_oscp_notes"><b>islanddog/htb&#95;oscp&#95;notes</b></a><br><sub>Store my &#39;Useful Commands&#39; for HTB/OSCP and additional notes from my Obisidan. Merge into Obsidian for direct formattin…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">7</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">66</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/beyondblockchainteams"><b>gitcoinco/beyondblockchainteams</b></a> <sub>archived</sub><br><sub>Use this issue board to discuss hackathon ideas and find teams!</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">6</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/RHQOnline.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RHQOnline/DL2-PAKFile-Utility"><b>RHQOnline/DL2-PAKFile-Utility</b></a><br><sub>A Dying Light 2 (DL2) PAKFile Utility for Modders and Mod Makers.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">68</td>
 <td><img src="https://github.com/lhermoso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lhermoso/BovespaInsightAI"><b>lhermoso/BovespaInsightAI</b></a><br><sub>BovespaInsightAI: análises de IA para a Bovespa. Gera relatórios detalhados sobre a saúde financeira, mercado e estraté…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">69</td>
 <td><img src="https://github.com/madhunaidu2468.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madhunaidu2468/my_cab-react-native"><b>madhunaidu2468/my&#95;cab-react-native</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">70</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/gitcoin_co_30"><b>gitcoinco/gitcoin&#95;co&#95;30</b></a></td>
+<td align="right"><b>14</b></td>
+<td align="right">316</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/passport-components"><b>gitcoinco/passport-components</b></a><br><sub>A React-based component library for developers using Gitcoin Passport. The library will contain a set of prebuilt compo…</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/labxscut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labxscut/CTRhythm"><b>labxscut/CTRhythm</b></a><br><sub>CNN Transformer Hybrid ECG Rhythm Classifier</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">73</td>
 <td><img src="https://github.com/aimoda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aimoda/deepclaude"><b>aimoda/deepclaude</b></a><br><sub>Fork of https://github.com/getAsterisk/deepclaude, with added features.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">74</td>
 <td><img src="https://github.com/HamoonSoleimani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HamoonSoleimani/UncleTed"><b>HamoonSoleimani/UncleTed</b></a><br><sub>Uncle Ted: An advanced, privacy-focused anti-theft and personal security application for Android. Features remote contr…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">5</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">75</td>
 <td><img src="https://github.com/paulofierro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulofierro/Steps"><b>paulofierro/Steps</b></a> <sub>archived</sub><br><sub>A Swift iOS 8 app that displays walked steps in Notification Center</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Vabble.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vabble/VABDAO"><b>Vabble/VABDAO</b></a><br><sub>Smart Contracts (DAO)</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">77</td>
 <td><img src="https://github.com/MinistryFinancialServices.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MinistryFinancialServices/Virtual-Asset-Amendment-Consultation"><b>MinistryFinancialServices/Virtual-Asset-Amendment-Consultation</b></a> <sub>archived</sub><br><sub>A consultation for revisions to the Virtual Asset (Service Provider) Act</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">78</td>
 <td><img src="https://github.com/pjdurden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pjdurden/CoinSwap-using-Cosmwasm-and-Terraswap"><b>pjdurden/CoinSwap-using-Cosmwasm-and-Terraswap</b></a><br><sub>CoinSwap is a Smart Contract that is built on the terra blockchain and can be used to swap cryptocurrencies such as LUN…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">79</td>
 <td><img src="https://github.com/publicgoodsnetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/publicgoodsnetwork/pgn-docs"><b>publicgoodsnetwork/pgn-docs</b></a><br><sub>The public-facing documentation for Public Goods Network (PGN)</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">6</td>
 <td>MDX</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">80</td>
 <td><img src="https://github.com/SunnyAggregator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SunnyAggregator/react-coingecko"><b>SunnyAggregator/react-coingecko</b></a><br><sub>React library for fetching CoinGecko prices.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">81</td>
 <td><img src="https://github.com/XDCFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XDCFoundation/XRC721-SMART-CONTRACT"><b>XDCFoundation/XRC721-SMART-CONTRACT</b></a><br><sub>Non-fungible token implementation for XDC Hybrid Blockchains .</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Steakhouse-Financial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Steakhouse-Financial/box"><b>Steakhouse-Financial/box</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Reppo-Labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Reppo-Labs/data-broker"><b>Reppo-Labs/data-broker</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">84</td>
 <td><img src="https://github.com/sharkzp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sharkzp/unisender"><b>sharkzp/unisender</b></a><br><sub>unisender API wrapper</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">11</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">85</td>
 <td><img src="https://github.com/doublezerofoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doublezerofoundation/network-shapley-rs"><b>doublezerofoundation/network-shapley-rs</b></a><br><sub>Rust implementation to match Python</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">86</td>
 <td><img src="https://github.com/garthhumphreys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garthhumphreys/How-to-Use-Python-To-Create-A-Beautiful-Web-Calendar"><b>garthhumphreys/How-to-Use-Python-To-Create-A-Beautiful-Web-Calendar</b></a><br><sub>A Web Calendar built with Python</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Senso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Senso/debord-twitterbot"><b>Senso/debord-twitterbot</b></a><br><sub>A simple python Twitter bot that replies to specified hash tags with pre-defined, random sentences.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Ukledo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ukledo/vu.token"><b>Ukledo/vu.token</b></a><br><sub>Github for the VU tokensale</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">89</td>
 <td><img src="https://github.com/SuperMohit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SuperMohit/product-microservice-cqrs"><b>SuperMohit/product-microservice-cqrs</b></a><br><sub>Hexagonal Microservice Architecture using CQRS, DDD, Netflix OSS, Spring Boot, RabbitMq</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">90</td>
 <td><img src="https://github.com/limitless-labs-group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limitless-labs-group/agents-starter"><b>limitless-labs-group/agents-starter</b></a><br><sub>Trade autonomously on limitless using agents</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">91</td>
 <td><img src="https://github.com/nodersteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodersteam/cosmostestnet"><b>nodersteam/cosmostestnet</b></a><br><sub>‼In this repository, you will find links to node installation guides on the testnets of projects built on the Cosmos ne…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">92</td>
 <td><img src="https://github.com/0xpanicError.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xpanicError/Intro-To-Blockchain"><b>0xpanicError/Intro-To-Blockchain</b></a><br><sub>Created a list of resources for recruitments of Blockchain Society IITR</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Utrum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Utrum/ac-insight-docker"><b>Utrum/ac-insight-docker</b></a><br><sub>Insight explorer container for Komodo assetchains</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">94</td>
 <td><img src="https://github.com/starknet-innovation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/starknet-innovation/snip-36-prover-backend"><b>starknet-innovation/snip-36-prover-backend</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">95</td>
 <td><img src="https://github.com/coolflameSLZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coolflameSLZ/d2l_learning"><b>coolflameSLZ/d2l&#95;learning</b></a><br><sub>动手深度学习，练习</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">96</td>
 <td><img src="https://github.com/NazgulT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NazgulT/nazgult"><b>NazgulT/nazgult</b></a><br><sub>My personal repository</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">97</td>
 <td><img src="https://github.com/BankToTheFuture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BankToTheFuture/veriff_ruby"><b>BankToTheFuture/veriff&#95;ruby</b></a><br><sub>Ruby gem for Veriff.com API</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">98</td>
 <td><img src="https://github.com/atbrydeud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atbrydeud/recipe-catalog"><b>atbrydeud/recipe-catalog</b></a><br><sub>This repository is geared to provide tutorials and environment per recipe contained in Inocybe&#39;s recipe catalog.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">99</td>
 <td><img src="https://github.com/optitokener.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/optitokener/opti-stats"><b>optitokener/opti-stats</b></a><br><sub>Live portofolio and balance for OPTI</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">100</td>
 <td><img src="https://github.com/aramir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aramir/QuickFilterBy"><b>aramir/QuickFilterBy</b></a><br><sub>Thunderbird extension that greatly speeds up creation of a Quick Filter for the most common use cases</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/Kingpin-Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kingpin-Apps/swift-jsonld"><b>Kingpin-Apps/swift-jsonld</b></a><br><sub>A pure-Swift, concurrency-safe implementation of the W3C JSON-LD 1.1 specification.</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Swift</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/marine-ecologist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marine-ecologist/CMIP6"><b>marine-ecologist/CMIP6</b></a><br><sub>Visualising and reprojecting CMIP6 data from nc files</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>R</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/Ninjatogo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ninjatogo/DifFrame"><b>Ninjatogo/DifFrame</b></a><br><sub>Pack video frame differences into a single frame for efficient video upscaling.</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/pankajjagtapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pankajjagtapp/Account-Abstraction-Stackup"><b>pankajjagtapp/Account-Abstraction-Stackup</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/shinchann221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shinchann221/Inshorts-Clone"><b>shinchann221/Inshorts-Clone</b></a><br><sub>News Application built with Inshorts style UI and state Management</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/QuidLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuidLabs/IMO"><b>QuidLabs/IMO</b></a><br><sub>dictionary.com/browse/quid</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td>Solidity</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/codecayman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codecayman/WomenCodeCayman"><b>codecayman/WomenCodeCayman</b></a><br><sub>Activity Files for WomenCodeCayman Course</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/Adedamola18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adedamola18/hoop"><b>Adedamola18/hoop</b></a><br><sub>A macOS utility that turns the MacBook notch into a dynamic control center — media, widgets, HUD, and file actions</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Swift</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/BitcoinL2-Labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BitcoinL2-Labs/token2fees"><b>BitcoinL2-Labs/token2fees</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/Ch-E.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ch-E/Decision-Tree"><b>Ch-E/Decision-Tree</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/DashInvests.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DashInvests/dif-ips"><b>DashInvests/dif-ips</b></a><br><sub>Dash Investment Foundation - Improvement Proposals</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/DCFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DCFoundation/agoric-vstorage-viewer"><b>DCFoundation/agoric-vstorage-viewer</b></a><br><sub>Agoric chain Vstorage viewer</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/kap-foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kap-foundation/kap-foundation"><b>kap-foundation/kap-foundation</b></a><br><sub>This repository houses the DAO smart contracts for the KAP Games.</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/keVIMena98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keVIMena98/CryptoPresis"><b>keVIMena98/CryptoPresis</b></a><br><sub>This is the Official Repository for the CryptoPresis NFT collection.</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Okseio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Okseio/oksecard-contracts"><b>Okseio/oksecard-contracts</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Solidity</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/renannery.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/renannery/TouchFeedback"><b>renannery/TouchFeedback</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/restaking-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/restaking-cloud/pno-for-plus"><b>restaking-cloud/pno-for-plus</b></a><br><sub>Node Cloud Preferred Node Operator Management within MEV Plus</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/s95268.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s95268/RageUI"><b>s95268/RageUI</b></a><br><sub>Advanced RageUI lib for FiveM.</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Lua</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2 stars; 147 attributed candidates are tracked.
-- 150 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 19 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

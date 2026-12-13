@@ -527,17 +527,17 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/kris-lx"><img src="https://avatars.githubusercontent.com/u/16919206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kris-lx"><b>kris</b></a><br><sub>&#64;kris-lx</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">15</td>
-<td><sub>Vientiane Laos</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/jacklarmany"><img src="https://avatars.githubusercontent.com/u/68540185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jacklarmany"><b>JACK LARMANY</b></a><br><sub>&#64;jacklarmany</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">11</td>
 <td><sub>Laos</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/kris-lx"><img src="https://avatars.githubusercontent.com/u/16919206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kris-lx"><b>kris</b></a><br><sub>&#64;kris-lx</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">9</td>
+<td><sub>Vientiane Laos</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>

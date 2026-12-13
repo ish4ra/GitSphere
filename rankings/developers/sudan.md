@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/Sapsfi"><img src="https://avatars.githubusercontent.com/u/159664792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sapsfi"><b>Sapsfi</b></a><br><sub>&#64;Sapsfi</sub></td>
-<td align="right"><b>349</b></td>
+<td align="right"><b>352</b></td>
 <td align="right">3</td>
 <td><sub>Spanish + Eng ノ mcyt/ DW / jjk /roblox ⠀ ⠀⠀⠀ ⠀⠀…</sub></td>
 </tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/shoukreytom"><img src="https://avatars.githubusercontent.com/u/45360813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shoukreytom"><b>Shoukrey Tom</b></a><br><sub>&#64;shoukreytom</sub></td>
-<td align="right"><b>188</b></td>
+<td align="right"><b>189</b></td>
 <td align="right">67</td>
 <td><sub>Sudan</sub></td>
 </tr>

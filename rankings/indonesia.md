@@ -242,7 +242,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/mgilangjanuar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mgilangjanuar/teledrive"><b>mgilangjanuar/teledrive</b></a> <sub>archived</sub><br><sub>The Google Drive/OneDrive/etc alternative using Telegram API</sub></td>
 <td align="right"><b>2,035</b></td>
-<td align="right">896</td>
+<td align="right">895</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -298,7 +298,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/null2264.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/null2264/yokai"><b>null2264/yokai</b></a><br><sub>Free and open source manga reader for Android</sub></td>
 <td align="right"><b>1,934</b></td>
-<td align="right">146</td>
+<td align="right">147</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -375,7 +375,7 @@
 <td align="right">51</td>
 <td><img src="https://github.com/zidansec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zidansec/CloudPeler"><b>zidansec/CloudPeler</b></a> <sub>archived</sub><br><sub>CrimeFlare is a useful tool for bypassing websites protected by CloudFlare WAF, with this tool you can easily see the r…</sub></td>
 <td align="right"><b>1,576</b></td>
-<td align="right">193</td>
+<td align="right">194</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/hendisantika.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hendisantika/List-All-Programming-Telegram-Group"><b>hendisantika/List-All-Programming-Telegram-Group</b></a><br><sub>List of All Programming Telegram Group</sub></td>
-<td align="right"><b>1,496</b></td>
+<td align="right"><b>1,497</b></td>
 <td align="right">362</td>
 <td>Crystal</td>
 </tr>
@@ -444,14 +444,14 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/cahyadsn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cahyadsn/wilayah"><b>cahyadsn/wilayah</b></a><br><sub>Kode dan Data Wilayah Administrasi &amp; Pulau Indonesia sesuai Kepmendagri No 300.2.2-2430 Tahun 2025 dengan PHP+MySQL+AJa…</sub></td>
-<td align="right"><b>1,364</b></td>
+<td align="right"><b>1,365</b></td>
 <td align="right">433</td>
 <td>SQL</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/anton46.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anton46/Android-StepsView"><b>anton46/Android-StepsView</b></a><br><sub>Android-StepsView</sub></td>
-<td align="right"><b>1,350</b></td>
+<td align="right"><b>1,349</b></td>
 <td align="right">258</td>
 <td>Java</td>
 </tr>
@@ -478,23 +478,23 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/go2ismail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/go2ismail/Asp.Net-Core-Inventory-Order-Management-System"><b>go2ismail/Asp.Net-Core-Inventory-Order-Management-System</b></a><br><sub>Now upgraded to .NET 10, this project is a super-fast, completely headless API powered by Clean Architecture, CQRS, and…</sub></td>
+<td align="right"><b>1,313</b></td>
+<td align="right">667</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/go-dork"><b>dwisiswant0/go-dork</b></a><br><sub>The fastest dork scanner written in Go.</sub></td>
 <td align="right"><b>1,313</b></td>
 <td align="right">140</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">67</td>
-<td><img src="https://github.com/go2ismail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/go2ismail/Asp.Net-Core-Inventory-Order-Management-System"><b>go2ismail/Asp.Net-Core-Inventory-Order-Management-System</b></a><br><sub>Now upgraded to .NET 10, this project is a super-fast, completely headless API powered by Clean Architecture, CQRS, and…</sub></td>
-<td align="right"><b>1,312</b></td>
-<td align="right">667</td>
-<td>C#</td>
-</tr>
-<tr>
 <td align="right">68</td>
 <td><img src="https://github.com/gigahidjrikaaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gigahidjrikaaa/Engineering-Books"><b>gigahidjrikaaa/Engineering-Books</b></a><br><sub>Softcopy of Engineering Books. If you want a book{s} to be taken down, please contact me.</sub></td>
-<td align="right"><b>1,284</b></td>
-<td align="right">321</td>
+<td align="right"><b>1,287</b></td>
+<td align="right">323</td>
 <td>—</td>
 </tr>
 <tr>
@@ -613,7 +613,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/jipraks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jipraks/yt-short-clipper"><b>jipraks/yt-short-clipper</b></a><br><sub>Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-track…</sub></td>
 <td align="right"><b>1,133</b></td>
-<td align="right">320</td>
+<td align="right">319</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 929 stars; 150 attributed candidates are tracked.
-- 131 multi-repository owners are queued for expansion.
+- 113 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 183 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
